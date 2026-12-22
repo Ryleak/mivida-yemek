@@ -1,0 +1,52 @@
+{
+  "ad": "Lorlu sebze kâsesi",
+  "ozet": "Doğra, karıştır: ocak açmadan hafif akşam.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "marul",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Sebzeleri yıkayıp iyice kurut, ıslak marul sosu tutmaz.",
+    "Domatesi, salatalığı ve biberi iri küp doğra, marulu elinle kopar.",
+    "Yağ, limon suyu ve naneyi kavanozda çalkala. Sebzeleri bununla karıştır.",
+    "Loru iri ufalayıp zeytinle birlikte üstüne koy. Loru en son eklersen salata bulanmaz; zeytin tuzlu, ayrıca tuz atmadan tadına bak."
+  ]
+}

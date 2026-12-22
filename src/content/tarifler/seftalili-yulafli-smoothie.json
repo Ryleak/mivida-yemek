@@ -1,0 +1,36 @@
+{
+  "ad": "Şeftalili yulaflı smoothie",
+  "ozet": "Sütlü, yoğurtlu, tok tutan bardak.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "seftali",
+      "miktar": 180
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "sut",
+      "miktar": 120
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 35
+    },
+    {
+      "urun": "badem",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Şeftalinin çekirdeğini çıkar, kabuğuyla doğra. Kabuk tüylüyse iyi yıka ya da soy.",
+    "Yulafı ve bademi blenderda ince çek.",
+    "Süt, yoğurt ve şeftaliyi ekle, bir dakika pürüzsüz olana kadar çalıştır.",
+    "Soğuk istersen şeftaliyi önceden dondur, buz sulandırır. Hazırlayınca hemen iç."
+  ]
+}

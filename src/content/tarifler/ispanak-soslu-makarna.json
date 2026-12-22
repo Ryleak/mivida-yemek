@@ -1,0 +1,49 @@
+{
+  "ad": "Ispanak soslu makarna",
+  "ozet": "Yeşil sosu çiğ ıspanak ve lordan, kremasız.",
+  "sure": 18,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-makarna",
+      "miktar": 240
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 150
+    },
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Makarnayı bol kaynar suda paketteki süre kadar haşla. Süzmeden önce bir bardak suyunu ayır.",
+    "Ispanağı birkaç su yıka. Süzgece koy, makarnayı üstüne süz; sıcak su yaprakları söndürür.",
+    "Ispanağı ayırıp lor, yoğurt, sarımsak ve yağla blenderdan geçir. Ayırdığın sudan 3-4 kaşık ekleyip akıcı yap.",
+    "Sosu ocağı kapalı tencerede makarnayla karıştır; kaynarsa yoğurt kesilir.",
+    "Kırılmış cevizi ve karabiberi serp, hemen ye."
+  ]
+}

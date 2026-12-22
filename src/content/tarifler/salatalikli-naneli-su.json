@@ -1,0 +1,32 @@
+{
+  "ad": "Salatalıklı naneli su",
+  "ozet": "Şekersiz, serin içecek.",
+  "sure": 5,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "su",
+      "miktar": 1000
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Salatalığı ve limonu kabuğuyla kullanacağın için fırçalayarak yıka, ince dilimle.",
+    "Naneyi avucunda hafifçe ez, kokusu çıkar.",
+    "Hepsini sürahiye koy, soğuk suyu ekle. Buzdolabında en az bir saat beklet; bu bekleme süreye dahil değil.",
+    "Limon kabuğu uzun kalırsa acılaşır, 4 saat sonra dilimleri çıkar. Aynı gün iç."
+  ]
+}

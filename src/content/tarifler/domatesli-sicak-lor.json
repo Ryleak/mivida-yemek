@@ -1,0 +1,40 @@
+{
+  "ad": "Domatesli sıcak lor",
+  "ozet": "Ekmeğe sürülen, tavada domatesli lor.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 180
+    },
+    {
+      "urun": "biber",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Domatesi rendele, biberi minik doğra.",
+    "Yağı tavada orta ateşte ısıt, biberi 2 dakika çevir. Domatesi ekle, suyunu çekip koyulaşana kadar 4 dakika pişir.",
+    "Loru ufalayıp kat. Yalnız ısınana dek 1-2 dakika karıştır; uzun kalırsa sertleşir.",
+    "Kekik ve pul biberi serp, ocağı kapat. Sıcakken kaşıkla ya da sürerek ye."
+  ]
+}

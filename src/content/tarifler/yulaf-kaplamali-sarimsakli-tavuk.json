@@ -1,0 +1,46 @@
+{
+  "ad": "Yulaf kaplamalı sarımsaklı tavuk",
+  "ozet": "Galeta unu yerine yulaf ve parmesan; fırında çıtır.",
+  "sure": 35,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 700
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 35
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 °C’ye ısıt. Sarımsağı ez, yoğurt ve toz biberle karıştır.",
+    "Tavuğu enine ikiye açıp ince filetolar yap, kâğıt havluyla kurula. Yoğurtlu karışımı her yanına sür.",
+    "Yulafı rondoda iri kırıntı olacak kadar çek, parmesanla karıştır. Filetoları buna bastırarak bula.",
+    "Kâğıt serili tepsiye aralıklı diz, yağı üstüne gezdir. 18-20 dakika pişir, yarısında çevir.",
+    "Kabuk kızarmış, en kalın yerin içi 74 °C olmalı. Çiğ tavuğa değen tabağı ve bıçağı hemen yıka."
+  ]
+}

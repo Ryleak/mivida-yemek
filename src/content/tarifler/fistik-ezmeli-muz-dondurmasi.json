@@ -1,0 +1,32 @@
+{
+  "ad": "Fıstık ezmeli muz dondurması",
+  "ozet": "Süt ve şeker olmadan, rondoda.",
+  "sure": 7,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 240
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 30
+    },
+    {
+      "urun": "kakao",
+      "miktar": 8
+    },
+    {
+      "urun": "yer-fistigi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Muzları önceki akşam dilimleyip tek kat halinde dondur. Olgun, benekli muz daha tatlı olur.",
+    "Donmuş dilimleri 3 dakika dışarıda beklet, rondo zorlanmasın.",
+    "Rondoda çek. Önce kırıntı olur; durdurup kenarı sıyır, bir iki dakikada kremalaşır.",
+    "Fıstık ezmesini ve kakaoyu ekleyip birkaç kez daha çalıştır. Kırılmış fıstığı serpip hemen ye. Fıstık alerjisinde yapma."
+  ]
+}

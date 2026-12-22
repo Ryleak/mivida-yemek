@@ -1,0 +1,54 @@
+{
+  "ad": "Maydanozlu tavuk köftesi",
+  "ozet": "Tavuk kıymasından, bol maydanozlu yumuşak köfte.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 20
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendeleyip suyunu sık, maydanozu ince kıy, sarımsağı ez.",
+    "Bütün malzemeyi yağ dışında bir kapta karıştır, iki dakika yoğur. 5 dakika beklet, yulaf toparlasın.",
+    "Elini ıslatıp yassı küçük köfteler yap. Tavuk yapışkandır, elini arada yeniden ıslat.",
+    "Yağı orta ateşte ısıt, köfteleri her yüzü 4-5 dakika pişir. Sığmazsa iki seferde yap.",
+    "İçi bembeyaz, 74 °C olmalı. Çiğ kıymaya değen kabı ayrı yıka."
+  ]
+}

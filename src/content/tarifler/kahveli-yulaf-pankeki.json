@@ -1,0 +1,44 @@
+{
+  "ad": "Kahveli yulaf pankeki",
+  "ozet": "Kahve kokulu, kabarık yulaf pankeki.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "turk-kahvesi",
+      "miktar": 3
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 4
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Yulafı rondoda ince toz haline getir. Kabartma tozu ve kahveyle karıştır.",
+    "Yumurta, yoğurt ve balı ayrı kapta çırpıp yulafa ekle. Hamuru 3 dakika beklet, yulaf suyu çeksin.",
+    "Tavayı orta-kısık ateşte ısıtıp tereyağını ince sür. Hamuru iki kaşıklık daireler halinde dök.",
+    "Üstünde göz göz delikler açılınca çevir, 1-2 dakika daha pişir. Ortasına batırdığın kürdan kuru çıkmalı."
+  ]
+}

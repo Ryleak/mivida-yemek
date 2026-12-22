@@ -1,0 +1,40 @@
+{
+  "ad": "Kahveli muzlu yulaf",
+  "ozet": "Sabah kahvesi yulafın içinde; tatlısı muzdan gelir.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "sut",
+      "miktar": 220
+    },
+    {
+      "urun": "muz",
+      "miktar": 80
+    },
+    {
+      "urun": "turk-kahvesi",
+      "miktar": 4
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Muzun yarısını çatalla ez, kalanını dilimle. Cevizi elinle iri kır.",
+    "Yulafı, sütü ve ezilmiş muzu küçük tencereye koy. Orta ateşte 5-6 dakika, dibi tutmasın diye sürekli karıştırarak pişir.",
+    "Lapa kaşıktan ağır ağır akınca kahveyi ve tarçını ekle, bir dakika daha çevir.",
+    "Kâseye al, muz dilimlerini ve cevizi üstüne koy. Beklerse koyulaşır, bir yudum sütle açılır."
+  ]
+}

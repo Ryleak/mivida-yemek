@@ -1,0 +1,33 @@
+{
+  "ad": "Dondurulmuş proteinli yoğurt",
+  "ozet": "Muzlu, kaşıkla yenen dondurma.",
+  "sure": 10,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 400
+    },
+    {
+      "urun": "whey",
+      "miktar": 60
+    },
+    {
+      "urun": "muz",
+      "miktar": 150
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Muzu limon suyuyla pürüzsüz ez, kararmaz.",
+    "Protein tozunu iki kaşık yoğurtla topaksız karıştır, sonra kalan yoğurdu ve muzu ekle.",
+    "Yayvan, kapaklı bir kaba dök. Buzlukta toplam 2-3 saat tut; bu bekleme süreye dahil değil.",
+    "İlk iki saatte her yarım saatte bir çatalla kazıyıp karıştır, buz kristali kalmasın.",
+    "Taş gibi donduysa yemeden 10 dakika önce dışarı al. Bir hafta içinde bitir."
+  ]
+}

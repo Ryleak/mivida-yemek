@@ -1,0 +1,32 @@
+{
+  "ad": "Lorlu köpüklü ayran",
+  "ozet": "Maden suyuyla, protein katkılı ayran.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yogurt",
+      "miktar": 180
+    },
+    {
+      "urun": "lor",
+      "miktar": 80
+    },
+    {
+      "urun": "maden-suyu",
+      "miktar": 100
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu ve loru blenderda bir dakika çek. Lor taneleri tamamen kaybolmalı.",
+    "Naneyi ekle, birkaç saniye daha karıştır. Soğuk içmek istersen iki buz at.",
+    "Bardağa dök, soğuk maden suyunu yavaşça ekle. Blenderda ekleme, gazı kaçar ve taşar.",
+    "Kaşıkla bir kez çevirip hemen iç. Lor ve maden suyu tuzludur, ayrıca tuz atmadan tadına bak."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Çikolata kaplı kajulu toplar",
+  "ozet": "Dışı bitter çikolata, içi hurma ve kaju.",
+  "sure": 25,
+  "porsiyon": 8,
+  "ogun": "atistirmalik",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hurma",
+      "miktar": 140
+    },
+    {
+      "urun": "kaju",
+      "miktar": 80
+    },
+    {
+      "urun": "bitter-cikolata",
+      "miktar": 60
+    },
+    {
+      "urun": "kakao",
+      "miktar": 8
+    },
+    {
+      "urun": "hindistan-cevizi-rende",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Hurmaların çekirdeğini çıkar, sıcak suda 10 dakika beklet, süz.",
+    "Kajuyu rondoda kırıntı yap. Hurmayı ve kakaoyu ekle, tek parça hamur olana kadar çek.",
+    "16 küçük top yap, 10 dakika buzlukta tut; soğuk top çikolatayı daha iyi tutar.",
+    "Çikolatayı kaynayan suyun üstündeki kapta, suya değdirmeden erit. Topları çatalla batırıp fazlasını süzdür.",
+    "Kâğıda diz, hindistan cevizi serp. 20 dakika dolapta donsun. Bir porsiyon iki top."
+  ]
+}

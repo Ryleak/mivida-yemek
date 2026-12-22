@@ -1,0 +1,50 @@
+{
+  "ad": "Fırında kekikli biftek",
+  "ozet": "Tepside mantar ve biberle, ince dilim biftek.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 320
+    },
+    {
+      "urun": "mantar",
+      "miktar": 200
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 °C’ye ısıt. Eti 15 dakika önce dolaptan çıkar, kurula; yağın yarısı, ezilmiş sarımsak, kekik ve karabiberle ov.",
+    "Mantarı ikiye böl, biberi ve soğanı kalın dilimle. Kalan yağla karıştırıp tepsiye yay, 10 dakika pişir.",
+    "Eti sebzenin üstüne koy. 5 dakika sonra çevir, kalınlığına göre 4-7 dakika daha tut.",
+    "Ortası 63 °C olunca çıkar. Tahtada 5 dakika dinlendir, erken kesersen suyu akar.",
+    "Liflere dik ince dilimle, tepsideki sebze ve suyla servis et."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Lorlu yumurta bohçası",
+  "ozet": "Yufka yerine ince omlet, içinde domatesli lor.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "lor",
+      "miktar": 80
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Domatesleri dörde böl, maydanozu kıy. Lor ve kekikle karıştırıp içi hazırla.",
+    "Yumurtaları çırp. Yağı geniş yapışmaz tavada orta-kısık ateşte ısıt, yumurtayı dökerek krep gibi ince yay.",
+    "Üstü neredeyse kuruyunca, 2 dakika sonra, içi ortasına koy.",
+    "Dört kenarı ortaya katlayıp kare yap. Kapağı kapat, 2 dakika daha tut; yumurtada akışkan yer kalmasın.",
+    "Katlı yüzü alta gelecek biçimde tabağa çevir, ortadan kes."
+  ]
+}

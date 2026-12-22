@@ -1,0 +1,37 @@
+{
+  "ad": "Fındıklı hurma kreması",
+  "ozet": "Şeker eklenmemiş, ekmeğe sürülen kakaolu krema.",
+  "sure": 20,
+  "porsiyon": 12,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "findik",
+      "miktar": 120
+    },
+    {
+      "urun": "hurma",
+      "miktar": 130
+    },
+    {
+      "urun": "kakao",
+      "miktar": 14
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Hurmaların çekirdeğini çıkar, üstünü örtecek sıcak suda 10 dakika yumuşat.",
+    "Fındığı kuru tavada orta ateşte 5 dakika, kokusu çıkana kadar çevir. Ilınınca bezle ovup kabuğunu dök.",
+    "Fındığı rondoda yağını salıp macun olana kadar 3-4 dakika çek; arada kenarları sıyır.",
+    "Süzülmüş hurmayı, kakaoyu, sütü ve vanilyayı ekleyip pürüzsüz olana kadar çalıştır. Katıysa bir kaşık süt daha ver.",
+    "Temiz kavanoza al, buzdolabında tut ve 5 gün içinde bitir. Bir porsiyon bir yemek kaşığıdır."
+  ]
+}

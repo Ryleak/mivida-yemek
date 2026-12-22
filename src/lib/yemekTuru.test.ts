@@ -28,6 +28,8 @@ describe('yemek türü', () => {
     ['mercimek-corbasi', 'corba'],
     ['tavuklu-semizotlu-soguk-makarna', 'makarna'],
     ['tavuklu-havuclu-kisir', 'tahil'],
+    ['tavuklu-misirli-sicak-yulaf', 'tahil'],
+    ['yulaf-kaplamali-sarimsakli-tavuk', 'sicak'],
     ['karidesli-kabak-spagetti', 'sebze'],
     ['tavada-biftek', 'sicak'],
     ['yulaf-lapasi', 'kahvalti'],

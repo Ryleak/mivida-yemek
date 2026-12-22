@@ -1,0 +1,28 @@
+{
+  "ad": "Çilekli muz dondurması",
+  "ozet": "Donuk çilekle, ferah ve pembe.",
+  "sure": 7,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 180
+    },
+    {
+      "urun": "donuk-cilek",
+      "miktar": 150
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Muzu dilimleyip en az 5 saat önceden dondur. Çilek zaten donuk olsun.",
+    "Muzu ve çileği rondoya koy, 2-3 dakika beklet.",
+    "Yoğurdu ekle, kısa basışlarla çek. Kenarları sıyırarak pürüzsüz olana kadar iki dakika sürdür.",
+    "Yumuşak istersen hemen ye. Top top almak istersen kapaklı kapta bir saat daha dondur."
+  ]
+}

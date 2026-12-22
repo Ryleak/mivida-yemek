@@ -1,0 +1,40 @@
+{
+  "ad": "Lorlu kaşarlı tost",
+  "ozet": "Az kaşar, çok lor: proteini yüksek tost.",
+  "sure": 9,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 70
+    },
+    {
+      "urun": "lor",
+      "miktar": 90
+    },
+    {
+      "urun": "kasar",
+      "miktar": 20
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 6
+    },
+    {
+      "urun": "biber",
+      "miktar": 25
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Biberi minik doğra. Lor, salça ve kekikle karıştırıp sürülebilir bir iç yap.",
+    "Kaşarı ince dilimle, yarısını ekmeğin alt dilimine koy. Üstüne loru yay, kalan kaşarı kapat. Kaşar iki yanda tutkal olur.",
+    "Tost makinesinde ya da kapaklı tavada orta ısıda 4-5 dakika pişir. Tavada yarısında çevir.",
+    "Ekmek kızarıp kaşar eriyince al. Bir dakika bekletip kes, iç hemen akmasın."
+  ]
+}

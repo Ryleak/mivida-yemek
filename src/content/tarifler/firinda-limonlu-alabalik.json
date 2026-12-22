@@ -1,0 +1,46 @@
+{
+  "ad": "Fırında limonlu alabalık",
+  "ozet": "Limon ve dereotuyla kâğıtta pişen alabalık.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "alabalik",
+      "miktar": 360
+    },
+    {
+      "urun": "limon",
+      "miktar": 80
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "patates",
+      "miktar": 300
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 °C’ye ısıt. Patatesi yarım parmak kalınlığında dilimle, yağın yarısıyla karıştırıp kâğıt serili tepsiye yay ve hemen fırına ver.",
+    "Balığı kurula, kılçığını elinle yokla. Kalan yağ, ezilmiş sarımsak ve karabiberle ov.",
+    "Patates 12 dakika piştikten sonra balığı yanına koy, üstüne limon dilimlerini ve dereotunun yarısını diz.",
+    "12-14 dakika daha pişir. Et çatalla pul pul ayrılmalı, en kalın yeri 63 °C olmalı.",
+    "Kalan dereotunu serp, tepsideki suyu balığın üstüne gezdir."
+  ]
+}

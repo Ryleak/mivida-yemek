@@ -1,0 +1,36 @@
+{
+  "ad": "Elmalı yer fıstıklı smoothie",
+  "ozet": "Tok tutan, yoğurtlu elma içeceği.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "elma",
+      "miktar": 130
+    },
+    {
+      "urun": "yer-fistigi",
+      "miktar": 15
+    },
+    {
+      "urun": "sut",
+      "miktar": 100
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Elmayı yıka, çekirdeğini çıkar, kabuğuyla küçük doğra.",
+    "Fıstığı ve sütü blenderda önce tek başına çek, dişe gelen parça kalmasın.",
+    "Elmayı, yoğurdu ve tarçını ekleyip bir dakika çalıştır. Koyuysa biraz su ekle.",
+    "Elma kararmadan hemen iç. Yer fıstığı alerjisinde yerine yulaf koy."
+  ]
+}

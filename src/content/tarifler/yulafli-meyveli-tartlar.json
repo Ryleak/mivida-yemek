@@ -1,0 +1,45 @@
+{
+  "ad": "Yulaflı meyveli tartlar",
+  "ozet": "Kabuğu yulaf ve muzdan, içi yoğurtlu.",
+  "sure": 30,
+  "porsiyon": 6,
+  "ogun": "atistirmalik",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 150
+    },
+    {
+      "urun": "muz",
+      "miktar": 150
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    },
+    {
+      "urun": "bal",
+      "miktar": 14
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 180
+    },
+    {
+      "urun": "yaban-mersini",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 °C’ye ısıt. Muffin kalıbının 6 gözünü tereyağıyla yağla.",
+    "Muzu ez, yulaf, tarçın ve balın yarısıyla yoğur. 5 dakika beklet, elle şekil alır hale gelsin.",
+    "Hamuru gözlere paylaştır, ıslak parmakla dibe ve kenara bastırıp çanak yap.",
+    "13-15 dakika, kenarı kızarana kadar pişir. Kalıpta tamamen soğut, sıcakken kırılır.",
+    "Yoğurdu kalan balla karıştırıp doldur, yaban mersinini üstüne koy. Yemeden hemen önce doldur, tabanı yumuşamasın."
+  ]
+}

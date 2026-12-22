@@ -1,0 +1,54 @@
+{
+  "ad": "Lorlu tava köftesi",
+  "ozet": "Etsiz, yulaflı lor köftesi; yanında yoğurt.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 250
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Loru süzgeçte bastırıp suyunu al. Taze soğanı ve maydanozu ince kıy.",
+    "Lor, yulaf, yumurta, yeşillik ve baharatı yoğur. 5 dakika beklet; yulaf suyu çekince ele yapışmaz.",
+    "Pinpon topu büyüklüğünde parçalar alıp hafifçe bastır.",
+    "Yağı orta ateşte ısıt, köfteleri aralıklı diz. Her yüzü 3-4 dakika, koyu altın rengi olana kadar pişir. Erken çevirirsen dağılır.",
+    "Yumurtalı iç tamamen katılaşmış olmalı. Yoğurtla sıcak servis et."
+  ]
+}

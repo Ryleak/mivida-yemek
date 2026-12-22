@@ -1,0 +1,36 @@
+{
+  "ad": "Unsuz muzlu mini pankek",
+  "ozet": "Un yok: muz, yumurta ve biraz lor.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "lor",
+      "miktar": 40
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Muzu pürüzsüz olana kadar ez. Yumurtaları, loru ve tarçını ekleyip çatalla iyice çırp.",
+    "Yapışmaz tavayı orta-kısık ateşte ısıt, tereyağını peçeteyle ince yay. Ateş yüksek olursa muz hemen kararır.",
+    "Hamurdan birer yemek kaşığı dök, araları açık olsun. Küçük tutarsan dağılmadan çevrilir.",
+    "Kenarı matlaşınca, 2 dakika sonra çevir. Öbür yüzünü bir dakika pişir; ortasına bastırınca yaylanmalı."
+  ]
+}

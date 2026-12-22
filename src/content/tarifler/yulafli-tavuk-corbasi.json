@@ -1,0 +1,53 @@
+{
+  "ad": "Yulaflı tavuk çorbası",
+  "ozet": "Un yerine yulafla koyulan doyurucu çorba.",
+  "sure": 35,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "kereviz",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı, havucu ve kerevizi küçük doğra. Yağda orta ateşte 4 dakika çevir.",
+    "Tavuğu bütün olarak koy, 1,2 litre sıcak su ekle. Kaynayınca ateşi kıs, 15-18 dakika pişir. Üstte biriken köpüğü al.",
+    "Tavuk 74 °C olunca çıkar, iki çatalla tiftikle.",
+    "Yulafı tencereye serp, 6-7 dakika karıştırarak pişir; çorba kendiliğinden koyulur.",
+    "Tavuğu geri koy, kekik ve karabiberi ekle. Ocağı kapatıp limon suyunu kat."
+  ]
+}

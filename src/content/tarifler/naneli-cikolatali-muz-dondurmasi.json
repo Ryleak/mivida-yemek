@@ -1,0 +1,32 @@
+{
+  "ad": "Naneli çikolatalı muz dondurması",
+  "ozet": "Taze nane ve bitter parçacıklı.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 240
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    },
+    {
+      "urun": "bitter-cikolata",
+      "miktar": 20
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Muzları dilimleyip önceki geceden dondur. Çikolatayı bıçakla ince kıy.",
+    "Nane yapraklarını saplarından ayır, yoğurtla birlikte rondoda çek; böylece yaprak parçası kalmaz.",
+    "Donmuş muzu ekleyip kremalaşana kadar iki üç dakika çalıştır, arada kenarları sıyır.",
+    "Çikolatayı kaşıkla karıştır, rondoda çekersen rengi bulanır. Bekletmeden ye."
+  ]
+}

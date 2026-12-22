@@ -1,0 +1,44 @@
+{
+  "ad": "Yoğurtlu muzlu kat kat kupa",
+  "ozet": "Magnolia tadında, pişmeden.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 220
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "bal",
+      "miktar": 12
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "findik",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Yulafı rondoda iri kırıntı yap, tarçın ve kırılmış fındıkla karıştır.",
+    "Yoğurdu bal ve vanilyayla parlayana kadar çırp. Muzu ince dilimle.",
+    "İki bardağa sırayla yulaf, yoğurt ve muz koy, bir kat daha yinele. Muz dilimlerini cama yaslarsan güzel görünür.",
+    "Hemen yersen yulaf çıtır kalır; bir saat dolapta beklerse bisküvi gibi yumuşar."
+  ]
+}

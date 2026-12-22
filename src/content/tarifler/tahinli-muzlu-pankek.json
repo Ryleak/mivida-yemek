@@ -1,0 +1,40 @@
+{
+  "ad": "Tahinli muzlu pankek",
+  "ozet": "Tahin kokulu, unsuz; iki kişilik.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "tahin",
+      "miktar": 25
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Susamı kuru tavada bir iki dakika çevir, altın rengi olunca tabağa al.",
+    "Muzu ez, yumurta, tahin ve tarçınla topak kalmayana kadar çırp. Tahin hamuru koyultur.",
+    "Aynı tavayı kısık ateşe al, yağı ince sür. Hamuru küçük daireler halinde dök, üstlerine susam serp.",
+    "İki dakika sonra çevir, bir dakika daha tut. Tahin çabuk yanar, ateşi yükseltme. Susam alerjisinde yapma."
+  ]
+}

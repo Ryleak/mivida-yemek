@@ -1,0 +1,50 @@
+{
+  "ad": "Ton balığı tabanlı pizza",
+  "ozet": "Hamur yok: taban ton balığı ve yumurta.",
+  "sure": 28,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 15
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 40
+    },
+    {
+      "urun": "mantar",
+      "miktar": 50
+    },
+    {
+      "urun": "biber",
+      "miktar": 30
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 °C’ye ısıt. Ton balığını süzgeçte sıkıca bastır; taban ne kadar kuruysa o kadar tutar.",
+    "Balığı ince ufala, yumurta, yulaf ve kekikle yoğur. Kâğıt serili tepside yarım parmak kalınlığında daire yap.",
+    "Boş tabanı 12-14 dakika, kenarı kızarana kadar pişir.",
+    "Salçayı bir kaşık suyla açıp sür. İnce doğranmış mantarı, biberi ve mozzarellayı üstüne yay.",
+    "7-8 dakika daha pişir. Peynir eriyince al, 2 dakika bekletip kes; sıcakken kırılgandır."
+  ]
+}

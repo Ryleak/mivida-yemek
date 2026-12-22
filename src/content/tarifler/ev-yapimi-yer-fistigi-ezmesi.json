@@ -1,0 +1,24 @@
+{
+  "ad": "Ev yapımı yer fıstığı ezmesi",
+  "ozet": "İki malzemeli, tuzsuz fıstık ezmesi.",
+  "sure": 15,
+  "porsiyon": 10,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yer-fistigi",
+      "miktar": 200
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    }
+  ],
+  "adimlar": [
+    "Tuzsuz, kabuksuz yer fıstığını kuru tavada kısık ateşte 5-6 dakika çevir. Rengi biraz koyulaşınca al, yoksa acılaşır.",
+    "Fıstığı 5 dakika ılıt, rondoya koy. Önce kum gibi, sonra top gibi olur; durdurup kenarları sıyırarak devam et.",
+    "6-8 dakikada kendi yağını salıp akıcılaşır. Sabret, yağ eklemene gerek kalmaz. Rondo ısınırsa bir dakika dinlendir.",
+    "Balı ekleyip kısa karıştır. Kapalı kavanozda buzdolabında bir ay durur. Yer fıstığı alerjisi olana verme."
+  ]
+}

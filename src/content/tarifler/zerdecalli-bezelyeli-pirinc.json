@@ -1,0 +1,41 @@
+{
+  "ad": "Zerdeçallı bezelyeli pirinç",
+  "ozet": "Sarı renkli, bezelyeli tane tane pilav.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pirinc",
+      "miktar": 180
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zerdecal",
+      "miktar": 3
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Pirinci suyu berrak akana kadar yıka, süz. Soğanı ince kıy.",
+    "Tereyağını orta ateşte erit, soğanı 3 dakika yumuşat. Pirinci ve zerdeçalı ekleyip 2 dakika, taneler parlayana kadar çevir.",
+    "Bezelyeyi ve 300 ml kaynar suyu ekle. Kaynayınca ateşi en kısığa al, kapağı kapalı 13-14 dakika pişir. Karıştırma, lapa olur.",
+    "Su çekilip üstünde delikler görününce ocağı kapat. Kapağın altına havlu koy, 10 dakika beklet.",
+    "Karabiberi serpip çatalla havalandır. Artanı bir saat içinde buzdolabına kaldır."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Elmalı maydanozlu içecek",
+  "ozet": "Yeşil, ekşi ve posalı.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "elma",
+      "miktar": 130
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "su",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Elmanın çekirdeğini çıkar, kabuğuyla doğra. Salatalığı iri kes, maydanozun kalın saplarını ayır.",
+    "Önce maydanozu suyla blenderda çek, yaprak parçası kalmasın.",
+    "Elma ve salatalığı ekle, bir dakika çalıştır. Süzme, lifi posasında.",
+    "Limon suyunu karıştırıp hemen iç. Kan sulandırıcı kullanıyorsan maydanoz miktarını artırmadan önce hekimine sor."
+  ]
+}

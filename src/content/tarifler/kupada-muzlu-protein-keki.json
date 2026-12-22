@@ -1,0 +1,44 @@
+{
+  "ad": "Kupada muzlu protein keki",
+  "ozet": "Mikrodalgada iki dakikalık tatlı.",
+  "sure": 6,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "whey",
+      "miktar": 15
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 20
+    },
+    {
+      "urun": "sut",
+      "miktar": 30
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 3
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Muzu geniş bir kupada çatalla ez. Kupanın yarısı boş kalmalı, kek kabarır.",
+    "Yumurta ve sütü ekleyip çırp. Yulaf, protein tozu, kabartma tozu ve tarçını kat, dipte kuru yer bırakma.",
+    "Mikrodalgada yüksek ayarda 90 saniye pişir. Üstü hâlâ ıslaksa 20’şer saniye ekle.",
+    "Yumurta tamamen pişmiş, ortası kuru olmalı. Kupa çok ısınır, bezle tut ve 2 dakika bekle."
+  ]
+}

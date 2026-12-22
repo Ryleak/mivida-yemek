@@ -1,0 +1,32 @@
+{
+  "ad": "Hurmalı bitter lokma",
+  "ozet": "Hurma, kakao ve fındıkla kalıp çikolata.",
+  "sure": 15,
+  "porsiyon": 6,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hurma",
+      "miktar": 150
+    },
+    {
+      "urun": "kakao",
+      "miktar": 25
+    },
+    {
+      "urun": "hindistan-cevizi-yagi",
+      "miktar": 12
+    },
+    {
+      "urun": "findik",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Hurmaların çekirdeğini çıkarıp sıcak suda 10 dakika yumuşat, suyunu iyice süz.",
+    "Fındığı kuru tavada 3-4 dakika kavur, iri kır.",
+    "Hurma, kakao ve yağı rondoda parlak bir macun olana kadar çek. Fındığı kaşıkla karıştır.",
+    "Kâğıt serili kapta bir parmak kalınlığında bastır. 30 dakika dondur, kare kes. Dolapta sakla, oda sıcağında yumuşar."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Tarçınlı karanfilli limonlu su",
+  "ozet": "Baharat kokulu, sıcak ya da soğuk.",
+  "sure": 10,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "su",
+      "miktar": 1000
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 3
+    },
+    {
+      "urun": "karanfil",
+      "miktar": 1
+    },
+    {
+      "urun": "nane",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Suyu tarçın ve karanfille küçük tencerede kaynat. Çubuk tarçın kullanırsan su berrak kalır.",
+    "Ateşi kısıp 5 dakika demle, sonra ocağı kapat.",
+    "Yıkanmış limonu dilimle, naneyle birlikte ekle. 3 dakika beklet, süz.",
+    "Sıcak iç ya da soğutup sürahiye al. Buzdolabında bir gün durur. Şekersizdir; istersen bardağına biraz bal kat."
+  ]
+}

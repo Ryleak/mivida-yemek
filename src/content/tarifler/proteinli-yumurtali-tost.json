@@ -1,0 +1,45 @@
+{
+  "ad": "Proteinli yumurtalı tost",
+  "ozet": "Sütlü, vanilyalı tatlı kahvaltı ekmeği.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 140
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sut",
+      "miktar": 120
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "cilek",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Protein tozunu sütün üçte biriyle topaksız bir macun yap, sonra kalan sütü ekle. Yumurta ve tarçınla çırp.",
+    "Karışımı yayvan tabağa dök. Ekmeklerin her yüzünü 20 saniye batır; fazla kalırsa dağılır.",
+    "Tereyağını orta-kısık ateşte erit. Ekmekleri her yüzü 3 dakika, kızarana kadar pişir. Protein tozu yüksek ateşte yanar.",
+    "Ortasına bastırınca ıslak karışım çıkmamalı. Çilekleri dilimleyip üstüne koy."
+  ]
+}

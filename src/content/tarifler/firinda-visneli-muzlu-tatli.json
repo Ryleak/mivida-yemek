@@ -1,0 +1,41 @@
+{
+  "ad": "Fırında vişneli muzlu tatlı",
+  "ozet": "Unsuz; muz ve yumurtadan puding kıvamı.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 300
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "visne",
+      "miktar": 150
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 185 °C’ye ısıt. Küçük fırın kabını tereyağıyla yağla. Vişnenin çekirdeğini çıkar; donuksa çözdürüp suyunu süz.",
+    "Muzu iyice ez, yumurta, yoğurt ve vanilyayla çırp.",
+    "Vişneyi kabın dibine yay, karışımı üstüne dök.",
+    "18-20 dakika pişir. Kenarı kabarıp kızarmalı, ortası sallanmamalı.",
+    "10 dakika dinlenince toparlanır. Ilık ya da soğuk ye; artanı buzdolabına kaldır."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Yulaflı mozaik",
+  "ozet": "Bisküvi ve margarin olmadan, dolapta donan pasta.",
+  "sure": 20,
+  "porsiyon": 6,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 120
+    },
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "kakao",
+      "miktar": 15
+    },
+    {
+      "urun": "sut",
+      "miktar": 120
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 40
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Sütü ısıt, yulafın yarısının üstüne döküp 10 dakika beklet. Kalan yulafı kuru tavada 3 dakika kavur, çıtır parçalar bunlar olacak.",
+    "Muzu ez; kakao, fıstık ezmesi ve balla karıştır. Yumuşamış yulafı ekle.",
+    "Kavrulmuş yulafı ve iri kırılmış cevizi en son kat.",
+    "Streç filme alıp üçgen ya da rulo biçiminde sıkıca sar. Buzlukta 2 saat tut; bu bekleme süreye dahil değil.",
+    "Dilimlemeden önce 5 dakika dışarıda bırak. Buzlukta iki hafta durur."
+  ]
+}

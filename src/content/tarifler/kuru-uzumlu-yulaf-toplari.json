@@ -1,0 +1,40 @@
+{
+  "ad": "Kuru üzümlü yulaf topları",
+  "ozet": "Pişmeyen, tarçınlı küçük toplar.",
+  "sure": 15,
+  "porsiyon": 5,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 120
+    },
+    {
+      "urun": "kuru-uzum",
+      "miktar": 70
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 40
+    },
+    {
+      "urun": "sut",
+      "miktar": 50
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    },
+    {
+      "urun": "hindistan-cevizi-rende",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Kuru üzümü sıcak suda 5 dakika yumuşat, süz.",
+    "Üzüm, yulafın yarısı, fıstık ezmesi, süt ve tarçını rondoda yapışkan bir hamur olana kadar çek.",
+    "Kalan yulafı elinle yedir. Çok yapışıyorsa bir kaşık yulaf daha, dağılıyorsa bir kaşık süt ekle.",
+    "10 top yap, hindistan cevizine bula. Yarım saat dolapta sertleşsin; bir porsiyon iki top. Bir hafta durur."
+  ]
+}

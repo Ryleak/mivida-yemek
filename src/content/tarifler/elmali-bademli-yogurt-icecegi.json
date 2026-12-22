@@ -1,0 +1,36 @@
+{
+  "ad": "Elmalı bademli yoğurt içeceği",
+  "ozet": "Maydanozlu, hafif bir kahvaltı bardağı.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "elma",
+      "miktar": 120
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    },
+    {
+      "urun": "su",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Bademi suyla blenderda bir dakika çek. Akşamdan suda beklettiysen daha pürüzsüz olur.",
+    "Elmanın çekirdeğini çıkarıp doğra, maydanozu yıka.",
+    "Elmayı, maydanozu ve yoğurdu ekle, bir dakika daha çalıştır.",
+    "Koyuluğunu suyla ayarla ve elma kararmadan iç. Tatlısını artırmak için olgun elma seç."
+  ]
+}

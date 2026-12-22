@@ -1,0 +1,44 @@
+{
+  "ad": "Fesleğenli zeytin ezmesi",
+  "ozet": "Kahvaltıya ya da sandviçe, üç dakikada.",
+  "sure": 8,
+  "porsiyon": 8,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "zeytin",
+      "miktar": 120
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Zeytinin çekirdeğini çıkar. Tuzluysa 5 dakika suda beklet ve süz.",
+    "Maydanozu ve fesleğeni yıkayıp kurut, biberi iri doğra.",
+    "Hepsini rondoda birkaç kısa basışla parçala. Püre değil, pütürlü kalsın.",
+    "Yağ, limon suyu ve karabiberle karıştır. Tuz ekleme, zeytin yeter. Kapalı kapta buzdolabında 5 gün durur."
+  ]
+}

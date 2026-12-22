@@ -1,0 +1,40 @@
+{
+  "ad": "Cevizli fesleğen sosu",
+  "ozet": "Makarnaya, tavuğa, ekmeğe: evde pesto.",
+  "sure": 10,
+  "porsiyon": 8,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "feslegen",
+      "miktar": 50
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 30
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 50
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fesleğeni yıkayıp tamamen kurut. Islak kalırsa sos sulanır ve kararır.",
+    "Ceviz, parmesan ve sarımsağı rondoda kısa kısa çalıştırıp kırıntı yap.",
+    "Fesleğeni ve limon suyunu ekle. Yağı ince ince dökerek 20-30 saniye daha çek; uzun çekersen ısınıp acılaşır.",
+    "Kavanoza al, üstünü ince bir kat yağla ört. Buzdolabında 4 gün durur ya da buz kalıbında dondurulur. Bir porsiyon bir yemek kaşığı."
+  ]
+}

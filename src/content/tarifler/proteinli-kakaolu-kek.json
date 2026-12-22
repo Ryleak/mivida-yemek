@@ -1,0 +1,53 @@
+{
+  "ad": "Proteinli kakaolu kek",
+  "ozet": "Küçük kapta, az yağlı kakaolu kek.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "whey",
+      "miktar": 45
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 60
+    },
+    {
+      "urun": "kakao",
+      "miktar": 12
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 5
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 175 °C’ye ısıt, küçük bir kek kabına pişirme kâğıdı ser. Yulafı rondoda toz haline getir.",
+    "Yulaf, protein tozu, kakao ve kabartma tozunu karıştır; kuru karışırsa topak olmaz.",
+    "Yumurta, yumurta beyazı, yoğurt, süt ve balı çırpıp ekle. Kuru yer kalmayınca dur, fazla çırpma.",
+    "16-18 dakika pişir. Kürdan hafif nemli çıkmalı; fazla kalırsa protein tozu keki kurutur.",
+    "Kapta 10 dakika soğut, dörde böl. Buzdolabında 3 gün durur."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ad": "Tencerede hindili patates",
+  "ozet": "Tek tencere: hindi, patates, kapya, mantar.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 600
+    },
+    {
+      "urun": "patates",
+      "miktar": 450
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 200
+    },
+    {
+      "urun": "mantar",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Hindiyi kuşbaşı, patatesi iri küp doğra. Biberi ve soğanı kalın dilimle, mantarı ikiye böl.",
+    "Yağı geniş tencerede yüksek ateşte ısıt, hindiyi 4 dakika karıştırarak renklendir. Soğanı ve salçayı ekleyip 2 dakika çevir.",
+    "Patatesi, kekiği ve 250 ml sıcak suyu kat. Kapağını kapat, kısık ateşte 15 dakika pişir.",
+    "Biberi ve mantarı ekle, 8-10 dakika daha tut. Patatese çatal kolay girmeli, hindinin içinde pembelik kalmamalı.",
+    "Karabiberi serp, kapağı kapalı 5 dakika dinlendir; suyu koyulaşır."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Domatesli lavaş cipsi",
+  "ozet": "Fırında çıtırlaşan, baharatlı lavaş üçgenleri.",
+  "sure": 15,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 180 °C’ye ısıt. Salçayı yağ, iki kaşık su ve baharatla açıp sürülebilir bir sos yap.",
+    "Sosu lavaşların iki yüzüne fırçayla çok ince sür. Kalın sürersen yumuşak kalır.",
+    "Makasla üçgen üçgen kes, kâğıt serili tepsiye üst üste binmeden diz.",
+    "8-10 dakika pişir, 6. dakikadan sonra başından ayrılma; kenarı hızla yanar.",
+    "Tepside soğut, soğudukça sertleşir. Kapalı kapta 3 gün çıtır kalır."
+  ]
+}

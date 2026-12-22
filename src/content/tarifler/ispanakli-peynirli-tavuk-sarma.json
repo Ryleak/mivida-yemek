@@ -1,0 +1,50 @@
+{
+  "ad": "Ispanaklı peynirli tavuk sarma",
+  "ozet": "İçi yeşil, dilimleyince güzel duran tavuk.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 600
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 150
+    },
+    {
+      "urun": "kasar",
+      "miktar": 80
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 °C’ye ısıt. Ispanağı kuru tavada bir dakika söndür, suyunu iyice sık. Biberi ince şerit kes.",
+    "Tavuğu yandan kitap gibi aç. Üstüne pişirme kâğıdı koyup tava tabanıyla eşit incelikte döv.",
+    "İçine ıspanak, kaşar ve biberi koy; kenarda boşluk bırakıp sıkıca sar, kürdanla tuttur.",
+    "Yoğurt, yağ, paprika ve kekiği karıştırıp üstüne sür. Birleşme yeri altta kalacak biçimde tepsiye diz.",
+    "25 dakika pişir. Ölçümü iç harçtan değil etten yap, 74 °C olmalı. 5 dakika dinlendir, kürdanları çıkarıp dilimle."
+  ]
+}

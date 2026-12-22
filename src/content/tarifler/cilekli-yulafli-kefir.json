@@ -1,0 +1,32 @@
+{
+  "ad": "Çilekli yulaflı kefir",
+  "ozet": "Bardakta kahvaltı.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kefir",
+      "miktar": 220
+    },
+    {
+      "urun": "donuk-cilek",
+      "miktar": 120
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 35
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    }
+  ],
+  "adimlar": [
+    "Yulafı blenderda tek başına toz haline getir, içecek pütürlü olmaz.",
+    "Kefiri ve balı ekleyip karıştır, 2 dakika beklet; yulaf şişer.",
+    "Donuk çileği ekle, pürüzsüz olana kadar bir dakika çalıştır. Blender zorlanırsa biraz su ver.",
+    "Hemen iç, bekledikçe koyulaşır. Koyu bırakırsan kaşıkla da yenir."
+  ]
+}

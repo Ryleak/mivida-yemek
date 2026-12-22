@@ -1,0 +1,53 @@
+{
+  "ad": "Tost makinesinde yulaflı waffle",
+  "ozet": "Waffle makinesi istemez.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 90
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "sut",
+      "miktar": 50
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 5
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    },
+    {
+      "urun": "cilek",
+      "miktar": 150
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yulafı rondoda toz haline getir. Kabartma tozu ve vanilyayla karıştır.",
+    "Yumurta, yoğurt ve sütü ekleyip çırp. 4 dakika beklet, kaşıktan ağır akan bir hamur olsun.",
+    "Tost makinesinin iki yüzünü ısıt, yağı peçeteyle sür. Hamuru ortaya dök, kenarda pay bırak.",
+    "Kapağı bastırmadan kapat, 4-5 dakika pişir. Buhar kesilince açılır; erken zorlarsan ikiye ayrılır.",
+    "Üstüne dilimlenmiş çilek ve bal koy."
+  ]
+}

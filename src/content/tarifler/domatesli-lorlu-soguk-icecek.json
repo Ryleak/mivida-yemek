@@ -1,0 +1,40 @@
+{
+  "ad": "Domatesli lorlu soğuk içecek",
+  "ozet": "Soğuk çorba gibi, tuzlu ve proteinli.",
+  "sure": 6,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "lor",
+      "miktar": 120
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 30
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "su",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Ispanağı bol suda yıka, saplarını ayır. Domatesi dörde böl.",
+    "Domates ve ıspanağı blenderda pürüzsüz olana kadar çek.",
+    "Loru, limon suyunu ve suyu ekleyip bir dakika daha çalıştır.",
+    "Karabiberi serp, soğuk iç. Kâseye koyup soğuk çorba gibi kaşıkla da yenir."
+  ]
+}

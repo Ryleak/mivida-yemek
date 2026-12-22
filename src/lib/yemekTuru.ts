@@ -25,7 +25,7 @@ const ADLAR: [YemekTuru, RegExp][] = [
   ['durum', /dürüm|lavaş|gözleme|taco|fajita/],
   ['sandvic', /sandviç|tost|burger|ekmek kebabı|açık ekmek/],
   ['salata', /salata/],
-  ['tahil', /pilav|kısır|tabule|yulaf|karabuğday|kinoa|pirinç/],
+  ['tahil', /pilav|kısır|tabule|yulaf$|karabuğday|kinoa|pirinç/],
 ];
 const SEBZE_G = 200;
 
