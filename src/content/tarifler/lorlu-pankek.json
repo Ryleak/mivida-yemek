@@ -1,0 +1,28 @@
+{
+  "ad": "Lorlu pankek",
+  "ozet": "Proteinli sabah.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Lor, yumurta, yulaf ve bir tutam tuzu blenderda 30 saniye, pürüzsüz olana kadar çek.",
+    "5 dakika dinlendir; yulaf şişer, hamur koyulaşır.",
+    "Yapışmaz tavayı kısık ateşte ısıt, birkaç damla yağla sil.",
+    "Kaşıkla avuç içi büyüklüğünde yuvarlaklar dök.",
+    "Altı kızarıp üstü matlaşınca, 2-3 dakika, çevir. Öbür yüzünü 2 dakika pişir; içi tamamen pişmeli."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Tavuk şinitzel",
+  "ozet": "Az yağda çıtır.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 350
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 60
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Göğsü yatay ikiye kes, streç arasında tava diplerinin altıyla 1 cm kalınlığa kadar döv. Tuz ve karabiberle ov.",
+    "Üç tabak hazırla: un, bir tutam tuzla çırpılmış yumurta, galeta unu.",
+    "Eti sırayla una, yumurtaya, galetaya bula; galetayı avucunla bastırarak yapıştır. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Geniş tavada yağı orta ateşte ısıt; bir tutam galeta atınca cızırdamalı.",
+    "Her yüzünü 4-5 dakika, altın rengi olana kadar kızart. Ateş yüksekse dışı yanar, içi çiğ kalır.",
+    "Kâğıt havluya al. Ortasından kes: içi bembeyaz olmalı. Limonla ye."
+  ]
+}

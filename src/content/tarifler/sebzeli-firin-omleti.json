@@ -1,0 +1,41 @@
+{
+  "ad": "Sebzeli fırın omleti",
+  "ozet": "Dilimlenip ertesi güne kalır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sut",
+      "miktar": 50
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 180 dereceye ısıt, fırın kabını yağla.",
+    "Biberi küçük doğra. Domatesi küp doğra, çekirdeğini ayır; omleti sulandırmasın.",
+    "Yumurta, süt ve bir tutam tuzu çırp.",
+    "Sebzeyi ve ufalanmış peyniri ekle, kaba dök.",
+    "22-25 dakika pişir. Ortası sallanmıyor ve bıçak temiz çıkıyorsa hazır.",
+    "5 dakika dinlendir, dilimle."
+  ]
+}

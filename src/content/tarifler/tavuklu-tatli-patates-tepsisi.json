@@ -1,0 +1,39 @@
+{
+  "ad": "Tavuklu tatlı patates tepsisi",
+  "ozet": "Hazırlığı beş dakika.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 350
+    },
+    {
+      "urun": "tatli-patates",
+      "miktar": 400
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 200
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Tatlı patatesi soy, 2 cm'lik küpler doğra, yağın yarısı, toz biber ve tuzla harmanla. Pişirme kâğıdı serili tepsiye yay, 15 dakika pişir.",
+    "Bu arada tavuğu 3 cm'lik küpler doğra, kalan yağ, toz biber ve tuzla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Brokoliyi çiçeklere ayır.",
+    "Tavuk ve brokoliyi tepsiye ekle, karıştır, tek sıra yay. 20 dakika daha pişir.",
+    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+  ],
+  "alet": "firin",
+  "bulasik": 1
+}

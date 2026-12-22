@@ -1,0 +1,39 @@
+{
+  "ad": "Tek tencerede tavuklu makarna",
+  "ozet": "Tek kap, yüksek protein.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "makarna",
+      "miktar": 160
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 2 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Biberi küçük doğra.",
+    "Geniş tencere ya da derin tavada yağı yüksek ateşte ısıt, tavuğu 5 dakika her yanı kızarana kadar çevir.",
+    "Biberi ekle, 2 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "Makarnayı, 450 ml sıcak suyu ve tuzu ekle.",
+    "Kaynayınca kısık-orta ateşte, ara ara karıştırarak 12 dakika, su çekilip makarna yumuşayana kadar pişir.",
+    "Bir tavuk parçasını kes: içi bembeyaz olmalı."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

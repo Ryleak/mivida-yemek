@@ -1,0 +1,32 @@
+{
+  "ad": "Hindi sote, karabuğday",
+  "ozet": "Yeşillikli, hafif akşam yemeği.",
+  "sure": 25,
+  "porsiyon": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "karabugday",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Karabuğdayı yıka. Kaynayan tuzlu suya at, 15 dakika haşla, süz.",
+    "Hindi donmuşsa dolapta çözdür. Kuşbaşı doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı yüksek ateşte ısıt, yağı koy. Hindiyi tek sıra yay, 3 dakika oynatma, çevir, 3-4 dakika daha pişir.",
+    "Tuz ve karabiber ekle. Bir parçayı kes: içi beyaz olmalı.",
+    "Yeşilliği yıka, kurula. Karabuğday, hindi ve yeşilliği aynı tabağa al; limon sıkabilirsin."
+  ],
+  "ogun": "ana"
+}

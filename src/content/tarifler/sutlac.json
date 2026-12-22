@@ -1,0 +1,37 @@
+{
+  "ad": "Sütlaç",
+  "ozet": "Ocakta.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "sut",
+      "miktar": 1000
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 80
+    },
+    {
+      "urun": "seker",
+      "miktar": 90
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 20
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka. 1 su bardağı suyla küçük tencerede, kapağı kapalı kısık ateşte 10 dakika, suyunu çekip yumuşayana kadar pişir.",
+    "Sütü ekle, orta ateşte ara ara karıştırarak kaynat; süt taşar, başından ayrılma.",
+    "Kaynayınca şekeri ekle, kısık ateşte 15 dakika pişir.",
+    "Nişastayı yarım su bardağı soğuk suda topaksız aç, sürekli karıştırarak sütlaca ekle.",
+    "5 dakika, kaşığı kaplayacak kadar koyulaşana kadar karıştır. Vanilyayı ekle.",
+    "Kaselere dök, oda sıcaklığına gelince dolapta 3 saat soğut. Tarçınla ye."
+  ]
+}

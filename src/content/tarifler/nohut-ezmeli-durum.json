@@ -1,0 +1,36 @@
+{
+  "ad": "Nohut ezmeli dürüm",
+  "ozet": "Tahinli ezme, çıtır havuç, tek lokma.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 160
+    },
+    {
+      "urun": "tahin",
+      "miktar": 12
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 50
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Haşlanmış nohudu yıka, süz. İki kaşık içme suyuyla çatalla ez.",
+    "Tahini az suyla aç. Nohutla yumuşak ama akmayan kıvama gelene kadar karıştır.",
+    "Marulu iyice kurut, havucu rendele.",
+    "Lavaşa önce ezmeyi ince sür. Yaprakları ve havucu yerleştir.",
+    "İki ucu kapatıp sar. Kalan ezmeyi ayrı kapta soğuk sakla."
+  ]
+}

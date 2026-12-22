@@ -1,0 +1,41 @@
+{
+  "ad": "Tavuklu kapuska",
+  "ozet": "Pirinçli lahana.",
+  "sure": 35,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "lahana",
+      "miktar": 500
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Lahananın sert sapını çıkar, ince şerit doğra. Pirinci yıka. Soğanı ince doğra.",
+    "Tavuğu 2 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tencerede yağı ısıt, tavuğu 5 dakika, her yanı beyazlayana kadar çevir. Soğanı ekle, 3 dakika çevir.",
+    "Salçayı ekle, 1 dakika karıştır. Lahanayı ekle, 5 dakika sönene kadar çevir.",
+    "Pirinci, tuzu ve 1 su bardağı sıcak suyu ekle.",
+    "Kapağı kapalı, kısık ateşte 25 dakika, pirinç ve lahana yumuşayana kadar pişir."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Mercimek salatası",
+  "ozet": "Soğuk tabak.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "yesil-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 80
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yeşil mercimeği yıka, bol suda kaynat. Kısık ateşte 20 dakika, yumuşayıp dağılmadan pişir; ara ara bir tane ezip dene.",
+    "Süz, soğuk sudan geçir, soğumaya bırak.",
+    "Biberi küçük küp, taze soğanı ve maydanozu ince doğra.",
+    "Nar ekşisi, yağ ve tuzu çırp.",
+    "Mercimek, sebze ve sosu karıştır. 10 dakika beklet; dolapta 3 gün durur."
+  ]
+}

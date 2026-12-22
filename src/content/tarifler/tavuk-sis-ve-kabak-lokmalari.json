@@ -1,0 +1,34 @@
+{
+  "ad": "Tavuk şiş ve kabak lokmaları",
+  "ozet": "Airfryer'da şiş, yanında yumuşak kabak.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 160
+    },
+    {
+      "urun": "kabak",
+      "miktar": 130
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Kabağı kalın yarım ay kes. Tavuğu ayrı tahtada 2 cm boyunda küple. İki ayrı kaba koy.",
+    "Yağı ve kekiği iki kaba paylaştır. Cihaza uygun kısa metal şiş yoksa tavukları doğrudan tek sıra diz.",
+    "190 °C’de önce tavuğu 5 dakika pişir. Çiğ ete temas etmiş kapları kaldır.",
+    "Kabağı yanına ekle, tavukları çevir. 5–8 dakika daha pişir. Gerekirse kabakları ayrı partiye al.",
+    "Tavukların en kalınında 74 °C ölç. Sebzeyi kendi temiz maşasıyla tabağa al. Şiş varsa sıcak metalden koruyarak çıkar."
+  ]
+}

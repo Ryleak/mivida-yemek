@@ -1,0 +1,27 @@
+{
+  "ad": "Kırmızı meyveli smoothie",
+  "ozet": "Kefirli.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "donuk-meyve",
+      "miktar": 120
+    },
+    {
+      "urun": "kefir",
+      "miktar": 200
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Donuk meyveyi 5 dakika oda sıcaklığında beklet; blender zorlanmaz.",
+    "Blendere önce kefiri, sonra meyveyi ve balı koy; sıvı altta olunca daha kolay döner.",
+    "30-40 saniye, pürüzsüz olana kadar çek. Çok koyuysa biraz kefir ya da su ekle.",
+    "Bardağa dök, hemen soğuk iç."
+  ]
+}

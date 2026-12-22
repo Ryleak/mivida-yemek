@@ -1,0 +1,35 @@
+{
+  "ad": "Fırında somon",
+  "ozet": "Limonlu dereotlu.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 350
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Somonu kâğıt havluyla kurula, kılçık varsa cımbızla çek.",
+    "Yağ, limonun yarısının suyu, tuz ve karabiberle ov.",
+    "Pişirme kâğıdı serili tepsiye derisi altta koy.",
+    "12-15 dakika pişir; kalınlığa göre değişir.",
+    "Çatalı batır: katman katman ayrılıyor ve ortası pembe-matsa hazır. Dereotunu kıyıp serp, kalan limonla ye."
+  ],
+  "alet": "firin",
+  "bulasik": 1
+}

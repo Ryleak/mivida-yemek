@@ -1,0 +1,24 @@
+{
+  "ad": "Airfryer patates",
+  "ozet": "Az yağlı.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 500
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Patatesi soy ya da iyice fırçala, serçe parmağı kalınlığında çubuklar kes.",
+    "Soğuk suda 15 dakika beklet, süz, temiz bezle iyice kurula; ıslak patates kızarmaz.",
+    "Yağ ve bir tutam tuzla harmanla.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Patatesi sepete yay; yarıdan fazla doldurma.",
+    "20 dakika pişir, 7 dakikada bir sepeti salla. Altın rengi ve dışı sertse hazır."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "ad": "Tepside köfte ve patates",
+  "ozet": "İzmir köftenin kestirmesi.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Kıymayı galeta unu, kimyon, tuz ve karabiberle 2 dakika yoğur. Islak elle 8 yassı köfte yap. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Patatesi yarım cm kalınlığında halka, domatesi halka, biberi iri doğra.",
+    "Tepsiye patates, domates ve köfteleri sırayla diz, biberi aralara koy. Tuzla, yağı gezdir, yarım su bardağı su ekle.",
+    "35 dakika, patates yumuşayıp köfteler kızarana kadar pişir.",
+    "Bir köfteyi ortadan kes: içi pembe kalmamalı."
+  ]
+}

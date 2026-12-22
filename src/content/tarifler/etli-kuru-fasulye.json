@@ -1,0 +1,37 @@
+{
+  "ad": "Etli kuru fasulye",
+  "ozet": "Geceden ıslatılan.",
+  "sure": 90,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuru-fasulye",
+      "miktar": 300
+    },
+    {
+      "urun": "kusbasi",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi akşamdan bol suda ıslat; 12 saat beklesin. Sabah suyunu dök, yıka.",
+    "Tencerede yağı ısıt, eti ekle, suyunu salıp çekene kadar 8 dakika kavur.",
+    "İnce doğranmış soğanı ekle, 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "Fasulyeyi ve üstünü 3 parmak geçecek kadar sıcak su ekle. Kaynayınca köpüğünü al.",
+    "Kapağı aralık, kısık ateşte en az 1 saat pişir. Su azalırsa sıcak su ekle; soğuk su fasulyeyi sertleştirir.",
+    "Fasulye parmakla kolay eziliyorsa tuzla, 10 dakika daha pişir. Pilav ve turşuyla ye."
+  ]
+}

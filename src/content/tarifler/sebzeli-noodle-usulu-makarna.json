@@ -1,0 +1,44 @@
+{
+  "ad": "Sebzeli noodle usulü makarna",
+  "ozet": "Wok tadında.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "makarna",
+      "miktar": 160
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 100
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 80
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 25
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; bir çay bardağı suyunu ayır, süz.",
+    "Havucu ince çubuk, biberi ince şerit, lahanayı incecik doğra.",
+    "Geniş tavayı yüksek ateşte iyice ısıt, yağı koy. Sebzeyi ekle, sürekli çevirerek 3-4 dakika pişir; diri kalsın.",
+    "Makarnayı, soya sosunu ve 2 kaşık haşlama suyunu ekle, 1 dakika çevir.",
+    "Susamı serp, sıcak ye."
+  ]
+}

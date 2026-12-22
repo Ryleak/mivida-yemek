@@ -1,0 +1,43 @@
+{
+  "ad": "Tepside tavuk ve brokoli",
+  "ozet": "Fırına at, duşa gir.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 500
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 300
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Butları kurula, kalın yerlerine 2-3 çizik at. Havucu çubuk doğra. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuk ve havucu yağ, kekik, sarımsak tozu ve tuzla pişirme kâğıdı serili tepside harmanla. Brokoliyi ayrı tut; erken girerse yanar.",
+    "18 dakika pişir.",
+    "Brokoliyi çiçeklere ayırıp kalan yağla harmanla, tepsiye ekle. 15 dakika daha pişir.",
+    "En kalın butu kemiğe kadar kes: akan su berrak, et beyaz olmalı."
+  ]
+}

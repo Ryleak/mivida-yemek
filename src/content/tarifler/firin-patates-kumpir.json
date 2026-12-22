@@ -1,0 +1,37 @@
+{
+  "ad": "Fırın patates kumpir",
+  "ozet": "Evde kumpir.",
+  "sure": 60,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 500
+    },
+    {
+      "urun": "kasar",
+      "miktar": 60
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Patatesleri fırçayla yıka, kurula, çatalla birkaç yerinden del; buhar çıkar, patlamaz.",
+    "Fırının teline doğrudan koy, 50 dakika pişir. Bıçak kolayca giriyorsa hazır.",
+    "Bir bezle tutup üstünü boyuna kes, iki uçtan ortaya doğru bastırıp aç.",
+    "İçine tereyağını ve kaşarı koy, çatalla patatesle ezerek karıştır; sıcaklıkta erir.",
+    "Mısırı süz, üstüne koy, bir kaşık yoğurtla ye."
+  ]
+}

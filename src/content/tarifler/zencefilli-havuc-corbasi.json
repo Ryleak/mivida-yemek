@@ -1,0 +1,37 @@
+{
+  "ad": "Zencefilli havuç çorbası",
+  "ozet": "Turuncu ve kremsi.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "havuc",
+      "miktar": 500
+    },
+    {
+      "urun": "patates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Havucu ve patatesi küçük küp, soğanı ince doğra, zencefili rendele.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir, zencefili ekle, 30 saniye çevir.",
+    "Havuç, patates, tuz ve 1 litre sıcak suyu ekle.",
+    "Kaynayınca kısık ateşte 20 dakika, havuç çatalla kolay ezilene kadar pişir.",
+    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
+    "Çok koyuysa sıcak su ekle."
+  ]
+}

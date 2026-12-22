@@ -1,0 +1,35 @@
+{
+  "ad": "Mevsim salata",
+  "ozet": "Renkli ve diri.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "marul",
+      "miktar": 150
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 80
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Marulu yıka, iyice kurula, ince doğra; ıslak marul sosu tutmaz.",
+    "Havucu rendele, kırmızı lahanayı incecik doğra.",
+    "Lahanayı bir tutam tuzla avucunla 1 dakika ov; yumuşar.",
+    "Hepsini kaseye al, limon suyu, yağ ve tuzla karıştır. Hemen ye."
+  ]
+}

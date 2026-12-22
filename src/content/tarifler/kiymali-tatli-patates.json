@@ -1,0 +1,41 @@
+{
+  "ad": "Kıymalı tatlı patates",
+  "ozet": "Dolgulu.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tatli-patates",
+      "miktar": 400
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Tatlı patatesleri fırçayla yıka, çatalla birkaç yerinden del.",
+    "Pişirme kâğıdı serili tepside 30 dakika, bıçak kolayca girene kadar pişir.",
+    "Bu arada soğanı ince doğra. Tavada yağı ısıt, kıymayı ufalayarak 6 dakika, pembelik kalmayana kadar kavur.",
+    "Soğan ve kimyonu ekle, 4 dakika çevir, tuzla.",
+    "Patatesleri boyuna kes, çatalla içini hafif ezerek aç.",
+    "Kıymayı doldur, üstüne yoğurt koy."
+  ]
+}

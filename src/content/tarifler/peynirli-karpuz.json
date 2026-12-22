@@ -1,0 +1,27 @@
+{
+  "ad": "Peynirli karpuz",
+  "ozet": "Yaz tabağı.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "karpuz",
+      "miktar": 500
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 100
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Karpuzu soy, 3 cm'lik küpler doğra, çekirdeklerini ayıkla.",
+    "Beyaz peyniri iri ufala.",
+    "Naneyi yaprak yaprak ayır, büyükse elinle yırt.",
+    "Karpuzu tabağa al, peyniri ve naneyi üstüne serp. Dolapta soğuk tut, hemen ye."
+  ]
+}

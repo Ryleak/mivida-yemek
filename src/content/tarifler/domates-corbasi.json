@@ -1,0 +1,37 @@
+{
+  "ad": "Domates çorbası",
+  "ozet": "Kaşarlı.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 800
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "sut",
+      "miktar": 150
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Domatesleri ikiye kes, rendenin iri yüzüyle rendele; kabuk elinde kalır.",
+    "Tencerede tereyağını kısık ateşte erit, unu ekle, sürekli karıştırarak 2 dakika kavur; çiğ un kokusu gider.",
+    "Domatesi ekle, karıştırarak 3 dakika pişir.",
+    "500 ml sıcak suyu azar azar, çırpma teliyle karıştırarak ekle; topaklanmasın.",
+    "Kaynayınca kısık ateşte 15 dakika pişir, tuzla. İstersen el blenderıyla pürüzsüz yap.",
+    "Sütü ılıt, azar azar ekle; ondan sonra kaynatma, kesilir. Üstüne rendelenmiş kaşar serp."
+  ]
+}

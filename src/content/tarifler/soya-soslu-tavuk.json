@@ -1,0 +1,41 @@
+{
+  "ad": "Soya soslu tavuk",
+  "ozet": "Tatlı tuzlu.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 30
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Pirinci üç kez yıka. 1,5 katı su ve tuzla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir, 5 dakika demlendir.",
+    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soya, bal ve ezilmiş sarımsağı karıştır.",
+    "Yapışmaz tavayı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 4 dakika daha pişir.",
+    "Bir parçayı kes: içi beyaz olmalı. Sosu dök, 2 dakika, koyulaşıp parlayana kadar çevir.",
+    "Pilavın üstüne al, susam serp."
+  ]
+}

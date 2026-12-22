@@ -1,0 +1,43 @@
+{
+  "ad": "Airfryer yoğurtlu tavuk",
+  "ozet": "Şiş tadında, şişsiz.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yoğurt, salça, yağ, kekik, tuz ve karabiberi karıştır, tavuğu buna bula. Vaktin varsa 20 dakika dolapta beklet; yoğurt eti yumuşatır.",
+    "Biberi iri kareler doğra.",
+    "Hazneye pişirme kâğıdı ser, tavuk ve biberi tek sıra yay.",
+    "200 derecede 15 dakika pişir, yarısında çevir.",
+    "En kalın parçayı kes: içi bembeyaz olmalı. Bulgur ya da lavaşla ye."
+  ]
+}

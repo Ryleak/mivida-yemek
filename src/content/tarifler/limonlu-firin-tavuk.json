@@ -1,0 +1,39 @@
+{
+  "ad": "Limonlu fırın tavuk",
+  "ozet": "Parçalanmış bütün tavukla.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "butun-tavuk",
+      "miktar": 900
+    },
+    {
+      "urun": "limon",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Tavuğu poşetten çıkar, kâğıt havluyla iyice kurula; yıkama, sıçrayan su mutfağa bakteri taşır.",
+    "Limonun yarısının suyunu yağ, ezilmiş sarımsak, kekik, tuz ve karabiberle karıştır. Tavuğun her yerine, derisinin altına da sür.",
+    "Kalan limonu dörde böl, tavuğun içine koy. Elini, tahtayı ve kabı sıcak, köpüklü suyla yıka.",
+    "Tavuğu göğsü yukarıda tepsiye koy, 40 dakika pişir; 20. dakikada tepsideki suyu üstüne gezdir.",
+    "Butla gövdenin birleştiği yeri kes: akan su berrak olmalı, pembelik kalmamalı. Termometren varsa en kalın yerde 74 derece.",
+    "10 dakika dinlendir, sonra parçala; suyu içinde kalır."
+  ],
+  "alet": "firin",
+  "bulasik": 1
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Türlü",
+  "ozet": "Ne sebze varsa.",
+  "sure": 50,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "kabak",
+      "miktar": 250
+    },
+    {
+      "urun": "patates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 25
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı alacalı soy, küp doğra, tuzlu suda 10 dakika beklet, süz.",
+    "Soğanı yarım ay, patatesi ve kabağı küp, biberi iri doğra, domatesi rendele.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
+    "Patatesi ekle, 3 dakika çevir; en geç pişen o.",
+    "Patlıcan, kabak, biber, domates ve tuzu ekle. Yarım su bardağı sıcak su koy.",
+    "Kapağı kapalı, kısık ateşte 30 dakika, patates çatalla deliniyor olana kadar pişir. Ilık ya da soğuk ye."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ad": "Yulaf lapası",
+  "ozet": "Muzla tatlanan.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "sut",
+      "miktar": 250
+    },
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Küçük tencereye yulafı, sütü ve bir tutam tuzu koy.",
+    "Kısık-orta ateşte sürekli karıştırarak 5-6 dakika pişir; süt taşmasın, dibi tutmasın.",
+    "Yulaf şişip kaşığı yavaş yavaş kaplayınca ocaktan al; soğudukça koyulaşır.",
+    "Kaseye al, muzu dilimleyip üstüne koy, tarçın serp."
+  ]
+}

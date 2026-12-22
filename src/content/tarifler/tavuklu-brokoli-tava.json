@@ -1,0 +1,38 @@
+{
+  "ad": "Tavuklu brokoli tava",
+  "ozet": "Yüksek proteinli.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 350
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 300
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Brokoliyi küçük çiçeklere ayır.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 4 dakika daha kızart.",
+    "Brokoliyi ve 2 kaşık suyu ekle, kapağı kapat, 4 dakika buharda pişsin.",
+    "Kapağı aç, ezilmiş sarımsak ve soyayı ekle, 1 dakika çevir.",
+    "Bir tavuk parçasını kes: içi bembeyaz olmalı. Brokoli parlak yeşil ve diri kalmalı. Pilavla ye."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

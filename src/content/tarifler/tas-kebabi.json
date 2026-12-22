@@ -1,0 +1,41 @@
+{
+  "ad": "Tas kebabı",
+  "ozet": "Patatesli et.",
+  "sure": 70,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt havluyla kurula. Soğanı ince doğra.",
+    "Tencereyi yüksek ateşte ısıt, yağı koy, eti ekle. Önce suyunu salar; suyunu çekip hafif kızarana kadar 10 dakika kavur.",
+    "Soğanı ekle, 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "2 su bardağı sıcak su ekle, kapağı kapat, kısık ateşte 40 dakika pişir; su azalırsa ekle.",
+    "Patatesi ve havucu iri küp doğra, tuzla birlikte ekle. 20 dakika daha, et parmakla ezilecek kadar yumuşayana kadar pişir.",
+    "Pilavla ye."
+  ]
+}

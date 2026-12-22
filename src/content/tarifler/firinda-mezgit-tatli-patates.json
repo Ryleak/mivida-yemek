@@ -1,0 +1,35 @@
+{
+  "ad": "Fırında mezgit, tatlı patates",
+  "ozet": "Tek tepside balık ve sebze.",
+  "sure": 35,
+  "porsiyon": 1,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 150
+    },
+    {
+      "urun": "tatli-patates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "karisik-sebze",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Tatlı patatesi soy, 2 cm'lik küpler doğra, yağın yarısı ve tuzla harmanla.",
+    "Pişirme kâğıdı serili tepsiye yay, 15 dakika pişir; daha geç piştiği için önce girer.",
+    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla kurula, kalan yağ ve tuzla ov.",
+    "Balığı ve sebzeyi tepsiye ekle, üst üste gelmesin. 15-20 dakika daha pişir; balığı çevirme.",
+    "Çatalı batır: eti yaprak yaprak ayrılıyorsa hazır. Limonla ye."
+  ],
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1
+}

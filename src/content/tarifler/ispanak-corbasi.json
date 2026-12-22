@@ -1,0 +1,37 @@
+{
+  "ad": "Ispanak çorbası",
+  "ozet": "Yoğurtla.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "ispanak",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıka, iri doğra. Soğanı ince doğra. Pirinci yıka.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
+    "Pirinci ve 1 litre sıcak suyu ekle, kaynayınca kısık ateşte 12 dakika pirinç yumuşayana kadar pişir.",
+    "Ispanağı ekle, 5 dakika pişir. Tuzla.",
+    "Yoğurdu bir kasede çırp, çorbadan 2 kepçe alıp azar azar yoğurda ekleyerek ılıştır.",
+    "Ocağı kıs, ılık yoğurdu çorbaya karıştırarak dök, 1 dakika ısıt; kaynatma, kesilir."
+  ]
+}

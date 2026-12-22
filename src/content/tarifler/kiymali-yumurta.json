@@ -1,0 +1,32 @@
+{
+  "ad": "Kıymalı yumurta",
+  "ozet": "Akşama da olur.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra.",
+    "Tavada kıymayı ufalayarak orta-yüksek ateşte 5-6 dakika, suyunu çekip pembelik kalmayana kadar kavur.",
+    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır, tuzla.",
+    "Kaşıkla üç çukur aç, yumurtaları kır.",
+    "Ateşi kıs, kapağı kapat, 5-6 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+  ]
+}

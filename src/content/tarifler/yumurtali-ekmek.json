@@ -1,0 +1,32 @@
+{
+  "ad": "Yumurtalı ekmek",
+  "ozet": "Bayat ekmek için.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "ekmek",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sut",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ekmeği 2 cm kalınlığında dilimle; bayat ekmek daha iyi tutar.",
+    "Yumurta, süt ve bir tutam tuzu derin tabakta çırp.",
+    "Ekmekleri her yüzü 5'er saniye batır; uzun tutarsan dağılır.",
+    "Tavada yağı orta ateşte ısıt, ekmekleri koy.",
+    "Her yüzü 2-3 dakika, altın rengi olana ve yumurta tamamen pişene kadar kızart. Kâğıt havluya al."
+  ]
+}

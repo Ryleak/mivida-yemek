@@ -1,0 +1,31 @@
+{
+  "ad": "Muzlu fıstık ezmeli ekmek",
+  "ozet": "Antrenman öncesi.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 70
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 20
+    },
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ekmeği tost makinesinde ya da kuru tavada 2 dakika kızart.",
+    "Sıcakken fıstık ezmesini sür; hafif erir, kolay yayılır.",
+    "Muzu ince halkalar kes, üstüne diz.",
+    "Tarçın serp, hemen ye."
+  ]
+}

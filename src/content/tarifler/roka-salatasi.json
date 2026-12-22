@@ -1,0 +1,40 @@
+{
+  "ad": "Roka salatası",
+  "ozet": "Peynirli.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "roka",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 100
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Rokayı yıka, salata kurutucusunda ya da bezle iyice kurula; ıslak roka sosu tutmaz.",
+    "Domatesi dilimle ya da küp doğra.",
+    "Yağ, limon ve tuzu çırp.",
+    "Rokayı ve domatesi sosla harmanla.",
+    "Parmesanı soyacakla ince yaprak yaprak üstüne kes, cevizi kırıp serp. Hemen ye."
+  ]
+}

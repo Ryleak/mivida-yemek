@@ -1,0 +1,45 @@
+{
+  "ad": "Sulu köfte",
+  "ozet": "Çorba ile yemek arası.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 60
+    },
+    {
+      "urun": "patates",
+      "miktar": 250
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka, süz. Kıyma, pirinç, tuz ve karabiberi 2 dakika yoğur.",
+    "Islak elle nohut büyüklüğünde köfteler yuvarla. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Patatesi ve havucu küçük küp doğra.",
+    "Tencerede salçayı 1 litre sıcak suda aç, sebzeyi ve tuzu ekle, kaynat.",
+    "Köfteleri tek tek at, kapağı aralık, kısık ateşte 25 dakika pişir. Bir köfteyi kes: içi pembe kalmamalı, pirinç yumuşamış olmalı.",
+    "Tereyağını küçük tavada erit, naneyi ekle, köpürünce yemeğe gezdir."
+  ]
+}

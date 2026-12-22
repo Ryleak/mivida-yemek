@@ -1,0 +1,36 @@
+{
+  "ad": "Kakaolu gece yulafı",
+  "ozet": "Çikolata tadında.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "sut",
+      "miktar": 180
+    },
+    {
+      "urun": "kakao",
+      "miktar": 8
+    },
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Muzun yarısını kavanozda çatalla ez.",
+    "Süt ve kakaoyu ekle, kakao topak kalmayana kadar karıştır.",
+    "Yulafı ekle, karıştır, kapağı kapat.",
+    "Dolapta en az 6 saat ya da bir gece beklet.",
+    "Sabah karıştır, kalan muzu dilimleyip üstüne koy, fıstık ezmesini ekle."
+  ]
+}

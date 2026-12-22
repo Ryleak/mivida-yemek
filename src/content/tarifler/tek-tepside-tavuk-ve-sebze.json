@@ -1,0 +1,35 @@
+{
+  "ad": "Tek tepside tavuk ve sebze",
+  "ozet": "Fırına ver, işine bak.",
+  "sure": 40,
+  "porsiyon": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "tatli-patates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "karisik-sebze",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Tatlı patatesi 2 cm'lik küpler, tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İkisini yağ, tuz ve karabiberle harmanla, pişirme kâğıdı serili tepsiye tek sıra yay.",
+    "20 dakika pişir.",
+    "Donuk sebzeyi ekle, karıştır, 15 dakika daha pişir.",
+    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+  ],
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1
+}

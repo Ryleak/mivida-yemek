@@ -1,0 +1,41 @@
+{
+  "ad": "Tavuk güveç",
+  "ozet": "Fırında sebzeli.",
+  "sure": 60,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 450
+    },
+    {
+      "urun": "patates",
+      "miktar": 300
+    },
+    {
+      "urun": "patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Patlıcanı alacalı soy, küp doğra, tuzlu suda 10 dakika beklet, süz.",
+    "Tavuğu 4 cm'lik parçalar doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Patatesi küçük küp, biberi şerit, domatesi iri doğra; patates geç piştiği için daha küçük kesilir.",
+    "Hepsini güveçte yağ, tuz ve karabiberle karıştır, yarım su bardağı su ekle.",
+    "Kapağını ya da folyoyu kapat, 40 dakika pişir. Açıp 10 dakika daha pişir; üstü kızarsın.",
+    "Patates çatalla deliniyor, tavuk içi bembeyaz olmalı. Pilavla ye."
+  ]
+}

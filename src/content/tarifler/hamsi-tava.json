@@ -1,0 +1,33 @@
+{
+  "ad": "Hamsi tava",
+  "ozet": "Mısır unlu.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hamsi",
+      "miktar": 600
+    },
+    {
+      "urun": "misir-unu",
+      "miktar": 80
+    },
+    {
+      "urun": "aycicek-yagi",
+      "miktar": 40
+    },
+    {
+      "urun": "limon",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Hamsilerin başını kopar, karnını parmağınla açıp kılçığını çek, iç organları al, soğuk suda yıka, süz.",
+    "Tuzla, mısır ununa bula, fazlasını silkele.",
+    "Geniş tavada yağı orta-yüksek ateşte ısıt; bir tutam un atınca cızırdamalı.",
+    "Hamsileri kuyrukları ortada, daire şeklinde tek sıra diz.",
+    "Altı kızarınca, 3-4 dakika, tavayı bir tabağa kapatıp ters çevir, öbür yüzünü 3 dakika kızart.",
+    "Et opak ve kılçıktan kolay ayrılıyorsa hazır. Kâğıt havluya al, limonla ye."
+  ]
+}

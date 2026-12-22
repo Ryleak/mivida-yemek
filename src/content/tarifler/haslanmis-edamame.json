@@ -1,0 +1,28 @@
+{
+  "ad": "Haşlanmış edamame",
+  "ozet": "Tuzlu ve hafif.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 250
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Bir tencere suyu kaynat, tuzla.",
+    "Edamameyi donuk haliyle at, kaynamaya devam ederek 5 dakika haşla.",
+    "Süz, 1 dakika soğuk sudan geçir; rengi parlak kalır.",
+    "Soya sosu ve susamla harmanla.",
+    "Kabuğu yenmez: dişlerinle sıyırıp içindeki taneleri ye."
+  ]
+}

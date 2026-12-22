@@ -1,0 +1,34 @@
+{
+  "ad": "Airfryer tavuk but",
+  "ozet": "Derisi çıtır.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 600
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Butları kâğıt havluyla kurula. Kalın yerlerine bıçakla 2-3 çizik at; ısı içine işler.",
+    "Yağ, toz biber, sarımsak tozu, tuz ve karabiberle ov. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı 190 derecede ısıt. Butları derisi altta tek sıra diz.",
+    "15 dakika pişir, çevir, 12 dakika daha pişir.",
+    "En kalın yeri kemiğe kadar kes: akan su berrak, et kemiğe yakın yerde de beyaz olmalı. Termometren varsa 74 derece."
+  ],
+  "alet": "airfryer",
+  "bulasik": 1
+}

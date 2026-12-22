@@ -1,0 +1,36 @@
+{
+  "ad": "Elmalı tarçınlı yulaf",
+  "ozet": "Sıcak elma kokulu.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "sut",
+      "miktar": 250
+    },
+    {
+      "urun": "elma",
+      "miktar": 120
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Elmayı yıka, çekirdeğini çıkar, kabuğuyla rendele.",
+    "Küçük tencerede elmayı tarçınla orta ateşte 2 dakika çevir; kokusu çıksın.",
+    "Yulafı ve sütü ekle, sürekli karıştırarak 5 dakika pişir.",
+    "Yulaf şişip kaşığı yavaş yavaş kaplayan kıvama gelince ocaktan al; soğudukça biraz daha koyulaşır.",
+    "Kaseye al, cevizi elinle kırıp serp."
+  ]
+}

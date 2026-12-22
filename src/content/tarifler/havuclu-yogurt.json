@@ -1,0 +1,32 @@
+{
+  "ad": "Havuçlu yoğurt",
+  "ozet": "Meze.",
+  "sure": 15,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "havuc",
+      "miktar": 300
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 250
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Havucu soy, rendenin iri yüzüyle rendele.",
+    "Tavada yağı orta ateşte ısıt, havucu ekle, karıştırarak 6-7 dakika yumuşayıp rengi koyulaşana kadar çevir. Hafif tuzla.",
+    "Tabağa yay, tamamen soğut; sıcak havuç yoğurdu sulandırır.",
+    "Sarımsağı ez, yoğurt ve tuzla çırp.",
+    "Havucu yoğurtla karıştır. Dolapta 3 gün durur."
+  ]
+}

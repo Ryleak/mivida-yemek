@@ -1,0 +1,28 @@
+{
+  "ad": "Şehriyeli pilav",
+  "ozet": "Her yemeğin yanına.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "pirinc",
+      "miktar": 200
+    },
+    {
+      "urun": "sehriye",
+      "miktar": 30
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Pirinci su berraklaşana kadar yıka, 15 dakika ılık suda beklet, süz.",
+    "Tencerede tereyağını orta ateşte erit, şehriyeyi ekle. Sürekli karıştırarak 2-3 dakika, koyu kahve olana kadar kavur; çabuk yanar, başından ayrılma.",
+    "Pirinci ekle, 2 dakika, taneler parlayana kadar çevir.",
+    "320 ml sıcak su ve tuzu ekle. Kaynayınca kapağı kapat, en kısık ateşte 12 dakika pişir.",
+    "Ocağı kapat, kapağın altına kâğıt havlu koy, 8 dakika demlendir. Yavaşça karıştır."
+  ]
+}

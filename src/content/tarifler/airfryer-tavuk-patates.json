@@ -1,0 +1,38 @@
+{
+  "ad": "Airfryer tavuk ve patates",
+  "ozet": "Yanı da içinde.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 450
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Patatesi 2 cm'lik küpler doğra, yağın yarısı ve tuzla harmanla.",
+    "Airfryer'ı 190 derecede ısıt, patatesi koy, 10 dakika pişir; daha geç piştiği için önce girer.",
+    "Bu arada tavuğu 3 cm'lik küpler doğra, kalan yağ, toz biber, kekik ve tuzla karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu patatesin üstüne ekle, karıştır, 16 dakika daha pişir; yarısında salla.",
+    "En kalın tavuk parçasını kes: içi beyaz, akan su berrak olmalı."
+  ]
+}

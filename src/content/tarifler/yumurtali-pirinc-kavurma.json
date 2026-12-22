@@ -1,0 +1,37 @@
+{
+  "ad": "Yumurtalı pirinç kavurma",
+  "ozet": "Dolaptaki pilavla.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "pirinc",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "karisik-sebze",
+      "miktar": 150
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka, 1,5 katı tuzlu suyla 12 dakika pişir. Tepsiye yayıp tamamen soğut; sıcak pirinç lapa olur. Dünden kalan pilav en iyisi.",
+    "Yumurtaları çırp. Geniş tavada yağın yarısını yüksek ateşte ısıt, yumurtayı dök, 1-2 dakika karıştırarak tamamen pişir, kenara al.",
+    "Kalan yağla donuk sebzeyi yüksek ateşte 4 dakika çevir.",
+    "Pirinci ekle, kaşıkla topakları ez, 3 dakika sürekli çevir.",
+    "Soya sosunu ve yumurtayı ekle, 1 dakika çevir.",
+    "Tadına bak, gerekirse soya ekle. Sıcak ye."
+  ]
+}

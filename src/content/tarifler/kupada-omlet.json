@@ -1,0 +1,32 @@
+{
+  "ad": "Kupada omlet",
+  "ozet": "Mikrodalgada, bulaşıksız.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sut",
+      "miktar": 20
+    },
+    {
+      "urun": "kasar",
+      "miktar": 15
+    },
+    {
+      "urun": "biber",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Biberi çok küçük doğra, kaşarı rendele.",
+    "Büyük bir kupanın içini birkaç damla yağla sil.",
+    "Yumurta, süt, biber, kaşar ve bir tutam tuzu kupada çatalla çırp.",
+    "Mikrodalgada tam güçte 1 dakika pişir, çıkar, karıştır.",
+    "45 saniye daha pişir. Tamamen katılaşmamışsa 15'er saniye ekle."
+  ]
+}

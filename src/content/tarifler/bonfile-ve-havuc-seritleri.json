@@ -1,0 +1,38 @@
+{
+  "ad": "Bonfile ve havuç şeritleri",
+  "ozet": "Susamlı sebze şeritleriyle yumuşak et.",
+  "sure": 22,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 160
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "kabak",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Havuç ve kabağı soyacakla uzun şeritlere ayır. Susamı kuru tavada hafif kokusu çıkınca al.",
+    "Bütün bonfileyi kurula ve yağın yarısını sür. Orta yüksek ateşte iki yüzünü pişir, merkezini ölç.",
+    "63 °C’ye ulaşınca temiz tahtaya al. En az 3 dakika dinlendir.",
+    "Ayrı temiz tavada kalan yağla önce havucu, iki dakika sonra kabağı hızlı çevir.",
+    "Bonfileyi ince dilimle, şeritlerle karıştır. Susamı en son serp."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Kıymalı patates",
+  "ozet": "Sulu tencere.",
+  "sure": 40,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "patates",
+      "miktar": 600
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince, patatesi 2 cm'lik küpler doğra.",
+    "Tencerede yağı ısıt, kıymayı ekle, ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
+    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "Patatesi ve tuzu ekle, 2 dakika çevir. Patatesin üstüne çıkacak kadar sıcak su ekle.",
+    "Kaynayınca kapağı kapat, kısık ateşte 25 dakika, patates çatalla kolay ezilene kadar pişir.",
+    "10 dakika dinlendir."
+  ]
+}

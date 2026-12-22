@@ -1,0 +1,33 @@
+{
+  "ad": "Tavuklu nohutlu pilav",
+  "ozet": "Sokak usulü.",
+  "sure": 35,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 250
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 200
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Tavuğu tencereye koy, 600 ml soğuk su ve tuzla kaynat, köpüğünü al. Kısık ateşte 20 dakika haşla.",
+    "Tavuğu çıkar, ortasından kes: içi bembeyaz olmalı. Didikle. Suyu süz, sakla.",
+    "Pirinci su berraklaşana kadar yıka, süz. Nohudu süz.",
+    "Tencerede tereyağını erit, pirinci 2 dakika çevir.",
+    "Nohudu ve 350 ml sıcak tavuk suyunu ekle, tuzla. Kaynayınca kapağı kapat, en kısık ateşte 12 dakika pişir.",
+    "Ocağı kapat, 10 dakika demlendir. Tavuğu üstüne koy, karabiberle ye."
+  ]
+}

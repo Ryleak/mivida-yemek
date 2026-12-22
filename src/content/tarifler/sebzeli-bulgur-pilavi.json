@@ -1,0 +1,41 @@
+{
+  "ad": "Sebzeli bulgur pilavı",
+  "ozet": "Meyhane pilavı.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "bulgur",
+      "miktar": 220
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince, biberi küçük doğra, domatesi rendele.",
+    "Tencerede yağda soğanı ve biberi orta ateşte 5 dakika çevir.",
+    "Salçayı ekle, 1 dakika karıştır. Domatesi ekle, 3 dakika pişir.",
+    "Bulguru ekle, 2 dakika çevir. 450 ml sıcak su ve tuzu ekle.",
+    "Kaynayınca kapağı kapat, en kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
+    "Ocağı kapat, kapağın altına kâğıt havlu koyup 10 dakika demlendir."
+  ]
+}

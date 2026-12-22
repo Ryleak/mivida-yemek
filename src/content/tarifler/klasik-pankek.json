@@ -1,0 +1,36 @@
+{
+  "ad": "Klasik pankek",
+  "ozet": "Hafta sonu için.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "un",
+      "miktar": 130
+    },
+    {
+      "urun": "sut",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 5
+    },
+    {
+      "urun": "seker",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Un, kabartma tozu, şeker ve bir tutam tuzu bir kapta karıştır.",
+    "Başka kapta süt ve yumurtayı çırp, una ekle. Topaklar kalsa da fazla karıştırma; pankek sertleşir.",
+    "10 dakika dinlendir; hamur kabarcıklanır.",
+    "Yapışmaz tavayı orta-kısık ateşte ısıt. Kepçeyle küçük daireler dök.",
+    "Üstü kabarcıklanıp kenarları matlaşınca, 2 dakika, çevir; öbür yüzünü 1 dakika pişir."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Bezelye çorbası",
+  "ozet": "Naneli yeşil.",
+  "sure": 20,
+  "porsiyon": 3,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "bezelye",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra, tencerede yağda orta ateşte 4 dakika pembeleşene kadar çevir.",
+    "Bezelyeyi ve 700 ml sıcak suyu ekle. Kaynayınca kısık ateşte 10 dakika pişir; donuksa bile yeter.",
+    "Naneyi ekle, ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
+    "Tuzla, çok koyuysa biraz sıcak su ekle.",
+    "Kaselere al, üstüne bir kaşık yoğurt koy."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "Fırında elma",
+  "ozet": "Sıcak tatlı.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "elma",
+      "miktar": 360
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 30
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt.",
+    "Elmaları yıka. Bıçak ya da çay kaşığıyla üstten oyarak çekirdek yuvasını çıkar; dibini delme, harç akar.",
+    "Cevizi kabaca doğra, tarçınla karıştır, elmalara doldur.",
+    "Elmaları küçük fırın kabına koy, dibine 3 kaşık su ekle; tabanı yanmaz.",
+    "25 dakika, kabuğu buruşup bıçak kolayca girene kadar pişir.",
+    "Balı gezdir, ılık ye."
+  ]
+}

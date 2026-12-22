@@ -1,0 +1,29 @@
+{
+  "ad": "Fırında çıtır nohut",
+  "ozet": "Cips yerine.",
+  "sure": 35,
+  "porsiyon": 3,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 400
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Nohudu süz, yıka. Temiz bezde ovarak iyice kurula; gevşeyen kabukları at. Kuru nohut çıtır olur.",
+    "Yağ, toz biber ve tuzla harmanla.",
+    "Pişirme kâğıdı serili tepsiye tek sıra yay.",
+    "30 dakika pişir, 10 dakikada bir tepsiyi salla.",
+    "Fırında kapıyı aralık bırakıp 10 dakika soğut; soğudukça sertleşir. Kapalı kavanozda 3 gün durur."
+  ]
+}

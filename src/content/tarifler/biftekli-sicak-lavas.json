@@ -1,0 +1,38 @@
+{
+  "ad": "Biftekli sıcak lavaş",
+  "ozet": "Et şeritleri ve çıtır havuç, sıcak lavaşta.",
+  "sure": 21,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 150
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 50
+    },
+    {
+      "urun": "havuc",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Marulu kurut, havucu rendele. Lavaşı kısa süre tavada ılıtıp temiz örtüde beklet.",
+    "Yağlanmış bütün bifteği orta yüksek ateşte iki yüzü renk alana kadar çevirerek pişir.",
+    "Merkezi 63 °C olduğunda al ve üç dakika dinlendir. Temiz bıçakla ince şeritler kes.",
+    "Lavaşın yarısına kuru yeşillikleri, havucu ve eti koy.",
+    "Önce altını içe katla, yanlardan sıkıca sar. Kapanış yeri aşağıda hafifçe ısıt."
+  ]
+}

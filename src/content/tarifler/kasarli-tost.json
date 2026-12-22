@@ -1,0 +1,27 @@
+{
+  "ad": "Kaşarlı tost",
+  "ozet": "Çıtır ve sade.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Kaşarı ince dilimle ya da rendele, domatesi ince dilimle, kâğıt havluyla suyunu al; ıslak domates ekmeği yumuşatır.",
+    "Bir ekmeğe kaşarın yarısı, domates ve kalan kaşarı diz; peynir iki yandan ekmeğe yapışır, tost dağılmaz.",
+    "Öbür ekmeği kapat.",
+    "Tost makinesini ısıt, 3-4 dakika, dışı kızarıp peynir eriyene kadar pişir. Tavada yapıyorsan üstüne ağır bir tencere koy, her yüzü 2-3 dakika."
+  ]
+}

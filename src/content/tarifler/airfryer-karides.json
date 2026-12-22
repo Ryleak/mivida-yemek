@@ -1,0 +1,38 @@
+{
+  "ad": "Airfryer sarımsaklı karides",
+  "ozet": "On dakika.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 450
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Karidesi dolapta çözdür ya da kapalı poşette soğuk suda 10 dakika beklet. Kâğıt havluyla iyice kurula.",
+    "Sarımsak tozu, pul biber ve bir tutam tuzla harmanla.",
+    "Hazneye pişirme kâğıdı ser, karidesi tek sıra yay, tereyağını küçük parçalar halinde üstüne dağıt.",
+    "200 derecede 7 dakika pişir, yarısında karıştır.",
+    "Hepsi pembe ve opak, C harfi gibi kıvrılmışsa hazır; daha uzun tutma, lastikleşir. Limonu sık, sıcak ye."
+  ]
+}

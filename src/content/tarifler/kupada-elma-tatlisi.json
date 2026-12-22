@@ -1,0 +1,36 @@
+{
+  "ad": "Kupada elma tatlısı",
+  "ozet": "Mikrodalgada.",
+  "sure": 6,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "elma",
+      "miktar": 180
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 20
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "bal",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Elmayı yıka, çekirdeğini çıkar, küçük küp doğra.",
+    "Büyük bir kupaya elmayı ve tarçını koy, karıştır.",
+    "Mikrodalgada tam güçte 2 dakika ısıt; elma yumuşasın.",
+    "Yulafı, kırılmış cevizi ve balı ekle, karıştır.",
+    "1 dakika daha ısıt. Kupa çok ısınır, bezle tut. 2 dakika soğut."
+  ]
+}

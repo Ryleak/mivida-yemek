@@ -1,0 +1,32 @@
+{
+  "ad": "Chia puding",
+  "ozet": "Geceden hazır.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "chia",
+      "miktar": 30
+    },
+    {
+      "urun": "sut",
+      "miktar": 200
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    },
+    {
+      "urun": "kivi",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Chiayı süt ve balla bir kavanozda karıştır.",
+    "10 dakika beklet, sonra bir daha iyice karıştır; dibe çöken tohumlar topaklanmasın.",
+    "Kapağını kapat, dolapta en az 4 saat ya da bir gece beklet.",
+    "Kıvamı puding gibi olmalı; çok koyuysa birkaç kaşık süt ekle.",
+    "Kiviyi soy, küp doğra, üstüne koy."
+  ]
+}

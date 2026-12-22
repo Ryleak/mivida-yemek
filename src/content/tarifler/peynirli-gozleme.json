@@ -1,0 +1,33 @@
+{
+  "ad": "Peynirli gözleme",
+  "ozet": "Hazır lavaşla.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Loru çatalla ez, ince kıyılmış maydanoz ve bir tutam tuzla karıştır.",
+    "Harcı lavaşların yarısına kenarlarda 2 cm boşluk bırakarak yay.",
+    "Öbür yarısını üstüne katla, kenarları bastır.",
+    "Tavayı orta ateşte ısıt, yağın yarısıyla sil, gözlemeyi koy.",
+    "Her yüzü 2-3 dakika, altın rengi olana kadar pişir; kalan yağı ikinci gözlemede kullan.",
+    "Dilimle, ayranla ye."
+  ]
+}

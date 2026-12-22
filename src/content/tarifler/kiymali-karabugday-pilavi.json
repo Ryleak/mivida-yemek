@@ -1,0 +1,28 @@
+{
+  "ad": "Kıymalı karabuğday pilavı",
+  "ozet": "Tek tencerede tamamlanan pilav.",
+  "sure": 25,
+  "porsiyon": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "karabugday",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Karabuğdayı yıka, süz.",
+    "Tencerede yağı ısıt, kıymayı ekle, kaşıkla ufalayarak 6 dakika rengi tamamen dönene kadar kavur.",
+    "Karabuğdayı ekle, 1 dakika çevir.",
+    "1 su bardağı sıcak su ve tuzu ekle. Kaynayınca kapağı kapat, en kısık ateşte 15 dakika, suyunu çekene kadar pişir.",
+    "Ocağı kapat, 5 dakika demlendir."
+  ],
+  "ogun": "ana"
+}

@@ -1,0 +1,34 @@
+{
+  "ad": "Airfryer somon",
+  "ozet": "Soya ballı.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 350
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 15
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soya sosu ve balı bir kasede karıştır.",
+    "Somonu kâğıt havluyla kurula, sosun yarısını sür, 10 dakika beklet.",
+    "Airfryer'ı 190 derecede ısıt. Hazneye pişirme kâğıdı ser, somonu derisi altta koy; bal yapışır.",
+    "9-11 dakika pişir; 5. dakikada kalan sosu sür.",
+    "Çatalla kolayca ayrılıyorsa hazır. Susam serp, pilav ya da salatayla ye."
+  ],
+  "alet": "airfryer",
+  "bulasik": 1
+}

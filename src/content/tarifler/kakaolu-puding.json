@@ -1,0 +1,33 @@
+{
+  "ad": "Kakaolu puding",
+  "ozet": "Paketsiz.",
+  "sure": 15,
+  "porsiyon": 3,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "sut",
+      "miktar": 500
+    },
+    {
+      "urun": "kakao",
+      "miktar": 20
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 30
+    },
+    {
+      "urun": "seker",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Kakao, nişasta ve şekeri tencerede karıştır.",
+    "Soğuk sütü azar azar ekleyip çırpma teliyle topak kalmayana kadar çırp; sıcak sütle topaklanır.",
+    "Orta-kısık ateşte sürekli karıştırarak pişir. Kaynamaya başladıktan sonra 2 dakika daha karıştır.",
+    "Kaşığın arkasını kalın kaplayınca ocaktan al.",
+    "Kaselere dök. Üstüne kabuk bağlamasın diye streçi pudinge değdirerek ört.",
+    "Oda sıcaklığına gelince dolapta 2 saat soğut."
+  ]
+}

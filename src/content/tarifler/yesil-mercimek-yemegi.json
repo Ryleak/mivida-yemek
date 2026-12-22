@@ -1,0 +1,36 @@
+{
+  "ad": "Yeşil mercimek yemeği",
+  "ozet": "Havuçlu.",
+  "sure": 40,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yesil-mercimek",
+      "miktar": 220
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Yeşil mercimeği yıka, bol suda 15 dakika haşla, süz.",
+    "Soğanı ince, havucu küçük küp doğra.",
+    "Tencerede yağda soğan ve havucu orta ateşte 5 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "Mercimeği, tuzu ve 2 su bardağı sıcak suyu ekle.",
+    "Kapağı aralık, kısık ateşte 20 dakika, mercimek yumuşayıp suyu koyulaşana kadar pişir."
+  ]
+}

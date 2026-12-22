@@ -1,0 +1,37 @@
+{
+  "ad": "Brokoli salatası",
+  "ozet": "Diri haşlanmış.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "brokoli",
+      "miktar": 350
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "limon",
+      "miktar": 15
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Brokoliyi küçük çiçeklere ayır.",
+    "Kaynayan tuzlu suda 4 dakika haşla; parlak yeşil ve hafif diri kalsın.",
+    "Hemen buzlu ya da soğuk suya al, süz, kurula; rengi korunur.",
+    "Sarımsağı ezip yoğurt, limon ve tuzla karıştır.",
+    "Bademi kuru tavada 2 dakika kavur, iri doğra.",
+    "Brokoliyi yoğurtla harmanla, bademi üstüne serp."
+  ]
+}

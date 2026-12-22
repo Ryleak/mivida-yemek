@@ -1,0 +1,23 @@
+{
+  "ad": "Sucuklu yumurta",
+  "ozet": "Yağ eklemeden.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 50
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Sucuğun zarını soy, ince halka doğra.",
+    "Tavayı orta ateşte ısıt, sucuğu yağsız koy, her yüzü 1 dakika, kendi yağını salana kadar pişir.",
+    "Yumurtaları sucukların arasına kır. Sucuk tuzlu olduğu için tuz koyma.",
+    "Ateşi kıs, kapağı kapat, 4-5 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+  ]
+}

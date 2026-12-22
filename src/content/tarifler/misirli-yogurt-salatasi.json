@@ -1,0 +1,31 @@
+{
+  "ad": "Mısırlı yoğurt salatası",
+  "ozet": "Karıştır, ye.",
+  "sure": 5,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "misir-konserve",
+      "miktar": 150
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Mısırı süz, salatalığı küçük küp doğra, dereotunu kıy.",
+    "Yoğurdu bir tutam tuzla çırp.",
+    "Mısır, salatalık ve dereotunu yoğurda kat.",
+    "Dolapta 10 dakika serinlet, ye."
+  ]
+}

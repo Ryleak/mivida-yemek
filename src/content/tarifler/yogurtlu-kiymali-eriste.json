@@ -1,0 +1,41 @@
+{
+  "ad": "Yoğurtlu kıymalı erişte",
+  "ozet": "Mantının kestirmesi.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "eriste",
+      "miktar": 160
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 180
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında beklesin.",
+    "Bol tuzlu suda erişteyi paketteki süreye göre haşla, süz.",
+    "Bu arada tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
+    "Salçayı ve tuzu ekle, 2 dakika çevir.",
+    "Erişteyi tabağa al, üstüne yoğurdu, sonra kıymayı koy.",
+    "Tereyağını küçük tavada erit, istersen pul biber ekle, köpürünce gezdir."
+  ]
+}

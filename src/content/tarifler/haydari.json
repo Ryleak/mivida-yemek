@@ -1,0 +1,36 @@
+{
+  "ad": "Haydari",
+  "ozet": "Koyu meze.",
+  "sure": 10,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 250
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Süzme yoğurdu bir kasede kaşıkla pürüzsüz olana kadar çırp.",
+    "Sarımsağı ez, tuzla birlikte yoğurda kat.",
+    "Dereotunu ince kıy, naneyle ekle, karıştır.",
+    "Servis tabağına yay, kaşığın arkasıyla dalga yap, yağı gezdir.",
+    "Dolapta 15 dakika beklerse tatlar oturur."
+  ]
+}

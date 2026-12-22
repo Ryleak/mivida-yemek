@@ -1,0 +1,37 @@
+{
+  "ad": "Somonlu pirinç kâsesi",
+  "ozet": "Kâsede balık.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 300
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 140
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "avokado",
+      "miktar": 120
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Pirinci su berraklaşana kadar yıka. 1,5 katı suyla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir, 5 dakika demlendir.",
+    "Somonu kâğıt havluyla kurula, tuzla.",
+    "Tavayı orta ateşte ısıt, somonu derisi altta koy, 4 dakika, çevir, 3-4 dakika daha pişir. Çatalla ayrılıp mat olmalı.",
+    "Derisini ayır, çatalla iri didikle.",
+    "Salatalığı ve avokadoyu dilimle.",
+    "Kaseye pirinci, üstüne somon, salatalık ve avokadoyu diz, soya sosunu gezdir."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Kabak mücver",
+  "ozet": "Fırında ya da tavada.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kabak",
+      "miktar": 500
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "un",
+      "miktar": 60
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Kabağı rendele, tuz serp, 10 dakika beklet. Avucunla ya da bezle suyunu iyice sık; mücverin dağılmasının sebebi budur.",
+    "Dereotunu ince kıy, peyniri ufala.",
+    "Kabak, yumurta, un, peynir ve dereotunu karıştır. Kaşıktan yavaş akan kıvamda olmalı; çok suluysa 1 kaşık un ekle.",
+    "Geniş tavada yağı orta ateşte ısıt. Kaşıkla harcı tavaya koy, avuç içi büyüklüğünde yay.",
+    "Her yüzünü 3-4 dakika, altın rengi olana kadar pişir. Ateş yüksek olursa dışı yanar, içi çiğ kalır. Kâğıt havluya al."
+  ]
+}

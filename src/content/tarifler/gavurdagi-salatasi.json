@@ -1,0 +1,40 @@
+{
+  "ad": "Gavurdağı salatası",
+  "ozet": "Cevizli.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 300
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 40
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 15
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Domatesi çekirdeklerini ayırarak çok küçük küp doğra; çekirdek salatayı sulandırır.",
+    "Kırmızı soğanı ince kıy, tuzla ovup 2 dakika beklet, suyunu sık.",
+    "Maydanozu ince kıy, cevizi bıçakla iri doğra.",
+    "Hepsini kaseye al. Nar ekşisi, yağ ve tuzu ekle, karıştır.",
+    "10 dakika beklet; tatlar birbirine geçer."
+  ]
+}

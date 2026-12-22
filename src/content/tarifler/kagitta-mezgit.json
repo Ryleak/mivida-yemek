@@ -1,0 +1,39 @@
+{
+  "ad": "Kâğıtta mezgit",
+  "ozet": "Kendi buharında.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 350
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt.",
+    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla kurula.",
+    "Domatesi yarım ay, biberi şerit doğra.",
+    "İki büyük pişirme kâğıdı kes. Ortalarına sebzenin yarısını, üstüne balığı koy. Tuzla, yağı ve limonun yarısının suyunu gezdir.",
+    "Kâğıdın uçlarını birleştirip birkaç kez katla, yanları şeker gibi bük; buhar kaçmasın.",
+    "Tepsiye koy, 20-22 dakika pişir. Paketi dikkatle aç, sıcak buhar çıkar. Balık çatalla ayrılıyorsa hazır."
+  ],
+  "alet": "firin",
+  "bulasik": 0
+}

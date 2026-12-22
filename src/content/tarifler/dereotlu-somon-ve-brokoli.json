@@ -1,0 +1,34 @@
+{
+  "ad": "Dereotlu somon ve brokoli",
+  "ozet": "Balık ve sebze aynı sepette.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 155
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 160
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 7
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Brokoliyi küçük eşit çiçeklere ayır. Yağın yarısıyla kapla. Somonu kurula ve kılçıkları ayıkla.",
+    "Brokoliyi 180 °C’de 6 dakika pişirip karıştır. Dağınık kahverengileşme varsa sıcaklığı biraz azalt.",
+    "Balığı ayrı bölümde, kalan yağı ince sürerek yerleştir. Yer kalmadıysa brokoliyi önce tamamlayıp çıkar.",
+    "Filetonun kalınlığına göre 7. dakikadan itibaren ölç, 63 °C’ye getir.",
+    "Brokoli sapı kolay delinince tabağa al. Dereotunu ince kesip somon üzerine dağıt."
+  ]
+}

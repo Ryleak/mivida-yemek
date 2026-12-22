@@ -1,0 +1,40 @@
+{
+  "ad": "Nohut çorbası",
+  "ozet": "Konserveyle hızlı.",
+  "sure": 20,
+  "porsiyon": 3,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Nohudu süz, yıka. Soğanı ve sarımsağı ince doğra.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir, sarımsağı ekle, 30 saniye çevir.",
+    "Nohudu, kimyonu ve 700 ml sıcak suyu ekle. Kaynayınca kısık ateşte 10 dakika pişir.",
+    "Yarısını el blenderıyla ez; çorba koyulaşır, taneler de kalır.",
+    "Tuzla, limonu sık. İstersen pul biberli yağ gezdir."
+  ]
+}

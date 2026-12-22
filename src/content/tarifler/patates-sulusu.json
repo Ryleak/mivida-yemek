@@ -1,0 +1,36 @@
+{
+  "ad": "Patates sulusu",
+  "ozet": "Evde bir şey yokken.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 450
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra, patatesi 2 cm'lik küpler doğra.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
+    "Salçayı ve pul biberi ekle, 1 dakika kokusu çıkana kadar karıştır.",
+    "Patatesi ekle, 2 dakika çevir. Üstünü geçecek kadar sıcak su ve tuzu koy.",
+    "Kaynayınca kapağı aralık, kısık ateşte 16 dakika, patates çatalla deliniyor olana kadar pişir."
+  ]
+}

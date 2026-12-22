@@ -1,0 +1,37 @@
+{
+  "ad": "Kıymalı ekmek kebabı",
+  "ozet": "Bayat ekmek değerlensin.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 250
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 150
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Ekmeği 2 cm'lik küpler doğra. Kuru tavada orta ateşte 5 dakika, çevirerek çıtırlat, tabağa al.",
+    "Biberi küçük doğra, domatesi rendele.",
+    "Aynı tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
+    "Biberi ekle, 2 dakika çevir. Domatesi ve tuzu ekle, 8 dakika koyulaşana kadar pişir.",
+    "Yoğurdu tuz ve istersen ezilmiş sarımsakla çırp.",
+    "Ekmeğin üstüne sosu, sonra yoğurdu dök; ekmek yumuşamadan hemen ye."
+  ]
+}

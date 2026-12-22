@@ -1,0 +1,43 @@
+{
+  "ad": "Tavuk dürüm",
+  "ozet": "Evde dürüm.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "marul",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 100
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu parmak kalınlığında şeritler kes. Tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 3-4 dakika daha pişir.",
+    "En kalın şeridi kes: içi beyaz olmalı.",
+    "Marulu yıka, kurula, ince doğra; domatesi ince dilimle.",
+    "Lavaşı kuru tavada 15 saniye ısıt ki kırılmasın. Yoğurdu sür, marul, domates ve tavuğu ortaya diz.",
+    "Altını içe katla, yanlardan sıkıca sar, ortadan kes."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

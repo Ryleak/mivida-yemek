@@ -1,0 +1,24 @@
+{
+  "ad": "Muzlu dondurma",
+  "ozet": "İki malzeme.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 300
+    },
+    {
+      "urun": "kakao",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Olgun, kabuğu benekli muz kullan; daha tatlı olur.",
+    "Muzları soy, 2 cm'lik halkalar kes, kaba tek sıra dizip dondurucuda en az 6 saat ya da bir gece dondur.",
+    "Dondurucudan çıkar, 3 dakika beklet.",
+    "Robota muz ve kakaoyu koy. Önce ufalanır, sonra 2-3 dakikada krema gibi olur; arada kenarları sıyır.",
+    "Hemen yumuşak dondurma olarak ye ya da kaba alıp 1 saat dondur."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Kuru meyveli granola",
+  "ozet": "Kavanozluk.",
+  "sure": 30,
+  "porsiyon": 8,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 250
+    },
+    {
+      "urun": "badem",
+      "miktar": 60
+    },
+    {
+      "urun": "findik",
+      "miktar": 40
+    },
+    {
+      "urun": "bal",
+      "miktar": 60
+    },
+    {
+      "urun": "hindistan-cevizi-yagi",
+      "miktar": 25
+    },
+    {
+      "urun": "kuru-kayisi",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fırını 160 dereceye ısıt. Tepsiye pişirme kâğıdı ser.",
+    "Bademi ve fındığı iri doğra.",
+    "Hindistan cevizi yağını ve balı küçük tencerede 1 dakika ılıt, akışkan olsun.",
+    "Yulaf, kuruyemiş ve bir tutam tuzu karıştır, yağlı balı dök, her tane parlayana kadar karıştır.",
+    "Tepsiye ince yay, 22 dakika pişir; 8 dakikada bir karıştır, kenarlar çabuk yanar.",
+    "Fırından çıkınca dokunma; soğudukça çıtırlaşır. Doğranmış kayısıyı ekle. Kavanozda 2 hafta durur."
+  ]
+}

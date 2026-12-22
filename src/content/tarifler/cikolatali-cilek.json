@@ -1,0 +1,24 @@
+{
+  "ad": "Çikolatalı çilek",
+  "ozet": "İki malzeme.",
+  "sure": 20,
+  "porsiyon": 3,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "cilek",
+      "miktar": 300
+    },
+    {
+      "urun": "bitter-cikolata",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Çilekleri yıka, yeşil sapını bırak, kâğıt havluyla iyice kurula; ıslak çileğe çikolata tutmaz.",
+    "Çikolatayı parçala, ısıya dayanıklı kaseye koy.",
+    "Kaseyi hafif kaynayan su dolu tencerenin üstüne koy; kase suya değmesin. Karıştırarak erit.",
+    "Tepsiye pişirme kâğıdı ser. Çilekleri sapından tutup çikolataya yarısına kadar batır, kâğıda diz.",
+    "Dolapta 15 dakika, çikolata sertleşene kadar beklet. Aynı gün ye."
+  ]
+}

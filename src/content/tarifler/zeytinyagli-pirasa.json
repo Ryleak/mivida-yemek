@@ -1,0 +1,37 @@
+{
+  "ad": "Zeytinyağlı pırasa",
+  "ozet": "Limonlu kış yemeği.",
+  "sure": 40,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "pirasa",
+      "miktar": 600
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 40
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Pırasanın kökünü ve koyu yeşil uçlarını kes, boyuna yar, katlar arasındaki toprağı akan suda yıka. 2 cm'lik parçalar doğra.",
+    "Havucu halka doğra, pirinci yıka.",
+    "Tencerede yağda havucu 3 dakika, pırasayı ekleyip 5 dakika orta ateşte çevir.",
+    "Pirinci, tuzu ve 1 su bardağı sıcak suyu ekle.",
+    "Kapağı kapalı, kısık ateşte 25 dakika, pirinç ve havuç yumuşayana kadar pişir.",
+    "Limon sık, tencerede soğumaya bırak. Ilık ya da soğuk ye."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ad": "Muzlu protein smoothie",
+  "ozet": "Antrenman sonrası.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "sut",
+      "miktar": 250
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Muzu soy, parçala. Donuk muz kullanırsan daha kremamsı ve soğuk olur.",
+    "Blendere önce sütü, sonra yulafı, muzu ve protein tozunu koy.",
+    "30-40 saniye, pürüzsüz olana kadar çek.",
+    "Bekletmeden iç; yulaf beklerse koyulaşır."
+  ]
+}

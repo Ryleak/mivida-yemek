@@ -1,0 +1,34 @@
+{
+  "ad": "Ispanak dolgulu hindi katlama",
+  "ozet": "İçi mantar ve ıspanak dolu ince hindi.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 160
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "mantar",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıka ve kurut. Mantarları ince kıy. Yağın yarısıyla tavada mantarın suyunu çektir, ıspanağı ekle.",
+    "İç malzemeyi temiz bir tabağa al. Hindiyi ince iki filetoya ayır. Gerekirse iki yağlı kâğıt arasında hafifçe incelt.",
+    "Kalan yağla filetoları tavada iki taraflı pişir. İç sıcaklık 74 °C’ye gelsin.",
+    "Pişmiş filetonun bir yarısına mantar ve ıspanağı koy, diğer yarısını üstüne katla.",
+    "Kapağı kapatıp bir dakika dinlendir. Artan iç harcı yanında sun."
+  ]
+}

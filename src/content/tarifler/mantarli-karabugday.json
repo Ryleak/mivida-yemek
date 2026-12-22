@@ -1,0 +1,33 @@
+{
+  "ad": "Mantarlı karabuğday",
+  "ozet": "Risotto gibi.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "karabugday",
+      "miktar": 140
+    },
+    {
+      "urun": "mantar",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Karabuğdayı yıka, süz. Mantarı dilimle, soğanı ince doğra.",
+    "Tencerede tereyağını erit, soğanı 3 dakika çevir.",
+    "Mantarı ekle, yüksek ateşte suyunu salıp çekene kadar 6 dakika kavur.",
+    "Karabuğdayı ekle, 1 dakika çevir. 350 ml sıcak su ve tuzu ekle.",
+    "Kaynayınca kapağı kapat, en kısık ateşte 15 dakika, suyunu çekene kadar pişir.",
+    "Ocağı kapat, 5 dakika demlendir."
+  ]
+}

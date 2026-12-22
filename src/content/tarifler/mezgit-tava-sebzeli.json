@@ -1,0 +1,37 @@
+{
+  "ad": "Mezgit tava sebzeli",
+  "ozet": "Çözdürülmüş balıkla.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 350
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Mezgiti dolapta çözdür, kâğıt havluyla iki yüzüne bastırarak kurula, tuzla.",
+    "Kabağı ve havucu ince çubuk doğra.",
+    "Geniş tavada yağın yarısını orta-yüksek ateşte ısıt, sebzeyi 4-5 dakika diri kalacak kadar çevir, tuzla, kenara al.",
+    "Kalan yağı ekle, balığı tek sıra koy, 3 dakika oynatmadan pişir.",
+    "Spatulayla dikkatle çevir, 2-3 dakika daha pişir.",
+    "Çatalla bak: eti yaprak yaprak ayrılıyorsa hazır. Sebzeyle tabağa al, limon sık."
+  ]
+}

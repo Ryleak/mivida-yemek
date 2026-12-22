@@ -1,0 +1,38 @@
+{
+  "ad": "Ton balıklı ezme sandviç",
+  "ozet": "Pişirmeden, avokadolu dolgun sandviç.",
+  "sure": 7,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 110
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 90
+    },
+    {
+      "urun": "avokado",
+      "miktar": 45
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 80
+    },
+    {
+      "urun": "marul",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Kutunun süzme ağırlığını kontrol et. Tonu temiz süzgeçte süz.",
+    "Salatalığı küçük doğra. Sulu çekirdekleri ayrı tüketebilirsin.",
+    "Avokadoyu çatalla ez. Tonu ekle, iri parçalar kalacak kadar karıştır.",
+    "Ekmeği marulla kapla. Ezme ve salatalığı dağıt. İkinci dilimle kapat.",
+    "Ofise götüreceksen harcı soğuk aküyle taşı ve ekmeğe öğün anında koy."
+  ]
+}

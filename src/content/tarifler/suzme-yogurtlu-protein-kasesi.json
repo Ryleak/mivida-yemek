@@ -1,0 +1,31 @@
+{
+  "ad": "Süzme yoğurtlu protein kâsesi",
+  "ozet": "Pişirmeden.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 20
+    },
+    {
+      "urun": "yaban-mersini",
+      "miktar": 60
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Protein tozunu yoğurda 2-3 kaşık suyla birlikte ekle.",
+    "Çatalla topak kalmayana kadar 1 dakika karıştır; kuru eklersen topaklanır.",
+    "Yaban mersinini yıka, üstüne koy.",
+    "Bademi iri doğrayıp serp, hemen ye."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "İrmik tatlısı",
+  "ozet": "Soğuk kalıp.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "sut",
+      "miktar": 600
+    },
+    {
+      "urun": "irmik",
+      "miktar": 90
+    },
+    {
+      "urun": "seker",
+      "miktar": 70
+    },
+    {
+      "urun": "vanilya",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Bir kabı soğuk suyla ıslat, suyunu dök; tatlı yapışmaz.",
+    "Sütü ve şekeri tencerede orta ateşte, şeker erisin diye karıştırarak ısıt.",
+    "Süt buharlanmaya başlayınca irmiği yağmur gibi serperek ekle, çırpma teliyle sürekli karıştır; topaklanmasın.",
+    "Kısık ateşte 6-8 dakika, kaşığın arkasını kalın kaplayıp tencere dibinden ayrılana kadar pişir.",
+    "Vanilyayı ekle, karıştır, ıslak kaba dök.",
+    "Oda sıcaklığına gelince dolapta 2 saat soğut. Ters çevirip çıkar, kakao ya da meyveyle ye."
+  ]
+}

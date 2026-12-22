@@ -1,0 +1,31 @@
+{
+  "ad": "Süzme yoğurtlu sebze dip",
+  "ozet": "Film atıştırması.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Süzme yoğurdu ince kıyılmış dereotu ve tuzla çırp. İstersen ezilmiş sarımsak ve birkaç damla zeytinyağı ekle.",
+    "Havucu soy, salatalığı yıka; ikisini de parmak boyunda çubuklar kes.",
+    "Sebzeleri bardağa dik koy, yoğurdu kaseye al.",
+    "Batırarak ye. Hazırlayıp dolapta tutarsan 2 gün iyi kalır."
+  ]
+}

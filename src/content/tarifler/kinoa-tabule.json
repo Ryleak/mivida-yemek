@@ -1,0 +1,41 @@
+{
+  "ad": "Kinoa tabule",
+  "ozet": "Bulgursuz kısır.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "kinoa",
+      "miktar": 140
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Kinoayı ince süzgeçte iyice yıka; yıkanmazsa acı olur.",
+    "Kinoayı 1,5 katı tuzlu suyla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir. Ocağı kapat, 5 dakika demlendir, tepsiye yayıp soğut.",
+    "Maydanozu çok ince kıy; tabulenin yıldızı odur.",
+    "Domatesi ve salatalığı çok küçük küp doğra.",
+    "Kinoa, sebze, maydanoz, limon suyu, yağ ve tuzu karıştır.",
+    "10 dakika beklet, sonra ye. Dolapta 2 gün durur."
+  ]
+}

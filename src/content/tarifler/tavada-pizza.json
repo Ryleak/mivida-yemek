@@ -1,0 +1,37 @@
+{
+  "ad": "Tavada pizza",
+  "ozet": "Hamursuz, fırınsız.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 60
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 80
+    },
+    {
+      "urun": "mantar",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Mantarı ince dilimle, zeytini halka doğra.",
+    "Kuru tavada mantarı yüksek ateşte 3 dakika, suyunu çekene kadar çevir, al; sulu mantar lavaşı ıslatır.",
+    "Lavaşı tavaya koy, domates sosunu ince sür.",
+    "Mozzarellayı parçalayıp yay, mantarı ve zeytini diz.",
+    "Kapağı kapalı, kısık ateşte 6 dakika, peynir eriyip altı çıtırlaşana kadar pişir.",
+    "Tahtaya kaydır, dilimle; istersen kekik serp."
+  ]
+}

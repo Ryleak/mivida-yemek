@@ -1,0 +1,41 @@
+{
+  "ad": "Hindi köfte",
+  "ozet": "Çekilmiş hindiyle.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Hindiyi küçük doğrayıp robotta kıyma kıvamına gelene kadar çek. Robotu sıcak, köpüklü suyla yıka.",
+    "Soğanı rendele, suyunu sık. Maydanozu ince kıy, yulafı ez.",
+    "Hindi, soğan, maydanoz, yulaf, yumurta, tuz ve karabiberi 2 dakika yoğur. Hindi yumuşak olur; ıslak elle çalış.",
+    "Lokma büyüklüğünde köfteler yap, hafif yassılt.",
+    "Tavayı orta ateşte ısıt, yağı koy. Köfteleri her yüzü 4-5 dakika pişir.",
+    "Birini ortadan kes: içi bembeyaz olmalı, pembelik kalmamalı."
+  ]
+}

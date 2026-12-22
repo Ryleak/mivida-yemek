@@ -1,0 +1,38 @@
+{
+  "ad": "İmam bayıldı",
+  "ozet": "Etsiz karnıyarık.",
+  "sure": 55,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "patlican",
+      "miktar": 700
+    },
+    {
+      "urun": "sogan",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 35
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Patlıcanları alacalı soy, tuzlu suda 15 dakika beklet, kurula; acısı gider.",
+    "Yağın üçte birini sür, tepside 20 dakika, yumuşayana kadar pişir. Fırını 180 dereceye indir.",
+    "Bu arada soğanı yarım ay, sarımsağı ince doğra. Kalan yağda orta ateşte 8 dakika soğan yumuşayana kadar çevir.",
+    "Rendelenmiş domatesin çoğunu ve tuzu ekle, 5 dakika pişir.",
+    "Patlıcanları ortadan boyuna yar, kaşıkla aç, harcı doldur. Kalan domatesi üstüne koy, dibe yarım su bardağı su ekle.",
+    "180 derecede 20 dakika pişir. Ilıyınca ye; zeytinyağlı olduğu için soğuk daha lezzetli."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ad": "Airfryer köfte ve sebze",
+  "ozet": "Tek hazne.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "biber",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Kıymayı galeta unu, kimyon, karabiber ve tuzla 2 dakika yoğur; yapışkan hale gelince köfte dağılmaz.",
+    "Islak elle on eşit köfte yap, ortasına başparmakla hafif bastır; şişip top olmaz.",
+    "Elini ve kabı sıcak, köpüklü suyla yıka. Biberi iri doğra, domatesi ikiye böl.",
+    "Airfryer'ı 190 derecede ısıt. Köfteleri ve sebzeyi tek sıra diz.",
+    "14 dakika pişir, yarısında köfteleri çevir.",
+    "Bir köfteyi ortadan kes: içi kahverengi, akan su berrak olmalı."
+  ]
+}

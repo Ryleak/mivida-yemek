@@ -1,0 +1,36 @@
+{
+  "ad": "Edamame ve mısır kâsesi",
+  "ozet": "Soğuk kâse, bol bitkisel protein.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 180
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 60
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 90
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "marul",
+      "miktar": 70
+    }
+  ],
+  "adimlar": [
+    "Yenmeye hazır veya önceden tam pişmiş iç edamameyi soğuk kullan. Dondurulmuş çiğ tanelerle başlama.",
+    "Mısırı iyice süz. Salatalığı ince çubuk doğra.",
+    "Kuru marulu elinle küçük koparıp kâseye yay.",
+    "Edamame ve mısırı karıştır, salatalığı yanına al.",
+    "Susamı hafifçe ezip üstüne serp. Soya ve susam alerjisinde kullanma."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "Zeytinyağlı taze fasulye",
+  "ozet": "Soğuk servis.",
+  "sure": 40,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "taze-fasulye",
+      "miktar": 500
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Fasulyenin uçlarını ve yan liflerini çek, ikiye kır, yıka.",
+    "Soğanı yarım ay doğra, domatesi rendele.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
+    "Fasulyeyi ekle, 5 dakika çevir; rengi canlansın.",
+    "Domates, tuz ve yarım su bardağı sıcak suyu ekle.",
+    "Kapağı kapalı, kısık ateşte 30 dakika, fasulye yumuşayıp rengi koyulaşana kadar pişir. Tencerede soğut, ılık ya da soğuk ye."
+  ]
+}

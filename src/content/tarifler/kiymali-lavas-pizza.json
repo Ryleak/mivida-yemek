@@ -1,0 +1,41 @@
+{
+  "ad": "Kıymalı lavaş pizza",
+  "ozet": "Lahmacun kolayı.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kasar",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt.",
+    "Soğan, biber ve domatesi küçük doğra.",
+    "Tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur. Soğan ve biberi ekle, 3 dakika çevir. Domatesi ve tuzu ekle, 4 dakika suyu çekilene kadar pişir; sulu harç lavaşı ıslatır.",
+    "Lavaşları pişirme kâğıdı serili tepsiye koy, harcı yay.",
+    "Rendelenmiş kaşarı serp.",
+    "8 dakika, kenarlar kızarıp peynir eriyene kadar pişir. Dilimle, sıcak ye."
+  ]
+}

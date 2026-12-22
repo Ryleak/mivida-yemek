@@ -1,0 +1,32 @@
+{
+  "ad": "Kırmızı lahana salatası",
+  "ozet": "Dolapta üç gün dayanır.",
+  "sure": 12,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 300
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Lahananın dış yapraklarını ve sert sapını at. Kalanı bıçakla incecik doğra.",
+    "Bir tutam tuzla avucunla 2 dakika ov; yumuşar, rengi canlanır.",
+    "Havucu rendele.",
+    "Lahana ve havucu limon suyu ve yağla karıştır.",
+    "10 dakika beklet; lahana limonu çekip yumuşar. Dolapta 3 gün durur."
+  ]
+}

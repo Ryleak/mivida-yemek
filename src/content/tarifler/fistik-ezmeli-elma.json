@@ -1,0 +1,32 @@
+{
+  "ad": "Fıstık ezmeli elma",
+  "ozet": "Tatlı isteğini keser.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "elma",
+      "miktar": 150
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 25
+    },
+    {
+      "urun": "whey",
+      "miktar": 15
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fıstık ezmesini ve protein tozunu küçük bir kasede karıştır.",
+    "1-2 kaşık suyu azar azar ekle; koyu, sürülebilir krema olunca dur.",
+    "Elmayı yıka, çekirdeğini çıkar, ince dilimle.",
+    "Dilimleri kremaya banarak ye; üstüne tarçın serp."
+  ]
+}

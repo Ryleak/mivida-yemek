@@ -1,0 +1,45 @@
+{
+  "ad": "Fırın mücver",
+  "ozet": "Tek kalıpta.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kabak",
+      "miktar": 600
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "un",
+      "miktar": 80
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 80
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt, fırın kabını yağla.",
+    "Kabağı ve havucu rendele, tuz serp, 10 dakika beklet. Avucunla ya da bezle suyunu iyice sık; mücverin sulu olmasının sebebi budur.",
+    "Dereotunu ince kıy, peyniri ufala.",
+    "Sebze, yumurta, un, peynir ve dereotunu karıştır.",
+    "Kaba dök, üstünü düzelt, yağı gezdir.",
+    "30 dakika, üstü kızarıp ortasına batırdığın kürdan temiz çıkana kadar pişir. 10 dakika dinlendir, sonra kes."
+  ]
+}

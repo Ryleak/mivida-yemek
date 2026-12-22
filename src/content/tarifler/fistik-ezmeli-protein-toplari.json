@@ -1,0 +1,32 @@
+{
+  "ad": "Fıstık ezmeli protein topları",
+  "ozet": "Antrenman çantasına.",
+  "sure": 15,
+  "porsiyon": 5,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 100
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 80
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "bal",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Yulafı robotta 10 saniye çek.",
+    "Fıstık ezmesi, protein tozu ve balı ekle, kaşıkla ya da elinle karıştır.",
+    "Avucunda sıktığında dağılmıyorsa kıvam tamam; dağılıyorsa 1 kaşık su ekle.",
+    "Lokma büyüklüğünde toplar yuvarla; on top çıkar.",
+    "Kapaklı kaba diz, dolapta 30 dakika sertleştir. Dolapta 5 gün durur."
+  ]
+}

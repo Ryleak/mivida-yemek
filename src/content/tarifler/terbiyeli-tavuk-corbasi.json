@@ -1,0 +1,37 @@
+{
+  "ad": "Terbiyeli tavuk çorbası",
+  "ozet": "Ekşili ve kıvamlı.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "limon",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 1,5 litre soğuk su ve tuzla kaynat, köpüğünü al, kısık ateşte 25 dakika haşla.",
+    "Tavuğu çıkar, ortasından kes: içi bembeyaz olmalı. Didikle, suyu süz, tencereye geri koy.",
+    "Bir kasede yoğurt, un, yumurta ve limonun suyunu topaksız çırp.",
+    "Çorbadan 2 kepçe sıcak suyu azar azar, sürekli çırparak terbiyeye ekle; yumurta pişip kesilmesin diye ılıştırırsın.",
+    "Ateşi kıs, terbiyeyi çorbaya ince ince dökerken sürekli karıştır.",
+    "Tavuğu ekle, karıştırarak bir taşım kaynat, ocağı kapat. Karabiberle ye."
+  ]
+}

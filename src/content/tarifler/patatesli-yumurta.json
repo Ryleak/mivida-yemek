@@ -1,0 +1,32 @@
+{
+  "ad": "Patatesli yumurta",
+  "ozet": "Doyuran tava.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 300
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Patatesi soy, 1 cm'lik küpler doğra, kâğıt havluyla kurula. Soğanı ince doğra.",
+    "Tavada yağı orta ateşte ısıt, patatesi tek sıra yay, kapağı kapalı 8 dakika, ara ara çevirerek pişir.",
+    "Kapağı aç, soğanı ekle, 4 dakika patates kızarıp soğan yumuşayana kadar çevir. Tuzla.",
+    "Yumurtaları kır, istersen hafifçe karıştır.",
+    "Ateşi kıs, kapağı kapat, 4-5 dakika, yumurta tamamen katılaşana kadar pişir."
+  ]
+}

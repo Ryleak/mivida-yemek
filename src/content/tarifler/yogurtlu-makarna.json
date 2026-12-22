@@ -1,0 +1,35 @@
+{
+  "ad": "Yoğurtlu makarna",
+  "ozet": "Sarımsaklı yoğurtlu.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "makarna",
+      "miktar": 180
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 250
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında olsun, soğuk yoğurt makarnayı soğutur.",
+    "Bol tuzlu suda makarnayı paketteki süreye göre haşla, süz.",
+    "Makarnayı tabağa al, yoğurdu üstüne dök.",
+    "Tereyağını küçük tavada erit, pul biberi ekle, köpürünce hemen gezdir."
+  ]
+}

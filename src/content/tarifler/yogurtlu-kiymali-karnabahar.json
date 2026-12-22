@@ -1,0 +1,40 @@
+{
+  "ad": "Yoğurtlu kıymalı karnabahar",
+  "ozet": "Hafif, doyurucu.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "karnabahar",
+      "miktar": 400
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Karnabaharı küçük çiçeklere ayır, kaynayan tuzlu suda 8 dakika haşla, süz.",
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp.",
+    "Soğanı ince doğra. Tavada kıymayı ufalayarak 6 dakika, pembelik kalmayana kadar kavur. Soğanı ekle, 3 dakika çevir.",
+    "Karnabaharı ekle, 5 dakika, kenarları hafif kızarana kadar çevir. Tuzla.",
+    "Tabağa al, yoğurdu üstüne dök, toz biber serp."
+  ]
+}

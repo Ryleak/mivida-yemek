@@ -1,0 +1,37 @@
+{
+  "ad": "Patates oturtma fırın",
+  "ozet": "Etsiz tepsi.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 600
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Patatesi soy, yarım cm kalınlığında halka doğra; ince olursa eşit pişer.",
+    "Soğanı ve biberi ince doğra, domatesi rendele.",
+    "Tavada yağın yarısında soğanı ve biberi 4 dakika çevir. Domatesi, tuzu ve yarım su bardağı suyu ekle, 3 dakika pişir.",
+    "Patatesi kalan yağ ve tuzla harmanlayıp fırın kabına balık sırtı diz, sosu üstüne dök.",
+    "Folyoyla kapat, 25 dakika pişir. Folyoyu al, 10 dakika daha pişir. Bıçak kolayca giriyorsa hazır."
+  ]
+}

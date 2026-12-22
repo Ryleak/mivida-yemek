@@ -1,0 +1,37 @@
+{
+  "ad": "Yumurtalı patates salatası",
+  "ozet": "Mayonezsiz.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 500
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Patatesi kabuğuyla soğuk suda kaynat, kısık ateşte 20 dakika, bıçak kolayca girene kadar haşla.",
+    "Yumurtaları kaynayan suya koy, 10 dakika haşla, soğuk suya al; sarısı tam katı olur.",
+    "Patatesi sıcakken soy, küp doğra, soğumaya bırak. Yumurtaları soy, doğra.",
+    "Yoğurt, hardal, kıyılmış dereotu ve tuzu çırp.",
+    "Patates ve yumurtayı sosla nazikçe karıştır.",
+    "Dolapta 15 dakika serinlet. 2 gün durur."
+  ]
+}

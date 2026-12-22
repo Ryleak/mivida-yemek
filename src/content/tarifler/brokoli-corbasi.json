@@ -1,0 +1,37 @@
+{
+  "ad": "Brokoli çorbası",
+  "ozet": "Süzmeden kremsi.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "brokoli",
+      "miktar": 400
+    },
+    {
+      "urun": "patates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sut",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra, patatesi küçük küp doğra, brokoliyi çiçeklere ayır; sapını soyup doğrarsan o da girer.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
+    "Patates ve brokoliyi ekle, 2 dakika çevir.",
+    "800 ml sıcak suyu ekle. Kaynayınca kısık ateşte patates çatalla ezilene kadar 15 dakika pişir.",
+    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
+    "Sütü ekle, ısıt ama kaynatma; süt kesilir. Tuz ve karabiberle ye."
+  ]
+}

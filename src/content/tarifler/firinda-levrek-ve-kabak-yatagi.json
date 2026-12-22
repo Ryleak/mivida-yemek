@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında levrek ve kabak yatağı",
+  "ozet": "Tek kapta, kabağın üstünde pişer.",
+  "sure": 30,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "levrek",
+      "miktar": 180
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "200 °C fırını ısıt. Kabakları ince uzun şeritlere ayır.",
+    "Küçük kenarlı fırın kabında kabakları yarım ölçü yağla yay. 7 dakika önden pişir.",
+    "Kılçığı alınmış levreği kurutup üstüne yerleştir. Kalan yağı sür.",
+    "10 dakika sonra en kalın yerden kontrol etmeye başla. Merkez 63 °C olana kadar sürdür.",
+    "Temiz spatulayla kabağı ve balığı birlikte al. Maydanozla tamamla."
+  ]
+}

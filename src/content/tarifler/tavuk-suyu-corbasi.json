@@ -1,0 +1,33 @@
+{
+  "ad": "Tavuk suyu çorbası",
+  "ozet": "İyi gelen kâse.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 400
+    },
+    {
+      "urun": "sehriye",
+      "miktar": 50
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Tavuğu tencereye koy, 1,5 litre soğuk su ve tuz ekle, kaynat. Köpüğünü kepçeyle al.",
+    "Kapağı aralık, kısık ateşte 30 dakika pişir.",
+    "Tavuğu çıkar. Kemiğe yakın yerini kes: akan su berrak olmalı. Ilıyınca derisini ve kemiğini ayır, didikle.",
+    "Suyu süz, tencereye geri koy. Havucu rendele, şehriyeyle birlikte ekle.",
+    "10 dakika, şehriye yumuşayana kadar kaynat. Tavuğu geri koy, 2 dakika ısıt.",
+    "Limon sıkıp ye; istersen karabiber çek."
+  ]
+}

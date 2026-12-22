@@ -1,0 +1,45 @@
+{
+  "ad": "Ezogelin çorbası",
+  "ozet": "Naneli, koyu.",
+  "sure": 35,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "kirmizi-mercimek",
+      "miktar": 120
+    },
+    {
+      "urun": "bulgur",
+      "miktar": 40
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Mercimek, bulgur ve pirinci süzgeçte su berraklaşana kadar yıka.",
+    "Soğanı ince doğra, tencerede yağın yarısında orta ateşte 4 dakika çevir.",
+    "Salçayı ekle, 1 dakika kokusu çıkana kadar karıştır.",
+    "Tahılları ve 1,5 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte ara ara karıştırarak 25 dakika pişir.",
+    "Mercimek dağılıp çorba koyulaşınca tuzla; çok koyuysa sıcak su ekle.",
+    "Kalan yağı küçük tavada erit, naneyi 10 saniye çevir; kararmasın. Çorbanın üstüne gezdir, limonla ye."
+  ]
+}

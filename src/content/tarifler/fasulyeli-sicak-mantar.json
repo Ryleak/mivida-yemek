@@ -1,0 +1,32 @@
+{
+  "ad": "Fasulyeli sıcak mantar",
+  "ozet": "Ezilen fasulye kendi sosunu yapar.",
+  "sure": 16,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 190
+    },
+    {
+      "urun": "mantar",
+      "miktar": 140
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Konserve sade beyaz fasulyeyi süz, durula. Ispanağı yıka, mantarı dilimle.",
+    "Tavada yağla mantarı suyunu çekene kadar pişir.",
+    "Fasulyeyi üç kaşık suyla ekle. Bir bölümünü spatulayla ezerek sos oluştur.",
+    "Ispanağı ilave et. Yapraklar sönene ve yemek tamamen ısınana kadar karıştır.",
+    "Kıvam koyuysa bir kaşık sıcak suyla aç. Bekletmeden ye."
+  ]
+}

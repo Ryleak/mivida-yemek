@@ -1,0 +1,32 @@
+{
+  "ad": "Peynirli çıtır lavaş",
+  "ozet": "Tavada, yağsız.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 40
+    },
+    {
+      "urun": "kasar",
+      "miktar": 20
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Beyaz peyniri ufala, kaşarı rendele, maydanozu ince kıy, karıştır.",
+    "Lavaşın yarısına yay, öbür yarısını üstüne katla.",
+    "Kuru tavayı kısık-orta ateşte ısıt, lavaşı koy, üstüne spatulayla bastır.",
+    "Her yüzü 2'şer dakika, kızarıp peynir eriyene kadar pişir.",
+    "Üçgen kes, sıcak ye."
+  ]
+}

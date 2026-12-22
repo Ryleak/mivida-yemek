@@ -1,0 +1,32 @@
+{
+  "ad": "Tavuklu siyah pirinç kâsesi",
+  "ozet": "Sote tavuk ve yeşillikle doyurucu bir kâse.",
+  "sure": 45,
+  "porsiyon": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "siyah-pirinc",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Siyah pirinci yıka. 3 katı suyla kaynat, kısık ateşte 35-40 dakika, yumuşayıp hafif diri kalana kadar haşla, süz.",
+    "Bu arada tavuğu 3 cm'lik küpler doğra, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu 3 dakika oynatmadan, çevirip 3-4 dakika daha pişir. Bir parçayı kes: içi beyaz olmalı.",
+    "Yeşilliği yıka, kurula.",
+    "Pirinci kaseye al, tavuğu ve yeşilliği üstüne koy. Limon ya da soya sosu iyi gider."
+  ],
+  "ogun": "ana"
+}

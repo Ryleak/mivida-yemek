@@ -1,0 +1,106 @@
+import { z } from 'zod';
+import type { Durum } from './depo';
+import { birimSemasi } from './katalog';
+import { haftaninGunu, ogunOku, type Kalem, type Ogun } from './program';
+import { partiSemasi, stogaGeriKoy, yeterMi, type Parti } from './stok';
+
+/** Bir günde yapılanlar. */
+export const gunKaydiSemasi = z.looseObject({
+  yenen: z.array(z.string()).optional(),
+  /** Yenenlerden dışarıda yenenler; stoktan düşmez. */
+  disarida: z.array(z.string()).optional(),
+  /** Dışarıda yenen öğün → sayılan besin; tahmin ise programdakinden oranlanmıştır. */
+  disaridaMakro: z
+    .record(
+      z.string(),
+      z.looseObject({
+        kcal: z.number().min(0),
+        protein: z.number().min(0),
+        karb: z.number().min(0),
+        yag: z.number().min(0),
+        tahmin: z.boolean(),
+      }),
+    )
+    .optional(),
+  /** Öğün → stoktan düşülenler; işaret kalkınca geri konur. */
+  dusulen: z.record(z.string(), z.array(partiSemasi)).optional(),
+  /** "öğün adı|satır" → seçilen seçenek. */
+  secim: z.record(z.string(), z.number()).optional(),
+  /** Öğün → bugün pişirilecek tarif. */
+  yemek: z.record(z.string(), z.string()).optional(),
+  /** Öğün → programdakinin yerine yenecekler; stoktan bunlar düşer. */
+  yerine: z
+    .record(
+      z.string(),
+      z.array(
+        z.looseObject({
+          urun: z.string().nullable(),
+          ad: z.string(),
+          birim: birimSemasi,
+          miktar: z.number(),
+        }),
+      ),
+    )
+    .optional(),
+  /** İçilen su, ml. */
+  su: z.number().min(0).optional(),
+  /** "Başka öner" denen yemekler. */
+  gecilen: z.array(z.string()).optional(),
+});
+export type GunKaydi = z.infer<typeof gunKaydiSemasi>;
+
+export const gunKaydi = (d: Durum, tarih: string): GunKaydi => d.gunluk?.[tarih] ?? {};
+
+export const gunYaz = (d: Durum, tarih: string, yeni: Partial<GunKaydi>): Durum => ({
+  ...d,
+  gunluk: { ...d.gunluk, [tarih]: { ...gunKaydi(d, tarih), ...yeni } },
+});
+
+/** Öğünün işaretini kaldırır; stoktan düşülen geri konur. */
+export function yemeyiGeriAl(d: Durum, tarih: string, ogun: string): Durum {
+  const k = gunKaydi(d, tarih);
+  const stok = stogaGeriKoy(d.stok ?? [], k.dusulen?.[ogun] ?? []);
+  return gunYaz({ ...d, stok }, tarih, {
+    yenen: (k.yenen ?? []).filter((x) => x !== ogun),
+    disarida: (k.disarida ?? []).filter((x) => x !== ogun),
+    disaridaMakro: Object.fromEntries(
+      Object.entries(k.disaridaMakro ?? {}).filter(([x]) => x !== ogun),
+    ),
+    dusulen: { ...k.dusulen, [ogun]: [] },
+  });
+}
+
+export type DisaridaMakro = NonNullable<GunKaydi['disaridaMakro']>[string];
+
+/** Öğünü stoktan düşmeden yenmiş sayar; verilirse sayılacak besini de yazar. */
+export function disaridaYe(d: Durum, tarih: string, ogun: string, makro?: DisaridaMakro): Durum {
+  const geri = yemeyiGeriAl(d, tarih, ogun);
+  const k = gunKaydi(geri, tarih);
+  return gunYaz(geri, tarih, {
+    yenen: [...(k.yenen ?? []), ogun],
+    disarida: [...(k.disarida ?? []), ogun],
+    ...(makro && { disaridaMakro: { ...k.disaridaMakro, [ogun]: makro } }),
+  });
+}
+
+export const gununOgunleri = (d: Durum, gun: number): Ogun[] =>
+  ogunOku(d.program?.ogun?.[gun] ?? '');
+
+export const secimAnahtari = (ogun: string, satir: number) => `${ogun}|${satir}`;
+
+export function seciliKalemler(o: Ogun, kayit: GunKaydi): Kalem[] {
+  const yerine = kayit.yerine?.[o.ad];
+  if (yerine) return yerine.map((k) => ({ ...k, ham: '', adaylar: [] }));
+  return o.satirlar.flatMap((s, i) => {
+    const k = s[kayit.secim?.[secimAnahtari(o.ad, i)] ?? 0] ?? s[0];
+    return k ? [k] : [];
+  });
+}
+
+export const eksikler = (stok: Parti[], kalemler: Kalem[], bugun: string): Kalem[] =>
+  kalemler.filter((k) => k.miktar !== null && !yeterMi(stok, { ...k, miktar: k.miktar }, bugun));
+
+export function siradakiOgun(d: Durum, tarih: string): Ogun | undefined {
+  const yenen = gunKaydi(d, tarih).yenen ?? [];
+  return gununOgunleri(d, haftaninGunu(tarih)).find((o) => !yenen.includes(o.ad));
+}

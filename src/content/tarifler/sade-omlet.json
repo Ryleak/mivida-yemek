@@ -1,0 +1,24 @@
+{
+  "ad": "Sade omlet",
+  "ozet": "Üç malzemeyle sabah.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yumurtaları bir tutam tuzla çatalla 30 saniye, köpürene kadar çırp.",
+    "Tavada tereyağını kısık ateşte erit; köpürünce ve kararmadan karışımı dök.",
+    "Kenarları katılaştıkça spatulayla ortaya çek, akan kısmı boşluğa yay.",
+    "Kapağı kapat, 2-3 dakika, üstü tamamen katılaşana kadar tut.",
+    "İkiye katla, tabağa kaydır."
+  ]
+}

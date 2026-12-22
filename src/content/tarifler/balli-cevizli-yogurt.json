@@ -1,0 +1,27 @@
+{
+  "ad": "Ballı cevizli yoğurt",
+  "ozet": "Üç dakikalık tatlı.",
+  "sure": 3,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu kaseye al, bir kaşıkla 10 saniye çırp; pürüzsüz olur.",
+    "Cevizi elinle iri parçala. Vaktin varsa kuru tavada 2 dakika kavur; kokusu çıkar.",
+    "Cevizi serp, balı ince ince gezdir.",
+    "İstersen bir tutam tarçın ekle, hemen ye."
+  ]
+}

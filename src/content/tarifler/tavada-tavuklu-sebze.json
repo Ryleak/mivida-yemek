@@ -1,0 +1,34 @@
+{
+  "ad": "Tavada tavuklu donuk sebze",
+  "ozet": "Doğrama yok denecek kadar az.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 350
+    },
+    {
+      "urun": "karisik-sebze",
+      "miktar": 350
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Geniş tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay. 3 dakika oynatma, çevir, toplam 9 dakika kızart.",
+    "Bir parçayı kes: içi bembeyaz olmalı.",
+    "Donuk sebzeyi çözdürmeden ekle, yüksek ateşte sürekli çevirerek 7 dakika pişir; suyu buharlaşsın.",
+    "Soya sosunu dök, 30 saniye çevir, ocağı kapat. Pilav ya da bulgurla ye."
+  ]
+}

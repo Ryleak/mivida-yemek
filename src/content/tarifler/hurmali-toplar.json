@@ -1,0 +1,28 @@
+{
+  "ad": "Hurmalı toplar",
+  "ozet": "Pişmeden.",
+  "sure": 15,
+  "porsiyon": 5,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "hurma",
+      "miktar": 200
+    },
+    {
+      "urun": "badem",
+      "miktar": 80
+    },
+    {
+      "urun": "kakao",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Hurmaların çekirdeğini çıkar. Kuruysa 10 dakika sıcak suda beklet, süz.",
+    "Bademi robotta iri kum kıvamına gelene kadar çek.",
+    "Hurmayı ve kakaoyu ekle, yapışkan bir hamur olana kadar çek.",
+    "Islak elle lokma büyüklüğünde toplar yuvarla.",
+    "Dolapta 30 dakika sertleştir; kapalı kapta 1 hafta durur."
+  ]
+}

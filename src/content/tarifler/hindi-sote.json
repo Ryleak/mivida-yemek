@@ -1,0 +1,39 @@
+{
+  "ad": "Hindi sote",
+  "ozet": "Hafif et yemeği.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Hindiyi 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı yarım ay, biberi şerit doğra, domatesi rendele.",
+    "Tavayı yüksek ateşte ısıt, yağı koy. Hindiyi tek sıra yay, 3 dakika oynatma, çevir, 3 dakika daha kızart.",
+    "Soğan ve biberi ekle, 4 dakika çevir.",
+    "Domatesi, tuz ve karabiberi ekle, 8 dakika suyu çekilene kadar pişir.",
+    "Bir hindi parçasını kes: içi bembeyaz olmalı. Pilav ya da bulgurla ye."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

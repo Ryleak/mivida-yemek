@@ -1,0 +1,37 @@
+{
+  "ad": "Et sote",
+  "ozet": "Yumuşak kuşbaşı.",
+  "sure": 50,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt havluyla kurula. Soğanı yarım ay, biberi şerit doğra, domatesi rendele.",
+    "Tencereyi yüksek ateşte iyice ısıt, yağı koy. Eti ekle, karıştırma; önce suyunu salar.",
+    "Suyunu çekip hafif kızarana kadar 10 dakika kavur. Tuzu şimdi at.",
+    "1 su bardağı sıcak su ekle, kapağı kapat, kısık ateşte 35 dakika pişir. Su biterse azar azar ekle.",
+    "Et parmakla ezilecek kadar yumuşayınca soğan ve biberi ekle, 5 dakika çevir.",
+    "Domatesi ekle, 5 dakika daha pişir. Pilav ya da bulgurla ye."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "ad": "Airfryer çıtır tavuk",
+  "ozet": "Kızartmadan.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 60
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavuğu kâğıt havluyla kurula, parmak kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yumurtayı bir tutam tuz ve karabiberle derin tabakta çırp.",
+    "Yulafı elinle ya da robotta kabaca ez, galeta unuyla başka bir tabakta karıştır.",
+    "Şeritleri önce yumurtaya, sonra kırıntıya batır; bastırarak yapıştır.",
+    "Airfryer'ı 195 derecede 3 dakika ısıt. Şeritleri tek sıra diz, üstlerine yağı fırçayla sür.",
+    "14 dakika pişir, yarısında çevir. En kalın parçayı kes: içi bembeyaz olmalı, pembelik kalmamalı."
+  ],
+  "alet": "airfryer",
+  "bulasik": 2
+}

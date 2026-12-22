@@ -1,0 +1,37 @@
+{
+  "ad": "Fırında peynirli ekmek",
+  "ozet": "Tepside çıtır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "ekmek",
+      "miktar": 160
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 80
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Ekmeği 1,5 cm kalınlığında dilimle.",
+    "Beyaz peyniri çatalla ez. Rendelenmiş kaşar, yumurta ve ince kıyılmış maydanozla karıştır.",
+    "Harcı dilimlerin üstüne kenarlara kadar sür.",
+    "Pişirme kâğıdı serili tepsiye diz, 10 dakika pişir.",
+    "Üstü kabarıp kızarınca, yumurtalı harç tamamen pişmiş olur. Sıcak ye."
+  ]
+}

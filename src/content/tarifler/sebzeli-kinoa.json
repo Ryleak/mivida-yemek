@@ -1,0 +1,36 @@
+{
+  "ad": "Sebzeli kinoa",
+  "ozet": "Hafif tabak.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kinoa",
+      "miktar": 140
+    },
+    {
+      "urun": "kabak",
+      "miktar": 150
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kinoayı ince süzgeçte iyice yıka; yıkanmazsa acı olur.",
+    "İki katı tuzlu suyla kaynat, kapağı kapalı kısık ateşte 15 dakika pişir, 5 dakika demlendir.",
+    "Bu arada kabağı ve havucu küçük küp doğra.",
+    "Tavada yağı ısıt, havucu 3 dakika çevir. Kabak ve bezelyeyi ekle, 4 dakika diri kalacak kadar çevir, tuzla.",
+    "Kinoayı çatalla havalandırıp sebzeyle karıştır."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Yumurtalı erişte çorbası",
+  "ozet": "Tek kâse akşam yemeği.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "eriste",
+      "miktar": 100
+    },
+    {
+      "urun": "karisik-sebze",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Zencefili rendele.",
+    "700 ml suyu zencefil ve soya sosuyla kaynat.",
+    "Karışık sebzeyi ve erişteyi ekle, 8 dakika, erişte yumuşayana kadar pişir.",
+    "Yumurtaları bir kasede çırp.",
+    "Çorba kaynarken yumurtayı ince ince dök, çatalla yavaşça karıştır; şeritler oluşur.",
+    "4 dakika daha kaynat, yumurta tamamen pişsin. Tadına bak, gerekirse tuz ekle."
+  ]
+}

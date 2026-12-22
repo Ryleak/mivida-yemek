@@ -1,0 +1,46 @@
+{
+  "ad": "Ton balıklı nohut kasesi",
+  "ozet": "Ocak açmadan.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 80
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Nohudu süz, yıka. Ton balığını süz.",
+    "Domatesi ve salatalığı küçük küp doğra.",
+    "Kırmızı soğanı ince doğra, tuzla ovup 1 dakika beklet, sık; acısı gider.",
+    "Hepsini kaseye al, limon, yağ, tuz ve karabiberle karıştır.",
+    "Ton balığını iri parçalar halinde en üste koy."
+  ],
+  "alet": "ocaksiz",
+  "bulasik": 1
+}

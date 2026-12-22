@@ -1,0 +1,42 @@
+{
+  "ad": "Sebzeli kıyma sote",
+  "ozet": "Dolapta ne varsa.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 100
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı yarım ay, biberleri şerit doğra, domatesi küp doğra.",
+    "Tavayı orta-yüksek ateşte ısıt, kıymayı yağsız koy, ufalayarak 6 dakika, suyunu çekip pembelik kalmayana kadar kavur.",
+    "Soğanı ve biberleri ekle, 5 dakika çevir.",
+    "Domates, kimyon ve tuzu ekle, 6 dakika daha pişir.",
+    "Bulgur, pilav ya da lavaşla ye."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

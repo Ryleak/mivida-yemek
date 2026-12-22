@@ -1,0 +1,36 @@
+{
+  "ad": "Kıymalı şehriye çorbası",
+  "ozet": "Tek tencere.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "sehriye",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra.",
+    "Tencerede yağı ısıt, kıymayı ekle, ufalayarak 6 dakika, pembelik kalmayana kadar kavur. Soğanı ekle, 3 dakika çevir.",
+    "Salçayı ekle, 1 dakika karıştır. 1,2 litre sıcak su ve tuzu ekle.",
+    "Kaynayınca şehriyeyi ekle, ara ara karıştırarak 8-10 dakika, şehriye yumuşayana kadar pişir.",
+    "Limon sıkıp ye. Beklerse şehriye suyu çeker; ısıtırken su ekle."
+  ]
+}

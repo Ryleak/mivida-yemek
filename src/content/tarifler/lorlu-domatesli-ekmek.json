@@ -1,0 +1,35 @@
+{
+  "ad": "Lorlu domatesli ekmek",
+  "ozet": "Beş dakikada.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 70
+    },
+    {
+      "urun": "lor",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ekmeği tost makinesinde ya da kuru tavada iki yüzü 2'şer dakika kızart.",
+    "Loru çatalla ezip bir tutam tuzla karıştır, ekmeğe kalın sür.",
+    "Domatesi ince dilimle, üstüne diz.",
+    "Yağı gezdir, kekiği serp, hemen ye."
+  ]
+}

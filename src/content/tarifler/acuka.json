@@ -1,0 +1,40 @@
+{
+  "ad": "Acuka",
+  "ozet": "Ekmeğe sürmelik.",
+  "sure": 8,
+  "porsiyon": 4,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "ceviz",
+      "miktar": 80
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 60
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 30
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 30
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ekmeğin kabuğunu ayır, içini 2 kaşık suyla ıslatıp sık.",
+    "Cevizi robotta 10 saniye çek.",
+    "Ekmeği, biber salçasını, ezilmiş sarımsağı, kimyonu ve yağın çoğunu ekle, 15 saniye daha çek.",
+    "Tadına bak, gerekirse tuz ekle. Kaba al, kalan yağı üstüne gezdir.",
+    "Dolapta kapalı kapta 4 gün durur; bir gece bekleyince tadı oturur."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "ad": "Çoban salata",
+  "ozet": "Her yemeğin yanına.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 50
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Domatesi, salatalığı ve biberi küçük küp doğra; hepsi aynı boyda olsun.",
+    "Soğanı ince doğra, tuzla ovup 2 dakika beklet, suyunu sık; acısı gider.",
+    "Maydanozu ince kıy.",
+    "Hepsini kaseye al. Yağ, limon ve tuzu ekle, karıştır.",
+    "Hemen ye; beklerse domates suyunu salar."
+  ]
+}

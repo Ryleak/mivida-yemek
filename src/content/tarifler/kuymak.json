@@ -1,0 +1,29 @@
+{
+  "ad": "Kuymak",
+  "ozet": "Uzayan peynirle.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "misir-unu",
+      "miktar": 60
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 40
+    },
+    {
+      "urun": "kasar",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Kaşarı rendele ya da küçük doğra. 300 ml suyu ısıt.",
+    "Döküm ya da kalın tabanlı tavada tereyağını kısık ateşte erit.",
+    "Mısır ununu ekle, tahta kaşıkla sürekli karıştırarak 3 dakika, kokusu çıkıp hafif renk alana kadar kavur.",
+    "Sıcak suyu azar azar ekle, her seferde topak kalmayana kadar karıştır. Tuzla.",
+    "Koyulaşınca kaşarı ekle, sürekli karıştır.",
+    "Peynir uzayıp yağ kenarlardan ayrılınca hazır. Tavadan sıcak ye."
+  ]
+}

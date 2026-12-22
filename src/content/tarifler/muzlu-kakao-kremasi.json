@@ -1,0 +1,31 @@
+{
+  "ad": "Muzlu kakao kreması",
+  "ozet": "Şekersiz.",
+  "sure": 5,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 200
+    },
+    {
+      "urun": "avokado",
+      "miktar": 100
+    },
+    {
+      "urun": "kakao",
+      "miktar": 12
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Muzu soy, halkalar kes. Avokadonun içini kaşıkla al.",
+    "Muz, avokado, kakao ve sütü blendere koy.",
+    "1 dakika, pürüzsüz olana kadar çek; arada kenarları sıyır.",
+    "Kaselere al, dolapta 30 dakika soğut."
+  ]
+}

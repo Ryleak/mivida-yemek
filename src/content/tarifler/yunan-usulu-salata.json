@@ -1,0 +1,40 @@
+{
+  "ad": "Yunan usulü salata",
+  "ozet": "İri doğranmış.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 200
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 40
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Domatesi ve salatalığı iri doğra.",
+    "Kırmızı soğanı ince halka doğra.",
+    "Sebzeleri tabağa al, zeytinleri ekle.",
+    "Beyaz peyniri bütün bir dilim olarak ya da iri ufalayarak üstüne koy.",
+    "Yağı gezdir, kekik ve karabiber serp. Peynir tuzlu olduğu için tuzu tadarak ekle."
+  ]
+}

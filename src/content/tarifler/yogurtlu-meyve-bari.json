@@ -1,0 +1,33 @@
+{
+  "ad": "Yoğurtlu meyve barı",
+  "ozet": "Dondurulmuş.",
+  "sure": 15,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "yogurt",
+      "miktar": 400
+    },
+    {
+      "urun": "cilek",
+      "miktar": 120
+    },
+    {
+      "urun": "bal",
+      "miktar": 20
+    },
+    {
+      "urun": "granola",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Tepsiye ya da düz bir kaba pişirme kâğıdı ser.",
+    "Yoğurdu balla çırp.",
+    "Kâğıda 1 cm kalınlığında yay.",
+    "Çileği yıka, dilimle, yoğurdun üstüne diz, granolayı serp, hafifçe bastır.",
+    "Dondurucuda en az 3 saat, tamamen sertleşene kadar beklet.",
+    "Parçalara kır, hemen ye; çabuk erir. Kalanını kapalı kapta dondurucuda sakla."
+  ]
+}

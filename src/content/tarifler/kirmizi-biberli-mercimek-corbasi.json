@@ -1,0 +1,37 @@
+{
+  "ad": "Kırmızı biberli mercimek çorbası",
+  "ozet": "Köz tadında.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "kirmizi-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Mercimeği su berraklaşana kadar yıka.",
+    "Soğanı ve kapya biberi küçük doğra. Tencerede yağda orta ateşte 6 dakika yumuşayana kadar çevir.",
+    "Kimyonu ekle, 30 saniye karıştır.",
+    "Mercimek ve 1,2 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte 20 dakika, mercimek dağılana kadar pişir.",
+    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek. Tuzla.",
+    "Limon sıkıp ye."
+  ]
+}

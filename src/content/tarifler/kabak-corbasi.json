@@ -1,0 +1,40 @@
+{
+  "ad": "Kabak çorbası",
+  "ozet": "Dereotlu hafif.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "kabak",
+      "miktar": 600
+    },
+    {
+      "urun": "patates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kabağı ve patatesi küçük küp, soğanı ince doğra.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir. Kabak ve patatesi ekle, 3 dakika çevir.",
+    "800 ml sıcak su ve tuzu ekle. Kaynayınca kısık ateşte 15 dakika, patates çatalla ezilene kadar pişir.",
+    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
+    "Kaselere al, üstüne bir kaşık yoğurt ve ince kıyılmış dereotu koy."
+  ]
+}

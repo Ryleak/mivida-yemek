@@ -1,0 +1,38 @@
+{
+  "ad": "Kıymalı kabak kavurma",
+  "ozet": "Tek tavada kıyma, kabak ve dereotu.",
+  "sure": 19,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "kabak",
+      "miktar": 220
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Havucu iri rendele, kabağı ince çeyrek ay kes. Dereotunu yıka ve ayır.",
+    "Tavaya yağı sür. Kıymayı geniş yüzeye ince yay. Altı renk alınca spatulayla iri parçalara ayır.",
+    "Havucu ekle ve birkaç dakika karıştır. Tavada boşluk açıp kabağı ilave et.",
+    "Kabağı suyunu salıp hafif yumuşayana kadar pişir. En kalın kıyma parçaları en az 71 °C olsun.",
+    "Ateşten alınca dereotu ekle. Kabağın suyunu fazla bırakmamak için kapağı açık servis et."
+  ]
+}

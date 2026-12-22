@@ -1,0 +1,53 @@
+---
+import { UYGULAMA } from '../../lib/kimlik';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Taban from '../../layouts/Taban.astro';
+import { urunler } from '../../lib/katalog';
+import { miktarYaz } from '../../lib/tarif';
+import { yol } from '../../lib/yol';
+
+export async function getStaticPaths() {
+  const tarifler = await getCollection('tarifler');
+  return tarifler.map((tarif) => ({ params: { id: tarif.id }, props: { tarif } }));
+}
+interface Props {
+  tarif: CollectionEntry<'tarifler'>;
+}
+const { data, id } = Astro.props.tarif;
+---
+
+<Taban baslik={`${data.ad} | ${UYGULAMA.ad}`} aciklama={data.ozet}>
+  <div class="sayfa">
+    <header class="ust">
+      <a href={yol('tarifler/')}>Bütün tarifler</a>
+      <h1>{data.ad}</h1>
+      <p class="soluk">
+        {data.sure} dk, {data.porsiyon} porsiyon
+      </p>
+    </header>
+    <main class="icerik">
+      <a class="dugme" href={yol(`#tarif-${id}`)}>
+        Eksikleri sepete koy
+      </a>
+      <section class="kutu">
+        <h2>Malzemeler</h2>
+        <ul class="malzeme">
+          {data.malzemeler.map((m) => (
+            <li>
+              <span>{urunler[m.urun]?.ad}</span>
+              <b>{miktarYaz(m.urun, m.miktar)}</b>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section class="kutu">
+        <h2>Yapılış</h2>
+        <ol class="adimlar">
+          {data.adimlar.map((a) => (
+            <li>{a}</li>
+          ))}
+        </ol>
+      </section>
+    </main>
+  </div>
+</Taban>

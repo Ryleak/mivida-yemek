@@ -1,0 +1,37 @@
+{
+  "ad": "Çılbır",
+  "ozet": "Sarımsaklı yoğurtla.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu oda sıcaklığına gelsin diye önceden çıkar. Ezilmiş sarımsak ve tuzla karıştır, iki tabağa yay.",
+    "Geniş bir tencerede 4 parmak suyu kaynat, 1 kaşık sirke ekle, ateşi kıs; su hafif fokurdasın.",
+    "Yumurtayı önce bir kaseye kır, sonra suya yavaşça bırak. İkincisini de aynı şekilde.",
+    "Akı ve sarısı tamamen katılaşana kadar 5-6 dakika pişir.",
+    "Kevgirle al, kâğıt havluda süzdür, yoğurdun üstüne koy.",
+    "Tereyağını küçük tavada erit, pul biberi ekle, köpürünce hemen gezdir."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Tavada patates mücveri",
+  "ozet": "Dışı çıtır.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Patatesi soy, rendenin iri yüzüyle rendele.",
+    "Temiz bir beze al, sıkıca bük, suyunu iyice sık; mücverin çıtır olmasının sırrı bu.",
+    "Yumurta, rendelenmiş kaşar, un, tuz ve karabiberle karıştır.",
+    "Yapışmaz tavada yağı kısık-orta ateşte ısıt, harcı yay, kaşıkla bastırarak düzle.",
+    "Kapağı kapalı 7 dakika pişir. Altı kızarınca büyük bir tabağa kaydır, tavayı üstüne kapatıp ters çevir.",
+    "Öbür yüzünü 7 dakika pişir. Dilimle."
+  ]
+}

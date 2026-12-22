@@ -1,0 +1,37 @@
+{
+  "ad": "Ispanaklı börek kolayı",
+  "ozet": "Lavaştan.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 4
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 300
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sut",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt, fırın kabını yağla.",
+    "Ispanağı yıka, ince doğra. Tavada kapağı kapalı 3 dakika söndür, süz, suyunu bastırarak çıkar.",
+    "Peyniri ufala, ıspanakla karıştır.",
+    "Yumurta ve sütü tuzla çırp.",
+    "Kabın dibine 1 lavaş koy, sütlü karışımdan fırçayla sür, ıspanağın üçte birini yay. Aynı şekilde katla; en üstte lavaş kalsın.",
+    "Kalan sütlü karışımı üstüne dök. 25 dakika, üstü kızarana kadar pişir. 10 dakika dinlendir, dilimle."
+  ]
+}

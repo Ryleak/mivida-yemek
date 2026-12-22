@@ -1,0 +1,40 @@
+{
+  "ad": "Patates salatası",
+  "ozet": "Limonlu.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 600
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Patatesi kabuğuyla yıka, üstünü geçecek kadar soğuk suda kaynat. Kısık ateşte 20 dakika, bıçak kolayca girene kadar haşla.",
+    "Süz, sıcakken kabuğunu soy, 2 cm'lik küpler doğra.",
+    "Ilıkken yağ, limon, tuz ve pul biberle karıştır; sıcak patates sosu içine çeker.",
+    "Taze soğanı ve maydanozu ince kıy, ekle.",
+    "Oda sıcaklığında ya da soğuk ye. Dolapta 2 gün durur."
+  ]
+}

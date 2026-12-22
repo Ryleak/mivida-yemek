@@ -1,0 +1,43 @@
+{
+  "ad": "Tavuk sote",
+  "ozet": "Biberli klasik.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı yarım ay, biberleri şerit, domatesi küp doğra.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay. 3 dakika oynatma, çevir, 4 dakika daha kızart.",
+    "Soğan ve biberleri ekle, 4 dakika çevir.",
+    "Domatesi, tuz ve karabiberi ekle, 8 dakika pişir.",
+    "Bir tavuk parçasını kes: içi bembeyaz olmalı. Pilavla ye."
+  ],
+  "alet": "tava",
+  "bulasik": 1
+}

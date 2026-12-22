@@ -1,0 +1,38 @@
+{
+  "ad": "Mezgitli açık ekmek",
+  "ozet": "Kızarmış ekmekte sıcak balık.",
+  "sure": 17,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 170
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "marul",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Ekmeği kuru tavada iki yüzlü kızart. Marulu ve dereotunu yıka, kurut.",
+    "Kılçığı alınmış mezgit filetoyu kurula. Tavayı orta ateşe getir, yağı yay.",
+    "Balığı fazla oynatmadan pişir, bir defa çevir. Merkezi 63 °C’yi görsün.",
+    "Temiz bir çatalla iri parçalar ayır. Kılçıkları yeniden kontrol et.",
+    "Ekmeğe marulu, balığı ve kıyılmış dereotunu yerleştir. Islaklığı bekletmeden ye."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ad": "Airfryer tatlı patates",
+  "ozet": "Baharatlı çubuk.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "tatli-patates",
+      "miktar": 400
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Tatlı patatesi soy, serçe parmağı kalınlığında çubuklar kes; eşit kesersen hepsi birlikte pişer.",
+    "Yağ, toz biber ve bir tutam tuzla harmanla.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt, çubukları tek sıra yay.",
+    "15 dakika pişir, yarısında salla.",
+    "Kenarları kızarıp içi çatalla kolay deliniyorsa hazır. 2 dakika dinlenince çıtırlaşır."
+  ]
+}

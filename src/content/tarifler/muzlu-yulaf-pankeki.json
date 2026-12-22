@@ -1,0 +1,32 @@
+{
+  "ad": "Muzlu yulaf pankeki",
+  "ozet": "Unsuz ve şekersiz.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 50
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Muzu, yumurtaları, yulafı ve tarçını blenderda 30 saniye pürüzsüz olana kadar çek.",
+    "5 dakika dinlendir; yulaf şişer.",
+    "Yapışmaz tavayı kısık-orta ateşte ısıt, birkaç damla yağla sil.",
+    "Kaşıkla küçük yuvarlaklar dök; büyük yaparsan çevirirken dağılır.",
+    "Kenarları matlaşıp altı kızarınca, 2-3 dakika, çevir. Öbür yüzünü 2 dakika pişir."
+  ]
+}

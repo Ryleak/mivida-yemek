@@ -1,0 +1,37 @@
+{
+  "ad": "Pirinçli domates çorbası",
+  "ozet": "Taneli.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 600
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka. Soğanı ince doğra, domatesi rendele.",
+    "Tencerede yağda soğanı orta ateşte 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
+    "Domatesi ekle, 3 dakika pişir.",
+    "1 litre sıcak su ve tuzu ekle. Kaynayınca pirinci ekle.",
+    "Kısık ateşte 15 dakika, pirinç yumuşayana kadar pişir.",
+    "İstersen kaşar ya da kuru naneyle ye."
+  ]
+}

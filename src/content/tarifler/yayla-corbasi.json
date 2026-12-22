@@ -1,0 +1,41 @@
+{
+  "ad": "Yayla çorbası",
+  "ozet": "Yoğurtlu.",
+  "sure": 35,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "yogurt",
+      "miktar": 400
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 60
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka. 1 litre suda tuzla kaynat, kısık ateşte 15 dakika, yumuşayana kadar pişir.",
+    "Bir kasede yoğurt, un ve yumurtayı topaksız çırp.",
+    "Tencereden 2 kepçe sıcak suyu azar azar, sürekli çırparak yoğurda ekle; yoğurt ılınır, çorbada kesilmez.",
+    "Ateşi kıs. Yoğurdu tencereye ince ince dökerken sürekli aynı yöne karıştır.",
+    "Karıştırmaya devam ederek bir taşım kaynat, 2 dakika pişir, ocağı kapat.",
+    "Tereyağını küçük tavada erit, naneyi ekle, köpürünce çorbaya gezdir."
+  ]
+}

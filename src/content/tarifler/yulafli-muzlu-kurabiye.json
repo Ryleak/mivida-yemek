@@ -1,0 +1,33 @@
+{
+  "ad": "Yulaflı muzlu kurabiye",
+  "ozet": "Üç dakikada karışır.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "muz",
+      "miktar": 240
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 150
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 40
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını 180 dereceye ısıt, tepsiye pişirme kâğıdı ser.",
+    "Muzları çatalla püre olana kadar ez; ne kadar olgun, o kadar tatlı.",
+    "Yulaf, kırılmış ceviz ve tarçını ekle, karıştır. 5 dakika beklet; yulaf nemi çeker.",
+    "Kaşıkla tepsiye 12 eşit yığın koy, ıslak kaşıkla yassılt; pişerken yayılmaz.",
+    "15 dakika, kenarları kızarana kadar pişir.",
+    "Tepside 10 dakika soğut; sıcakken kırılır. Kapalı kapta 3 gün durur."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Lavaşta kahvaltı dürümü",
+  "ozet": "Yolda yenir.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "biber",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Biberi küçük, domatesi ince doğra, peyniri ufala.",
+    "Tavada birkaç damla yağla biberi 2 dakika çevir.",
+    "Yumurtaları çırpıp dök, karıştırarak 2-3 dakika tamamen pişir. Kenara al.",
+    "Lavaşın ortasına yumurta, peynir ve domatesi şerit halinde koy.",
+    "Altını katla, sıkıca sar.",
+    "Kuru tavada ek yeri altta, her yüzünü 1 dakika kızart; dürüm kapanır, peynir yumuşar."
+  ]
+}

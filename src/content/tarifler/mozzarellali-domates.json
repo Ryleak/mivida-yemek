@@ -1,0 +1,31 @@
+{
+  "ad": "Mozzarellalı domates",
+  "ozet": "Üç malzeme.",
+  "sure": 5,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 125
+    },
+    {
+      "urun": "roka",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Domatesi ve mozzarellayı 1 cm kalınlığında dilimle.",
+    "Tabağa domates ve peyniri sırayla, birbirinin üstüne hafif binecek şekilde diz.",
+    "Tuz ve karabiber serp.",
+    "Rokayı ortaya koy, yağı gezdir. İstersen birkaç damla nar ekşisi ya da balzamik ekle."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Havuçlu mercimek çorbası",
+  "ozet": "Kavurmadan, tek tencere.",
+  "sure": 25,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "kirmizi-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Mercimeği su berraklaşana kadar yıka.",
+    "Soğanı ve havucu küçük doğra. Tencerede yağda orta ateşte 5 dakika çevir.",
+    "Kimyonu ekle, 30 saniye kokusu çıkana kadar karıştır.",
+    "Mercimeği ve 1 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte 20 dakika, mercimek dağılana kadar pişir.",
+    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek. Tuzla, çok koyuysa sıcak su ekle.",
+    "Limon sıkıp ye; istersen pul biberli yağ gezdir."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Mercimekli cevizli salata",
+  "ozet": "Pişirmeden, tok tutan salata.",
+  "sure": 9,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 200
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 12
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Tam pişmiş yeşil mercimeği süz. Hazır ürünse durula.",
+    "Havucu rendele, salatalığı küp kes. Maydanozu yıka, kurut ve kıy.",
+    "Mercimeğin dörtte birini yağla hafifçe ezerek bağlayıcı bir doku elde et.",
+    "Kalan mercimeği ve sebzeleri dağılmayacak şekilde karıştır.",
+    "Cevizi elinle iri kırıp en son koy. Çok lifli gelirse küçük porsiyonla başla."
+  ]
+}

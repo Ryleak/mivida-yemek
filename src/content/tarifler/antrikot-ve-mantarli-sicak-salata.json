@@ -1,0 +1,34 @@
+{
+  "ad": "Antrikot ve mantarlı sıcak salata",
+  "ozet": "Ilık mantar üstünde ince dilim et.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 150
+    },
+    {
+      "urun": "mantar",
+      "miktar": 130
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Rokayı yıkayıp iyice kurut. Mantarları kalın dilimle. Eti ayrı tahtada kurula.",
+    "Mantarları tavada suyunu çekene kadar sotele ve temiz tabağa al.",
+    "2 cm bütün antrikota yağı sür. Tavada her yüzüne 2–3 dakika verip içini ölç. Merkez 63 °C olana kadar sürdür.",
+    "Temiz tabakta en az üç dakika beklet. Bu sırada mantarları hafif ısıt.",
+    "Eti liflere dik ince kes. Rokayı altta bırak, ılık mantarı ve dilimleri üstüne koy."
+  ]
+}

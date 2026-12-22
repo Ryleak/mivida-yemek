@@ -1,0 +1,38 @@
+{
+  "ad": "Airfryer kıymalı çıtır lavaş",
+  "ozet": "Lahmacun tadı.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 130
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    },
+    {
+      "urun": "biber",
+      "miktar": 30
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Domatesi ve biberi çok ince kıy; iri parça olursa lavaş ıslanır.",
+    "Kıymayı, sebzeyi, salçayı, tuz ve karabiberi elinle 1 dakika yoğur. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Lavaşı hazneye sığacak boyda katla ya da kes. Harcı kenara kadar incecik, eşit kalınlıkta sür.",
+    "Airfryer'ı 190 derecede ısıt, lavaşı yerleştir, 9 dakika pişir.",
+    "Kıymanın en kalın yerine bak: pembelik kalmamalı, kenarlar kızarmış olmalı. Rulo yapıp yeşillikle ye."
+  ]
+}

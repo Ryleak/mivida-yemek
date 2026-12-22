@@ -1,0 +1,39 @@
+{
+  "ad": "Fırında hamsi",
+  "ozet": "Kızartmasız.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hamsi",
+      "miktar": 600
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Hamsilerin başını kopar, karnını parmağınla açıp kılçığını çek, iç organları al, soğuk suda yıka, süz.",
+    "Soğanı ince halka, domatesi yarım ay doğra, tepsiye yay, tuzla.",
+    "Hamsileri balık sırtı üstte, yan yana tek sıra diz. Tuz serp, yağı gezdir.",
+    "20 dakika pişir; et opak olup kılçıktan kolay ayrılmalı.",
+    "Limon sık, sıcak ye."
+  ],
+  "alet": "firin",
+  "bulasik": 1
+}

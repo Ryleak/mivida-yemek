@@ -1,0 +1,34 @@
+{
+  "ad": "Airfryer somon ve kuşkonmaz",
+  "ozet": "On beş dakika.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 320
+    },
+    {
+      "urun": "kuskonmaz",
+      "miktar": 200
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Kuşkonmazın sert alt uçlarını kır; kendiliğinden kırıldığı yerden kopar.",
+    "Somonu kâğıt havluyla kurula. Somonu ve kuşkonmazı yağ, tuz ve karabiberle ov.",
+    "Hazneye pişirme kâğıdı ser, ikisini yan yana tek sıra koy; somon derisi alta gelsin.",
+    "190 derecede 11 dakika pişir.",
+    "Çatalı batır: somon katman katman ayrılıyor ve ortası pembe-mat ise hazır. Limonu sık."
+  ]
+}

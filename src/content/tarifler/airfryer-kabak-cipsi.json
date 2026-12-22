@@ -1,0 +1,32 @@
+{
+  "ad": "Airfryer kabak cipsi",
+  "ozet": "Çıtır dilim.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "kabak",
+      "miktar": 400
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 40
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Kabağı 5 mm kalınlığında halka doğra. Tuzla, 10 dakika beklet, çıkan suyu kâğıt havluyla bastırarak al; ıslak kabak çıtır olmaz.",
+    "Yumurtayı bir tabakta çırp. Galeta unu ile rendelenmiş parmesanı başka tabakta karıştır.",
+    "Dilimleri önce yumurtaya, sonra kırıntıya batır.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Dilimleri tek sıra diz; sığmazsa iki seferde pişir.",
+    "12 dakika pişir, yarısında çevir. Altın rengi olunca al."
+  ]
+}

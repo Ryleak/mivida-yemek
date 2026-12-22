@@ -1,0 +1,36 @@
+{
+  "ad": "Kabaklı yulaf omleti",
+  "ozet": "Yulaf tok tutar, kabak yumuşatır.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 150
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 35
+    },
+    {
+      "urun": "kabak",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Kabağı rendele ve fazla suyunu sık. Yulafı ince öğüt veya ince ezme seç.",
+    "Yumurtayı ve pastörize akı çırp. Yulafı karıştırıp üç dakika şişir.",
+    "Kabağı az yağda tavada çevir. Karışımı üzerine dökerek yüzeyi düzleştir.",
+    "Kısık ateşte kapaklı pişir. Ortasını ölç. En az 71 °C olsun, sıvı kalmasın.",
+    "Bir dakika dinlendirip ikiye katla. Sıcak servis et."
+  ]
+}

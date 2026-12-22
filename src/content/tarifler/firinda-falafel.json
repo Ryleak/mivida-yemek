@@ -1,0 +1,45 @@
+{
+  "ad": "Fırında falafel",
+  "ozet": "Kızartmasız.",
+  "sure": 70,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "nohut",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 4
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Nohudu akşamdan bol suda ıslat. Sabah süz, taze suda kaynat, kısık ateşte 1 saat yumuşayana kadar pişir, süz, kurula.",
+    "Fırını 200 dereceye ısıt.",
+    "Nohut, soğan, maydanoz, sarımsak, kimyon, un ve tuzu robotta kum kıvamına gelene kadar çek; püre olmasın.",
+    "Islak elle lokma büyüklüğünde yuvarla, hafif yassılt.",
+    "Pişirme kâğıdı serili tepsiye diz, yağı fırçayla sür.",
+    "25 dakika pişir, yarısında çevir. İki yüzü kızarınca hazır."
+  ]
+}

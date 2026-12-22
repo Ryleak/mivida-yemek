@@ -1,0 +1,45 @@
+{
+  "ad": "Fasulye piyazı",
+  "ozet": "Haşlanmış fasulyeyle.",
+  "sure": 65,
+  "porsiyon": 3,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "kuru-fasulye",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "sirke",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi akşamdan bol suda ıslat. Sabah suyunu dök, bol taze suda kaynat.",
+    "Kısık ateşte yumuşayana kadar en az 45 dakika pişir; tuzu sonradan at. Süz, soğumaya bırak.",
+    "Yumurtaları kaynayan suya koy, 10 dakika haşla, soğuk suya al, soy, dörde böl.",
+    "Soğanı yarım ay doğra, tuzla ovup 2 dakika beklet, sık; acısı gider. Domatesi küp, maydanozu ince doğra.",
+    "Sirke, yağ ve tuzu çırp. Fasulye, soğan, domates ve maydanozu bununla karıştır.",
+    "Yumurtaları üstüne diz. 10 dakika beklerse fasulye sosu çeker."
+  ]
+}

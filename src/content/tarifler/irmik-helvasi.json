@@ -1,0 +1,37 @@
+{
+  "ad": "İrmik helvası",
+  "ozet": "Kavrulmuş koku.",
+  "sure": 30,
+  "porsiyon": 5,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "irmik",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 60
+    },
+    {
+      "urun": "sut",
+      "miktar": 350
+    },
+    {
+      "urun": "seker",
+      "miktar": 120
+    },
+    {
+      "urun": "badem",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Sütü ve şekeri küçük tencerede ısıt, şeker erisin; kaynamaya yakın tut.",
+    "Geniş tencerede tereyağını kısık ateşte erit. İrmiği ve bademi ekle.",
+    "Tahta kaşıkla sürekli karıştırarak 15 dakika kavur; irmik açık kahve olup kokusu çıkacak. Acele edip ateşi açarsan dibi yanar.",
+    "Ocağı kıs. Sıcak sütü tek seferde, yüzünü geri çekerek dök; çok fışkırır.",
+    "Karıştırarak suyunu çekene kadar 2 dakika pişir.",
+    "Ocağı kapat, kapağın altına kâğıt havlu koyup kapat, 10 dakika demlendir. Çatalla havalandır, ılık ye."
+  ]
+}

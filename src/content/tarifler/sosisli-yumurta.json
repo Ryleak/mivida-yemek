@@ -1,0 +1,27 @@
+{
+  "ad": "Sosisli yumurta",
+  "ozet": "Pazar kahvaltısı.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "sosis",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Sosisi halka doğra.",
+    "Tavada tereyağını orta ateşte erit, sosisi 4 dakika, kenarları kızarana kadar çevir.",
+    "Yumurtaları sosislerin arasına kır, hafif tuzla.",
+    "Ateşi kıs, kapağı kapat, 4-5 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "İzmir köfte",
+  "ozet": "Salçalı fırın.",
+  "sure": 50,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "domates",
+      "miktar": 300
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt.",
+    "Kıymayı galeta unu, tuz ve karabiberle 2 dakika yoğur. Islak elle parmak şeklinde 12 köfte yap. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Patatesi kalın elma dilim doğra. Köfte ve patatesi tepsiye sırayla diz.",
+    "Domatesin bir kısmını halka doğrayıp aralara koy, kalanını rendele.",
+    "Rendelenmiş domates, salça, yağ, tuz ve 1 su bardağı sıcak suyu karıştır, tepsiye dök.",
+    "Üstünü folyoyla kapat, 25 dakika pişir. Folyoyu al, 15 dakika daha, üstü kızarana kadar pişir. Patates çatalla deliniyor, köfte içi pembeliksiz olmalı."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Lorlu ceviz tabağı",
+  "ozet": "Ara öğüne dört dakikalık protein.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Loru tabağa yay, çatalla hafif kabart.",
+    "Cevizi elinle kır, domatesi küçük küp doğra.",
+    "Domatesi ve cevizi lorun üstüne koy, bir tutam tuz serp.",
+    "Yağı gezdir, kekiği parmaklarınla ufalayarak serp."
+  ]
+}

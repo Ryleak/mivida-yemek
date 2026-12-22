@@ -1,0 +1,34 @@
+{
+  "ad": "Airfryer lorlu yumurtalı pizza",
+  "ozet": "Tek kişilik, hızlı.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Domatesi ince halkalar halinde dilimle.",
+    "Lavaşı hazneye çanak gibi yerleştir; kenarları yukarı kalksın ki yumurta akmasın.",
+    "Loru tabana yay, ortasında iki çukur aç, yumurtaları bu çukurlara kır.",
+    "Domatesi kenarlara diz, tuz, karabiber ve istersen kekik serp.",
+    "175 derecede 9 dakika pişir. Yumurtanın akı ve sarısı tamamen katılaşmış olmalı; değilse 2 dakika daha tut."
+  ]
+}

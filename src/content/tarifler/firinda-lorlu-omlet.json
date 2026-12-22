@@ -1,0 +1,35 @@
+{
+  "ad": "Fırında lorlu omlet",
+  "ozet": "Karıştır, fırına ver.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "lor",
+      "miktar": 200
+    },
+    {
+      "urun": "donuk-ispanak",
+      "miktar": 120
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Fırını 180 dereceye ısıt, küçük fırın kabını yağla.",
+    "Ispanağı çözdür, avucunla suyunu iyice sık; su kalırsa omlet sulanır.",
+    "Yumurtaları tuz ve karabiberle çırp.",
+    "Loru, ıspanağı ve rendelenmiş kaşarın yarısını ekle, çatalla karıştır.",
+    "Kaba dök, kalan kaşarı serp.",
+    "24 dakika pişir. Ortası sallanmıyor, bıçak temiz çıkıyorsa hazır. 5 dakika dinlendir, dilimle."
+  ]
+}
