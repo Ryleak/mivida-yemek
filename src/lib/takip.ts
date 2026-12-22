@@ -71,21 +71,35 @@ export const disaridaElle = (kcal: number, protein: number): DisaridaMakro => ({
   tahmin: false,
 });
 
+/** Yenmiş öğünün sayılan besini; eski kayıtta yazılı değilse programdakinden hesaplanır. */
+export function yenenBesini(d: Durum, tarih: string, ad: string): Makro {
+  const kayit = gunKaydi(d, tarih);
+  const yazilan =
+    (kayit.disarida?.includes(ad) ? kayit.disaridaMakro?.[ad] : undefined) ??
+    kayit.yenenMakro?.[ad];
+  if (yazilan) return yazilan;
+  const o = gununOgunleri(d, haftaninGunu(tarih)).find((x) => x.ad === ad);
+  return o ? ogunBesini(o, d, tarih) : { kcal: 0, protein: 0, karb: 0, yag: 0 };
+}
+
+/** Yenmiş ama plan sonradan değiştiği için o günün programında artık olmayan öğünler. */
+export function plandanCikanlar(d: Durum, tarih: string): string[] {
+  const adlar = new Set(gununOgunleri(d, haftaninGunu(tarih)).map((o) => o.ad));
+  return [...new Set(gunKaydi(d, tarih).yenen ?? [])].filter((ad) => !adlar.has(ad));
+}
+
 /**
  * O gün yenen öğünlerin ve plan dışı yenenlerin toplamı. Dışarıda yenen, yazılan değeriyle sayılır; yazılmamışsa
  * programdakiyle. Tahminle sayılan varsa toplam yaklaşıktır.
  */
 export function yenenToplam(d: Durum, tarih: string): Makro & { yaklasik: boolean } {
   const kayit = gunKaydi(d, tarih);
-  const yenen = kayit.yenen ?? [];
   const t: Makro = { kcal: 0, protein: 0, karb: 0, yag: 0 };
   let yaklasik = false;
-  for (const o of gununOgunleri(d, haftaninGunu(tarih))) {
-    if (!yenen.includes(o.ad)) continue;
-    const disarida = kayit.disarida?.includes(o.ad) ?? false;
-    const yazilan = disarida ? kayit.disaridaMakro?.[o.ad] : undefined;
-    if (disarida && (yazilan?.tahmin ?? true)) yaklasik = true;
-    const m = yazilan ?? ogunBesini(o, d, tarih);
+  for (const ad of new Set(kayit.yenen ?? [])) {
+    if (kayit.disarida?.includes(ad) && (kayit.disaridaMakro?.[ad]?.tahmin ?? true))
+      yaklasik = true;
+    const m = yenenBesini(d, tarih, ad);
     t.kcal += m.kcal;
     t.protein += m.protein;
     t.karb += m.karb;

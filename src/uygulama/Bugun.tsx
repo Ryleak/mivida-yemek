@@ -13,9 +13,11 @@ import {
   bardak,
   gunlukMakroHedefi,
   icilenSu,
+  plandanCikanlar,
   suEkle,
   suHedefi,
   suYaz,
+  yenenBesini,
   yenenToplam,
 } from '../lib/takip';
 import Cizim from './Cizim';
@@ -172,7 +174,7 @@ export default function Bugun({
       <ol class="isler">
         {isler.map(({ anahtar, ogun: o, saat }) => {
           const bitti = yendiMi(o);
-          const { kcal } = ogunBesini(o, durum, tarih);
+          const { kcal } = bitti ? yenenBesini(durum, tarih, o.ad) : ogunBesini(o, durum, tarih);
           const yemek = tarifler.find((t) => t.id === kayit.yemek?.[o.ad]);
           const alt = [
             saat,
@@ -218,6 +220,27 @@ export default function Bugun({
             </li>
           );
         })}
+        {plandanCikanlar(durum, tarih).map((ad) => (
+          <li key={`eski:${ad}`} class="is ek">
+            <div class="is-satir">
+              <Cizim urun={null} />
+              <span>
+                <b>{ad}</b>
+                <small>
+                  Planda artık yok · {Math.round(yenenBesini(durum, tarih, ad).kcal)} kcal
+                </small>
+              </span>
+              <button
+                type="button"
+                class="kucuk-dugme"
+                aria-label={`${ad}: işareti kaldır`}
+                onClick={() => isaretiKaldir(p, { ad })}
+              >
+                Sil
+              </button>
+            </div>
+          </li>
+        ))}
         {(kayit.ek ?? []).map((e) => (
           <li key={e.id} class="is ek">
             <div class="is-satir">

@@ -38,6 +38,7 @@ export function yedim({ durum, bugun, degistir }: EkranOzellik, o: Ogun) {
   degistir(
     gunYaz({ ...durum, stok }, bugun, {
       yenen: [...(kayit.yenen ?? []), o.ad],
+      yenenMakro: { ...kayit.yenenMakro, [o.ad]: { ...ogunBesini(o, durum, bugun) } },
       dusulen: { ...kayit.dusulen, [o.ad]: stokFarki(durum.stok ?? [], stok) },
     }),
     eksik.length > 0
@@ -68,7 +69,7 @@ export function MakroSatiri({ makro }: { makro: Makro }) {
   );
 }
 
-export function isaretiKaldir({ durum, bugun, degistir }: EkranOzellik, o: Ogun) {
+export function isaretiKaldir({ durum, bugun, degistir }: EkranOzellik, o: Pick<Ogun, 'ad'>) {
   const disarida = gunKaydi(durum, bugun).disarida?.includes(o.ad) ?? false;
   degistir(
     yemeyiGeriAl(durum, bugun, o.ad),

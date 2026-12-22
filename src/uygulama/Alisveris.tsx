@@ -9,7 +9,7 @@ import {
   type Sepet,
 } from '../lib/alisveris';
 import { miktarYaz } from '../lib/katalog';
-import { stoktanDus } from '../lib/stok';
+import { pisir, yemektenVazgec } from '../lib/bunuYap';
 import Kart from './Kart';
 import Cizim from './Cizim';
 import HizliEkle from './HizliEkle';
@@ -73,27 +73,25 @@ export default function Alisveris(p: EkranOzellik) {
           <h2>Pişireceklerin</h2>
           <ul class="liste">
             {tarifler.map(([id, t]) => {
-              const kalan = Object.fromEntries(tarifler.filter(([x]) => x !== id));
               return (
                 <li key={id} class="pisir">
                   <b>{t.ad}</b>
                   <button
                     type="button"
                     class="kucuk-dugme"
-                    onClick={() => {
-                      const { stok } = stoktanDus(durum.stok ?? [], t.malzemeler, bugun);
+                    onClick={() =>
                       degistir(
-                        { ...durum, stok, sepet: { ...sepet, tarifler: kalan } },
+                        pisir(durum, id, t.malzemeler, bugun),
                         `${t.ad} pişti, stoktan düşüldü.`,
-                      );
-                    }}
+                      )
+                    }
                   >
                     Pişirdim
                   </button>
                   <button
                     type="button"
                     class="kucuk-dugme"
-                    onClick={() => yaz({ tarifler: kalan }, `${t.ad} çıkarıldı.`)}
+                    onClick={() => degistir(yemektenVazgec(durum, id), `${t.ad} çıkarıldı.`)}
                   >
                     Çıkar
                   </button>
@@ -129,7 +127,7 @@ export default function Alisveris(p: EkranOzellik) {
                             yaz({
                               alinan: alinan.has(s.anahtar)
                                 ? [...alinan].filter((a) => a !== s.anahtar)
-                                : [...alinan, s.anahtar],
+                                : [...secili.map((x) => x.anahtar), s.anahtar],
                             })
                           }
                         />

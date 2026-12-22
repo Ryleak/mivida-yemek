@@ -38,6 +38,18 @@ export const gunKaydiSemasi = z.looseObject({
       }),
     )
     .optional(),
+  /** Yenen öğün → işaretlendiği andaki besini; plan sonradan değişse de geçmiş değişmez. */
+  yenenMakro: z
+    .record(
+      z.string(),
+      z.looseObject({
+        kcal: z.number().min(0),
+        protein: z.number().min(0),
+        karb: z.number().min(0),
+        yag: z.number().min(0),
+      }),
+    )
+    .optional(),
   /** Öğün → stoktan düşülenler; işaret kalkınca geri konur. */
   dusulen: z.record(z.string(), z.array(partiSemasi)).optional(),
   /** "öğün adı|satır" → seçilen seçenek. */
@@ -79,6 +91,7 @@ export function yemeyiGeriAl(d: Durum, tarih: string, ogun: string): Durum {
   const k = gunKaydi(d, tarih);
   const stok = stogaGeriKoy(d.stok ?? [], k.dusulen?.[ogun] ?? []);
   return gunYaz({ ...d, stok }, tarih, {
+    yenenMakro: Object.fromEntries(Object.entries(k.yenenMakro ?? {}).filter(([x]) => x !== ogun)),
     yenen: (k.yenen ?? []).filter((x) => x !== ogun),
     disarida: (k.disarida ?? []).filter((x) => x !== ogun),
     disaridaMakro: Object.fromEntries(

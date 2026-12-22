@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { bosDurum, type Durum } from './depo';
 import { haftaOzeti } from './gelisim';
-import { disaridaYe, gunKaydi, yemeyiGeriAl } from './gunluk';
+import { disaridaYe, gunKaydi, gunYaz, yemeyiGeriAl } from './gunluk';
 import {
   disaridaElle,
   disaridaTahmini,
   icilenSu,
+  plandanCikanlar,
   suEkle,
   suHedefi,
   suYaz,
@@ -48,6 +49,21 @@ describe('su', () => {
 });
 
 describe('yenen toplam', () => {
+  it('plan sonradan değişince geçmiş gün değişmez; plandan çıkan öğün geri alınabilir', () => {
+    const makro = { kcal: 400, protein: 30, karb: 20, yag: 10 };
+    const plan = (metin: string): Durum => ({ ...bosDurum(), program: { ogun: { '6': metin } } });
+    const kayit = { yenen: ['Kahvaltı'], yenenMakro: { Kahvaltı: makro } };
+    const ayniAd = gunYaz(plan('Kahvaltı (900 kcal):\n3 yumurta'), BUGUN, kayit);
+    expect(yenenToplam(ayniAd, BUGUN)).toEqual({ ...makro, yaklasik: false });
+    expect(plandanCikanlar(ayniAd, BUGUN)).toEqual([]);
+    const adDegisti = gunYaz(plan('Sabah (900 kcal):\n3 yumurta'), BUGUN, kayit);
+    expect(yenenToplam(adDegisti, BUGUN).kcal).toBe(400);
+    expect(plandanCikanlar(adDegisti, BUGUN)).toEqual(['Kahvaltı']);
+    const geri = yemeyiGeriAl(adDegisti, BUGUN, 'Kahvaltı');
+    expect(yenenToplam(geri, BUGUN).kcal).toBe(0);
+    expect(gunKaydi(geri, BUGUN).yenenMakro).toEqual({});
+  });
+
   it('yalnız yenen öğünleri toplar', () => {
     const d: Durum = {
       ...bosDurum(),
