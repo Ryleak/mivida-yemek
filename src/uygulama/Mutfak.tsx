@@ -1,8 +1,10 @@
 import { useEffect } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
-import { miktarYaz, urunler, YERLER, type Yer } from '../lib/katalog';
-import { grupla, kalanGun, type Grup } from '../lib/stok';
+import { enAzOzeti } from '../lib/ayarOzeti';
+import { urunler, YERLER, type Yer } from '../lib/katalog';
+import { grupla, kalanGun, partiMiktari, type Grup } from '../lib/stok';
 import Cizim from './Cizim';
+import Kart from './Kart';
 import type { EkranOzellik } from './ortak';
 import SktEtiket, { YAKIN_GUN } from './SktEtiket';
 import Tabak from './Tabak';
@@ -48,12 +50,13 @@ export default function Mutfak(p: EkranOzellik & { ekle: () => void }) {
       <button type="button" class="dugme" onClick={p.ekle}>
         Ürün ekle
       </button>
+      <Kart
+        href="#oneri"
+        ikon={<Tabak urunler={['tavuk-gogsu', 'domates', 'pirinc']} />}
+        ad="Ne yesem?"
+        ozet="Evdekilere göre yemek öner"
+      />
       <nav class="kartlar" aria-label="Mutfak">
-        <a href="#oneri">
-          <Tabak urunler={['tavuk-gogsu', 'domates', 'pirinc']} />
-          <b>Ne yesem?</b>
-          <small>Bana öner</small>
-        </a>
         {Object.entries(MUTFAK_YERLERI).map(([k, ad]) => {
           const n = sayi(k);
           return (
@@ -65,6 +68,7 @@ export default function Mutfak(p: EkranOzellik & { ekle: () => void }) {
           );
         })}
       </nav>
+      <Kart href="#ayar/en-az" ad="Hep evde olsun" ozet={enAzOzeti(p.durum)} />
     </>
   );
 }
@@ -97,7 +101,7 @@ export function MutfakYeri(
             <Cizim urun={g.enYakin.urun} oran={g.miktar / g.ilk} />
           </span>
           <b>{g.ad}</b>
-          <small>{miktarYaz(g.miktar, g.enYakin.birim)}</small>
+          <small>{partiMiktari(g.enYakin, g.miktar)}</small>
           <SktEtiket parti={g.enYakin} bugun={bugun} />
         </button>
       ))}
@@ -125,7 +129,7 @@ export function MutfakYeri(
                 <Cizim urun={x.urun} oran={x.miktar / x.ilk} />
                 <span>
                   <b>{x.ad}</b>
-                  <small>{miktarYaz(x.miktar, x.birim)}</small>
+                  <small>{partiMiktari(x, x.miktar)}</small>
                 </span>
                 <SktEtiket parti={x} bugun={bugun} />
               </button>

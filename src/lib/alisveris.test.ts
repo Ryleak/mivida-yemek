@@ -137,3 +137,13 @@ describe('öneri', () => {
     expect(x.adimlar).toEqual(['Doğra', 'Pişir']);
   });
 });
+
+describe('hep evde olsun', () => {
+  it('plana ayrılandan kalan en azın altındaysa eksiği listeye girer', () => {
+    expect(al({ enAz: { yumurta: 6 } })).toMatchObject({ yumurta: [6, expect.any(Number)] });
+    expect(al({ enAz: { yumurta: 6 }, stok: stok('6 yumurta') })).toEqual({});
+    // Yedi günün yedi yumurtası plana gider, altısı evde kalmalı.
+    const l = al({ program: { ogun }, enAz: { yumurta: 6 }, stok: stok('10 yumurta') });
+    expect(l.yumurta?.[0]).toBe(3);
+  });
+});

@@ -51,7 +51,7 @@ export default function ProgramDuzenle({
   const kaydet = () => {
     const ogun = { ...p.ogun };
     for (const g of gunler) ogun[g] = metin.trim();
-    if (degistir({ ...durum, program: { ...p, ogun } }, 'Program kaydedildi.')) kapat();
+    if (degistir({ ...durum, program: { ...p, ogun } }, 'Plan kaydedildi.')) kapat();
   };
 
   return (
@@ -163,7 +163,7 @@ export function ProgramYapistir({ durum, degistir, kapat }: EkranOzellik & { kap
         class="dugme"
         disabled={s.ozet.length === 0}
         onClick={() => {
-          if (degistir({ ...durum, program: s.program }, 'Program kaydedildi.')) kapat();
+          if (degistir({ ...durum, program: s.program }, 'Plan kaydedildi.')) kapat();
         }}
       >
         Kaydet

@@ -7,23 +7,23 @@ import {
   planCoz,
   planDetayi,
   siradakiTarih,
-  sonGunler,
+  planGunu,
 } from './gecmisGun';
-import { haftaninGunu } from './program';
 
 const BUGUN = '2026-12-22'; // salı
 
 describe('geçmiş gün', () => {
-  it('son yedi gün bugünle biter, her biri ayrı bir hafta günüdür', () => {
-    const l = sonGunler(BUGUN);
-    expect(l[0]).toBe('2026-12-16');
-    expect(l.at(-1)).toBe(BUGUN);
-    expect(new Set(l.map(haftaninGunu)).size).toBe(7);
+  it('plan günü tarihle açılır; eski hafta günü adresi sıradaki güne gider', () => {
+    expect(planGunu('2027-01-18', BUGUN)).toBe('2027-01-18');
+    expect(planGunu('4', BUGUN)).toBe('2026-12-24');
+    for (const x of ['2027-01-19', '2026-12-21', 'menu', '7', ''])
+      expect(planGunu(x, BUGUN)).toBe(BUGUN);
   });
 
   it('aralık dışı, gelecek ve bozuk tarih bugün sayılır', () => {
-    expect(gunCoz('2026-12-21', BUGUN)).toBe('2026-12-21');
-    for (const x of ['2026-12-15', '2026-12-23', 'dün', '']) expect(gunCoz(x, BUGUN)).toBe(BUGUN);
+    for (const x of ['2026-12-21', '2025-12-22']) expect(gunCoz(x, BUGUN)).toBe(x);
+    for (const x of ['2025-12-21', '2026-12-23', '2026-11-31', 'dün', ''])
+      expect(gunCoz(x, BUGUN)).toBe(BUGUN);
   });
 
   it('günün adı', () => {

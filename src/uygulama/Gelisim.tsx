@@ -10,6 +10,7 @@ import {
   type Olcu,
   type Olcum,
 } from '../lib/gelisim';
+import { haftaHarcamasi, tlYaz } from '../lib/fiyat';
 import { GUN_KISA, HAFTA } from '../lib/program';
 import type { EkranOzellik } from './ortak';
 import { gunlukMakroHedefi, haftaBesini, suYaz } from '../lib/takip';
@@ -41,6 +42,8 @@ export default function Gelisim(p: EkranOzellik) {
   const hafta = haftaOzeti(durum, bas);
   const onceki = haftaOzeti(durum, haftaBasi(bugun, kaydir - 1));
   const besin = haftaBesini(durum, bas, bugun);
+  const bos = besin.kcal === null && hafta.ogun === 0 && hafta.su === 0;
+  const market = haftaHarcamasi(durum, bas);
   const dolu = OLCU.map(([k, [ad, birim]]) => ({
     k,
     ad,
@@ -89,29 +92,74 @@ export default function Gelisim(p: EkranOzellik) {
             bugun={bugun}
           />
         )}
-        <dl class="makrolar">
-          <div>
-            <dt>Kalori, günlük ort.</dt>
-            <dd>{besin.kcal?.toLocaleString('tr') ?? '-'}</dd>
-          </div>
-          <div>
-            <dt>Protein, günlük ort.</dt>
-            <dd>{besin.protein === null ? '-' : `${besin.protein} g`}</dd>
-          </div>
-          <div>
-            <dt>Yenen öğün</dt>
-            <dd>{hafta.ogun}</dd>
-          </div>
-          <div>
-            <dt>Su, günlük ort.</dt>
-            <dd>{hafta.su > 0 ? suYaz(hafta.su) : '-'}</dd>
-          </div>
-        </dl>
+        {bos ? (
+          <p class="soluk">Bu haftanın kaydı yok. Yediğin öğünü işaretledikçe burası dolar.</p>
+        ) : (
+          <dl class="makrolar">
+            <div>
+              <dt>Kalori, günlük ort.</dt>
+              <dd>{besin.kcal?.toLocaleString('tr') ?? '-'}</dd>
+            </div>
+            <div>
+              <dt>Protein, günlük ort.</dt>
+              <dd>{besin.protein === null ? '-' : `${besin.protein} g`}</dd>
+            </div>
+            <div>
+              <dt>Yenen öğün</dt>
+              <dd>{hafta.ogun}</dd>
+            </div>
+            <div>
+              <dt>Su, günlük ort.</dt>
+              <dd>{hafta.su > 0 ? suYaz(hafta.su) : '-'}</dd>
+            </div>
+          </dl>
+        )}
         {besin.kcal !== null && (
           <p class="soluk">Ortalama yalnız kaydettiğin günlerden; bugün sayılmaz.</p>
         )}
         {(hafta.ogun > 0 || onceki.ogun > 0) && (
           <p class="soluk">Bir önceki hafta: {onceki.ogun} öğün.</p>
+        )}
+      </section>
+
+      <section class="kutu">
+        <h2 class="bolum-baslik">Market</h2>
+        {market.liste.length === 0 ? (
+          <p class="soluk">
+            Bu haftanın market harcaması yok. Alışverişte aldığının fiyatını ya da fişin toplamını
+            yazınca burada görünür.
+          </p>
+        ) : (
+          <>
+            <p class="hedef">
+              <b>{tlYaz(market.tl)}</b>
+            </p>
+            <ul class="liste">
+              {market.liste.map((h) => (
+                <li key={h.id} class="olcum">
+                  <span>
+                    <b>{tarihYaz(h.tarih)}</b>
+                    <small class="soluk">
+                      {tlYaz(h.tl)}, {h.kac} ürün
+                    </small>
+                  </span>
+                  <button
+                    type="button"
+                    class="kucuk-dugme"
+                    aria-label={`${tarihYaz(h.tarih)} harcamasını sil`}
+                    onClick={() =>
+                      degistir(
+                        { ...durum, harcama: (durum.harcama ?? []).filter((x) => x.id !== h.id) },
+                        'Harcama silindi.',
+                      )
+                    }
+                  >
+                    Sil
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </>
         )}
       </section>
 

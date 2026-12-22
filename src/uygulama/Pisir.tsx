@@ -51,7 +51,7 @@ let kalinan = { ogun: '', ...BASTAN };
 /** `bugun` yemeğin seçildiği gündür; ileri bir gün olabilir. `simdi` gerçek bugün. */
 type Ozellik = EkranOzellik & { site: UygulamaTarifi[] | null; ad: string; simdi: string };
 const ogunAdresi = ({ bugun, simdi, ad }: Ozellik) =>
-  bugun === simdi ? adresYap('is', `ogun:${ad}`) : adresYap('ogun', `${haftaninGunu(bugun)}/${ad}`);
+  bugun === simdi ? adresYap('is', `ogun:${ad}`) : adresYap('ogun', `${bugun}/${ad}`);
 const detayi = ({ bugun, simdi, ad }: Ozellik) => planDetayi(bugun, ad, simdi);
 const ogunBul = ({ durum, bugun, ad }: Ozellik) =>
   gununOgunleri(durum, haftaninGunu(bugun)).find((x) => x.ad === ad);
@@ -311,7 +311,7 @@ export function Yemek(p: Ozellik & { id: string }) {
               type="button"
               class="dugme ikincil"
               onClick={() => {
-                if (degistir(yemegiBirak(durum, bugun, o.ad), `${o.ad}: programdaki haline döndü.`))
+                if (degistir(yemegiBirak(durum, bugun, o.ad), `${o.ad}: plandaki haline döndü.`))
                   don(ogunAdresi(p));
               }}
             >

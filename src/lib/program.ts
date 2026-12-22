@@ -23,6 +23,8 @@ export interface Kalem {
   /** Yazılmamışsa null; stoktan düşülmez. */
   miktar: number | null;
   adaylar: string[];
+  /** Artan yemekse bir porsiyonunun besini. */
+  makro?: Makro | undefined;
 }
 export interface Makro {
   kcal: number;

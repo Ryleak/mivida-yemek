@@ -9,29 +9,25 @@ export default function OrnekUyarisi({
 }: EkranOzellik & { temizlenince?: () => void }) {
   if (!durum.ornek) return null;
   return (
-    <section class="kutu" aria-label="Örnek veri">
-      <p>
-        <b>Örnek veriyle geziyorsun.</b> Hazır olunca temizle, kendininkini yaz.
-      </p>
-      <div class="ikili">
-        <button
-          type="button"
-          class="dugme ikincil"
-          onClick={() => {
-            temizlenince?.();
-            degistir(bosDurum(), 'Örnek veri temizlendi.');
-          }}
-        >
-          Temizle
-        </button>
-        <button
-          type="button"
-          class="dugme ikincil"
-          onClick={() => degistir({ ...durum, ornek: undefined }, 'Veriler artık senin.')}
-        >
-          Sürdür
-        </button>
-      </div>
+    <section class="ornek-serit" aria-label="Örnek veri">
+      <b>Örnek veri</b>
+      <button
+        type="button"
+        class="kucuk-dugme"
+        onClick={() => {
+          temizlenince?.();
+          degistir(bosDurum(), 'Örnek veri temizlendi.');
+        }}
+      >
+        Temizle
+      </button>
+      <button
+        type="button"
+        class="kucuk-dugme"
+        onClick={() => degistir({ ...durum, ornek: undefined }, 'Veriler artık senin.')}
+      >
+        Benim olsun
+      </button>
     </section>
   );
 }

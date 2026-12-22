@@ -13,7 +13,7 @@
     // Telefonun üst çubuğu sayfa zeminiyle aynı renkte olsun (tema.css --bg).
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', tema === 'koyu' ? '#10140c' : '#f6f8f1');
+      ?.setAttribute('content', tema === 'koyu' ? '#130f15' : '#f8f6f9');
   };
   uygula();
   // Seçim "Cihaz" ise telefon akşam koyuya geçince uygulama da geçer.

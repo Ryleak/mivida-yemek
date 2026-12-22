@@ -1,9 +1,16 @@
 import { useEffect, useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
-import { hedefOzeti, istememOzeti, planOzeti, saatOzeti, suOzeti } from '../lib/ayarOzeti';
+import {
+  enAzOzeti,
+  hedefOzeti,
+  istememOzeti,
+  planOzeti,
+  saatOzeti,
+  suOzeti,
+} from '../lib/ayarOzeti';
 import { yenebilir } from '../lib/istemem';
 import { urunler } from '../lib/katalog';
-import { gunBasligi, gunCoz, isCoz, planCoz, siradakiTarih } from '../lib/gecmisGun';
+import { gunBasligi, gunCoz, isCoz, planCoz, planGunu } from '../lib/gecmisGun';
 import { siteTarifi, type UygulamaTarifi } from '../lib/oneri';
 import { haftaninGunu } from '../lib/program';
 import type { Parti } from '../lib/stok';
@@ -22,10 +29,13 @@ import Besinler, { BesinSayfasi } from './Besinler';
 import Bilgi, { BilgiKonu, bilgiBasligi } from './Bilgi';
 import Bugun from './Bugun';
 import Bulut, { BulutUyarisi } from './Bulut';
+import AyTakvim from './AyTakvim';
 import BunuYap from './BunuYap';
 import Diyet from './Diyet';
 import Ekle from './Ekle';
+import EnAz from './EnAz';
 import Gelisim from './Gelisim';
+import { gunYaz } from './GunSec';
 import Hatirlaticilar from './Hatirlaticilar';
 import { indir } from './indir';
 import Kabuk, { type Sekme } from './Kabuk';
@@ -38,7 +48,7 @@ import SuAyari from './SuAyari';
 import TabakKur from './TabakKur';
 import Tarifler from './Tarifler';
 import UrunPenceresi from './UrunPenceresi';
-import { geriDon, useAdres } from './useAdres';
+import { geriDon, useAdres, yerineGec } from './useAdres';
 import { useDurum } from './useDurum';
 import Yemediklerim from './Yemediklerim';
 
@@ -76,7 +86,7 @@ const EKRANLAR = {
   tarifler: { ad: 'Tarifler' },
   /** Bugünün ya da son günlerin tek öğünü; detay: "ogun:Öğle", "2026-12-21/ogun:Öğle". */
   is: { ad: 'Bugün', ust: 'bugun' },
-  /** Bir günün tek öğünü; detay: "5/Öğle". */
+  /** Bir günün tek öğünü; detay: "2026-12-24/Öğle". */
   ogun: { ad: 'Öğün', ust: 'ogunler' },
   /** Öğüne yemek seçimi; detay: "Öğle". */
   pisir: { ad: 'Yemek seç', ust: 'bugun' },
@@ -103,18 +113,12 @@ type Ekran = keyof typeof EKRANLAR;
 const AYARLAR: Record<string, string> = {
   su: 'Su',
   plan: 'Haftayı yapıştır',
+  'en-az': 'Hep evde olsun',
   saatler: 'Öğün saatleri',
   takvim: 'Son kullanma tarihleri',
   yedek: 'Yedek',
   bulut: 'Buluta otomatik kayıt',
 };
-
-const gunAdi = (tarih: string) =>
-  new Date(`${tarih}T00:00:00`).toLocaleDateString('tr', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-  });
 
 /** "#tarif-<kimlik>" tarifler ekranının üstünde pencere açar. */
 const TARIF = '#tarif-';
@@ -145,6 +149,7 @@ export default function Uygulama() {
   const [ekleAcik, setEkleAcik] = useState(false);
   const [secili, setSecili] = useState<string[] | null>(null);
   const [istemem, setIstemem] = useState(false);
+  const [takvimAcik, setTakvimAcik] = useState(false);
 
   // Yenmeyen malzemesi olan tarif hiçbir ekranda önerilmez.
   const oneri = site && yenebilir(site, durum.istemem);
@@ -157,18 +162,27 @@ export default function Uygulama() {
   const [tur = '', ...kalan] = detay.split('/');
   const is = isCoz(detay, bugun);
   const secim = planCoz(ekran === 'yemek' ? kalan.join('/') : detay, bugun);
-  // Bakılan gün: Bugün ekranında son yedi günden, planda önümüzdeki yedi günden biri.
+  // Bakılan gün: geçmiş ve bugün Bugün ekranında, bugün ve sonrası planda açılır.
   const tarih =
     ekran === 'is'
       ? is.tarih
       : ekran === 'pisir' || ekran === 'yemek'
         ? secim.tarih
-        : ekran === 'ogun'
-          ? siradakiTarih(bugun, Number(tur))
+        : ekran === 'ogun' || ekran === 'ogunler'
+          ? planGunu(tur, bugun)
           : gunCoz(detay, bugun);
   // Öğün sayfasında açılan öğünün adı.
   const detayAdi = ekran === 'is' ? is.ogun : ekran === 'ogun' ? kalan.join('/') : secim.ogun;
-  const gun = ekran === 'ogun' ? Number(tur) : haftaninGunu(tarih);
+  const gun = haftaninGunu(tarih);
+  // Gün gezmek geri tuşunu doldurmasın; bugün hangi ekrandaysa orada kalır.
+  const gunAc = (t: string) =>
+    yerineGec(
+      t > bugun || (t === bugun && ekran === 'ogunler')
+        ? adresYap('ogunler', t)
+        : t === bugun
+          ? '#bugun'
+          : adresYap('bugun', t),
+    );
   const baslik =
     (ekran === 'is' || ekran === 'ogun'
       ? detayAdi
@@ -187,13 +201,13 @@ export default function Uygulama() {
                   : '') || bilgi.ad;
   const geri =
     ekran === 'ogun'
-      ? adresYap('ogunler', tur)
+      ? adresYap('ogunler', tarih)
       : ekran === 'is' && tarih !== bugun
         ? adresYap('bugun', tarih)
         : ekran === 'pisir'
           ? tarih === bugun
             ? adresYap('is', `ogun:${detayAdi}`)
-            : adresYap('ogun', `${gun}/${detayAdi}`)
+            : adresYap('ogun', `${tarih}/${detayAdi}`)
           : ekran === 'yemek'
             ? adresYap('pisir', kalan.join('/'))
             : bilgi.ust && `#${bilgi.ust}`;
@@ -209,22 +223,23 @@ export default function Uygulama() {
         aktif={sekme ?? ekran}
         baslik={baslik}
         ustYazi={
-          ekran === 'bugun' || ekran === 'is' || ekran === 'ogun' || ekran === 'pisir'
-            ? gunAdi(tarih)
-            : undefined
+          ['bugun', 'ogunler', 'is', 'ogun', 'pisir'].includes(ekran) ? gunYaz(tarih) : undefined
         }
         geri={geri}
         bildirim={bildirim}
         geriAl={degistir}
+        takvimAc={ekran === 'bugun' || ekran === 'ogunler' ? () => setTakvimAcik(true) : undefined}
       >
         {ekran === 'bugun' && (
           <>
             <KurtarmaUyarisi bugun={bugun} />
             <BulutUyarisi {...ortak} />
-            <Bugun {...ortak} site={oneri} tarih={tarih} />
+            <Bugun {...ortak} site={oneri} tarih={tarih} gunAc={gunAc} />
           </>
         )}
-        {ekran === 'ogunler' && <Ogunler {...ortak} site={oneri} detay={detay} />}
+        {ekran === 'ogunler' && (
+          <Ogunler {...ortak} site={oneri} tarih={tarih} menuAcik={tur === 'menu'} gunAc={gunAc} />
+        )}
         {(ekran === 'is' || ekran === 'ogun') && (
           <OgunSayfasi
             {...ortak}
@@ -287,6 +302,14 @@ export default function Uygulama() {
                 ikon="M9 4h6v3H9zM9 5H6v15h12V5h-3M9 12h6M9 16h4"
               />
             </AyarGrubu>
+            <AyarGrubu baslik="Alışveriş">
+              <AyarSatiri
+                href="#ayar/en-az"
+                ad="Hep evde olsun"
+                deger={enAzOzeti(durum)}
+                ikon="M4 10l8-6 8 6v10H4zM9 20v-6h6v6"
+              />
+            </AyarGrubu>
             <AyarGrubu baslik="Hatırlatma">
               <AyarSatiri
                 href="#ayar/saatler"
@@ -307,6 +330,7 @@ export default function Uygulama() {
         {ekran === 'ayar' && detay === 'plan' && (
           <ProgramYapistir {...ortak} kapat={() => geriDon('#ayarlar')} />
         )}
+        {ekran === 'ayar' && detay === 'en-az' && <EnAz {...ortak} />}
         {ekran === 'ayar' && detay === 'saatler' && <Hatirlaticilar {...ortak} />}
         {ekran === 'ayar' && detay === 'yedek' && <YedekAyari {...ortak} />}
         {ekran === 'ayar' && detay === 'bulut' && <Bulut {...ortak} />}
@@ -330,13 +354,21 @@ export default function Uygulama() {
           </section>
         )}
       </Kabuk>
+      {takvimAcik && (
+        <AyTakvim
+          durum={durum}
+          bugun={bugun}
+          secili={tarih}
+          sec={gunAc}
+          kapat={() => setTakvimAcik(false)}
+        />
+      )}
       {istemem && <Yemediklerim {...ortak} site={site} kapat={() => setIstemem(false)} />}
       {ekleAcik && <Ekle {...ortak} kapat={() => setEkleAcik(false)} />}
       {secili && (
         <UrunPenceresi
           partiler={stok.filter((p) => secili.includes(p.id))}
-          stok={stok}
-          bugun={bugun}
+          {...ortak}
           yaz={stokYaz}
           kapat={() => setSecili(null)}
         />

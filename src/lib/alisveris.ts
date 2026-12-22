@@ -23,6 +23,10 @@ export const sepetSemasi = z.looseObject({
   /** Markette sepete konanlar. */
   alinan: z.array(z.string()).optional(),
   gun: z.number().int().min(1).max(14).optional(),
+  /** Alınan satır → ödenen tutar; ürünler mutfağa girince kaydedilir. */
+  fiyat: z.record(z.string(), z.number().positive()).optional(),
+  /** Fişin toplamı; yazılırsa tek tek tutarların yerine geçer. */
+  fis: z.number().positive().optional(),
 });
 export type Sepet = z.infer<typeof sepetSemasi>;
 
@@ -92,7 +96,14 @@ export function alisverisListesi(durum: Durum, bugun: string): SepetSatiri[] {
     const gun = gunEkle(bugun, i);
     const kayit = gunKaydi(durum, gun);
     for (const o of gununOgunleri(durum, haftaninGunu(gun)))
-      if (!kayit.yenen?.includes(o.ad)) dus(ihtiyacYap(seciliKalemler(o, kayit)), gun, 'Program');
+      // Artan yemek dolaptadır, marketten alınmaz.
+      if (!kayit.yenen?.includes(o.ad))
+        dus(ihtiyacYap(seciliKalemler(o, kayit).filter((k) => !k.makro)), gun, 'Planından');
+  }
+  // Planın ihtiyacı ayrıldıktan sonra kalan, evde hep olması istenenden azsa aradaki fark alınır.
+  for (const [urun, miktar] of Object.entries(durum.enAz ?? {})) {
+    const u = urunler[urun];
+    if (u) dus([{ urun, ad: u.ad, birim: u.birim, miktar }], bugun, 'Hep evde olsun');
   }
   for (const k of sepet.elle ?? []) ekle(k, 'Sen ekledin', true);
 

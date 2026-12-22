@@ -14,6 +14,7 @@ import {
 } from '../lib/oneri';
 import { HIZLI_DK } from '../lib/bunuYap';
 import { proteinKaynagi, type Protein } from '../lib/protein';
+import { porsiyonTutari, tlYaz } from '../lib/fiyat';
 import { favoriTabaklar, tabakCoz } from '../lib/tabak';
 import { OGUN_TURLERI, type OgunTuru } from '../lib/tarif';
 import { turdeMi, YEMEK_TURLERI, type YemekTuru } from '../lib/yemekTuru';
@@ -26,12 +27,11 @@ import { geriDon } from './useAdres';
 import Yapilis from './Yapilis';
 
 const SUZGECLER = {
-  hepsi: 'Hepsi',
   evde: 'Evdekilerle',
   az: '1-2 eksikle',
   favori: 'Favoriler',
 };
-type Suzgec = keyof typeof SUZGECLER;
+type Suzgec = keyof typeof SUZGECLER | 'hepsi';
 const SAYFA = 20;
 
 export default function Tarifler(
@@ -148,14 +148,14 @@ export default function Tarifler(
         >
           {HIZLI_DK} dakikada
         </button>
-        {(Object.keys(SUZGECLER) as Suzgec[]).map((k) => (
+        {(Object.keys(SUZGECLER) as (keyof typeof SUZGECLER)[]).map((k) => (
           <button
             key={k}
             type="button"
             class="cip"
             aria-pressed={k === suzgec}
             onClick={() => {
-              setSuzgec(k);
+              setSuzgec(k === suzgec ? 'hepsi' : k);
               setKac(SAYFA);
             }}
           >
@@ -312,6 +312,7 @@ function TarifPenceresi({
     bugun,
   );
   const favoriler = durum.favoriler ?? [];
+  const lira = porsiyonTutari(durum, malzemeler, kisi);
   const kapat = () => geriDon('#tarifler');
 
   return (
@@ -321,6 +322,7 @@ function TarifPenceresi({
       </div>
       <p class="soluk">
         {t.sure} dk. {t.ozet}
+        {lira !== null && ` Porsiyonu yaklaşık ${tlYaz(lira)}.`}
       </p>
       <div class="adim">
         <button type="button" aria-label="Azalt" onClick={() => setKisi(Math.max(1, kisi - 1))}>

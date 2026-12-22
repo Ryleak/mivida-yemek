@@ -139,46 +139,47 @@ export default function BunuYap(
             )}
           </>
         )}
-        {!secilen && (
-          <>
-            <div class="cipler">
-              {([null, ...Object.keys(ALETLER)] as (Alet | null)[]).map((k) => (
-                <button
-                  key={k ?? ''}
-                  type="button"
-                  class="cip"
-                  aria-pressed={(alet ?? null) === k}
-                  onClick={() =>
-                    degistir({ ...durum, yemek: { ...durum.yemek, alet: k ?? undefined } })
-                  }
-                >
-                  {k ? ALETLER[k] : 'Fark etmez'}
-                </button>
-              ))}
+      </section>
+      {!secilen && (
+        <section class="kutu">
+          <h2>Ne tür olsun?</h2>
+          <div class="cipler">
+            {([null, ...Object.keys(ALETLER)] as (Alet | null)[]).map((k) => (
               <button
+                key={k ?? ''}
                 type="button"
                 class="cip"
-                aria-pressed={durum.yemek?.hizli ?? false}
+                aria-pressed={(alet ?? null) === k}
                 onClick={() =>
-                  degistir({ ...durum, yemek: { ...durum.yemek, hizli: !durum.yemek?.hizli } })
+                  degistir({ ...durum, yemek: { ...durum.yemek, alet: k ?? undefined } })
                 }
               >
-                {HIZLI_DK} dakika
+                {k ? ALETLER[k] : 'Fark etmez'}
               </button>
-            </div>
-            <ProteinSec
-              deger={durum.yemek?.kaynak ?? null}
-              sec={(k) => degistir({ ...durum, yemek: { ...durum.yemek, kaynak: k ?? undefined } })}
-            />
-            <button type="button" class="dugme sade" onClick={() => setPlanAcik(true)}>
-              {PLAN_GUN} günün yemeğini seç
+            ))}
+            <button
+              type="button"
+              class="cip"
+              aria-pressed={durum.yemek?.hizli ?? false}
+              onClick={() =>
+                degistir({ ...durum, yemek: { ...durum.yemek, hizli: !durum.yemek?.hizli } })
+              }
+            >
+              {HIZLI_DK} dakika
             </button>
-            <button type="button" class="dugme sade" onClick={() => setIstememAcik(true)}>
-              Yemediklerim{istemem > 0 && ` (${istemem})`}
-            </button>
-          </>
-        )}
-      </section>
+          </div>
+          <ProteinSec
+            deger={durum.yemek?.kaynak ?? null}
+            sec={(k) => degistir({ ...durum, yemek: { ...durum.yemek, kaynak: k ?? undefined } })}
+          />
+          <button type="button" class="dugme ikincil" onClick={() => setPlanAcik(true)}>
+            {PLAN_GUN} günün yemeğini seç
+          </button>
+          <button type="button" class="dugme ikincil" onClick={() => setIstememAcik(true)}>
+            Yemediklerim{istemem > 0 && ` (${istemem})`}
+          </button>
+        </section>
+      )}
       {istememAcik && <Yemediklerim {...p} site={p.hepsi} kapat={() => setIstememAcik(false)} />}
       {pisti && secilen && (
         <PisirdimPencere

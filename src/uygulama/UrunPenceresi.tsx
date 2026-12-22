@@ -1,22 +1,22 @@
 import { useEffect } from 'preact/hooks';
-import { YERLER, yerSemasi } from '../lib/katalog';
+import { miktarYaz, urunler, YERLER, yerSemasi } from '../lib/katalog';
 import { miktarAdimi } from '../lib/ayristir';
 import { partiDegistir, yerDegistir, type Parti } from '../lib/stok';
 import Cizim from './Cizim';
 import MiktarGirdi from './MiktarGirdi';
 import Pencere from './Pencere';
+import type { EkranOzellik } from './ortak';
 import SktEtiket from './SktEtiket';
 
 export default function UrunPenceresi({
   partiler,
-  stok,
+  durum,
   bugun,
+  degistir,
   yaz,
   kapat,
-}: {
+}: EkranOzellik & {
   partiler: Parti[];
-  stok: Parti[];
-  bugun: string;
   yaz: (yeni: Parti[], metin?: string) => boolean;
   kapat: () => void;
 }) {
@@ -25,6 +25,18 @@ export default function UrunPenceresi({
     if (!ilk) kapat();
   }, [ilk, kapat]);
   if (!ilk) return null;
+  const stok = durum.stok ?? [];
+  const id = ilk.urun;
+  const urun = id ? urunler[id] : undefined;
+  const enAz = id ? durum.enAz?.[id] : undefined;
+  const enAzYaz = (n: number | undefined, metin?: string) => {
+    if (!id) return;
+    const kalan = Object.entries(durum.enAz ?? {}).filter(([k]) => k !== id);
+    degistir(
+      { ...durum, enAz: Object.fromEntries(n === undefined ? kalan : [...kalan, [id, n]]) },
+      metin,
+    );
+  };
 
   const degis = (p: Parti, yeni: Partial<Parti>) => {
     const bitti = yeni.miktar !== undefined && yeni.miktar <= 0;
@@ -42,7 +54,7 @@ export default function UrunPenceresi({
             <MiktarGirdi
               ad={p.ad}
               miktar={p.miktar}
-              birim={p.birim}
+              birim={p.yemek ? 'porsiyon' : p.birim}
               adim={miktarAdimi(p)}
               yap={(miktar) => degis(p, { miktar })}
             />
@@ -82,6 +94,45 @@ export default function UrunPenceresi({
           </section>
         );
       })}
+      {id && urun && (
+        <section class="parti">
+          <h3>Hep evde olsun</h3>
+          {enAz === undefined ? (
+            <>
+              <p class="soluk">Azalınca alışveriş listene kendiliğinden girer.</p>
+              <button
+                type="button"
+                class="dugme ikincil"
+                onClick={() =>
+                  enAzYaz(urun.paket, `${urun.ad}: en az ${miktarYaz(urun.paket, urun.birim)}.`)
+                }
+              >
+                En az {miktarYaz(urun.paket, urun.birim)} olsun
+              </button>
+            </>
+          ) : (
+            <>
+              <p class="soluk">En az bu kadar olsun:</p>
+              <MiktarGirdi
+                ad={`${urun.ad} en az`}
+                miktar={enAz}
+                birim={urun.birim}
+                adim={miktarAdimi({ urun: id, birim: urun.birim })}
+                yap={(n) => {
+                  if (n > 0) enAzYaz(n);
+                }}
+              />
+              <button
+                type="button"
+                class="kucuk-dugme"
+                onClick={() => enAzYaz(undefined, `${urun.ad} artık takip edilmiyor.`)}
+              >
+                Takibi bırak
+              </button>
+            </>
+          )}
+        </section>
+      )}
     </Pencere>
   );
 }

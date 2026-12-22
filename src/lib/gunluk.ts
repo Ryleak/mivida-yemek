@@ -66,6 +66,15 @@ export const gunKaydiSemasi = z.looseObject({
           ad: z.string(),
           birim: birimSemasi,
           miktar: z.number(),
+          /** Artan yemekse bir porsiyonunun besini. */
+          makro: z
+            .object({
+              kcal: z.number().min(0),
+              protein: z.number().min(0),
+              karb: z.number().min(0),
+              yag: z.number().min(0),
+            })
+            .optional(),
         }),
       ),
     )

@@ -2,7 +2,19 @@ import { describe, expect, it } from 'vitest';
 import { bosDurum, disaAktar, iceAktar, type Durum } from './depo';
 import { makroHesapla, yenir } from './diyet';
 import { urunler } from './katalog';
-import { ekAra, ekElle, ekSec, ekSil, ekYe, mutfaktaVar, porsiyon, sonEkler } from './ekYemek';
+import {
+  ekAra,
+  ekElle,
+  ekSec,
+  ekSil,
+  ekYe,
+  mutfaktaVar,
+  porsiyon,
+  sikEkler,
+  dunkuEkler,
+  ekTekrarla,
+  sonEkler,
+} from './ekYemek';
 import { gunKaydi } from './gunluk';
 import type { Parti } from './stok';
 import { yenenToplam } from './takip';
@@ -103,5 +115,25 @@ describe('ek yemek: kayıt', () => {
   it('yedekten aynen döner', () => {
     const d = ekYe(stoklu(badem(100)), BUGUN, ekSec('badem', 30), true, 'e1');
     expect(iceAktar(disaAktar(d))).toEqual(d);
+  });
+});
+
+describe('ek yemek: tekrar', () => {
+  const DUN = '2026-12-21';
+  const once = ['2026-12-19', '2026-12-20', DUN].reduce(
+    (d, g) => ekYe(d, g, ekSec('badem', 30), false),
+    ekElle(stoklu(badem(100)), DUN, { ad: 'Poğaça', kcal: 300, protein: 6 }),
+  );
+
+  it('dünküler ve sık yenenler; bugün yazılan yeniden önerilmez', () => {
+    expect(sikEkler(once, BUGUN)[0]?.urun).toBe('badem');
+    expect(dunkuEkler(once, BUGUN).map((e) => e.ad)).toEqual(['Poğaça', 'Badem']);
+    const s = ekTekrarla(once, BUGUN, dunkuEkler(once, BUGUN));
+    expect(dunkuEkler(s, BUGUN)).toEqual([]);
+    expect(sikEkler(s, BUGUN)).toEqual([]);
+    expect(yenenToplam(s, BUGUN)).toEqual(yenenToplam(once, DUN));
+    // Evde olan düşer, dünün kaydı değişmez.
+    expect(s.stok?.[0]?.miktar).toBe(70);
+    expect(gunKaydi(s, DUN)).toEqual(gunKaydi(once, DUN));
   });
 });

@@ -1,6 +1,7 @@
 import type { Durum } from './depo';
 import { hatirlaticilar } from './hatirlatici';
 import { GRUPLAR } from './istemem';
+import { urunler } from './katalog';
 import { bardak, gunlukMakroHedefi, suHedefi, suYaz } from './takip';
 import { gunFarki } from './tarih';
 
@@ -17,6 +18,12 @@ export function istememOzeti(d: Durum): string {
   const n = d.istemem?.urunler?.length ?? 0;
   const l = [...gruplar, ...(n > 0 ? [`${n} yiyecek`] : [])];
   return l.length > 0 ? l.join(', ') : 'Seçilmedi';
+}
+
+export function enAzOzeti(d: Durum): string {
+  const l = Object.keys(d.enAz ?? {}).flatMap((id) => urunler[id]?.ad ?? []);
+  if (l.length === 0) return 'Seçilmedi';
+  return l.length > 3 ? `${l.slice(0, 3).join(', ')} ve ${l.length - 3} ürün` : l.join(', ');
 }
 
 export const suOzeti = (d: Durum): string => `Günde ${suYaz(suHedefi(d))}, bardak ${bardak(d)} ml`;

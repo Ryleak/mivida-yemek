@@ -8,10 +8,12 @@ import {
   VARSAYILAN_GUN,
   type Sepet,
 } from '../lib/alisveris';
+import { bilinenTutar, harcamaYaz, tutar, tlYaz } from '../lib/fiyat';
 import { miktarYaz } from '../lib/katalog';
 import { yemektenVazgec } from '../lib/bunuYap';
 import Kart from './Kart';
 import Cizim from './Cizim';
+import FiyatGirdi from './FiyatGirdi';
 import HizliEkle from './HizliEkle';
 import type { UygulamaTarifi } from '../lib/oneri';
 import { tabakCoz } from '../lib/tabak';
@@ -32,7 +34,7 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
 
   const mutfagaKoy = () =>
     degistir(
-      alinaniYerlestir(durum, secili, bugun),
+      alinaniYerlestir(harcamaYaz(durum, secili, bugun), secili, bugun),
       `${secili.length} ürün yerine kondu. Tarihlerini paketten kontrol et.`,
     );
   const paylas = async () => {
@@ -48,6 +50,12 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
     }
   };
 
+  const fiyatYaz = (anahtar: string, tl: number | null) => {
+    const kalan = Object.entries(sepet.fiyat ?? {}).filter(([k]) => k !== anahtar);
+    yaz({ fiyat: Object.fromEntries(tl === null ? kalan : [...kalan, [anahtar, tl]]) });
+  };
+  const toplam = tutar(durum, liste);
+  const alinanTutar = tutar(durum, secili);
   const gun = sepet.gun ?? VARSAYILAN_GUN;
   const reyonlar = [...new Set(liste.map((s) => s.reyon))];
   const tarifler = Object.entries(sepet.tarifler ?? {});
@@ -119,7 +127,7 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
         <section class="kutu">
           <h2>Alacak bir şey yok</h2>
           <p class="soluk">
-            Eksikler öğün programından ve seçtiğin tariflerden kendiliğinden çıkar. Dilersen elle de
+            Eksikler öğün planından ve seçtiğin tariflerden kendiliğinden çıkar. Dilersen elle de
             ekle.
           </p>
         </section>
@@ -178,6 +186,53 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
               </ul>
             </div>
           ))}
+          {toplam.bilinen > 0 && (
+            <p class="fis-toplam">
+              <span>
+                {toplam.bilinen < liste.length ? 'Fiyatı bilinenler' : 'Yaklaşık toplam'}
+                {toplam.bilinen < liste.length && (
+                  <small>
+                    {liste.length} üründen {toplam.bilinen} tanesi
+                  </small>
+                )}
+              </span>
+              <b>{tlYaz(toplam.tl)}</b>
+            </p>
+          )}
+        </section>
+      )}
+      {secili.length > 0 && (
+        <section class="kutu">
+          <div class="fis-tutar">
+            <span>
+              <b>Fişin toplamı</b>
+              <small>İstersen yaz; haftalık market harcaman çıkar.</small>
+            </span>
+            <FiyatGirdi
+              ad="Fişin toplamı"
+              deger={sepet.fis}
+              tahmin={alinanTutar.bilinen > 0 ? alinanTutar.tl : null}
+              yap={(tl) => yaz({ fis: tl ?? undefined })}
+            />
+          </div>
+          {/* Satırın içinde açılsaydı liste her işarette kayar, sıradakine yanlış dokunulurdu. */}
+          <details>
+            <summary>Fiyatları tek tek yaz</summary>
+            {secili.map((s) => (
+              <div key={s.anahtar} class="fis-tutar">
+                <span>
+                  <b>{s.ad}</b>
+                  <small>{miktarYaz(s.al, s.birim)}</small>
+                </span>
+                <FiyatGirdi
+                  ad={`${s.ad} fiyatı`}
+                  deger={sepet.fiyat?.[s.anahtar]}
+                  tahmin={bilinenTutar(durum, s)}
+                  yap={(tl) => fiyatYaz(s.anahtar, tl)}
+                />
+              </div>
+            ))}
+          </details>
         </section>
       )}
       {secili.length > 0 && (

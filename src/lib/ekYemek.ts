@@ -3,6 +3,7 @@ import type { Durum } from './depo';
 import { makroHesapla, yenir } from './diyet';
 import { gunKaydi, gunYaz, type Ek } from './gunluk';
 import { ara, urunler, type Birim } from './katalog';
+import { gunEkle } from './tarih';
 import { stogaGeriKoy, stokFarki, stoktanDus, yeterMi } from './stok';
 
 /** Yenen tek ürün; miktarı kullanıcı değiştirir. */
@@ -137,4 +138,46 @@ export function sonEkler(d: Durum, enCok = 6): Ek[] {
       if (!l.has(k)) l.set(k, e);
     }
   return [...l.values()].slice(0, enCok);
+}
+
+const ekKimligi = (e: Ek) => e.urun ?? e.ad;
+
+/** Son iki haftada en sık yazılanlar; o gün zaten yazılmış olan çıkmaz. */
+export function sikEkler(d: Durum, tarih: string, enCok = 4): Ek[] {
+  const bas = gunEkle(tarih, -14);
+  const bugunku = new Set((gunKaydi(d, tarih).ek ?? []).map(ekKimligi));
+  const l = new Map<string, { e: Ek; n: number }>();
+  const gunler = Object.entries(d.gunluk ?? {})
+    .filter(([t]) => t >= bas && t < tarih)
+    .sort((a, b) => b[0].localeCompare(a[0]));
+  for (const [, g] of gunler)
+    for (const e of g.ek ?? []) {
+      const k = ekKimligi(e);
+      if (bugunku.has(k)) continue;
+      const v = l.get(k);
+      // En son yazılan miktar kalır.
+      if (v) v.n++;
+      else l.set(k, { e, n: 1 });
+    }
+  return [...l.values()]
+    .sort((a, b) => b.n - a.n)
+    .slice(0, enCok)
+    .map((x) => x.e);
+}
+
+/** Dün plan dışı yenenlerden bugün henüz yazılmamış olanlar. */
+export function dunkuEkler(d: Durum, tarih: string): Ek[] {
+  const bugunku = new Set((gunKaydi(d, tarih).ek ?? []).map(ekKimligi));
+  return (gunKaydi(d, gunEkle(tarih, -1)).ek ?? []).filter((e) => !bugunku.has(ekKimligi(e)));
+}
+
+/** Aynısını bir daha yazar; evde varsa stoktan düşer. */
+export function ekTekrarla(d: Durum, tarih: string, l: Ek[]): Durum {
+  return l.reduce((s, e) => {
+    if (e.urun && Object.hasOwn(urunler, e.urun)) {
+      const secim = ekSec(e.urun, e.miktar);
+      return ekYe(s, tarih, secim, mutfaktaVar(s, secim, tarih));
+    }
+    return yaz(s, tarih, { ...e, dusulen: undefined, id: crypto.randomUUID() });
+  }, d);
 }

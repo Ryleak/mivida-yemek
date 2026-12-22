@@ -11,8 +11,8 @@ export const GET = () =>
       start_url: yol(),
       scope: yol(),
       display: 'standalone',
-      background_color: '#f6f8f1',
-      theme_color: '#f6f8f1',
+      background_color: '#f8f6f9',
+      theme_color: '#f8f6f9',
       // Android'de simgeye basılı tutunca çıkan kısa yollar.
       shortcuts: [
         { name: 'Alışveriş listesi', url: `${yol()}#alisveris` },

@@ -4,7 +4,7 @@ import { listeDisi, makroHesapla, tarifMakro, type OzelBesin } from './diyet';
 import { eksikler, gunKaydi, gunYaz, secimAnahtari, seciliKalemler } from './gunluk';
 import { tarifAra, type UygulamaTarifi } from './oneri';
 import type { Kalem, Makro, Ogun } from './program';
-import type { Ihtiyac, Parti } from './stok';
+import { stokFarki, stoktanDus, type Ihtiyac, type Parti } from './stok';
 import type { Alet, OgunTuru } from './tarif';
 import { urunler } from './katalog';
 import { proteinKaynagi, type Protein } from './protein';
@@ -296,5 +296,36 @@ export function yemegiBirak(d: Durum, tarih: string, ogun: string): Durum {
 export function ogunBesini(o: Ogun, d: Durum, tarih: string | null): Makro {
   const kayit = tarih === null ? {} : gunKaydi(d, tarih);
   const programdaki = kayit.yerine?.[o.ad] === undefined ? o.makro : undefined;
-  return programdaki ?? makroTopla(seciliKalemler(o, kayit), d.besin);
+  if (programdaki) return programdaki;
+  const l = seciliKalemler(o, kayit);
+  const t = {
+    ...makroTopla(
+      l.filter((k) => !k.makro),
+      d.besin,
+    ),
+  };
+  for (const { makro, miktar } of l)
+    if (makro)
+      for (const k of ['kcal', 'protein', 'karb', 'yag'] as const) t[k] += makro[k] * (miktar ?? 1);
+  return t;
+}
+
+/** Öğünü yenmiş sayar, malzemesini stoktan düşer; mutfakta yetmeyeni de döner. */
+export function ogunuYe(
+  d: Durum,
+  tarih: string,
+  o: Ogun,
+): { durum: Durum; eksik: ReturnType<typeof stoktanDus>['eksik'] } {
+  const kayit = gunKaydi(d, tarih);
+  const once = d.stok ?? [];
+  const yenen = seciliKalemler(o, kayit).flatMap((k) =>
+    k.miktar === null ? [] : [{ ...k, miktar: k.miktar }],
+  );
+  const { stok, eksik } = stoktanDus(once, yenen, tarih);
+  const durum = gunYaz({ ...d, stok }, tarih, {
+    yenen: [...(kayit.yenen ?? []), o.ad],
+    yenenMakro: { ...kayit.yenenMakro, [o.ad]: { ...ogunBesini(o, d, tarih) } },
+    dusulen: { ...kayit.dusulen, [o.ad]: stokFarki(once, stok) },
+  });
+  return { durum, eksik };
 }

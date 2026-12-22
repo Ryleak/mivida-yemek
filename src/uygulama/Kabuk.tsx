@@ -22,6 +22,7 @@ export default function Kabuk({
   bildirim,
   geriAl,
   cubukUstu,
+  takvimAc,
   children,
 }: {
   sekmeler: readonly Sekme[];
@@ -35,6 +36,8 @@ export default function Kabuk({
   geriAl: (d: Durum) => void;
   /** Alt çubuğun hemen üstünde, akışta yer kaplar. */
   cubukUstu?: ComponentChildren;
+  /** Verilirse başlıkta takvim düğmesi çıkar. */
+  takvimAc?: (() => void) | undefined;
   children: ComponentChildren;
 }) {
   useEffect(() => {
@@ -64,9 +67,20 @@ export default function Kabuk({
           )}
           <h1>{baslik}</h1>
           {!geri && (
-            <a class="ust-dugme" href="#ayarlar">
-              Ayarlar
-            </a>
+            <>
+              {takvimAc && (
+                <button type="button" class="yuvar" aria-label="Takvimi aç" onClick={takvimAc}>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.5 5h11A2.5 2.5 0 0 1 20 7.5v10a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-10A2.5 2.5 0 0 1 6.5 5zM4 10h16M8.5 3v4M15.5 3v4" />
+                  </svg>
+                </button>
+              )}
+              <a class="yuvar" href="#ayarlar" aria-label="Ayarlar">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 7h9M19 7h1M4 17h1M11 17h9M16 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM8 14.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z" />
+                </svg>
+              </a>
+            </>
           )}
         </div>
         {ustYazi && <p class="soluk">{ustYazi}</p>}

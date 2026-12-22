@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { sepetSemasi } from './alisveris';
 import { yemekSemasi } from './bunuYap';
 import { diyetSemasi, ozelBesinSemasi } from './diyet';
+import { fiyatSemasi, harcamaSemasi } from './fiyat';
 import { olcumlerSemasi } from './gelisim';
 import { gunKaydiSemasi } from './gunluk';
 import { hatirlaticiSemasi } from './hatirlatici';
@@ -41,6 +42,10 @@ export const durumSemasi = z.looseObject({
   hatirlatici: hatirlaticiSemasi.optional(),
   /** Bardak boyu ve günlük su hedefi. */
   su: suAyariSemasi.optional(),
+  /** Hep evde olsun: ürün → en az miktar. */
+  enAz: z.record(z.string(), z.number().positive()).optional(),
+  fiyat: fiyatSemasi.optional(),
+  harcama: harcamaSemasi.optional(),
 });
 export type Durum = z.infer<typeof durumSemasi>;
 

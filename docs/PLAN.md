@@ -33,5 +33,9 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] 158 yeni pratik tarif: 16 protein kaynağı, 16 taban; hepsi en çok 25 dakika, 39’u en çok 15 dakika
 - [x] 49 tarif daha: pankek, tost, köfte, sos, dondurma, tatlı ve içecekler
 - [x] Tarifler’de yemek türü süzgeci (dürüm, sandviç, kâse, salata…); protein ve 15 dakika ile birlikte
-- [ ] Kaç kişilik pişirildiği ve artan yemek (karar bekliyor)
+- [x] Kaç kişilik pişirildiği ve artan yemek: kalan porsiyon buzdolabına girer, öğünde seçilir
+- [x] Halkalı hafta şeridi ve ay takvimi, patlıcan palet, tek özetli Bugün (ADR-0012)
+- [x] Hep evde olsun: en az miktarın altına düşen listeye girer
+- [x] Dün ve sık yenen ekleri tek dokunuşla yazma
+- [x] Market fiyatı: yaklaşık liste tutarı, haftalık harcama, porsiyon maliyeti
 - [ ] Telefonda deneme ve onay

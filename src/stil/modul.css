@@ -1,5 +1,4 @@
-/* Modüler menü, takvim ve ev rutinleri stilleri. */
-/* Yalnız tema.css değişkenleri ve --y-* yazı boyları kullanılır. */
+/* Ayar satırları, seçenekler, takvim ve ilk açılış. */
 
 .modul-grup {
   display: grid;
@@ -98,76 +97,6 @@
   white-space: nowrap;
 }
 
-.modul-ozet-sayilar {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.modul-ozet-kutu {
-  background: var(--yuz);
-  border: 1px solid var(--cizgi);
-  border-radius: var(--kose);
-  padding: 12px 10px;
-  box-shadow: var(--golge);
-  display: grid;
-  gap: 4px;
-  text-decoration: none;
-}
-
-.modul-ozet-kutu span {
-  font-size: var(--y-xs);
-  color: var(--soluk);
-  font-weight: 600;
-}
-
-.modul-ozet-kutu strong {
-  font-family: var(--font-baslik);
-  font-size: var(--y-xl);
-  font-weight: 800;
-  line-height: 1;
-  color: var(--ana-yazi);
-  font-variant-numeric: tabular-nums;
-}
-
-.modul-onizleme {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 4px;
-  padding: 8px;
-  border-radius: 999px;
-  background: var(--yuz2);
-  border: 1px solid var(--cizgi);
-}
-
-.modul-onizleme span {
-  text-align: center;
-  font-size: var(--y-xs);
-  font-weight: 600;
-  padding: 6px 2px;
-  border-radius: 999px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.modul-onizleme .sabit {
-  color: var(--soluk);
-}
-
-.modul-onizleme .secili {
-  background: var(--yuz);
-  color: var(--ana-yazi);
-  box-shadow: var(--golge);
-}
-
-.secim-liste {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 8px;
-}
-
 .secim-satir {
   min-height: 54px;
   padding: 10px 12px;
@@ -236,484 +165,6 @@
   background: var(--cizgi);
 }
 
-/* Takvim ekranı */
-.takvim-ust {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.takvim-ust > .cip {
-  margin-left: auto;
-}
-
-.takvim-ay-btn {
-  min-height: 44px;
-  padding: 0 14px;
-  border-radius: 999px;
-  background: var(--yuz);
-  border: 1px solid var(--cizgi);
-  box-shadow: var(--golge);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-baslik);
-  font-size: var(--y-xl);
-  font-weight: 800;
-}
-
-.takvim-ay-btn svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.2;
-}
-
-.takvim-ok {
-  flex: none;
-  min-width: 44px;
-  min-height: 44px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  color: var(--soluk);
-}
-
-.takvim-ok:active {
-  background: var(--yuz2);
-}
-
-.takvim-ok svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.takvim-hafta {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 4px;
-}
-
-.takvim-gun {
-  min-height: 62px;
-  padding: 6px 2px;
-  border-radius: 14px;
-  background: var(--yuz);
-  border: 1px solid var(--cizgi);
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 2px;
-  font-variant-numeric: tabular-nums;
-}
-
-.takvim-gun b {
-  font-family: var(--font-baslik);
-  font-size: var(--y-l);
-  font-weight: 800;
-  line-height: 1.1;
-}
-
-.takvim-gun small {
-  font-size: var(--y-xs);
-  color: var(--soluk);
-}
-
-.takvim-gun.bugun {
-  border-color: var(--yazi);
-}
-
-.takvim-gun[aria-pressed='true'] {
-  background: var(--ana);
-  border-color: var(--ana);
-  color: var(--ana-ust);
-}
-
-.takvim-gun[aria-pressed='true'] small {
-  color: var(--ana-ust);
-}
-
-.takvim-noktalar {
-  display: flex;
-  justify-content: center;
-  gap: 3px;
-  min-height: 6px;
-  margin-top: 2px;
-}
-
-.takvim-nokta {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--soluk);
-}
-
-.takvim-nokta.gecikti {
-  background: var(--ana);
-}
-
-.takvim-nokta.planli {
-  background: var(--hardal);
-}
-
-.takvim-nokta.yapildi {
-  background: var(--yazi);
-}
-
-.takvim-gun[aria-pressed='true'] .takvim-nokta {
-  background: var(--ana-ust);
-}
-
-/* Aylık ızgara (Pencere içinde) */
-.ay-nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.ay-nav b {
-  font-family: var(--font-baslik);
-  font-size: var(--y-xl);
-  font-weight: 800;
-}
-
-.ay-gun-adlari,
-.ay-izgara {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 4px;
-}
-
-.ay-gun-adlari span {
-  text-align: center;
-  font-size: var(--y-xs);
-  font-weight: 600;
-  color: var(--soluk);
-  padding-bottom: 4px;
-}
-
-.ay-hucre {
-  min-height: 48px;
-  padding: 4px 2px;
-  border-radius: 12px;
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 3px;
-  font-variant-numeric: tabular-nums;
-  border: 1px solid transparent;
-}
-
-.ay-hucre b {
-  font-size: var(--y-m);
-  font-weight: 600;
-  line-height: 1;
-}
-
-.ay-hucre.dis {
-  opacity: 0.35;
-}
-
-.ay-hucre.bugun {
-  border-color: var(--yazi);
-}
-
-.ay-hucre[aria-pressed='true'] {
-  background: var(--ana);
-  border-color: var(--ana);
-  color: var(--ana-ust);
-}
-
-.ay-hucre[aria-pressed='true'] .takvim-nokta {
-  background: var(--ana-ust);
-}
-
-/* Takvim gün akışı */
-.takvim-gun-baslik {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 4px 2px 0;
-}
-
-.takvim-gun-baslik h2 {
-  font-size: var(--y-l);
-  font-weight: 700;
-}
-
-.takvim-gun-baslik small {
-  font-size: var(--y-s);
-  color: var(--soluk);
-}
-
-.akis-liste {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 8px;
-}
-
-.akis-oge {
-  background: var(--yuz);
-  border: 1px solid var(--cizgi);
-  border-radius: var(--kose);
-  box-shadow: var(--golge);
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 12px;
-}
-
-.akis-oge.gecikti {
-  border-color: var(--ana);
-}
-
-.akis-bag {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  min-height: 44px;
-}
-
-.akis-bag > span {
-  flex: 1;
-  min-width: 0;
-}
-
-.akis-bag b,
-.akis-bag small {
-  display: block;
-}
-
-.akis-bag b {
-  font-size: var(--y-govde);
-  font-weight: 600;
-}
-
-.akis-bag small {
-  font-size: var(--y-s);
-  color: var(--soluk);
-}
-
-.akis-durum-nokta {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  flex: none;
-  background: var(--soluk);
-}
-
-.akis-durum-nokta.gecikti {
-  background: var(--ana);
-}
-
-.akis-durum-nokta.planli {
-  background: var(--hardal);
-}
-
-.akis-durum-nokta.yapildi {
-  background: var(--yazi);
-}
-
-/* Ev Rutinleri */
-.rutin-liste {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 8px;
-}
-
-.rutin-kart {
-  background: var(--yuz);
-  border: 1px solid var(--cizgi);
-  border-radius: var(--kose);
-  box-shadow: var(--golge);
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  padding: 6px 10px 6px 6px;
-}
-
-.rutin-kart.gecikti {
-  border-color: var(--ana);
-}
-
-.rutin-tik {
-  width: 46px;
-  height: 46px;
-  flex: none;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--soluk);
-}
-
-.rutin-tik svg {
-  width: 26px;
-  height: 26px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.rutin-tik.tamam {
-  color: var(--ana-yazi);
-}
-
-.rutin-bag {
-  flex: 1;
-  min-width: 0;
-  min-height: 48px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-}
-
-.rutin-bag > span {
-  flex: 1;
-  min-width: 0;
-}
-
-.rutin-bag b,
-.rutin-bag small {
-  display: block;
-}
-
-.rutin-bag b {
-  font-size: var(--y-govde);
-  font-weight: 600;
-}
-
-.rutin-bag small {
-  font-size: var(--y-s);
-  color: var(--soluk);
-}
-
-.rutin-bag > .rutin-etiket {
-  flex: none;
-  font-size: var(--y-xs);
-  font-weight: 700;
-  padding: 4px 9px;
-  border-radius: 999px;
-  background: var(--yuz2);
-  color: var(--soluk);
-  font-variant-numeric: tabular-nums;
-}
-
-.rutin-etiket.gecikti {
-  background: var(--ana);
-  color: var(--ana-ust);
-}
-
-.rutin-etiket.bugun,
-.rutin-etiket.yaklasan {
-  background: var(--yuz2);
-  color: var(--ana-yazi);
-}
-
-.rutin-yaptim-kucuk {
-  min-height: 44px;
-  padding: 0 14px;
-  border-radius: 999px;
-  background: var(--yuz2);
-  color: var(--yazi);
-  font-size: var(--y-s);
-  font-weight: 600;
-  flex: none;
-}
-
-.rutin-yaptim-kucuk:active {
-  background: var(--ana);
-  color: var(--ana-ust);
-}
-
-.rutin-form {
-  display: grid;
-  gap: 12px;
-}
-
-.rutin-form label {
-  display: grid;
-  gap: 6px;
-  font-size: var(--y-s);
-  font-weight: 600;
-  color: var(--soluk);
-}
-
-.rutin-form input[type='text'],
-.rutin-form input[type='number'],
-.rutin-form input[type='date'],
-.rutin-form select {
-  width: 100%;
-  min-height: 46px;
-  padding: 0 12px;
-  border-radius: 12px;
-  border: 1px solid var(--cizgi);
-  background: var(--yuz);
-  color: var(--yazi);
-  font-size: var(--y-l);
-}
-
-.rutin-gecmis-satir {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--cizgi);
-}
-
-.rutin-gecmis-satir:last-child {
-  border-bottom: 0;
-}
-
-.rutin-gecmis-satir span {
-  font-size: var(--y-govde);
-  font-variant-numeric: tabular-nums;
-}
-
-.rutin-sil-btn {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 12px;
-  border-radius: 999px;
-  color: var(--kotu);
-  font-size: var(--y-s);
-  font-weight: 600;
-}
-
-.rutin-baska-gun {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 8px;
-  align-items: center;
-}
-
-.rutin-baska-gun input[type='date'] {
-  min-height: 46px;
-  padding: 0 12px;
-  border-radius: 12px;
-  border: 1px solid var(--cizgi);
-  background: var(--yuz);
-  color: var(--yazi);
-  font-size: var(--y-l);
-}
-
 /* İlk açılış */
 .karsilama {
   display: flex;
@@ -723,4 +174,177 @@
 
 .karsilama img {
   border-radius: 12px;
+}
+
+/* Takvim: hafta şeridi ve ay. Sayfalar yan yana durur, parmakla kayar. */
+.hafta,
+.ay-kap {
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.sayfalar {
+  position: relative;
+}
+/* Dar telefonda kenar boşluğuna taşar; gün düğmesi 44 pikselin altına inmesin. */
+@media (max-width: 345px) {
+  .hafta,
+  .ay-kap,
+  .ay-adlar {
+    margin-inline: calc(5px - var(--kenar));
+  }
+}
+.hafta-sayfa,
+.ay {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+/* Komşu sayfalar kendi yerinin yanındadır; ekrandakinin üstüne binmez. */
+[data-yer='-1'],
+[data-yer='1'] {
+  position: absolute;
+  inset: 0;
+}
+[data-yer='-1'] {
+  transform: translateX(-100%);
+}
+[data-yer='1'] {
+  transform: translateX(100%);
+}
+.hafta button,
+.ay button {
+  min-width: 0;
+  padding: 6px 0;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 4px;
+  border-radius: 14px;
+  font-size: var(--y-xs);
+  font-weight: 600;
+  color: var(--soluk);
+  transition: transform 0.1s ease-out;
+}
+.hafta button:active,
+.ay button:active {
+  transform: scale(0.94);
+}
+.hafta [aria-pressed='true'] {
+  background: var(--yuz);
+  box-shadow: inset 0 0 0 1px var(--cizgi);
+  color: var(--yazi);
+}
+.ay [aria-pressed='true'] {
+  background: var(--yuz2);
+}
+.hafta [aria-current='date'] > span {
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--ana);
+  color: var(--ana-ust);
+}
+.ay [aria-current='date'] {
+  box-shadow: inset 0 0 0 1.5px var(--ana-yazi);
+}
+.hafta :disabled,
+.ay :disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.halka {
+  width: 38px;
+  height: 38px;
+}
+.halka circle {
+  fill: none;
+  stroke-width: 3.5;
+}
+.halka .halka-iz {
+  stroke: var(--cizgi);
+}
+.halka .halka-dolu {
+  stroke: var(--ana-yazi);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.4s ease-out;
+}
+.halka text {
+  font-family: var(--font-govde);
+  font-size: var(--y-govde);
+  font-weight: 600;
+  fill: var(--yazi);
+  text-anchor: middle;
+}
+.halka.tam .halka-iz {
+  fill: var(--ana);
+  stroke: var(--ana);
+}
+.halka.tam .halka-dolu {
+  stroke: var(--ana);
+}
+.halka.tam text {
+  fill: var(--ana-ust);
+}
+.ay-ust {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ay-ust h3 {
+  flex: 1;
+  font-family: var(--font-baslik);
+  font-size: var(--y-xl);
+  font-weight: 700;
+}
+.ay-ust button:disabled {
+  opacity: 0.35;
+}
+.ay-adlar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+  font-size: var(--y-xs);
+  font-weight: 600;
+  color: var(--soluk);
+}
+/* Altı haftalık yer hep durur; ay değişince pencerenin boyu oynamaz. */
+.ay {
+  grid-template-rows: repeat(6, 62px);
+}
+.ay button {
+  padding: 3px 0;
+  gap: 0;
+}
+.ay small {
+  min-height: 16px;
+  font-size: var(--y-xs);
+  font-weight: 500;
+}
+.yuvar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--yuz2);
+  color: var(--yazi);
+  text-decoration: none;
+  transition: transform 0.1s ease-out;
+}
+.yuvar:active {
+  transform: scale(0.94);
+}
+.yuvar svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ust .yuvar {
+  padding: 0;
+  display: grid;
 }

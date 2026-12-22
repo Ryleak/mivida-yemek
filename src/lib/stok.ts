@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import type { Satir } from './ayristir';
-import { birimSemasi, duzle, urunler, yerSemasi, type Yer } from './katalog';
+import { birimSemasi, duzle, miktarYaz, urunler, yerSemasi, type Yer } from './katalog';
 import { gunEkle, gunFarki } from './tarih';
 
 /** Bir parti: aynı ürünün farklı tarihli alımları ayrı durur. */
@@ -15,6 +15,16 @@ export const partiSemasi = z.looseObject({
   yer: yerSemasi,
   skt: z.iso.date().nullable(),
   sktTahmini: z.boolean(),
+  /** Pişmiş, artan yemek: `miktar` porsiyondur, değerler bir porsiyonundur. */
+  yemek: z
+    .looseObject({
+      tarif: z.string(),
+      kcal: z.number().min(0),
+      protein: z.number().min(0),
+      karb: z.number().min(0),
+      yag: z.number().min(0),
+    })
+    .optional(),
 });
 export type Parti = z.infer<typeof partiSemasi>;
 
@@ -68,13 +78,19 @@ export const partiDegistir = (stok: Parti[], id: string, yeni: Partial<Parti>): 
     .filter((p) => p.miktar > 0);
 
 const DONUK_GUN = 90;
+/** Dondurucudan çıkan pişmiş yemek. */
+const PISMIS_GUN = 2;
+
+/** Artan yemek porsiyonla, kalanı kendi birimiyle yazılır. */
+export const partiMiktari = (p: Pick<Parti, 'birim' | 'yemek'>, miktar: number): string =>
+  p.yemek ? `${miktar.toLocaleString('tr')} porsiyon` : miktarYaz(miktar, p.birim);
 
 /**
  * Tahmini tarih, ürün dondurucuya girince uzar, çıkınca açılmamış ürün ömrüne iner.
  * Elle girilen ya da geçmiş tarihe dokunulmaz.
  */
 export function yerDegistir(p: Parti, yer: Yer, bugun: string): Partial<Parti> {
-  const omur = p.urun ? urunler[p.urun]?.rafOmru : null;
+  const omur = p.yemek ? PISMIS_GUN : p.urun ? urunler[p.urun]?.rafOmru : null;
   const gecti = p.skt !== null && p.skt < bugun;
   if (!p.sktTahmini || !omur || gecti || (p.yer === 'dondurucu') === (yer === 'dondurucu'))
     return { yer };

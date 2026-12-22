@@ -15,39 +15,39 @@
   --ic: 14px;
   --ara: 10px;
   --kose: 16px;
-  /* Açık tema: beyaz kartlar, taze yaprak yeşili, sarı vurgu (ADR-0011). */
-  --bg: #f6f8f1;
+  /* Açık tema: beyaz kartlar, patlıcan moru, sarı vurgu (ADR-0012). */
+  --bg: #f8f6f9;
   --yuz: #ffffff;
-  --yuz2: #e9efdf;
-  --cizgi: #dbe3ce;
-  --yazi: #1a2113;
-  --soluk: #56604b;
-  --ana: #3a7216;
+  --yuz2: #f1eaf3;
+  --cizgi: #e6deea;
+  --yazi: #211824;
+  --soluk: #655a69;
+  --ana: #6b2c74;
   /* Vurgu renginde yazı; koyu temada dolgudan açıktır, ikisi de 4,5 kontrastı tutar. */
-  --ana-yazi: #35690f;
+  --ana-yazi: #6b2c74;
   --ana-ust: #ffffff;
-  --sahne: #1f3a12;
+  --sahne: #33173a;
   --sahne-yazi: #ffffff;
-  --sahne-soluk: #b9c9a6;
+  --sahne-soluk: #cdb9d2;
   --kotu: #bf261c;
-  --hardal: #f4b42a;
-  --golge: 0 2px 10px rgba(38, 60, 16, 0.05);
-  --golge-ust: 0 6px 24px rgba(38, 60, 16, 0.1);
+  --hardal: #f2b233;
+  --golge: 0 2px 10px rgba(51, 23, 58, 0.05);
+  --golge-ust: 0 6px 24px rgba(51, 23, 58, 0.1);
   color-scheme: light;
 }
 [data-tema='koyu'] {
-  --bg: #10140c;
-  --yuz: #1a2014;
-  --yuz2: #273020;
-  --cizgi: #36412c;
-  --yazi: #f2f5ec;
-  --soluk: #a7b199;
-  --ana: #43801a;
-  --ana-yazi: #a5d65a;
+  --bg: #130f15;
+  --yuz: #1e1821;
+  --yuz2: #2d2531;
+  --cizgi: #3e3443;
+  --yazi: #f6f1f7;
+  --soluk: #b5a8ba;
+  --ana: #8d4798;
+  --ana-yazi: #dfa6e8;
   --ana-ust: #ffffff;
-  --sahne: #22331a;
+  --sahne: #3d2645;
   --sahne-yazi: #ffffff;
-  --sahne-soluk: #a7b199;
+  --sahne-soluk: #cdb9d2;
   --kotu: #ff7b6b;
   --hardal: #f7c04a;
   --golge: 0 2px 10px rgba(0, 0, 0, 0.28);
@@ -95,6 +95,7 @@ h1 {
   font-size: var(--y-xxl);
   line-height: 1.05;
   font-weight: 800;
+  letter-spacing: -0.02em;
 }
 h2 {
   font-size: var(--y-l);

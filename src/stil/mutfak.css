@@ -4,7 +4,7 @@
   --cam-k: #d4d4d8;
   --ic1: #ffffff;
   --ic2: #f4f4f5;
-  --govde: #fbfcf8;
+  --govde: #fcfafd;
   --govde-k: #d4d4d8;
   --raf: #d4d4d8;
   --mese: #c9975a;
@@ -12,9 +12,9 @@
   --karo-c: #e4e4e7;
   --buz1: #eff6ff;
   --buz2: #dbeafe;
-  --iyi: #15803d;
+  --iyi: #147a3a;
   --iyi-z: #dcfce7;
-  --uyari: #a16207;
+  --uyari: #8a5206;
   --uyari-z: #fef3c7;
   --kotu-z: #fee2e2;
 }
@@ -192,7 +192,7 @@
 .sebzelik {
   margin: 0 10px;
   border-radius: 16px;
-  background: #9fd0c033;
+  background: #cbb6d033;
   border: 2px solid var(--raf);
   padding: 8px 0 0;
 }

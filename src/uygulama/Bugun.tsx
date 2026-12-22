@@ -1,8 +1,8 @@
 import { useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
 import { bugununOgunleri } from '../lib/bugunListe';
-import { ekSil } from '../lib/ekYemek';
-import { isDetayi, sonGunler } from '../lib/gecmisGun';
+import { dunkuEkler, ekSil, ekTekrarla, sikEkler } from '../lib/ekYemek';
+import { ilkGun, isDetayi } from '../lib/gecmisGun';
 import { gunKaydi, gununOgunleri, seciliKalemler } from '../lib/gunluk';
 import { miktarYaz } from '../lib/katalog';
 import { ogunBesini } from '../lib/ogunYemek';
@@ -25,12 +25,11 @@ import EkPencere from './EkPencere';
 import GunSec from './GunSec';
 import Karsilama from './Karsilama';
 import Kart, { Ok } from './Kart';
-import { DisaridaPencere, isaretiKaldir, tarifListesi, yedim } from './Ogunler';
+import { DisaridaPencere, isaretiKaldir, tabaktakiler, tarifListesi, yedim } from './Ogunler';
 import OrnekUyarisi from './OrnekUyarisi';
 import type { EkranOzellik } from './ortak';
 import Tabak from './Tabak';
 import { titret } from './titret';
-import { yerineGec } from './useAdres';
 import YedekKarti from './YedekKarti';
 
 function Tik({ bitti }: { bitti: boolean }) {
@@ -52,12 +51,17 @@ function Cubuk({ deger, hedef }: { deger: number; hedef: number }) {
   );
 }
 
-/** Bugünün ya da son günlerden birinin öğünleri, yenen kalori ve su. */
+/** Bugünün ya da geçmiş günlerden birinin öğünleri, yenen kalori ve su. */
 export default function Bugun({
   tarih,
   site,
+  gunAc,
   ...asil
-}: EkranOzellik & { site: UygulamaTarifi[] | null; tarih: string }) {
+}: EkranOzellik & {
+  site: UygulamaTarifi[] | null;
+  tarih: string;
+  gunAc: (tarih: string) => void;
+}) {
   const { durum, bugun, degistir } = asil;
   // İşaretler bakılan güne yazılır.
   const p = { ...asil, bugun: tarih };
@@ -72,7 +76,8 @@ export default function Bugun({
   const hedef = gunlukMakroHedefi(durum);
   const su = icilenSu(durum, tarih);
   const suHedef = suHedefi(durum);
-  const gunler = sonGunler(bugun);
+  const dunku = dunkuEkler(durum, tarih);
+  const sik = sikEkler(durum, tarih).filter((e) => !dunku.includes(e));
 
   if (bosMu(durum))
     return (
@@ -99,74 +104,80 @@ export default function Bugun({
     <>
       <OrnekUyarisi {...asil} />
       <GunSec
-        secili={haftaninGunu(tarih)}
-        bugunku={haftaninGunu(bugun)}
-        sira={gunler.map(haftaninGunu)}
-        sec={(g) => {
-          const t = gunler.find((x) => haftaninGunu(x) === g) ?? bugun;
-          // Gün gezmek geri tuşunu doldurmasın.
-          yerineGec(t === bugun ? '#bugun' : adresYap('bugun', t));
-        }}
-        etiket={(g) => {
-          const t = gunler.find((x) => haftaninGunu(x) === g) ?? bugun;
-          const l = gununOgunleri(durum, g);
-          const yenenler = gunKaydi(durum, t).yenen ?? [];
-          const n = l.filter((o) => yenenler.includes(o.ad)).length;
-          return l.length === 0 ? 'Boş' : n === l.length ? 'Tamam' : `${n} / ${l.length}`;
-        }}
+        durum={durum}
+        bugun={bugun}
+        secili={tarih}
+        sec={gunAc}
+        bas={ilkGun(bugun)}
+        son={bugun}
       />
-      <section class="takip" aria-label="Yenen">
-        <dl class="takip-kutu">
-          <dt>Kalori{yenen.yaklasik && <span title="Dışarıda yenen tahminle sayıldı"> ~</span>}</dt>
-          <dd>
-            {yenen.kcal}
-            {hedef && <small>/ {hedef.kcal}</small>}
-          </dd>
-          {hedef && <Cubuk deger={yenen.kcal} hedef={hedef.kcal} />}
-        </dl>
-        <dl class="takip-kutu">
-          <dt>Protein, g</dt>
-          <dd>
-            {yenen.protein}
-            {hedef && <small>/ {hedef.protein}</small>}
-          </dd>
-          {hedef && <Cubuk deger={yenen.protein} hedef={hedef.protein} />}
-        </dl>
-      </section>
-      <section class="takip-kutu su-satir" aria-label="Su">
-        <div>
-          <p aria-live="polite">
-            <span>Su</span>
-            <b>
-              {suYaz(su)}
-              <small>/ {suYaz(suHedef)}</small>
-            </b>
+      <section class="ozet" aria-label="Yenen ve su">
+        <div class="ozet-ana">
+          <p>
+            <b>{yenen.kcal.toLocaleString('tr')}</b>
+            <span>
+              {hedef ? `/ ${hedef.kcal.toLocaleString('tr')} kcal` : 'kcal'}
+              {yenen.yaklasik && ', yaklaşık'}
+            </span>
           </p>
-          <Cubuk deger={su} hedef={suHedef} />
+          {hedef ? (
+            <strong>
+              {yenen.kcal <= hedef.kcal
+                ? `${(hedef.kcal - yenen.kcal).toLocaleString('tr')} kaldı`
+                : `${(yenen.kcal - hedef.kcal).toLocaleString('tr')} fazla`}
+            </strong>
+          ) : (
+            <a href="#diyet">Hedef koy</a>
+          )}
         </div>
-        <button
-          type="button"
-          class="su-eksi"
-          aria-label={`${bardak(durum)} ml çıkar`}
-          disabled={su === 0}
-          onClick={() => suYap(-bardak(durum))}
-        >
-          −
-        </button>
-        <button
-          type="button"
-          class="su-arti"
-          aria-label={`${bardak(durum)} ml ekle`}
-          onClick={() => suYap(bardak(durum))}
-        >
-          +
-        </button>
+        {hedef && <Cubuk deger={yenen.kcal} hedef={hedef.kcal} />}
+        <div class="ozet-alt">
+          <div>
+            <p>
+              <span>Protein</span>
+              <b>
+                {yenen.protein} <small>{hedef ? `/ ${hedef.protein} g` : 'g'}</small>
+              </b>
+            </p>
+            {hedef && <Cubuk deger={yenen.protein} hedef={hedef.protein} />}
+          </div>
+          <div>
+            <p aria-live="polite">
+              <span>Su</span>
+              <b>
+                {suYaz(su)} <small>/ {suYaz(suHedef)}</small>
+              </b>
+            </p>
+            <Cubuk deger={su} hedef={suHedef} />
+          </div>
+          <button
+            type="button"
+            class="yuvar"
+            aria-label={`${bardak(durum)} ml su çıkar`}
+            disabled={su === 0}
+            onClick={() => suYap(-bardak(durum))}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 12h12" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="yuvar dolu"
+            aria-label={`${bardak(durum)} ml su ekle`}
+            onClick={() => suYap(bardak(durum))}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 12h12M12 6v12" />
+            </svg>
+          </button>
+        </div>
       </section>
       {isler.length === 0 && (
         <section class="kutu">
           <h2>Bu güne öğün yazılmamış</h2>
           <p class="soluk">Planını yaz; eksikler alışveriş listene kendiliğinden düşsün.</p>
-          <a class="dugme" href={adresYap('ogunler', String(haftaninGunu(tarih)))}>
+          <a class="dugme" href={adresYap('ogunler', tarih < bugun ? bugun : tarih)}>
             Öğünleri yaz
           </a>
         </section>
@@ -197,7 +208,7 @@ export default function Bugun({
                   <Tik bitti={bitti} />
                 </button>
                 <a class="is-ac" href={adresYap('is', isDetayi(anahtar, tarih, bugun))}>
-                  <Tabak urunler={seciliKalemler(o, kayit).map((k) => k.urun)} />
+                  <Tabak urunler={tabaktakiler(seciliKalemler(o, kayit), tarifler)} />
                   <span>
                     <b>{o.ad}</b>
                     {alt && <small>{alt}</small>}
@@ -212,8 +223,6 @@ export default function Bugun({
                     onClick={() => setDisari(o)}
                   >
                     Dışarıda
-                    <br />
-                    yedim
                   </button>
                 )}
               </div>
@@ -267,9 +276,40 @@ export default function Bugun({
       <button type="button" class="dugme ikincil" onClick={() => setEk(true)}>
         + Başka bir şey yedim
       </button>
-      <Kart href="#gelisim" ad="Haftam" ozet="Yenen öğün, su ve kilon" />
-      <Kart href="#diyet" ad="Diyet ve hedef" ozet="Kalori hedefin ve tabak önerileri" />
-      <Kart href="#bilgi" ad="Beslenme rehberi" ozet="Besinler, kalori ve ne zaman yenir" />
+      {(dunku.length > 0 || sik.length > 0) && (
+        <div class="cipler" role="group" aria-label="Tek dokunuşla ekle">
+          {dunku.length > 1 && (
+            <button
+              type="button"
+              class="cip"
+              onClick={() =>
+                degistir(
+                  ekTekrarla(durum, tarih, dunku),
+                  `${dunku.map((e) => e.ad).join(', ')} eklendi.`,
+                )
+              }
+            >
+              + Dünküler ({dunku.length})
+            </button>
+          )}
+          {[...dunku, ...sik].slice(0, 4).map((e) => (
+            <button
+              key={e.id}
+              type="button"
+              class="cip"
+              aria-label={`${e.ad} ekle`}
+              onClick={() => degistir(ekTekrarla(durum, tarih, [e]), `${e.ad} eklendi.`)}
+            >
+              + {e.ad}
+            </button>
+          ))}
+        </div>
+      )}
+      <nav class="grup" aria-label="Diğer">
+        <Kart href="#gelisim" ad="Haftam" ozet="Yenen öğün, su ve kilon" />
+        <Kart href="#diyet" ad="Diyet ve hedef" ozet="Kalori hedefin ve tabak önerileri" />
+        <Kart href="#bilgi" ad="Beslenme rehberi" ozet="Besinler, kalori ve ne zaman yenir" />
+      </nav>
       {!durum.ornek && <YedekKarti gunler={Object.keys(durum.gunluk ?? {})} bugun={bugun} />}
       {disari && <DisaridaPencere p={p} o={disari} kapat={() => setDisari(null)} />}
       {ek && <EkPencere {...p} kapat={() => setEk(false)} />}

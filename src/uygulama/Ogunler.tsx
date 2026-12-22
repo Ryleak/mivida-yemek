@@ -10,12 +10,13 @@ import {
   yemeyiGeriAl,
 } from '../lib/gunluk';
 import { adresYap } from '../lib/adres';
-import { gelecekGunler, planDetayi, siradakiTarih } from '../lib/gecmisGun';
+import { planDetayi, sonGun } from '../lib/gecmisGun';
 import { miktarYaz } from '../lib/katalog';
 import { kendiTarifi, type UygulamaTarifi } from '../lib/oneri';
-import { ogunBesini } from '../lib/ogunYemek';
-import { haftaninGunu, type Makro, type Ogun } from '../lib/program';
-import { stokFarki, stoktanDus } from '../lib/stok';
+import { artaniSec, artanlar } from '../lib/artan';
+import { ogunBesini, ogunuYe, yemegiBirak } from '../lib/ogunYemek';
+import { haftaninGunu, type Kalem, type Makro, type Ogun } from '../lib/program';
+import { partiMiktari } from '../lib/stok';
 import Cizim from './Cizim';
 import { favoriTabaklar } from '../lib/tabak';
 import type { EkranOzellik } from './ortak';
@@ -27,27 +28,26 @@ import { DISARIDA_ORAN, disaridaElle, disaridaTahmini, type DisaridaBoy } from '
 import Pencere from './Pencere';
 import { titret } from './titret';
 import Tabak from './Tabak';
-import { geriDon, yerineGec } from './useAdres';
+import { geriDon } from './useAdres';
 
 /** Öğünü yenmiş işaretler, malzemesini stoktan düşer. */
 export function yedim({ durum, bugun, degistir }: EkranOzellik, o: Ogun) {
-  const kayit = gunKaydi(durum, bugun);
-  const yenen = seciliKalemler(o, kayit).flatMap((k) =>
-    k.miktar === null ? [] : [{ ...k, miktar: k.miktar }],
-  );
-  const { stok, eksik } = stoktanDus(durum.stok ?? [], yenen, bugun);
+  const { durum: yeni, eksik } = ogunuYe(durum, bugun, o);
   titret();
   degistir(
-    gunYaz({ ...durum, stok }, bugun, {
-      yenen: [...(kayit.yenen ?? []), o.ad],
-      yenenMakro: { ...kayit.yenenMakro, [o.ad]: { ...ogunBesini(o, durum, bugun) } },
-      dusulen: { ...kayit.dusulen, [o.ad]: stokFarki(durum.stok ?? [], stok) },
-    }),
+    yeni,
     eksik.length > 0
       ? `${o.ad} yendi. Mutfakta yetmeyen: ${eksik.map((k) => k.ad).join(', ')}.`
       : `${o.ad} yendi, stoktan düşüldü.`,
   );
 }
+
+/** Tabağa çizilecekler; artan yemeğin malzemesi tarifinden gelir. */
+export const tabaktakiler = (kalemler: Kalem[], tarifler: UygulamaTarifi[]) =>
+  kalemler.flatMap(
+    (k) =>
+      (k.makro && tarifler.find((t) => t.ad === k.ad)?.malzemeler.map((m) => m.urun)) || [k.urun],
+  );
 
 const MAKRO_ADI: [keyof Makro, string, string][] = [
   ['protein', 'protein', '#2f9aa8'],
@@ -58,13 +58,13 @@ const MAKRO_ADI: [keyof Makro, string, string][] = [
 export function MakroSatiri({ makro }: { makro: Makro }) {
   return (
     <p class="makro">
-      <b>{makro.kcal} kcal</b>
+      <b>{Math.round(makro.kcal)} kcal</b>
       {MAKRO_ADI.map(([k, ad, renk]) => (
         <span key={k}>
           <svg viewBox="0 0 10 10" aria-hidden="true">
             <circle cx="5" cy="5" r="5" fill={renk} />
           </svg>
-          {makro[k]} g {ad}
+          {Math.round(makro[k])} g {ad}
         </span>
       ))}
     </p>
@@ -80,7 +80,7 @@ export function isaretiKaldir({ durum, bugun, degistir }: EkranOzellik, o: Pick<
 }
 
 /**
- * "Dışarıda yedim": programdakine göre hafif, benzer ya da ağır diye tek dokunuşla tahmin;
+ * "Dışarıda yedim": plandakine göre hafif, benzer ya da ağır diye tek dokunuşla tahmin;
  * kalorisi biliniyorsa elle yazılır. Mutfaktan düşmez.
  */
 export function DisaridaPencere({
@@ -131,7 +131,7 @@ export function DisaridaPencere({
       {program.kcal > 0 ? (
         <>
           <p class="soluk">
-            Programdaki öğüne göre nasıldı? Kalori buna göre tahmin edilir; mutfaktan düşmez.
+            Plandaki öğüne göre nasıldı? Kalori buna göre tahmin edilir; mutfaktan düşmez.
           </p>
           <div class="boylar">
             {(Object.keys(DISARIDA_ORAN) as DisaridaBoy[]).map((b) => {
@@ -207,10 +207,12 @@ export function OgunIcerik({
   const yerine = kayit.yerine?.[o.ad] !== undefined;
   const yemekId = kayit.yemek?.[o.ad];
   const yemek = yemekId ? tarifler.find((t) => t.id === yemekId) : undefined;
+  const artanSecili = kayit.yerine?.[o.ad]?.some((k) => k.makro) ?? false;
+  const dolapta = yendi || gecmis ? [] : artanlar(durum, bugun);
   return (
     <>
       <div class="ogun-bas">
-        <Tabak urunler={kalemler.map((k) => k.urun)} />
+        <Tabak urunler={tabaktakiler(kalemler, tarifler)} />
         {makro.kcal > 0 && <MakroSatiri makro={makro} />}
       </div>
       {!ileride && !yendi && (
@@ -248,6 +250,32 @@ export function OgunIcerik({
           }
         />
       )}
+      {dolapta.length > 0 && (
+        <div class="kalem">
+          <h3>Dolapta artan yemek</h3>
+          <div class="cipler">
+            {dolapta.map((x) => {
+              const bu = artanSecili && kalemler.some((k) => k.ad === x.ad);
+              return (
+                <button
+                  key={x.id}
+                  type="button"
+                  class="cip"
+                  aria-pressed={bu}
+                  onClick={() =>
+                    degistir(
+                      bu ? yemegiBirak(durum, bugun, o.ad) : artaniSec(durum, bugun, o.ad, x),
+                      bu ? `${o.ad}: plandaki haline döndü.` : `${o.ad}: ${x.ad} yenecek.`,
+                    )
+                  }
+                >
+                  {x.ad}, {partiMiktari(x, x.miktar)}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
       {disariPencere && (
         <DisaridaPencere
           p={p}
@@ -282,7 +310,7 @@ export function OgunIcerik({
                 <b>{k.ad}</b>
                 {!yendi && yok.includes(k) && <small class="kotu">Mutfakta yetmiyor</small>}
               </span>
-              {k.miktar !== null && <b>{miktarYaz(k.miktar, k.birim)}</b>}
+              {k.miktar !== null && <b>{k.makro ? '1 porsiyon' : miktarYaz(k.miktar, k.birim)}</b>}
             </div>
             {s.length > 1 && !yendi && (
               <div class="cipler">
@@ -329,7 +357,7 @@ export function OgunSayfasi(
   },
 ) {
   const o = gununOgunleri(p.durum, p.gun).find((x) => x.ad === p.ad);
-  if (!o) return <Kart href={p.geri} ad="Bu öğün programda yok" ozet="Listeye dön" />;
+  if (!o) return <Kart href={p.geri} ad="Bu öğün planda yok" ozet="Listeye dön" />;
   return (
     <section class="kutu ogun">
       <OgunIcerik
@@ -344,35 +372,35 @@ export function OgunSayfasi(
 }
 
 export default function Ogunler(
-  p: EkranOzellik & { site: UygulamaTarifi[] | null; detay: string },
+  p: EkranOzellik & {
+    site: UygulamaTarifi[] | null;
+    /** Bakılan gün; bugün ya da sonrası. */
+    tarih: string;
+    /** Adres "haftanın yemekleri"ni istiyor. */
+    menuAcik: boolean;
+    gunAc: (tarih: string) => void;
+  },
 ) {
-  const { durum, bugun } = p;
-  const bugunku = haftaninGunu(bugun);
-  const [gun, setGun] = useState(() => (/^[0-6]$/.test(p.detay) ? Number(p.detay) : bugunku));
-  const gunSec = (g: number) => {
-    setGun(g);
-    // Öğünden geri dönünce aynı gün açılsın.
-    yerineGec(adresYap('ogunler', String(g)));
-  };
+  const { durum, bugun, tarih } = p;
+  const gun = haftaninGunu(tarih);
   const [duzenle, setDuzenle] = useState(false);
-  const [menu, setMenu] = useState(p.detay === 'menu');
-  const tarih = siradakiTarih(bugun, gun);
+  const [menu, setMenu] = useState(p.menuAcik);
   const kayit = gunKaydi(durum, tarih);
   const tarifler = tarifListesi(durum, p.site);
   const planVar = Object.values(durum.program?.ogun ?? {}).some((x) => x.trim() !== '');
   const ogunler = gununOgunleri(durum, gun);
 
+  // Yazarken gün değişirse metin yanlış güne kaydedilir; şerit o sırada görünmez.
+  if (duzenle) return <ProgramDuzenle {...p} gun={gun} kapat={() => setDuzenle(false)} />;
   return (
     <>
       <GunSec
-        secili={gun}
-        bugunku={bugunku}
-        sira={gelecekGunler(bugun).map(haftaninGunu)}
-        sec={gunSec}
-        etiket={(g) => {
-          const n = gununOgunleri(durum, g).length;
-          return n > 0 ? `${n} öğün` : 'Boş';
-        }}
+        durum={durum}
+        bugun={bugun}
+        secili={tarih}
+        sec={p.gunAc}
+        bas={bugun}
+        son={sonGun(bugun)}
       />
       {planVar && (
         <button type="button" class="dugme" onClick={() => setMenu(true)}>
@@ -392,13 +420,13 @@ export default function Ogunler(
         const yendi = kayit.yenen?.includes(o.ad);
         return (
           <Kart
-            key={`${gun}-${o.ad}`}
-            href={adresYap('ogun', `${gun}/${o.ad}`)}
-            ikon={<Tabak urunler={kalemler.map((k) => k.urun)} />}
+            key={`${tarih}-${o.ad}`}
+            href={adresYap('ogun', `${tarih}/${o.ad}`)}
+            ikon={<Tabak urunler={tabaktakiler(kalemler, tarifler)} />}
             ad={o.ad}
             ozet={[
               yendi && (kayit.disarida?.includes(o.ad) ? 'Dışarıda yendi' : 'Yendi'),
-              kcal > 0 && `${kcal} kcal`,
+              kcal > 0 && `${Math.round(kcal)} kcal`,
               tarifler.find((t) => t.id === kayit.yemek?.[o.ad])?.ad ??
                 kalemler.map((k) => k.ad).join(', '),
             ]
@@ -407,17 +435,13 @@ export default function Ogunler(
           />
         );
       })}
-      {duzenle ? (
-        <ProgramDuzenle {...p} gun={gun} kapat={() => setDuzenle(false)} />
-      ) : (
-        <button
-          type="button"
-          class={`dugme ${ogunler.length > 0 ? 'ikincil' : ''}`}
-          onClick={() => setDuzenle(true)}
-        >
-          {ogunler.length > 0 ? 'Bu günü düzenle ya da kopyala' : 'Öğünleri yaz'}
-        </button>
-      )}
+      <button
+        type="button"
+        class={`dugme ${ogunler.length > 0 ? 'ikincil' : ''}`}
+        onClick={() => setDuzenle(true)}
+      >
+        {ogunler.length > 0 ? 'Bu günü düzenle ya da kopyala' : 'Öğünleri yaz'}
+      </button>
       <Kart
         href="#diyet"
         ad="Diyet ve hedef"

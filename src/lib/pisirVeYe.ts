@@ -1,3 +1,4 @@
+import { artanKoy } from './artan';
 import { pisir } from './bunuYap';
 import type { Durum } from './depo';
 import { tarifMakro } from './diyet';
@@ -9,7 +10,8 @@ import { stokFarki, type Ihtiyac } from './stok';
 
 /**
  * Pişen yemeğin bütün malzemesi stoktan düşer; bir porsiyonu yenen öğüne ya da plan dışına
- * yazılır. `nerede` null ise yalnız pişti. İşaret kalkınca malzeme geri konur.
+ * yazılır, `artan` porsiyon buzdolabına girer. `nerede` null ise yalnız pişti. Artan yoksa işaret
+ * kalkınca malzeme geri konur; varsa yemek pişmiştir, yenen porsiyon dolaba döner.
  */
 export function pisirVeYe(
   d: Durum,
@@ -18,11 +20,14 @@ export function pisirVeYe(
   malzemeler: Ihtiyac[],
   nerede: Ogun | 'ek' | null,
   id: string = crypto.randomUUID(),
+  artan = 0,
 ): Durum {
-  const pisti = pisir(d, t.id, malzemeler, tarih);
-  if (nerede === null) return pisti;
   const makro = tarifMakro(t, d.besin);
-  const dusulen = stokFarki(d.stok ?? [], pisti.stok ?? []);
+  const malzemesiz = pisir(d, t.id, malzemeler, tarih);
+  const pisti = artanKoy(malzemesiz, tarih, t, makro, artan);
+  if (nerede === null) return pisti;
+  const kap = artan > 0 ? pisti.stok?.at(-1) : undefined;
+  const dusulen = kap ? [{ ...kap, miktar: 1 }] : stokFarki(d.stok ?? [], pisti.stok ?? []);
   if (nerede === 'ek')
     return gunYaz(pisti, tarih, {
       ek: [
