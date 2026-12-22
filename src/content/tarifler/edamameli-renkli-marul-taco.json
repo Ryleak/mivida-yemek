@@ -1,0 +1,53 @@
+{
+  "ad": "Edamameli renkli marul taco",
+  "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı edamame.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 60
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "avokado",
+      "miktar": 50
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
+    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
+    "Zeytinyağı ve pul biberla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
+    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
+    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; edamameyi en üste koy. Elinle katlayıp ye."
+  ]
+}

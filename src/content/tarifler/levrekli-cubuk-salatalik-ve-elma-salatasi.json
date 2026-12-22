@@ -1,0 +1,54 @@
+{
+  "ad": "Levrekli çubuk salatalık ve elma salatası",
+  "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve levrek.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "levrek",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "elma",
+      "miktar": 80
+    },
+    {
+      "urun": "badem",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
+    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
+    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 8-10 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
+    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
+    "Çubukları tabağa yığ, levreği yanına al. Yoğurdu gezdir, bademi en son serp."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ad": "Somonlu mısırlı sıcak yulaf",
+  "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve somon.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıkayıp ince doğra, mısırı süz.",
+    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
+    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
+    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
+    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, somonu üstüne ekle ve sıcak ye."
+  ]
+}

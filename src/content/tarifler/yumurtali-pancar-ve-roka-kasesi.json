@@ -1,0 +1,54 @@
+{
+  "ad": "Yumurtalı pancar ve roka kâsesi",
+  "ozet": "Çiğ pancar, ekşi elma ve cevizle yumurta.",
+  "sure": 17,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "pancar",
+      "miktar": 80
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "elma",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
+    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
+    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
+    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
+    "Kâsenin yarısına roka, yarısına pancar koy; yumurta şeritlerini ortaya al. Elma ve cevizi serp, yerken karıştır."
+  ]
+}

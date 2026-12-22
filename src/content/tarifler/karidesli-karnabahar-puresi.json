@@ -1,0 +1,53 @@
+{
+  "ad": "Karidesli karnabahar püresi",
+  "ozet": "Patatessiz, kremamsı karnabahar püresi ve karides.",
+  "sure": 22,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "karnabahar",
+      "miktar": 220
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
+    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Püreyi tabağa yayıp ortasını çukurlaştır, karidesleri içine al. Cevizi üstüne kır."
+  ]
+}

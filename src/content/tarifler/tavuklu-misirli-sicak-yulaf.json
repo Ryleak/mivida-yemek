@@ -1,0 +1,53 @@
+{
+  "ad": "Tavuklu mısırlı sıcak yulaf",
+  "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve tavuk.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 8
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıkayıp ince doğra, mısırı süz.",
+    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
+    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
+    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
+    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, tavuğu üstüne ekle ve sıcak ye."
+  ]
+}

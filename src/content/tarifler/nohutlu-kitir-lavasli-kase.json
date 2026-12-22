@@ -1,0 +1,57 @@
+{
+  "ad": "Nohutlu kıtır lavaşlı kâse",
+  "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve nohut.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 60
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
+    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
+    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
+    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
+    "Sebzeyi kâseye al, nohudu ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+  ]
+}

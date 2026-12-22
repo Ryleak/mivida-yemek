@@ -1,0 +1,53 @@
+{
+  "ad": "Hindili semizotlu soğuk makarna",
+  "ozet": "Yoğurtlu, semizotlu soğuk makarna ve hindi.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-makarna",
+      "miktar": 60
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 90
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
+    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
+    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
+    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
+    "Hindiyi üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+  ]
+}

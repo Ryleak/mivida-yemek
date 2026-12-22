@@ -1,0 +1,53 @@
+{
+  "ad": "Yeşil mercimekli karnabahar püresi",
+  "ozet": "Patatessiz, kremamsı karnabahar püresi ve yeşil mercimek.",
+  "sure": 21,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "karnabahar",
+      "miktar": 220
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
+    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
+    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
+    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
+    "Püreyi tabağa yayıp ortasını çukurlaştır, mercimeği içine al. Cevizi üstüne kır."
+  ]
+}

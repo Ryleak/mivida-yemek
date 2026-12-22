@@ -1,0 +1,53 @@
+{
+  "ad": "Fasulyeli renkli marul taco",
+  "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı fasulye.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 60
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "avokado",
+      "miktar": 50
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
+    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
+    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
+    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
+    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; fasulyeyi en üste koy. Elinle katlayıp ye."
+  ]
+}

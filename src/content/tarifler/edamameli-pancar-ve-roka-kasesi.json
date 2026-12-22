@@ -1,0 +1,53 @@
+{
+  "ad": "Edamameli pancar ve roka kâsesi",
+  "ozet": "Çiğ pancar, ekşi elma ve cevizle edamame.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "pancar",
+      "miktar": 80
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "elma",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
+    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
+    "Üstüne limon suyu, zeytinyağı ve pul biber gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
+    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
+    "Kâsenin yarısına roka, yarısına pancar koy; edamameyi ortaya al. Elma ve cevizi serp, yerken karıştır."
+  ]
+}

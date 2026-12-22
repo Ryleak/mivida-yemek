@@ -1,0 +1,49 @@
+{
+  "ad": "Edamameli ince patates röşti",
+  "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve edamame.",
+  "sure": 22,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 9
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "patates",
+      "miktar": 180
+    },
+    {
+      "urun": "sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
+    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
+    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
+    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
+    "Röştiyi tabağa al, edamameyi üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+  ]
+}

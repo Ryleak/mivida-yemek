@@ -1,0 +1,54 @@
+{
+  "ad": "Mezgitli renkli marul taco",
+  "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı mezgit.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 60
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "avokado",
+      "miktar": 50
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
+    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
+    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 8-10 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
+    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
+    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; mezgidi en üste koy. Elinle katlayıp ye."
+  ]
+}

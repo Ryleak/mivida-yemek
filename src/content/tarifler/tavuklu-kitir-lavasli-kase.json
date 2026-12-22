@@ -1,0 +1,58 @@
+{
+  "ad": "Tavuklu kıtır lavaşlı kâse",
+  "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve tavuk.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 60
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
+    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
+    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
+    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
+    "Sebzeyi kâseye al, tavuğu ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+  ]
+}

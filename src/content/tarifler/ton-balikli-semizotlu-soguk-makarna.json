@@ -1,0 +1,53 @@
+{
+  "ad": "Ton balıklı semizotlu soğuk makarna",
+  "ozet": "Yoğurtlu, semizotlu soğuk makarna ve ton balığı.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-makarna",
+      "miktar": 60
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 90
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
+    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Ton balığını üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+  ]
+}

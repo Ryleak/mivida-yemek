@@ -1,0 +1,53 @@
+{
+  "ad": "Karidesli susamlı lahana kavurması",
+  "ozet": "Soya soslu, zencefilli çıtır lahana ve karides.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "lahana",
+      "miktar": 180
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tek kat dizip 190 °C’de 5-6 dakika pişir, yarısında salla. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
+    "Karidesleri tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+  ]
+}

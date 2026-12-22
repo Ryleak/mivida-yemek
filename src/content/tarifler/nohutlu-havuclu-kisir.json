@@ -1,0 +1,57 @@
+{
+  "ad": "Nohutlu havuçlu kısır",
+  "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde nohut.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "ince-bulgur",
+      "miktar": 55
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 80
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
+    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
+    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
+    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
+    "Kısırı tabağa yay, nohudu üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+  ]
+}

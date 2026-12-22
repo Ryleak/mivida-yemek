@@ -1,0 +1,53 @@
+{
+  "ad": "Karidesli semizotlu soğuk makarna",
+  "ozet": "Yoğurtlu, semizotlu soğuk makarna ve karides.",
+  "sure": 20,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-makarna",
+      "miktar": 60
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 90
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
+    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Karidesleri üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+  ]
+}

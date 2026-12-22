@@ -1,0 +1,46 @@
+{
+  "ad": "Karidesli brokolili badem tava",
+  "ozet": "Sarımsaklı, limonlu brokoli ve kızarmış bademle karides.",
+  "sure": 21,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 180
+    },
+    {
+      "urun": "badem",
+      "miktar": 12
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
+    "Karidesleri brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Ton balıklı susamlı lahana kavurması",
+  "ozet": "Soya soslu, zencefilli çıtır lahana ve ton balığı.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "lahana",
+      "miktar": 180
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
+    "Ton balığını tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Karidesli pancar ve roka kâsesi",
+  "ozet": "Çiğ pancar, ekşi elma ve cevizle karides.",
+  "sure": 17,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "pancar",
+      "miktar": 80
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "elma",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
+    "Kâsenin yarısına roka, yarısına pancar koy; karidesleri ortaya al. Elma ve cevizi serp, yerken karıştır."
+  ]
+}

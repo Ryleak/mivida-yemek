@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı mısırlı sıcak yulaf",
+  "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve kıyma.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 140
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıkayıp ince doğra, mısırı süz.",
+    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
+    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
+    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
+    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, kıymayı üstüne ekle ve sıcak ye."
+  ]
+}

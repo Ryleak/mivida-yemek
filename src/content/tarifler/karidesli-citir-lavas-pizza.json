@@ -1,0 +1,54 @@
+{
+  "ad": "Karidesli çıtır lavaş pizza",
+  "ozet": "Tavada çıtırlaşan ince lavaş üstünde karides, mozzarella ve roka.",
+  "sure": 20,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 40
+    },
+    {
+      "urun": "roka",
+      "miktar": 25
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
+    "Karidesleri lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+  ]
+}

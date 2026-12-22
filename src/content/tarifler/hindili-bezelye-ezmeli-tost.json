@@ -1,0 +1,54 @@
+{
+  "ad": "Hindili bezelye ezmeli tost",
+  "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte hindi.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "bezelye-konserve",
+      "miktar": 90
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
+    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
+    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
+    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
+    "Ezmeyi sıcak ekmeğe kalın sür, hindiyi üstüne diz. Açık ya da kapalı servis et."
+  ]
+}

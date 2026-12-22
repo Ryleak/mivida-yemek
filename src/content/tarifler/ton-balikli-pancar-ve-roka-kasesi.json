@@ -1,0 +1,54 @@
+{
+  "ad": "Ton balıklı pancar ve roka kâsesi",
+  "ozet": "Çiğ pancar, ekşi elma ve cevizle ton balığı.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "pancar",
+      "miktar": 80
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "elma",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
+    "Kâsenin yarısına roka, yarısına pancar koy; ton balığını ortaya al. Elma ve cevizi serp, yerken karıştır."
+  ]
+}

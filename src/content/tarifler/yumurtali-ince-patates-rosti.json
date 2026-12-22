@@ -1,0 +1,50 @@
+{
+  "ad": "Yumurtalı ince patates röşti",
+  "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve yumurta.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 9
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "patates",
+      "miktar": 180
+    },
+    {
+      "urun": "sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
+    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
+    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
+    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
+    "Röştiyi tabağa al, yumurta şeritlerini üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Somonlu tahinli köz biber dürümü",
+  "ozet": "Tahin soslu, köz kapyalı dürüm; içinde somon.",
+  "sure": 23,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 90
+    },
+    {
+      "urun": "tahin",
+      "miktar": 12
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
+    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
+    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
+    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
+    "Lavaşa sosu sür; marulu, biberi ve somonu ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+  ]
+}

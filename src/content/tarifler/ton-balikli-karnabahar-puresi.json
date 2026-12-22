@@ -1,0 +1,49 @@
+{
+  "ad": "Ton balıklı karnabahar püresi",
+  "ozet": "Patatessiz, kremamsı karnabahar püresi ve ton balığı.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "karnabahar",
+      "miktar": 220
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
+    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Püreyi tabağa yayıp ortasını çukurlaştır, ton balığını içine al. Cevizi üstüne kır."
+  ]
+}

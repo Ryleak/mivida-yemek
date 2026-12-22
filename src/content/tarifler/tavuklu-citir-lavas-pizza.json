@@ -1,0 +1,50 @@
+{
+  "ad": "Tavuklu çıtır lavaş pizza",
+  "ozet": "Tavada çıtırlaşan ince lavaş üstünde tavuk, mozzarella ve roka.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 40
+    },
+    {
+      "urun": "roka",
+      "miktar": 25
+    }
+  ],
+  "adimlar": [
+    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
+    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
+    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
+    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
+    "Tavuğu lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+  ]
+}

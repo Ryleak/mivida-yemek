@@ -1,0 +1,58 @@
+{
+  "ad": "Mezgitli kıtır lavaşlı kâse",
+  "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve mezgit.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 60
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
+    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
+    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
+    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
+    "Sebzeyi kâseye al, mezgidi ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+  ]
+}

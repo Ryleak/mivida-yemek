@@ -1,0 +1,58 @@
+{
+  "ad": "Yumurtalı tahinli köz biber dürümü",
+  "ozet": "Tahin soslu, köz kapyalı dürüm; içinde yumurta.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 90
+    },
+    {
+      "urun": "tahin",
+      "miktar": 12
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
+    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
+    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
+    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
+    "Lavaşa sosu sür; marulu, biberi ve yumurta şeritlerini ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+  ]
+}

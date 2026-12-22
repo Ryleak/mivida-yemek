@@ -1,0 +1,54 @@
+{
+  "ad": "Ton balıklı renkli marul taco",
+  "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı ton balığı.",
+  "sure": 11,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 60
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "avokado",
+      "miktar": 50
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
+    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; ton balığını en üste koy. Elinle katlayıp ye."
+  ]
+}

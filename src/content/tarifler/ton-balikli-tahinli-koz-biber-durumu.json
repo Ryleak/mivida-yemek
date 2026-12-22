@@ -1,0 +1,54 @@
+{
+  "ad": "Ton balıklı tahinli köz biber dürümü",
+  "ozet": "Tahin soslu, köz kapyalı dürüm; içinde ton balığı.",
+  "sure": 11,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 90
+    },
+    {
+      "urun": "tahin",
+      "miktar": 12
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
+    "Lavaşa sosu sür; marulu, biberi ve ton balığını ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+  ]
+}

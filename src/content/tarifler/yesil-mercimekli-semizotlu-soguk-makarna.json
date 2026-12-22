@@ -1,0 +1,53 @@
+{
+  "ad": "Yeşil mercimekli semizotlu soğuk makarna",
+  "ozet": "Yoğurtlu, semizotlu soğuk makarna ve yeşil mercimek.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-makarna",
+      "miktar": 60
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 90
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
+    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
+    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
+    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
+    "Mercimeği üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ad": "Fasulyeli bezelye ezmeli tost",
+  "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte fasulye.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "bezelye-konserve",
+      "miktar": 90
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
+    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
+    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
+    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
+    "Ezmeyi sıcak ekmeğe kalın sür, fasulyeyi üstüne diz. Açık ya da kapalı servis et."
+  ]
+}

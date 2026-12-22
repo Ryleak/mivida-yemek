@@ -1,0 +1,49 @@
+{
+  "ad": "Karidesli kabak spagetti",
+  "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve karides.",
+  "sure": 22,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "kabak",
+      "miktar": 250
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 8
+    },
+    {
+      "urun": "kabak-cekirdegi",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tek kat dizip 190 °C’de 5-6 dakika pişir, yarısında salla. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
+    "Tavayı ocaktan al, sosu karıştır. Karidesleri üstüne koyup bekletmeden ye."
+  ]
+}

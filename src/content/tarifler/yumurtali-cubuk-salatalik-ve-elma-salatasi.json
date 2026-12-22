@@ -1,0 +1,58 @@
+{
+  "ad": "Yumurtalı çubuk salatalık ve elma salatası",
+  "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve yumurta.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "elma",
+      "miktar": 80
+    },
+    {
+      "urun": "badem",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
+    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
+    "Yağlanmış küçük fırın kabına dök, 160 °C’de 10-12 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
+    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
+    "Çubukları tabağa yığ, yumurta şeritlerini yanına al. Yoğurdu gezdir, bademi en son serp."
+  ]
+}

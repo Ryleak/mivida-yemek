@@ -1,0 +1,53 @@
+{
+  "ad": "Yeşil mercimekli susamlı lahana kavurması",
+  "ozet": "Soya soslu, zencefilli çıtır lahana ve yeşil mercimek.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "lahana",
+      "miktar": 180
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
+    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
+    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
+    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
+    "Mercimeği tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+  ]
+}

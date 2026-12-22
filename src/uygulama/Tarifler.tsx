@@ -14,10 +14,10 @@ import {
 } from '../lib/oneri';
 import { HIZLI_DK } from '../lib/bunuYap';
 import { proteinKaynagi, type Protein } from '../lib/protein';
-import { ANALAR, favoriTabaklar, SOSLAR, tabakCoz, TABAKLAR } from '../lib/tabak';
+import { favoriTabaklar, tabakCoz } from '../lib/tabak';
 import { OGUN_TURLERI, type OgunTuru } from '../lib/tarif';
+import { turdeMi, YEMEK_TURLERI, type YemekTuru } from '../lib/yemekTuru';
 import type { EkranOzellik } from './ortak';
-import Kart from './Kart';
 import Pencere from './Pencere';
 import PisirdimPencere from './PisirdimPencere';
 import ProteinSec from './ProteinSec';
@@ -44,7 +44,7 @@ export default function Tarifler(
   const [suzgec, setSuzgec] = useState<Suzgec>('hepsi');
   const [hizli, setHizli] = useState(true);
   const [kaynak, setKaynak] = useState<Protein | null>(null);
-  const [ogun, setOgun] = useState<OgunTuru | null>(null);
+  const [tur, setTur] = useState<YemekTuru | null>(null);
   const [arama, setArama] = useState('');
   const [kac, setKac] = useState(SAYFA);
   const [menu, setMenu] = useState<number | null>(null);
@@ -68,8 +68,8 @@ export default function Tarifler(
       (suzgec === 'evde' && eksik.length === 0) ||
       (suzgec === 'az' && eksik.length <= 2) ||
       (suzgec === 'favori' && favori.has(t.id))) &&
-    (ogun === null || t.ogun === ogun) &&
     (kaynak === null || proteinKaynagi(t) === kaynak) &&
+    (tur === null || turdeMi(t, tur)) &&
     tarifAra(t, arama);
   const liste = sirali.filter(gecer);
   const secili = sirali.find((o) => o.tarif.id === acik);
@@ -93,12 +93,14 @@ export default function Tarifler(
 
   return (
     <>
-      <Kart href="#oneri" ad="Bana bir yemek öner" ozet="Evdekilere ve aletine göre tek öneri" />
-      <Kart
-        href="#tabak"
-        ad="Tabak kur"
-        ozet={`${ANALAR.length} ana malzeme, ${TABAKLAR.length} tabak, ${SOSLAR.length} sos`}
-      />
+      <div class="ikili">
+        <a class="dugme ikincil" href="#oneri">
+          Yemek öner
+        </a>
+        <a class="dugme ikincil" href="#tabak">
+          Tabak kur
+        </a>
+      </div>
       <label class="alan">
         Yemek ya da malzeme ara
         <input
@@ -108,6 +110,32 @@ export default function Tarifler(
           onInput={(e) => setArama(e.currentTarget.value)}
         />
       </label>
+      <div class="ikili">
+        <ProteinSec
+          deger={kaynak}
+          sec={(k) => {
+            setKaynak(k);
+            setKac(SAYFA);
+          }}
+        />
+        <label class="alan">
+          Yemek türü
+          <select
+            value={tur ?? ''}
+            onChange={(e) => {
+              setTur((e.currentTarget.value || null) as YemekTuru | null);
+              setKac(SAYFA);
+            }}
+          >
+            <option value="">Hepsi</option>
+            {Object.entries(YEMEK_TURLERI).map(([k, ad]) => (
+              <option key={k} value={k}>
+                {ad}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
       <div class="cipler">
         <button
           type="button"
@@ -135,29 +163,7 @@ export default function Tarifler(
           </button>
         ))}
       </div>
-      <div class="ikili">
-        <label class="alan">
-          Öğün
-          <select
-            value={ogun ?? ''}
-            onChange={(e) => setOgun((e.currentTarget.value || null) as OgunTuru | null)}
-          >
-            <option value="">Hepsi</option>
-            {Object.entries(OGUN_TURLERI).map(([k, ad]) => (
-              <option key={k} value={k}>
-                {ad}
-              </option>
-            ))}
-          </select>
-        </label>
-        <ProteinSec
-          deger={kaynak}
-          sec={(k) => {
-            setKaynak(k);
-            setKac(SAYFA);
-          }}
-        />
-      </div>
+      {site !== null && liste.length > 0 && <p class="soluk">{liste.length} tarif</p>}
       {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
       {site !== null && liste.length === 0 && (
         <section class="kutu">

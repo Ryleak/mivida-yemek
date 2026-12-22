@@ -1,0 +1,53 @@
+{
+  "ad": "Nohutlu mısırlı sıcak yulaf",
+  "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve nohut.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 8
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıkayıp ince doğra, mısırı süz.",
+    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
+    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
+    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
+    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, nohudu üstüne ekle ve sıcak ye."
+  ]
+}

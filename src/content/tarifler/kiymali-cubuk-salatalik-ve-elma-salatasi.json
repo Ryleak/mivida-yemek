@@ -1,0 +1,58 @@
+{
+  "ad": "Kıymalı çubuk salatalık ve elma salatası",
+  "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve kıyma.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 140
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "elma",
+      "miktar": 80
+    },
+    {
+      "urun": "badem",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
+    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
+    "Kıymadan parmak kalınlığında küçük köfteler yap. 190 °C’de 10-11 dakika pişir, yarısında çevir. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
+    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
+    "Çubukları tabağa yığ, kıymayı yanına al. Yoğurdu gezdir, bademi en son serp."
+  ]
+}

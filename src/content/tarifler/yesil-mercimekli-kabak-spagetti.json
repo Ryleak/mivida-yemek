@@ -1,0 +1,53 @@
+{
+  "ad": "Yeşil mercimekli kabak spagetti",
+  "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve yeşil mercimek.",
+  "sure": 24,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "kabak",
+      "miktar": 250
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 8
+    },
+    {
+      "urun": "kabak-cekirdegi",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
+    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
+    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
+    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
+    "Tavayı ocaktan al, sosu karıştır. Mercimeği üstüne koyup bekletmeden ye."
+  ]
+}

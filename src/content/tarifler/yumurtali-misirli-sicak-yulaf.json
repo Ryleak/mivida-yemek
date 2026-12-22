@@ -1,0 +1,49 @@
+{
+  "ad": "Yumurtalı mısırlı sıcak yulaf",
+  "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve yumurta.",
+  "sure": 19,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 50
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 60
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıkayıp ince doğra, mısırı süz.",
+    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
+    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
+    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
+    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, yumurta şeritlerini üstüne ekle ve sıcak ye."
+  ]
+}

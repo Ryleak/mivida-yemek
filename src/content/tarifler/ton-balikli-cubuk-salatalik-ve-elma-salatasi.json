@@ -1,0 +1,54 @@
+{
+  "ad": "Ton balıklı çubuk salatalık ve elma salatası",
+  "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve ton balığı.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "elma",
+      "miktar": 80
+    },
+    {
+      "urun": "badem",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
+    "Çubukları tabağa yığ, ton balığını yanına al. Yoğurdu gezdir, bademi en son serp."
+  ]
+}

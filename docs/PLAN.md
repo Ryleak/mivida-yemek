@@ -30,5 +30,7 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Haftam’da günlük kalori ve protein, hedef çizgisi, haftalık ortalama
 - [x] Yenen öğünün kalorisi işaretlendiği anda yazılır; plan değişince geçmiş değişmez
 - [x] Kendi tarifini düzenleme; porsiyon ve tür
+- [x] 158 yeni pratik tarif: 16 protein kaynağı, 16 taban; hepsi en çok 25 dakika, 39’u en çok 15 dakika
+- [x] Tarifler’de yemek türü süzgeci (dürüm, sandviç, kâse, salata…); protein ve 15 dakika ile birlikte
 - [ ] Kaç kişilik pişirildiği ve artan yemek (karar bekliyor)
 - [ ] Telefonda deneme ve onay

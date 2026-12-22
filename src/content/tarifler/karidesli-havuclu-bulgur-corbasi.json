@@ -1,0 +1,57 @@
+{
+  "ad": "Karidesli havuçlu bulgur çorbası",
+  "ozet": "Naneli, limonlu doyurucu çorba; içinde karides.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "corba",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 170
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "kabak",
+      "miktar": 120
+    },
+    {
+      "urun": "ince-bulgur",
+      "miktar": 25
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 8
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Havucu ve kabağı rendenin kalın tarafıyla rendele.",
+    "Tencerede salçayı bir dakika kokusu çıkana dek çevir. Sebzeyi, bulguru ve 350 ml kaynar suyu ekle; kapağı aralık 10-12 dakika, bulgur yumuşayana kadar pişir.",
+    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
+    "Tek kat dizip 190 °C’de 5-6 dakika pişir, yarısında salla. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
+    "Naneyi ve limon suyunu ekleyip ocağı kapat. Karidesleri kâseye koy, çorbayı üstüne dök."
+  ]
+}

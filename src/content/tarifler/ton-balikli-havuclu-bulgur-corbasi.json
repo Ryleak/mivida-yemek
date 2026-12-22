@@ -1,0 +1,53 @@
+{
+  "ad": "Ton balıklı havuçlu bulgur çorbası",
+  "ozet": "Naneli, limonlu doyurucu çorba; içinde ton balığı.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "corba",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 18
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "kabak",
+      "miktar": 120
+    },
+    {
+      "urun": "ince-bulgur",
+      "miktar": 25
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 8
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Havucu ve kabağı rendenin kalın tarafıyla rendele.",
+    "Tencerede salçayı bir dakika kokusu çıkana dek çevir. Sebzeyi, bulguru ve 350 ml kaynar suyu ekle; kapağı aralık 10-12 dakika, bulgur yumuşayana kadar pişir.",
+    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
+    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
+    "Naneyi ve limon suyunu ekleyip ocağı kapat. Ton balığını kâseye koy, çorbayı üstüne dök."
+  ]
+}
