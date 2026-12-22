@@ -3,9 +3,9 @@ import { adresYap } from '../lib/adres';
 import { hedefOzeti, istememOzeti, planOzeti, saatOzeti, suOzeti } from '../lib/ayarOzeti';
 import { yenebilir } from '../lib/istemem';
 import { urunler } from '../lib/katalog';
-import { gunBasligi, gunCoz, isCoz } from '../lib/gecmisGun';
+import { gunBasligi, gunCoz, isCoz, planCoz, siradakiTarih } from '../lib/gecmisGun';
 import { siteTarifi, type UygulamaTarifi } from '../lib/oneri';
-import { GUNLER, haftaninGunu } from '../lib/program';
+import { haftaninGunu } from '../lib/program';
 import type { Parti } from '../lib/stok';
 import { sktTakvimi } from '../lib/takvim';
 import type { Tarif } from '../lib/tarif';
@@ -156,11 +156,19 @@ export default function Uygulama() {
   const bilgi: { ad: string; ust?: Ekran } = EKRANLAR[ekran];
   const [tur = '', ...kalan] = detay.split('/');
   const is = isCoz(detay, bugun);
-  // Bugün ekranında ve öğününde bakılan gün; son yedi günden biri olabilir.
-  const tarih = ekran === 'is' ? is.tarih : gunCoz(detay, bugun);
+  const secim = planCoz(ekran === 'yemek' ? kalan.join('/') : detay, bugun);
+  // Bakılan gün: Bugün ekranında son yedi günden, planda önümüzdeki yedi günden biri.
+  const tarih =
+    ekran === 'is'
+      ? is.tarih
+      : ekran === 'pisir' || ekran === 'yemek'
+        ? secim.tarih
+        : ekran === 'ogun'
+          ? siradakiTarih(bugun, Number(tur))
+          : gunCoz(detay, bugun);
   // Öğün sayfasında açılan öğünün adı.
-  const detayAdi = ekran === 'is' ? is.ogun : kalan.join('/');
-  const gun = ekran === 'is' ? haftaninGunu(tarih) : Number(tur);
+  const detayAdi = ekran === 'is' ? is.ogun : ekran === 'ogun' ? kalan.join('/') : secim.ogun;
+  const gun = ekran === 'ogun' ? Number(tur) : haftaninGunu(tarih);
   const baslik =
     (ekran === 'is' || ekran === 'ogun'
       ? detayAdi
@@ -183,9 +191,11 @@ export default function Uygulama() {
       : ekran === 'is' && tarih !== bugun
         ? adresYap('bugun', tarih)
         : ekran === 'pisir'
-          ? adresYap('is', `ogun:${detay}`)
+          ? tarih === bugun
+            ? adresYap('is', `ogun:${detayAdi}`)
+            : adresYap('ogun', `${gun}/${detayAdi}`)
           : ekran === 'yemek'
-            ? adresYap('pisir', detayAdi)
+            ? adresYap('pisir', kalan.join('/'))
             : bilgi.ust && `#${bilgi.ust}`;
   const sekme =
     ekran === 'bilgi-konu' || ekran === 'besinler' || ekran === 'besin' || ekran === 'ayar'
@@ -199,11 +209,9 @@ export default function Uygulama() {
         aktif={sekme ?? ekran}
         baslik={baslik}
         ustYazi={
-          ekran === 'bugun' || ekran === 'is'
+          ekran === 'bugun' || ekran === 'is' || ekran === 'ogun' || ekran === 'pisir'
             ? gunAdi(tarih)
-            : ekran === 'ogun'
-              ? GUNLER[gun]
-              : undefined
+            : undefined
         }
         geri={geri}
         bildirim={bildirim}
@@ -220,16 +228,20 @@ export default function Uygulama() {
         {(ekran === 'is' || ekran === 'ogun') && (
           <OgunSayfasi
             {...ortak}
-            bugun={ekran === 'is' ? tarih : bugun}
-            gecmis={ekran === 'is' && tarih !== bugun}
+            bugun={tarih}
+            simdi={bugun}
             site={oneri}
             gun={gun}
             ad={detayAdi}
             geri={geri ?? '#bugun'}
           />
         )}
-        {ekran === 'pisir' && <Pisir key={detay} {...ortak} site={oneri} ad={detay} />}
-        {ekran === 'yemek' && <Yemek {...ortak} site={oneri} id={tur} ad={detayAdi} />}
+        {ekran === 'pisir' && (
+          <Pisir key={detay} {...ortak} bugun={tarih} simdi={bugun} site={oneri} ad={detayAdi} />
+        )}
+        {ekran === 'yemek' && (
+          <Yemek {...ortak} bugun={tarih} simdi={bugun} site={oneri} id={tur} ad={detayAdi} />
+        )}
         {ekran === 'mutfak' && <Mutfak {...ortak} ekle={() => setEkleAcik(true)} />}
         {ekran === 'yer' && (
           <MutfakYeri {...ortak} yer={detay} sec={setSecili} ekle={() => setEkleAcik(true)} />
@@ -237,7 +249,7 @@ export default function Uygulama() {
         {ekran === 'oneri' && <BunuYap {...ortak} site={oneri} hepsi={site} />}
         {ekran === 'tarifler' && <Tarifler {...ortak} site={oneri} acik={tarif} />}
         {ekran === 'tabak' && <TabakKur {...ortak} />}
-        {ekran === 'alisveris' && <Alisveris {...ortak} />}
+        {ekran === 'alisveris' && <Alisveris {...ortak} site={site} />}
         {ekran === 'diyet' && <Diyet {...ortak} site={oneri} />}
         {ekran === 'gelisim' && <Gelisim {...ortak} />}
         {ekran === 'bilgi' && <Bilgi />}

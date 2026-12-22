@@ -5,6 +5,7 @@ import { olcuSerisi } from './gelisim';
 import { gunKaydi, gununOgunleri, gunYaz, type DisaridaMakro } from './gunluk';
 import { ogunBesini } from './ogunYemek';
 import { haftaninGunu, type Makro } from './program';
+import { gunEkle } from './tarih';
 
 /** Su ayarı; yazılmayan kendiliğinden hesaplanır. */
 export const suAyariSemasi = z.looseObject({
@@ -118,6 +119,25 @@ export function yenenToplam(d: Durum, tarih: string): Makro & { yaklasik: boolea
     yag: Math.round(t.yag),
     yaklasik,
   };
+}
+
+export interface BesinGunu {
+  tarih: string;
+  kcal: number;
+  protein: number;
+}
+
+/** Yedi günün yeneni; ortalama kaydı olan günlerden, sürmekte olan bugün hariç. */
+export function haftaBesini(d: Durum, bas: string, bugun: string) {
+  const gunler = Array.from({ length: 7 }, (_, i): BesinGunu => {
+    const tarih = gunEkle(bas, i);
+    const { kcal, protein } = yenenToplam(d, tarih);
+    return { tarih, kcal, protein };
+  });
+  const biten = gunler.filter((g) => g.kcal > 0 && g.tarih < bugun);
+  const ort = (k: 'kcal' | 'protein') =>
+    biten.length === 0 ? null : Math.round(biten.reduce((t, g) => t + g[k], 0) / biten.length);
+  return { gunler, kcal: ort('kcal'), protein: ort('protein') };
 }
 
 /** Diyet hedefi varsa günlük kalori ve protein hedefi. */

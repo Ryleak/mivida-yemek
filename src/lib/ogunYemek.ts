@@ -1,4 +1,4 @@
-import { serp, TEMEL } from './bunuYap';
+import { HIZLI_DK, serp, TEMEL } from './bunuYap';
 import type { Durum } from './depo';
 import { listeDisi, makroHesapla, tarifMakro, type OzelBesin } from './diyet';
 import { eksikler, gunKaydi, gunYaz, secimAnahtari, seciliKalemler } from './gunluk';
@@ -7,6 +7,7 @@ import type { Kalem, Makro, Ogun } from './program';
 import type { Ihtiyac, Parti } from './stok';
 import type { Alet, OgunTuru } from './tarif';
 import { urunler } from './katalog';
+import { proteinKaynagi, type Protein } from './protein';
 
 export interface OgunYemegi {
   tarif: UygulamaTarifi;
@@ -141,8 +142,17 @@ export function hafifEk(urun: string | null): boolean {
   return DONUK_SEBZE.has(urun);
 }
 
-export const HIZLI_DK = 15;
 export type Suzgec = Alet | 'hizli';
+/** Pişirme şeklinin yanında seçilenler. */
+export interface Secenek {
+  kaynak?: Protein | null;
+  hizli?: boolean;
+  /** Programdaki malzemeye bakılmaz; öğüne yakışan proteinli yemekler gelir. */
+  serbest?: boolean;
+}
+export const secenegeUyar = (t: UygulamaTarifi, { kaynak, hizli }: Secenek): boolean =>
+  (!kaynak || proteinKaynagi(t) === kaynak) && (!hizli || t.sure <= HIZLI_DK);
+
 const suzgecten = (t: UygulamaTarifi, s: Suzgec | null) =>
   s === null || (s === 'hizli' ? t.sure <= HIZLI_DK : pisirmeSekli(t) === s);
 
@@ -196,7 +206,7 @@ function cesitli(l: Pisirilecek[]): Pisirilecek[] {
 /**
  * Öğün için önerilecek yemekler: yalnız öğünün ana proteinini kullananlar (programda olmayan
  * en çok bir malzemeyle); evde olan, kolay ve proteinli önde. Öğünde katalogdan ürün yoksa
- * öğüne yakışan proteinli yemekler. Aramada bütün tariflere bakılır. `secili` her zaman listededir.
+ * ya da protein kaynağı seçildiyse öğüne yakışan proteinli yemekler. Aramada bütün tariflere bakılır. `secili` her zaman listededir.
  */
 export function pisirilecekler(
   o: Ogun,
@@ -206,19 +216,20 @@ export function pisirilecekler(
   arama = '',
   secili?: string,
   suzgec: Suzgec | null = null,
+  secenek: Secenek = {},
 ): Pisirilecek[] {
   const araniyor = arama.trim() !== '';
   const turler = ogunTurleri(o);
   const programli = o.satirlar.some((s) => s.some((k) => k.urun !== null));
   const l = tarifler
-    .filter((t) => t.id === secili || suzgecten(t, suzgec))
+    .filter((t) => t.id === secili || (suzgecten(t, suzgec) && secenegeUyar(t, secenek)))
     .filter((t) => tarifAra(t, arama))
     .map((t) => yemekHazirla(o, t))
     .filter(
       ({ tarif: t, eslesti, yok }) =>
         araniyor ||
         t.id === secili ||
-        (programli
+        (programli && !secenek.kaynak && !secenek.serbest
           ? eslesti && yok.every((m) => hafifEk(m.urun))
           : turler.includes(t.ogun) && tarifMakro(t).protein >= EN_AZ[t.ogun]),
     )

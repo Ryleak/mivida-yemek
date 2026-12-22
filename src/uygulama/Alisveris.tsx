@@ -9,15 +9,20 @@ import {
   type Sepet,
 } from '../lib/alisveris';
 import { miktarYaz } from '../lib/katalog';
-import { pisir, yemektenVazgec } from '../lib/bunuYap';
+import { yemektenVazgec } from '../lib/bunuYap';
 import Kart from './Kart';
 import Cizim from './Cizim';
 import HizliEkle from './HizliEkle';
+import type { UygulamaTarifi } from '../lib/oneri';
+import { tabakCoz } from '../lib/tabak';
+import { tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
+import PisirdimPencere from './PisirdimPencere';
 
-export default function Alisveris(p: EkranOzellik) {
+export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | null }) {
   const { durum, bugun, degistir } = p;
   const [kopya, setKopya] = useState(false);
+  const [pisen, setPisen] = useState<string | null>(null);
   const sepet = durum.sepet ?? {};
   const liste = alisverisListesi(durum, bugun);
   const alinan = new Set(sepet.alinan ?? []);
@@ -46,6 +51,24 @@ export default function Alisveris(p: EkranOzellik) {
   const gun = sepet.gun ?? VARSAYILAN_GUN;
   const reyonlar = [...new Set(liste.map((s) => s.reyon))];
   const tarifler = Object.entries(sepet.tarifler ?? {});
+
+  const pisenSepet = pisen === null ? undefined : sepet.tarifler?.[pisen];
+  // Silinmiş tarif sepette kalmış olabilir; o zaman sepetteki malzemesi bir porsiyon sayılır.
+  const pisenTarif: UygulamaTarifi | null =
+    pisen === null || !pisenSepet
+      ? null
+      : (tarifListesi(durum, p.site).find((t) => t.id === pisen) ??
+        tabakCoz(pisen) ?? {
+          id: pisen,
+          ad: pisenSepet.ad,
+          ozet: '',
+          sure: 1,
+          porsiyon: 1,
+          ogun: 'ana',
+          kendi: false,
+          malzemeler: pisenSepet.malzemeler,
+          adimlar: [],
+        });
 
   return (
     <>
@@ -76,16 +99,7 @@ export default function Alisveris(p: EkranOzellik) {
               return (
                 <li key={id} class="pisir">
                   <b>{t.ad}</b>
-                  <button
-                    type="button"
-                    class="kucuk-dugme"
-                    onClick={() =>
-                      degistir(
-                        pisir(durum, id, t.malzemeler, bugun),
-                        `${t.ad} pişti, stoktan düşüldü.`,
-                      )
-                    }
-                  >
+                  <button type="button" class="kucuk-dugme" onClick={() => setPisen(id)}>
                     Pişirdim
                   </button>
                   <button
@@ -170,6 +184,14 @@ export default function Alisveris(p: EkranOzellik) {
         <button type="button" class="dugme" onClick={mutfagaKoy}>
           Aldığım {secili.length} ürünü yerine koy
         </button>
+      )}
+      {pisenTarif && pisenSepet && (
+        <PisirdimPencere
+          p={p}
+          t={pisenTarif}
+          malzemeler={pisenSepet.malzemeler}
+          kapat={() => setPisen(null)}
+        />
       )}
       <Kart
         href={adresYap('bilgi-konu', 'market')}

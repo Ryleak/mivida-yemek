@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import {
   cesitle,
   gecilenler,
-  pisir,
+  HIZLI_DK,
   yemekOnerileri,
   yemekSec,
   yemektenVazgec,
@@ -17,6 +17,8 @@ import { ALETLER, type Alet } from '../lib/tarif';
 import { MakroSatiri } from './Ogunler';
 import type { EkranOzellik } from './ortak';
 import Pencere from './Pencere';
+import PisirdimPencere from './PisirdimPencere';
+import ProteinSec from './ProteinSec';
 import Tabak from './Tabak';
 import Yemediklerim from './Yemediklerim';
 
@@ -38,6 +40,7 @@ export default function BunuYap(
   const { durum, bugun, degistir, site } = p;
   const [istememAcik, setIstememAcik] = useState(false);
   const [planAcik, setPlanAcik] = useState(false);
+  const [pisti, setPisti] = useState(false);
   if (site === null) return <p class="soluk">Yemek seçiliyor…</p>;
 
   const plan = (durum.yemek?.plan ?? []).flatMap((id) => site.find((t) => t.id === id) ?? []);
@@ -70,7 +73,12 @@ export default function BunuYap(
             )}
           </>
         )}
-        {!t && <p>Seçimlerine uyan yemek yok. Pişirme şeklini ya da yemediklerini değiştir.</p>}
+        {!t && (
+          <p>
+            Seçimlerine uyan yemek yok. Pişirme şeklini, süreyi, proteini ya da yemediklerini
+            değiştir.
+          </p>
+        )}
         {t && !secilen && (
           <>
             <button
@@ -107,16 +115,7 @@ export default function BunuYap(
               Nasıl yapılır?
             </a>
             <div class="ikili">
-              <button
-                type="button"
-                class="dugme sade"
-                onClick={() =>
-                  degistir(
-                    pisir(durum, secilen.id, secilen.malzemeler, bugun),
-                    `${secilen.ad} pişti, stoktan düşüldü.`,
-                  )
-                }
-              >
+              <button type="button" class="dugme sade" onClick={() => setPisti(true)}>
                 Pişirdim
               </button>
               <button
@@ -156,7 +155,21 @@ export default function BunuYap(
                   {k ? ALETLER[k] : 'Fark etmez'}
                 </button>
               ))}
+              <button
+                type="button"
+                class="cip"
+                aria-pressed={durum.yemek?.hizli ?? false}
+                onClick={() =>
+                  degistir({ ...durum, yemek: { ...durum.yemek, hizli: !durum.yemek?.hizli } })
+                }
+              >
+                {HIZLI_DK} dakika
+              </button>
             </div>
+            <ProteinSec
+              deger={durum.yemek?.kaynak ?? null}
+              sec={(k) => degistir({ ...durum, yemek: { ...durum.yemek, kaynak: k ?? undefined } })}
+            />
             <button type="button" class="dugme sade" onClick={() => setPlanAcik(true)}>
               {PLAN_GUN} günün yemeğini seç
             </button>
@@ -167,6 +180,14 @@ export default function BunuYap(
         )}
       </section>
       {istememAcik && <Yemediklerim {...p} site={p.hepsi} kapat={() => setIstememAcik(false)} />}
+      {pisti && secilen && (
+        <PisirdimPencere
+          p={p}
+          t={secilen}
+          malzemeler={secilen.malzemeler}
+          kapat={() => setPisti(false)}
+        />
+      )}
       {planAcik && <PlanPenceresi {...p} oneri={oneri} kapat={() => setPlanAcik(false)} />}
     </>
   );

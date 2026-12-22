@@ -12,8 +12,9 @@ import {
 } from '../lib/gelisim';
 import { GUN_KISA, HAFTA } from '../lib/program';
 import type { EkranOzellik } from './ortak';
-import { suYaz } from '../lib/takip';
+import { gunlukMakroHedefi, haftaBesini, suYaz } from '../lib/takip';
 import Cizgi, { sayiYaz, tarihYaz } from './Cizgi';
+import HaftaGrafik from './HaftaGrafik';
 import Pencere from './Pencere';
 
 const OLCU = Object.entries(OLCULER) as [Olcu, readonly [string, string]][];
@@ -39,6 +40,7 @@ export default function Gelisim(p: EkranOzellik) {
   const bas = haftaBasi(bugun, kaydir);
   const hafta = haftaOzeti(durum, bas);
   const onceki = haftaOzeti(durum, haftaBasi(bugun, kaydir - 1));
+  const besin = haftaBesini(durum, bas, bugun);
   const dolu = OLCU.map(([k, [ad, birim]]) => ({
     k,
     ad,
@@ -79,7 +81,23 @@ export default function Gelisim(p: EkranOzellik) {
             </li>
           ))}
         </ul>
+        {besin.gunler.some((g) => g.kcal > 0) && (
+          <HaftaGrafik
+            key={bas}
+            gunler={besin.gunler}
+            hedef={gunlukMakroHedefi(durum)}
+            bugun={bugun}
+          />
+        )}
         <dl class="makrolar">
+          <div>
+            <dt>Kalori, günlük ort.</dt>
+            <dd>{besin.kcal?.toLocaleString('tr') ?? '-'}</dd>
+          </div>
+          <div>
+            <dt>Protein, günlük ort.</dt>
+            <dd>{besin.protein === null ? '-' : `${besin.protein} g`}</dd>
+          </div>
           <div>
             <dt>Yenen öğün</dt>
             <dd>{hafta.ogun}</dd>
@@ -89,6 +107,9 @@ export default function Gelisim(p: EkranOzellik) {
             <dd>{hafta.su > 0 ? suYaz(hafta.su) : '-'}</dd>
           </div>
         </dl>
+        {besin.kcal !== null && (
+          <p class="soluk">Ortalama yalnız kaydettiğin günlerden; bugün sayılmaz.</p>
+        )}
         {(hafta.ogun > 0 || onceki.ogun > 0) && (
           <p class="soluk">Bir önceki hafta: {onceki.ogun} öğün.</p>
         )}

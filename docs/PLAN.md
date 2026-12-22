@@ -21,3 +21,14 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Yemek’e özgü ikon, renk ve başlık yazısı (ADR-0011)
 - [x] Geri düğmesi gelinen sayfaya döner; kaydırma yeri ve tarif süzgeci korunur
 - [x] Onay ve yayın
+
+## Faz 3: Haftayı planlama ve ölçme
+- [x] Plan önümüzdeki yedi güne bakar; her günün öğününe önceden yemek seçilir
+- [x] Haftanın yemekleri: seçilen öğüne yedi gün için öneri, eksikler alışverişe düşer
+- [x] Protein kaynağı ve 15 dakika süzgeçleri: Tarifler, yemek seçme, Ne yesem?, haftalık öneri
+- [x] “Pişirdim” hangi öğünde yendiğini sorar; kalorisi o güne yazılır
+- [x] Haftam’da günlük kalori ve protein, hedef çizgisi, haftalık ortalama
+- [x] Yenen öğünün kalorisi işaretlendiği anda yazılır; plan değişince geçmiş değişmez
+- [x] Kendi tarifini düzenleme; porsiyon ve tür
+- [ ] Kaç kişilik pişirildiği ve artan yemek (karar bekliyor)
+- [ ] Telefonda deneme ve onay

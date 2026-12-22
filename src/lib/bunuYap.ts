@@ -4,6 +4,7 @@ import { tarifMakro } from './diyet';
 import { gunKaydi } from './gunluk';
 import { oneriler, type Oneri, type UygulamaTarifi } from './oneri';
 import { stoktanDus, type Ihtiyac } from './stok';
+import { PROTEINLER, proteinKaynagi, type Protein } from './protein';
 import { aletSemasi } from './tarif';
 import { gunFarki } from './tarih';
 
@@ -13,9 +14,14 @@ export const yemekSemasi = z.looseObject({
   /** Tarif → en son pişirildiği gün. */
   son: z.record(z.string(), z.string()).optional(),
   alet: aletSemasi.optional(),
+  /** "Ne yesem?"de seçilen protein kaynağı ve süre. */
+  kaynak: z.enum(Object.keys(PROTEINLER) as [Protein, ...Protein[]]).optional(),
+  hizli: z.boolean().optional(),
 });
 
 export const EN_AZ_PROTEIN = 25;
+/** "15 dakika" süzgeçlerinin sınırı. */
+export const HIZLI_DK = 15;
 const TEKRAR_GUN = 5;
 /** Çoğu evde duran; eksikliği yemeği geriye atmasın. */
 export const TEMEL = new Set(
@@ -43,13 +49,19 @@ export function yemekOnerileri(
   tarifler: UygulamaTarifi[],
   bugun: string,
 ): YemekOnerisi[] {
-  const { son = {}, alet } = durum.yemek ?? {};
+  const { son = {}, alet, kaynak, hizli } = durum.yemek ?? {};
   const gecilen: string[] = gunKaydi(durum, bugun).gecilen ?? [];
   const favori = new Set(durum.favoriler ?? []);
   const gecenGun = (id: string) => (son[id] ? gunFarki(son[id], bugun) : Infinity);
   const yakinAna = new Set(tarifler.filter((t) => gecenGun(t.id) <= 1).map(anaMalzeme));
   return oneriler(
-    tarifler.filter((t) => t.alet && (!alet || t.alet === alet)),
+    tarifler.filter(
+      (t) =>
+        t.alet &&
+        (!alet || t.alet === alet) &&
+        (!kaynak || proteinKaynagi(t) === kaynak) &&
+        (!hizli || t.sure <= HIZLI_DK),
+    ),
     durum.stok ?? [],
     bugun,
   )

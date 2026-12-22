@@ -8,25 +8,28 @@ import {
   kendiTarifi,
   oneriler,
   tarifAra,
+  type KendiTarif,
   type Oneri,
   type UygulamaTarifi,
 } from '../lib/oneri';
-import { pisir } from '../lib/bunuYap';
+import { HIZLI_DK } from '../lib/bunuYap';
+import { proteinKaynagi, type Protein } from '../lib/protein';
 import { ANALAR, favoriTabaklar, SOSLAR, tabakCoz, TABAKLAR } from '../lib/tabak';
 import { OGUN_TURLERI, type OgunTuru } from '../lib/tarif';
 import type { EkranOzellik } from './ortak';
 import Kart from './Kart';
 import Pencere from './Pencere';
+import PisirdimPencere from './PisirdimPencere';
+import ProteinSec from './ProteinSec';
 import Tabak from './Tabak';
 import { geriDon } from './useAdres';
 import Yapilis from './Yapilis';
 
 const SUZGECLER = {
-  hizli: '20 dakikada',
+  hepsi: 'Hepsi',
   evde: 'Evdekilerle',
   az: '1-2 eksikle',
   favori: 'Favoriler',
-  hepsi: 'Hepsi',
 };
 type Suzgec = keyof typeof SUZGECLER;
 const SAYFA = 20;
@@ -38,12 +41,16 @@ export default function Tarifler(
   },
 ) {
   const { durum, bugun, degistir, site, acik } = p;
-  const [suzgec, setSuzgec] = useState<Suzgec>('hizli');
+  const [suzgec, setSuzgec] = useState<Suzgec>('hepsi');
+  const [hizli, setHizli] = useState(true);
+  const [kaynak, setKaynak] = useState<Protein | null>(null);
   const [ogun, setOgun] = useState<OgunTuru | null>(null);
   const [arama, setArama] = useState('');
   const [kac, setKac] = useState(SAYFA);
   const [menu, setMenu] = useState<number | null>(null);
   const [yeni, setYeni] = useState(false);
+
+  const planVar = Object.values(durum.program?.ogun ?? {}).some((x) => x.trim() !== '');
 
   const acikTabak = acik === null ? null : tabakCoz(acik);
   const hepsi = [
@@ -55,13 +62,14 @@ export default function Tarifler(
   const favori = new Set(durum.favoriler ?? []);
   const sirali = oneriler(hepsi, durum.stok ?? [], bugun);
   const gecer = ({ tarif: t, eksik }: Oneri) =>
+    (arama.trim() !== '' || !hizli || t.sure <= HIZLI_DK) &&
     (arama.trim() !== '' ||
       suzgec === 'hepsi' ||
       (suzgec === 'evde' && eksik.length === 0) ||
       (suzgec === 'az' && eksik.length <= 2) ||
-      (suzgec === 'hizli' && t.sure <= 20) ||
       (suzgec === 'favori' && favori.has(t.id))) &&
     (ogun === null || t.ogun === ogun) &&
+    (kaynak === null || proteinKaynagi(t) === kaynak) &&
     tarifAra(t, arama);
   const liste = sirali.filter(gecer);
   const secili = sirali.find((o) => o.tarif.id === acik);
@@ -101,6 +109,17 @@ export default function Tarifler(
         />
       </label>
       <div class="cipler">
+        <button
+          type="button"
+          class="cip"
+          aria-pressed={hizli}
+          onClick={() => {
+            setHizli(!hizli);
+            setKac(SAYFA);
+          }}
+        >
+          {HIZLI_DK} dakikada
+        </button>
         {(Object.keys(SUZGECLER) as Suzgec[]).map((k) => (
           <button
             key={k}
@@ -116,20 +135,29 @@ export default function Tarifler(
           </button>
         ))}
       </div>
-      <label class="alan">
-        Öğün
-        <select
-          value={ogun ?? ''}
-          onChange={(e) => setOgun((e.currentTarget.value || null) as OgunTuru | null)}
-        >
-          <option value="">Hepsi</option>
-          {Object.entries(OGUN_TURLERI).map(([k, ad]) => (
-            <option key={k} value={k}>
-              {ad}
-            </option>
-          ))}
-        </select>
-      </label>
+      <div class="ikili">
+        <label class="alan">
+          Öğün
+          <select
+            value={ogun ?? ''}
+            onChange={(e) => setOgun((e.currentTarget.value || null) as OgunTuru | null)}
+          >
+            <option value="">Hepsi</option>
+            {Object.entries(OGUN_TURLERI).map(([k, ad]) => (
+              <option key={k} value={k}>
+                {ad}
+              </option>
+            ))}
+          </select>
+        </label>
+        <ProteinSec
+          deger={kaynak}
+          sec={(k) => {
+            setKaynak(k);
+            setKac(SAYFA);
+          }}
+        />
+      </div>
       {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
       {site !== null && liste.length === 0 && (
         <section class="kutu">
@@ -137,7 +165,7 @@ export default function Tarifler(
           <p class="soluk">
             {suzgec === 'favori'
               ? 'Beğendiğin tarifi açıp favorilere ekle.'
-              : 'Mutfağına ürün ekle ya da "Hepsi"ne bak.'}
+              : 'Süzgeçlerden birini kaldır ya da mutfağına ürün ekle.'}
           </p>
         </section>
       )}
@@ -152,9 +180,15 @@ export default function Tarifler(
         </button>
       )}
       <div class="ikili">
-        <button type="button" class="dugme ikincil" onClick={() => setMenu(0)}>
-          Haftalık menü öner
-        </button>
+        {planVar ? (
+          <a class="dugme ikincil" href="#ogunler/menu">
+            Haftanın yemekleri
+          </a>
+        ) : (
+          <button type="button" class="dugme ikincil" onClick={() => setMenu(0)}>
+            Haftalık menü öner
+          </button>
+        )}
         <button type="button" class="dugme ikincil" onClick={() => setYeni(true)}>
           Kendi tarifini ekle
         </button>
@@ -249,7 +283,7 @@ export function TarifKarti({
 
 function TarifPenceresi({
   t,
-  p: { durum, bugun, degistir },
+  p,
   favori,
   sepeteKoy,
 }: {
@@ -258,7 +292,11 @@ function TarifPenceresi({
   favori: boolean;
   sepeteKoy: (l: { t: UygulamaTarifi; kat: number }[], metin: string) => boolean;
 }) {
+  const { durum, bugun, degistir } = p;
   const [kisi, setKisi] = useState(t.porsiyon);
+  const [pisti, setPisti] = useState(false);
+  const [duzenle, setDuzenle] = useState(false);
+  const kendi = durum.tarifler?.find((x) => x.id === t.id);
   const kat = kisi / t.porsiyon;
   const malzemeler = katla(t.malzemeler, kat);
   const stok = durum.stok ?? [];
@@ -313,7 +351,15 @@ function TarifPenceresi({
         >
           {favori ? 'Favoriden çıkar' : 'Favorilere ekle'}
         </button>
-        {t.kendi ? (
+        <button type="button" class="dugme ikincil" onClick={() => setPisti(true)}>
+          Pişirdim
+        </button>
+      </div>
+      {kendi && (
+        <div class="ikili">
+          <button type="button" class="dugme ikincil" onClick={() => setDuzenle(true)}>
+            Düzenle
+          </button>
           <button
             type="button"
             class="dugme ikincil"
@@ -327,19 +373,20 @@ function TarifPenceresi({
           >
             Tarifi sil
           </button>
-        ) : (
-          <button
-            type="button"
-            class="dugme ikincil"
-            onClick={() => {
-              degistir(pisir(durum, t.id, malzemeler, bugun), `${t.ad} pişti, stoktan düşüldü.`);
-              kapat();
-            }}
-          >
-            Pişirdim
-          </button>
-        )}
-      </div>
+        </div>
+      )}
+      {pisti && (
+        <PisirdimPencere
+          p={p}
+          t={t}
+          malzemeler={malzemeler}
+          kapat={(kaydedildi) => {
+            setPisti(false);
+            if (kaydedildi) kapat();
+          }}
+        />
+      )}
+      {duzenle && kendi && <TarifYaz {...p} eski={kendi} kapat={() => setDuzenle(false)} />}
       <div class="alt-cubuk">
         <button
           type="button"
@@ -363,32 +410,74 @@ function TarifPenceresi({
   );
 }
 
-function TarifYaz({ durum, degistir, kapat }: EkranOzellik & { kapat: () => void }) {
-  const [ad, setAd] = useState('');
-  const [sure, setSure] = useState(30);
-  const [malzeme, setMalzeme] = useState('');
-  const [yapilis, setYapilis] = useState('');
+/** Yeni tarif yazar; `eski` verilirse onu düzenler. */
+function TarifYaz({
+  durum,
+  degistir,
+  eski,
+  kapat,
+}: EkranOzellik & { eski?: KendiTarif; kapat: () => void }) {
+  const [ad, setAd] = useState(eski?.ad ?? '');
+  const [sure, setSure] = useState(eski?.sure ?? 30);
+  const [porsiyon, setPorsiyon] = useState(eski?.porsiyon ?? 1);
+  const [ogun, setOgun] = useState<OgunTuru>(eski?.ogun ?? 'ana');
+  const [malzeme, setMalzeme] = useState(eski?.malzeme ?? '');
+  const [yapilis, setYapilis] = useState(eski?.yapilis ?? '');
   const t = kendiTarifi({ id: 'yeni', ad, sure, malzeme, yapilis });
-  const tamam = ad.trim() !== '' && sure > 0 && t.malzemeler.length > 0;
+  const degisti =
+    ad !== (eski?.ad ?? '') ||
+    malzeme !== (eski?.malzeme ?? '') ||
+    yapilis !== (eski?.yapilis ?? '') ||
+    sure !== (eski?.sure ?? 30) ||
+    porsiyon !== (eski?.porsiyon ?? 1) ||
+    ogun !== (eski?.ogun ?? 'ana');
+  const tamam =
+    ad.trim() !== '' &&
+    sure > 0 &&
+    Number.isInteger(porsiyon) &&
+    porsiyon > 0 &&
+    t.malzemeler.length > 0;
   return (
     <Pencere
-      baslik="Kendi tarifin"
+      baslik={eski ? 'Tarifi düzenle' : 'Kendi tarifin'}
       kapat={kapat}
-      birakma={ad || malzeme || yapilis ? 'Tarif kaydedilmedi. Yine de kapatılsın mı?' : undefined}
+      birakma={degisti ? 'Tarif kaydedilmedi. Yine de kapatılsın mı?' : undefined}
     >
       <label class="alan">
         Adı
         <input value={ad} onInput={(e) => setAd(e.currentTarget.value)} />
       </label>
+      <div class="ikili">
+        <label class="alan">
+          Süre (dakika)
+          <input
+            type="number"
+            inputMode="numeric"
+            min="1"
+            value={sure}
+            onInput={(e) => setSure(e.currentTarget.valueAsNumber || 0)}
+          />
+        </label>
+        <label class="alan">
+          Kaç porsiyon
+          <input
+            type="number"
+            inputMode="numeric"
+            min="1"
+            value={porsiyon}
+            onInput={(e) => setPorsiyon(e.currentTarget.valueAsNumber || 0)}
+          />
+        </label>
+      </div>
       <label class="alan">
-        Süre (dakika)
-        <input
-          type="number"
-          inputMode="numeric"
-          min="1"
-          value={sure}
-          onInput={(e) => setSure(e.currentTarget.valueAsNumber || 0)}
-        />
+        Türü
+        <select value={ogun} onChange={(e) => setOgun(e.currentTarget.value as OgunTuru)}>
+          {Object.entries(OGUN_TURLERI).map(([k, tur]) => (
+            <option key={k} value={k}>
+              {tur}
+            </option>
+          ))}
+        </select>
       </label>
       <label class="alan">
         Malzemeler
@@ -412,10 +501,23 @@ function TarifYaz({ durum, degistir, kapat }: EkranOzellik & { kapat: () => void
           class="dugme"
           disabled={!tamam}
           onClick={() => {
-            const kayit = { id: `k-${crypto.randomUUID()}`, ad: ad.trim(), sure, malzeme, yapilis };
+            const kayit: KendiTarif = {
+              ...eski,
+              id: eski?.id ?? `k-${crypto.randomUUID()}`,
+              ad: ad.trim(),
+              sure,
+              porsiyon,
+              ogun,
+              malzeme,
+              yapilis,
+            };
+            const l = durum.tarifler ?? [];
             if (
               degistir(
-                { ...durum, tarifler: [...(durum.tarifler ?? []), kayit] },
+                {
+                  ...durum,
+                  tarifler: eski ? l.map((x) => (x.id === eski.id ? kayit : x)) : [...l, kayit],
+                },
                 `${kayit.ad} kaydedildi.`,
               )
             )

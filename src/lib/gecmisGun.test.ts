@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { gunBasligi, gunCoz, isCoz, isDetayi, sonGunler } from './gecmisGun';
+import {
+  gunBasligi,
+  gunCoz,
+  isCoz,
+  isDetayi,
+  planCoz,
+  planDetayi,
+  siradakiTarih,
+  sonGunler,
+} from './gecmisGun';
 import { haftaninGunu } from './program';
 
 const BUGUN = '2026-12-22'; // salı
@@ -21,6 +30,18 @@ describe('geçmiş gün', () => {
     expect(gunBasligi(BUGUN, BUGUN)).toBe('Bugün');
     expect(gunBasligi('2026-12-21', BUGUN)).toBe('Dün');
     expect(gunBasligi('2026-12-20', BUGUN)).toBe('Pazar');
+  });
+
+  it('plan günü ileriye bakar; yemek seçme adresi aynen okunur, geçmiş tarih bugündür', () => {
+    expect(siradakiTarih(BUGUN, 2)).toBe(BUGUN);
+    expect(siradakiTarih(BUGUN, 1)).toBe('2026-12-28');
+    expect(gunBasligi('2026-12-23', BUGUN)).toBe('Yarın');
+    for (const tarih of [BUGUN, '2026-12-28'])
+      expect(planCoz(planDetayi(tarih, 'Ara 1/2', BUGUN), BUGUN)).toEqual({
+        tarih,
+        ogun: 'Ara 1/2',
+      });
+    expect(planCoz('2026-12-21/Öğle', BUGUN)).toEqual({ tarih: BUGUN, ogun: 'Öğle' });
   });
 
   it('öğün adresi yazılıp aynen okunur; adında / ve : olan öğün de', () => {

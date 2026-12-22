@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
+import { HIZLI_DK } from '../lib/bunuYap';
 import { tarifMakro } from '../lib/diyet';
 import { eksikler, gunKaydi, gununOgunleri } from '../lib/gunluk';
 import { miktarYaz } from '../lib/katalog';
@@ -12,7 +13,9 @@ import {
   type Pisirilecek,
   type Suzgec,
 } from '../lib/ogunYemek';
+import { planDetayi } from '../lib/gecmisGun';
 import { haftaninGunu } from '../lib/program';
+import type { Protein } from '../lib/protein';
 import type { UygulamaTarifi } from '../lib/oneri';
 import { ALETLER } from '../lib/tarif';
 import AletSimge from './AletSimge';
@@ -20,6 +23,7 @@ import { tarifBilgisi } from './BunuYap';
 import Kart from './Kart';
 import { MakroSatiri, tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
+import ProteinSec from './ProteinSec';
 import Tabak from './Tabak';
 import { don } from './useAdres';
 import Yapilis from './Yapilis';
@@ -32,26 +36,36 @@ const SUZGEC: [Suzgec | null, string][] = [
   ['firin', 'Fırın'],
   ['tava', 'Tek tava'],
   ['ocaksiz', 'Ocaksız'],
-  ['hizli', '15 dakika'],
 ];
 
 /** Yemek sayfasından dönünce kalınan yer. */
-let kalinan = { ogun: '', arama: '', suzgec: null as Suzgec | null, id: null as string | null };
+const BASTAN = {
+  arama: '',
+  suzgec: null as Suzgec | null,
+  hizli: false,
+  kaynak: null as Protein | null,
+  id: null as string | null,
+};
+let kalinan = { ogun: '', ...BASTAN };
 
-type Ozellik = EkranOzellik & { site: UygulamaTarifi[] | null; ad: string };
+/** `bugun` yemeğin seçildiği gündür; ileri bir gün olabilir. `simdi` gerçek bugün. */
+type Ozellik = EkranOzellik & { site: UygulamaTarifi[] | null; ad: string; simdi: string };
+const ogunAdresi = ({ bugun, simdi, ad }: Ozellik) =>
+  bugun === simdi ? adresYap('is', `ogun:${ad}`) : adresYap('ogun', `${haftaninGunu(bugun)}/${ad}`);
+const detayi = ({ bugun, simdi, ad }: Ozellik) => planDetayi(bugun, ad, simdi);
 const ogunBul = ({ durum, bugun, ad }: Ozellik) =>
   gununOgunleri(durum, haftaninGunu(bugun)).find((x) => x.ad === ad);
 
 function sec(p: Ozellik, o: NonNullable<ReturnType<typeof ogunBul>>, x: Pisirilecek) {
-  if (p.degistir(yemegiSec(p.durum, p.bugun, o, x), `${o.ad}: ${x.tarif.ad}.`))
-    don(adresYap('is', `ogun:${o.ad}`));
+  if (p.degistir(yemegiSec(p.durum, p.bugun, o, x), `${o.ad}: ${x.tarif.ad}.`)) don(ogunAdresi(p));
 }
 
 /** Öğün için yemek önerir; süzgeç ve arama seçenekleri daraltır. */
 export default function Pisir(p: Ozellik) {
   const { durum, bugun, site } = p;
   const secili = gunKaydi(durum, bugun).yemek?.[p.ad];
-  if (kalinan.ogun !== p.ad) kalinan = { ogun: p.ad, arama: '', suzgec: null, id: secili ?? null };
+  const buOgun = detayi(p);
+  if (kalinan.ogun !== buOgun) kalinan = { ogun: buOgun, ...BASTAN, id: secili ?? null };
   const [k, setK] = useState(kalinan);
   const [kac, setKac] = useState(SAYFA);
   const yaz = (yeni: Partial<typeof kalinan>) => {
@@ -62,21 +76,22 @@ export default function Pisir(p: Ozellik) {
   const ust = useRef<HTMLElement>(null);
 
   const o = ogunBul(p);
-  const liste = useMemo(
-    () =>
-      o && site
-        ? pisirilecekler(
-            o,
-            tarifListesi(durum, site),
-            durum.stok ?? [],
-            bugun,
-            k.arama,
-            k.suzgec ? undefined : secili,
-            k.suzgec,
-          )
-        : [],
-    [durum, site, bugun, k.arama, k.suzgec, p.ad],
-  );
+  const { liste, disi } = useMemo(() => {
+    if (!o || !site) return { liste: [], disi: false };
+    const bul = (serbest: boolean) =>
+      pisirilecekler(
+        o,
+        tarifListesi(durum, site),
+        durum.stok ?? [],
+        bugun,
+        k.arama,
+        k.suzgec || k.hizli || k.kaynak ? undefined : secili,
+        k.suzgec,
+        { kaynak: k.kaynak, hizli: k.hizli, serbest },
+      );
+    const uyan = bul(false);
+    return uyan.length > 0 ? { liste: uyan, disi: false } : { liste: bul(true), disi: true };
+  }, [durum, site, bugun, k.arama, k.suzgec, k.hizli, k.kaynak, p.ad]);
   if (!o) return <Kart href="#bugun" ad="Bu öğün programda yok" ozet="Bugüne dön" />;
   if (site === null) return <p class="soluk">Tarifler yükleniyor…</p>;
 
@@ -123,13 +138,37 @@ export default function Pisir(p: Ozellik) {
             {ad}
           </button>
         ))}
+        <button
+          type="button"
+          aria-pressed={k.hizli}
+          onClick={() => {
+            setKac(SAYFA);
+            yaz({ hizli: !k.hizli, id: null });
+          }}
+        >
+          <AletSimge ad="hizli" />
+          {HIZLI_DK} dakika
+        </button>
       </div>
+      <ProteinSec
+        deger={k.kaynak}
+        sec={(kaynak) => {
+          setKac(SAYFA);
+          yaz({ kaynak, id: null });
+        }}
+      />
+      {(k.kaynak || disi) && liste.length > 0 && !araniyor && (
+        <p class="soluk">
+          {disi && 'Plandaki malzemelerle böyle bir yemek yok; bunlar öğüne yakışanlar. '}
+          Planda olmayan bir yemek seçersen o öğünün yerine geçer.
+        </p>
+      )}
       {liste.length === 0 && (
         <section class="kutu">
-          <h2>Programına uyan yemek yok</h2>
+          <h2>Uyan yemek yok</h2>
           <p class="soluk">
-            {k.suzgec
-              ? 'Bu pişirme şekliyle öğündeki malzemelerden yapılan tarif yok. Hepsi’ni seç.'
+            {k.suzgec || k.hizli || k.kaynak
+              ? 'Seçtiklerine uyan tarif yok. Süzgeçlerden birini kaldır.'
               : 'Öğündeki malzemelerden yapılan tarif yok. Programın dışında bir şey istersen yukarıdan ara.'}
           </p>
         </section>
@@ -185,7 +224,7 @@ export default function Pisir(p: Ozellik) {
             Bunu yapacağım
           </button>
           <div class="ikili">
-            <a class="dugme sade" href={adresYap('yemek', `${acik.tarif.id}/${o.ad}`)}>
+            <a class="dugme sade" href={adresYap('yemek', `${acik.tarif.id}/${detayi(p)}`)}>
               Nasıl yapılır?
             </a>
             <button
@@ -218,7 +257,7 @@ export default function Pisir(p: Ozellik) {
               const s = pisirmeSekli(t);
               return (
                 <li key={t.id}>
-                  <a class="kart" href={adresYap('yemek', `${t.id}/${o.ad}`)}>
+                  <a class="kart" href={adresYap('yemek', `${t.id}/${detayi(p)}`)}>
                     <Tabak urunler={t.malzemeler.map((m) => m.urun)} />
                     <b>{t.ad}</b>
                     <small>
@@ -265,7 +304,7 @@ export function Yemek(p: Ozellik & { id: string }) {
         <>
           <p class="iyi">Bu öğünde bunu yapıyorsun.</p>
           <div class="ikili">
-            <a class="dugme ikincil" href={adresYap('pisir', o.ad)}>
+            <a class="dugme ikincil" href={adresYap('pisir', detayi(p))}>
               Değiştir
             </a>
             <button
@@ -273,7 +312,7 @@ export function Yemek(p: Ozellik & { id: string }) {
               class="dugme ikincil"
               onClick={() => {
                 if (degistir(yemegiBirak(durum, bugun, o.ad), `${o.ad}: programdaki haline döndü.`))
-                  don(adresYap('is', `ogun:${o.ad}`));
+                  don(ogunAdresi(p));
               }}
             >
               Vazgeç
@@ -287,7 +326,7 @@ export function Yemek(p: Ozellik & { id: string }) {
       )}
       {!x.uyuyor && !secili && (
         <p class="soluk">
-          Seçersen bugün programındaki öğünün yerine geçer; eksiği alışverişe girer.
+          Seçersen o gün programındaki öğünün yerine geçer; eksiği alışverişe girer.
         </p>
       )}
       <h2>Malzemeler, 1 kişilik</h2>

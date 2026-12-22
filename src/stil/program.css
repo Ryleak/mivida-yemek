@@ -1422,3 +1422,56 @@ details a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Haftam: günlük kalori ve protein çubukları */
+.hafta-grafik {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+.hafta-grafik figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.hafta-grafik figcaption b {
+  font-family: var(--font-baslik);
+  font-size: var(--y-xl);
+  color: var(--ana-yazi);
+}
+.grafik-gunler {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.grafik-gunler button {
+  padding: 0 0 6px;
+  display: grid;
+  gap: 4px;
+  font-size: var(--y-s);
+  color: var(--soluk);
+}
+.grafik-gunler svg {
+  width: 100%;
+  height: 96px;
+}
+.grafik-gunler rect {
+  fill: var(--cizgi);
+}
+.grafik-gunler path {
+  stroke: var(--hardal);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.grafik-gunler [aria-pressed='true'] {
+  color: var(--yazi);
+  font-weight: 700;
+}
+.grafik-gunler [aria-pressed='true'] rect {
+  fill: var(--ana);
+}
+
+/* Uzun yazılı kart, öğün kutusunu genişletip sağdan taşırmasın. */
+.kutu.ogun {
+  grid-template-columns: minmax(0, 1fr);
+}

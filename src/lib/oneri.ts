@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { duzle, urunler } from './katalog';
 import { ogunOku } from './program';
 import { kalanGun, stoktanDus, type Ihtiyac, type Parti } from './stok';
-import type { Alet, OgunTuru, Tarif } from './tarif';
+import { OGUN_TURLERI, type Alet, type OgunTuru, type Tarif } from './tarif';
 
 /** Uygulamada gösterilen tarif: sitedeki ya da kullanıcının kendi tarifi. */
 export interface UygulamaTarifi {
@@ -38,6 +38,9 @@ export const kendiTarifSemasi = z.looseObject({
   sure: z.number().positive(),
   malzeme: z.string(),
   yapilis: z.string(),
+  /** Eski kayıtta yok: bir porsiyon, ana yemek. */
+  porsiyon: z.number().int().positive().optional(),
+  ogun: z.enum(Object.keys(OGUN_TURLERI) as [OgunTuru, ...OgunTuru[]]).optional(),
 });
 export type KendiTarif = z.infer<typeof kendiTarifSemasi>;
 
@@ -46,8 +49,8 @@ export const kendiTarifi = (t: KendiTarif): UygulamaTarifi => ({
   ad: t.ad,
   ozet: 'Senin tarifin.',
   sure: t.sure,
-  porsiyon: 1,
-  ogun: 'ana',
+  porsiyon: t.porsiyon ?? 1,
+  ogun: t.ogun ?? 'ana',
   kendi: true,
   malzemeler: ogunOku(t.malzeme)
     .flatMap((o) => o.satirlar)

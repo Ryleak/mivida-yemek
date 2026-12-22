@@ -5,6 +5,7 @@ import { disaridaYe, gunKaydi, gunYaz, yemeyiGeriAl } from './gunluk';
 import {
   disaridaElle,
   disaridaTahmini,
+  haftaBesini,
   icilenSu,
   plandanCikanlar,
   suEkle,
@@ -62,6 +63,21 @@ describe('yenen toplam', () => {
     const geri = yemeyiGeriAl(adDegisti, BUGUN, 'Kahvaltı');
     expect(yenenToplam(geri, BUGUN).kcal).toBe(0);
     expect(gunKaydi(geri, BUGUN).yenenMakro).toEqual({});
+  });
+
+  it('haftalık ortalama boş günü ve süren bugünü saymaz', () => {
+    const ye = (kcal: number) => ({
+      yenen: ['A'],
+      yenenMakro: { A: { kcal, protein: kcal / 10, karb: 0, yag: 0 } },
+    });
+    const d: Durum = {
+      ...bosDurum(),
+      gunluk: { '2026-12-07': ye(2000), '2026-12-09': ye(1000), [BUGUN]: ye(300) },
+    };
+    const h = haftaBesini(d, '2026-12-07', BUGUN);
+    expect([h.kcal, h.protein]).toEqual([1500, 150]);
+    expect(h.gunler.map((g) => g.kcal)).toEqual([2000, 0, 1000, 0, 0, 300, 0]);
+    expect(haftaBesini(bosDurum(), '2026-12-07', BUGUN).kcal).toBeNull();
   });
 
   it('yalnız yenen öğünleri toplar', () => {
