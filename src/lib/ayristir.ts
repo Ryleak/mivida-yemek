@@ -42,6 +42,8 @@ const OLCULER: Record<string, [Olcu, number]> = {
   demet: ['paket', 1],
   poset: ['paket', 1],
 };
+/** "kg", "adet", "paket" gibi bir ölçü sözü mü? */
+export const olcuMu = (soz: string): boolean => Object.hasOwn(OLCULER, duzle(soz));
 const SURELER: Record<string, number> = { gun: 1, gunluk: 1, hafta: 7, haftalik: 7, ay: 30 };
 const AYLAR = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split(
   ' ',

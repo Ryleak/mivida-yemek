@@ -4,7 +4,7 @@
   --cam-k: #d4d4d8;
   --ic1: #ffffff;
   --ic2: #f4f4f5;
-  --govde: #fafafa;
+  --govde: #fbfcf8;
   --govde-k: #d4d4d8;
   --raf: #d4d4d8;
   --mese: #c9975a;
@@ -271,9 +271,7 @@
   font-family: var(--font-baslik);
   font-size: var(--y-l);
   font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: #ff6b6b;
+  color: var(--hardal);
 }
 .pencere {
   margin: auto auto 0;
@@ -295,11 +293,29 @@ html:has(.pencere[open]) {
   overflow: hidden;
 }
 .pencere::backdrop {
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(0, 0, 0, calc(0.55 * var(--perde, 1)));
+}
+/* Başlığından tutulup aşağı çekilir; tarayıcının kaydırması araya girmez. */
+.pencere:not(.tam) .pencere-ust {
+  touch-action: none;
+}
+/* Yukarı çekilince altında boşluk görünmesin. */
+.pencere:not(.tam) {
+  box-shadow: 0 120px 0 var(--yuz);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pencere[open] {
+    animation: belir 0.15s ease-out;
+  }
+}
+@keyframes belir {
+  from {
+    opacity: 0;
+  }
 }
 .tutamac {
   width: 40px;
-  height: 4px;
+  height: 5px;
   border-radius: 999px;
   background: var(--cizgi);
   margin: 0 auto;
@@ -680,6 +696,8 @@ html:has(.pencere[open]) {
 /* Klavye açılınca arkadaki ekran görünmesin. */
 .pencere.tam::backdrop {
   background: var(--yuz);
+  /* Pencere yükseldikçe belirir; açılırken arka plan parlamaz. */
+  opacity: calc(var(--perde, 1) * var(--perde, 1) * var(--perde, 1));
 }
 .yildiz {
   flex: none;

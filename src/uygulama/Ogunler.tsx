@@ -23,7 +23,9 @@ import Kart from './Kart';
 import ProgramDuzenle from './ProgramDuzenle';
 import { DISARIDA_ORAN, disaridaElle, disaridaTahmini, type DisaridaBoy } from '../lib/takip';
 import Pencere from './Pencere';
+import { titret } from './titret';
 import Tabak from './Tabak';
+import { geriDon, yerineGec } from './useAdres';
 
 /** Öğünü yenmiş işaretler, malzemesini stoktan düşer. */
 export function yedim({ durum, bugun, degistir }: EkranOzellik, o: Ogun) {
@@ -32,6 +34,7 @@ export function yedim({ durum, bugun, degistir }: EkranOzellik, o: Ogun) {
     k.miktar === null ? [] : [{ ...k, miktar: k.miktar }],
   );
   const { stok, eksik } = stoktanDus(durum.stok ?? [], yenen, bugun);
+  titret();
   degistir(
     gunYaz({ ...durum, stok }, bugun, {
       yenen: [...(kayit.yenen ?? []), o.ad],
@@ -177,12 +180,15 @@ export function OgunIcerik({
   p,
   o,
   bugunMu,
+  gecmis = false,
   tarifler,
   bitince,
 }: {
   p: EkranOzellik;
   o: Ogun;
   bugunMu: boolean;
+  /** Geriye dönük işaretleniyor; artık yemek seçilmez. */
+  gecmis?: boolean;
   tarifler: UygulamaTarifi[];
   /** İşaretledikten sonra listeye döner. */
   bitince: () => void;
@@ -222,15 +228,17 @@ export function OgunIcerik({
             </button>
           </div>
           <p class="soluk">Dışarıda yersen mutfaktan düşmez.</p>
-          <Kart
-            href={yemek ? adresYap('yemek', `${yemek.id}/${o.ad}`) : adresYap('pisir', o.ad)}
-            ad={yemek ? yemek.ad : 'Yemek seç'}
-            ozet={
-              yemek
-                ? 'Seçtiğin yemek: yapılışına bak ya da değiştir'
-                : 'Airfryer, fırın, pratik: yüzlerce yemek'
-            }
-          />
+          {!gecmis && (
+            <Kart
+              href={yemek ? adresYap('yemek', `${yemek.id}/${o.ad}`) : adresYap('pisir', o.ad)}
+              ad={yemek ? yemek.ad : 'Yemek seç'}
+              ozet={
+                yemek
+                  ? 'Seçtiğin yemek: yapılışına bak ya da değiştir'
+                  : 'Airfryer, fırın, pratik: yüzlerce yemek'
+              }
+            />
+          )}
         </>
       )}
       {disariPencere && (
@@ -314,7 +322,13 @@ export const tarifListesi = (durum: EkranOzellik['durum'], site: UygulamaTarifi[
 
 /** Bir günün tek öğünü. */
 export function OgunSayfasi(
-  p: EkranOzellik & { site: UygulamaTarifi[] | null; gun: number; ad: string; geri: string },
+  p: EkranOzellik & {
+    site: UygulamaTarifi[] | null;
+    gun: number;
+    ad: string;
+    geri: string;
+    gecmis?: boolean;
+  },
 ) {
   const o = gununOgunleri(p.durum, p.gun).find((x) => x.ad === p.ad);
   if (!o) return <Kart href={p.geri} ad="Bu öğün programda yok" ozet="Listeye dön" />;
@@ -324,10 +338,9 @@ export function OgunSayfasi(
         p={p}
         o={o}
         bugunMu={p.gun === haftaninGunu(p.bugun)}
+        gecmis={p.gecmis ?? false}
         tarifler={tarifListesi(p.durum, p.site)}
-        bitince={() => {
-          location.hash = p.geri;
-        }}
+        bitince={() => geriDon(p.geri)}
       />
     </section>
   );
@@ -342,7 +355,7 @@ export default function Ogunler(
   const gunSec = (g: number) => {
     setGun(g);
     // Öğünden geri dönünce aynı gün açılsın.
-    history.replaceState(null, '', adresYap('ogunler', String(g)));
+    yerineGec(adresYap('ogunler', String(g)));
   };
   const [duzenle, setDuzenle] = useState(false);
   const kayit = gun === bugunku ? gunKaydi(durum, bugun) : {};

@@ -21,6 +21,7 @@ import Kart from './Kart';
 import { MakroSatiri, tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
 import Tabak from './Tabak';
+import { don } from './useAdres';
 import Yapilis from './Yapilis';
 
 const KAYDIRMA = 60;
@@ -43,7 +44,7 @@ const ogunBul = ({ durum, bugun, ad }: Ozellik) =>
 
 function sec(p: Ozellik, o: NonNullable<ReturnType<typeof ogunBul>>, x: Pisirilecek) {
   if (p.degistir(yemegiSec(p.durum, p.bugun, o, x), `${o.ad}: ${x.tarif.ad}.`))
-    location.hash = adresYap('is', `ogun:${o.ad}`);
+    don(adresYap('is', `ogun:${o.ad}`));
 }
 
 /** Öğün için yemek önerir; süzgeç ve arama seçenekleri daraltır. */
@@ -272,7 +273,7 @@ export function Yemek(p: Ozellik & { id: string }) {
               class="dugme ikincil"
               onClick={() => {
                 if (degistir(yemegiBirak(durum, bugun, o.ad), `${o.ad}: programdaki haline döndü.`))
-                  location.hash = adresYap('is', `ogun:${o.ad}`);
+                  don(adresYap('is', `ogun:${o.ad}`));
               }}
             >
               Vazgeç

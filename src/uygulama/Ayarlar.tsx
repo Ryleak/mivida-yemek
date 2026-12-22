@@ -1,16 +1,36 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { bosDurum, disaAktar, iceAktar } from '../lib/depo';
+import { yedekOzeti } from '../lib/ayarOzeti';
 import { gistAyariOku } from '../lib/gist';
 import { UYGULAMA } from '../lib/kimlik';
-import { safariSekmesi, yedekAlindi } from '../lib/yedekHatirlat';
-import Bulut from './Bulut';
+import type { BulutHali } from '../lib/otoBulut';
+import { safariSekmesi, sonYedek, yedekAlindi, yedekSorulsun } from '../lib/yedekHatirlat';
+import { AyarGrubu, AyarSatiri } from './AyarListe';
 import type { EkranOzellik } from './ortak';
 import { indir } from './indir';
 import { useOnay } from './Onay';
 import { ayarKaydet, bulut } from './otoKayit';
 
-type Tema = 'acik' | 'koyu';
+type Tema = 'cihaz' | 'acik' | 'koyu';
+const TEMALAR = Object.entries({ cihaz: 'Cihaz', acik: 'Açık', koyu: 'Koyu' }) as [Tema, string][];
+const TEMA_ANAHTARI = `${UYGULAMA.id}:tema`;
+
+function kayitliTema(): Tema {
+  const t = localStorage.getItem(TEMA_ANAHTARI);
+  return t === 'acik' || t === 'koyu' ? t : 'cihaz';
+}
+
+/** Cihazın teması sonradan değişirse public/tema.js izler. */
+function temaUygula(t: Tema) {
+  const koyu = t === 'cihaz' ? matchMedia('(prefers-color-scheme: dark)').matches : t === 'koyu';
+  document.documentElement.dataset['tema'] = koyu ? 'koyu' : 'acik';
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute('content', getComputedStyle(document.body).getPropertyValue('--bg').trim());
+  if (t === 'cihaz') localStorage.removeItem(TEMA_ANAHTARI);
+  else localStorage.setItem(TEMA_ANAHTARI, t);
+}
 
 /** Telefonda paylaşım penceresi ("Dosyalara Kaydet"), bilgisayarda indirme. */
 async function yedekVer(icerik: string, ad: string) {
@@ -31,55 +51,34 @@ async function yedekVer(icerik: string, ad: string) {
   return true;
 }
 
-/** Tema, yedek, bulut ve silme; uygulamaya özel bölümler araya girer. */
+const BULUT_YAZISI: Record<BulutHali['tur'], string> = {
+  kapali: 'Kapalı',
+  bekliyor: 'Kaydediliyor…',
+  kaydediyor: 'Kaydediliyor…',
+  tamam: 'Açık',
+  hata: 'Kaydedilemedi',
+  cakisma: 'Seçim bekliyor',
+};
+
+/** Görünüm, yedek, bulut ve silme; uygulamaya özel bölümler üstte durur. */
 export default function Ayarlar({
-  ust,
   silinecekler,
   silince,
   children,
   ...p
 }: EkranOzellik & {
-  /** En üstteki bölümler. */
-  ust?: ComponentChildren;
   /** Silme sorusunda sayılanlar: "Programın, kayıtların". */
   silinecekler: string;
   /** Bütün veriler silinirken durum dışındaki kayıtları da temizler. */
   silince?: () => void;
+  /** Uygulamaya özel ayar grupları. */
   children?: ComponentChildren;
 }) {
   const { durum, bugun, degistir } = p;
   const [sor, onay] = useOnay();
-  const [tema, setTema] = useState(document.documentElement.dataset['tema'] as Tema);
-  const [mesaj, setMesaj] = useState<{ metin: string; hata: boolean } | null>(null);
-
-  function temaSec(yeni: Tema) {
-    document.documentElement.dataset['tema'] = yeni;
-    document
-      .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', getComputedStyle(document.body).getPropertyValue('--bg').trim());
-    localStorage.setItem(`${UYGULAMA.id}:tema`, yeni);
-    setTema(yeni);
-  }
-
-  async function yedektenAl(girdi: HTMLInputElement) {
-    const dosya = girdi.files?.[0];
-    if (!dosya) return;
-    try {
-      const yeni = iceAktar(await dosya.text());
-      if (
-        await sor(
-          'Yedekten yüklensin mi?',
-          'Bu cihazdaki veriler yedektekiyle değiştirilecek.',
-          'Yükle',
-        )
-      ) {
-        if (degistir(yeni)) setMesaj({ metin: 'Yedek geri yüklendi.', hata: false });
-      }
-    } catch (e) {
-      setMesaj({ metin: e instanceof Error ? e.message : 'Dosya okunamadı.', hata: true });
-    }
-    girdi.value = '';
-  }
+  const [tema, setTema] = useState(kayitliTema);
+  const [hal, setHal] = useState(bulut.hal);
+  useEffect(() => bulut.abone(setHal) as () => void, []);
 
   async function hepsiniSil() {
     const bagli = gistAyariOku(localStorage) !== null;
@@ -104,25 +103,80 @@ export default function Ayarlar({
   return (
     <>
       {onay}
-      {ust}
-      <section class="kutu">
-        <h2>Tema</h2>
-        <div class="ikili">
-          {(['acik', 'koyu'] as const).map((t) => (
+      {children}
+      <AyarGrubu baslik="Görünüm">
+        <div class="secenek" role="group" aria-label="Tema">
+          {TEMALAR.map(([t, ad]) => (
             <button
               key={t}
               type="button"
-              class={`dugme ${t === tema ? '' : 'ikincil'}`}
               aria-pressed={t === tema}
-              onClick={() => temaSec(t)}
+              onClick={() => {
+                temaUygula(t);
+                setTema(t);
+              }}
             >
-              {t === 'acik' ? 'Açık' : 'Koyu'}
+              {ad}
             </button>
           ))}
         </div>
-      </section>
+      </AyarGrubu>
+      <AyarGrubu baslik="Verilerim">
+        <AyarSatiri
+          href="#ayar/yedek"
+          ad="Yedek"
+          deger={yedekOzeti(sonYedek(), bugun)}
+          dikkat={yedekSorulsun(Object.keys(durum.gunluk ?? {}), sonYedek(), bugun)}
+          ikon="M12 3v12M7 10l5 5 5-5M4 20h16"
+        />
+        <AyarSatiri
+          href="#ayar/bulut"
+          ad="Buluta otomatik kayıt"
+          deger={BULUT_YAZISI[hal.tur]}
+          dikkat={hal.tur === 'hata' || hal.tur === 'cakisma'}
+          ikon="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"
+        />
+        <AyarSatiri
+          yap={() => void hepsiniSil()}
+          ad="Bütün verileri sil"
+          dikkat
+          ikon="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"
+        />
+      </AyarGrubu>
+    </>
+  );
+}
+
+/** Yedek alma ve geri yükleme; kendi sayfasında açılır. */
+export function YedekAyari({ durum, bugun, degistir }: EkranOzellik) {
+  const [sor, onay] = useOnay();
+  const [mesaj, setMesaj] = useState<{ metin: string; hata: boolean } | null>(null);
+
+  async function yedektenAl(girdi: HTMLInputElement) {
+    const dosya = girdi.files?.[0];
+    if (!dosya) return;
+    try {
+      const yeni = iceAktar(await dosya.text());
+      if (
+        await sor(
+          'Yedekten yüklensin mi?',
+          'Bu cihazdaki veriler yedektekiyle değiştirilecek.',
+          'Yükle',
+        )
+      ) {
+        if (degistir(yeni)) setMesaj({ metin: 'Yedek geri yüklendi.', hata: false });
+      }
+    } catch (e) {
+      setMesaj({ metin: e instanceof Error ? e.message : 'Dosya okunamadı.', hata: true });
+    }
+    girdi.value = '';
+  }
+
+  return (
+    <>
+      {onay}
       <section class="kutu">
-        <h2>Yedek</h2>
+        <h2>{yedekOzeti(sonYedek(), bugun)}</h2>
         <p class="soluk">
           Verilerin yalnız bu cihazda durur. Yedeği dosya olarak sakla. Eski Mivida’dan aldığın
           yedeği de yükleyebilirsin; yalnız bu uygulamanın kısmı alınır.
@@ -163,15 +217,6 @@ export default function Ayarlar({
             {mesaj.metin}
           </p>
         )}
-      </section>
-      <Bulut {...p} />
-      {children}
-      <section class="kutu">
-        <h2>Verileri sil</h2>
-        <p class="soluk">Baştan başlamak ya da bu cihazı bırakmak için.</p>
-        <button type="button" class="dugme ikincil" onClick={() => void hepsiniSil()}>
-          Bütün verileri sil
-        </button>
       </section>
     </>
   );

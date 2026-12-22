@@ -191,12 +191,12 @@ importers:
       '@astrojs/preact':
         specifier: 6.1.6
         version: 6.1.6(@babel/core@7.29.17)(preact@11.3.0)(vite@8.4.2(yaml@2.9.1))
+      '@fontsource-variable/baloo-2':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource-variable/inter':
         specifier: ^5.3.2
         version: 5.3.2
-      '@fontsource/barlow-condensed':
-        specifier: ^5.3.1
-        version: 5.3.1
       astro:
         specifier: 7.4.14
         version: 7.4.14(yaml@2.9.1)
@@ -629,11 +629,11 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
+  '@fontsource-variable/baloo-2@5.3.1':
+    resolution: {integrity: sha512-Hb/tOhwssg0B8uYDTqnqHDcLrOukyTsCDQJMwroGfKg55OnelriNvXiokHxwuru9HELliwkSUPwLshjLY+EosQ==}
+
   '@fontsource-variable/inter@5.3.2':
     resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
-
-  '@fontsource/barlow-condensed@5.3.1':
-    resolution: {integrity: sha512-SEowCWoitdlMlYn4zSME7DcmpLwU5KFOnoyetqwJ7FowreqvUlBVIF1vD4csKU8zEcRMOlcE8yBmf0nuJKXBrg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3210,9 +3210,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource-variable/inter@5.3.2': {}
+  '@fontsource-variable/baloo-2@5.3.1': {}
 
-  '@fontsource/barlow-condensed@5.3.1': {}
+  '@fontsource-variable/inter@5.3.2': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

@@ -18,6 +18,7 @@ import type { EkranOzellik } from './ortak';
 import Kart from './Kart';
 import Pencere from './Pencere';
 import Tabak from './Tabak';
+import { geriDon } from './useAdres';
 import Yapilis from './Yapilis';
 
 const SUZGECLER = {
@@ -33,7 +34,6 @@ const SAYFA = 20;
 export default function Tarifler(
   p: EkranOzellik & {
     site: UygulamaTarifi[] | null;
-    geri: string;
     acik: string | null;
   },
 ) {
@@ -196,7 +196,6 @@ export default function Tarifler(
       {yeni && <TarifYaz {...p} kapat={() => setYeni(false)} />}
       {secili && (
         <TarifPenceresi
-          geri={p.geri}
           key={secili.tarif.id}
           t={secili.tarif}
           p={p}
@@ -253,13 +252,10 @@ function TarifPenceresi({
   p: { durum, bugun, degistir },
   favori,
   sepeteKoy,
-  geri,
 }: {
   t: UygulamaTarifi;
   p: EkranOzellik;
   favori: boolean;
-  /** Pencere kapanınca dönülecek adres. */
-  geri: string;
   sepeteKoy: (l: { t: UygulamaTarifi; kat: number }[], metin: string) => boolean;
 }) {
   const [kisi, setKisi] = useState(t.porsiyon);
@@ -272,9 +268,7 @@ function TarifPenceresi({
     bugun,
   );
   const favoriler = durum.favoriler ?? [];
-  const kapat = () => {
-    location.hash = geri;
-  };
+  const kapat = () => geriDon('#tarifler');
 
   return (
     <Pencere baslik={t.ad} kapat={kapat}>

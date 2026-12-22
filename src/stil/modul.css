@@ -10,8 +10,6 @@
   font-family: var(--font-baslik);
   font-size: var(--y-l);
   font-weight: 800;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
   color: var(--soluk);
   padding: 2px 4px 0;
 }
@@ -76,6 +74,15 @@
 .modul-satir b,
 .modul-satir small {
   display: block;
+}
+
+.modul-satir small.kotu,
+.modul-satir.kotu b {
+  color: var(--kotu);
+}
+
+.modul-satir.kotu .modul-ikon {
+  color: var(--kotu);
 }
 
 .modul-satir b {
@@ -200,6 +207,35 @@
   color: var(--soluk);
 }
 
+/* Yan yana birkaç seçenekten biri: tema, bardak boyu. */
+.secenek {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--kose);
+  background: var(--yuz2);
+}
+
+.secenek button {
+  min-height: 44px;
+  border-radius: 12px;
+  font-size: var(--y-m);
+  font-weight: 600;
+  color: var(--yazi);
+}
+
+.secenek button[aria-pressed='true'] {
+  background: var(--yuz);
+  color: var(--ana-yazi);
+  box-shadow: var(--golge);
+}
+
+[data-tema='koyu'] .secenek button[aria-pressed='true'] {
+  background: var(--cizgi);
+}
+
 /* Takvim ekranı */
 .takvim-ust {
   display: flex;
@@ -224,7 +260,6 @@
   font-family: var(--font-baslik);
   font-size: var(--y-xl);
   font-weight: 800;
-  letter-spacing: 0.01em;
 }
 
 .takvim-ay-btn svg {

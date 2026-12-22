@@ -15,7 +15,7 @@ export default function Karsilama({
     <section class="kutu">
       <div class="karsilama">
         <img src={yol('ikon.svg')} alt="" width="52" height="52" />
-        <h2>{UYGULAMA.ad}’a hoş geldin</h2>
+        <h2>{UYGULAMA.adE} hoş geldin</h2>
       </div>
       <p class="soluk">{tanitim} Üyelik yok; yazdıkların bu cihazda kalır.</p>
       {uygulamaIciTarayici(navigator.userAgent) ? (
@@ -31,7 +31,9 @@ export default function Karsilama({
           </p>
         )
       )}
-      <p class="soluk">Eski Mivida’yı kullandıysan oradan yedek al, burada Ayarlar’dan yükle.</p>
+      <p class="soluk">
+        Eski Mivida’yı kullandıysan oradan yedek al, burada Ayarlar’daki Yedek’ten yükle.
+      </p>
       {ornek && (
         <button type="button" class="dugme ikincil" onClick={ornek}>
           Önce örnekle dene

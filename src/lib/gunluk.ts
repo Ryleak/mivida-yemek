@@ -4,6 +4,22 @@ import { birimSemasi } from './katalog';
 import { haftaninGunu, ogunOku, type Kalem, type Ogun } from './program';
 import { partiSemasi, stogaGeriKoy, yeterMi, type Parti } from './stok';
 
+export const ekSemasi = z.looseObject({
+  id: z.string().min(1),
+  ad: z.string().min(1),
+  /** Katalogdan seçildiyse; "yine ekle" bununla yeniden kurulur. */
+  urun: z.string().nullable(),
+  birim: birimSemasi,
+  miktar: z.number().min(0),
+  kcal: z.number().min(0),
+  protein: z.number().min(0),
+  karb: z.number().min(0),
+  yag: z.number().min(0),
+  /** Stoktan düşülenler; silinince geri konur. */
+  dusulen: z.array(partiSemasi).optional(),
+});
+export type Ek = z.infer<typeof ekSemasi>;
+
 /** Bir günde yapılanlar. */
 export const gunKaydiSemasi = z.looseObject({
   yenen: z.array(z.string()).optional(),
@@ -42,6 +58,8 @@ export const gunKaydiSemasi = z.looseObject({
       ),
     )
     .optional(),
+  /** Plan dışında yenenler: atıştırmalık, içecek, ikram. */
+  ek: z.array(ekSemasi).optional(),
   /** İçilen su, ml. */
   su: z.number().min(0).optional(),
   /** "Başka öner" denen yemekler. */

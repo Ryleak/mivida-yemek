@@ -72,7 +72,7 @@ export const disaridaElle = (kcal: number, protein: number): DisaridaMakro => ({
 });
 
 /**
- * O gün yenen öğünlerin toplamı. Dışarıda yenen, yazılan değeriyle sayılır; yazılmamışsa
+ * O gün yenen öğünlerin ve plan dışı yenenlerin toplamı. Dışarıda yenen, yazılan değeriyle sayılır; yazılmamışsa
  * programdakiyle. Tahminle sayılan varsa toplam yaklaşıktır.
  */
 export function yenenToplam(d: Durum, tarih: string): Makro & { yaklasik: boolean } {
@@ -90,6 +90,12 @@ export function yenenToplam(d: Durum, tarih: string): Makro & { yaklasik: boolea
     t.protein += m.protein;
     t.karb += m.karb;
     t.yag += m.yag;
+  }
+  for (const e of kayit.ek ?? []) {
+    t.kcal += e.kcal;
+    t.protein += e.protein;
+    t.karb += e.karb;
+    t.yag += e.yag;
   }
   return {
     kcal: Math.round(t.kcal),

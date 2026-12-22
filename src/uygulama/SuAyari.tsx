@@ -11,24 +11,23 @@ export default function SuAyari({ durum, degistir }: EkranOzellik) {
     degistir({ ...durum, su: { ...durum.su, ...su } }, 'Su ayarı kaydedildi.');
   return (
     <section class="kutu">
-      <h2>Su</h2>
       <p class="soluk">
-        Bugün ekranındaki su kutusuna her dokunuş bir bardak ekler. Hedef, kilon girilmişse ona göre
+        Bugün ekranında + bir bardak ekler, − bir bardak çıkarır. Hedef, kilon girilmişse ona göre
         (kilo başına 35 ml) hesaplanır; genel bir başlangıç değeridir, istersen değiştir.
       </p>
-      <label class="alan">
-        Bir bardak
-        <select
-          value={bardak(durum)}
-          onChange={(e) => yaz({ bardak: Number(e.currentTarget.value) })}
-        >
-          {BARDAKLAR.map((n) => (
-            <option key={n} value={n}>
-              {n} ml
-            </option>
-          ))}
-        </select>
-      </label>
+      <h2>Bir bardak</h2>
+      <div class="secenek" role="group" aria-label="Bir bardak">
+        {BARDAKLAR.map((n) => (
+          <button
+            key={n}
+            type="button"
+            aria-pressed={n === bardak(durum)}
+            onClick={() => yaz({ bardak: n })}
+          >
+            {n} ml
+          </button>
+        ))}
+      </div>
       <label class="alan">
         Günlük hedef
         <select

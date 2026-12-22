@@ -1,7 +1,5 @@
 ---
-import '@fontsource/barlow-condensed/600.css';
-import '@fontsource/barlow-condensed/700.css';
-import '@fontsource/barlow-condensed/800.css';
+import '@fontsource-variable/baloo-2';
 import '@fontsource-variable/inter';
 import '../stil/tema.css';
 import { UYGULAMA } from '../lib/kimlik';
@@ -35,7 +33,7 @@ const gorsel = new URL(yol('paylasim.png'), Astro.site).href;
     <meta property="og:image:alt" content={UYGULAMA.ad} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href={adres} />
-    <meta name="theme-color" content="#fafafa" />
+    <meta name="theme-color" content="#f6f8f1" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content={UYGULAMA.ad} />
     <link rel="manifest" href={yol('manifest.webmanifest')} />

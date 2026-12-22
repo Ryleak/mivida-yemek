@@ -2,6 +2,7 @@ import { acKapa, hatirlaticilar, hatirlaticiTakvimi, saatYaz } from '../lib/hati
 import { GUN_KISA, HAFTA } from '../lib/program';
 import { UYGULAMA } from '../lib/kimlik';
 import { indir } from './indir';
+import Kart from './Kart';
 import type { EkranOzellik } from './ortak';
 
 const gunYazisi = (gunler: number[]) =>
@@ -16,10 +17,10 @@ export default function Hatirlaticilar({ durum, degistir, bugun }: EkranOzellik)
   const ayar = durum.hatirlatici;
   const liste = hatirlaticilar(durum.program, ayar);
   const takvim = hatirlaticiTakvimi(liste, bugun);
-  if (liste.length === 0) return null;
+  if (liste.length === 0)
+    return <Kart href="#ogunler" ad="Önce öğünlerini yaz" ozet="Saatler plandaki öğünler için" />;
   return (
     <section class="kutu hatirlatici">
-      <h2>Takvim hatırlatıcısı</h2>
       <p class="soluk">
         Saatleri seç; Bugün listesi de bu saatlere göre dizilir. Takvimine eklersen takvim tam
         vaktinde kilit ekranına bildirim gönderir ve her hafta kendiliğinden tekrarlar.

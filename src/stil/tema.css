@@ -7,49 +7,49 @@
   --y-l: 16px;
   --y-xl: 22px;
   --y-xxl: 30px;
-  /* Yazı aileleri: daraltılmış başlık/rakam + temiz gövde. */
-  --font-baslik: 'Barlow Condensed', system-ui, sans-serif;
+  /* Yazı aileleri: yuvarlak, paket yazısı gibi başlık ve rakam + temiz gövde. */
+  --font-baslik: 'Baloo 2 Variable', system-ui, sans-serif;
   --font-govde: 'Inter Variable', -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
   /* Boşluk ve köşe ölçüleri. */
   --kenar: 16px;
   --ic: 14px;
   --ara: 10px;
   --kose: 16px;
-  /* Açık tema: saf beyaz kartlar, ince gri çizgiler, canlı atletik kırmızı vurgu. */
-  --bg: #fafafa;
+  /* Açık tema: beyaz kartlar, taze yaprak yeşili, sarı vurgu (ADR-0011). */
+  --bg: #f6f8f1;
   --yuz: #ffffff;
-  --yuz2: #f1f1f4;
-  --cizgi: #e5e5ea;
-  --yazi: #111114;
-  --soluk: #63636b;
-  --ana: #d0222a;
+  --yuz2: #e9efdf;
+  --cizgi: #dbe3ce;
+  --yazi: #1a2113;
+  --soluk: #56604b;
+  --ana: #3a7216;
   /* Vurgu renginde yazı; koyu temada dolgudan açıktır, ikisi de 4,5 kontrastı tutar. */
-  --ana-yazi: #d0222a;
+  --ana-yazi: #35690f;
   --ana-ust: #ffffff;
-  --sahne: #17171a;
+  --sahne: #1f3a12;
   --sahne-yazi: #ffffff;
-  --sahne-soluk: #a1a1aa;
-  --kotu: #c41d24;
-  --hardal: #f59e0b;
-  --golge: 0 2px 10px rgba(0, 0, 0, 0.04);
-  --golge-ust: 0 6px 24px rgba(0, 0, 0, 0.08);
+  --sahne-soluk: #b9c9a6;
+  --kotu: #bf261c;
+  --hardal: #f4b42a;
+  --golge: 0 2px 10px rgba(38, 60, 16, 0.05);
+  --golge-ust: 0 6px 24px rgba(38, 60, 16, 0.1);
   color-scheme: light;
 }
 [data-tema='koyu'] {
-  --bg: #0e0e10;
-  --yuz: #18181c;
-  --yuz2: #242429;
-  --cizgi: #2f2f37;
-  --yazi: #f4f4f6;
-  --soluk: #a1a1ac;
-  --ana: #db2b33;
-  --ana-yazi: #ff6168;
+  --bg: #10140c;
+  --yuz: #1a2014;
+  --yuz2: #273020;
+  --cizgi: #36412c;
+  --yazi: #f2f5ec;
+  --soluk: #a7b199;
+  --ana: #43801a;
+  --ana-yazi: #a5d65a;
   --ana-ust: #ffffff;
-  --sahne: #1d1d22;
+  --sahne: #22331a;
   --sahne-yazi: #ffffff;
-  --sahne-soluk: #a1a1ac;
-  --kotu: #ff6b6b;
-  --hardal: #fbbf24;
+  --sahne-soluk: #a7b199;
+  --kotu: #ff7b6b;
+  --hardal: #f7c04a;
   --golge: 0 2px 10px rgba(0, 0, 0, 0.28);
   --golge-ust: 0 6px 24px rgba(0, 0, 0, 0.5);
   color-scheme: dark;
@@ -94,7 +94,6 @@ h1 {
   font-family: var(--font-baslik);
   font-size: var(--y-xxl);
   line-height: 1.05;
-  letter-spacing: 0.01em;
   font-weight: 800;
 }
 h2 {
@@ -106,8 +105,6 @@ h2 {
   font-family: var(--font-baslik);
   font-size: var(--y-xl);
   font-weight: 800;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
   line-height: 1.1;
   color: var(--yazi);
 }
@@ -167,8 +164,6 @@ h2 {
   font-family: var(--font-baslik);
   font-size: var(--y-l);
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   text-decoration: none;
   text-align: center;
   cursor: pointer;

@@ -29,7 +29,7 @@ export default function OrnekUyarisi({
           class="dugme ikincil"
           onClick={() => degistir({ ...durum, ornek: undefined }, 'Veriler artık senin.')}
         >
-          Bununla sürdür
+          Sürdür
         </button>
       </div>
     </section>

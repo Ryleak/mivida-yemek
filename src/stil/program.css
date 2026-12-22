@@ -1,10 +1,10 @@
 :root {
-  --sahne2: #242429;
+  --sahne2: #365427;
   --tabak: #ffffff;
   --tabak2: #f4f4f6;
 }
 [data-tema='koyu'] {
-  --sahne2: #26262d;
+  --sahne2: #38502c;
   --tabak: #f4f4f6;
   --tabak2: #e4e4e7;
 }
@@ -98,7 +98,6 @@
   font-family: var(--font-baslik);
   font-size: var(--y-xl);
   font-weight: 700;
-  letter-spacing: 0.02em;
   line-height: 1.05;
 }
 .spor-ust .buyuk {
@@ -107,15 +106,12 @@
   font-weight: 800;
   line-height: 1;
   margin-top: 8px;
-  letter-spacing: 0.02em;
   font-variant-numeric: tabular-nums;
 }
 .spor-ust .buyuk small {
   font-size: var(--y-l);
   font-weight: 600;
   color: var(--sahne-soluk);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
 }
 .spor-ust > svg:not(.halter) {
   width: 70px;
@@ -225,10 +221,6 @@ a.spor-ust {
 }
 .ikili .tam-en {
   grid-column: 1 / -1;
-}
-/* Hareket adı çoğunlukla İngilizcedir; Türkçe büyük harf kuralı onu bozar. */
-.dugme.sonraki {
-  text-transform: none;
 }
 .idman-satir {
   display: flex;
@@ -405,9 +397,8 @@ a.spor-ust {
   font-family: var(--font-baslik);
   font-size: var(--y-xxl);
   font-weight: 800;
-  color: #ef3b42;
+  color: var(--hardal);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.03em;
 }
 .sayac button {
   min-height: 44px;
@@ -415,8 +406,6 @@ a.spor-ust {
   font-family: var(--font-baslik);
   font-size: var(--y-l);
   font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
   color: #fff;
 }
 .hapkutu {
@@ -832,19 +821,7 @@ details a {
 }
 
 /* Bugün: günün akışına dizilmiş, tik atılan liste. */
-.ilerleme {
-  display: grid;
-  gap: 6px;
-}
-.ilerleme p {
-  font-size: var(--y-m);
-  color: var(--soluk);
-}
-.ilerleme b {
-  font-size: var(--y-xl);
-  color: var(--yazi);
-}
-/* Yenen kalori, protein ve içilen su; su kutusu tek dokunuşla bardak ekler. */
+/* Yenen kalori, protein ve içilen su; hedef varsa ne kadarı dolduğu çubukta görünür. */
 .takip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
@@ -893,27 +870,46 @@ details a {
   font-weight: 500;
   color: var(--soluk);
 }
-.takip-kutu.su {
-  cursor: pointer;
-  border: 1.5px solid var(--ana);
+.takip-kutu.su-satir {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
 }
-.takip-kutu.su span {
-  color: var(--ana-yazi);
+.su-satir > div,
+.su-satir p {
+  display: grid;
+  gap: 4px;
+}
+.su-satir > div {
+  margin-right: 6px;
+}
+.su-satir p {
+  grid-template-columns: auto auto;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.su-satir button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--yuz2);
+  font-size: var(--y-xl);
   font-weight: 700;
+  line-height: 1;
+  transition: transform 0.1s ease-out;
 }
-.takip-kutu.su.tamam {
+.su-satir .su-arti {
   background: var(--ana);
-  border-color: var(--ana);
   color: var(--ana-ust);
 }
-.takip-kutu.su.tamam span,
-.takip-kutu.su.tamam b,
-.takip-kutu.su.tamam small {
-  color: var(--ana-ust);
+.su-satir button:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 .cubuk {
+  display: block;
   width: 100%;
-  height: 8px;
+  height: 6px;
 }
 .cubuk rect:first-child {
   fill: var(--yuz2);
@@ -1010,6 +1006,37 @@ details a {
 [data-tema='koyu'] .is-halter {
   stroke: #b7a0ea;
 }
+.is.ek .is-satir {
+  gap: 10px;
+  padding: 8px 10px 8px 14px;
+}
+.is.ek svg {
+  width: 36px;
+  height: 40px;
+  flex: none;
+}
+.is.ek span {
+  flex: 1;
+  min-width: 0;
+}
+.is.ek b,
+.is.ek small {
+  display: block;
+}
+.is.ek small {
+  font-size: var(--y-s);
+  color: var(--soluk);
+}
+.ek-liste,
+.ek-elle {
+  display: grid;
+  gap: 8px;
+}
+.ek-liste h3,
+.ek-elle h3 {
+  font-size: var(--y-m);
+  font-weight: 700;
+}
 .disarida {
   flex: none;
   min-height: 44px;
@@ -1072,22 +1099,6 @@ details a {
   background: var(--ana);
   border-color: var(--ana);
   color: var(--ana-ust);
-}
-.secki.airfryer {
-  --sahne: #17415f;
-  --sahne2: #2a6a95;
-}
-.secki.firin {
-  --sahne: #7c3410;
-  --sahne2: #a9511a;
-}
-.secki.tava {
-  --sahne: #5c2340;
-  --sahne2: #8d3a5e;
-}
-.secki.ocaksiz {
-  --sahne: #1c5733;
-  --sahne2: #2f7a48;
 }
 .secki .gelen {
   display: grid;
@@ -1224,7 +1235,6 @@ details a {
   font-family: var(--font-baslik);
   font-size: var(--y-xxl);
   font-weight: 800;
-  letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;
   line-height: 1;
 }
@@ -1242,8 +1252,6 @@ details a {
   font-family: var(--font-baslik);
   font-size: var(--y-m);
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--sahne-soluk);
 }
 .hareket-bas {
@@ -1389,4 +1397,28 @@ details a {
 .olcu-ok {
   font-size: var(--y-xs);
   line-height: 1;
+}
+/* Basınca hemen tepki: düğme parmağın altında küçülür. */
+.tik svg,
+.cip,
+.kucuk-dugme,
+.disarida,
+.karo,
+.secenek button {
+  transition: transform 0.1s ease-out;
+}
+.tik:active svg,
+.su-satir button:active:not(:disabled) {
+  transform: scale(0.9);
+}
+.cip:active,
+.kucuk-dugme:active,
+.disarida:active,
+.karo:active {
+  transform: scale(0.96);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+  }
 }

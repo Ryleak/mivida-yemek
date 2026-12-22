@@ -1,7 +1,8 @@
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useRef, useState } from 'preact/hooks';
+import { useCekmece } from './useCekmece';
 
-/** Alttan açılan pencere; dışına dokununca, Esc ile ya da Kapat ile kapanır. */
+/** Alttan açılan pencere; aşağı çekince, dışına dokununca, Esc ile ya da Kapat ile kapanır. */
 export default function Pencere({
   baslik,
   kapat,
@@ -27,13 +28,16 @@ export default function Pencere({
   children: ComponentChildren;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const d = ref.current;
-    if (d && !d.open) d.showModal();
-  }, []);
   // Tarayıcının onay kutusu telefonda sessizce engellenebiliyor; soru pencerenin içinde sorulur.
   const [soru, setSoru] = useState(false);
-  const kapan = () => ref.current?.close();
+  const { kapan, tutamak } = useCekmece(ref, {
+    surukle: !tam,
+    engel: () => {
+      if (birakma === undefined) return false;
+      setSoru(true);
+      return true;
+    },
+  });
   const dene = () => (birakma === undefined ? kapan() : setSoru(true));
   return (
     <dialog
@@ -42,15 +46,16 @@ export default function Pencere({
       aria-label={baslik}
       onClose={kapat}
       onCancel={(e) => {
-        if (birakma === undefined) return;
+        // İçerideki dosya seçicinin vazgeçmesi de buraya kabarcıklanır.
+        if (e.target !== ref.current) return;
         e.preventDefault();
-        setSoru(true);
+        dene();
       }}
       onClick={(e) => {
         if (e.target === ref.current) dene();
       }}
     >
-      <div class="pencere-ust">
+      <div class="pencere-ust" {...tutamak}>
         {!tam && <div class="tutamac" aria-hidden="true" />}
         {soru ? (
           <div role="alert">

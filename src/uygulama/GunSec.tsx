@@ -7,11 +7,14 @@ export default function GunSec({
   bugunku,
   sec,
   etiket,
+  sira = HAFTA,
 }: {
   secili: number;
   bugunku: number;
   sec: (g: number) => void;
   etiket: (g: number) => string;
+  /** Kartların sırası; verilmezse pazartesiden pazara. */
+  sira?: readonly number[];
 }) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -22,7 +25,7 @@ export default function GunSec({
   }, [secili]);
   return (
     <div class="hafta" ref={ref} role="group" aria-label="Gün">
-      {HAFTA.map((g) => (
+      {sira.map((g) => (
         <button key={g} type="button" aria-pressed={g === secili} onClick={() => sec(g)}>
           <b>{g === bugunku ? 'Bugün' : GUN_KISA[g]}</b>
           <small>{etiket(g)}</small>
