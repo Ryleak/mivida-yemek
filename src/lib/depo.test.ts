@@ -132,6 +132,18 @@ describe('eski Mivida kaydı', () => {
       expect(oku(sahteDepolama({ [ESKI_ANAHTAR]: ham })).sorun).toBe('yok');
   });
 
+  it('yalnız antrenmanı olan eski kayıt kopyalanmaz, yedeği verinin yerine geçmez', () => {
+    const ham = JSON.stringify({
+      surum: 1,
+      program: { spor: {} },
+      gunluk: { '2026-12-20': { antrenman: true } },
+    });
+    const d = sahteDepolama({ [ESKI_ANAHTAR]: ham });
+    expect(oku(d)).toEqual({ durum: bosDurum(), sorun: 'yok' });
+    expect(d.veri.size).toBe(1);
+    expect(() => iceAktar(ham)).toThrow('kaydı yok');
+  });
+
   it('eski yedek dosyasının yalnız yemek kısmını alır', () => {
     expect(iceAktar(JSON.stringify(eski))).toEqual(beklenen);
     expect(() => iceAktar('{"surum":1,"rutinler":[]}')).toThrow('kaydı yok');

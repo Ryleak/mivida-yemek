@@ -9,7 +9,7 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Bilgi: markette neye bak, güvenli pişirme
 - [x] Katalogda haşlanmış yeşil mercimek ve soya içeceği
 - [x] Eski kaydın ilk açılışta ve yedek dosyasından taşınması
-- [ ] İlk yayın (ana dala gönderme, GitHub Pages ayarı)
+- [x] İlk yayın (ana dala gönderme, GitHub Pages ayarı)
 - [ ] Telefonda bir hafta kullanıp eksikleri yazma
 
 ## Faz 2: Günlük kullanım
@@ -20,4 +20,4 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Pencere parmakla çekilip kapatılır
 - [x] Yemek’e özgü ikon, renk ve başlık yazısı (ADR-0011)
 - [x] Geri düğmesi gelinen sayfaya döner; kaydırma yeri ve tarif süzgeci korunur
-- [ ] Onay ve yayın
+- [x] Onay ve yayın

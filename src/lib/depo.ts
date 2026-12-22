@@ -68,13 +68,17 @@ function kendininki(d: Durum): Durum {
   return { ...yeni, ...eskiden(d) } as Durum;
 }
 
-/** Aynı cihazdaki eski kayıttan kopya; yoksa ya da yalnız örnek veriyse null. */
+/** Bu uygulamaya ait bir şey var mı; boş program ya da günlük kayıt sayılmaz. */
+const doluMu = (d: Durum) =>
+  Object.values(cikar(d, ['surum'])).some((x) => !nesneMi(x) || Object.keys(x).length > 0);
+
+/** Aynı cihazdaki eski kayıttan kopya; yoksa, boşsa ya da yalnız örnek veriyse null. */
 function eskidenAl(depolama: Depolama): Durum | null {
   const ham = depolama.getItem(ESKI_ANAHTAR);
   const eski = ham === null ? null : (coz(ham) ?? kurtar(ham));
   if (!eski || eski['ornek'] === true) return null;
   const yeni = kendininki(eski);
-  return Object.keys(yeni).length > 1 ? yeni : null;
+  return doluMu(yeni) ? yeni : null;
 }
 
 /**
@@ -128,7 +132,6 @@ export function iceAktar(metin: string): Durum {
   if (uygulama !== undefined)
     throw new Error('Bu yedek başka bir Mivida uygulamasının. Verine dokunulmadı.');
   const yeni = kendininki(durum);
-  if (Object.keys(yeni).length < 2)
-    throw new Error(`Bu yedekte ${UYGULAMA.ad} kaydı yok. Verine dokunulmadı.`);
+  if (!doluMu(yeni)) throw new Error(`Bu yedekte ${UYGULAMA.ad} kaydı yok. Verine dokunulmadı.`);
   return yeni;
 }
