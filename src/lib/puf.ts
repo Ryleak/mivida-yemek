@@ -9,9 +9,11 @@ interface Pisen {
   adimlar: string[];
 }
 
-/** Bundan çok adımlı tarif hazırlığı ve pişme ölçüsünü kendisi anlatır. */
+/** Bundan çok adımlı ya da uzun anlatılmış tarif hazırlığı ve pişme ölçüsünü kendisi anlatır. */
 const KISA = 4;
-const KUMES = /^(tavuk|hindi-gogsu|butun-tavuk)/;
+const KISA_METIN = 280;
+const ayrintili = (t: Pisen) => t.adimlar.length > KISA || t.adimlar.join(' ').length > KISA_METIN;
+const KUMES = /^(tavuk-(?!baharati|bulyon)|hindi-(gogsu|but|kiyma)|butun-tavuk|donuk-tavuk)/;
 const BALIK = /^(mezgit|somon|levrek|cipura|hamsi)$/;
 const KIYMA = /kiyma$/;
 const SEBZE =
@@ -31,7 +33,7 @@ const bakan = (t: Pisen) => {
 
 /** Kısa yazılmış tarifte pişirmeden önce yapılacaklar. */
 export function hazirlik(t: Pisen): string[] {
-  if (t.adimlar.length > KISA) return [];
+  if (ayrintili(t)) return [];
   const { metin, var_, airfryer, firin } = bakan(t);
   const l: string[] = [];
   if (var_(KUMES))
@@ -53,7 +55,7 @@ export function hazirlik(t: Pisen): string[] {
 
 /** Pişip pişmediğini anlamak ve saklamak için kısa bilgiler. */
 export function pufNoktalari(t: Pisen): string[] {
-  if (t.adimlar.length > KISA) return [];
+  if (ayrintili(t)) return [];
   const { metin, var_, airfryer, firin } = bakan(t);
   const l: string[] = [];
   if (var_(KUMES))

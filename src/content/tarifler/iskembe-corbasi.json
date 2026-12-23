@@ -1,0 +1,44 @@
+{
+  "ad": "İşkembe çorbası",
+  "ozet": "Sarımsaklı, sirkeli.",
+  "sure": 150,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "iskembe",
+      "miktar": 600
+    },
+    {
+      "urun": "un",
+      "miktar": 30
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 12
+    },
+    {
+      "urun": "sirke",
+      "miktar": 30
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Temizlenmiş işkembeyi iyice yıka, soğuk suyla kaynat, ilk suyunu dök.",
+    "2 litre temiz suyla kısık ateşte 2 saat, çatal kolay batana kadar pişir. Düdüklüde 50 dakika yeter. Küçük doğra, suyunu sakla.",
+    "Unu ve yumurtayı 1 çay bardağı soğuk suyla çırp, sıcak suyundan azar azar katıp ılıt, tencereye ince ince dök.",
+    "İşkembeyi ve tuzu ekle, 10 dakika hafif kaynat.",
+    "Tereyağında pul biberi 30 saniye kızdırıp gezdir. Ezilmiş sarımsak ve sirkeyi yanında ver."
+  ]
+}

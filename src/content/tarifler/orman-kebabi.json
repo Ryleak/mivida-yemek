@@ -1,0 +1,51 @@
+{
+  "ad": "Orman kebabı",
+  "ozet": "Bezelyeli, patatesli et yemeği.",
+  "sure": 80,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 150
+    },
+    {
+      "urun": "arpacik-sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "un",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, una bula. Tencerede yağı yüksek ateşte ısıt, eti iki seferde, toplam 8 dakika kızart.",
+    "Arpacık soğanı ekle, 3 dakika çevir. Salçayı 1 dakika kavur, 3 su bardağı sıcak su koy.",
+    "Kapağı kapat, kısık ateşte 40 dakika pişir.",
+    "Patatesi ve havucu iri küp doğra, kekik ve tuzla ekle. 18 dakika sonra bezelyeyi koy, 6 dakika daha pişir. Et parmakla ezilecek kadar yumuşak olmalı."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer bonfile ve kuşkonmaz",
+  "ozet": "Özel akşam, tek sepet.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 180
+    },
+    {
+      "urun": "kuskonmaz",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Bonfileyi kurula, hardal, karabiber ve tuzla sıva. Kuşkonmazın odunsu ucunu kır, yağın yarısıyla karıştır.",
+    "Airfryer'ı 200 derecede 4 dakika ısıt. Ete kalan yağı sür, sepete koy, 5 dakika pişir.",
+    "Eti çevir, kuşkonmazı çevresine diz, 5 dakika daha pişir. 3 santim kalın et böyle orta pişer; iyi pişmiş için 3 dakika ekle.",
+    "Eti 4 dakika dinlendir, dilimle, limon sık."
+  ]
+}

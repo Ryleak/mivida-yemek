@@ -239,7 +239,7 @@ export function hedefeUygun(t: UygulamaTarifi, ogun: Makro, ozel: OzelBesin = {}
 
 const ROL = {
   protein:
-    'yumurta yumurta-beyazi lor cokelek suzme-yogurt tavuk-gogsu tavuk-but tavuk-kanat butun-tavuk hindi-gogsu kiyma yagsiz-kiyma kusbasi biftek bonfile pirzola mezgit somon levrek cipura hamsi karides ton-baligi kirmizi-mercimek yesil-mercimek nohut kuru-fasulye barbunya haslanmis-nohut haslanmis-mercimek edamame',
+    'yumurta yumurta-beyazi lor cokelek suzme-yogurt tavuk-gogsu tavuk-but tavuk-kanat butun-tavuk hindi-gogsu tavuk-kiyma tavuk-baget tavuk-pirzola tavuk-kalcali-but tavuk-kusbasi tavuk-sis hindi-kiyma hindi-but kiyma yagsiz-kiyma kusbasi biftek bonfile pirzola dana-antrikot dana-kontrfile dana-nuar kuzu-kusbasi kuzu-kiyma kuzu-but mezgit somon levrek cipura hamsi karides ton-baligi kirmizi-mercimek yesil-mercimek nohut kuru-fasulye barbunya haslanmis-nohut haslanmis-mercimek edamame',
   karb: 'siyah-pirinc pirinc bulgur karabugday kinoa makarna tam-bugday-makarna eriste patates tatli-patates tam-bugday-ekmegi ekmek lavas etimek karabugday-patlagi pirinc-patlagi yulaf',
   sebze:
     'domates salatalik yesillik marul roka ispanak havuc biber kapya-biber dolmalik-biber patlican kabak brokoli karnabahar lahana kirmizi-lahana mantar taze-fasulye pirasa kereviz pancar kuskonmaz karisik-sebze bezelye donuk-ispanak',

@@ -1,0 +1,54 @@
+{
+  "ad": "Tavada acılı kuzu kebabı",
+  "ozet": "Kuzu kıymasından, şişsiz.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 340
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "isot",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "sumak",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kapya biberi çok ince kıy, suyunu sık. Kıyma, kıyılmış biber, isot, pul biber ve tuzu 4 dakika, ele yapışana kadar yoğur.",
+    "Islak elle 6 uzun, yassı şerit yap. 5 dakika dolapta tut.",
+    "Kırmızı soğanı ince doğra, sumak ve maydanozla ov.",
+    "Tavayı yüksek ateşte ısıt, yağ koyma; kuzunun yağı yeter. Şeritleri her yüzü 4 dakika pişir, içi pembe kalmasın.",
+    "Eti kenara al. Kalan yağda domates ve biberi 4 dakika közler gibi kızart. Hepsini sumaklı soğanla ye."
+  ]
+}

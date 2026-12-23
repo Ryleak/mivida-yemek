@@ -1,0 +1,44 @@
+{
+  "ad": "Tandır usulü kuzu but",
+  "ozet": "Folyoda, kendi buharında.",
+  "sure": 230,
+  "porsiyon": 6,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-but",
+      "miktar": 2000
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 20
+    },
+    {
+      "urun": "kekik",
+      "miktar": 5
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 160 dereceye ısıt. Butun kalın yerlerine bıçakla 10 kesik at, sarımsak dişlerini göm.",
+    "Biber salçası, kekik, limon suyu, yağ ve tuzu karıştır, etin her yanına sür.",
+    "Tepsiye defneyi ve 1 su bardağı suyu koy, eti yerleştir. İki kat folyoyla hava almayacak kadar sıkı kapat.",
+    "195 dakika pişir. Kemiği tutup çevirince et bırakmalı. Folyoyu aç, 220 derecede 15 dakika üstünü kızart.",
+    "Folyo altında 15 dakika dinlendir, elle iri parçalara ayır."
+  ]
+}

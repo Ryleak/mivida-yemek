@@ -1,0 +1,51 @@
+{
+  "ad": "Tavuk kıymalı makarna",
+  "ozet": "Domatesli, bolonezin hafifi.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "makarna",
+      "miktar": 240
+    },
+    {
+      "urun": "domates",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 70
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı ve havucu çok ince kıy, domatesi rendele, sarımsağı ez.",
+    "Geniş tavada yağı ısıt, tavuk kıymayı yüksek ateşte 5 dakika ezerek pişir. Soğan ve havucu ekle, 4 dakika çevir.",
+    "Salça ve sarımsağı 1 dakika kavur, domatesi, fesleğeni ve tuzu koy. Kısık ateşte 10 dakika koyulaştır.",
+    "O sırada makarnayı tuzlu suda haşla, 3 kaşık suyunu ayır. Süz, sosa kat, ayırdığın suyla 1 dakika çevir."
+  ]
+}

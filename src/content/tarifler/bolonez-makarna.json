@@ -1,0 +1,56 @@
+{
+  "ad": "Bolonez makarna",
+  "ozet": "Kısık ateşte koyulaşan kıymalı sos.",
+  "sure": 35,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "makarna",
+      "miktar": 320
+    },
+    {
+      "urun": "domates",
+      "miktar": 400
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "kereviz-sapi",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Soğanı, havucu ve kereviz sapını çok ince kıy. Domatesi rendele, sarımsağı ez.",
+    "Tencerede yağı ısıt, kıymayı yüksek ateşte 6 dakika, dibi tutacak kadar kızart. Doğranmış sebzeyi ekle, 5 dakika çevir.",
+    "Salçayı ve sarımsağı 1 dakika kavur. Domatesi, yarım su bardağı suyu ve tuzu koy, kısık ateşte 18 dakika pişir.",
+    "O sırada makarnayı bol tuzlu suda paketinde yazandan 1 dakika az haşla. Yarım bardak suyunu ayır.",
+    "Makarnayı sosa kat, ayırdığın suyla 1 dakika çevir. Parmesanı rendeleyip ye."
+  ]
+}

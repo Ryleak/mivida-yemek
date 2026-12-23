@@ -1,0 +1,41 @@
+{
+  "ad": "Tavada tavuk pirzola",
+  "ozet": "Kemiksiz, incecik, derisi çıtır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-pirzola",
+      "miktar": 420
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Pirzolaları kurula, kalın yerlerini bıçakla hafif yar; eşit pişsin. Kekik, sarımsak tozu, toz biber ve tuzla ov.",
+    "Geniş tavayı orta-yüksek ateşte 2 dakika ısıt, yağ koyma. Etleri derili yüzü alta gelecek şekilde koy, 6 dakika dokunma.",
+    "Çevir, 5 dakika daha pişir. Yağını saldıkça fazlasını kaşıkla al.",
+    "En kalın yerini kes: içi bembeyaz, suyu berrak olmalı. Limon sık, rokayla ye."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer tavuklu ekmek pizza",
+  "ozet": "Artan ekmekten.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 110
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 40
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 40
+    },
+    {
+      "urun": "biber",
+      "miktar": 30
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Tavuk kıymayı domates sosu, kekik ve tuzla karıştır, çok ince, yarım santimden az, ekmeklere kenara kadar yay.",
+    "Airfryer'ı 180 derecede 2 dakika ısıt, ekmekleri koy, 8 dakika pişir.",
+    "İnce doğranmış biber ve mozzarellayı ekle, 3 dakika daha pişir.",
+    "Harcın ortasını kontrol et: beyaz ve pişmiş olmalı, pembeyse 2 dakika ekle."
+  ]
+}

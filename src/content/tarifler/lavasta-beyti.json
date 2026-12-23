@@ -1,0 +1,52 @@
+{
+  "ad": "Lavaşta beyti",
+  "ozet": "Köfteyi sar, dilimle, sosla.",
+  "sure": 35,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Kıyma, rendelenip suyu sıkılmış soğan, maydanoz, pul biberin yarısı ve tuzu 3 dakika yoğur.",
+    "İki uzun rulo yap, tepside 18 dakika pişir. İçinde pembelik kalmasın.",
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, oda sıcaklığında beklet.",
+    "Ruloları lavaşa sıkıca sar, 5 dakika daha fırınla, 3 santim dilimle.",
+    "Tereyağında salçayı ve kalan pul biberi 1 dakika çevir, yarım çay bardağı suyla aç. Dilimleri yoğurdun üstüne diz, sosu gezdir."
+  ]
+}

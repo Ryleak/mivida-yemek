@@ -1,0 +1,37 @@
+{
+  "ad": "Soğuk tavada çıtır but",
+  "ozet": "Deri yavaş ısınınca çıtırlaşır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 700
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Butları kurula, tuzla. Derili yüzü altta, soğuk ve yağsız tavaya koy; yağ yavaşça erir, deri çıtır olur.",
+    "Orta ateşte 15 dakika dokunma. Çıkan yağın fazlasını kaşıkla al.",
+    "Çevir, sarımsak dişlerini ve kekiği ekle, kapağı aralık 12 dakika daha pişir.",
+    "Kemiğe kadar kes: et beyaz, su berrak olmalı. Limon ve yeşillikle ye."
+  ]
+}

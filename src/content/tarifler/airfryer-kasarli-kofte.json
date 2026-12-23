@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer kaşarlı burger köfte",
+  "ozet": "Ortası peynirli, ekmeksiz.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 340
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "kofte-baharati",
+      "miktar": 5
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, baharat ve tuzu 2 dakika yoğur, 4 parçaya böl.",
+    "Her parçanın içine kaşar koy, kapat, yassılt. Kenarda açıklık kalmasın.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. 7 dakika pişir, çevir, 6 dakika daha pişir.",
+    "Kenardan kes: kıyma pembe olmamalı. Domates dilimiyle ye."
+  ]
+}

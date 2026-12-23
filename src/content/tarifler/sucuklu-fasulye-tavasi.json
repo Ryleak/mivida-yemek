@@ -1,0 +1,45 @@
+{
+  "ad": "Sucuklu fasulye tavası",
+  "ozet": "Konserve fasulyeyle hızlı güveç.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 100
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 400
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi süz, durula. Sucuğu dilimle, soğanı ve biberi doğra, domatesi rendele.",
+    "Sucuğu yağsız tavada 2 dakika kızart. Çıkan yağda soğanı ve biberi 4 dakika çevir.",
+    "Salçayı 1 dakika kavur, domatesi ve fasulyeyi ekle, 5 dakika pişir. Sucuk tuzludur, tuzu sonda tat.",
+    "Kaşarı serp, kapağı kapat, 1 dakika erit."
+  ]
+}

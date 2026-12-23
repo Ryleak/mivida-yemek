@@ -1,0 +1,45 @@
+{
+  "ad": "Kıymalı kaşarlı tortilla",
+  "ozet": "Katla, bastır, kızart.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 120
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "kasar",
+      "miktar": 35
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 50
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 30
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Biberi küçük küp doğra, kaşarı rendele, mısırı süz.",
+    "Kıymayı kızgın tavada yağsız 5 dakika kavur. Biberi, mısırı, kimyonu, pul biberi ve tuzu ekle, 2 dakika çevir, tabağa al.",
+    "Tortillayı tavaya ser. Yarısına kaşarın yarısını, kıymayı, kalan kaşarı yay, öbür yarısını üstüne kapat.",
+    "Orta ateşte bastırarak her yüzünü 1-2 dakika kızart. Peynir eriyince al, 1 dakika bekleyip üçgen kes."
+  ]
+}

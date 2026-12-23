@@ -1,0 +1,48 @@
+{
+  "ad": "Ekşili köfte",
+  "ozet": "Terbiyeli, sulu köfte.",
+  "sure": 45,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 60
+    },
+    {
+      "urun": "patates",
+      "miktar": 250
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 30
+    },
+    {
+      "urun": "un",
+      "miktar": 15
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Pirinci yıka, süz. Kıyma, pirinç, maydanozun yarısı, tuz ve karabiberi 2 dakika yoğur. Fındıktan büyük toplar yap.",
+    "Patatesi ve havucu küp doğra. 1,2 litre suyu tuzla kaynat, sebzeyi ve köfteleri at.",
+    "Kısık ateşte kapağı aralık 25 dakika pişir. Bir köfteyi böl: pirinç yumuşamış, et pembeliğini kaybetmiş olmalı.",
+    "Yumurta, limon suyu ve unu pürüzsüz çırp. Tencereden 1 kepçe sıcak suyu azar azar katıp ılıt, sonra karıştırarak yemeğe dök.",
+    "Kaynatmadan 3 dakika ısıt, koyulaşınca al. Kalan maydanozla ye."
+  ]
+}

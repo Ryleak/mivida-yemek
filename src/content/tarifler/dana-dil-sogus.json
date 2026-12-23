@@ -1,0 +1,43 @@
+{
+  "ad": "Dana dil söğüş",
+  "ozet": "Soğuk dilim, sandviçe de girer.",
+  "sure": 170,
+  "porsiyon": 6,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-dil",
+      "miktar": 1200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "defne",
+      "miktar": 2
+    },
+    {
+      "urun": "tane-karabiber",
+      "miktar": 3
+    },
+    {
+      "urun": "hardal",
+      "miktar": 30
+    },
+    {
+      "urun": "tursu",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Dili fırçayla yıka. Soğan, havuç, defne ve tane karabiberle tencereye koy, üstünü geçecek kadar su ekle.",
+    "Kaynayınca köpüğünü al, kısık ateşte 2,5 saat pişir. Uca batırdığın bıçak dirençsiz girmeli. Tuzu son yarım saatte koy.",
+    "Çıkarıp 1 dakika soğuk suya tut, kalın derisini sıcakken soy; soğursa çıkmaz.",
+    "Suyunda soğut, dolapta 2 saat beklet, ince dilimle. Hardal ve turşuyla ye. Dolapta 3 gün durur."
+  ]
+}

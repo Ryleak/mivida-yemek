@@ -1,0 +1,33 @@
+{
+  "ad": "Kavurmalı yumurta",
+  "ozet": "Kavurmanın kendi yağıyla.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 80
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "biber",
+      "miktar": 40
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Biberi küçük doğra. Kavurmayı tavaya koy, orta ateşte 2 dakika, yağı çözülene kadar ısıt. Fazla yağı kaşıkla al.",
+    "Biberi ekle, 2 dakika çevir.",
+    "Yumurtaları üstüne kır. Beyazı tutana kadar 3 dakika pişir; sarısını iyi pişmiş istersen kapağı kapat.",
+    "Kavurma tuzludur; tatmadan tuz atma. Pul biber serpip tavadan ye."
+  ]
+}

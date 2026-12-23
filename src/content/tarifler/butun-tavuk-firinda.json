@@ -1,0 +1,44 @@
+{
+  "ad": "Fırında limonlu bütün tavuk",
+  "ozet": "Bir pişir, iki gün ye.",
+  "sure": 100,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "butun-tavuk",
+      "miktar": 1800
+    },
+    {
+      "urun": "limon",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 15
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "kekik",
+      "miktar": 4
+    },
+    {
+      "urun": "patates",
+      "miktar": 600
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Tavuğu yıkama, kâğıt havluyla içini dışını kurula. Yıkamak mikrobu lavaboya sıçratır.",
+    "Tereyağını kekik, ezilmiş sarımsak ve tuzla ez, deri altına ve üstüne sür. İçine yarım limon koy.",
+    "İri doğranmış patates ve soğanı tepsiye yay, tavuğu göğsü üstte koy.",
+    "80 dakika pişir, iki kez suyunu üstüne gezdir. But ile gövde arası 74 derece olmalı ya da bıçakta su berrak akmalı.",
+    "15 dakika dinlendir, sonra parçala. Kalanı 2 saat içinde dolaba koy."
+  ]
+}

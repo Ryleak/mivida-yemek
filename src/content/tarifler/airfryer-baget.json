@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer baget",
+  "ozet": "Derisi çıtır, yağsız.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 650
+    },
+    {
+      "urun": "tavuk-baharati",
+      "miktar": 6
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Bagetleri kâğıt havluyla çok iyi kurula. Kabartma tozu deriyi çıtırlatır; baharat ve tuzla karıştırıp üstüne ov.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Bagetleri aralıklı diz, yağı fırçayla sür.",
+    "12 dakika pişir, çevir, 12 dakika daha pişir.",
+    "Kemiğe kadar kes: akan su berrak olmalı, et kemiğe yapışık kalmamalı. Değilse 4 dakika daha tut."
+  ]
+}

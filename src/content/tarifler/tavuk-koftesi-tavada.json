@@ -1,0 +1,45 @@
+{
+  "ad": "Kaşarlı tavuk köftesi",
+  "ozet": "Dışı çıtır, içi yumuşak.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 340
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kaşarı rendele, taze soğanı ince kıy. Hepsini kıyma, galeta unu, sarımsak tozu, karabiber ve tuzla karıştır; uzun yoğurma, sertleşir.",
+    "Islak elle 8 yassı köfte yap. Elini ve kabı köpüklü sıcak suyla yıka.",
+    "Tavada yağı orta-yüksek ateşte ısıt, köfteleri 4 dakika dokunmadan kızart.",
+    "Çevir, 4 dakika daha pişir. Ortası bembeyaz olmalı, pembe yer varsa kapağı kapatıp 2 dakika daha tut."
+  ]
+}

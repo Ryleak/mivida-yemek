@@ -1,0 +1,48 @@
+{
+  "ad": "Dana rosto",
+  "ozet": "Nuardan, soslu dilimler.",
+  "sure": 110,
+  "porsiyon": 6,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-nuar",
+      "miktar": 1200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 10
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "un",
+      "miktar": 12
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tuzla. Tencerede yağla her yüzünü 3 dakika kızart, kenara al.",
+    "İri doğranmış soğanı ve havucu 5 dakika çevir. Sarımsağı, salçayı ve biberiyeyi ekle, 1 dakika kavur.",
+    "Eti geri koy, yarısına gelecek kadar sıcak su ekle. Kapağı kapat, kısık ateşte 75 dakika pişir, yarısında çevir.",
+    "Eti çıkar, 15 dakika dinlendir; sıcak kesilirse dağılır. İnce dilimle.",
+    "Suyunu sebzesiyle ez, unu biraz soğuk suyla açıp kat, 3 dakika kaynatıp dilimlere dök."
+  ]
+}

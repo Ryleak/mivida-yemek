@@ -1,0 +1,53 @@
+{
+  "ad": "Tavuk kıymalı yufka böreği",
+  "ozet": "Tavada, dört porsiyon.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 450
+    },
+    {
+      "urun": "yufka",
+      "miktar": 300
+    },
+    {
+      "urun": "sut",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Tavada yağın üçte biriyle soğanı 3 dakika çevir, tavuk kıymayı ekle, 6 dakika ezerek pişir; pembe kalmasın. Maydanoz, karabiber ve tuz kat.",
+    "Süt, yumurta ve kalan yağı çırp. Yufkaları tava boyunda parçala.",
+    "Yapışmaz tavaya yufkanın yarısını kat kat, araya sütlü karışımı sürerek ser. Harcı ve kaşarı yay, kalanla kapat.",
+    "Kısık ateşte kapağı kapalı 8 dakika pişir, tabakla çevir, 7 dakika daha pişir. İki yüzü de altın rengi olmalı."
+  ]
+}

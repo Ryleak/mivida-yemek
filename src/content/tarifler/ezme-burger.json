@@ -1,0 +1,46 @@
+{
+  "ad": "Ezme burger",
+  "ozet": "İnce bastırılır, kenarı çıtır olur.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 140
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 1
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 25
+    },
+    {
+      "urun": "tursu",
+      "miktar": 25
+    },
+    {
+      "urun": "sogan",
+      "miktar": 25
+    },
+    {
+      "urun": "hardal",
+      "miktar": 6
+    },
+    {
+      "urun": "ketcap",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kıymayı yoğurmadan ikiye böl, gevşek iki top yap. Soğanı çok ince halka doğra, turşuyu dilimle.",
+    "Hamburger ekmeğini kesik yüzünden kuru tavada 1 dakika kızart, kenara al.",
+    "Tavayı en yüksek ateşte duman çıkana kadar ısıt. Topları koy, düz bir spatulayla 1 santimden ince olana kadar bastır, tuzla. 2 dakika dokunma.",
+    "Tavadan kazıyarak çevir, üstlerine cheddarı koy, 1-2 dakika daha pişir. İçinde pembelik kalmasın.",
+    "Ekmeğe hardal ve ketçap sür, etleri üst üste koy, turşu ve soğanla kapat. Çiğ etin değdiği yeri köpüklü sıcak suyla yıka."
+  ]
+}

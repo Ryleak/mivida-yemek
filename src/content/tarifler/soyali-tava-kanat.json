@@ -1,0 +1,41 @@
+{
+  "ad": "Tavada soyalı kanat",
+  "ozet": "Kendi suyunda pişer, sonra parlar.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kanat",
+      "miktar": 650
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 35
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Kanatları eklemden ikiye böl, kurula. Yağsız tavada orta-yüksek ateşte her yüzünü 4 dakika kızart, çıkan yağı dök.",
+    "Soya sosu, bal, rendelenmiş zencefil, sarımsak ve 1 su bardağı suyu ekle.",
+    "Kapağı aralık, orta ateşte 18 dakika pişir.",
+    "Kapağı aç, ateşi yükselt, 4 dakika çevirerek sosu kanada yapıştır. Et kemikten ayrılmalı. Susam serp."
+  ]
+}

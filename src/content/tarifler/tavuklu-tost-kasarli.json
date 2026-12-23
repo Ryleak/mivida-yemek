@@ -1,0 +1,41 @@
+{
+  "ad": "Tavuklu kaşarlı tost",
+  "ozet": "Artan tavuğu değerlendirir.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 120
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    },
+    {
+      "urun": "pesto",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Tavuğu yarım santim kalınlıkta kelebek gibi aç, kurula, tuzla. Yağlı kızgın tavada her yüzünü 3 dakika pişir; içi beyaz olmalı.",
+    "Tahtada 1 dakika dinlendir, ince dilimle. Pişmiş artan tavuğun varsa bu adımı atla.",
+    "Ekmeğe pestoyu sür, kaşarın yarısı, tavuk, domates ve kalan kaşarı diz.",
+    "Tavada bastırarak her yüzünü 2 dakika kızart."
+  ]
+}

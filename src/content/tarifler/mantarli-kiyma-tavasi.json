@@ -1,0 +1,41 @@
+{
+  "ad": "Mantarlı kıyma tavası",
+  "ozet": "Mantar suyunu çekince asıl tadı çıkar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "mantar",
+      "miktar": 300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Mantarı 5 mm dilimle, soğanı ince doğra, sarımsağı ez.",
+    "Tavayı yüksek ateşte ısıt, yağı ve mantarı koy. Tuz atmadan 5 dakika çevir; önce su salar, sonra kızarır. Tabağa al.",
+    "Aynı tavada kıymayı ve soğanı 6 dakika, ezerek ve ara ara bekleterek kızart.",
+    "Mantarı geri koy. Sarımsağı, kekiği, tuzu ve karabiberi ekle, 1 dakika çevirip ateşten al."
+  ]
+}

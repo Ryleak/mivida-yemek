@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer sucuklu patates",
+  "ozet": "Üstüne yumurta kırılır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 450
+    },
+    {
+      "urun": "sucuk",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Patatesi 1,5 santim küp doğra, 5 dakika suda beklet, iyice kurula, yağ ve tuzla karıştır.",
+    "Airfryer'da 190 derecede 15 dakika pişir, yarısında salla.",
+    "Sucuk ve biberi ekle, 4 dakika daha pişir. Hepsini sepete giren yağlı bir kaba al.",
+    "Yumurtaları kır, 170 derecede 6-7 dakika, beyazı tamamen tutana kadar pişir."
+  ]
+}

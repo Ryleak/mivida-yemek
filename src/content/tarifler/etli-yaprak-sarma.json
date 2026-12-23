@@ -1,0 +1,52 @@
+{
+  "ad": "Etli yaprak sarma",
+  "ozet": "Uzun iş, iki gün yenir.",
+  "sure": 80,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "asma-yapragi",
+      "miktar": 250
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Yaprak salamuraysa 10 dakika sıcak suda beklet, iki kez durula. Pirinci yıka.",
+    "Kıyma, pirinç, rendelenmiş soğan, salçanın yarısı, nane, maydanoz, tuz ve karabiberi karıştır.",
+    "Yaprağın damarlı yüzü sana baksın. Bir çay kaşığı içi koy, kenarları katla, çok sıkmadan sar; pirinç şişer.",
+    "Tencerenin dibine birkaç yaprak ser, sarmaları sıkışık diz. Kalan salçayı 2 su bardağı suyla açıp limon suyuyla dök. Üstüne tabak kapat.",
+    "Kaynayınca kısık ateşte 45 dakika pişir. Bir tanesini tat: pirinç yumuşamış olmalı. Tereyağını eritip gezdir."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "ad": "Fırında barbekülü dana kaburga",
+  "ozet": "İşi az, beklemesi uzun.",
+  "sure": 200,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-kaburga",
+      "miktar": 1500
+    },
+    {
+      "urun": "barbeku-sos",
+      "miktar": 120
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 6
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 4
+    },
+    {
+      "urun": "esmer-seker",
+      "miktar": 15
+    },
+    {
+      "urun": "elma-sirkesi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 150 dereceye ısıt. Kaburganın arkasındaki zarı bıçak ucuyla kaldırıp çek.",
+    "Paprika, sarımsak tozu, esmer şeker, tuz ve karabiberi karıştır, etin her yerine ov.",
+    "Tepsiye koy, elma sirkesini ve yarım çay bardağı suyu dibe dök. Folyoyla sıkıca kapat, 165 dakika pişir.",
+    "Folyoyu aç, barbekü sosunu sür. Fırını 220 dereceye çıkar, 12-15 dakika, sos parlayana kadar pişir. Kemik çekince oynamalı."
+  ]
+}

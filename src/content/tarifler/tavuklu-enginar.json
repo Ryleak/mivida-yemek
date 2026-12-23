@@ -1,0 +1,47 @@
+{
+  "ad": "Tavuklu enginar",
+  "ozet": "Donuk enginarla, limonlu.",
+  "sure": 35,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 400
+    },
+    {
+      "urun": "donuk-enginar",
+      "miktar": 400
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 80
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "un",
+      "miktar": 8
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 12
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Tavuğu kurula, geniş tencerede yağla 5 dakika kızart. Küp havucu ekle, 2 dakika çevir.",
+    "Unu limon suyu ve 1,5 su bardağı ılık suyla topaksız aç, tencereye dök, tuzla.",
+    "Enginarları donuk halde yerleştir, kapağı kapat, kısık ateşte 18 dakika pişir.",
+    "Bezelyeyi ekle, 5 dakika daha tut. Enginara bıçak kolay girmeli, tavuk beyaz olmalı. Dereotuyla ye."
+  ]
+}

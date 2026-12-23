@@ -1,0 +1,45 @@
+{
+  "ad": "Sac kavurma",
+  "ozet": "İnce doğranmış et, kızgın tava.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 340
+    },
+    {
+      "urun": "biber",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Eti liflerine dik yönde yarım santim şerit kes, kurula. Soğanı yarım ay, biberi iri doğra.",
+    "En geniş tavanı yüksek ateşte 3 dakika ısıt, yağın yarısını koy. Eti iki seferde, her seferinde 2-3 dakika kızartıp tabağa al.",
+    "Kalan yağda soğanı ve biberi 4 dakika çevir. Domatesi ekle, 3 dakika pişir.",
+    "Eti suyuyla geri koy, kekik, pul biber ve tuz ekle, 1 dakika çevirip hemen al; beklerse sertleşir."
+  ]
+}

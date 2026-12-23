@@ -1,0 +1,57 @@
+{
+  "ad": "Tavuk tantuni",
+  "ozet": "İncecik doğranır, lavaşa sarılır.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 170
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 70
+    },
+    {
+      "urun": "sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 8
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Tavuğu yarım santimden küçük doğra, kurula. Soğanı ince kıy, sumak ve maydanozla ov, domatesi küçük doğra.",
+    "Tavayı yüksek ateşte ısıt, yağı ve tavuğu koy, 4 dakika çevir.",
+    "2 kaşık su, toz biber, pul biber ve tuz at; su buharlaşırken 2 dakika daha pişir. Et bembeyaz olmalı.",
+    "Lavaşı tavadaki yağa bastırıp ısıt. Tavuk, domates ve soğanı koy, sar, limonla ye."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer donuk köfte ekmek",
+  "ozet": "Çözdürmeden, on beş dakika.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "donuk-kofte",
+      "miktar": 170
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 30
+    },
+    {
+      "urun": "sumak",
+      "miktar": 1
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede 2 dakika ısıt. Donuk köfteleri tek sıra koy.",
+    "11 dakika pişir, yarısında çevir. Birini böl: ortası buhar çıkaracak kadar sıcak, pembesiz olmalı.",
+    "Soğanı ince doğra, sumakla ov, domatesi dilimle. Ekmeği son 1 dakikada sepette ısıt.",
+    "Ekmeğe yoğurdu sür, köfte, soğan, domates ve yeşilliği doldur."
+  ]
+}

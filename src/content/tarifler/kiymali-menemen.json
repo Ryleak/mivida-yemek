@@ -1,0 +1,41 @@
+{
+  "ad": "Kıymalı menemen",
+  "ozet": "Tek tavada akşam yemeği.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 180
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "domates",
+      "miktar": 300
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Biberi ince doğra, domatesi rendele.",
+    "Tavada yağı ısıt, kıymayı yüksek ateşte 4 dakika kavur. Biberi ekle, 2 dakika daha çevir.",
+    "Domatesi ve tuzu koy, 4 dakika, suyu azalana kadar pişir.",
+    "Yumurtaları kır, sarısını dağıt, hafifçe karıştır. 2-3 dakika, yumurta tutana kadar pişir, pul biberi serp."
+  ]
+}

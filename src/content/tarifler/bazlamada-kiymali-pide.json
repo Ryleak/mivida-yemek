@@ -1,0 +1,49 @@
+{
+  "ad": "Bazlamada kıymalı pide",
+  "ozet": "Hamuru hazır pide.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "bazlama",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Domatesi, biberi ve soğanı çok ince kıy, suyunu süz; sulu harç hamuru ıslatır.",
+    "Kıymayı sebze, salça, pul biber, maydanoz ve tuzla karıştır. Kavurma, ince yayılınca fırında pişer.",
+    "Bazlamaların üstüne kenara kadar, yarım santim kalınlıkta yay.",
+    "Tepside 13-15 dakika pişir. Kıymada pembelik kalmasın, kenarlar çıtırlaşsın. Dilimleyip sıcak ye."
+  ]
+}

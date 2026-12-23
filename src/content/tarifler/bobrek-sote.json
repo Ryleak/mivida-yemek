@@ -1,0 +1,45 @@
+{
+  "ad": "Böbrek sote",
+  "ozet": "Sirkede bekler, çabuk pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-bobrek",
+      "miktar": 350
+    },
+    {
+      "urun": "mantar",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sirke",
+      "miktar": 20
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Böbrekleri ortadan böl, ortasındaki beyaz damarı kes. Sirkeli soğuk suda 5 dakika beklet, durula, kurula, dilimle.",
+    "Soğanı ve mantarı ince doğra. Tavada tereyağının yarısıyla 5 dakika, suyu çekilene kadar çevir, tabağa al.",
+    "Ateşi yükselt, kalan tereyağında böbreği tek sıra 3-4 dakika kızart. Fazlası sertleştirir.",
+    "Mantarı geri koy, kekik ve tuz ekle, 1 dakika çevir. İçi pembe akmamalı. Maydanozla ye."
+  ]
+}

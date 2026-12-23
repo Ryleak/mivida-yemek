@@ -1,0 +1,44 @@
+{
+  "ad": "Dalyan köfte",
+  "ozet": "Fırında dilimlik kıyma rulosu.",
+  "sure": 55,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 500
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 80
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt. 2 yumurtayı 9 dakika haşla, soy. Havucu küçük küp doğrayıp bezelyeyle 5 dakika haşla, süz.",
+    "Kıyma, rendelenmiş soğan, galeta unu, kalan yumurta, tuz ve karabiberi 3 dakika yoğur.",
+    "Pişirme kâğıdında 25x20 santim aç. Üstüne sebzeyi yay, haşlanmış yumurtaları ortaya diz, kâğıttan destek alıp sıkıca sar.",
+    "Salçayı 3 kaşık suyla aç, üstüne sür. 35 dakika pişir.",
+    "Ortasına bıçak sok: çıkan su berrak olmalı, pembe olmamalı. 10 dakika dinlendir, sonra dilimle."
+  ]
+}

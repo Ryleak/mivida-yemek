@@ -1,0 +1,43 @@
+{
+  "ad": "Çoban kavurma",
+  "ozet": "Domatesli biberli kuşbaşı.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt havluyla kurula. Kalın tabanlı tavayı ya da tencereyi yüksek ateşte ısıt, yağı ve eti koy.",
+    "Et önce suyunu salar. Karıştırarak 10 dakika, suyunu çekip kızarana kadar kavur.",
+    "Soğanı ekle, 3 dakika çevir. 1 çay bardağı sıcak su koy, kapağı kapat, kısık ateşte 20 dakika pişir.",
+    "Biberi, sarımsağı ve kekiği ekle, 4 dakika çevir. Domatesi ve tuzu koy, 5 dakika açık pişir. Et çatalla kolayca bölünmeli."
+  ]
+}

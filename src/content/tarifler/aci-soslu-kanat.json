@@ -1,0 +1,41 @@
+{
+  "ad": "Acı soslu kanat",
+  "ozet": "Tereyağlı acı sos, yoğurtla.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "donuk-tavuk-kanat",
+      "miktar": 700
+    },
+    {
+      "urun": "aci-sos",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "kereviz-sapi",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Donuk kanatları bir gece dolapta çözdür, iyice kurula, tuzla.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Kanatları tek sıra diz, 12 dakika pişir, çevir, 11 dakika daha pişir.",
+    "Kemiğe yakın yeri kes: pembe kalmasın. Tereyağını erit, acı sosla karıştır, kanatları kapta bununla çevir.",
+    "Yoğurdu sarımsak tozu ve tuzla karıştır. Kereviz sapı ve yoğurtla ye."
+  ]
+}

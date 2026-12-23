@@ -1,0 +1,44 @@
+{
+  "ad": "Kadınbudu köfte",
+  "ozet": "Yarısı kavrulmuş kıyma, dışı yumurtalı.",
+  "sure": 45,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 450
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "un",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Pirinci yumuşayana kadar 12 dakika haşla, süz, soğut. Soğanı ince doğra.",
+    "Kıymanın yarısını soğanla 7 dakika kavur, tabağa yayıp soğut. Sıcakken çiğ kıymaya katma.",
+    "Kavrulmuş ve çiğ kıymayı, pirinci, maydanozu, tuzu ve karabiberi 3 dakika yoğur. 12 yassı oval köfte yap.",
+    "Yumurtayı çırp. Köfteleri una, sonra yumurtaya bula.",
+    "Yağı orta ateşte ısıt, köfteleri her yüzü 4 dakika, altın rengi olana kadar kızart. İçi pembe kalmamalı. Çiğ kıymanın değdiği yeri köpüklü suyla yıka."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Teriyaki biftekli pirinç kâsesi",
+  "ozet": "Pirinç demlenirken et pişer.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 300
+    },
+    {
+      "urun": "basmati",
+      "miktar": 140
+    },
+    {
+      "urun": "teriyaki",
+      "miktar": 40
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Basmatiyi yıka. 210 ml su ve biraz tuzla kaynat, kapağı kapat, en kısık ateşte 11 dakika pişir, 5 dakika demlendir.",
+    "Eti liflerine dik ince şerit kes, kurula. Brokoliyi küçük çiçeklere ayır, havucu ince dilimle.",
+    "Tavada yağın yarısıyla sebzeyi 2 kaşık suyla, kapağı kapalı 4 dakika pişir, tabağa al.",
+    "Tavayı kızdır, kalan yağda eti 3 dakika kızart. Teriyakiyi dök, 1 dakika parlat. Pirincin üstüne et, sebze ve susam koy."
+  ]
+}

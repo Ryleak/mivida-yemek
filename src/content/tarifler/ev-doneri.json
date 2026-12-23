@@ -1,0 +1,49 @@
+{
+  "ad": "Ev usulü tavuk döner",
+  "ozet": "Rulo yap, dondur, ince kes.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 500
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Yoğurt, salça, soğan suyu, baharatlar ve tuzu karıştır, ince açılmış but etine sür.",
+    "Etleri üst üste koyup streçle sıkı rulo yap, 3 saat dondur. Bu bekleme süreye dahil değil.",
+    "Ruloyu bıçakla kâğıt gibi dilimle. Çiğ etin değdiği tahtayı köpüklü sıcak suyla yıka.",
+    "Tavada yağı yüksek ateşte ısıt, dilimleri iki seferde, her seferinde 5-6 dakika, kenarları çıtırlaşana kadar kızart. Pembe yer kalmasın."
+  ]
+}

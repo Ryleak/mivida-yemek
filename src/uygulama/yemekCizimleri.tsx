@@ -13,6 +13,40 @@ export const TABAKTA = {
       <circle cx="-11" cy="-6" r="3" fill="#fff" opacity=".7" />
     </>
   ),
+  biftek: (
+    <>
+      <path
+        d="M-29 4q-3-18 14-23 14-5 27 3 17 7 15 20-3 16-22 15-10-1-17 3-14 3-17-18z"
+        fill="#e8c4a6"
+      />
+      <path
+        d="M-24 3q-2-13 11-17 12-4 23 3 13 6 12 15-3 10-17 9-10-1-17 3-10 1-12-13z"
+        fill="#8a4030"
+      />
+      <path
+        d="M-14-8l9 19M-3-12l10 21M9-9l7 15"
+        fill="none"
+        stroke="#5c251b"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+    </>
+  ),
+  baget: (
+    <>
+      <path d="M8 8l14 12" stroke="#f6ead6" stroke-width="7" stroke-linecap="round" />
+      <circle cx="25" cy="18" r="5" fill="#f6ead6" />
+      <circle cx="20" cy="24" r="5" fill="#f6ead6" />
+      <path d="M-26-10q4-17 21-14 15 3 19 18 3 12-5 17-9 4-20-1-18-6-15-20z" fill="#c97b3a" />
+      <path
+        d="M-18-10q4-9 13-7"
+        fill="none"
+        stroke="#eab173"
+        stroke-width="4"
+        stroke-linecap="round"
+      />
+    </>
+  ),
   lor: (
     <>
       <g fill="#fffdf3" stroke="#e3dcc4" stroke-width="2">

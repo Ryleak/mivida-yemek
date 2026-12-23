@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer hindi but lokma",
+  "ozet": "Göğüsten sulu, baharatlı.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-but",
+      "miktar": 400
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Kemiksiz hindi butunu 3 santim küp doğra, kurula. Yoğurt, baharatlar, yağ ve tuzla karıştır. Biber ve soğanı iri doğra.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Eti tek sıra koy, 8 dakika pişir.",
+    "Sebzeyi ekle, salla, 9 dakika daha pişir.",
+    "En iri parçayı böl: içi beyaz, suyu berrak olmalı."
+  ]
+}

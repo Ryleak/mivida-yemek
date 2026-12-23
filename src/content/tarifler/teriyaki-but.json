@@ -1,0 +1,37 @@
+{
+  "ad": "Teriyaki but",
+  "ozet": "Kemiksiz but, parlak sos.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 380
+    },
+    {
+      "urun": "teriyaki",
+      "miktar": 45
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 220
+    },
+    {
+      "urun": "susam",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Kemiksiz butu 3 santim parçala, kurula. Brokoliyi küçük çiçeklere ayır.",
+    "Tavada yağı orta-yüksek ateşte ısıt, eti 5 dakika dokunmadan kızart, çevir, 5 dakika daha pişir.",
+    "Brokoliyi ve 3 kaşık suyu ekle, kapağı 3 dakika kapat.",
+    "Kapağı aç, teriyakiyi dök, 2 dakika, sos yapışana kadar çevir. Etin içi beyaz olmalı. Susam serp."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "ad": "Tavuklu yeşil mercimek",
+  "ozet": "Protein ve lif bir arada.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 400
+    },
+    {
+      "urun": "yesil-mercimek",
+      "miktar": 200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Mercimeği yıka, 10 dakika haşla, suyunu dök; rengi ve tadı açılır.",
+    "Tencerede yağla kurulanmış tavuğu 5 dakika kızart. Soğan ve havucu ekle, 4 dakika çevir.",
+    "Salça ve kimyonu 1 dakika kavur. Mercimeği, 3 su bardağı sıcak suyu ve tuzu koy.",
+    "Kapağı kapat, kısık ateşte 20 dakika, mercimek yumuşayana kadar pişir. Limonla ye."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ad": "Acılı kıymalı dürüm",
+  "ozet": "Çiğ köfte baharatlı sıcak dürüm.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 40
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 8
+    },
+    {
+      "urun": "isot",
+      "miktar": 2
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Domatesi ince doğra, maydanozu kıy, yeşilliği yıkayıp kurula.",
+    "Tavayı yüksek ateşte ısıt. Kıymayı yağsız koy, 5 dakika ezerek suyunu çekip kızarana kadar kavur.",
+    "Biber salçasını, isotu, kimyonu ve tuzu ekle, 1 dakika karıştır. 2 kaşık su koy, 1 dakika daha pişir.",
+    "Lavaşı boş tavada her yüzü 20 saniye ısıt. Kıymayı, domatesi, yeşilliği ve maydanozu ortasına dizip sıkıca sar."
+  ]
+}

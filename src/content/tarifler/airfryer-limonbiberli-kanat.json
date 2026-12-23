@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer limon biberli kanat",
+  "ozet": "Sossuz, çıtır.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kanat",
+      "miktar": 700
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "tane-karabiber",
+      "miktar": 4
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 4
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kanatları çok iyi kurula, kabartma tozu ve tuzla ov.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Tek sıra diz, 11 dakika pişir, çevir, 11 dakika daha pişir.",
+    "Limonun kabuğunu rendele, karabiberi iri kır, eritilmiş tereyağıyla karıştır.",
+    "Kemiğe yakın yer beyazsa kanatları bu karışımla çevir, limonun suyunu sık."
+  ]
+}

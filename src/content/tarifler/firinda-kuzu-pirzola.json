@@ -1,0 +1,45 @@
+{
+  "ad": "Fırında kuzu pirzola, patates",
+  "ozet": "Tek tepside tamamlanır.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pirzola",
+      "miktar": 450
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "kekik",
+      "miktar": 3
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Patatesi parmak kalınlığında dilimle, yağın çoğu ve tuzla tepside karıştır, 20 dakika önden pişir.",
+    "Pirzolaları kurula, ezilmiş sarımsak, kekik ve kalan yağla ov.",
+    "Patatesi çevir. Pirzolaları, domates ve biberi üstüne diz; pirzolalar üst üste gelmesin.",
+    "15-18 dakika daha pişir. Patates yumuşak, etin kenarı kızarmış olmalı. 5 dakika dinlendir."
+  ]
+}

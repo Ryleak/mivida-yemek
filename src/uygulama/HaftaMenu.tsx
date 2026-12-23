@@ -1,13 +1,15 @@
 import { useMemo, useState } from 'preact/hooks';
 import { gunBasligi } from '../lib/gecmisGun';
 import { haftaMenusu, haftaninOgunleri, menuyuYaz } from '../lib/haftaMenu';
-import { HIZLI_DK } from '../lib/bunuYap';
+import type { Suzgec } from '../lib/ogunYemek';
 import type { UygulamaTarifi } from '../lib/oneri';
 import { PROTEINLER, proteinKaynagi, type Protein } from '../lib/protein';
 import { tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
 import Pencere from './Pencere';
 import ProteinSec from './ProteinSec';
+import SekilSec from './SekilSec';
+import SureSec from './SureSec';
 import Tabak from './Tabak';
 
 /** Seçilen öğün için yedi güne yemek önerir; onaylanınca günlerine yazar. */
@@ -21,14 +23,15 @@ export default function HaftaMenu({
   const ogunler = haftaninOgunleri(durum, bugun);
   const [ad, setAd] = useState(() => ogunler.find((o) => /akşam/i.test(o)) ?? ogunler.at(-1) ?? '');
   const [kaynak, setKaynak] = useState<Protein | null>(null);
-  const [hizli, setHizli] = useState(false);
+  const [sure, setSure] = useState<number | null>(null);
+  const [sekil, setSekil] = useState<Suzgec | null>(null);
   const [kaydir, setKaydir] = useState(0);
   const menu = useMemo(
     () =>
       site
-        ? haftaMenusu(durum, bugun, ad, tarifListesi(durum, site), { kaynak, hizli }, kaydir)
+        ? haftaMenusu(durum, bugun, ad, tarifListesi(durum, site), { kaynak, sure, sekil }, kaydir)
         : [],
-    [durum, bugun, site, ad, kaynak, hizli, kaydir],
+    [durum, bugun, site, ad, kaynak, sure, sekil, kaydir],
   );
   const yeni = menu.filter((g) => g.yemek && !g.secili).length;
   return (
@@ -78,10 +81,9 @@ export default function HaftaMenu({
         </label>
         <ProteinSec deger={kaynak} sec={setKaynak} />
       </div>
-      <div class="cipler">
-        <button type="button" class="cip" aria-pressed={hizli} onClick={() => setHizli(!hizli)}>
-          En çok {HIZLI_DK} dakika
-        </button>
+      <div class="ikili">
+        <SekilSec deger={sekil} sec={setSekil} />
+        <SureSec deger={sure} sec={setSure} />
       </div>
       {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
       <ul class="liste">

@@ -1,0 +1,41 @@
+{
+  "ad": "Kaşarlı köfte",
+  "ozet": "Kesince içinden kaşar akar.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "kasar",
+      "miktar": 60
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kaşarı 6 küçük çubuk kes. Soğanı rendeleyip suyunu sık.",
+    "Kıyma, soğan, galeta unu, maydanoz, kimyon, tuz ve karabiberi 3 dakika yoğur. 6 parçaya böl.",
+    "Her parçayı elinde aç, ortasına kaşar koy, dikişsiz kapat, hafif bastır. Açık kalan yerden peynir akar.",
+    "Orta ateşte ısınmış yağsız tavada her yüzünü 5-6 dakika pişir. Ateş yüksek olursa dışı yanar, içi çiğ kalır. Kıyma kısmında pembelik kalmasın."
+  ]
+}

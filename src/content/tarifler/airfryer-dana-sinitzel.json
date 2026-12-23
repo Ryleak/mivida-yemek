@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer dana şinitzel",
+  "ozet": "Kızartma yağı yok.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 300
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 50
+    },
+    {
+      "urun": "un",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Eti streç arasında yarım santime döv, kurula, tuzla.",
+    "Galeta ununu yağla parmak ucunda ov; yağ eşit dağılır, kaplama airfryer'da da kızarır.",
+    "Eti una, çırpılmış yumurtaya, galetaya bula. Airfryer'ı 200 derecede 3 dakika ısıt.",
+    "5 dakika pişir, çevir, 4 dakika daha, kaplama altın rengi olana kadar pişir. Limonlu rokayla ye."
+  ]
+}

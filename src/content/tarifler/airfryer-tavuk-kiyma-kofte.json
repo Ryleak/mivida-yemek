@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer tavuk köftesi",
+  "ozet": "Kabaklı, sulu kalır.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 380
+    },
+    {
+      "urun": "kabak",
+      "miktar": 80
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Kabağı rendele, tuzla, 2 dakika bekletip suyunu sık. Kıyma, galeta unu, kıyılmış dereotu ve sarımsak tozuyla karıştır.",
+    "Islak elle 10 yassı köfte yap, üstlerine yağ sür. Kabı köpüklü sıcak suyla yıka.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt, köfteleri tek sıra diz.",
+    "6 dakika pişir, çevir, 5 dakika daha pişir. Ortası tam beyaz olmalı."
+  ]
+}

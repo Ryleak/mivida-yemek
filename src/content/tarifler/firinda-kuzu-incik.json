@@ -1,0 +1,47 @@
+{
+  "ad": "Fırında kuzu incik",
+  "ozet": "Kemikten kendiliğinden ayrılır.",
+  "sure": 170,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-incik",
+      "miktar": 1400
+    },
+    {
+      "urun": "arpacik-sogan",
+      "miktar": 250
+    },
+    {
+      "urun": "havuc",
+      "miktar": 200
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 12
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 160 dereceye ısıt. İncikleri kurula, tuzla. Fırına girebilen tencerede yağla her yanını 8 dakika kızart, kenara al.",
+    "Soğanları ve iri doğranmış havucu 4 dakika çevir. Salçayı ve sarımsağı 1 dakika kavur.",
+    "İncikleri geri koy, biberiye, defne ve 2 su bardağı sıcak suyu ekle. Kapağı ya da folyoyu sıkıca kapat.",
+    "140 dakika pişir, yarısında çevir. Et kemikten çatalla ayrılmıyorsa 20 dakika daha tut. Suyunu üstüne gezdir."
+  ]
+}

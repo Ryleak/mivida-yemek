@@ -1,0 +1,53 @@
+{
+  "ad": "Tavuk kıymalı dürüm",
+  "ozet": "Hafif kıyma, yoğurtlu sos.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 70
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 40
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Domatesi dilimle, yeşilliği yıkayıp kurula. Yoğurdu sarımsak tozu ve tuzla karıştır.",
+    "Tavada yağı yüksek ateşte ısıt, kıymayı ince yay, 2 dakika dokunma.",
+    "Ezerek 5 dakika daha pişir, kimyon, toz biber ve tuz ekle. Kıymada pembe yer kalmamalı.",
+    "Lavaşı boş tavada 20 saniye ısıt, yoğurdu sür, kıyma ve sebzeyi koyup sar."
+  ]
+}

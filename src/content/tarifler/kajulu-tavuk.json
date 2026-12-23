@@ -1,0 +1,53 @@
+{
+  "ad": "Kajulu tavuk",
+  "ozet": "Soyalı, kuruyemişli tava.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "kaju",
+      "miktar": 40
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 25
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 6
+    },
+    {
+      "urun": "bal",
+      "miktar": 6
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu 2 santim küp doğra, kurula. Biberi ve soğanı aynı boy kes. Soya, bal, nişasta ve 4 kaşık suyu karıştır.",
+    "Kajuyu kuru tavada 2 dakika kavur, tabağa al.",
+    "Yağı yüksek ateşte ısıt, tavuğu tek sıra 6 dakikada çevirerek kızart. Soğan, biber ve ezilmiş sarımsağı ekle, 3 dakika çevir.",
+    "Sosu karıştırıp dök, 1 dakika koyulaştır. Tavuğun içi beyaz olmalı. Kajuyu en son kat."
+  ]
+}

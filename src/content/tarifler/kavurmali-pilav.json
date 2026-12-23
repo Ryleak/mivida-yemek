@@ -1,0 +1,39 @@
+{
+  "ad": "Kavurmalı bulgur pilavı",
+  "ozet": "Dolaptaki kavurmadan ana yemek.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 250
+    },
+    {
+      "urun": "bulgur",
+      "miktar": 220
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Kavurmayı tencerede orta ateşte 3 dakika çöz, eti tabağa al, 1 kaşık yağını bırak.",
+    "Soğanı ve biberi bu yağda 4 dakika çevir. Salçayı ve rendelenmiş domatesi ekle, 2 dakika pişir.",
+    "Yıkanmış bulguru ve 2 su bardağı sıcak suyu koy, tuzunu az tut. Kapağı kapat, kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
+    "Kavurmayı karıştır, ateşi kapat, 5 dakika demlendir."
+  ]
+}

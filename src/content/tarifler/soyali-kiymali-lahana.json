@@ -1,0 +1,49 @@
+{
+  "ad": "Soyalı kıymalı lahana",
+  "ozet": "Rulo böreğin içi, hamuru yok.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "lahana",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 25
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 6
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Lahanayı ince kıy, havucu kalın rendele. Zencefili ve sarımsağı ez, taze soğanı doğra.",
+    "Geniş tavayı yüksek ateşte ısıt, kıymayı yağsız 5 dakika kızart.",
+    "Zencefil ve sarımsağı ekle, 30 saniye çevir. Lahanayı ve havucu koy, 4 dakika sürekli karıştır; diri kalsın.",
+    "Soya sosunu gezdir, 1 dakika daha çevir. Soya tuzludur, tatmadan tuz atma. Susam ve taze soğanla bitir."
+  ]
+}

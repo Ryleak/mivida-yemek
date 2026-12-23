@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer biftek şiş",
+  "ozet": "Küp et ve sebze, 10 dakika.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 340
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "mantar",
+      "miktar": 120
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Eti 3 santim küp kes, kurula. Biberi ve soğanı aynı boy doğra, mantarı bütün bırak.",
+    "Hepsini yağ, kekik, sarımsak tozu ve tuzla karıştır. Kısa şişlere diz; tahta şişi önce 10 dakika suda beklet.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Şişleri tek sıra koy.",
+    "5 dakika pişir, çevir, 4-5 dakika daha pişir. 3 dakika dinlendirip ye."
+  ]
+}

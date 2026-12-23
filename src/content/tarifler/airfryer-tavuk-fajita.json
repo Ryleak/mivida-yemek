@@ -1,0 +1,49 @@
+{
+  "ad": "Airfryer tavuk fajita",
+  "ozet": "Tek sepet, sar ye.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Tavuğu, biberi ve soğanı parmak kalınlığında şerit kes. Tavuğu kurula, hepsini kimyon, paprika, yağ ve tuzla karıştır.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Tek sıraya yakın yay.",
+    "6 dakika pişir, salla, 5-6 dakika daha pişir. En kalın tavuk şeridinin içi beyaz olmalı.",
+    "Tortillaları son 1 dakikada üstüne koyup ısıt. Misket limonunu sık, sar."
+  ]
+}

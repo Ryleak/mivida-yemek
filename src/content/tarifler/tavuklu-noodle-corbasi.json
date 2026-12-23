@@ -1,0 +1,47 @@
+{
+  "ad": "Tavuklu erişteli çorba",
+  "ozet": "Zencefilli, bir kâse öğün.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 250
+    },
+    {
+      "urun": "pirinc-eriste",
+      "miktar": 80
+    },
+    {
+      "urun": "mantar",
+      "miktar": 100
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 25
+    }
+  ],
+  "adimlar": [
+    "Bir tencerede 1 litre suyu dilimlenmiş zencefil, ezilmiş sarımsak ve soya sosuyla kaynat.",
+    "Tavuğu bütün koy, kısık ateşte 13 dakika pişir. En kalın yeri beyazsa çıkar, didikle.",
+    "Dilimlenmiş mantarı ve havucu suya at, 4 dakika pişir. Erişteyi ekle, 3 dakika daha tut.",
+    "Tavuğu geri koy, zencefili çıkar, tuzunu tat. Taze soğan serp."
+  ]
+}

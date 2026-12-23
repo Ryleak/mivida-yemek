@@ -1,0 +1,48 @@
+{
+  "ad": "Fırında patlıcan kebabı",
+  "ozet": "Patlıcan ve köfte sırayla dizilir.",
+  "sure": 50,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "patlican",
+      "miktar": 500
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Patlıcanı 2 santim halka kes, tuzlu suda 10 dakika beklet, sıkıp kurula, yağla.",
+    "Kıyma, rendelenmiş soğan, galeta unu, tuz ve karabiberi 3 dakika yoğur, patlıcan çapında yassı köfteler yap.",
+    "Tepsiye bir patlıcan, bir köfte dik olarak sıkışık diz. Aralara domates ve biber koy.",
+    "Salçayı 1 su bardağı sıcak suyla aç, dök. Üstünü folyoyla kapat, 20 dakika pişir.",
+    "Folyoyu al, 18 dakika daha pişir. Patlıcan ezilecek kadar yumuşak, köfte pembesiz olmalı."
+  ]
+}

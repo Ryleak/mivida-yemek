@@ -1,0 +1,51 @@
+{
+  "ad": "Etli türlü",
+  "ozet": "Mevsim sebzesiyle tek tencere.",
+  "sure": 75,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 450
+    },
+    {
+      "urun": "patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "taze-fasulye",
+      "miktar": 200
+    },
+    {
+      "urun": "patates",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 300
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tencerede yağla yüksek ateşte 8 dakika kızart. Soğanı ekle, 3 dakika çevir.",
+    "2 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 30 dakika pişir.",
+    "Sebzeleri iri doğra. Önce fasulyeyi ve patatesi, tuzla birlikte ekle, 12 dakika pişir.",
+    "Patlıcanı, kabağı, biberi ve domatesi koy, karıştırmadan 18 dakika daha pişir. Sebzeler yumuşak, et bıçaksız bölünür olmalı."
+  ]
+}

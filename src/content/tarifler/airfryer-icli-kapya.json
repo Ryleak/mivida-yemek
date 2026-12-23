@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer kıymalı kapya",
+  "ozet": "Yarım biber dolması.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Biberleri boyuna ikiye böl, çekirdeğini al. Kıymayı rendelenmiş soğan, salça, kekik ve tuzla karıştır.",
+    "Harcı biberlere en çok 1,5 santim kalınlıkta yay.",
+    "Airfryer'ı 180 derecede 3 dakika ısıt, biberleri koy, 14 dakika pişir.",
+    "Kaşarı serp, 3 dakika daha pişir. Harcın ortası pembe olmamalı."
+  ]
+}

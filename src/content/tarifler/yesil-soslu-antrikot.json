@@ -1,0 +1,45 @@
+{
+  "ad": "Yeşil soslu antrikot",
+  "ozet": "Maydanozlu, sirkeli sos.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 360
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "sirke",
+      "miktar": 12
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Maydanozu ve sarımsağı çok ince kıy. Sirke, yağ, pul biber, kekik, tuz ve 1 kaşık suyla karıştır, beklesin.",
+    "Eti kurula, tuzla. Tavayı en yüksek ateşte 3 dakika ısıt.",
+    "Eti yağsız koy, her yüzünü 3 dakika kızart. Yağlı kenarını dik tutup 30 saniye daha pişir.",
+    "Tahtada 4 dakika dinlendir, liflerine dik dilimle, sosu üstüne gezdir."
+  ]
+}

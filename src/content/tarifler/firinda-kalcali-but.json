@@ -1,0 +1,47 @@
+{
+  "ad": "Fırında kalçalı but",
+  "ozet": "Pazar yemeği, sebzesi altında.",
+  "sure": 65,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 1200
+    },
+    {
+      "urun": "patates",
+      "miktar": 500
+    },
+    {
+      "urun": "havuc",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 12
+    },
+    {
+      "urun": "kekik",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Butları kurula, derisini kaldırıp altına tuz, kekik ve ezilmiş sarımsak sür.",
+    "Patates, havuç ve soğanı iri doğra, yağ ve tuzla derin tepsiye yay. Yarım çay bardağı su koy.",
+    "Butları derisi üstte diz, limonu üstüne sık, kabuğunu tepsiye at.",
+    "50-55 dakika pişir, 30. dakikada çıkan suyu üstüne gezdir. But ile gövde arasına bıçak batır: su berrak akmalı."
+  ]
+}

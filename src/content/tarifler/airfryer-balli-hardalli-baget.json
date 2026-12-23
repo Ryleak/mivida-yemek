@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer ballı hardallı baget",
+  "ozet": "Sos sona, yanmasın.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 650
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "bal",
+      "miktar": 12
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Bagetleri kurula, sarımsak tozu ve biraz tuzla ov.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Bagetleri diz, 11 dakika pişir, çevir, 9 dakika daha pişir.",
+    "Hardal, bal ve soyayı karıştır, bagetlere sür. 4 dakika daha pişir; bal erken girerse yanar.",
+    "Kemiğe kadar kes, pembe yer kalmasın."
+  ]
+}

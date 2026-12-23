@@ -1,0 +1,49 @@
+{
+  "ad": "Hindi kıymalı lahana kavurma",
+  "ozet": "Hafif, kocaman porsiyon.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "lahana",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 12
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Lahanayı ince kıy, havucu rendele, soğanı ince doğra.",
+    "Geniş tavada yağı yüksek ateşte ısıt, hindi kıymayı ve soğanı 5 dakika ezerek pişir; pembe yer kalmasın.",
+    "Salça, kimyon ve pul biberi 1 dakika kavur.",
+    "Lahana, havuç ve tuzu ekle, 2 kaşık su koy, 6 dakika sık sık çevir. Lahana hafif diri kalsın."
+  ]
+}

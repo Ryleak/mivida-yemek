@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer burger",
+  "ozet": "Tava kokusu yok.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 1
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 20
+    },
+    {
+      "urun": "marul",
+      "miktar": 20
+    },
+    {
+      "urun": "domates",
+      "miktar": 40
+    },
+    {
+      "urun": "tursu",
+      "miktar": 15
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Kıymayı tuz ve karabiberle, yoğurmadan, ekmekten 1 santim geniş ve 1,5 santim kalın yap. Ortasını parmağınla çukurlaştır; kabarmaz.",
+    "Airfryer'ı 190 derecede 2 dakika ısıt. Köfteyi 5 dakika pişir, çevir, 4 dakika daha pişir.",
+    "Cheddarı koy, ekmeği yanına yerleştir, 1 dakika daha tut. Köftenin ortası pembe kalmasın.",
+    "Ekmeğe hardal sür, marul, köfte, domates ve turşuyla kapat."
+  ]
+}

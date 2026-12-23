@@ -1,0 +1,45 @@
+{
+  "ad": "Izgara tavuklu semizotu salatası",
+  "ozet": "Yoğurtlu, serin öğün.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 160
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 120
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Göğsü ince aç, kurula, tuzla. Kızgın yağlı tavada her yüzünü 4 dakika pişir; içi beyaz olmalı. 3 dakika dinlendir.",
+    "Semizotunu yıka, iri doğra. Salatalığı küp kes.",
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, yeşilliklerle karıştır.",
+    "Tavuğu dilimle, üstüne koy, cevizi kırıp serp."
+  ]
+}

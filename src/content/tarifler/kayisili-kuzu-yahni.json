@@ -1,0 +1,47 @@
+{
+  "ad": "Kayısılı kuzu yahni",
+  "ozet": "Tatlı ekşi, tarçınlı.",
+  "sure": 105,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 550
+    },
+    {
+      "urun": "kuru-kayisi",
+      "miktar": 100
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "badem",
+      "miktar": 25
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    },
+    {
+      "urun": "zencefil-toz",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kisnis",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Kuzuyu kurula, tencerede yağla iki seferde 8 dakika kızart, kenara al.",
+    "Soğanı aynı tencerede 6 dakika yumuşat. Tarçın, zencefil ve kişnişi 30 saniye çevir.",
+    "Eti geri koy, 2,5 su bardağı sıcak su ve tuz ekle. Kısık ateşte 65 dakika pişir.",
+    "Kayısıyı ekle, 18 dakika daha, su koyulaşana kadar pişir. Bademi kuru tavada 3 dakika kavurup serp."
+  ]
+}

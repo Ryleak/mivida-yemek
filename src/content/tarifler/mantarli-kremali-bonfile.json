@@ -1,0 +1,45 @@
+{
+  "ad": "Mantarlı kremalı bonfile",
+  "ozet": "Şerit bonfile, mantar sosu.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 320
+    },
+    {
+      "urun": "mantar",
+      "miktar": 250
+    },
+    {
+      "urun": "krema",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Bonfileyi 1 santim şerit kes, kurula. Mantarı dilimle, soğanı ince doğra.",
+    "Tavayı yüksek ateşte ısıt, tereyağının yarısını koy. Eti tek sıra 2 dakika mühürle, tabağa al.",
+    "Kalan tereyağında mantarı ve soğanı 6 dakika, suyu çekilip kızarana kadar çevir. Sarımsağı 30 saniye ekle.",
+    "Kremayı ve tuzu koy, 1 dakika kaynat. Eti suyuyla geri al, 1 dakika ısıt, maydanoz serp."
+  ]
+}

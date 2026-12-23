@@ -1,0 +1,47 @@
+{
+  "ad": "Narlı cevizli tavuk",
+  "ozet": "Ekşi tatlı, koyu soslu.",
+  "sure": 45,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 600
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 100
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 50
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "bal",
+      "miktar": 10
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "nar",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Cevizi kuru tavada 3 dakika kavur, robotta toz gibi çek.",
+    "Tencerede yağla kurulanmış iri but parçalarını 6 dakika kızart, tabağa al. Soğanı aynı yağda 6 dakika yumuşat.",
+    "Cevizi, nar ekşisini, balı, tarçını, tuzu ve 1,5 su bardağı sıcak suyu ekle, karıştır.",
+    "Tavuğu geri koy, kısık ateşte kapağı aralık 25 dakika pişir; dibi tutmasın diye ara ara karıştır. Tavuk beyaz olmalı, nar tanesi serp."
+  ]
+}

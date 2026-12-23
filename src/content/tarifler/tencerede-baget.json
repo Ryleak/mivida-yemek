@@ -1,0 +1,51 @@
+{
+  "ad": "Domatesli baget yahnisi",
+  "ozet": "Suyuna ekmek bandırılır.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 800
+    },
+    {
+      "urun": "domates",
+      "miktar": 350
+    },
+    {
+      "urun": "patates",
+      "miktar": 300
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Bagetleri kurula. Tencerede yağı orta-yüksek ateşte ısıt, bagetleri çevirerek 7 dakika kızart, tabağa al.",
+    "Doğranmış soğanı ve biberi aynı yağda 4 dakika çevir, sarımsak ve salçayı 1 dakika kavur.",
+    "Rendelenmiş domates, iri doğranmış patates, kekik, tuz ve 1,5 su bardağı sıcak suyu ekle, bagetleri geri koy.",
+    "Kapağı kapat, kısık ateşte 28 dakika pişir. Et kemikten kolay ayrılmalı, içinde pembe kalmamalı."
+  ]
+}

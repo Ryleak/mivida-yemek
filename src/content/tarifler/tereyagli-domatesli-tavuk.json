@@ -1,0 +1,53 @@
+{
+  "ad": "Tereyağlı domatesli tavuk",
+  "ozet": "Baharatlı, kremalı sos.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 480
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "krema",
+      "miktar": 80
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "garam-masala",
+      "miktar": 5
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Butu 3 santim küp doğra, yoğurt, garam masalanın yarısı ve tuzla karıştır.",
+    "Tavada tereyağının yarısını yüksek ateşte erit, tavuğu tek sıra 7 dakika kızart, tabağa al.",
+    "Kalan tereyağında soğanı 5 dakika yumuşat. Sarımsak, zencefil ve kalan baharatı 1 dakika çevir, domatesi ekle, 6 dakika pişir.",
+    "Krema ve tavuğu koy, kısık ateşte 7 dakika pişir. Tavuğun içi beyaz olmalı."
+  ]
+}

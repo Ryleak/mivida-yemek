@@ -1,0 +1,53 @@
+{
+  "ad": "Kremalı küçük köfte",
+  "ozet": "Kendi suyuyla yapılan krema sos.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 35
+    },
+    {
+      "urun": "sogan",
+      "miktar": 70
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "krema",
+      "miktar": 100
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    },
+    {
+      "urun": "un",
+      "miktar": 8
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "yenibahar",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, yumurta, yenibahar ve tuzu 3 dakika yoğur. Misketten biraz büyük toplar yap.",
+    "Tavada tereyağını orta ateşte erit. Köfteleri sallayarak 10 dakika, her yanı kızarana kadar pişir, tabağa al.",
+    "Kalan yağa unu ekle, 1 dakika çevir. 1 su bardağı suyu çırparak kat, 3 dakika kaynat.",
+    "Kremayı ve hardalı ekle. Köfteleri geri koy, kısık ateşte 5 dakika pişir. Birini kes: içi pembe olmamalı."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer kalçalı but",
+  "ozet": "Fırın açmadan pazar tavuğu.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 700
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 4
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 3
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Butları çok iyi kurula, kalın yerine kemiğe kadar iki kesik at. Baharat, kabartma tozu ve tuzla ov, yağı sür.",
+    "Airfryer'ı 180 derecede 3 dakika ısıt. Butları derisi altta koy, 17 dakika pişir.",
+    "Çevir, 14 dakika daha pişir. Son 3 dakikada 200 dereceye çıkar, deri çıtırlaşsın.",
+    "Kemiğe kadar kes: et beyaz, su berrak olmalı. Pembeyse 5 dakika daha tut."
+  ]
+}

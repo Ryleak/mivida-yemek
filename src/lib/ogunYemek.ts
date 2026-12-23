@@ -1,11 +1,11 @@
-import { HIZLI_DK, serp, TEMEL } from './bunuYap';
+import { serp, TEMEL } from './bunuYap';
 import type { Durum } from './depo';
 import { listeDisi, makroHesapla, tarifMakro, type OzelBesin } from './diyet';
 import { eksikler, gunKaydi, gunYaz, secimAnahtari, seciliKalemler } from './gunluk';
 import { tarifAra, type UygulamaTarifi } from './oneri';
 import type { Kalem, Makro, Ogun } from './program';
 import { stokFarki, stoktanDus, type Ihtiyac, type Parti } from './stok';
-import type { Alet, OgunTuru } from './tarif';
+import { ALETLER, type Alet, type OgunTuru } from './tarif';
 import { urunler } from './katalog';
 import { proteinKaynagi, type Protein } from './protein';
 
@@ -142,22 +142,31 @@ export function hafifEk(urun: string | null): boolean {
   return DONUK_SEBZE.has(urun);
 }
 
-export type Suzgec = Alet | 'hizli';
+export const SEKILLER = {
+  airfryer: ALETLER.airfryer,
+  firin: ALETLER.firin,
+  tava: 'Tava',
+  tencere: 'Tencere',
+  ocaksiz: ALETLER.ocaksiz,
+} as const;
+export type Suzgec = keyof typeof SEKILLER;
+export const sekleUyar = (t: UygulamaTarifi, s: Suzgec | null | undefined): boolean =>
+  !s || (pisirmeSekli(t) ?? 'tencere') === s;
+
 /** Pişirme şeklinin yanında seçilenler. */
 export interface Secenek {
   kaynak?: Protein | null;
-  hizli?: boolean;
+  /** En uzun pişirme süresi, dakika. */
+  sure?: number | null;
+  sekil?: Suzgec | null;
   /** Programdaki malzemeye bakılmaz; öğüne yakışan proteinli yemekler gelir. */
   serbest?: boolean;
 }
-export const secenegeUyar = (t: UygulamaTarifi, { kaynak, hizli }: Secenek): boolean =>
-  (!kaynak || proteinKaynagi(t) === kaynak) && (!hizli || t.sure <= HIZLI_DK);
-
-const suzgecten = (t: UygulamaTarifi, s: Suzgec | null) =>
-  s === null || (s === 'hizli' ? t.sure <= HIZLI_DK : pisirmeSekli(t) === s);
+export const secenegeUyar = (t: UygulamaTarifi, { kaynak, sure, sekil }: Secenek): boolean =>
+  (!kaynak || proteinKaynagi(t) === kaynak) && (!sure || t.sure <= sure) && sekleUyar(t, sekil);
 
 const ET =
-  /tavuk|hindi|kiyma|kusbasi|biftek|bonfile|pirzola|mezgit|somon|levrek|cipura|hamsi|karides|balig/;
+  /tavuk|hindi(?!stan)|kiyma|kusbasi|biftek|bonfile|pirzola|dana|kuzu|kofte|mezgit|somon|levrek|cipura|hamsi|karides|balig/;
 const SUTLU = /^yumurta$|^lor$|peynir|kasar|yulaf/;
 
 /** Öğünde yenebilecek tarif türleri. */
@@ -222,7 +231,7 @@ export function pisirilecekler(
   const turler = ogunTurleri(o);
   const programli = o.satirlar.some((s) => s.some((k) => k.urun !== null));
   const l = tarifler
-    .filter((t) => t.id === secili || (suzgecten(t, suzgec) && secenegeUyar(t, secenek)))
+    .filter((t) => t.id === secili || (sekleUyar(t, suzgec) && secenegeUyar(t, secenek)))
     .filter((t) => tarifAra(t, arama))
     .map((t) => yemekHazirla(o, t))
     .filter(

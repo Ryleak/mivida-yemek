@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer hindi köftesi",
+  "ozet": "Yoğurtlu sosla, hafif.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 360
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, kimyon, maydanoz ve tuzu kısa süre karıştır.",
+    "Islak elle 10 küçük yassı köfte yap, yağ sür.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. 6 dakika pişir, çevir, 5 dakika daha pişir.",
+    "Birini kes, içi pembe olmasın. Tuzlu yoğurtla ye."
+  ]
+}

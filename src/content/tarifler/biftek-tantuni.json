@@ -1,0 +1,53 @@
+{
+  "ad": "Biftek tantuni",
+  "ozet": "Lavaşı tavanın yağına bastır.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 160
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 70
+    },
+    {
+      "urun": "sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 8
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Eti yarım santim küçük doğra; yarı donukken kolay kesilir. Kurula. Soğanı kıy, sumak ve maydanozla ov, domatesi doğra.",
+    "Tavayı yüksek ateşte ısıt, yağı ve eti koy, 4 dakika çevirerek kızart.",
+    "3 kaşık su, toz biber, pul biber ve tuz ekle, 2 dakika daha, su çekilene kadar pişir.",
+    "Lavaşı tavaya bastırıp yağını çektir. Et, domates ve soğanı içine koy, sıkıca sar."
+  ]
+}

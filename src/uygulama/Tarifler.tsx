@@ -12,8 +12,8 @@ import {
   type Oneri,
   type UygulamaTarifi,
 } from '../lib/oneri';
-import { HIZLI_DK } from '../lib/bunuYap';
-import { proteinKaynagi, type Protein } from '../lib/protein';
+import { sekleUyar, type Suzgec as Pisirme } from '../lib/ogunYemek';
+import { ET_CINSLERI, etCinsi, proteinKaynagi, type Protein } from '../lib/protein';
 import { porsiyonTutari, tlYaz } from '../lib/fiyat';
 import { favoriTabaklar, tabakCoz } from '../lib/tabak';
 import { OGUN_TURLERI, type OgunTuru } from '../lib/tarif';
@@ -22,13 +22,15 @@ import type { EkranOzellik } from './ortak';
 import Pencere from './Pencere';
 import PisirdimPencere from './PisirdimPencere';
 import ProteinSec from './ProteinSec';
+import SekilSec from './SekilSec';
+import SureSec from './SureSec';
 import Tabak from './Tabak';
 import { geriDon } from './useAdres';
 import Yapilis from './Yapilis';
 
 const SUZGECLER = {
-  evde: 'Evdekilerle',
-  az: '1-2 eksikle',
+  evde: 'Evde var',
+  az: '1-2 eksik',
   favori: 'Favoriler',
 };
 type Suzgec = keyof typeof SUZGECLER | 'hepsi';
@@ -42,7 +44,9 @@ export default function Tarifler(
 ) {
   const { durum, bugun, degistir, site, acik } = p;
   const [suzgec, setSuzgec] = useState<Suzgec>('hepsi');
-  const [hizli, setHizli] = useState(true);
+  const [sure, setSure] = useState<number | null>(null);
+  const [sekil, setSekil] = useState<Pisirme | null>(null);
+  const [cins, setCins] = useState<string | null>(null);
   const [kaynak, setKaynak] = useState<Protein | null>(null);
   const [tur, setTur] = useState<YemekTuru | null>(null);
   const [arama, setArama] = useState('');
@@ -61,17 +65,30 @@ export default function Tarifler(
   ];
   const favori = new Set(durum.favoriler ?? []);
   const sirali = oneriler(hepsi, durum.stok ?? [], bugun);
+  const cinsler = kaynak && ET_CINSLERI[kaynak];
   const gecer = ({ tarif: t, eksik }: Oneri) =>
-    (arama.trim() !== '' || !hizli || t.sure <= HIZLI_DK) &&
-    (arama.trim() !== '' ||
-      suzgec === 'hepsi' ||
+    (suzgec === 'hepsi' ||
       (suzgec === 'evde' && eksik.length === 0) ||
       (suzgec === 'az' && eksik.length <= 2) ||
       (suzgec === 'favori' && favori.has(t.id))) &&
     (kaynak === null || proteinKaynagi(t) === kaynak) &&
     (tur === null || turdeMi(t, tur)) &&
+    (cins === null || etCinsi(t) === cins) &&
+    sekleUyar(t, sekil) &&
     tarifAra(t, arama);
-  const liste = sirali.filter(gecer);
+  const uyan = sirali.filter(gecer);
+  const liste = sure === null ? uyan : uyan.filter((o) => o.tarif.sure <= sure);
+  const uzun = uyan.length - liste.length;
+  const suzuldu = suzgec !== 'hepsi' || kaynak || tur || sekil || sure;
+  const temizle = () => {
+    setSuzgec('hepsi');
+    setKaynak(null);
+    setCins(null);
+    setTur(null);
+    setSekil(null);
+    setSure(null);
+    setKac(SAYFA);
+  };
   const secili = sirali.find((o) => o.tarif.id === acik);
 
   const sepeteKoy = (l: { t: UygulamaTarifi; kat: number }[], metin: string) =>
@@ -115,6 +132,7 @@ export default function Tarifler(
           deger={kaynak}
           sec={(k) => {
             setKaynak(k);
+            setCins(null);
             setKac(SAYFA);
           }}
         />
@@ -136,18 +154,42 @@ export default function Tarifler(
           </select>
         </label>
       </div>
-      <div class="cipler">
-        <button
-          type="button"
-          class="cip"
-          aria-pressed={hizli}
-          onClick={() => {
-            setHizli(!hizli);
+      <div class="ikili">
+        <SekilSec
+          deger={sekil}
+          sec={(x) => {
+            setSekil(x);
             setKac(SAYFA);
           }}
-        >
-          {HIZLI_DK} dakikada
-        </button>
+        />
+        <SureSec
+          deger={sure}
+          sec={(dk) => {
+            setSure(dk);
+            setKac(SAYFA);
+          }}
+        />
+      </div>
+      {cinsler && (
+        <label class="alan">
+          Etin cinsi
+          <select
+            value={cins ?? ''}
+            onChange={(e) => {
+              setCins(e.currentTarget.value || null);
+              setKac(SAYFA);
+            }}
+          >
+            <option value="">Hepsi</option>
+            {Object.entries(cinsler).map(([k, [ad]]) => (
+              <option key={k} value={k}>
+                {ad}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      <div class="cipler">
         {(Object.keys(SUZGECLER) as (keyof typeof SUZGECLER)[]).map((k) => (
           <button
             key={k}
@@ -163,7 +205,16 @@ export default function Tarifler(
           </button>
         ))}
       </div>
-      {site !== null && liste.length > 0 && <p class="soluk">{liste.length} tarif</p>}
+      {site !== null && (
+        <div class="sonuc">
+          <p class="soluk">{liste.length} tarif</p>
+          {suzuldu && (
+            <button type="button" class="cip" onClick={temizle}>
+              Süzgeçleri temizle
+            </button>
+          )}
+        </div>
+      )}
       {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
       {site !== null && liste.length === 0 && (
         <section class="kutu">
@@ -183,6 +234,11 @@ export default function Tarifler(
       {liste.length > kac && (
         <button type="button" class="dugme ikincil" onClick={() => setKac(kac + SAYFA)}>
           Daha çok göster ({liste.length - kac})
+        </button>
+      )}
+      {uzun > 0 && liste.length <= kac && (
+        <button type="button" class="dugme ikincil" onClick={() => setSure(null)}>
+          Daha uzun süren {uzun} tarifi göster
         </button>
       )}
       <div class="ikili">

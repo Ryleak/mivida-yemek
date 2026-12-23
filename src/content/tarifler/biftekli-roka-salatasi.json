@@ -1,0 +1,45 @@
+{
+  "ad": "Biftekli armutlu salata",
+  "ozet": "Sıcak et, serin meyve.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 160
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    },
+    {
+      "urun": "armut",
+      "miktar": 80
+    },
+    {
+      "urun": "ezine",
+      "miktar": 25
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 10
+    },
+    {
+      "urun": "balzamik",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tuzla. Rokayı yıkayıp kurula, armudu ince dilimle.",
+    "Tavayı yüksek ateşte 3 dakika ısıt, eti yağsız koy, her yüzünü 2-3 dakika kızart.",
+    "4 dakika dinlendir, liflerine dik dilimle.",
+    "Rokayı balzamik ve yağla karıştır. Üstüne armut, et, ufalanmış peynir ve kırılmış cevizi koy."
+  ]
+}

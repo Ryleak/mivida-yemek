@@ -1,0 +1,49 @@
+{
+  "ad": "Fesleğenli tavuk kıyma",
+  "ozet": "Çabuk pişer, üstüne yumurta.",
+  "sure": 13,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "biber",
+      "miktar": 50
+    },
+    {
+      "urun": "bal",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Sarımsağı ve biberi ince kıy, fesleğenin yapraklarını ayır.",
+    "Tavada yağın yarısını yüksek ateşte ısıt. Sarımsağı ve biberi 30 saniye çevir, tavuk kıymayı ekle, ezerek 6 dakika pişir; pembe yer kalmasın.",
+    "Soya sosunu ve balı dök, 1 dakika çevir. Ateşi kapat, fesleğeni karıştır; ısıyla pörsür. Tabağa al.",
+    "Kalan yağda yumurtaları 3 dakika pişir, kıymanın üstüne koy."
+  ]
+}

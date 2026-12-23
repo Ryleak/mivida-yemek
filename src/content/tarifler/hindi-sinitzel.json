@@ -1,0 +1,45 @@
+{
+  "ad": "Peynirli hindi şinitzel",
+  "ozet": "Galeta ve parmesan kaplı.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 35
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 25
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Hindiyi yarım santime kadar döv, kurula, tuzla. Galeta unu ile rendelenmiş parmesanı karıştır.",
+    "Eti çırpılmış yumurtaya, sonra peynirli karışıma bula, hafif bastır.",
+    "Yağı orta-yüksek ateşte ısıt, her yüzünü 3 dakika kızart; peynir çabuk renk alır, ateşi gerekirse kıs.",
+    "En kalın yerini kes, içi beyaz olmalı. Limon ve rokayla ye."
+  ]
+}

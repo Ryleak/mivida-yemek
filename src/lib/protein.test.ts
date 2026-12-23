@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { UygulamaTarifi } from './oneri';
 import { siteTarifi } from './oneri';
-import { proteinKaynagi, PROTEINLER } from './protein';
+import { ET_CINSLERI, etCinsi, proteinKaynagi, PROTEINLER } from './protein';
 import type { Tarif } from './tarif';
 
 const dosyalar = import.meta.glob<Tarif>('../content/tarifler/*.json', {
@@ -35,5 +35,31 @@ describe('protein kaynağı', () => {
   it('her kaynakta tarif vardır', () => {
     const var_ = new Set(site.map(proteinKaynagi));
     for (const k of Object.keys(PROTEINLER)) expect(var_).toContain(k);
+  });
+
+  it('her et cinsinin tarifi vardır, cinssiz et yemeği kalmaz', () => {
+    for (const [kaynak, cinsler] of Object.entries(ET_CINSLERI)) {
+      const l = site.filter((t) => proteinKaynagi(t) === kaynak);
+      expect(l.filter((t) => etCinsi(t) === null).map((t) => t.id)).toEqual([]);
+      const var_ = new Set(l.map(etCinsi));
+      for (const c of Object.keys(cinsler)) expect(var_).toContain(c);
+    }
+  });
+
+  it.each([
+    ['iskembe-corbasi', 'et', 'sakatat'],
+    ['tavada-kuzu-pirzola', 'et', 'kuzu'],
+    ['airfryer-tavuk-pirzola', 'tavuk', 'but'],
+    ['hindi-burger', 'tavuk', 'kiyma'],
+  ])('%s: %s, %s', (id, kaynak, cins) => {
+    expect(proteinKaynagi(bul(id))).toBe(kaynak);
+    expect(etCinsi(bul(id))).toBe(cins);
+  });
+
+  it('on beş dakikada et ve tavuk seçeneği boldur', () => {
+    for (const k of ['et', 'tavuk'])
+      expect(
+        site.filter((t) => proteinKaynagi(t) === k && t.sure <= 15).length,
+      ).toBeGreaterThanOrEqual(25);
   });
 });

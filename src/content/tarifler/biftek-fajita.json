@@ -1,0 +1,53 @@
+{
+  "ad": "Biftek fajita",
+  "ozet": "Tortillaya kendin sar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 300
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Eti liflerine dik şerit kes, kimyon, toz biber, tuz ve yağın yarısıyla karıştır. Biber ve soğanı şerit doğra.",
+    "Tavayı yüksek ateşte ısıt, kalan yağda biber ve soğanı 5 dakika, kenarları kararana kadar çevir, tabağa al.",
+    "Aynı tavada eti tek sıra yay, 3 dakikada kızart. Sebzeyi geri koy, limonu sık.",
+    "Tortillayı boş tavada 20 saniye ısıt. Eti ve sebzeyi koy, üstüne yoğurt gezdirip sar."
+  ]
+}

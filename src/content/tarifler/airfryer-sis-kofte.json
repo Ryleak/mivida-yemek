@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer şiş köfte",
+  "ozet": "Izgara tadına en yakın.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "isot",
+      "miktar": 2
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu iyice sık. İki kıymayı soğan, maydanoz, kimyon, isot ve tuzla 3 dakika yoğur.",
+    "Islak elle 6 uzun yassı köfte yap, istersen kısa şişe geçir.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Köfte ve biberleri koy, 6 dakika pişir.",
+    "Çevir, 5 dakika daha pişir. Kesince içi pembe olmamalı."
+  ]
+}

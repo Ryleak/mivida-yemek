@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı nohut tavası",
+  "ozet": "Konserve nohutla doyuran tava.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 220
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 240
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Nohudu süz, durula. Soğanı ince doğra, domatesi rendele.",
+    "Tavayı yüksek ateşte ısıt, yağı koy. Kıymayı ve soğanı 6 dakika, renk alana kadar kavur.",
+    "Salçayı ve kimyonu ekle, 1 dakika çevir. Domatesi ve nohudu koy, tuzla.",
+    "Orta ateşte 5 dakika, sos nohudu sarana kadar pişir. Maydanozu serpip ye."
+  ]
+}

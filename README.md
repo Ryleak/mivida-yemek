@@ -1,6 +1,6 @@
 # Mivida Yemek
 
-Mutfak stokunu, son kullanma tarihlerini, öğün planını, alışverişi ve diyeti takip eden site. İçinde 682 tarif ve ana malzeme, tabak, sos seçerek kurulan tabaklar var. Telefona uygulama gibi kurulur, internetsiz açılır.
+Mutfak stokunu, son kullanma tarihlerini, öğün planını, alışverişi ve diyeti takip eden site. İçinde 842 tarif ve ana malzeme, tabak, sos seçerek kurulan tabaklar var. Telefona uygulama gibi kurulur, internetsiz açılır.
 
 Yayın adresi: https://ryleak.github.io/mivida-yemek/
 

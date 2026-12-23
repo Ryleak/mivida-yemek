@@ -1,0 +1,41 @@
+{
+  "ad": "Rokalı kontrfile",
+  "ozet": "İnce dilim et, roka, parmesan.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 190
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 100
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 15
+    },
+    {
+      "urun": "balzamik",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tuzla. Domatesleri ikiye böl, rokayı yıkayıp kurula.",
+    "Tavayı en yüksek ateşte 3 dakika ısıt, etin üstüne birkaç damla yağ sür. Her yüzünü 3 dakika kızart.",
+    "Eti tahtada 4 dakika dinlendir. O sırada aynı tavada domatesleri 1 dakika çevir.",
+    "Eti liflerine dik ince dilimle, rokanın üstüne diz. Domates, balzamik ve kalan yağı gezdir, parmesanı üstüne rendele."
+  ]
+}

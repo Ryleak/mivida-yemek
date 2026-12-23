@@ -33,6 +33,8 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] 158 yeni pratik tarif: 16 protein kaynağı, 16 taban; hepsi en çok 25 dakika, 39’u en çok 15 dakika
 - [x] 49 tarif daha: pankek, tost, köfte, sos, dondurma, tatlı ve içecekler
 - [x] Tarifler’de yemek türü süzgeci (dürüm, sandviç, kâse, salata…); protein ve 15 dakika ile birlikte
+- [x] 160 yeni et ve tavuk tarifi (30’u airfryer): kıyma, kuşbaşı, biftek, kuzu, sakatat, but, baget, kanat, hindi; Tarifler’de etin cinsi süzgeci
+- [x] Süre (15, 30, 45, 60 dk) ve pişirme (airfryer, fırın, tava, tencere, ocaksız) seçimleri: Tarifler, yemek seçme, haftalık öneri; Ne yesem?’de süre
 - [x] Kaç kişilik pişirildiği ve artan yemek: kalan porsiyon buzdolabına girer, öğünde seçilir
 - [x] Halkalı hafta şeridi ve ay takvimi, patlıcan palet, tek özetli Bugün (ADR-0012)
 - [x] Hep evde olsun: en az miktarın altına düşen listeye girer

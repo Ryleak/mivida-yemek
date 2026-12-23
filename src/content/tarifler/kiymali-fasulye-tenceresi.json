@@ -1,0 +1,55 @@
+{
+  "ad": "Kıymalı fasulye tenceresi",
+  "ozet": "Baharatlı, kaşıkla yenir.",
+  "sure": 25,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 400
+    },
+    {
+      "urun": "domates",
+      "miktar": 300
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 4
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi süz, durula. Soğanı ve biberi küçük küp doğra, sarımsağı ez, domatesi rendele.",
+    "Tencerede yağı yüksek ateşte ısıt, kıymayı 5 dakika kızart. Soğanı ve biberi ekle, 4 dakika çevir.",
+    "Salçayı, sarımsağı, kimyonu ve toz biberi ekle, 1 dakika karıştır; baharat yağda açılsın.",
+    "Domatesi, fasulyeyi, yarım su bardağı suyu ve tuzu koy. Kısık ateşte kapağı aralık 12 dakika, koyulaşana kadar pişir."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı kabak oturtma",
+  "ozet": "Kızartmadan, fırında.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 420
+    },
+    {
+      "urun": "kabak",
+      "miktar": 800
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Kabağı 1 santim halka kes, yağın yarısıyla tepside karıştır, 12 dakika önden pişir.",
+    "Tavada kalan yağla kıymayı 5 dakika kızart. Soğanı ve sarımsağı ekle, 4 dakika çevir, salçayı kat.",
+    "Rendelenmiş domatesi ve tuzu ekle, 4 dakika koyulaştır.",
+    "Kıymayı kabakların üstüne yay, yarım çay bardağı sıcak su gezdir. 15 dakika daha pişir, dereotuyla ye."
+  ]
+}

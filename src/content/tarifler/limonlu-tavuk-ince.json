@@ -1,0 +1,45 @@
+{
+  "ad": "Limonlu tereyağlı ince tavuk",
+  "ozet": "Dövülmüş göğüs, dört dakikada pişer.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "un",
+      "miktar": 15
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Göğsü yatay ikiye böl, streç arasında yarım santime kadar döv. Kurula, tuzla, incecik una bula.",
+    "Tavada yağı yüksek ateşte ısıt, tavukları her yüzü 2-3 dakika kızart, tabağa al. Kesince içi beyaz olmalı.",
+    "Ateşi kıs, tereyağını ve ezilmiş sarımsağı 30 saniye çevir. Limon suyu ve 3 kaşık su ekle, dibini kazı.",
+    "Tavuğu geri koy, 1 dakika sosla çevir, maydanoz serp."
+  ]
+}

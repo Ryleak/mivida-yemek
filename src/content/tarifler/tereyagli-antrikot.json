@@ -1,0 +1,41 @@
+{
+  "ad": "Tereyağlı antrikot",
+  "ozet": "Kızgın tava, sarımsaklı tereyağı.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 60
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt havluyla iyice kurula, iki yüzünü tuzla. Islak et kızarmaz.",
+    "Kalın tabanlı tavayı en yüksek ateşte 3 dakika ısıt. Eti yağsız koy, 2,5 dakika dokunma, çevir, 2,5 dakika daha mühürle.",
+    "Ateşi ortaya indir. Tereyağını, ezilmiş sarımsağı ve kekiği at. Eriyen yağı 1 dakika kaşıkla etin üstüne gezdir.",
+    "4 dakika dinlendir, liflerine dik dilimle. Limon sıkılmış yeşillikle ye."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer kıymalı kabak kayık",
+  "ozet": "Az karbonhidratlı akşam.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "kabak",
+      "miktar": 500
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 60
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Kabakları boyuna böl, içini kaşıkla oy, tuzla. Airfryer'da 180 derecede 6 dakika önden pişir.",
+    "Kabağın içini ince kıy, suyunu sık. Kıyma, rendelenmiş soğan, küçük doğranmış domates, fesleğen ve tuzla karıştır.",
+    "Kabaklara doldur, 13 dakika pişir.",
+    "Mozzarellayı koy, 3 dakika daha tut. Kıymada pembelik kalmasın."
+  ]
+}

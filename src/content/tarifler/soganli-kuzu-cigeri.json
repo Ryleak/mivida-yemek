@@ -1,0 +1,41 @@
+{
+  "ad": "Soğanlı kuzu ciğeri",
+  "ozet": "Una bulamadan, tereyağlı.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-cigeri",
+      "miktar": 300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ciğerin zarını çek, parmak kalınlığında şerit kes, yıkayıp kurula. Soğanı yarım ay doğra.",
+    "Tavada tereyağının yarısıyla soğanı orta ateşte 6 dakika yumuşat, tabağa al.",
+    "Ateşi yükselt, kalan tereyağını koy. Ciğeri tek sıra yay, 2 dakika dokunma, 2 dakika çevir.",
+    "Soğanı geri koy, kimyon, pul biber ve tuzu ekle, 1 dakika çevir. İçinde kanlı yer kalmasın, maydanozla ye."
+  ]
+}

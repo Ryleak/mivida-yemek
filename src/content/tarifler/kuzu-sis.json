@@ -1,0 +1,45 @@
+{
+  "ad": "Kuzu şiş",
+  "ozet": "Tavada ya da ızgarada.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 360
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu ete sık, posasını at. Yağ, kekik ve pul biberle karıştır, 10 dakika beklet. Tuzu sonra koy.",
+    "Eti, biberi ve domatesi kısa şişlere diz. Etler birbirine hafif değsin, sıkışmasın.",
+    "Döküm ya da kalın tavayı yüksek ateşte 3 dakika ısıt. Şişleri koy, dört yüzünü de 2'şer dakika kızart.",
+    "Tuzla, 3 dakika dinlendir. Kalın parçayı kes, içi istediğin kadar pişmiş mi bak."
+  ]
+}

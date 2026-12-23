@@ -1,0 +1,43 @@
+{
+  "ad": "Ali nazik",
+  "ozet": "Yoğurtlu közlenmiş patlıcan, kuzu.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 320
+    },
+    {
+      "urun": "patlican",
+      "miktar": 600
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı çatalla del, 230 derece fırında 30 dakika, içi çökene kadar közle. Soy, süzgeçte suyunu bırak, ince kıy.",
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, ılık patlıcanla karıştır.",
+    "Kuzuyu fındık büyüklüğünde doğra, kurula. Kızgın tavada kendi yağıyla 10 dakika, yumuşayıp kızarana kadar çevir.",
+    "Tereyağını, salçayı ve pul biberi ekle, 1 dakika çevir. Patlıcanlı yoğurdun üstüne dök."
+  ]
+}

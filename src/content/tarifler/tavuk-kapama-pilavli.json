@@ -1,0 +1,39 @@
+{
+  "ad": "Tavuk kapama",
+  "ozet": "Pirinç, tavuk suyunda fırınlanır.",
+  "sure": 75,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 1000
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 280
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Bagetleri 1,2 litre tuzlu suda 25 dakika haşla, suyunu sakla.",
+    "Pirinci yıka, süz. Tereyağında soğanı 4 dakika yumuşat, pirinci ekle, 2 dakika çevir.",
+    "Pirinci derin fırın kabına yay, karabiber ve 550 mililitre sıcak tavuk suyunu dök, tuzunu tat. Bagetleri üstüne diz, salçayı biraz suyla açıp ete sür.",
+    "30-35 dakika, pirinç suyunu çekip tavuk kızarana kadar pişir. Kemik dibi pembe olmamalı. 10 dakika dinlendir."
+  ]
+}

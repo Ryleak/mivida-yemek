@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer antrikot",
+  "ozet": "Duman yok, ocak kirlenmez.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 200
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "limon",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt havluyla iyice kurula. Yağ, sarımsak tozu, karabiber ve tuzla ov.",
+    "Airfryer'ı 200 derecede 4 dakika boş çalıştır; sepet kızgın olursa etin yüzü kızarır.",
+    "Eti koy, 4 dakika pişir, çevir, 3-4 dakika daha pişir. 2 santimden kalınsa 2 dakika ekle.",
+    "4 dakika dinlendir, liflerine dik dilimle. Limonlu rokayla ye."
+  ]
+}

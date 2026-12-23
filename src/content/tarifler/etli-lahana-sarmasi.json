@@ -1,0 +1,48 @@
+{
+  "ad": "Etli lahana sarması",
+  "ozet": "Kışlık, tok tutar.",
+  "sure": 80,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "lahana",
+      "miktar": 1000
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Lahananın göbeğini oy, bütün halde kaynar suda 8 dakika haşla. Yapraklarını ayır, kalın damarlarını kes.",
+    "Kıyma, yıkanmış pirinç, rendelenmiş soğan, salçanın yarısı, pul biber ve tuzu karıştır.",
+    "Yaprağa parmak kalınlığında iç koy, sar. Tencereye sıkışık diz, araya sarımsak dişlerini koy.",
+    "Kalan salçayı 2,5 su bardağı sıcak suyla aç, dök. Üstüne tabak kapat, kısık ateşte 50 dakika pişir.",
+    "Bir sarmayı kes: pirinç ve lahana yumuşak, kıyma pembesiz olmalı. Tereyağını kızdırıp gezdir."
+  ]
+}

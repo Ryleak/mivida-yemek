@@ -1,0 +1,51 @@
+{
+  "ad": "Pilavlı but dolması",
+  "ozet": "Butun içinde iç pilav.",
+  "sure": 75,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 800
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 120
+    },
+    {
+      "urun": "kuru-uzum",
+      "miktar": 20
+    },
+    {
+      "urun": "fistik",
+      "miktar": 20
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "yenibahar",
+      "miktar": 2
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt. Tereyağında soğanı 4 dakika, fıstığı 1 dakika çevir. Pirinci ekle, 2 dakika kavur.",
+    "Üzüm, yenibahar, tarçın, tuz ve 150 mililitre sıcak su koy, 9 dakika pişir; pirinç diri kalsın. Soğut.",
+    "Kemiksiz butları aç, iç pilavı ortaya koy, kenarları altına topla, sıkışık diz.",
+    "Salçayı 1 çay bardağı suyla aç, dök. 45-50 dakika pişir. Et kısmı beyaz, su berrak olmalı. 10 dakika dinlendir."
+  ]
+}

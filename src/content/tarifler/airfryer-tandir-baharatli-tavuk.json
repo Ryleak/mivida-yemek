@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer yoğurtlu baharatlı but",
+  "ozet": "Kenarları yanık, içi yumuşak.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 420
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "garam-masala",
+      "miktar": 4
+    },
+    {
+      "urun": "zerdecal",
+      "miktar": 1
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Kemiksiz butu iri parçala, kurula. Yoğurt, baharatlar, limon suyu, ezilmiş sarımsak ve tuzla karıştır.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Etin fazla sosunu silkele, tek sıra diz.",
+    "8 dakika pişir, çevir, 7 dakika daha pişir. Uçları hafif kararsın.",
+    "Bir parçayı böl, içi beyaz olmalı."
+  ]
+}

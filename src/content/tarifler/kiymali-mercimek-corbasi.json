@@ -1,0 +1,43 @@
+{
+  "ad": "Kıymalı yeşil mercimek çorbası",
+  "ozet": "Erişteli, tek kâse doyurur.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 220
+    },
+    {
+      "urun": "yesil-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "eriste",
+      "miktar": 50
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Mercimeği yıka, 1,5 litre suda 20 dakika haşla.",
+    "Küçük tavada kıymayı yağsız 5 dakika kızart, soğanı ekle, 3 dakika çevir, salçayı 1 dakika kavur.",
+    "Kıymayı mercimeğe kat, tuzla, erişteyi at, 10 dakika pişir. Koyulaşırsa sıcak su ekle.",
+    "Tereyağını naneyle 20 saniye kızdırıp gezdir."
+  ]
+}

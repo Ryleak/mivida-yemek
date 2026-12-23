@@ -1,0 +1,43 @@
+{
+  "ad": "Bamyalı kuzu",
+  "ozet": "Bamya dağılmadan, limonlu.",
+  "sure": 70,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 450
+    },
+    {
+      "urun": "donuk-bamya",
+      "miktar": 450
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kuzuyu tencerede yağla 8 dakika kızart. Soğanı ekle, 3 dakika çevir.",
+    "Salçayı 1 dakika kavur, 2 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 35 dakika pişir.",
+    "Rendelenmiş domatesi, limon suyunu, tuzu ve donmuş bamyayı ekle. Çözdürme; limon sünmesini azaltır.",
+    "Karıştırmadan, tencereyi sallayarak 18-20 dakika pişir. 10 dakika kapalı dinlendir."
+  ]
+}

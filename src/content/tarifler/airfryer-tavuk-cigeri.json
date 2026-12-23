@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer tavuk ciğeri",
+  "ozet": "Yağ sıçratmadan.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 360
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ciğerleri ayıkla, çok iyi kurula, un ve kimyona bula, yağla karıştır. Tuzu sona bırak.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt, ciğeri tek sıra koy.",
+    "5 dakika pişir, çevir, 4-5 dakika daha pişir. Kesince içi pembe kalmamalı.",
+    "Soğanı ince doğra, sumak ve maydanozla ov. Ciğeri tuzlayıp bununla ye."
+  ]
+}

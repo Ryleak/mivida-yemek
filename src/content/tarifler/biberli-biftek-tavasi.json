@@ -1,0 +1,49 @@
+{
+  "ad": "Çıtır biberli biftek",
+  "ozet": "Yüksek ateşte, sosu parlak.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 320
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 6
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Eti liflerine dik ince şerit kes, nişasta ve soya sosunun yarısıyla karıştır. Biberleri ve soğanı şerit doğra.",
+    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağın yarısını koy. Eti tek sıra yay, 1 dakika dokunma, 1 dakika çevir, tabağa al.",
+    "Kalan yağda soğan ve biberi 3 dakika çevir; diri kalsın.",
+    "Eti, kalan soyayı, karabiberi ve 3 kaşık suyu ekle. 1 dakika, sos parlayana kadar karıştır."
+  ]
+}

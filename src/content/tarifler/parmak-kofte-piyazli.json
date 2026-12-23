@@ -1,0 +1,57 @@
+{
+  "ad": "Parmak köfte ve piyaz",
+  "ozet": "Köfteci usulü, piyazı konserveden.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 90
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "karbonat",
+      "miktar": 1
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "sirke",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanın üçte ikisini rendele, suyunu sık. Kıyma, rendelenmiş soğan, galeta unu, kimyon, karbonat ve tuzu 4 dakika yoğur.",
+    "Islak elle 12 parmak köfte yap, 5 dakika dolapta beklet; dağılmaz.",
+    "Fasulyeyi durula. Domates, kıyılmış maydanoz, ince doğranmış kalan soğan, sirke, yağın yarısı ve tuzla karıştır.",
+    "Tavada kalan yağı orta-yüksek ateşte ısıt, köfteleri çevirerek 9-10 dakika kızart. İçi pembe kalmasın, piyazla ye."
+  ]
+}

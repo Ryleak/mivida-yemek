@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import {
   cesitle,
   gecilenler,
-  HIZLI_DK,
+  secilenSure,
   yemekOnerileri,
   yemekSec,
   yemektenVazgec,
@@ -19,6 +19,7 @@ import type { EkranOzellik } from './ortak';
 import Pencere from './Pencere';
 import PisirdimPencere from './PisirdimPencere';
 import ProteinSec from './ProteinSec';
+import SureSec from './SureSec';
 import Tabak from './Tabak';
 import Yemediklerim from './Yemediklerim';
 
@@ -157,21 +158,22 @@ export default function BunuYap(
                 {k ? ALETLER[k] : 'Fark etmez'}
               </button>
             ))}
-            <button
-              type="button"
-              class="cip"
-              aria-pressed={durum.yemek?.hizli ?? false}
-              onClick={() =>
-                degistir({ ...durum, yemek: { ...durum.yemek, hizli: !durum.yemek?.hizli } })
-              }
-            >
-              {HIZLI_DK} dakika
-            </button>
           </div>
-          <ProteinSec
-            deger={durum.yemek?.kaynak ?? null}
-            sec={(k) => degistir({ ...durum, yemek: { ...durum.yemek, kaynak: k ?? undefined } })}
-          />
+          <div class="ikili">
+            <ProteinSec
+              deger={durum.yemek?.kaynak ?? null}
+              sec={(k) => degistir({ ...durum, yemek: { ...durum.yemek, kaynak: k ?? undefined } })}
+            />
+            <SureSec
+              deger={secilenSure(durum)}
+              sec={(dk) =>
+                degistir({
+                  ...durum,
+                  yemek: { ...durum.yemek, sure: dk ?? undefined, hizli: undefined },
+                })
+              }
+            />
+          </div>
           <button type="button" class="dugme ikincil" onClick={() => setPlanAcik(true)}>
             {PLAN_GUN} günün yemeğini seç
           </button>

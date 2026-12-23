@@ -1,0 +1,47 @@
+{
+  "ad": "Kuzu gerdan haşlama",
+  "ozet": "Ucuz parça, dolu tat.",
+  "sure": 130,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-gerdan",
+      "miktar": 1200
+    },
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 180
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Gerdanı soğuk suyla tencereye koy, kaynayınca 3 dakika tut, suyu dök, eti durula; suyu berrak olur.",
+    "Üstünü geçecek kadar temiz sıcak su, bütün soğan ve defne koy. Kısık ateşte 90 dakika pişir.",
+    "İri doğranmış patates, havuç ve tuzu ekle, 25 dakika daha pişir.",
+    "Üstte biriken yağın fazlasını kaşıkla al. Ezilmiş sarımsak ve limon suyunu kat, maydanozla ye."
+  ]
+}

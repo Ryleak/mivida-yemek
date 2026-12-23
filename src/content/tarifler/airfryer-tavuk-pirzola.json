@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer tavuk pirzola",
+  "ozet": "Derisi çıtır, iş yok.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-pirzola",
+      "miktar": 450
+    },
+    {
+      "urun": "tavuk-baharati",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Pirzolaları kurula, limon suyu, baharat, yağ ve tuzla ov.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Etleri derisi altta koy, 8 dakika pişir.",
+    "Çevir, deri üstte 8-9 dakika daha pişir.",
+    "En kalın yerini kes: içi bembeyaz, suyu berrak olmalı. Değilse 3 dakika ekle."
+  ]
+}

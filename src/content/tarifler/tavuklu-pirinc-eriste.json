@@ -1,0 +1,57 @@
+{
+  "ad": "Tavuklu pirinç eriştesi",
+  "ozet": "Haşlaması üç dakika.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 280
+    },
+    {
+      "urun": "pirinc-eriste",
+      "miktar": 130
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 30
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "bal",
+      "miktar": 6
+    },
+    {
+      "urun": "yer-fistigi",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Erişteyi kaynar suda paketinde yazdığı kadar, çoğu zaman 3-5 dakika tut, süz, soğuk sudan geçir.",
+    "Tavuğu ince şerit kes, kurula. Havucu ince çubuk, taze soğanı uzun doğra. Soya, limon suyu ve balı karıştır.",
+    "Yağı yüksek ateşte ısıt, tavuğu 6 dakika kızart; içi beyaz olmalı. Kenara it, yumurtayı kırıp karıştırarak pişir.",
+    "Havucu 1 dakika çevir. Erişteyi, sosu ve taze soğanı ekle, 1 dakika karıştır. Kırılmış fıstığı serp."
+  ]
+}

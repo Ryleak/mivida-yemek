@@ -16,12 +16,17 @@ export const yemekSemasi = z.looseObject({
   alet: aletSemasi.optional(),
   /** "Ne yesem?"de seçilen protein kaynağı ve süre. */
   kaynak: z.enum(Object.keys(PROTEINLER) as [Protein, ...Protein[]]).optional(),
+  /** En uzun pişirme süresi, dakika. */
+  sure: z.number().optional(),
+  /** Eski kayıtlarda "15 dakika" seçimi; `sure` onun yerini aldı. */
   hizli: z.boolean().optional(),
 });
 
 export const EN_AZ_PROTEIN = 25;
-/** "15 dakika" süzgeçlerinin sınırı. */
-export const HIZLI_DK = 15;
+/** Süre süzgecinin seçenekleri, dakika. */
+export const SURELER = [15, 30, 45, 60] as const;
+export const secilenSure = ({ yemek }: Durum): number | null =>
+  yemek?.sure ?? (yemek?.hizli ? SURELER[0] : null);
 const TEKRAR_GUN = 5;
 /** Çoğu evde duran; eksikliği yemeği geriye atmasın. */
 export const TEMEL = new Set(
@@ -49,7 +54,8 @@ export function yemekOnerileri(
   tarifler: UygulamaTarifi[],
   bugun: string,
 ): YemekOnerisi[] {
-  const { son = {}, alet, kaynak, hizli } = durum.yemek ?? {};
+  const { son = {}, alet, kaynak } = durum.yemek ?? {};
+  const sure = secilenSure(durum);
   const gecilen: string[] = gunKaydi(durum, bugun).gecilen ?? [];
   const favori = new Set(durum.favoriler ?? []);
   const gecenGun = (id: string) => (son[id] ? gunFarki(son[id], bugun) : Infinity);
@@ -60,7 +66,7 @@ export function yemekOnerileri(
         t.alet &&
         (!alet || t.alet === alet) &&
         (!kaynak || proteinKaynagi(t) === kaynak) &&
-        (!hizli || t.sure <= HIZLI_DK),
+        (!sure || t.sure <= sure),
     ),
     durum.stok ?? [],
     bugun,

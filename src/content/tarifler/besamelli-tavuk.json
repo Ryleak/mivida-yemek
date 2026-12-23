@@ -1,0 +1,45 @@
+{
+  "ad": "Beşamelli mantarlı tavuk",
+  "ozet": "Fırında, üstü kaşarlı.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 450
+    },
+    {
+      "urun": "mantar",
+      "miktar": 250
+    },
+    {
+      "urun": "sut",
+      "miktar": 300
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "kasar",
+      "miktar": 60
+    },
+    {
+      "urun": "muskat",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Tavuğu küp doğra, kurula, tereyağının üçte biriyle yüksek ateşte 6 dakika kızart, fırın kabına al.",
+    "Aynı tavada dilimlenmiş mantarı 6 dakika, suyu çekilene kadar çevir, tavuğa kat.",
+    "Kalan tereyağında unu 1 dakika kavur. Sütü çırparak ekle, 4 dakika koyulaştır, muskat ve tuz at.",
+    "Sosu tavuğun üstüne dök, kaşarı serp. 18 dakika, üstü kızarana kadar pişir. Tavuk parçası içi bembeyaz olmalı."
+  ]
+}

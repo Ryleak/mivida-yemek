@@ -4,7 +4,15 @@ import { ayristir } from './ayristir';
 import { stogaEkle } from './stok';
 import { bosDurum } from './depo';
 import { gunKaydi, seciliKalemler } from './gunluk';
-import { ogunYemekleri, pisirilecekler, pisirmeSekli, yemegiBirak, yemegiSec } from './ogunYemek';
+import {
+  ogunYemekleri,
+  pisirilecekler,
+  pisirmeSekli,
+  yemegiBirak,
+  yemegiSec,
+  type Secenek,
+  type Suzgec,
+} from './ogunYemek';
 import { ogunOku } from './program';
 
 const tarif = (id: string, urunler: string[], sure = 20): UygulamaTarifi => ({
@@ -85,11 +93,13 @@ describe('pisirilecekler', () => {
       { ...tarif('a', ['tavuk-gogsu'], 10), alet: 'airfryer' as const },
       { ...tarif('b', ['tavuk-gogsu'], 40), adimlar: ['Fırında 200 derecede pişir.'] },
     ];
-    const suz = (x: Parameters<typeof pisirilecekler>[6]) =>
-      idler(pisirilecekler(o(), iki, [], GUN, '', undefined, x));
+    const suz = (x: Suzgec | null, s: Secenek = {}) =>
+      idler(pisirilecekler(o(), iki, [], GUN, '', undefined, x, s));
     expect(suz('airfryer')).toEqual(['a']);
     expect(suz('firin')).toEqual(['b']);
-    expect(suz('hizli')).toEqual(['a']);
+    expect(suz('tencere')).toEqual([]);
+    expect(suz(null, { sure: 15 })).toEqual(['a']);
+    expect(suz(null, { sure: 45, sekil: 'firin' })).toEqual(['b']);
     expect(pisirmeSekli({ ...tarif('c', []), adimlar: ['Doğra, karıştır.'] })).toBe('ocaksiz');
   });
 

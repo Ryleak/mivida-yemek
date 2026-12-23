@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer sarımsaklı biftek lokma",
+  "ozet": "Küp et, on dakikada masada.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 180
+    },
+    {
+      "urun": "mantar",
+      "miktar": 100
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "worcestershire",
+      "miktar": 5
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Eti 2,5 santim küp kes, kurula. Mantarı ikiye böl. İkisini worcestershire ve tuzla karıştır.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Et ve mantarı tek sıra yay.",
+    "4 dakika pişir, salla, 3 dakika daha pişir. Et fazla kalırsa sertleşir.",
+    "Tereyağını ezilmiş sarımsakla erit, maydanozla birlikte sıcak ete karıştır."
+  ]
+}

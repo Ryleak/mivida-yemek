@@ -1,0 +1,49 @@
+{
+  "ad": "Yoğurtlu tavuklu pide",
+  "ozet": "Tereyağlı domates soslu.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "pide",
+      "miktar": 1
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Tavuğu ince şerit kes, kurula. Pideyi lokmalık doğra, kuru tavada 3 dakika çıtırlat, tabaklara yay.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra 7 dakikada kızart. İçi beyaz olmalı. Pidelerin üstüne koy.",
+    "Aynı tavada tereyağının yarısında salçayı 1 dakika çevir, rendelenmiş domatesi ve tuzu ekle, 4 dakika koyulaştır, dök.",
+    "Oda sıcaklığındaki yoğurdu yanına koy. Kalan tereyağını pul biberle kızdırıp gezdir."
+  ]
+}

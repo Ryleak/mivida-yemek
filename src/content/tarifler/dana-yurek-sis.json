@@ -1,0 +1,45 @@
+{
+  "ad": "Dana yürek şiş",
+  "ozet": "Yağsız, bol proteinli.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yurek-dana",
+      "miktar": 340
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "sirke",
+      "miktar": 8
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Yüreğin damarlarını ve beyaz zarını kes, 2 santim küp doğra, yıkayıp kurula.",
+    "Yağ, kimyon, toz biber ve sirkeyle karıştır, sen biberi ve soğanı doğrarken beklesin. Şişlere sırayla diz.",
+    "Kalın tavayı yüksek ateşte 3 dakika ısıt. Şişleri çevirerek 7-8 dakika kızart.",
+    "Tuzla, 2 dakika dinlendir. Bir parçayı kes, ortası çiğ kalmasın."
+  ]
+}

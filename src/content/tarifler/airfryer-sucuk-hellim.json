@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer sucuk ve hellim",
+  "ozet": "Kahvaltıya on dakika.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 45
+    },
+    {
+      "urun": "hellim",
+      "miktar": 60
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 80
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Sucuğu ve hellimi yarım santim dilimle, domatesleri bütün bırak.",
+    "Airfryer'ı 190 derecede 2 dakika ısıt. Hepsini tek sıra diz.",
+    "4 dakika pişir, çevir, 3 dakika daha pişir. Hellim kızarsın, sucuk kurumadan al.",
+    "Sucuğun yağını kâğıt havluya bırak. İkisi de tuzludur, tuz ekleme. Ekmekle ye."
+  ]
+}

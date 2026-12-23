@@ -1,0 +1,49 @@
+{
+  "ad": "Fırında baharatlı baget",
+  "ozet": "Tepside, elle yenir.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 900
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Yoğurt, salça, ezilmiş sarımsak, kekik, kimyon, tuz ve yağın yarısını karıştır.",
+    "Bagetleri kurula, kalın yerine iki kesik at, sosa bula.",
+    "Patatesi elma dilim kes, kalan yağ ve tuzla tepsiye yay. Bagetleri üstüne diz.",
+    "40 dakika pişir, yarısında çevir. Kemiğe kadar kes: su berrak, et beyaz olmalı; pembeyse 5 dakika daha tut."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer kuzu pirzola",
+  "ozet": "Kenarı çıtır, içi sulu.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pirzola",
+      "miktar": 480
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Pirzolaları kurula. Ezilmiş sarımsak, kekik, pul biber, yağ ve tuzla ov.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Pirzolaları üst üste gelmeden diz.",
+    "5 dakika pişir, çevir, 4-5 dakika daha pişir. İyi pişmiş için 2 dakika ekle.",
+    "3 dakika dinlendir, limon sık."
+  ]
+}

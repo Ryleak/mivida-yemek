@@ -1,0 +1,53 @@
+{
+  "ad": "Hindi burger",
+  "ozet": "Yoğurtlu, avokadolu.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 1
+    },
+    {
+      "urun": "avokado",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 40
+    },
+    {
+      "urun": "marul",
+      "miktar": 20
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Kıyma, soğan, toz biber ve tuzla karıştır, ekmekten biraz geniş, 1,5 santim kalın köfte yap.",
+    "Tavada yağı orta-yüksek ateşte ısıt, köfteyi 5 dakika dokunmadan pişir, çevir, kapağı aralık 5 dakika daha pişir.",
+    "Ortasını kes: hindi kıyması tam beyaz olmalı.",
+    "Ekmeği ısıt, yoğurdu sür, marul, köfte, domates ve avokado dilimleriyle kapat."
+  ]
+}

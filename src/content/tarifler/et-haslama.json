@@ -1,0 +1,51 @@
+{
+  "ad": "Et haşlama",
+  "ozet": "Limonlu, sebzeli, suyu şifa.",
+  "sure": 130,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-incik",
+      "miktar": 900
+    },
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "havuc",
+      "miktar": 200
+    },
+    {
+      "urun": "arpacik-sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "kereviz",
+      "miktar": 150
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 30
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Eti tencereye koy, üstünü 3 parmak geçecek soğuk suyla doldur. Kaynayınca köpüğünü kaşıkla al.",
+    "Defne ve arpacık soğanı ekle, kapağı kapat, en kısık ateşte 90 dakika pişir. Düdüklüde 40 dakika yeter.",
+    "Patatesi, havucu, kerevizi iri doğra, tuzla ekle. 25 dakika daha pişir.",
+    "Limon suyunu ezilmiş sarımsakla karıştır, sıcak suyundan 1 kepçe kat, tencereye dök. Et kemikten ayrılmalı. Maydanozla ye."
+  ]
+}

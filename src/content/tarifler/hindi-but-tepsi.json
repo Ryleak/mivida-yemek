@@ -1,0 +1,47 @@
+{
+  "ad": "Hindi but, kök sebze",
+  "ozet": "Az ilgi ister, uzun pişer.",
+  "sure": 110,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-but",
+      "miktar": 1400
+    },
+    {
+      "urun": "havuc",
+      "miktar": 250
+    },
+    {
+      "urun": "kereviz",
+      "miktar": 250
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 180 dereceye ısıt. Butu kurula, hardal, biberiye, yağın yarısı ve tuzla ov.",
+    "Derin tepside 2 çay bardağı suyla, folyo kapalı 60 dakika pişir.",
+    "İri doğranmış sebzeleri kalan yağ ve tuzla karıştırıp etin çevresine koy. Folyosuz 40 dakika daha pişir.",
+    "Kemiğe yakın yer 74 derece olmalı ya da bıçakta su berrak akmalı. 10 dakika dinlendir, dilimle."
+  ]
+}

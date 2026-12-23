@@ -1,0 +1,45 @@
+{
+  "ad": "Ispanaklı kremalı tavuk",
+  "ozet": "Parmesanlı, tek tava.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 150
+    },
+    {
+      "urun": "krema",
+      "miktar": 80
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 120
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Göğsü yatay ikiye böl, kurula, tuzla. Ispanağı yıka, süz, domatesleri yarıya böl.",
+    "Tavada yağı orta-yüksek ateşte ısıt, tavuğu her yüzü 4 dakika kızart, tabağa al.",
+    "Domates ve sarımsağı 1 dakika çevir, ıspanağı ekle, sönene kadar 1 dakika karıştır.",
+    "Krema ve parmesanı kat, tavuğu suyuyla geri koy, 2 dakika hafif kaynat. En kalın yeri beyaz olmalı."
+  ]
+}

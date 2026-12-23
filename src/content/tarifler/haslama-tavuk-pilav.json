@@ -1,0 +1,44 @@
+{
+  "ad": "Tavuklu düğün pilavı",
+  "ozet": "Haşlama suyuyla pişen pirinç.",
+  "sure": 65,
+  "porsiyon": 5,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 1000
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 300
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 150
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "tane-karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Butları bütün soğan, defne ve tane karabiberle tencereye koy, üstünü geçecek su ekle. Kaynayınca köpüğünü al, kısık ateşte 35 dakika pişir.",
+    "Et kemikten ayrılıyorsa çıkar, didikle. Suyunu süz, 450 mililitresini ayır.",
+    "Pirinci yıka, süz. Tereyağında 3 dakika, taneler parlayana kadar çevir.",
+    "Nohudu, sıcak tavuk suyunu ve tuzu ekle, kapağı kapat, kısık ateşte 13 dakika pişir.",
+    "10 dakika demlendir. Tavuğu tereyağının tavada kalan izinde ısıtıp üstüne koy."
+  ]
+}

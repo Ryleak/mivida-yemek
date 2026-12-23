@@ -1,0 +1,41 @@
+{
+  "ad": "Nugget ve lahana salatası",
+  "ozet": "Dondurucu kurtarır.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-nugget",
+      "miktar": 170
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 80
+    },
+    {
+      "urun": "havuc",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 6
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede 2 dakika ısıt. Nuggetları donuk halde tek sıra koy.",
+    "9-10 dakika pişir, yarısında salla. Birini böl, içi buhar çıkaracak kadar sıcak ve beyaz olmalı.",
+    "O sırada lahanayı çok ince kıy, havucu rendele, limon suyu ve tuzla 1 dakika ov; yumuşar.",
+    "Yoğurdu sarımsak tozuyla karıştır, sos olarak yanına koy."
+  ]
+}

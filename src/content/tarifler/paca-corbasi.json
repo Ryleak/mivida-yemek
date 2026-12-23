@@ -1,0 +1,44 @@
+{
+  "ad": "Paça çorbası",
+  "ozet": "Uzun kaynar, jöle gibi olur.",
+  "sure": 200,
+  "porsiyon": 4,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "paca",
+      "miktar": 4
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 15
+    },
+    {
+      "urun": "sirke",
+      "miktar": 30
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Temizlenmiş paçaları yıka, soğuk suyla kaynat, 5 dakika sonra suyunu dök, paçaları durula.",
+    "2,5 litre temiz su koy, kısık ateşte 3 saat, et kemikten düşene kadar pişir. Düdüklüde 70 dakika yeter.",
+    "Etleri ayır, kemikleri tek tek kontrol edip at. Suyu süz, tencereye geri al.",
+    "Unu soğuk suyla aç, limon suyuyla birlikte çorbaya çırparak kat, etleri ve tuzu ekle, 8 dakika kaynat.",
+    "Tereyağında pul biberi kızdırıp gezdir. Ezilmiş sarımsaklı sirkeyle ye."
+  ]
+}

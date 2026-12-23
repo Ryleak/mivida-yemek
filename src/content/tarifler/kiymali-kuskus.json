@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı kuskus",
+  "ozet": "Kuskus demlenirken kıyma pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 120
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 100
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Kuskusu kapta 150 ml kaynar su ve biraz tuzla karıştır, kapağını kapat, 6 dakika beklet, çatalla kabart.",
+    "Soğanı ve biberi küçük doğra. Tavada yağı ısıt, kıymayı 5 dakika kızart.",
+    "Soğanı, biberi ve bezelyeyi ekle, 4 dakika çevir. Salçayı ve kimyonu kat, 1 dakika kavur, 3 kaşık suyla aç.",
+    "Kuskusu tavaya al, tuzunu tat, 1 dakika karıştırıp ısıt."
+  ]
+}

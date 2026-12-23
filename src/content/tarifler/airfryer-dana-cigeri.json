@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer ciğer şiş",
+  "ozet": "Küp ciğer, kısa süre.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-cigeri",
+      "miktar": 340
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Ciğerin zarını çek, 2 santim küp kes, kurula. Yağ, kimyon ve pul biberle karıştır. Biber ve soğanla kısa şişlere diz.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt.",
+    "Şişleri koy, 4 dakika pişir, çevir, 3-4 dakika daha pişir.",
+    "Tuzla. Bir parçayı kes: kan akmamalı, ama kuru da olmamalı."
+  ]
+}

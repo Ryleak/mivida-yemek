@@ -1,0 +1,45 @@
+{
+  "ad": "Tavuk yürek sote",
+  "ozet": "Kızgın tavada, limonla.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-yurek",
+      "miktar": 360
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Yüreklerin tepesindeki yağı ve damarı kes, uzunlamasına yar, içindeki kanı yıka, iyice kurula.",
+    "Kimyon, toz biber ve yağın yarısıyla karıştır. Soğanı ve biberi iri doğra.",
+    "Tavayı yüksek ateşte ısıt, yürekleri tek sıra 4 dakika kızart, çevir, 3 dakika daha pişir.",
+    "Kalan yağla soğan ve biberi ekle, 3 dakika çevir, tuzla. Bir yüreği kes, içi pembe olmasın. Limonla ye."
+  ]
+}

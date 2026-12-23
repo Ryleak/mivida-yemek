@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer mısır gevrekli tavuk",
+  "ozet": "Kovadan çıkmış gibi, yağsız.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "misir-gevregi",
+      "miktar": 50
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "un",
+      "miktar": 15
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber-aci",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavuğu parmak kalınlığında şerit kes, kurula, tuz ve paprikayla karıştır. Gevreği iri kır, acı biberi kat.",
+    "Şeritleri önce una, sonra çırpılmış yumurtaya, sonra gevreğe bula, bastır.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Tek sıra diz, yağı üstüne sürt.",
+    "6 dakika pişir, çevir, 5 dakika daha pişir. En kalın şeridin içi beyaz olmalı."
+  ]
+}

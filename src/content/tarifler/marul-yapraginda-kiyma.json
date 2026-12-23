@@ -1,0 +1,49 @@
+{
+  "ad": "Marul yaprağında kıyma",
+  "ozet": "Ekmeksiz, elle yenir.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "marul",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 60
+    },
+    {
+      "urun": "havuc",
+      "miktar": 40
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 12
+    },
+    {
+      "urun": "bal",
+      "miktar": 5
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Marulun iç yapraklarını ayır, yıka, iyice kurula. Salatalığı ve havucu ince çubuk kes.",
+    "Soya sosu, bal, rendelenmiş zencefil ve limon suyunu karıştır.",
+    "Kıymayı kızgın tavada yağsız 6 dakika, küçük küçük ezerek kızarana kadar kavur. Sosu dök, 1 dakika, parlayana kadar çevir.",
+    "Sıcak kıymayı yapraklara bölüştür, üstüne salatalık ve havuç koy."
+  ]
+}

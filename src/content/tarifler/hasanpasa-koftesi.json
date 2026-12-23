@@ -1,0 +1,48 @@
+{
+  "ad": "Hasanpaşa köftesi",
+  "ozet": "Köfte çanağında patates püresi.",
+  "sure": 50,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 400
+    },
+    {
+      "urun": "patates",
+      "miktar": 450
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Patatesi soyup küp doğra, tuzlu suda 15 dakika haşla, süz. Sıcakken süt ve tereyağıyla ez.",
+    "Kıyma, rendelenmiş soğan, galeta unu, tuz ve karabiberi 3 dakika yoğur. 6 topa böl, tepside başparmağınla ortalarını çukurlaştır.",
+    "Çanakları 12 dakika önden pişir. Çıkan fazla yağı dök.",
+    "Çukurlara püreyi doldur, kaşarı serp. Salçayı 1 çay bardağı sıcak suyla açıp tepsiye dök.",
+    "15 dakika daha, üstü kızarana kadar pişir. Köftenin kenarını kes: pembelik kalmasın."
+  ]
+}

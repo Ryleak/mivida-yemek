@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer minik köfte ve brokoli",
+  "ozet": "Tek sepet, tek porsiyon.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 170
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 180
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 12
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    },
+    {
+      "urun": "kofte-baharati",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Kıymayı galeta unu, sarımsak tozu, baharat ve tuzla yoğur, 8 küçük top yap.",
+    "Brokoliyi küçük çiçeklere ayır, yağ ve 1 kaşık suyla karıştır; su ucunun yanmasını önler.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Köfteleri 5 dakika pişir.",
+    "Brokoliyi ekle, salla, 6 dakika daha pişir. Köfte ortası pembe olmasın, limon sık."
+  ]
+}

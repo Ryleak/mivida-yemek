@@ -1,0 +1,41 @@
+{
+  "ad": "Hazır tavuk şiş, cacık",
+  "ozet": "Marketten şiş, evden cacık.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sis",
+      "miktar": 400
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 120
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Salatalığı küçük doğra, yoğurt, ezilmiş sarımsak, nane, tuz ve 3 kaşık suyla karıştır, dolaba koy.",
+    "Tavayı orta-yüksek ateşte 2 dakika ısıt, yağı sür. Şişleri aralıklı diz.",
+    "Dört yüzünü çevirerek 10-11 dakika pişir. Şiş kalınsa kapağı 2 dakika kapat.",
+    "En kalın parçayı böl: içi bembeyaz, suyu berrak olmalı. Cacıkla ye."
+  ]
+}

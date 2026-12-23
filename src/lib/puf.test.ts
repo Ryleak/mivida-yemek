@@ -17,6 +17,12 @@ describe('püf noktaları', () => {
   });
 
   it('ayrıntılı tarife dokunmaz', () => {
+    const anlatilmis = {
+      ...t,
+      adimlar: ['Tavuğu kurula, tuzla. '.repeat(20), '200 derecede pişir.'],
+    };
+    expect(hazirlik(anlatilmis)).toEqual([]);
+    expect(pufNoktalari(anlatilmis)).toEqual([]);
     const uzun = { ...t, adimlar: ['1', '2', '3', '4', '5'] };
     expect([...hazirlik(uzun), ...pufNoktalari(uzun)]).toEqual([]);
   });

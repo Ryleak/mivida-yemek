@@ -4,6 +4,7 @@ import { bosDurum } from './depo';
 import { GRUPLAR, istememYaz, yasakli, yenebilir } from './istemem';
 import { urunler } from './katalog';
 import { siteTarifi } from './oneri';
+import { proteinKaynagi } from './protein';
 import { tarifSemasi } from './tarif';
 
 const BUGUN = '2026-12-11';
@@ -31,6 +32,8 @@ describe('yemediklerim', () => {
       'sogan',
       'kirmizi-sogan',
       'taze-sogan',
+      'arpacik-sogan',
+      'sogan-tozu',
     ]);
     expect(yenebilir(site)).toBe(site);
   });
@@ -40,12 +43,12 @@ describe('yemediklerim', () => {
       [/yoğur(t|d)/i, /yogurt/],
       [/soğan/i, /sogan/],
       [/(^|\s)süt(ü|le|e)?(\s|,|\.|$)/i, /sut/],
-      [/pirin(ç|c)/i, /pirinc/],
+      [/pirin(ç|c)/i, /pirinc|basmati/],
       [/ekmek|ekmeğ/i, /ekme|etimek/],
       [/yumurta/i, /yumurta/],
       [/ceviz/i, /ceviz/],
       [/susam|tahin/i, /susam|tahin/],
-      [/peynir/i, /peynir|lor|kasar|mozzarella|parmesan|labne/],
+      [/peynir/i, /peynir|lor|kasar|mozzarella|parmesan|labne|cheddar|ezine|hellim/],
       [/(^|\s)un(u|a|la)?(\s|,|\.|$)/i, /un$|unu$|galeta|irmik/],
     ];
     const kacak = site.flatMap((t) =>
@@ -65,5 +68,10 @@ describe('yemediklerim', () => {
     const d = istememYaz(yemekSec(bosDurum(), [karides, tavuk]), { gruplar: ['karides'] }, site);
     expect(d.yemek?.plan).toEqual(['tavuk-sote']);
     expect(Object.keys(d.sepet?.tarifler ?? {})).toEqual(['tavuk-sote']);
+  });
+
+  it('kırmızı et istemeyene hiçbir et cinsi önerilmez', () => {
+    const kalan = yenebilir(site, { gruplar: ['kirmiziEt'] });
+    expect(kalan.filter((t) => proteinKaynagi(t) === 'et').map((t) => t.id)).toEqual([]);
   });
 });

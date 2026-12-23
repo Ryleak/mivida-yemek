@@ -1,0 +1,51 @@
+{
+  "ad": "Papaz yahnisi",
+  "ozet": "Bol arpacık soğanlı, sirkeli.",
+  "sure": 95,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 550
+    },
+    {
+      "urun": "arpacik-sogan",
+      "miktar": 450
+    },
+    {
+      "urun": "sirke",
+      "miktar": 20
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "yenibahar",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tencerede yağla iki seferde 8 dakika kızart, kenara al.",
+    "Soyulmuş arpacık soğanları aynı yağda 6 dakika, renk alana kadar çevir, tabağa al.",
+    "Salçayı ve sarımsağı 1 dakika kavur. Eti, sirkeyi, tarçını, yenibaharı, defneyi ve 3 su bardağı sıcak suyu koy.",
+    "Kapağı kapat, kısık ateşte 50 dakika pişir. Soğanları ve tuzu ekle, 25 dakika daha pişir. Defneyi çıkarıp ye."
+  ]
+}

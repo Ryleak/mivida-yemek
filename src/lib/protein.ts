@@ -15,14 +15,14 @@ export type Protein = keyof typeof PROTEINLER;
 // Sıra önemlidir: "tavuk-yurek" ete, "bildircin-yumurtasi" kuş etine düşmesin.
 const DESENLER: [Protein, RegExp][] = [
   ['yumurta', /^yumurta(-beyazi)?$|^bildircin-yumurtasi$/],
-  ['tavuk', /tavuk|hindi/],
+  ['tavuk', /tavuk|hindi(?!stan)/],
   [
     'balik',
     /balig|balik|mezgit|somon|levrek|cipura|hamsi|karides|uskumru|palamut|lufer|sardalya|istavrit|^barbun$|kalkan|kalamar|midye|ahtapot/,
   ],
   [
     'et',
-    /kiyma|kusbasi|biftek|bonfile|pirzola|sucuk|pastirma|sosis|salam|dana|kuzu|kofte|kavurma|hamburger/,
+    /kiyma|kusbasi|biftek|bonfile|pirzola|sucuk|pastirma|sosis|salam|dana|kuzu|kofte|kavurma|hamburger$|iskembe|^paca$|uykuluk|kokorec|koc-yumurtasi/,
   ],
   [
     'sut',
@@ -52,4 +52,40 @@ export function proteinKaynagi(t: UygulamaTarifi): Protein | null {
   const sonuc = ilk && ilk[1] >= EN_AZ ? ilk[0] : null;
   bulunan.set(t, sonuc);
   return sonuc;
+}
+
+/** Etin cinsi; Tarifler'de kırmızı et ya da tavuk seçilince çıkar. İlk uyan alınır. */
+export const ET_CINSLERI: Partial<Record<Protein, Record<string, [string, RegExp]>>> = {
+  et: {
+    sakatat: [
+      'Sakatat',
+      /ciger|bobrek|yurek|iskembe|paca|dil$|beyin|uykuluk|kokorec|koc-yumurtasi/,
+    ],
+    kiyma: ['Kıyma ve köfte', /kiyma|kofte|hamburger$/],
+    kuzu: ['Kuzu', /kuzu|pirzola/],
+    biftek: ['Biftek ve bonfile', /biftek|bonfile|antrikot|kontrfile/],
+    kusbasi: ['Kuşbaşı ve parça et', /kusbasi|nuar|incik|kaburga|dana-gogus/],
+    islenmis: ['Sucuk, pastırma, kavurma', /sucuk|pastirma|sosis|salam|jambon|kavurma/],
+  },
+  tavuk: {
+    sakatat: ['Ciğer, taşlık, yürek', /cigeri|taslik|yurek/],
+    kiyma: ['Kıyma', /kiyma/],
+    hindi: ['Hindi', /hindi(?!stan)/],
+    kanat: ['Kanat', /kanat/],
+    but: ['But, baget, pirzola', /but$|baget|pirzola/],
+    butun: ['Bütün tavuk', /butun-tavuk/],
+    hazir: ['Nugget ve şinitzel', /nugget|sinitzel/],
+    gogus: ['Göğüs', /gogsu|kusbasi|tavuk-sis/],
+  },
+};
+
+/** Yemekte en çok bulunan etin cinsi. */
+export function etCinsi(t: UygulamaTarifi): string | null {
+  const kaynak = proteinKaynagi(t);
+  const cinsler = kaynak && ET_CINSLERI[kaynak];
+  if (!cinsler) return null;
+  const [ana] = t.malzemeler
+    .filter((m) => m.urun !== null && grubu(m.urun) === kaynak)
+    .sort((a, b) => b.miktar - a.miktar);
+  return Object.entries(cinsler).find(([, [, d]]) => ana?.urun && d.test(ana.urun))?.[0] ?? null;
 }

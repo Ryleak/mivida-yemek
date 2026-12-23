@@ -1,0 +1,43 @@
+{
+  "ad": "Bamyalı tavuk",
+  "ozet": "Ekşili, sulu ev yemeği.",
+  "sure": 45,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 550
+    },
+    {
+      "urun": "donuk-bamya",
+      "miktar": 450
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Butu iri parçala, kurula. Tencerede yağla 6 dakika kızart, soğanı ekle, 3 dakika çevir.",
+    "Salçayı 1 dakika kavur, rendelenmiş domates, limon suyu, tuz ve 1,5 su bardağı sıcak suyu koy.",
+    "Kapağı kapat, kısık ateşte 12 dakika pişir. Donuk bamyayı çözdürmeden ekle.",
+    "Karıştırmadan, tencereyi sallayarak 18 dakika daha pişir. Tavuk beyaz, bamya bütün kalmalı."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ad": "Tavuk taşlık kavurma",
+  "ozet": "Önce haşlanır, sonra kızarır.",
+  "sure": 70,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-taslik",
+      "miktar": 550
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Taşlıkları yıka, sarı zarı kaldıysa çek. Üstünü geçecek suda kısık ateşte 45 dakika, çatal girecek kadar haşla.",
+    "Süz, kurula, ikiye böl. Soğanı ve biberi doğra, domatesi küp kes.",
+    "Tavada yağı yüksek ateşte ısıt, taşlıkları 5 dakika kızart. Soğanı ve biberi ekle, 5 dakika çevir.",
+    "Domates, kekik, pul biber ve tuzu koy, 5 dakika daha pişir."
+  ]
+}

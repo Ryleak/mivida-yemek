@@ -1,12 +1,12 @@
 import { useMemo, useRef, useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
-import { HIZLI_DK } from '../lib/bunuYap';
 import { tarifMakro } from '../lib/diyet';
 import { eksikler, gunKaydi, gununOgunleri } from '../lib/gunluk';
 import { miktarYaz } from '../lib/katalog';
 import {
   pisirilecekler,
   pisirmeSekli,
+  SEKILLER,
   yemegiBirak,
   yemegiSec,
   yemekHazirla,
@@ -24,6 +24,7 @@ import Kart from './Kart';
 import { MakroSatiri, tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
 import ProteinSec from './ProteinSec';
+import SureSec from './SureSec';
 import Tabak from './Tabak';
 import { don } from './useAdres';
 import Yapilis from './Yapilis';
@@ -32,17 +33,14 @@ const KAYDIRMA = 60;
 const SAYFA = 10;
 const SUZGEC: [Suzgec | null, string][] = [
   [null, 'Hepsi'],
-  ['airfryer', 'Airfryer'],
-  ['firin', 'Fırın'],
-  ['tava', 'Tek tava'],
-  ['ocaksiz', 'Ocaksız'],
+  ...(Object.entries(SEKILLER) as [Suzgec, string][]),
 ];
 
 /** Yemek sayfasından dönünce kalınan yer. */
 const BASTAN = {
   arama: '',
   suzgec: null as Suzgec | null,
-  hizli: false,
+  sure: null as number | null,
   kaynak: null as Protein | null,
   id: null as string | null,
 };
@@ -85,13 +83,13 @@ export default function Pisir(p: Ozellik) {
         durum.stok ?? [],
         bugun,
         k.arama,
-        k.suzgec || k.hizli || k.kaynak ? undefined : secili,
+        k.suzgec || k.sure || k.kaynak ? undefined : secili,
         k.suzgec,
-        { kaynak: k.kaynak, hizli: k.hizli, serbest },
+        { kaynak: k.kaynak, sure: k.sure, serbest },
       );
     const uyan = bul(false);
     return uyan.length > 0 ? { liste: uyan, disi: false } : { liste: bul(true), disi: true };
-  }, [durum, site, bugun, k.arama, k.suzgec, k.hizli, k.kaynak, p.ad]);
+  }, [durum, site, bugun, k.arama, k.suzgec, k.sure, k.kaynak, p.ad]);
   if (!o) return <Kart href="#bugun" ad="Bu öğün programda yok" ozet="Bugüne dön" />;
   if (site === null) return <p class="soluk">Tarifler yükleniyor…</p>;
 
@@ -138,25 +136,23 @@ export default function Pisir(p: Ozellik) {
             {ad}
           </button>
         ))}
-        <button
-          type="button"
-          aria-pressed={k.hizli}
-          onClick={() => {
-            setKac(SAYFA);
-            yaz({ hizli: !k.hizli, id: null });
-          }}
-        >
-          <AletSimge ad="hizli" />
-          {HIZLI_DK} dakika
-        </button>
       </div>
-      <ProteinSec
-        deger={k.kaynak}
-        sec={(kaynak) => {
-          setKac(SAYFA);
-          yaz({ kaynak, id: null });
-        }}
-      />
+      <div class="ikili">
+        <ProteinSec
+          deger={k.kaynak}
+          sec={(kaynak) => {
+            setKac(SAYFA);
+            yaz({ kaynak, id: null });
+          }}
+        />
+        <SureSec
+          deger={k.sure}
+          sec={(sure) => {
+            setKac(SAYFA);
+            yaz({ sure, id: null });
+          }}
+        />
+      </div>
       {(k.kaynak || disi) && liste.length > 0 && !araniyor && (
         <p class="soluk">
           {disi && 'Plandaki malzemelerle böyle bir yemek yok; bunlar öğüne yakışanlar. '}
@@ -167,7 +163,7 @@ export default function Pisir(p: Ozellik) {
         <section class="kutu">
           <h2>Uyan yemek yok</h2>
           <p class="soluk">
-            {k.suzgec || k.hizli || k.kaynak
+            {k.suzgec || k.sure || k.kaynak
               ? 'Seçtiklerine uyan tarif yok. Süzgeçlerden birini kaldır.'
               : 'Öğündeki malzemelerden yapılan tarif yok. Programın dışında bir şey istersen yukarıdan ara.'}
           </p>

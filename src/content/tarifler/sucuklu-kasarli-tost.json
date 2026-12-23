@@ -1,0 +1,33 @@
+{
+  "ad": "Sucuklu kaşarlı tost",
+  "ozet": "Bildiğimiz tost, sucuğu önden pişmiş.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 40
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Sucuğu ince dilimle, yağsız tavada her yüzünü 1 dakika kızart. Kâğıt havluya al, yağını bırak.",
+    "Kaşarı dilimle, domatesi ince kesip suyunu süz.",
+    "Ekmeğin arasına kaşarın yarısını, sucuğu, domatesi, kalan kaşarı koy. Peynir iki yanda olunca tost dağılmaz.",
+    "Aynı tavada üstüne ağırlık koyarak her yüzünü 2 dakika, ekmek kızarıp peynir eriyene kadar tut."
+  ]
+}

@@ -1,6 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { alisverisListesi } from './alisveris';
-import { cesitle, EN_AZ_PROTEIN, gecilenler, pisir, yemekOnerileri, yemekSec } from './bunuYap';
+import {
+  cesitle,
+  EN_AZ_PROTEIN,
+  gecilenler,
+  pisir,
+  secilenSure,
+  yemekOnerileri,
+  yemekSec,
+} from './bunuYap';
 import { bosDurum, type Durum } from './depo';
 import { tarifMakro } from './diyet';
 import { gunYaz } from './gunluk';
@@ -38,6 +46,16 @@ describe('bunu yap', () => {
     const l = yemekOnerileri({ ...bos(), yemek: { alet } }, site, BUGUN);
     expect(l.length).toBeGreaterThanOrEqual(kac);
     expect(l.every((o) => o.tarif.alet === alet)).toBe(true);
+  });
+
+  it('süre seçimi uzun yemekleri eler, eski "15 dakika" seçimi korunur', () => {
+    const d = (yemek: Durum['yemek']) => ({ ...bos(), yemek });
+    for (const sure of [15, 30])
+      expect(yemekOnerileri(d({ sure }), site, BUGUN).every((o) => o.tarif.sure <= sure)).toBe(
+        true,
+      );
+    expect(secilenSure(d({ hizli: true }))).toBe(15);
+    expect(secilenSure(bos())).toBeNull();
   });
 
   it('gün içinde aynı kalır, "Başka öner" denince hepsini gezer', () => {

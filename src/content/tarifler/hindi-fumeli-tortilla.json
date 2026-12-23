@@ -1,0 +1,41 @@
+{
+  "ad": "Hindi fümeli kahvaltı tortilla",
+  "ozet": "Yumurtalı, elde yenir.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "kasar",
+      "miktar": 20
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Yumurtaları biraz tuzla çırp. Ispanağı yıka, kurula. Kaşarı rendele.",
+    "Tavada yağı orta ateşte ısıt, ıspanağı 30 saniye çevir, yumurtayı dök.",
+    "Altı tutunca kaşarı ve fümeyi yay, tortillayı üstüne kapat, hafif bastır, 1 dakika bekle; yumurtaya yapışır.",
+    "Çevir, tortillayı 1 dakika kızart, katlayıp ye."
+  ]
+}

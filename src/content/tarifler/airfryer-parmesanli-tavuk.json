@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer parmesanlı tavuk",
+  "ozet": "Galetasız kaplama.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 180
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 15
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 15
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Göğsü 1,5 santim kalınlığa aç, kurula, tuzla, yoğurdu sür. Yoğurt peyniri tutar.",
+    "Parmesanı rendele, fesleğen ve sarımsak tozuyla karıştır, üstüne bastır.",
+    "Airfryer'ı 190 derecede 2 dakika ısıt. Tavuğu koy, çevirmeden 10-11 dakika pişir.",
+    "En kalın yerini kes, içi beyaz olmalı. Yeşillikle ye."
+  ]
+}

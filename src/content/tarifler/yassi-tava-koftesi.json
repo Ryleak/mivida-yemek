@@ -1,0 +1,45 @@
+{
+  "ad": "Yassı tava köftesi",
+  "ozet": "İnce açılır, çabuk pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, kıyılmış maydanoz, kimyon, tuz ve karabiberi 2 dakika yoğur.",
+    "Islak elle 8 yassı köfte yap; 1 santimden kalın olmasın. Elini ve kabı köpüklü sıcak suyla yıka.",
+    "Tavayı orta-yüksek ateşte 2 dakika ısıt, yağı sür. Köfteleri diz, 3 dakika dokunma, çevir, 3 dakika daha pişir.",
+    "Birini ortadan kes: pembelik kalmamalı. Kalan yağda domates dilimlerini 1 dakika çevir, yanına koy."
+  ]
+}

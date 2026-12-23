@@ -1,0 +1,37 @@
+{
+  "ad": "Jambonlu kaşarlı tortilla",
+  "ozet": "Altı dakikada sıcak kahvaltı.",
+  "sure": 7,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-jambon",
+      "miktar": 60
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    },
+    {
+      "urun": "roka",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Domatesi ince dilimle, suyunu süz. Kaşarı rendele.",
+    "Tortillanın yarısına kaşarın yarısını, jambonu, domatesi ve kalan kaşarı diz, öbür yarısını üstüne katla.",
+    "Orta ateşte ısınmış kuru tavada her yüzünü 2 dakika, bastırarak kızart.",
+    "Açıp rokayı içine koy, kapat, ikiye kes. Roka önceden girerse pörsür."
+  ]
+}

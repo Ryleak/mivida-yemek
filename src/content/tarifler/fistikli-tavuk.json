@@ -1,0 +1,49 @@
+{
+  "ad": "Fıstık ezmeli tavuk",
+  "ozet": "Kremsi sos, süt yok.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 40
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 18
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    },
+    {
+      "urun": "bal",
+      "miktar": 6
+    },
+    {
+      "urun": "sriracha",
+      "miktar": 6
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fıstık ezmesi, soya, bal, sriracha, yarım misket limonunun suyu ve 5 kaşık ılık suyu pürüzsüz karıştır.",
+    "Tavuğu ince şerit kes, kurula. Havucu soyacakla şerit yap.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra 6 dakika kızart, havucu ekle, 2 dakika çevir.",
+    "Ateşi kıs, sosu dök, 1 dakika ısıt; koyulaşırsa su ekle. Tavuğun içi beyaz olmalı. Kalan limonu sık."
+  ]
+}

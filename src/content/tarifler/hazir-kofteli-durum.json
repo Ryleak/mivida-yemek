@@ -1,0 +1,45 @@
+{
+  "ad": "Köfte dürüm",
+  "ozet": "Hazır köfteyle on beş dakikada.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kofte-hazir",
+      "miktar": 170
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 40
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra, sumakla ov. Domatesi dilimle, yeşilliği yıkayıp kurula.",
+    "Köfteyi orta-yüksek ateşte yağsız tavada her yüzü 4 dakika pişir. Birini böl: pembelik kalmasın.",
+    "Lavaşı tavanın üstünde 20 saniye ısıt.",
+    "Yoğurdu sür, yeşilliği, köfteyi, domatesi ve soğanı dizip sıkıca sar."
+  ]
+}

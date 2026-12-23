@@ -1,0 +1,47 @@
+{
+  "ad": "Bezelyeli tavuk",
+  "ozet": "Patatesli, salçalı tencere.",
+  "sure": 40,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 400
+    },
+    {
+      "urun": "patates",
+      "miktar": 250
+    },
+    {
+      "urun": "havuc",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Tavuğu kurula, tencerede yağla yüksek ateşte 5 dakika kızart. Doğranmış soğanı ekle, 3 dakika çevir.",
+    "Salçayı 1 dakika kavur. Küp doğranmış patates ve havucu, 2 su bardağı sıcak su ve tuzla ekle.",
+    "Kapağı kapat, kısık ateşte 15 dakika pişir. Bezelyeyi koy, 10 dakika daha pişir.",
+    "Patates çatalla ezilmeli, tavuk beyaz olmalı. Dereotu serp."
+  ]
+}

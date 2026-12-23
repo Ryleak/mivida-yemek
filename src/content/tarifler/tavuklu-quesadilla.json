@@ -1,0 +1,49 @@
+{
+  "ad": "Tavuklu mısırlı tortilla",
+  "ozet": "Peynirli, dışı çıtır.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 130
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 35
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 30
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 40
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Tavuğu küçük doğra, kurula. Biberi ince doğra, mısırı süz, cheddarı rendele.",
+    "Tavada yağı yüksek ateşte ısıt, tavuğu 5 dakika kızart. Biber, mısır, baharat ve tuzu ekle, 2 dakika çevir. Tavuk tam beyaz olmalı.",
+    "Tortillanın yarısına peynirin yarısını, harcı, kalan peyniri koy, katla.",
+    "Orta ateşte bastırarak her yüzünü 2 dakika kızart, üçgen kes."
+  ]
+}

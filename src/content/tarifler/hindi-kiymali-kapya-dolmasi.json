@@ -1,0 +1,49 @@
+{
+  "ad": "Hindi kıymalı kapya",
+  "ozet": "Yarım biberde, fırında.",
+  "sure": 45,
+  "porsiyon": 3,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 450
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 500
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 70
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 20
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Biberleri uzunlamasına ikiye böl, çekirdeklerini al, tepsiye diz.",
+    "Kıyma, rendelenmiş soğan, küçük doğranmış domatesin yarısı, galeta unu, kekik ve tuzu karıştır, biberlere doldur.",
+    "Kalan domatesi ve yağı üstüne koy, tepsiye yarım çay bardağı su dök. 28 dakika pişir.",
+    "Kaşarı serp, 6 dakika daha pişir. Harcın ortasını kes, pembe kalmasın."
+  ]
+}

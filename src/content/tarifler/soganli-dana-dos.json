@@ -1,0 +1,44 @@
+{
+  "ad": "Soğanlı dana döş",
+  "ozet": "Lif lif ayrılan et.",
+  "sure": 210,
+  "porsiyon": 6,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-gogus",
+      "miktar": 1300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 500
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 12
+    },
+    {
+      "urun": "kekik",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "defne",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, her yüzünü tuzla. Tencerede yağla her yüzünü 4 dakika koyu kahverengi olana kadar kızart, kenara al.",
+    "Soğanı yarım ay doğra, aynı tencerede 10 dakika yumuşat. Sarımsağı ve salçayı 1 dakika çevir.",
+    "Eti geri koy, 2 su bardağı sıcak su, kekik ve defneyi ekle. Kapağı kapat.",
+    "En kısık ateşte ya da 150 derece fırında 3 saat pişir. İki çatalla kolayca ayrılmıyorsa 20 dakika daha tut.",
+    "Eti didikle, soğanlı suyuna karıştır. Ertesi gün lavaşta ya da pilavda da yenir."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "ad": "Hünkârbeğendi",
+  "ozet": "Közlenmiş patlıcan püresinde et.",
+  "sure": 90,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 500
+    },
+    {
+      "urun": "patlican",
+      "miktar": 900
+    },
+    {
+      "urun": "sut",
+      "miktar": 250
+    },
+    {
+      "urun": "un",
+      "miktar": 25
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 30
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Eti kurula, tencerede tereyağının üçte biriyle 8 dakika kızart. Soğanı 3 dakika çevir, salçayı ve rendelenmiş domatesi ekle.",
+    "2 su bardağı sıcak su ve tuz koy, kısık ateşte 60 dakika, et dağılacak kadar yumuşayana kadar pişir.",
+    "Patlıcanları bıçakla del, 230 derece fırında 35 dakika közle. Kabuğunu soy, süzgeçte 5 dakika suyunu bırak, ince kıy.",
+    "Kalan tereyağında unu 2 dakika kavur. Soğuk sütü çırparak ekle, 3 dakikada koyulaştır. Patlıcanı ve kaşarı kat, tuzla.",
+    "Püreyi tabağa yay, eti suyuyla üstüne koy."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ad": "Pastırmalı sıcak humus",
+  "ozet": "Tereyağında pastırma, sıcak nohut ezmesi.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 350
+    },
+    {
+      "urun": "pastirma",
+      "miktar": 80
+    },
+    {
+      "urun": "tahin",
+      "miktar": 40
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Nohudu süz, durula. Tahin, limon suyu, sarımsak, yoğurt ve tuzla robotta pürüzsüz çek; koyuysa 2 kaşık su kat.",
+    "Humusu tavada kısık ateşte 2 dakika, karıştırarak ısıt, tabağa yay.",
+    "Aynı tavada tereyağını erit, pastırmayı her yüzü 30 saniye çevir; fazlası kurutur.",
+    "Pul biberi ekle, hemen humusun üstüne dök."
+  ]
+}

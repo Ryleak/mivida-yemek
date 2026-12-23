@@ -1,0 +1,45 @@
+{
+  "ad": "Biberli kıyma tavası",
+  "ozet": "Tek tavada, 15 dakikada.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "biber",
+      "miktar": 100
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince, biberleri şerit, domatesi küçük küp doğra.",
+    "Geniş tavayı yüksek ateşte 2 dakika ısıt. Yağı ve kıymayı koy, yay, 2 dakika dokunma; altı kızarınca ezerek 3 dakika kavur.",
+    "Soğanı ve biberleri ekle, 4 dakika çevir. Biberler yumuşasın ama dağılmasın.",
+    "Domatesi, tuzu ve pul biberi ekle, 4 dakika, domates suyunu salıp koyulaşana kadar pişir."
+  ]
+}

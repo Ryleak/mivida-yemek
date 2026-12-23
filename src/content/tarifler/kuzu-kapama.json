@@ -1,0 +1,47 @@
+{
+  "ad": "Kuzu kapama",
+  "ozet": "Marul ve taze soğanla, bahar yemeği.",
+  "sure": 95,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kuzu-kol",
+      "miktar": 1200
+    },
+    {
+      "urun": "marul",
+      "miktar": 500
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 20
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "un",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Kuzuyu iri parçala, kurula. Tencerede tereyağıyla 8 dakika, iki seferde kızart.",
+    "2 su bardağı sıcak su ve tuz koy, kapağı kapat, kısık ateşte 55 dakika pişir.",
+    "Havucu dilimle, taze soğanı ve marulu iri doğra. Önce havucu 10 dakika pişir, sonra marul ve soğanı etin üstüne kapat, 12 dakika daha tut.",
+    "Unu limon suyu ve biraz soğuk suyla aç, yemeğe karıştır, 2 dakika kaynat. Dereotunu serp."
+  ]
+}

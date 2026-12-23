@@ -1,0 +1,39 @@
+{
+  "ad": "Tavuklu firik pilavı",
+  "ozet": "İsli buğday, didiklenmiş tavuk.",
+  "sure": 50,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 800
+    },
+    {
+      "urun": "firik",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 2
+    },
+    {
+      "urun": "badem",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Butları tuzlu suda 30 dakika haşla, didikle, suyunu sakla. Firiği üç su yıka, taşını ayıkla.",
+    "Tencerede tereyağıyla ince doğranmış soğanı 4 dakika yumuşat, firiği ekle, 2 dakika çevir.",
+    "600 mililitre sıcak tavuk suyu, karabiber ve tuz koy. Kapağı kapat, kısık ateşte 25 dakika, su çekilene kadar pişir.",
+    "10 dakika demlendir. Tavuğu üstüne koy, bademi kuru tavada kavurup serp."
+  ]
+}

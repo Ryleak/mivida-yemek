@@ -1,0 +1,44 @@
+{
+  "ad": "Çerkez tavuğu",
+  "ozet": "Cevizli, soğuk yenir.",
+  "sure": 45,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 500
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 120
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 80
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 8
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Tavuğu soğanla suda, kısık ateşte 20 dakika haşla. İçi bembeyaz olunca çıkar, didikle, suyunu sakla.",
+    "Ekmeği tavuk suyuyla ıslat, sık. Ceviz ve sarımsakla robotta çek.",
+    "Azar azar tavuk suyu ekleyip akıcı bir ezme kıvamına getir, tuzla.",
+    "Sosun yarısını tavukla karıştır, tabağa yay, kalanını üstüne sür.",
+    "Yağı toz biberle 20 saniye ısıt, süzüp gezdir. Dolapta 1 saat dinlenirse tadı oturur."
+  ]
+}

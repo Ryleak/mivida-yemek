@@ -1,0 +1,45 @@
+{
+  "ad": "Biftekli kaşarlı sandviç",
+  "ozet": "İnce et, eriyen kaşar.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 130
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "biber",
+      "miktar": 50
+    },
+    {
+      "urun": "mantar",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Eti kâğıt inceliğinde dilimle; yarım saat dondurucuda beklemişse kolay kesilir. Soğan, biber ve mantarı ince doğra.",
+    "Tavada yağı ısıt, sebzeyi yüksek ateşte 5 dakika kızart, kenara it.",
+    "Eti boş yere yay, tuzla, 1 dakika dokunma, 1 dakika çevir. Sebzeyle karıştır.",
+    "Üstüne kaşarı koy, kapağı kapat, 1 dakika erit. Kızarmış ekmeğe doldur."
+  ]
+}

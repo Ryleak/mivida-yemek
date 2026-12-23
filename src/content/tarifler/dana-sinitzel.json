@@ -1,0 +1,41 @@
+{
+  "ad": "Dana şinitzel",
+  "ozet": "Dövülmüş biftek, çıtır kaplama.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 300
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 50
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 25
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Eti streç film arasında merdaneyle yarım santime kadar döv, tuzla.",
+    "Üç tabak hazırla: un, çırpılmış yumurta, galeta unu. Eti sırayla bula, fazlasını silkele, bastırma.",
+    "Yağı orta-yüksek ateşte ısıt; bir kırıntı atınca cızırdasın. Her yüzünü 2-3 dakika altın rengi olana kadar kızart.",
+    "Kâğıt havluya al, hemen tuzla. Limonla ye."
+  ]
+}

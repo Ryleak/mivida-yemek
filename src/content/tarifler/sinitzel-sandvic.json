@@ -1,0 +1,49 @@
+{
+  "ad": "Şinitzelli sandviç",
+  "ozet": "Dondurucudan, airfryer’la.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sinitzel",
+      "miktar": 150
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 30
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    },
+    {
+      "urun": "tursu",
+      "miktar": 20
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 25
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede 2 dakika ısıt. Donuk şinitzeli çözdürmeden koy.",
+    "10-12 dakika pişir, yarısında çevir. Ortasını kes: içi beyaz ve buharı tüten sıcaklıkta olmalı.",
+    "Son 1 dakikada üstüne cheddarı koy, ekmeği de yanında ısıt.",
+    "Yoğurdu hardalla karıştırıp ekmeğe sür. Marul, şinitzel, domates ve turşuyla kapat."
+  ]
+}

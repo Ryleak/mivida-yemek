@@ -62,7 +62,7 @@ describe('hafta menüsü', () => {
   it('protein ve süre seçimine uyar, yazılınca alışverişe düşer', () => {
     const l = haftaMenusu(serbest, BUGUN, 'Akşam', tarifler, { kaynak: 'balik' });
     expect(idler(l).every((x) => x?.startsWith('somon'))).toBe(true);
-    const hizli = haftaMenusu(serbest, BUGUN, 'Akşam', tarifler, { hizli: true });
+    const hizli = haftaMenusu(serbest, BUGUN, 'Akşam', tarifler, { sure: 15 });
     expect(new Set(idler(hizli))).toEqual(new Set(['tavuk1', 'somon1']));
     const alinacak = alisverisListesi(menuyuYaz(serbest, l), BUGUN);
     expect(alinacak.find((s) => s.urun === 'somon')?.miktar).toBe(1400);

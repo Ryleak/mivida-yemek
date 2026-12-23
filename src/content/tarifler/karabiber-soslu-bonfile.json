@@ -1,0 +1,41 @@
+{
+  "ad": "Karabiber soslu bonfile",
+  "ozet": "Lokanta tadı, tek tava.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 360
+    },
+    {
+      "urun": "tane-karabiber",
+      "miktar": 4
+    },
+    {
+      "urun": "krema",
+      "miktar": 60
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Karabiberi bardağın dibiyle iri kır. Bonfileyi 3 santim kalın iki parçaya böl, kurula, tuzla, karabiberi bastır.",
+    "Tavayı yüksek ateşte ısıt, tereyağının yarısını koy. Eti her yüzü 3-4 dakika kızart, tabağa al, dinlensin.",
+    "Kalan tereyağında çok ince doğranmış soğanı 2 dakika çevir. 3 kaşık su dök, tavanın dibini kazı.",
+    "Kremayı ve hardalı ekle, 1 dakika koyulaştır. Etin tabağa bıraktığı suyu da kat, etin üstüne dök."
+  ]
+}

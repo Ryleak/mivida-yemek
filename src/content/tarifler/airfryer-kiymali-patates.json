@@ -1,0 +1,45 @@
+{
+  "ad": "Airfryer kıymalı patates",
+  "ozet": "Kumpir gibi, kıymalı.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "patates",
+      "miktar": 600
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Patatesleri yıka, çatalla del, yağ ve tuzla ov. Airfryer'da 195 derecede 35-40 dakika, bıçak kolay girene kadar pişir.",
+    "O sırada kıymayı kızgın tavada soğanla 7 dakika kavur, salçayı ve 2 kaşık suyu ekle, 1 dakika pişir.",
+    "Patatesleri yar, içini çatalla kabart, kaşarı karıştır; sıcakken erir.",
+    "Kıymayı doldur, yoğurdu üstüne koy."
+  ]
+}

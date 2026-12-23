@@ -1,0 +1,45 @@
+{
+  "ad": "Tavuk ciğeri kavurma",
+  "ozet": "Ucuz, demirli, on beş dakika.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 340
+    },
+    {
+      "urun": "sogan",
+      "miktar": 150
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ciğerlerin yağını ve damarını ayıkla, ikiye böl, çok iyi kurula; ıslak ciğer yağ sıçratır.",
+    "Soğanı yarım ay, biberi iri doğra. Tavada yağın yarısıyla 5 dakika çevir, tabağa al.",
+    "Kalan yağı yüksek ateşte ısıt, ciğeri tek sıra 3 dakika kızart, çevir, 3-4 dakika daha pişir.",
+    "Sebzeyi, kimyonu, pul biberi ve tuzu ekle, 1 dakika çevir. Tavuk ciğeri tam pişmeli: kesince içi pembe olmamalı. Maydanozla ye."
+  ]
+}
