@@ -1,0 +1,48 @@
+{
+  "ad": "Airfryer mercimek dolgulu mantar",
+  "ozet": "Cevizli, tulum peynirli.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "mantar",
+      "miktar": 400
+    },
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 260
+    },
+    {
+      "urun": "tulum-peyniri",
+      "miktar": 40
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 25
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "İri mantarları nemli bezle sil, saplarını çıkar. Sapları ince kıy, mercimeği süz, durula, kurula.",
+    "Airfryer'ı 185 derecede 3 dakika ısıt. Mantarlara yağın yarısını sür, çukur yüzü altta tek kat diz, 5 dakika pişir; suyunu salar.",
+    "Mercimeği hafifçe ez. Mantar sapı, kıyılmış ceviz, taze soğan, ezilmiş sarımsak, kekik ve kalan yağla karıştır. Tulum tuzludur, ayrıca tuz atma.",
+    "Mantarları çevir, içindeki suyu dök. Harcı bastırarak doldur, tulum peynirini üstüne ufalayıp bastır.",
+    "9 dakika daha pişir. Mantar yumuşamış, peynirin üstü renk almış olmalı."
+  ]
+}

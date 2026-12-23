@@ -1,0 +1,46 @@
+{
+  "ad": "Tavuk ciğerli ılık salata",
+  "ozet": "Balzamik tavada koyulur, salatanın sosu olur.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 320
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 120
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 120
+    },
+    {
+      "urun": "balzamik",
+      "miktar": 20
+    },
+    {
+      "urun": "bal",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Yeşilliği yıka, kurula, domatesi ikiye böl, tabaklara yay.",
+    "Ciğerin damarını ve yeşil lekeli yerini kes, iri lobları ikiye ayır. Yıkama, kağıt havluyla kurula. Değdiği yeri sıcak köpüklü suyla yıka.",
+    "Ekmeği küp doğra, tavada yağın üçte biriyle 2 dakika kızart, kenara al.",
+    "Kalan yağı ısıt. Ciğeri tek sıra koy, 3 dakika elleme, çevir, 3 dakika daha pişir. En kalın parçayı kes: içi pembe kalmasın, suyu berrak olsun.",
+    "Ateşi kıs, balzamiği, balı ve tuzu ekle, 1 dakika çevir. Ciğeri sosuyla salataya dök, ekmekleri serp."
+  ]
+}

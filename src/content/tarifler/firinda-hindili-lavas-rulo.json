@@ -1,0 +1,50 @@
+{
+  "ad": "Hindili pırasalı lavaş rulo",
+  "ozet": "Yufka açmadan börek tadı.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 280
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "pirasa",
+      "miktar": 150
+    },
+    {
+      "urun": "labne",
+      "miktar": 70
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "muskat",
+      "miktar": 1
+    },
+    {
+      "urun": "corek-otu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Pırasayı ince halka doğra, bol suda yıkayıp süz. Hindiyi yarım santimlik kısa şeritlere kes; tahtayı sıcak köpüklü suyla yıka.",
+    "Tavada yağın yarısıyla pırasayı 3 dakika çevir. Hindiyi ve tuzu ekle, 5 dakika, pembesi ve suyu kalmayana kadar pişir.",
+    "Ateşten al, labneyi ve muskatı karıştır. Harcı lavaşlara yay, sıkıca sar, her ruloyu üçe böl.",
+    "Yumurtayı kalan yağla çırp. Ruloların altına ve üstüne sür, çörek otunu serp.",
+    "Kağıtlı tepside 10-12 dakika pişir. Üstü altın renkte, yumurta tamamen pişmiş olmalı."
+  ]
+}

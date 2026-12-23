@@ -1,0 +1,44 @@
+{
+  "ad": "Pastırmalı taze incir salatası",
+  "ozet": "Yaz sonunun tatlı tuzlu tabağı.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "pastirma",
+      "miktar": 100
+    },
+    {
+      "urun": "incir",
+      "miktar": 240
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "İncirleri nazikçe yıka, kurula, sapını kesip dörde böl. Rokayı yıka, suyunu iyice süz.",
+    "Pastırma dilimlerini elinle iri parçalara ayır. Çemeni ağır geliyorsa kenarını bıçakla sıyır.",
+    "Rokayı iki tabağa yay. İncirleri ve pastırmayı aralıklı yerleştir.",
+    "Beyaz peyniri ufala, cevizi iri kır, üstlerine dağıt.",
+    "Zeytinyağı ile nar ekşisini karıştırıp gezdir. Pastırma ve peynir tuzludur, tuz ekleme."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Tavuk kıymalı limonlu pırasa",
+  "ozet": "Az pirinçli, sulu ev yemeği.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "pirasa",
+      "miktar": 400
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 50
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Pırasayı boyuna yar, katlarının arasını yıka, 1 santim dilimle. Havucu ince halka kes, pirinci yıka.",
+    "Tencerede yağı ısıt. Tavuk kıymasını iri parçalar halinde 5 dakika kavur, pembeliği gitsin. Kıymanın değdiği yeri köpüklü sıcak suyla yıka.",
+    "Havucu ve pırasayı ekle, tuzla, 3 dakika çevirerek söndür.",
+    "Pirinci ve 350 ml sıcak suyu kat. Kaynayınca kıs, kapaklı 13 dakika, pirinç yumuşayana kadar pişir.",
+    "Limon suyunu karıştır, ocak kapalı 2 dakika beklet. Ilık da yenir."
+  ]
+}

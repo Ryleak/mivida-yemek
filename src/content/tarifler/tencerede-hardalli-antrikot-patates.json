@@ -1,0 +1,44 @@
+{
+  "ad": "Hardallı antrikot ve patates tenceresi",
+  "ozet": "Patates etin bıraktığı tatta pişer.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 320
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "hardal",
+      "miktar": 20
+    },
+    {
+      "urun": "worcestershire",
+      "miktar": 10
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Patatesi soy, 1 santim küp doğra. Antrikotun kalın yağını ayır, eti liflere dik, yarım santim şeritlere kes. Tahtayı köpüklü sıcak suyla yıka.",
+    "Tencerede yağı yüksek ateşte ısıt, eti iki seferde toplam 4 dakika kızart, tabağa al.",
+    "Patatesi ve biberiyeyi aynı tencerede 3 dakika çevir. 200 ml sıcak su ve tuz ekle, dipteki kızarığı kazı.",
+    "Kapaklı 11 dakika, patates yumuşayana kadar pişir. Kapağı aç, suyu azalana kadar 2 dakika kaynat.",
+    "Hardalı ve worcestershire sosunu karıştır, eti suyuyla geri koy, 1-2 dakika ısıt; içi kırmızı kalmasın. Taze soğanı doğrayıp serp."
+  ]
+}

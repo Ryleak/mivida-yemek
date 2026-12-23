@@ -1,0 +1,44 @@
+{
+  "ad": "Kıymalı patlıcanlı bulgur pilavı",
+  "ozet": "Patlıcan küçük doğranır, bulgurla yumuşar.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "bulgur",
+      "miktar": 130
+    },
+    {
+      "urun": "patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "isot",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Patlıcanı alacalı soy, 1,5 santim küp doğra. Domatesi küçük kes, sarımsağı ez.",
+    "Geniş tencerede yağı kızdır, patlıcanı 5 dakika çevir, kenarları renk alsın.",
+    "Kıymayı ekle, ezerek 5 dakika kavur; pembesi gitsin. Sarımsağı, isotu, domatesi ve tuzu kat, 1 dakika çevir.",
+    "Bulguru ve 230 ml kaynar suyu ekle. Kaynayınca kıs, kapaklı 10 dakika pişir.",
+    "Kapağın altına temiz bez ser, ocak kapalı 5 dakika demle. Ezmeden karıştır."
+  ]
+}

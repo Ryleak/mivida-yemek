@@ -1,0 +1,48 @@
+{
+  "ad": "Minik tavuk köfteli domatesli makarna",
+  "ozet": "Köfte, sos ve makarna aynı tencerede.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "makarna",
+      "miktar": 130
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 2
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Tavuk kıymasını galeta unu, ezilmiş sarımsağın yarısı ve tuzla karıştır. Islak elle 2,5 santimlik 14 köfte yap.",
+    "Elini, kabı ve tezgahı sıcak köpüklü suyla yıka. Tencerede yağı ısıt, köfteleri 5 dakika çevirerek kızart.",
+    "Kalan sarımsağı, domatesi, kuru fesleğeni ve 400 ml kaynar suyu ekle, kaynat.",
+    "Kısa makarnayı sıvının içine it, kapağı aralık bırak. 11-12 dakika, dibi tutmasın diye arada karıştırarak pişir; koyulaşırsa az sıcak su kat.",
+    "Bir köfteyi böl, içi tamamen beyaz olmalı. 2 dakika dinlendir, parmesanı rendele."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Zahterli yoğurtlu tavuk, sıcak bazlama",
+  "ozet": "Yoğurt kaplaması ızgarada benek benek kızarır.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 340
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "zahter",
+      "miktar": 6
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "bazlama",
+      "miktar": 1
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Fırının ızgarasını en yüksek ayarda ısıt. Yoğurdun yarısını zahter, ezilmiş sarımsak, limon suyu, yağ ve tuzla karıştır.",
+    "Tavuk parçaları 2 santimi geçmesin, büyükleri böl. Kurulayıp yoğurda bula, 5 dakika beklet.",
+    "Tel ızgaraya aralıklı diz, altına kağıt serili tepsi koy. Çiğ etin değdiği her şeyi sıcak köpüklü suyla yıka.",
+    "Üstten ikinci rafta 7 dakika pişir, çevir, 5-6 dakika daha tut. Kenarı koyulaşmalı, içinde pembelik kalmamalı.",
+    "Salatalık ve domatesi doğra, tuzla. Bazlamayı 1 dakika ısıtıp ikiye böl. Tavuğu kalan yoğurt ve salatayla üstüne koy."
+  ]
+}

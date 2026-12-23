@@ -1,0 +1,46 @@
+{
+  "ad": "Fırında zeytinli dil balığı",
+  "ozet": "İnce fileto, domates ve zeytin.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dil-baligi",
+      "miktar": 380
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 200
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesleri ikiye böl, zeytinlerin çekirdeğini çıkarıp iri kıy.",
+    "Domatesi, zeytini, yağın yarısını ve kuru fesleğeni tepside karıştır, üst rafta 3 dakika pişir.",
+    "Dil balığı filetolarını kurula. 1 santimi geçmeyen parçaları domateslerin arasına tek kat yerleştir. Kalan yağı sür, çok az tuzla.",
+    "Orta rafta 5-6 dakika, çevirmeden pişir. Çatalla bastırınca lif lif ayrılmalı, ortası saydam kalmamalı.",
+    "Limon suyunu gezdir. Tepside kalan sosu ekmekle sıyır."
+  ]
+}

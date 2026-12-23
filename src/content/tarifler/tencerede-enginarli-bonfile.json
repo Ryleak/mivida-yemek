@@ -1,0 +1,48 @@
+{
+  "ad": "Enginarlı bezelyeli bonfile",
+  "ozet": "Dereotlu ve limonlu, donuk enginarla.",
+  "sure": 29,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 320
+    },
+    {
+      "urun": "donuk-enginar",
+      "miktar": 300
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 120
+    },
+    {
+      "urun": "arpacik-sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "un",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Arpacık soğanları soy, ikiye böl. Bonfileyi 1 santim kalın, lokmalık şeritlere kes, kurula, tuzla. Tahtayı ve elini köpüklü sıcak suyla yıka.",
+    "Tencerede yağın yarısını kızdır, eti 3 dakika kızart, tabağa al.",
+    "Kalan yağla soğanı 3 dakika çevir. Unu serp, 250 ml sıcak suyu ve limon suyunu karıştırarak dök.",
+    "Enginarı donuk halde dörde bölünmüş olarak ekle, tuzla. Kapaklı 10 dakika pişir, bezelyeyi kat, 5 dakika daha tut.",
+    "Enginara bıçak rahat girince eti suyuyla geri koy, 2 dakika ısıt; ortası kırmızı kalmasın. Dereotunu kıyıp serp."
+  ]
+}

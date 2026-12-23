@@ -1,0 +1,38 @@
+{
+  "ad": "Fırında kavurmalı mantar kapağı",
+  "ozet": "Büyük mantarın içi et dolar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 180
+    },
+    {
+      "urun": "mantar",
+      "miktar": 350
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. İri mantarları nemli bezle sil, saplarını çıkarıp ince kıy.",
+    "Kapakları çukur yüzü alta gelecek biçimde tepsiye diz, orta rafta 4 dakika pişir.",
+    "Bu arada kavurmanın donmuş yağını sıyır, etini küçük didikle. Mantar sapı ve pul biberle karıştır. Kavurma tuzludur, tuz ekleme.",
+    "Kapakları çevir, içinde biriken suyu dök. Harcı doldur, rendelenmiş kaşarı üstüne koy.",
+    "5 dakika daha pişir; harç iyice ısınsın, peynir kızarsın. Kıyılmış maydanozla ye."
+  ]
+}

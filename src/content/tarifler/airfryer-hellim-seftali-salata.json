@@ -1,0 +1,40 @@
+{
+  "ad": "Airfryer hellim ve şeftali salatası",
+  "ozet": "Tuzlu, tatlı, rokalı.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "hellim",
+      "miktar": 160
+    },
+    {
+      "urun": "seftali",
+      "miktar": 200
+    },
+    {
+      "urun": "roka",
+      "miktar": 80
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "balzamik",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 195 derecede 3 dakika ısıt. Hellimi 1 santim dilimle, kağıt havluyla kurula.",
+    "Şeftaliyi 8 dilime ayır. Hellim ve şeftaliye yağın yarısını sür, sepete tek kat diz.",
+    "8 dakika pişir, yarısında çevir. Hellim altın rengi alsın, şeftali dağılmasın.",
+    "Rokayı balzamik ve kalan yağla karıştır, kırılmış cevizi serp.",
+    "Hellimi sıcakken üstüne koy; soğursa sertleşir. Hellim tuzludur, salataya tuz ekleme."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ad": "Fıstık soslu hindi kıymalı pirinç eriştesi",
+  "ozet": "Sos, eriştenin sıcak suyuyla açılır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "pirinc-eriste",
+      "miktar": 120
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 30
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "aycicek-yagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Erişteyi derin kaba koy, üstünü kaynar suyla ört, paketteki süre kadar, 5-6 dakika beklet.",
+    "Havucu soyacakla ince şeritlere ayır, sarımsağı ez.",
+    "Tencerede yağı yüksek ateşte ısıt, hindi kıymasını dağıtarak 6 dakika kavur. Hiç pembe yer kalmasın.",
+    "Sarımsağı ve havucu ekle, 2 dakika çevir. Fıstık ezmesini, soya sosunu ve eriştenin suyundan 80 ml kat, sosu 1 dakika koyulaştır.",
+    "Erişteyi süz, tencerede 1 dakika sosla çevir. Soya sosu tuzludur, tatmadan tuz atma. Misket limonunu sık. Çiğ etin değdiği yeri köpüklü sıcak suyla yıka."
+  ]
+}

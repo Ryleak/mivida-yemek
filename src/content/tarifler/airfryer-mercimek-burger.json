@@ -1,0 +1,58 @@
+{
+  "ad": "Airfryer mercimek burger",
+  "ozet": "Etsiz, dışı çıtır, içi yumuşak.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 380
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 2
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "marul",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Mercimeği süz, durula, kağıt havluyla iyice kurula. Soğanı rendele, suyunu sık.",
+    "Mercimeğin yarısını çatalla ez. Kalan mercimek, soğan, yumurta, galeta unu, kimyon ve tuzla karıştır, 5 dakika beklet; galeta suyu çeker.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Harçtan 2 santim kalınlıkta 2 köfte yap, iki yüzüne yağ sür.",
+    "Sepete tek kat koy, 14 dakika pişir, 8. dakikada geniş spatulayla çevir. Ortası katılaşmış ve sıcak olmalı.",
+    "Hamburger ekmeğini kesik yüzü üstte 1 dakika ısıt. Süzme yoğurt, marul, domates ve köfteyle doldur."
+  ]
+}

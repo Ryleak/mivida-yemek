@@ -1,0 +1,52 @@
+{
+  "ad": "Kayısılı tavuk but ve kuskus",
+  "ozet": "Tarçınlı, hafif tatlı, bademli.",
+  "sure": 29,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 340
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 110
+    },
+    {
+      "urun": "kuru-kayisi",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Soğanı ve havucu ince dilimle, kayısıları dörde böl. Kemiksiz butu 3 santim parçala, tuz, kimyon ve tarçınla ov. Tahtayı ve elini köpüklü sıcak suyla yıka.",
+    "Tencerede yağı ısıt, tavuğun her yüzünü toplam 6 dakika kızart. Soğanı ve havucu ekle, 2 dakika çevir.",
+    "Kayısıyı ve 250 ml sıcak suyu kat. Kapağı ört, orta kısık ateşte 11 dakika pişir. Tavuğun suyu berrak aksın, içi pembe olmasın.",
+    "Kuskusu yemeğin suyuna serp, sıvının altında kalsın. Ocağı kapat, kapaklı 5 dakika beklet.",
+    "Bademi iri kıy, kuskusu çatalla kabartıp üstüne serp."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ad": "Ekmek üstü tavuk ciğeri ezmesi",
+  "ozet": "Labneyle yumuşar, turşuyla açılır.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 320
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "labne",
+      "miktar": 50
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 120
+    },
+    {
+      "urun": "tursu",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra. Ciğerin damarlarını ayır, yıkamadan kurula, eş boyda parçalara böl. Tahtayı ve elini sıcak köpüklü suyla yıka.",
+    "Tavada tereyağıyla soğanı orta ateşte 5 dakika yumuşat.",
+    "Ciğeri ve kekiği ekle, 7 dakika çevirerek pişir. Parçaları kes: hiçbirinin içi pembe kalmasın, suyu berrak aksın.",
+    "3 dakika ılıt. Labne, tuz ve karabiberle robottan geçir; pürüzlü sevenler çatalla ezsin.",
+    "Ekmeği silinmiş tavada kızart. Ezmeyi kalın sür, doğranmış turşuyla ye. Artanı kapalı kapta dolaba koy, ertesi gün bitir."
+  ]
+}

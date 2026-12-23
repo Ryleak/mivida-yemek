@@ -1,0 +1,43 @@
+{
+  "ad": "Kaşarlı ve lorlu açık simit",
+  "ozet": "Bayatlayan simidi kurtarır.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "simit",
+      "miktar": 1
+    },
+    {
+      "urun": "lor",
+      "miktar": 120
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "corek-otu",
+      "miktar": 2
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Simidi yatay ikiye ayır, kesik yüzleri üste gelecek biçimde tepsiye koy.",
+    "Kapya biberi küçük küp doğra, dereotunu kıy. İkisini lorla karıştır; simit ve kaşar tuzlu olduğu için tuz atma.",
+    "Lorlu karışımı simitlerin üstüne sür. Rendelenmiş kaşarı ve çörek otunu serp.",
+    "7-8 dakika, kaşar eriyip kenarlar çıtırlaşana kadar pişir. Dilimlenmiş salatalıkla ye."
+  ]
+}

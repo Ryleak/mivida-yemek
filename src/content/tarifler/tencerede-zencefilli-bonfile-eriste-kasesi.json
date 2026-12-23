@@ -1,0 +1,48 @@
+{
+  "ad": "Zencefilli et sulu bonfile ve erişte",
+  "ozet": "İnce et kaynar suda bir dakikada pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 300
+    },
+    {
+      "urun": "pirinc-eriste",
+      "miktar": 120
+    },
+    {
+      "urun": "mantar",
+      "miktar": 150
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 10
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "et-suyu-tablet",
+      "miktar": 1
+    },
+    {
+      "urun": "aci-sos",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda kaynattığın 900 ml suyu et suyu tableti, dilimlenmiş zencefil ve soya sosuyla tencereye al, kapaklı kaynat.",
+    "Bonfileyi liflere dik, 2-3 milim incelikte dilimle. Tahtayı köpüklü sıcak suyla yıka, mantarı ve taze soğanı ince doğra.",
+    "Mantarı kaynayan suya at, 3 dakika pişir. Erişteyi ekle, paketteki süre kadar, yaklaşık 4 dakika tut.",
+    "Eti dilim dilim suya bırak, 1-2 dakika, kırmızılığı kalmayana kadar kaynat. Uzatırsan sertleşir.",
+    "Kâselere böl, taze soğan ve acı sosu ekle. Tablet ve soya sosu tuzludur, ayrıca tuz gerekmez."
+  ]
+}

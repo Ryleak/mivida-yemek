@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer barbekülü kelebek tavuk",
+  "ozet": "Yanında yoğurtlu lahana salatası.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "barbeku-sos",
+      "miktar": 40
+    },
+    {
+      "urun": "fume-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "lahana",
+      "miktar": 200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Lahanayı ince kıy, havucu rendele; yoğurt, hardal ve tuzla karıştır.",
+    "Tavuğu yıkamadan yatay ikiye aç, 1 santim kalınlığa getir. Füme paprika, yağ ve tuz sür. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
+    "Tavuğu üst üste bindirmeden koy, 6 dakika pişir, çevir.",
+    "Barbekü sosu üstüne sür, 3 dakika daha pişir. Sos başta konursa şekeri yanar.",
+    "En kalın yerini kes; içi pembe olmamalı, suyu berrak akmalı. Lahana salatasıyla ye."
+  ]
+}

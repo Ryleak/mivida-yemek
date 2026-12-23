@@ -1,0 +1,44 @@
+{
+  "ad": "Zerdeçallı tavuk butlu bezelyeli pilav",
+  "ozet": "Pirinç tavuğun yağında kavrulur, tek tencere.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 320
+    },
+    {
+      "urun": "basmati",
+      "miktar": 140
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 100
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zerdecal",
+      "miktar": 2
+    },
+    {
+      "urun": "tavuk-bulyon",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Kemiksiz butu 2 santim parçalara kes, soğanı ince kıy. Basmati pirinci süzgeçte suyu durulana kadar yıka. Isıtıcıda su kaynat.",
+    "Tencerede yağı ısıt, tavuğu 5 dakika kızart. Çiğ tavuğun değdiği tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
+    "Soğanı ve zerdeçalı ekle, 2 dakika çevir. Pirinci kat, 1 dakika daha kavur.",
+    "Bezelyeyi, bulyonu ve 260 ml kaynar suyu ekle. Bulyon tuzludur, tuzu az at. Kaynayınca ateşi en kısığa al, kapaklı 11 dakika pişir.",
+    "Ocağı kapat, kapağı açmadan 6 dakika demle. En iri tavuk parçasını kes, içi pembe olmamalı. Alttan üste karıştır."
+  ]
+}

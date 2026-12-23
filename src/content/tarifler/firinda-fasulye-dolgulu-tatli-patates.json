@@ -1,0 +1,52 @@
+{
+  "ad": "Fasulye dolgulu tatlı patates",
+  "ozet": "Dilimler ince, bütün patates kadar beklemezsin.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tatli-patates",
+      "miktar": 320
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 340
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 60
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 45
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "fume-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Tatlı patatesi iyice yıka, soymadan boyuna 1 santimlik dilimle, yağ ve tuzla ovup tepsiye diz.",
+    "17 dakika pişir, yarısında çevir. Bıçak ortasına kolay girmeli.",
+    "Fasulyeyi ve mısırı süz, durula. Fasulyenin yarısını ez; mısır, kimyon, paprika ve az tuzla karıştır.",
+    "Harcı dilimlerin üstüne yay, rendelenmiş cheddarı serp. 5-6 dakika, fasulye ısınıp peynir eriyene kadar pişir.",
+    "Yoğurdu misket limonunun suyuyla karıştırıp üstüne gezdir."
+  ]
+}

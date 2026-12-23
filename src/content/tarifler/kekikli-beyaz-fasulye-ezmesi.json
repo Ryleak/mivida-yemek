@@ -1,0 +1,48 @@
+{
+  "ad": "Kekikli beyaz fasulye ezmesi",
+  "ozet": "Humusa kardeş, tahinsiz meze.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 18
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "havuc",
+      "miktar": 150
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "tam-tahilli-kraker",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Beyaz fasulyeyi süz, bol suyla durula. Süsleme için bir kaşığını ayır.",
+    "Kalan fasulyeyi sarımsak, limon suyu, tuz ve yağın üçte ikisiyle blenderdan geçir. Koyuysa birer kaşık soğuk su ekle.",
+    "Havucu soy. Havucu ve salatalığı parmak kalınlığında çubuklara kes.",
+    "Ezmeyi tabağa al, kaşığın tersiyle ortasını çukurlaştır. Kalan yağı, kekiği ve ayırdığın taneleri ortaya koy.",
+    "Sebze çubukları ve krakerle ye. Artanı kapalı kapta dolapta 2 gün saklanır."
+  ]
+}

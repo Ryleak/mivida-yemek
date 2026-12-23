@@ -1,0 +1,48 @@
+{
+  "ad": "Nohut salatalı kıtır sandviç",
+  "ozet": "Kereviz sapı ve turşuyla, etsiz.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 160
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "kereviz-sapi",
+      "miktar": 60
+    },
+    {
+      "urun": "tursu",
+      "miktar": 40
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Konserve nohudu süz, durula. Geniş kapta çatalla kabaca ez; yarısı tane kalsın.",
+    "Kereviz sapını ve turşuyu çok küçük, taze soğanı ince doğra.",
+    "Yoğurt, hardal ve zeytinyağını nohuda kat. Sebzeleri ekleyip karıştır, tadına bakıp az tuz koy; turşu zaten tuzludur.",
+    "Karışımı ekmek dilimlerinin yarısına kalınca yay, kalan dilimleri kapat.",
+    "Hafifçe bastırıp ikiye kes. Artan nohut salatası kapalı kapta dolapta 2 gün durur."
+  ]
+}

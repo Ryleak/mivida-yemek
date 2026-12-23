@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer pide arası baharatlı kıyma",
+  "ozet": "Kıyma pidenin içinde pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "pide",
+      "miktar": 1
+    },
+    {
+      "urun": "sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "yenibahar",
+      "miktar": 1
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 185 derecede ısıtmaya başla. Soğanı rendele, suyunu sık. Maydanozu kıy.",
+    "Kıymayı soğan, maydanoz, yenibahar, kimyon ve tuzla 1 dakika yoğur.",
+    "Pideyi yatay ikiye aç, kıymayı yarım santim kalınlıkta kenara kadar yay, kapat, bastır, 6 parçaya kes. Dışına yağ sür. Elini, tahtayı ve kabı köpüklü sıcak suyla yıka.",
+    "Parçaları tek kat diz, 9 dakika pişir, 5. dakikada çevir.",
+    "Ortadaki parçayı arala; kıyma pembe olmamalı, gerekirse 1 dakika daha tut. Yoğurtla ye."
+  ]
+}

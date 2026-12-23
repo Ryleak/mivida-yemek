@@ -1,0 +1,42 @@
+{
+  "ad": "Airfryer mısır unlu hamsi",
+  "ozet": "Koku az, yağ az.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hamsi-fileto",
+      "miktar": 340
+    },
+    {
+      "urun": "misir-unu",
+      "miktar": 45
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Hamsi filetolarını kağıt havluyla kurula, tuzla.",
+    "Mısır ununu geniş bir tabağa yay, hamsileri iki yüzüne bastırarak bula, fazlasını silkele.",
+    "Sepeti yağla, balıkları derisi altta tek kat diz, kalan yağı üstlerine sür. Kuru un kalmasın, yağsız un beyaz kalır.",
+    "7 dakika, kenarları kızarana kadar pişir; çevirme, dağılır. Balık opak olmalı, lif lif ayrılmalı.",
+    "Soğanı ince dilimle, roka ve limonla balığın yanına koy."
+  ]
+}

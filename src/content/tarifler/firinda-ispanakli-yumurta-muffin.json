@@ -1,0 +1,40 @@
+{
+  "ad": "Ispanaklı yumurta muffinleri",
+  "ozet": "Unsuz, elde yenir, ertesi güne kalır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 50
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt. Muffin kalıbının 6 gözünü zeytinyağıyla iyice yağla.",
+    "Ispanağı yıka, kurula, ince kıy. Kapya biberi yarım santimlik küp, taze soğanı ince halka doğra.",
+    "Yumurtaları karabiberle çırp. Beyaz peyniri ufala, sebzelerle birlikte kat. Peynir tuzluysa tuz ekleme.",
+    "Karışımı gözlere dörtte üçüne kadar paylaştır. 16-18 dakika, ortası sallanmayana kadar pişir.",
+    "2 dakika beklet, kenarlarını bıçakla gevşetip çıkar. Kalanı soğuyunca kapalı kapta dolaba kaldır, iki gün içinde ye."
+  ]
+}

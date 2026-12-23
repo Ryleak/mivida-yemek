@@ -1,0 +1,46 @@
+{
+  "ad": "Hindi fümeli lahana salatalı sandviç",
+  "ozet": "Kıtır lahana, hardallı yoğurt.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 200
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 160
+    },
+    {
+      "urun": "lahana",
+      "miktar": 150
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Lahanayı bıçakla çok ince kıy, havucu rendele. Limon suyu ve bir çimdik tuzla 1 dakika ov, 3 dakika beklet.",
+    "Lahananın saldığı suyu sık. Süzme yoğurt ve hardalı ekleyip karıştır.",
+    "Ekmek dilimlerinin yarısına hindi fümeyi kat kat, havalı biçimde koy.",
+    "Üstüne lahana salatasını kalınca yay, öteki dilimleri kapat, elinle hafifçe bastır.",
+    "Çapraz kesip hemen ye. Yanında götüreceksen salatayı ayrı kapta soğuk taşı."
+  ]
+}

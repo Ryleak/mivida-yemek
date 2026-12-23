@@ -1,0 +1,42 @@
+{
+  "ad": "Kavurmalı pırasa dürümü",
+  "ozet": "Tatlı pırasa, tuzlu kavurma, limon.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 210
+    },
+    {
+      "urun": "pirasa",
+      "miktar": 280
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Pırasayı boyuna yar, katlarının arasını akan suda yıka, yarım santim doğra. Havucu ince şerit kes.",
+    "Kavurmanın yağından 1 kaşığı tavada erit. Pırasayı ve havucu orta ateşte 3 dakika çevir.",
+    "50 ml su ekle, kapağı kapalı 7 dakika, pırasa yumuşayana kadar pişir.",
+    "Kavurmayı parçala, pul biberle tavaya kat. Kapaksız 4 dakika, su kalmayıp et iyice ısınana kadar çevir.",
+    "Limon suyunu sık. Kavurma tuzludur, tatmadan tuz atma. Lavaşlara böl, sıkıca sar."
+  ]
+}

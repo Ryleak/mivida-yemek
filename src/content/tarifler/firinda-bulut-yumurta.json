@@ -1,0 +1,36 @@
+{
+  "ad": "Parmesanlı bulut yumurta",
+  "ozet": "Akı köpük olur, sarısı ortaya oturur.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 10
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Yumurtaların akını ve sarısını ayır; sarıları dört küçük kapta tut.",
+    "Akları bir tutam tuzla mikserde 3 dakika, kap eğilince akmayana kadar çırp. Rendelenmiş parmesanı ve kıyılmış taze soğanı ezmeden kat.",
+    "Pişirme kağıtlı tepsiye 4 yığın yap, ortalarını kaşıkla çukurlaştır. 4 dakika pişir.",
+    "Çukurlara birer sarı bırak, ekmek dilimlerini boş köşeye koy. 4-5 dakika daha, sarının dışı katılaşana kadar tut.",
+    "Bulutları kızarmış ekmeğin üstüne al, dilimlenmiş domatesle ye."
+  ]
+}

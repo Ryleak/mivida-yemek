@@ -1,0 +1,46 @@
+{
+  "ad": "Fırında çıtır kırıntılı karides",
+  "ozet": "Sarımsaklı tereyağı, limonlu galeta.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "donuk-karides",
+      "miktar": 360
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 45
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "yesillik",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Ayıklanmış karidesi bir gece önce dolapta çözdür, süz ve kağıt havluyla iyice kurula.",
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Tereyağını fırın kabında aynı sürede erit, kabı çıkar.",
+    "Yağın yarısını galeta unu, ezilmiş sarımsak ve kıyılmış maydanozla karıştır. Karidesleri kapta kalan yağa bula, tek kat yay, az tuzla.",
+    "Kırıntıyı üstlerine serp. Orta rafta 6-7 dakika pişir. Karides pembe ve dolgun olmalı, gri ya da saydam yer kalmamalı.",
+    "Limon suyunu sık, yeşillikle birlikte ye."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ad": "Brokolili soyalı tavuk yüreği",
+  "ozet": "Susamlı, bol soslu, pilavsız doyurur.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-yurek",
+      "miktar": 340
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 250
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 25
+    },
+    {
+      "urun": "bal",
+      "miktar": 8
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "susam",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Yüreklerin üstündeki yağı ve damarı kes, boyuna ikiye böl, yıkamadan kurula. Bıçağı ve tahtayı sıcak köpüklü suyla yıka.",
+    "Brokoliyi küçük çiçeklere ayır, zencefili ve sarımsağı rendele. Soya sosunu, balı ve 2 kaşık suyu karıştır.",
+    "Tavayı yüksek ateşte ısıt, yağla yürekleri tek sıra koy, 5 dakika çevirerek kızart.",
+    "Brokoliyi ve 50 ml suyu ekle, kapağı kapat, 3 dakika buharda pişir. Kapağı aç; yüreğin içinde pembelik kalmamış olmalı.",
+    "Zencefili, sarımsağı ve sosu dök, 1 dakika, sos parlayana kadar çevir. Susam serp; soya sosu tuzludur, tuz ekleme."
+  ]
+}

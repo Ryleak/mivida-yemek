@@ -1,0 +1,48 @@
+{
+  "ad": "Hindili biberli beyaz fasulye",
+  "ozet": "Hazır fasulyeyle, sirkeli sıcak yemek.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 240
+    },
+    {
+      "urun": "carliston",
+      "miktar": 100
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "sirke",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi süz, durula. Çarliston biberi halka doğra, domatesleri ikiye böl, sarımsağı ez.",
+    "Hindiyi ayrı tahtada, liflere dik, yarım santim şeritlere kes. Sonra tahtayı ve elini köpüklü sıcak suyla yıka.",
+    "Tencerede yağı kızdır, hindiyi tuz ve kimyonla 4 dakika çevir.",
+    "Biberi, sarımsağı ve domatesi ekle, 3 dakika kapaksız pişir; domates ezilip su bıraksın.",
+    "Fasulyeyi ve 50 ml suyu kat, 3 dakika kaynat. Hindinin içinde pembelik kalmasın. Sirkeyi son anda gezdir."
+  ]
+}

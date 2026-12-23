@@ -1,0 +1,46 @@
+{
+  "ad": "Tavada hellim, sıcak üzüm ve semizotu",
+  "ozet": "Üzüm tavada çatlar, suyu sos olur.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hellim",
+      "miktar": 220
+    },
+    {
+      "urun": "uzum",
+      "miktar": 150
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 150
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Hellimi yarım santim dilimle, soğuk suda çalkala, kurula; fazla tuzu gider.",
+    "Semizotunu ve naneyi bol suda yıka, kurula, tabaklara böl. Üzümü yıka, ikiye kes, çekirdeği varsa çıkar.",
+    "Yapışmaz tavayı orta ateşte yağsız ısıt. Hellimi diz, her yüzünü 2 dakika, altın rengi olana kadar kızart, al.",
+    "Üzümü ve bademi aynı tavada 2 dakika çevir; üzüm yumuşayıp suyunu salsın. Limon suyunu kat, ateşi kapat.",
+    "Hellimi semizotunun üstüne koy, üzümü suyuyla dök, zeytinyağı gezdir. Hellim tuzludur, salataya tuz atma."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Kimyonlu kuzu kıymalı pirinç eriştesi",
+  "ozet": "Kıtır lahana, bol kimyon, acı biber.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "pirinc-eriste",
+      "miktar": 100
+    },
+    {
+      "urun": "lahana",
+      "miktar": 200
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 4
+    },
+    {
+      "urun": "pul-biber-aci",
+      "miktar": 2
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "sirke",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Pirinç eriştesini derin kaba koy, üstünü kaynar suyla ört, 6 dakika ya da paketteki süre kadar beklet, süz.",
+    "O sırada lahanayı ince şerit, taze soğanı 4 santim boyunda doğra, sarımsağı ez.",
+    "Tavayı yüksek ateşte ısıt. Kıymayı yağsız koy, 5 dakika, pembesi kalmayıp kenarları çıtırlaşana kadar ezerek kavur.",
+    "Kimyonu, acı pul biberi ve sarımsağı ekle, 30 saniye çevir. Lahanayı kat, 2 dakika diri kalacak kadar döndür.",
+    "Erişteyi, soya sosunu, sirkeyi ve taze soğanı ekle, 1 dakika karıştır. Soya sosu tuzludur, ayrıca tuz atma."
+  ]
+}

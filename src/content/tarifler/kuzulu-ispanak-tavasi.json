@@ -1,0 +1,41 @@
+{
+  "ad": "Kuzulu ıspanak tavası",
+  "ozet": "Ispanak diri kalır, yoğurt soğuk gelir.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 300
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 250
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Ispanağı bol suda yıka, süz. Kuzuyu 1 santimlik küçük parçalara doğra, kağıt havluyla kurula. Sarımsağı ez.",
+    "Sarımsağın yarısını ve az tuzu yoğurda karıştır, kenara al.",
+    "Tavayı iyice ısıt. Yağla kuzuyu yüksek ateşte 6 dakika, suyu uçup kızarana kadar çevir. Pul biberi ve kalan sarımsağı 30 saniye döndür.",
+    "Ispanağı iki seferde ekle, 2 dakika, solana kadar karıştır, tuzla. Yoğurdu üstüne gezdirip hemen ye."
+  ]
+}

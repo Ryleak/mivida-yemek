@@ -1,0 +1,54 @@
+{
+  "ad": "Kimyonlu pirzola, kabak ve semizotu",
+  "ozet": "Sıcak et, soğuk yoğurtlu ot.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-pirzola",
+      "miktar": 360
+    },
+    {
+      "urun": "kabak",
+      "miktar": 300
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "kisnis",
+      "miktar": 2
+    },
+    {
+      "urun": "sogan-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "semizotu",
+      "miktar": 120
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Kabağı 1 santimlik halka kes, yağ ve tuzla tepsiye yay.",
+    "Kemiksiz pirzolaları kurula; kimyon, kişniş, soğan tozu ve tuzla ov. Kalınlığı 1,5 santimi geçen yeri bıçakla aç.",
+    "Pirzolaları derisi üste gelecek şekilde kabakların arasına koy. Tahtayı, bıçağı ve elini köpüklü sıcak suyla yıka.",
+    "Üst rafta 18-20 dakika pişir. Kalın yerini kes; pembelik yoksa ve suyu berraksa hazırdır.",
+    "Semizotunu bol suda yıkayıp süz, iri doğra. Yoğurt, ezilmiş sarımsak ve tuzla karıştır, etin yanına koy."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ad": "Fırın ızgarasında tavuk şiş ve köz biber",
+  "ozet": "Mangal kurmadan, üstten ateşle.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sis",
+      "miktar": 380
+    },
+    {
+      "urun": "carliston",
+      "miktar": 150
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "sumak",
+      "miktar": 3
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırının ızgara ayarını en yükseğe al, 8 dakika ısıt. Şişler tahta çubukluysa çubuğun ucunu ıslat, yanmasın.",
+    "Çarliston biberleri bütün bırak, domatesi ikiye böl, ikisini de yağla. Şişlerle birlikte tel ızgaraya diz, altına tepsi koy.",
+    "Üstten ikinci rafta 7 dakika pişir. Şişleri ve biberleri çevir, 6-7 dakika daha tut. En iri parçayı böl, içi beyaz olmalı.",
+    "Soğanı ince dilimle, sumak ve az tuzla ov. Hazır şişler çoğu zaman tuzludur, ete ayrıca tuz atma.",
+    "Lavaşı kapalı fırının sıcağında 1 dakika ısıt. Şişi çubuktan sıyır, köz sebze ve soğanla sar."
+  ]
+}

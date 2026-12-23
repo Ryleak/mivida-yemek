@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer uskumru ekmek",
+  "ozet": "İskele tadı, evde duman yok.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "uskumru",
+      "miktar": 300
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 160
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 100
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Kılçığı alınmış uskumru filetolarını kurula, yağla sil, tuzla.",
+    "Filetoları derisi üstte, tek kat koy. 2 santim kalınlıkta fileto için 8 dakika pişir.",
+    "Soğanı ince dilimle, sumakla ov. Domatesi dilimle, ekmeği boyuna aç.",
+    "Balığın en kalın yeri çatalla lif lif ayrılmalı, içi opak olmalı. Kalan kılçıkları ayıkla.",
+    "Ekmeği sepette 1 dakika ısıt. Marul, domates, soğan ve balıkla doldur, limonu sık."
+  ]
+}

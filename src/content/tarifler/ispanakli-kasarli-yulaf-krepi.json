@@ -1,0 +1,46 @@
+{
+  "ad": "Ispanaklı kaşarlı yulaf krepi",
+  "ozet": "Tuzlu, kalın, unsuz bir kahvaltı.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kasar",
+      "miktar": 110
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 80
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "sut",
+      "miktar": 120
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Ispanağı yıka, iyice kurula, ince kıy. Kaşarı rendele, domatesi dilimle.",
+    "Yulafı, sütü ve yumurtayı pürüzsüz olana kadar blenderdan geçir. Ispanağı kat, az tuzla, 5 dakika beklet; yulaf suyu çeker.",
+    "Yapışmaz tavayı orta ateşte ısıt, yağın yarısını sür. Karışımın yarısını dök, yay, 3 dakika pişir; üstü ıslak görünmesin.",
+    "Çevir, kaşarın yarısını bir yanına koy, katla, 2 dakika daha tut. İkinci krepi kalan yağla aynı biçimde yap.",
+    "İçi akışkan kalmamalı. Domatesle sıcak ye."
+  ]
+}

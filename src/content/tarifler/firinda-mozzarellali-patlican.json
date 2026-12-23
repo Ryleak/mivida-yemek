@@ -1,0 +1,46 @@
+{
+  "ad": "Mozzarellalı patlıcan dilimleri",
+  "ozet": "Kızartma yok, sos ve peynir var.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "patlican",
+      "miktar": 400
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 150
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 180
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Patlıcanı yarım santimlik yuvarlak dilimle, iki yüzüne yağ sür, az tuzla.",
+    "Dilimleri hafif yağlı tepsiye üst üste gelmeden diz. 12 dakika pişir, yarısında çevir; ortası yumuşamalı.",
+    "Domates sosunu sarımsak tozuyla karıştır. Mozzarellayı ince dilimle.",
+    "Tepside patlıcanları ikişer kat yap; araya ve üste sos, mozzarella ve rendelenmiş parmesan koy.",
+    "7-8 dakika, peynir kabarıp yer yer kızarana kadar pişir. Fesleğeni koparıp serp."
+  ]
+}

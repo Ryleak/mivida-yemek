@@ -1,0 +1,40 @@
+{
+  "ad": "Tepside mantarlı omlet rulo",
+  "ozet": "İnce omlet tepside pişer, dilimlenir.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    },
+    {
+      "urun": "mantar",
+      "miktar": 180
+    },
+    {
+      "urun": "kasar",
+      "miktar": 35
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. 25x30 santimlik kenarlı tepsiye pişirme kağıdı ser, yağın yarısını sür.",
+    "Mantarı ince dilimle. Kalan yağla geniş tavada 6 dakika, suyu uçana kadar çevir, tuzla.",
+    "Yumurtaları süt ve bir tutam tuzla çırp, tepsiye ince yay. 8-9 dakika, üstü ıslak kalmayana kadar pişir.",
+    "Mantarı, rendelenmiş kaşarı ve kıyılmış maydanozu omletin üstüne yay. 2 dakika daha tut, peynir erisin.",
+    "Kağıttan destek alarak kısa kenardan sar. 2 dakika beklet, kalın dilimler kes."
+  ]
+}

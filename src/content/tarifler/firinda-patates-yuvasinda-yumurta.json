@@ -1,0 +1,40 @@
+{
+  "ad": "Patates yuvasında yumurta",
+  "ozet": "Kenarı çıtır, ortası yumurtalı.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "patates",
+      "miktar": 260
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 8
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt, pişirme kağıtlı tepsiyi içinde bırak. Patatesi soy, iri rendele, temiz bezle suyunu iyice sık.",
+    "Rendeyi nişasta, paprika, zeytinyağı ve tuzla karıştır.",
+    "Kızgın tepsiye 4 ince yuva yap; tabanı yarım santim, kenarı biraz yüksek olsun. 14 dakika, kenarları kızarana kadar pişir.",
+    "Her yuvaya bir yumurta kır. 6-7 dakika daha, akı tümüyle katılaşana kadar pişir.",
+    "Kıyılmış maydanozu serp, bekletmeden ye; yuvalar soğudukça yumuşar."
+  ]
+}

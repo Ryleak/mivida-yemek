@@ -1,0 +1,48 @@
+{
+  "ad": "Mısırlı yumurtalı tavuk çorbası",
+  "ozet": "Yumurta sıcak suda ince tel tel olur.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 250
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 180
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 12
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 6
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "tavuk-bulyon",
+      "miktar": 1
+    },
+    {
+      "urun": "susam-yagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "700 ml suyu bulyonla tencerede kaynat. Zencefili rendele, taze soğanı ince doğra, mısırı süz.",
+    "Tavuğu ayrı tahtada 1 santim ince şeritlere kes. Kaynayan suya zencefille birlikte at, kısık ateşte 7 dakika pişir. Tahtayı köpüklü sıcak suyla yıka.",
+    "Bir şeridi kes, içi beyaz olmalı. Mısırı ekle, 3 dakika kaynat.",
+    "Nişastayı 40 ml soğuk suyla aç, karıştırarak dök, 1 dakika koyulaştır.",
+    "Yumurtayı çırp, çorbayı yavaşça döndürürken ince ince akıt, 1 dakika dokunmadan pişir. Susam yağı ve taze soğanla ye. Bulyon tuzlu olduğundan tuzu tadarak at."
+  ]
+}

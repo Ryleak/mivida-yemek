@@ -1,0 +1,48 @@
+{
+  "ad": "Mercimekli portakallı ıspanak salatası",
+  "ozet": "Çiğ körpe ıspanak, sulu portakal.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 320
+    },
+    {
+      "urun": "portakal",
+      "miktar": 250
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "findik",
+      "miktar": 25
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "hardal",
+      "miktar": 5
+    },
+    {
+      "urun": "sumak",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Konserve yeşil mercimeği süz, durula, suyu tamamen aksın. Körpe ıspanağı birkaç su yıka, iyice kurula.",
+    "Portakalın kabuğunu beyazıyla birlikte bıçakla al, kalın yarım halkalar kes. Tahtaya akan suyu kaseye topla.",
+    "Portakal suyuna hardal, zeytinyağı, sumak ve tuz ekleyip çırp.",
+    "Kırmızı soğanı çok ince dilimle. Mercimekle birlikte sosa kat, 3 dakika beklet.",
+    "Ispanağı ve portakalı ekleyip bir kez altüst et. Fındığı kırıp üstüne serp."
+  ]
+}

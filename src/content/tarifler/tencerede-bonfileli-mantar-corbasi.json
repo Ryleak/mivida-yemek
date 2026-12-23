@@ -1,0 +1,48 @@
+{
+  "ad": "Bonfileli mantar çorbası",
+  "ozet": "Et ayrı kızarır, sonda döner, sertleşmez.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 220
+    },
+    {
+      "urun": "mantar",
+      "miktar": 300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "un",
+      "miktar": 12
+    },
+    {
+      "urun": "sut",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "muskat",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Bonfileyi kurula, liflere dik, yarım santim ince ve kısa şeritlere kes. Tahtayı köpüklü sıcak suyla yıka. Mantarı dilimle, soğanı kıy.",
+    "Tencerede zeytinyağını iyice kızdır, eti tek kat yay, 2 dakika kızart, tabağa al.",
+    "Aynı tencerede tereyağıyla soğanı ve mantarı 7 dakika, mantarın suyu uçana kadar çevir. Unu serp, 1 dakika kavur.",
+    "400 ml sıcak suyu çırparak dök, tuzla. 7 dakika kısık ateşte pişir. Sütü ve muskatı ekle, taşırmadan ısıt.",
+    "Eti suyuyla birlikte tencereye al, 2 dakika kaynat. Ortasında kırmızılık kalmasın, hemen ye."
+  ]
+}

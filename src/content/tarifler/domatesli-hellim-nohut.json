@@ -1,0 +1,50 @@
+{
+  "ad": "Domates soslu hellim ve nohut",
+  "ozet": "Kızarmış hellim sosa en son girer.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hellim",
+      "miktar": 180
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 220
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 70
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "fume-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Hellimi 2 santimlik küpler doğra, kurula. Nohudu süz, durula. Soğanı ince kıy, sarımsağı ez.",
+    "Tavayı orta ateşte yağsız ısıt, hellimi 4 dakika, birkaç yüzü kızarana kadar çevir, tabağa al.",
+    "Aynı tavada yağla soğanı 3 dakika yumuşat. Sarımsağı ve füme paprikayı ekle, yarım dakika çevir.",
+    "Domates konservesini ve nohudu kat, 6 dakika, sos koyulana kadar pişir.",
+    "Hellimi üstüne koy, 1 dakika ısıt, fesleğeni yaprak yaprak serp. Hellim tuzludur, sosa tuz ekleme."
+  ]
+}

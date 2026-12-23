@@ -1,0 +1,46 @@
+{
+  "ad": "Airfryer taze soğanlı biftek sarma",
+  "ozet": "İnce et, teriyaki sos.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 320
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "teriyaki",
+      "miktar": 40
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "pirinc-patlagi",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Kasapta 3 milim inceltilmiş biftekleri 8 şerit yap. Taze soğanı et eninde kes, havucu 3 milimlik çubuklar doğra.",
+    "Her şeride soğan ve havuç koy, sıkıca sar, kürdanla tuttur. Dışına yağ sür. Tahtayı, bıçağı ve elini köpüklü sıcak suyla yıka.",
+    "Sarmaları ek yeri altta, tek kat diz, 5 dakika pişir.",
+    "Çevir, teriyaki sosu sür, susamı bastır, 3 dakika daha pişir. Sarmanın ortasındaki et de renk değiştirmiş olmalı.",
+    "Kürdanları çıkar, pirinç patlağıyla ye. Teriyaki tuzludur, ayrıca tuz atma."
+  ]
+}

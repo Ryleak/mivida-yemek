@@ -1,0 +1,52 @@
+{
+  "ad": "Fırın havuçlu ılık mercimek salatası",
+  "ozet": "Kimyonlu havuç, portakal ve roka.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 320
+    },
+    {
+      "urun": "havuc",
+      "miktar": 250
+    },
+    {
+      "urun": "portakal",
+      "miktar": 150
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "findik",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "elma-sirkesi",
+      "miktar": 10
+    },
+    {
+      "urun": "hardal",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 225 dereceye ısıt. Havucu 1 santim kalınlıkta, 5 santim uzunlukta çubuk kes.",
+    "Kimyon, yağın yarısı ve tuzla karıştırıp tepsiye tek kat yay. 17 dakika pişir, yarısında çevir.",
+    "Mercimeği süz, durula. Mercimeği ve iri kırılmış fındığı tepsiye ekle, 4 dakika daha ısıt.",
+    "Portakalı soy, dilimle. Akan suyunu hardal, elma sirkesi ve kalan yağla çırp.",
+    "Tepsiyi 2 dakika soğut. Roka, portakal ve sosla karıştır, ılık ye."
+  ]
+}

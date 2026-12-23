@@ -1,0 +1,40 @@
+{
+  "ad": "Tulumlu fırın menemeni",
+  "ozet": "Önce domates kızarır, yumurta sonra girer.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "carliston",
+      "miktar": 100
+    },
+    {
+      "urun": "tulum-peyniri",
+      "miktar": 35
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Domatesi 1 santimlik küp, çarliston biberi ince halka doğra.",
+    "İkisini zeytinyağıyla geniş fırın kabına tek kat yay. 13 dakika, domatesin suyu azalana kadar pişir.",
+    "Yumurtaları pul biberle çırp. Tulum peyniri tuzludur, ayrıca tuz atma.",
+    "Kabı çıkar, yumurtayı sebzenin üstüne dök, bir kez karıştır, ufalanmış tulumu serp.",
+    "5-6 dakika daha pişir. Ortası sıvı kalırsa karıştırıp 1 dakika daha tut, sıcak ye."
+  ]
+}

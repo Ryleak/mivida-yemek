@@ -1,0 +1,50 @@
+{
+  "ad": "Fıstık soslu tavuk kıyma ve taze fasulye",
+  "ozet": "Fasulye önce buharda yumuşar, sonra kızarır.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "taze-fasulye",
+      "miktar": 250
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 30
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fasulyenin uçlarını al, 3 santim boyunda verev kes. Biberi şerit doğra, sarımsağı ez.",
+    "Fıstık ezmesini, soya sosunu, limon suyunu ve 60 ml sıcak suyu kapta pürüzsüz olana kadar çırp.",
+    "Fasulyeyi 80 ml suyla tavaya koy, kapağı kapalı 7 dakika pişir. Kapağı aç, suyu uçunca tabağa al.",
+    "Yağı ısıt, tavuk kıymayı ezerek 7 dakika kavur; hiç pembe parça kalmasın. Biberi ve sarımsağı ekle, 1 dakika çevir.",
+    "Fasulyeyi ve sosu kat, 1 dakika, sos koyulana kadar karıştır. Soya sosu tuzludur, tuz ekleme."
+  ]
+}

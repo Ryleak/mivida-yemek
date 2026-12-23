@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer susamlı hindi parmak",
+  "ozet": "Tatlı acı sosa batır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "susam",
+      "miktar": 25
+    },
+    {
+      "urun": "nisasta",
+      "miktar": 10
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "tatli-aci-sos",
+      "miktar": 30
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Hindiyi yıkamadan 1,5 santim kalınlıkta uzun şeritler kes.",
+    "Şeritleri soya sosu, sarımsak tozu, nişasta ve yağla karıştır, susamı bastırarak kapla. Soya tuzludur, tuz atma.",
+    "Tahtayı, bıçağı, kabı ve elini sıcak köpüklü suyla yıka.",
+    "Şeritleri aralıklı, tek kat diz. 8 dakika pişir, 5. dakikada çevir.",
+    "En kalın parçayı kes; içi pembe olmamalı, suyu berrak akmalı. Tatlı acı sos ve salatalık çubuklarıyla ye."
+  ]
+}

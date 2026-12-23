@@ -1,0 +1,46 @@
+{
+  "ad": "Orman meyveli sıcak lor kabı",
+  "ozet": "Kaşıkla yenen tatlı kahvaltı.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 260
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "donuk-orman-meyvesi",
+      "miktar": 150
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    },
+    {
+      "urun": "vanilin",
+      "miktar": 1
+    },
+    {
+      "urun": "badem",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 190 dereceye ısıt. Loru süzme yoğurt, vanilin ve balın yarısıyla çatalla pürüzsüz olana kadar ez.",
+    "Yulafın üçte ikisini kat, küçük bir fırın kabına 2-3 santim kalınlıkta yay.",
+    "Meyveleri çözdürmeden üstüne dağıt, hafifçe bastır. Kalan yulafı ve kıyılmış bademi serp.",
+    "20 dakika, kenarları katılaşıp meyveler kaynayana kadar pişir. Ortası biraz yumuşak kalır.",
+    "3 dakika beklet, kalan balı gezdir. Meyve çok sıcak olur, dikkat et."
+  ]
+}

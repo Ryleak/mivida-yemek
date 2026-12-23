@@ -1,0 +1,54 @@
+{
+  "ad": "Airfryer yassı tavuk taco",
+  "ozet": "Kıyma tortillaya yapışık pişer.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 30
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    },
+    {
+      "urun": "tursu",
+      "miktar": 20
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Tortillayı ikiye kes.",
+    "Tavuk kıymayı paprika, sarımsak tozu ve tuzla paketinde karıştır. Yarım santimi geçmeyen ince bir kat halinde tortillalara, kenara kadar bastır, üstüne yağ sür. Elini köpüklü sıcak suyla yıka.",
+    "Kıymalı yüz üstte, tek kat koy; etin ağırlığı tortillayı tutar. 8 dakika pişir.",
+    "Kıymanın ortasını çatalla arala; pembelik kalmamalı, suyu berrak olmalı. Değilse 2 dakika daha tut.",
+    "Marul, domates ve turşuyu doğra, üstüne koy. Yoğurdu gezdir, katlayıp ye."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Fırında tavuk ciğeri, kapya ve soğan",
+  "ozet": "Yağ sıçramaz, nar ekşisiyle parlar.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 340
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 12
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını içinde tepsiyle 230 dereceye ısıt. Biberi ve soğanı ince şerit kes, yağın yarısı ve tuzla kızgın tepsiye yay, 6 dakika pişir.",
+    "Ciğerin sinirini ve yeşil lekeli yerini ayır, irilerini 3 santime böl. Yıkama, kağıt havluyla kurula. Kimyon, pul biber ve kalan yağla ov.",
+    "Ciğeri sebzenin üstüne tek kat koy. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka. 9-10 dakika pişir, yarısında çevir.",
+    "En iri parçayı kes: ortası pembe ya da kanlı kalmamalı, gerekirse 2 dakika daha tut. Tuzu şimdi at.",
+    "Nar ekşisini gezdir, kıyılmış maydanozu serp. Lavaşı fırında 1 dakika ısıtıp yanında ye."
+  ]
+}

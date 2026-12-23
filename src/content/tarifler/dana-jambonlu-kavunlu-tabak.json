@@ -1,0 +1,42 @@
+{
+  "ad": "Dana jambonlu kavunlu kahvaltı tabağı",
+  "ozet": "Soğuk kavun, mozzarella ve fesleğen.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "ocaksiz",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "dana-jambon",
+      "miktar": 200
+    },
+    {
+      "urun": "kavun",
+      "miktar": 400
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 100
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 5
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Soğuk kavunun kabuğunu ve çekirdeğini ayır, 2 santim kalınlıkta dilimlere kes.",
+    "Dana jambonu ince uzun parçalara böl, kavun dilimlerinin çevresine gevşekçe dola.",
+    "Mozzarellayı süz, elinle lokmalık kopar, kavunların arasına dağıt.",
+    "Fesleğen yapraklarını üstüne koy, zeytinyağını gezdir. Jambon tuzludur, tuz ekleme.",
+    "Ekmekle birlikte hemen ye; kavun bekledikçe sulanır."
+  ]
+}

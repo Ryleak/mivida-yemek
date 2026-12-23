@@ -1,0 +1,50 @@
+{
+  "ad": "Hindi fümeli avokadolu mısır kasesi",
+  "ozet": "Limonlu, renkli, doyurucu kase.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 240
+    },
+    {
+      "urun": "avokado",
+      "miktar": 140
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 150
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 150
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Mısırı süz, durula, suyu iyice aksın. Kırmızı soğanı çok ince doğra, limon suyunun yarısında 5 dakika beklet; acısı yumuşar.",
+    "Cherry domatesleri dörde böl, hindi fümeyi küçük kareler halinde kes.",
+    "Süzme yoğurdu kimyon, kalan limon suyu ve bir kaşık suyla akıcı olana kadar çırp.",
+    "Avokadoyu en son kes, kararmasın. Mısır, domates, soğan ve hindiyle iki kaseye bölüştür.",
+    "Yoğurtlu sosu üstünden gezdir. Tadına bak, hindi füme tuzlu olduğundan tuzu gerekirse ekle."
+  ]
+}

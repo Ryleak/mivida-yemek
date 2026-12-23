@@ -1,0 +1,52 @@
+{
+  "ad": "Airfryer çıtır nohutlu fettuş",
+  "ozet": "Lavaş da nohut da sepette kıtırlaşır.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 300
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "marul",
+      "miktar": 80
+    },
+    {
+      "urun": "nane",
+      "miktar": 8
+    },
+    {
+      "urun": "sumak",
+      "miktar": 4
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 18
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 195 derecede 3 dakika ısıt. Nohudu süz, durula, kağıt havluyla ovarak kurula; gevşeyen kabukları at.",
+    "Nohudu yağın üçte biri ve tuzla karıştır, sepete tek kat yay, 11 dakika pişir, iki kez salla.",
+    "Lavaşı 3 santimlik parçalara böl, az yağla ov. Nohudun altına karıştır; ağırlık olmazsa fan lavaşı uçurur. 3 dakika daha, lavaş kızarana kadar pişir.",
+    "Domatesi, salatalığı ve marulu iri doğra. Nane, sumak, nar ekşisi, kalan yağ ve tuzla karıştır.",
+    "Nohut ile lavaşı yemeden hemen önce ekle; erken konursa yumuşar."
+  ]
+}

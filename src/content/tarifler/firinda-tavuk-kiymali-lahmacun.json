@@ -1,0 +1,58 @@
+{
+  "ad": "Tavuk kıymalı lavaş lahmacunu",
+  "ozet": "Hamursuz, incecik ve çabuk.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 100
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 12
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    }
+  ],
+  "adimlar": [
+    "Fırını içindeki ters çevrilmiş tepsiyle 240 dereceye ısıt. Domatesin çekirdekli suyunu at. Domatesi, biberi, soğanı ve maydanozun yarısını çok ince kıy.",
+    "Sebzenin suyunu sık. Tavuk kıyma, salça, pul biber ve tuzla karıştır.",
+    "Lavaşları kağıda koy, harcı 3 milimden kalın olmayacak şekilde kenara kadar bastırarak yay. Ellerini ve kabı sıcak köpüklü suyla yıka.",
+    "Kağıdı kızgın tepsiye kaydır, 8-9 dakika pişir. Sığmazsa iki tepsi kullan. Ortadan bir parça kopar: kıyma pembe ve ıslak kalmamalı.",
+    "Kalan maydanozu serp, limonu sık, sar. Yoğurdu tuz ve soğuk suyla çırp, yanında iç."
+  ]
+}

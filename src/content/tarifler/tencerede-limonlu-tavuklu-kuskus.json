@@ -1,0 +1,40 @@
+{
+  "ad": "Limonlu tavuklu kuskus, kabak",
+  "ozet": "Kuskus ocak kapalıyken demlenir.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 300
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 120
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Kabağı yarım santim küp doğra, tavuğu ayrı tahtada 1 santim ince şeritlere kes.",
+    "Yağı geniş tencerede yüksek ateşte ısıt. Tavuğu tek kat yay, 4 dakika çevirerek kızart. Tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
+    "Kabağı, naneyi ve tuzu ekle, 2 dakika çevir. En kalın şeridi kes, içi pembe kalmasın.",
+    "Kuskusu ve 150 ml kaynar suyu dök, bir kez karıştır. Ocağı kapat, kapağı ört, 4 dakika beklet.",
+    "Limon suyunu gezdir, çatalla kabart, hemen ye."
+  ]
+}

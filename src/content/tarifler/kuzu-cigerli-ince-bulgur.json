@@ -1,0 +1,54 @@
+{
+  "ad": "Kuzu ciğerli üzümlü bulgur",
+  "ozet": "İç pilav tadı, tek tavada.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-cigeri",
+      "miktar": 300
+    },
+    {
+      "urun": "ince-bulgur",
+      "miktar": 110
+    },
+    {
+      "urun": "kuru-uzum",
+      "miktar": 20
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "yenibahar",
+      "miktar": 1
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ciğerin zarını al, 1 santimlik küpler doğra, kurula. Taze soğanı ve dereotunu ince kıy.",
+    "Tavada zeytinyağını iyice ısıt. Ciğeri yüksek ateşte 4 dakika çevir; kesince pembelik kalmasın. Tabağa al, tuzla.",
+    "Aynı tavada tereyağıyla taze soğanı 2 dakika, salçayı 1 dakika kavur. Bulguru, üzümü ve yenibaharı ekle, karıştır.",
+    "220 ml sıcak su ve tuzu ekle. Kaynayınca ateşi kapat, kapağı ört, 8 dakika bekle; bulgur suyu çeker.",
+    "Ciğeri suyuyla birlikte bulgura kat, kısık ateşte 1 dakika ısıt. Dereotu serp."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "ad": "Airfryer tortilla kiş",
+  "ozet": "Hamur açmadan, kaşarlı ve taze soğanlı.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 4
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "sut",
+      "miktar": 50
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 80
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 165 derecede 3 dakika ısıt. 18-20 santimlik kabı yağla sil, tortillayı kenarları yukarı çıkacak şekilde bastır.",
+    "Kabı sepete koy, tortillayı boş olarak 2 dakika pişir; altı hamur kalmaz.",
+    "Yumurtaları süt ve tuzla çırp. Kıyılmış taze soğanı ve rendelenmiş kaşarı kat, tortillanın içine dök.",
+    "Domatesleri ikiye böl, kesik yüzü üstte diz. 12 dakika pişir; kabı salladığında ortası oynamamalı.",
+    "Üstü erken kızarırsa kabı folyoyla sıkıca ört. 2 dakika beklet, dilimle."
+  ]
+}

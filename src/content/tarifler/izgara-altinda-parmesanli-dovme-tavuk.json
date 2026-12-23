@@ -1,0 +1,46 @@
+{
+  "ad": "Izgara altında parmesanlı ince tavuk",
+  "ozet": "İnce dövülür, 8 dakikada pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. O sırada tavuğu enine açıp iki poşet arasında 7 milim kalınlığa kadar döv.",
+    "İki yüzünü yağın üçte ikisi, sarımsak tozu, kekik ve az tuzla ov. Tek kat olarak tepsiye yay. Elini, tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
+    "Üstten ikinci rafta 4 dakika pişir. Çevir, rendelenmiş parmesanı serp, 4 dakika daha tut.",
+    "En kalın yerinden kes: içi pembe kalmayacak, suyu berrak akacak. Pembeyse 2 dakika daha pişir.",
+    "Rokayı limon suyu ve kalan yağla karıştır, tavuğun üstüne koyup hemen ye."
+  ]
+}

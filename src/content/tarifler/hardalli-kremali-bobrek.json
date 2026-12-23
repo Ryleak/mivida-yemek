@@ -1,0 +1,46 @@
+{
+  "ad": "Hardallı kremalı böbrek",
+  "ozet": "Kızarmış ekmek sosu toplar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-bobrek",
+      "miktar": 360
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "krema",
+      "miktar": 60
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 100
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Böbrekleri boyuna ikiye böl, ortadaki beyaz yağı ve damarı makasla çıkar. Soğuk suda çalkala, 1 santim dilimle, iyice kurula. Soğanı ince kıy.",
+    "Ekmeği kuru tavada iki yüzü kızarana kadar 2 dakika tut, tabağa al.",
+    "Tavayı yüksek ateşte ısıt, tereyağını erit. Böbreği tek sıra koy, 4 dakika çevir. Soğanı ekle, 2 dakika daha kavur.",
+    "Ateşi kıs. Hardalı ve kremayı kat, 1 dakika, böbreğin içi pembe kalmayana kadar pişir. Uzun pişerse lastikleşir.",
+    "Tuzu ve karabiberi en son at. Ekmeğin üstüne al, maydanoz serp."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ad": "Susam kabuklu tavuk dilimleri",
+  "ozet": "Un yok, kabuk susam ve yumurta akından.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 360
+    },
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 40
+    },
+    {
+      "urun": "susam",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 200
+    },
+    {
+      "urun": "havuc",
+      "miktar": 100
+    },
+    {
+      "urun": "pirinc-patlagi",
+      "miktar": 20
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Tavuğu 1 santim kalınlıkta uzun dilimlere kes, kurula.",
+    "Yumurta beyazını tuz ve sarımsak tozuyla çatalla çırp. Dilimleri buna batır, sonra susama bas.",
+    "Tepsiye kağıt ser, yağını sür, dilimleri aralıklı koy. Çiğ etin değdiği kabı ve tahtayı köpüklü sıcak suyla yıka.",
+    "8 dakika pişir, spatulayla çevir, 5-6 dakika daha tut. Susam altın renkte, etin içi bembeyaz olmalı.",
+    "Bu arada salatalığı ve havucu soyacakla şerit çıkar, limon suyuyla karıştır. Pirinç patlağıyla birlikte ye."
+  ]
+}

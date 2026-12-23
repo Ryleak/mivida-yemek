@@ -1,0 +1,37 @@
+{
+  "ad": "Sucuklu ıspanaklı lor tavası",
+  "ozet": "Lor sucuğun yağını toplar.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 160
+    },
+    {
+      "urun": "lor",
+      "miktar": 130
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 250
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ispanağı bol suda yıka, süz, iri doğra. Sucuğun zarını soy, yarım ay dilimle, sarımsağı ez.",
+    "Sucuğu soğuk tavaya yağsız koy, orta ateşte 3 dakika, iki yüzü de kızarana kadar pişir. Biriken yağın çoğunu kaşıkla al.",
+    "Sarımsağı ve ıspanağı ekle, yüksek ateşte 2 dakika, suyu uçana kadar çevir.",
+    "Loru iri parçalar halinde kat, karıştırmadan 1 dakika ısıt. Pul biber serp; sucuk tuzlu olduğu için tuz atma."
+  ]
+}

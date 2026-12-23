@@ -1,0 +1,52 @@
+{
+  "ad": "Fasulyeli avokadolu Meksika dürümü",
+  "ozet": "Ezilmiş fasulye, mısır, limon.",
+  "sure": 13,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 320
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "avokado",
+      "miktar": 120
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber-aci",
+      "miktar": 1
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi ve mısırı ayrı ayrı süz, durula. Fasulyeyi kimyon, acı pul biber, tuz ve limon suyunun yarısıyla çatalla kabaca ez.",
+    "Avokadoyu kalan limon suyuyla ayrı kapta ez. Domatesin çekirdekli suyunu al, küçük doğra. Marulu ince kıy.",
+    "Yumuşak tortillaları ser; önce fasulyeyi, üstüne avokadoyu sür. Kenarlarda iki parmak boşluk bırak.",
+    "Mısır, domates ve marulu ortaya bir hat halinde koy.",
+    "Yanları içe katla, alttan sıkıca sar. Birleşme yeri altta 1 dakika beklet, ortadan kes."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ad": "Tulum peynirli cevizli but",
+  "ozet": "Peynir ve ceviz etin üstünde kabuk olur.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 340
+    },
+    {
+      "urun": "tulum-peyniri",
+      "miktar": 40
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "dolmalik-biber",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Biberi şerit, domatesi dilim kes. Yağla karıştırıp tepsiye yay.",
+    "Kemiksiz, derisiz butları aç, kalın yerlerini yarıp 1,5 santime getir. Salçayı iki yüzüne ince sür, sebzenin üstüne koy.",
+    "Etin değdiği tahtayı ve elini sıcak köpüklü suyla yıka. Tepsiyi 14 dakika fırında tut.",
+    "Tulumu ufala, dövülmüş ceviz ve pul biberle karıştır. Tulum tuzludur, başka tuz atma. Karışımı etlerin üstüne bastır.",
+    "5-6 dakika daha, kabuk kızarana kadar pişir. En kalın butu kes, içi pembe olmamalı."
+  ]
+}

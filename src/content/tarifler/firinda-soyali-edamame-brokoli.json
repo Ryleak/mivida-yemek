@@ -1,0 +1,50 @@
+{
+  "ad": "Tepside edamame, brokoli ve kaju",
+  "ozet": "Tatlı tuzlu sos son dakikada kabuk tutar.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 340
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 250
+    },
+    {
+      "urun": "kaju",
+      "miktar": 30
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 20
+    },
+    {
+      "urun": "bal",
+      "miktar": 8
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "susam-yagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Donuk ve ayıklanmış edamameyi süzgeçte 1 dakika sıcak su altında çöz, kurula.",
+    "Brokoliyi 2 santimlik çiçeklere ayır. Edamame ve susam yağıyla geniş tepsiye tek kat yay.",
+    "12 dakika pişir. Brokolinin sapına bıçak girmeli, edamamenin içi sıcak olmalı.",
+    "Soya sosu, bal ve rendelenmiş zencefili karıştır. Soya sosu tuzludur, tuz ekleme.",
+    "Sosu, kajuyu ve susamı tepsiye kat. 4 dakika daha, sos parlayana kadar tut."
+  ]
+}

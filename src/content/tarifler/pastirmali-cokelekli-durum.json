@@ -1,0 +1,46 @@
+{
+  "ad": "Pastırmalı çökelekli dürüm",
+  "ozet": "Domatesli, maydanozlu Anadolu dürümü.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pastirma",
+      "miktar": 100
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "cokelek",
+      "miktar": 90
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Domatesin sulu çekirdeğini ayır, etini küçük doğra. Biberi ve maydanozu ince kıy.",
+    "Çökeleği zeytinyağıyla çatalla ez; kuru kalırsa domatesin suyundan bir kaşık kat.",
+    "Domates, biber ve maydanozu çökeleğe ekle. Pastırma ve çökelek tuzludur, tuz ekleme.",
+    "Lavaşları ser, karışımı kenarda iki parmak boşluk bırakarak yay. Pastırma dilimlerini üstüne tek kat diz.",
+    "Yanlarını içe katla, sıkı sar, ortadan verev kes ve bekletmeden ye."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Dana jambonlu turşulu çavdar sandviç",
+  "ozet": "Şarküteri usulü, bol katlı.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "dana-jambon",
+      "miktar": 200
+    },
+    {
+      "urun": "cavdar-ekmegi",
+      "miktar": 160
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 40
+    },
+    {
+      "urun": "tursu",
+      "miktar": 60
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Turşuyu uzunlamasına ince dilimle, kağıt havluyla kurula; ekmek ıslanmasın.",
+    "Yoğurdu ve hardalı küçük bir tabakta karıştır, çavdar ekmeği dilimlerinin iç yüzüne sür.",
+    "Yıkanıp kurulanmış marulu alta koy. Dana jambonu dilim dilim katlayarak üstüne yığ.",
+    "Cheddar ve turşuyu ekle, ekmeği kapat, sıkıca bastırıp ikiye kes. Jambon, turşu ve hardal tuzludur, ayrıca tuz koyma."
+  ]
+}

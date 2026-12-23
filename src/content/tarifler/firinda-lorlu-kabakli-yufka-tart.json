@@ -1,0 +1,46 @@
+{
+  "ad": "Lorlu kabaklı yufka tart",
+  "ozet": "Tek yufka, açık yüzlü börek.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yufka",
+      "miktar": 120
+    },
+    {
+      "urun": "lor",
+      "miktar": 260
+    },
+    {
+      "urun": "kabak",
+      "miktar": 220
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 25
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Kabağı iri rendele, az tuzla karıştır, 3 dakika beklet, suyunu avucunda sıkıca sık.",
+    "Loru kabak, kıyılmış dereotu, rendelenmiş parmesan ve karabiberle karıştır.",
+    "Yufkayı dörde kes. 24 santimlik kaba her katın arasına yağ sürerek yerleştir, kenarları sarksın.",
+    "Harcı 1,5 santim kalınlıkta yay. Sarkan yufkayı kenara doğru kıvır, kalan yağı sür, susam serp.",
+    "16-17 dakika, alt rafta yufkanın altı ve kenarı kızarana kadar pişir. 2 dakika beklet, dilimle."
+  ]
+}

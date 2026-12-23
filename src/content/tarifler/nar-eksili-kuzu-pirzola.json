@@ -1,0 +1,45 @@
+{
+  "ad": "Nar ekşili pirzola ve roka",
+  "ozet": "Tavadaki kısa sos eti parlatır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pirzola",
+      "miktar": 400
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 20
+    },
+    {
+      "urun": "roka",
+      "miktar": 80
+    },
+    {
+      "urun": "nar",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "1,5 santim kalınlığında ince kuzu pirzola seç. Kurula, kekik, tuz ve karabiberle ov.",
+    "Tavayı yüksek ateşte 2 dakika ısıt. Yağın yarısıyla pirzolaları tek sıra koy, 3 dakika elleme, çevir, 3 dakika daha pişir.",
+    "Yağlı kenarlarını tavaya dik tutup 1 dakika kızart. Ateşi kapat, nar ekşisini ve 1 kaşık suyu dök, pirzolaları içinde çevir.",
+    "Etleri tabakta 3 dakika dinlendir. Rokayı kalan yağ, nar tanesi ve kırılmış cevizle karıştır, yanına koy."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ad": "Izgara altında ince biftek ve beyaz fasulye",
+  "ozet": "Et suyu domatesli fasulyeye karışır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 320
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 240
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 150
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını tepsi içindeyken en yüksek ayarda 5 dakika ısıt. Konserve fasulyeyi süz, durula. Domatesleri ikiye böl, sarımsağı ez.",
+    "Fasulye, domates, sarımsak ve yağın yarısını karıştır. Bifteği kurula; 1 santimden kalın olmasın. Kalan yağ ve ufalanmış biberiyeyle ov.",
+    "Fasulyeyi kızgın tepsiye yay, üst rafta 3 dakika pişir. Kenarlara it, eti ortaya koy.",
+    "Eti 3 dakika pişir, çevir, 2 dakika daha tut. İyi pişmiş seversen eti 1 dakika fazla tut.",
+    "Eti tuzla, 1 dakika dinlendir. Fasulyeye limon suyunu sık, tepsinin suyuyla karıştırıp etin yanına koy."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer zahterli tavuk ve ekmek salatası",
+  "ozet": "Bayat ekmek sepette kıtırlaşır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "zahter",
+      "miktar": 6
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    },
+    {
+      "urun": "domates",
+      "miktar": 250
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "feslegen",
+      "miktar": 8
+    },
+    {
+      "urun": "sirke",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Domatesi iri, soğanı ince doğra; sirke, yağın yarısı ve tuzla servis kabında beklet. Ekmeği 2 santimlik küp kes.",
+    "Aynı tahtada en son tavuğu, yıkamadan 2 santimlik küp doğra. Zahter, kalan yağ ve tuzla ov. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
+    "Tavuğu tek kat yay, 6 dakika pişir. Salla, ekmekleri aralarına koy, 3 dakika daha pişir.",
+    "En iri tavuk parçasını kes; içi bembeyaz, suyu berrak olmalı. Değilse 2 dakika daha tut.",
+    "Tavuğu ve ekmeği domatese kat, fesleğeni elinle koparıp ekle, hemen ye."
+  ]
+}

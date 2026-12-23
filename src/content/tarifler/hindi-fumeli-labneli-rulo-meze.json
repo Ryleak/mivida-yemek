@@ -1,0 +1,40 @@
+{
+  "ad": "Labneli hindi rulo meze",
+  "ozet": "Kapya ve cevizli, tek lokmalık.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 200
+    },
+    {
+      "urun": "labne",
+      "miktar": 80
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 80
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Cevizi bıçakla ince kıy. Labneyi ceviz ve karabiberle karıştır. Hindi füme tuzludur, tuz ekleme.",
+    "Kapya biberi ve salatalığı parmak uzunluğunda ince çubuklar halinde kes. Salatalığın sulu çekirdeğini ayır, çubukları kurula.",
+    "Hindi füme dilimlerini tahtaya ser, her birine labneli karışımdan ince bir kat sür.",
+    "Kısa kenara biber ve salatalık çubukları koy, sıkıca rulo yap.",
+    "Birleşme yeri altta kalacak biçimde tabağa diz, ikiye kesip ye. Bekleyecekse dolapta tut, aynı gün bitir."
+  ]
+}

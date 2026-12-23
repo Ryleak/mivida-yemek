@@ -1,0 +1,58 @@
+{
+  "ad": "Bezelyeli körili kuzu",
+  "ozet": "Yoğurtlu sosu tavada toplanır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 320
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "kori",
+      "miktar": 4
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Kuzuyu 1,5 santimlik parçalara kes, tuzla. Soğanı ve domatesi küçük doğra, zencefili ve sarımsağı rendele.",
+    "Geniş tavada yağı ısıt, eti yüksek ateşte 5 dakika kızart. Soğanı ekle, orta ateşte 4 dakika çevir.",
+    "Köriyi, zencefili ve sarımsağı kat, 1 dakika kokusunu çıkar. Domatesi ve 100 ml suyu ekle, kapağı kapalı 7 dakika pişir.",
+    "Donuk bezelyeyi ekle, kapaksız 4 dakika daha pişir. Eti tat; sertse az suyla birkaç dakika uzat.",
+    "Ateşi kapat. Yoğurdu sosun bir kaşığıyla ılıtıp karıştır; böyle kesilmez. Lavaşla ye."
+  ]
+}

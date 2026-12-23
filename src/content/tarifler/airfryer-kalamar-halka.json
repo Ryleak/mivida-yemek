@@ -1,0 +1,54 @@
+{
+  "ad": "Airfryer çıtır kalamar",
+  "ozet": "Kısa pişer, lastik olmaz.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kalamar",
+      "miktar": 340
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 5
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Temizlenmiş kalamarı 1 santimlik halkalar kes, kağıt havluyla iyice kurula.",
+    "Galeta ununu yağ ve tuzla ovala; yağlı galeta sepette uçmaz ve kızarır.",
+    "Halkaları una, çırpılmış yumurtaya, sonra galetaya bula. Elini ve kapları köpüklü sıcak suyla yıka.",
+    "Tek kat, aralıklı diz, 7 dakika pişir, yarısında çevir. Kalamar opak ve beyaz olmalı; uzun kalırsa sertleşir.",
+    "Yoğurdu ezilmiş sarımsak ve kıyılmış dereotuyla karıştır, limonla birlikte yanına koy."
+  ]
+}

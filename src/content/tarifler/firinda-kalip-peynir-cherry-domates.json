@@ -1,0 +1,44 @@
+{
+  "ad": "Fırında kalıp beyaz peynir ve cherry domates",
+  "ozet": "Yumuşayan peynir ekmeğe sürülür.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 200
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 250
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "bal",
+      "miktar": 5
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Peyniri 1,5 santim kalınlıkta iki parçaya kes, kurula.",
+    "Cherry domatesleri yağın yarısı ve kekiğin yarısıyla küçük fırın kabında karıştır, orta rafta 3 dakika pişir.",
+    "Peyniri domateslerin ortasına koy, kalan yağı ve kekiği üstüne gezdir. Peynir tuzludur, tuz ekleme.",
+    "Orta rafta 5 dakika daha, peynirin köşeleri kızarıp içi yumuşayana kadar pişir. Ekmeği son 1 dakikada yanında ısıt.",
+    "Balı çok ince gezdir, kırılmış cevizi serp. Domatesle birlikte ekmeğe sürerek ye."
+  ]
+}

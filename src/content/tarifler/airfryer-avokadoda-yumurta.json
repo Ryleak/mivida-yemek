@@ -1,0 +1,36 @@
+{
+  "ad": "Airfryer avokadoda yumurta",
+  "ozet": "Çanağı da yenir.",
+  "sure": 18,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "avokado",
+      "miktar": 160
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 170 derecede 3 dakika ısıt. Olgun ama sert avokadoyu ikiye böl, çekirdeğini çıkar.",
+    "Çukurları kaşıkla genişlet, çıkan içi limonla ezip ayır. Alttan ince bir dilim kes ki avokado devrilmesin.",
+    "Yarımları sepete sığan küçük bir fırın kabına yan yana sıkıştır. Yumurtaları tek tek çukurlara kır; taşan ak kapta kalır, o da pişer.",
+    "Tuz ve fesleğen serp, 12 dakika pişir. Akı ve sarısı katılaşmamışsa 2 dakika daha tut.",
+    "Pul biberi serp, ezilmiş avokadoyla ye."
+  ]
+}

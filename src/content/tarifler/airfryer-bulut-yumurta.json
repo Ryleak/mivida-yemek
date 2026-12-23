@@ -1,0 +1,36 @@
+{
+  "ad": "Airfryer bulut yumurta",
+  "ozet": "Akı köpük, sarısı ortasında.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 15
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 10
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Yumurtaların akını temiz ve kuru bir kaba ayır, sarıları ayrı ayrı küçük kaplarda tut. Airfryer'ı 180 derecede 3 dakika ısıt.",
+    "Akı bir tutam tuzla mikserde sert köpük olana kadar 2 dakika çırp. İnce rendelenmiş parmesanı ve kıyılmış taze soğanı spatulayla yavaşça kat.",
+    "Hafif köpük sepette savrulur; bu yüzden yağlanmış, kenarlı küçük bir fırın kabına 3 öbek koy, ortalarına kaşıkla çukur aç.",
+    "3 dakika pişir, köpüğün yüzü kurusun. Sarıları çukurlara koy, 160 derecede 5 dakika daha pişir; sarısı katılaşmalı.",
+    "Ekmeği son 2 dakikada kabın yanında kızart, bulut yumurtayı üstüne al, bekletmeden ye."
+  ]
+}

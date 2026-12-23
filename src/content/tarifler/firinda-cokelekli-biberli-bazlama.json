@@ -1,0 +1,46 @@
+{
+  "ad": "Fırında çökelekli biberli bazlama",
+  "ozet": "Hatay'ın biberli ekmeğinden ilhamla.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "cokelek",
+      "miktar": 210
+    },
+    {
+      "urun": "bazlama",
+      "miktar": 2
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "susam",
+      "miktar": 4
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Soğanı rendele, suyunu avucunda sık.",
+    "Çökeleği, biber salçasını, soğanı, kekiği ve yağı çatalla sürülecek kıvama gelene kadar ez. Salça ve çökelek tuzludur, tuz ekleme.",
+    "Bazlamaları tepside boş olarak 1 dakika ısıt, çıkarıp ters çevir.",
+    "Harcı bazlamaların kenarına kadar yay; açıkta kalan hamur yanar. Susamı serp.",
+    "Orta rafta 5-6 dakika, üstü kuruyup kenarları kızarana kadar pişir. Dörde kesip sıcak ye."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ad": "Fırında hindi fümeye sarılı kuşkonmaz",
+  "ozet": "Dil peyniri içeride uzar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 240
+    },
+    {
+      "urun": "kuskonmaz",
+      "miktar": 250
+    },
+    {
+      "urun": "dil-peyniri",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "karabiber",
+      "miktar": 1
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. İnce kuşkonmaz seç, dipteki sert kısmı kırıp at.",
+    "Dil peynirini ince uzun tellere ayır. Üç dört kuşkonmazı biraz peynirle birlikte hindi füme dilimlerine sıkıca sar.",
+    "Sarmaları birleşme yeri alta gelecek biçimde tepsiye diz. Zeytinyağı sür, karabiber serp. Hindi füme tuzludur, tuz ekleme.",
+    "Üstten ikinci rafta 4 dakika pişir, çevir, 3-4 dakika daha tut. Kuşkonmaza bıçak kolayca batmalı.",
+    "Ekmeği son 1 dakikada tepsinin kenarında ısıt, sarmaların yanında ye."
+  ]
+}

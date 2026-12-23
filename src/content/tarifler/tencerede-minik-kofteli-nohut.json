@@ -1,0 +1,48 @@
+{
+  "ad": "Minik köfteli nohut yemeği",
+  "ozet": "Köfteler önce kızarır, salçalı suda biter.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 240
+    },
+    {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 20
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Soğanın yarısını rendele, kalanını küçük doğra. Nohudu süz, durula.",
+    "Kıymayı rendelenmiş soğan, galeta unu, kimyon ve tuzla 2 dakika yoğur. Islak elle 2 santimlik 20 köfte yuvarla, elini köpüklü sıcak suyla yıka.",
+    "Tencerede yağı ısıt, köfteleri sallayarak 4 dakika kızart. Doğranmış soğanı ekle, 2 dakika çevir.",
+    "Salçayı 1 dakika kavur. Nohudu ve 350 ml sıcak suyu kat, kapaklı 11 dakika kısık ateşte pişir.",
+    "Bir köfteyi böl, içi pembe olmamalı. Naneyi serp, 2 dakika beklet."
+  ]
+}

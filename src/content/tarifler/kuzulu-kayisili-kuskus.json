@@ -1,0 +1,54 @@
+{
+  "ad": "Kayısılı kuzu ve kuskus",
+  "ozet": "Et küçük doğranır, kuskus ocağa girmeden şişer.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 320
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 120
+    },
+    {
+      "urun": "kuru-kayisi",
+      "miktar": 40
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kuzuyu 1,5 santimlik parçalara böl, kurula. Soğanı ince, kayısıyı şerit doğra.",
+    "Kuskusu tuzla bir kaba koy, üstüne 150 ml kaynar su dök, kapat; et pişene kadar beklesin.",
+    "Geniş tavayı yüksek ateşte ısıt. Yağı ve kuzuyu tek sıra koy, 6 dakika, her yanı kızarana kadar çevir.",
+    "Ateşi orta yap. Soğanı, bademi, kimyonu ve tarçını ekle, 4 dakika kavur. Kayısıyı ve 80 ml suyu kat, 4 dakika, su azalana kadar pişir, tuzla.",
+    "Kuskusu çatalla kabart, etli harcı üstüne al, maydanoz serp."
+  ]
+}

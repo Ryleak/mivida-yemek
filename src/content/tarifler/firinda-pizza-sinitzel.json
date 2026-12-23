@@ -1,0 +1,50 @@
+{
+  "ad": "Mantarlı pizza şinitzel",
+  "ozet": "Hazır şinitzel hamurun yerini tutar.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sinitzel",
+      "miktar": 300
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 60
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 60
+    },
+    {
+      "urun": "mantar",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 20
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "roka",
+      "miktar": 50
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Donuk şinitzelleri çözdürmeden tel ızgaraya koy, altına kağıtlı tepsi yerleştir. 10 dakika pişir.",
+    "Mantarı olabildiğince ince dilimle, zeytini halka kes.",
+    "Şinitzelleri çevir. Domates sosunu kenarda boşluk bırakıp ince sür; çok sos kaplamayı ıslatır.",
+    "Mozzarellayı, mantarı, zeytini ve kekiği üstüne koy. 6-8 dakika daha, peynir kızarana kadar tut. Hazır ürün tuzludur, tuz ekleme.",
+    "En kalın yerinden kes, içi beyaz ve çok sıcak olmalı; paket süresi uzunsa ona uy. Rokayı limon suyuyla karıştırıp yanına koy."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ad": "Lorlu mantarlı katlama",
+  "ozet": "Mantarın suyu uçar, içi kurudur, dışı çıtır.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 260
+    },
+    {
+      "urun": "mantar",
+      "miktar": 180
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Mantarı ince dilimle, taze soğanı kıy, kaşarı rendele.",
+    "Tavada yağla mantarı yüksek ateşte 5 dakika, suyu tamamen uçana kadar kavur. Az tuz ve kekik at, bir kaba al.",
+    "Mantarı lor, kaşar ve taze soğanla karıştır. Harcı tortillaların yarısına yay, öbür yarısını üstüne katla.",
+    "Tavayı sil, orta ateşte ısıt. İkisini yan yana koy, her yüzünü 2 dakika, çıtırlaşana kadar kızart.",
+    "1 dakika bekletip üçgen kes; hemen kesilirse lor dışarı akar."
+  ]
+}

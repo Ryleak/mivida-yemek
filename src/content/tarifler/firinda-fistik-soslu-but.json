@@ -1,0 +1,50 @@
+{
+  "ad": "Fıstık ezmeli acılı but, çıtır lahana",
+  "ozet": "Sosun bir kısmı pişer, kalanı sofrada dökülür.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 340
+    },
+    {
+      "urun": "lahana",
+      "miktar": 300
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 30
+    },
+    {
+      "urun": "sriracha",
+      "miktar": 15
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 15
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 6
+    },
+    {
+      "urun": "yer-fistigi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye, tepsisi içinde ısıt. Lahanayı yarım santim şeritlere kes.",
+    "Fıstık ezmesini sriracha, soya sosu, rendelenmiş zencefil ve 2 kaşık sıcak suyla aç. Soya tuzludur, ayrıca tuz koyma. Sosun üçte birini servis için ayır.",
+    "Kemiksiz, derisiz butu 2,5 santimlik parçalara böl, kalan sosa bula. Tahtayı, bıçağı ve ellerini sıcak köpüklü suyla yıka.",
+    "Lahanayı kızgın tepsiye yay, tavuğu üstüne tek kat koy. 17-18 dakika pişir, yarısında karıştır.",
+    "But parçasını böl, içi pembe kalmasın. Misket limonunu sık, ayırdığın sosu ve kırılmış yer fıstığını ekle."
+  ]
+}

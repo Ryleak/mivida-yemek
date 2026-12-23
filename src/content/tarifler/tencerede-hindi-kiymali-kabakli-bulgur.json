@@ -1,0 +1,48 @@
+{
+  "ad": "Hindi kıymalı kabaklı bulgur pilavı",
+  "ozet": "Dereotlu, yanına yoğurt.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "bulgur",
+      "miktar": 130
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Soğanı kıy, kabağı ve domatesi küçük küp doğra.",
+    "Tencerede yağı kızdır, hindi kıymasını topaklarını ezerek 5 dakika kavur. Soğanı ekle, 2 dakika daha çevir; kıymanın pembesi kaybolsun.",
+    "Kabağı, domatesi ve tuzu kat, 2 dakika karıştır. Bulguru ekle, 220 ml kaynar su dök.",
+    "Kaynayınca ateşi kıs, kapaklı 10 dakika, bulgur suyunu çekene kadar pişir.",
+    "Ocaktan al, 7 dakika kapaklı demle. Dereotunu kıyıp karıştır, yoğurtla ye. Çiğ kıymanın değdiği kabı köpüklü sıcak suyla yıka."
+  ]
+}

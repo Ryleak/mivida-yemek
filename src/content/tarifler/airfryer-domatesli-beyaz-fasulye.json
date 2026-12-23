@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer domatesli fırınlanmış fasulye",
+  "ozet": "Tek kapta, ekmek banmalık.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 480
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 250
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Sepete sığan, kenarı yüksek bir fırın kabı seç.",
+    "Domatesleri ikiye böl; dilimlenmiş sarımsak, kekik ve yağla kapta karıştır. 8 dakika pişir, suyunu salsın.",
+    "Fasulyeyi süz, durula. Salçayı 60 ml sıcak suyla aç, fasulyeyle birlikte domatese kat, karıştır.",
+    "Beyaz peyniri iri parçalar halinde üstüne koy. 10 dakika, kenarları fokurdayana kadar pişir.",
+    "Kabı bezle çıkar, 2 dakika beklet. Peynir tuzludur, tuzu en son tadına bakarak ekle. Ekmekle ye."
+  ]
+}

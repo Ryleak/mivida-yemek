@@ -1,0 +1,46 @@
+{
+  "ad": "Teriyaki tavuk ve edamame tepsisi",
+  "ozet": "Tatlı tuzlu sos tepside koyulaşır.",
+  "sure": 27,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 340
+    },
+    {
+      "urun": "edamame",
+      "miktar": 150
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "teriyaki",
+      "miktar": 45
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 6
+    },
+    {
+      "urun": "susam-yagi",
+      "miktar": 6
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye, içinde boş tepsiyle ısıt. Biberi 2 santimlik kare doğra. Edamameyi donuksa 2 dakika sıcak suda beklet, süz.",
+    "2 santimden iri tavuk parçalarını böl, kurula. Susam yağı ve rendelenmiş zencefille ov. Teriyaki tuzludur, tuz atma.",
+    "Tavuğu ve biberi kızgın tepsiye tek kat yay, 9 dakika pişir. Tahtayı ve elini sıcak köpüklü suyla yıka.",
+    "Edamameyi ve teriyaki sosunu ekle, hepsini karıştır. 6-7 dakika daha, sos parlayıp yapışana kadar tut.",
+    "En iri tavuğu kes; pembeyse 2 dakika daha ver. Susamı serp."
+  ]
+}

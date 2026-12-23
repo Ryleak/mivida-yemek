@@ -1,0 +1,52 @@
+{
+  "ad": "Çıtır üstlü fasulye güveci",
+  "ozet": "Konserveyle hızlı, ekmeksiz doyurur.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 520
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 220
+    },
+    {
+      "urun": "kereviz-sapi",
+      "miktar": 60
+    },
+    {
+      "urun": "havuc",
+      "miktar": 60
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 45
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 20
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Fasulyeyi süz, durula. Kereviz sapını ve havucu yarım santimden küçük küp doğra, sarımsağı ez.",
+    "Tavada yağın yarısıyla havucu ve kereviz sapını 5 dakika yumuşat. Sarımsağı ekle, 30 saniye çevir.",
+    "Domates konservesini kat, 3 dakika kaynat. Fasulyeyi ve az tuzu ekle, geniş ve sığ fırın kabına yay.",
+    "Beyaz peyniri ufala, galeta unu ve kalan yağla karıştır, üstüne serp.",
+    "13-14 dakika, kenarları fokurdayıp üstü kızarana kadar pişir. Kıyılmış dereotunu at, 2 dakika beklet."
+  ]
+}

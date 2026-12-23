@@ -1,0 +1,52 @@
+{
+  "ad": "Tahinli nohut ve patlıcan salatası",
+  "ozet": "Ilık yenir, tahin sosu bağlar.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 300
+    },
+    {
+      "urun": "patlican",
+      "miktar": 300
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 150
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 20
+    },
+    {
+      "urun": "tahin",
+      "miktar": 25
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Patlıcanı 1,5 santimlik küp doğra, zeytinyağı ve tuzla karıştır, geniş tepsiye tek kat yay.",
+    "12 dakika pişir. O sırada nohudu süz, durula, kurula.",
+    "Nohudu tepsiye ekle, karıştır. 8 dakika daha, patlıcan kızarıp içi yumuşayana kadar pişir.",
+    "Tahini limon suyu, 2 kaşık su ve az tuzla akışkan olana kadar çırp. Domatesi böl, soğanı ince dilimle, maydanozu kıy.",
+    "Tepsiyi 3 dakika soğut. Hepsini karıştır, tahin sosunu ve nar ekşisini gezdir."
+  ]
+}

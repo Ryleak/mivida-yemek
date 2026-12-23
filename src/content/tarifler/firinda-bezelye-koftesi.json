@@ -1,0 +1,52 @@
+{
+  "ad": "Naneli bezelye köftesi",
+  "ozet": "İçi yeşil, dışı hafif çıtır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "bezelye",
+      "miktar": 380
+    },
+    {
+      "urun": "yulaf-unu",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 35
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 20
+    },
+    {
+      "urun": "nane",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Donuk bezelyeyi kaynar suda 3 dakika haşla, soğuk sudan geçir, iyice süz ve kurula.",
+    "Bezelyeyi robotta iri taneli kalacak kadar çek. Yulaf unu, yumurta, ufalanmış beyaz peynir, taze soğan, nane ve az tuzla karıştır.",
+    "Pişirme kağıtlı tepsiye yağın yarısını sür. Islak elle 1 santim kalınlıkta 8 köfte yap, üstlerine kalan yağı gezdir.",
+    "17-18 dakika pişir, 10. dakikada çevir. Köftelerin ortası katı olmalı, ıslak hamur kalmamalı.",
+    "Yoğurdu limon suyuyla çırp, köftelerin yanında ye."
+  ]
+}

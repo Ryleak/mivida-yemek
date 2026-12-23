@@ -1,0 +1,46 @@
+{
+  "ad": "Airfryer kontrfile ve ılık fasulye",
+  "ozet": "Biberiyeli et, limonlu fasulye.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 320
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 200
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 120
+    },
+    {
+      "urun": "roka",
+      "miktar": 40
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 2
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 12
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. 2 santim kalınlıktaki kontrfileyi kurula, yağın üçte biri, biberiye ve tuzla ov.",
+    "Eti sepetin ortasına koy, 4 dakika pişir. Bu arada fasulyeyi süz, durula, servis tabağında limon suyu ve kalan yağla karıştır.",
+    "Eti çevir, domatesleri yanına koy. 4 dakika daha pişirince ortası pembe kalır; iyi pişmiş istersen 2 dakika daha tut.",
+    "Eti temiz tabakta 3 dakika dinlendir, liflerin tersine dilimle.",
+    "Sıcak domatesi ve rokayı fasulyeye kat, eti üstüne diz."
+  ]
+}

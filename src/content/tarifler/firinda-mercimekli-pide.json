@@ -1,0 +1,56 @@
+{
+  "ad": "Lahmacun harçlı mercimekli pide",
+  "ozet": "Et yerine baharatlı yeşil mercimek.",
+  "sure": 27,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 340
+    },
+    {
+      "urun": "pide",
+      "miktar": 1
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "isot",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Mercimeği süz, durula, kurula, yarısını çatalla ez.",
+    "Kapya biberi ve soğanı çok ince kıy, sularını sık. Mercimek, salça, isot, zeytinyağı ve tuzla karıştır.",
+    "Pideyi yatay ikiye aç, kesik yüzleri üste gelsin. Harcı ince ve kenara kadar yay ki pidenin ucu yanmasın.",
+    "12-13 dakika, harcın üstü kuruyup pidenin kenarı çıtırlaşana kadar pişir.",
+    "Maydanozu limon suyuyla karıştırıp serp. Dilimle, yanında soğuk yoğurtla ye."
+  ]
+}

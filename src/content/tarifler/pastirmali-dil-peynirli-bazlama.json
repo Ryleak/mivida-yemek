@@ -1,0 +1,37 @@
+{
+  "ad": "Pastırmalı dil peynirli bazlama",
+  "ozet": "Pastırma peynirin altında ısınır, kurumaz.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bazlama",
+      "miktar": 1
+    },
+    {
+      "urun": "pastirma",
+      "miktar": 45
+    },
+    {
+      "urun": "dil-peyniri",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "biber",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Bazlamayı yatay ikiye aç. Pastırmanın çemenini istersen sıyır. Domatesi ince, biberi halka dilimle.",
+    "Dil peynirini tel tel ayır. Alt parçaya pastırmayı, üstüne biberi ve peyniri yay, bazlamayı kapat.",
+    "Tavayı orta ateşte ısıt, bazlamayı yağsız koy. Üstüne ağır bir tabak bastır, 3 dakika kızart.",
+    "Çevir, ateşi kıs, 3 dakika daha tut; peynir uzasın. Domatesi içine sonradan koy, bazlama ıslanmasın. Pastırma tuzludur, tuz ekleme."
+  ]
+}

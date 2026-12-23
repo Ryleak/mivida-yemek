@@ -1,0 +1,50 @@
+{
+  "ad": "Lavaş tabanlı pırasalı kiş",
+  "ozet": "Hamur açılmaz, taban lavaştan.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "pirasa",
+      "miktar": 180
+    },
+    {
+      "urun": "lor",
+      "miktar": 90
+    },
+    {
+      "urun": "kasar",
+      "miktar": 35
+    },
+    {
+      "urun": "sut",
+      "miktar": 60
+    },
+    {
+      "urun": "muskat",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Pırasayı boyuna yar, katlarının arasını yıka, ince doğra. Tavada yağla 5 dakika yumuşat, tuzla.",
+    "22 santimlik fırın kabını hafif yağla, lavaşı kenarları yukarı çıkacak biçimde içine yerleştir.",
+    "Yumurtaları süt, lor ve muskatla çırp. Pırasayı kat, lavaşın içine dök.",
+    "Rendelenmiş kaşarı serp. 16-17 dakika, ortası sallanmayana ve lavaşın kenarı kızarana kadar pişir.",
+    "2 dakika dinlendir, dilimle. Kenar erken koyulaşırsa üstünü pişirme kağıdıyla kapat."
+  ]
+}

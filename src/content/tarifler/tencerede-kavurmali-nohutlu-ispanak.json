@@ -1,0 +1,40 @@
+{
+  "ad": "Kavurmalı nohutlu ıspanak",
+  "ozet": "Hazır kavurma, konserve nohut, tek tencere.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 170
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 240
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 300
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Ispanağı bol suda birkaç kez yıka, süz, iri doğra. Soğanı ince dilimle. Nohudu süz, durula.",
+    "Kavurmayı tencerede orta ateşte 2 dakika çöz, fazla yağını kaşıkla al.",
+    "Soğanı ekle, 3 dakika çevir. Nohudu ve pul biberi kat, 2 dakika ısıt.",
+    "Ispanağı avuç avuç at, 3 dakika, sönüp suyunu çekene kadar karıştır.",
+    "Limon suyunu sık. Kavurma tuzludur, tatmadan tuz ekleme."
+  ]
+}

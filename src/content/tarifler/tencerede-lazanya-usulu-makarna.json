@@ -1,0 +1,48 @@
+{
+  "ad": "Tencerede lazanya usulü makarna",
+  "ozet": "Kat kat dizmeden, labneli ve mozzarellalı.",
+  "sure": 29,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "makarna",
+      "miktar": 130
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "labne",
+      "miktar": 60
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 50
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince kıy, ısıtıcıda su kaynat. Tencerede yağla kıymayı 5 dakika kızart, soğanı ekle, 2 dakika çevir.",
+    "Domatesi, kekiği, tuzu ve 350 ml kaynar suyu dök, karıştırıp kaynat.",
+    "Geniş kesim makarnayı ekle, sıvının altına bastır. Kapağı aralık, 12 dakika, arada dibinden karıştırarak pişir. Kurursa az su kat.",
+    "Kıymada pembelik kalmadığını, makarnanın yumuşadığını gör. Labneyi kaşıkla yer yer bırak, mozzarellayı parçala.",
+    "Ocağı kapat, kapağı ört, peynir eriyene kadar 3 dakika beklet."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ad": "Hindi fümeli, lor toplu kahvaltı tabağı",
+  "ozet": "Otlu lor topları ve hindi ruloları.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 180
+    },
+    {
+      "urun": "lor",
+      "miktar": 140
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 30
+    },
+    {
+      "urun": "cavdar-ekmegi",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Loru çatalla ez. İnce kıyılmış dereotunun yarısıyla karıştır; lor dağılıyorsa birkaç damla su kat.",
+    "Islak elle sekiz küçük top yap. Dördünü pul bibere, dördünü kalan dereotuna bula.",
+    "Hindi füme dilimlerini gevşek rulo yap. Domatesi ve salatalığı kalın dilimle.",
+    "İki tabağa hindi rulolarını, lor toplarını, sebzeleri ve zeytini paylaştır.",
+    "Çavdar ekmeğini dilimle, yanına koy. Hindi füme ve zeytin tuzlu olduğu için sebzelere tuz gerekmez."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Kavurmalı fasulyeli karalahana",
+  "ozet": "Karadeniz usulü, konserve fasulyeyle kısalır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 170
+    },
+    {
+      "urun": "karalahana",
+      "miktar": 300
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 240
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "misir-unu",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber-aci",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Karalahananın kalın sapını çıkar, yaprakları yıka, üst üste koyup ince ince kıy. Soğanı doğra, fasulyeyi süzüp durula.",
+    "Isıtıcıda kaynattığın suyu tencereye al, karalahanayı 4 dakika haşla, süz.",
+    "Kavurmayı aynı tencerede 2 dakika erit, fazla yağını al. Soğanı ekle, 3 dakika çevir.",
+    "Karalahanayı, fasulyeyi, pul biberi ve 300 ml sıcak suyu kat, kapaklı 10 dakika pişir.",
+    "Mısır ununu serpip karıştır, 4 dakika daha kaynat, suyu bağlansın. Kavurma tuzunu verir, önce tat."
+  ]
+}

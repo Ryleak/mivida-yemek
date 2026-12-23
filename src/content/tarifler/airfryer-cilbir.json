@@ -1,0 +1,40 @@
+{
+  "ad": "Airfryer çılbır",
+  "ozet": "Su kaynatmadan, yumurtası dağılmadan.",
+  "sure": 17,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, tabağa yay. Dolap soğuğu gitsin diye dışarıda beklet.",
+    "Airfryer'ı 170 derecede 3 dakika ısıt. Küçük bir fırın kabını yağla sil, yumurtaları içine kır.",
+    "Kabı sepete koy, 8-9 dakika pişir. Akı bembeyaz, sarısı katılaşmış olmalı; değilse 2 dakika daha tut.",
+    "Tereyağını pul biberle küçük bir metal kaba koy, kapatılmış sıcak sepette 1 dakika erit.",
+    "Yumurtaları kaşıkla yoğurdun üstüne al, biberli tereyağını gezdir."
+  ]
+}

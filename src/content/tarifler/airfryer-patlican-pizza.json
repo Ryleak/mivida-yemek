@@ -1,0 +1,41 @@
+{
+  "ad": "Airfryer patlıcan pizza",
+  "ozet": "Hamur yerine patlıcan dilimi.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "patlican",
+      "miktar": 400
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 180
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 100
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Patlıcanı 1 santim kalınlıkta yuvarlak dilimle, iki yüzüne yağ sür, hafif tuzla.",
+    "Dilimleri tek kat diz, 10 dakika pişir, 6. dakikada çevir. Çatal kolayca girmeli; sığmazsa iki dilim azalt.",
+    "Her dilime domates sosu sür, mozzarellayı koy, parmesan ve fesleğeni serp. Rendelenmiş peyniri bastır, uçmasın.",
+    "180 derecede 4 dakika, peynir eriyip benek benek kızarana kadar pişir. Spatulayla al."
+  ]
+}

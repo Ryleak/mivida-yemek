@@ -1,0 +1,42 @@
+{
+  "ad": "Domates soslu tava şinitzel",
+  "ozet": "Sos kenardan girer, üstü çıtır kalır.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sinitzel",
+      "miktar": 280
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 150
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "roka",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Şinitzeli paketten çıkar, dolapta duruyorsa kurula; donuksa çözdürme. Mozzarellayı ince dilimle, rokayı yıka.",
+    "Tavada yağı orta ateşte ısıt. Şinitzeli koy, her yüzünü 4-5 dakika kızart; donuk üründe paketteki süreye uy.",
+    "En kalın yerinden kes: içi buharlı sıcak olsun, pembe kalmasın, suyu berrak aksın.",
+    "Domates sosunu şinitzelin üstüne değil çevresine dök, kuru fesleğeni sosa at. Mozzarellayı şinitzelin üstüne koy.",
+    "Kapağı kapat, kısık ateşte 2 dakika, peynir eriyene kadar tut. Rokayla ye. Hazır ürün tuzludur, tuz ekleme."
+  ]
+}

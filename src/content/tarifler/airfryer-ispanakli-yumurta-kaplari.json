@@ -1,0 +1,36 @@
+{
+  "ad": "Airfryer ıspanaklı yumurta kapları",
+  "ozet": "Ertesi güne de kalır.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 80
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 40
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 165 derecede 3 dakika ısıt. 4 silikon kek kabını yağla sil.",
+    "Ispanağı yıka, iyice kurula, ince kıy. Biberi küçük küp doğra, ikisini kaplara paylaştır.",
+    "Yumurtaları az tuzla çırp, kapların dörtte üçüne kadar dök; pişerken kabarır. Beyaz peyniri ufalayıp ekle.",
+    "Kapları sepete düz yerleştir, 12 dakika pişir. Ortasına batırdığın bıçak kuru çıkmalı, sıvı yumurta kalmamalı.",
+    "2 dakika beklet, kaptan çıkar. Kalanı soğutup buzdolabına kaldır, ertesi gün iyice ısıtıp ye."
+  ]
+}

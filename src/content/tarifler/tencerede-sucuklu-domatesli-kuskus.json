@@ -1,0 +1,40 @@
+{
+  "ad": "Sucuklu domatesli kuskus",
+  "ozet": "Yağ eklenmez, sucuğunki yeter.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 130
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Sucuğun zarını soy, küçük küp kes. Biberi ve domatesi ince doğra, maydanozu kıy.",
+    "Sucuğu soğuk tencereye koy, orta ateşte 3 dakika, yağı çıkana kadar çevir. Yağın fazlasını kaşıkla al.",
+    "Biberi ekle, 1 dakika kavur. Domatesi kat, 3 dakika ezerek pişir. Sucuğun içi pişmiş olsun.",
+    "Kuskusu ve 130 ml kaynar suyu karıştır. Ocağı kapat, kapaklı 4 dakika beklet.",
+    "Çatalla kabart, maydanozu serp, süzme yoğurtla ye. Sucuk tuzludur, tuz ekleme."
+  ]
+}

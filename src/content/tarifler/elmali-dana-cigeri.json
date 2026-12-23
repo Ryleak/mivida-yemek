@@ -1,0 +1,50 @@
+{
+  "ad": "Elmalı soğanlı dana ciğeri",
+  "ozet": "Ekşi elma ciğerin ağır tadını keser.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-cigeri",
+      "miktar": 320
+    },
+    {
+      "urun": "yesil-elma",
+      "miktar": 180
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "sirke",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Soğanı ve elmayı yarım santim kalınlığında dilimle. Ciğeri zarından ayır, 1 santimlik dilimlere kes, kurula.",
+    "Tavada tereyağıyla soğanı orta ateşte 6 dakika yumuşat. Elmayı ve kekiği ekle, 3 dakika çevir, hepsini tabağa al.",
+    "Ciğeri una bula, fazlasını silkele. Aynı tavada zeytinyağını ısıt, ciğeri tek sıra koy, her yüzünü 2 dakika kızart.",
+    "Birini kes: içi pembe kalmasın, gerekirse 1 dakika uzat. Tuzu şimdi at, önce atılırsa ciğer sertleşir.",
+    "Elmayı, soğanı ve sirkeyi tavaya döndür, 1 dakika karıştır, sıcak ye. Ciğerin değdiği tahtayı sıcak köpüklü suyla yıka."
+  ]
+}

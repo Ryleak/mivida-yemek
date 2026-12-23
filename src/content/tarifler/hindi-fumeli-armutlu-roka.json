@@ -1,0 +1,50 @@
+{
+  "ad": "Hindi fümeli armutlu roka salatası",
+  "ozet": "Tatlı armut, keskin parmesan.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 260
+    },
+    {
+      "urun": "armut",
+      "miktar": 250
+    },
+    {
+      "urun": "roka",
+      "miktar": 80
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "findik",
+      "miktar": 25
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "bal",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Rokayı yıka, iyice kurula. Sert bir armut seç, çekirdeğini al, ince dilimle; kararmasın diye limon suyunun yarısını sür.",
+    "Salata kabında kalan limon suyunu, balı ve yağı çırp. Hindi füme ve parmesan tuzludur, tuz ekleme.",
+    "Rokayı ve armudu sosla nazikçe karıştır.",
+    "Hindi fümeyi iri parçalara ayırıp araya kat. Parmesanı soyacakla ince yapraklar halinde üstüne al.",
+    "Fındığı bıçakla iri kır, en son serp ki kıtır kalsın."
+  ]
+}

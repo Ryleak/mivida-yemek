@@ -1,0 +1,40 @@
+{
+  "ad": "Fırında ezine, domates ve zeytin",
+  "ozet": "Yumuşayan peynir ekmeğe sürülür.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "ezine",
+      "miktar": 130
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 250
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 30
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Ezine peynirini bütün kalıp halinde küçük bir fırın kabının ortasına koy.",
+    "Cherry domatesleri ikiye böl, zeytinlerin çekirdeğini çıkar, peynirin çevresine yay.",
+    "Zeytinyağını ve kekiği gezdir. Peynir ve zeytin tuzludur, tuz ekleme.",
+    "18-20 dakika, domatesler büzüşüp peynirin kenarı kızarana kadar pişir. Ekmeği son 3 dakikada yanında ısıt.",
+    "Peyniri domatesin suyuyla kaba kaba ez, ekmeğin üstüne sür."
+  ]
+}

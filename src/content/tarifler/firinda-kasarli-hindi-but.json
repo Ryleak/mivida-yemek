@@ -1,0 +1,50 @@
+{
+  "ad": "Kaşarlı mantarlı hindi but",
+  "ozet": "Küçük doğranınca but da çabuk pişer.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-but",
+      "miktar": 320
+    },
+    {
+      "urun": "mantar",
+      "miktar": 250
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Kemiksiz hindi butunun sinirlerini ayıkla, eti 1,5 santimlik küp doğra. Tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
+    "Mantarı dörde böl, biberi doğra. Geniş tavada yağı kızdır, hindiyi yüksek ateşte 5 dakika kızart.",
+    "Mantarı, biberi ve sarımsağı ekle, 4 dakika çevir. Domatesi, kekiği ve tuzu kat, kaynayınca fırın kabına aktar.",
+    "Rendelenmiş kaşarı serp, 11-12 dakika pişir. Kabın kenarı fokurdamalı, peynir benek benek kızarmalı.",
+    "En iri hindi parçasını kes. İçi pembeyse 3-4 dakika daha tut."
+  ]
+}

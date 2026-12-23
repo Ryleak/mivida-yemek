@@ -1,0 +1,40 @@
+{
+  "ad": "Kıymalı tarhana çorbası",
+  "ozet": "Önce ıslanır, topaklanmaz.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "tarhana",
+      "miktar": 70
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Tarhanayı 200 ml ılık suyla karıştır, sen kıymayı kavururken beklesin. Sarımsağı ez.",
+    "Kıymayı tencerede yağsız 6 dakika, tane tane olup pembesi gidene kadar kavur. Sarımsağı ve salçayı ekle, 1 dakika çevir.",
+    "600 ml suyu dök. Islanan tarhanayı çırparak azar azar kat.",
+    "Orta ateşte, kaynayana kadar sürekli karıştır. Kısıp 10 dakika daha pişir, dibini ara ara sıyır.",
+    "Tereyağını küçük kapta erit, naneyi atıp hemen ateşten al, çorbaya gezdir. Tarhana tuzlu olabilir, tuzu sonda tadarak ekle."
+  ]
+}

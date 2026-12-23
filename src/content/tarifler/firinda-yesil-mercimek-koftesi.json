@@ -1,0 +1,54 @@
+{
+  "ad": "Fırında yeşil mercimek köftesi",
+  "ozet": "Dışı kabuklu, yanında soğuk yoğurt.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 420
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 40
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 12
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Mercimeği süz, durula, kağıt havluyla iyice kurula. Soğanı rendele, suyunu sık.",
+    "Mercimeğin üçte ikisini çatalla ez. Soğan, galeta unu, kıyılmış ceviz, salça, kimyon, maydanoz ve tuzla yoğur; kalan mercimeği kat.",
+    "Islak elle 1 santim kalınlıkta 10 yassı köfte yap. Dağılıyorsa 2 dakika beklet, galeta suyu çeker.",
+    "Pişirme kağıtlı tepsiye yağın yarısını sür, köfteleri diz, kalan zeytinyağını üstlerine sür. 18 dakika pişir, 10. dakikada spatulayla çevir.",
+    "2 dakika dinlendir, süzme yoğurtla ye."
+  ]
+}

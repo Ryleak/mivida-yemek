@@ -1,0 +1,42 @@
+{
+  "ad": "Fırında lorlu omlet rulo",
+  "ozet": "İnce pişer, rulo olur, dilimlenir.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 5
+    },
+    {
+      "urun": "lor",
+      "miktar": 120
+    },
+    {
+      "urun": "kasar",
+      "miktar": 20
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Küçük tepsiye pişirme kağıdı ser, kenarları tepsinin dışına taşmasın, yağla.",
+    "Yumurtaları az tuzla çırp. Kapya biberi çok küçük doğra, yarısını yumurtaya kat. Tepsiye 1 santimi geçmeyecek kadar ince yay.",
+    "Orta rafta 5-6 dakika pişir. Ortasına dokununca akmamalı, tamamen katılaşmış olmalı.",
+    "Loru, rendelenmiş kaşarı, dereotunu ve kalan biberi karıştır, sıcak omletin üstüne yay.",
+    "Kağıttan ayırarak rulo yap, 1 dakika bekletip kalın dilimlere kes."
+  ]
+}

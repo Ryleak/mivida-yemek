@@ -1,0 +1,50 @@
+{
+  "ad": "Zeytinli beyaz peynirli tavuk",
+  "ozet": "Kabında ekmek banılacak su kalır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 250
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 40
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Tavuğu 2 santimlik parçalara böl, kurula. Sarımsağı dilimle.",
+    "Domatesi, sarımsağı, kekiği ve yağı fırın kabında karıştır. Tavuğu aralarına tek kat yerleştir. Zeytin ve peynir tuzludur, tuzu çok az at.",
+    "Tahta ve bıçağı sıcak köpüklü suyla yıka. Kabı 12 dakika fırında tut.",
+    "Çekirdeği çıkarılmış zeytini ve iri parçalanmış beyaz peyniri ekle, 6 dakika daha pişir. Tavuğun içi beyaz, suyu berrak olmalı.",
+    "Ekmeği son 2 dakikada tel rafta ısıt, kabın suyuna banarak ye."
+  ]
+}

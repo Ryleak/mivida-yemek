@@ -1,0 +1,50 @@
+{
+  "ad": "Kabaklı dereotlu tavuk köftesi",
+  "ozet": "Rendelenmiş kabak kıymayı sulu tutar.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 340
+    },
+    {
+      "urun": "kabak",
+      "miktar": 150
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 35
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 10
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Kabağı rendele, tuzla, 3 dakika bekletip suyunu avucunda iyice sık.",
+    "Tavuk kıymayı kabak, galeta unu, kıyılmış dereotu, ince doğranmış taze soğan ve tuzla 1 dakika karıştır. Harç yumuşak olur.",
+    "Kağıtlı tepsiyi yağla. Islak elle 1,5 santim kalınlıkta 10 yassı köfte koy. Kabı ve ellerini sıcak köpüklü suyla yıka.",
+    "9 dakika pişir, çevir, 7 dakika daha tut. Ortadaki köfteyi kes, içi pembe ya da yapışkan kalmamalı.",
+    "Yoğurdu sarımsak tozuyla karıştır, köfteleri buna batırarak ye."
+  ]
+}

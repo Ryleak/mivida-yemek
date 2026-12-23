@@ -1,0 +1,48 @@
+{
+  "ad": "Airfryer fasulyeli kaşarlı tortilla",
+  "ozet": "Katla, pişir, dilimle.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 60
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi ve mısırı süz, durula, iyice süzdür. Biberi küçük küp doğra, kaşarı rendele.",
+    "Fasulyeyi paprika ve kimyonla çatalla kabaca ez; mısırı ve biberi kat, tadına bakıp az tuzla.",
+    "Airfryer'ı 185 derecede 3 dakika ısıt. Harcı tortillaların yarısına yay, kaşarı serp, diğer yarıyı üstüne katla.",
+    "Açık kenarı 2 kürdanla tuttur; yoksa fan tortillayı açar. Dış yüzlere yağ sür.",
+    "Tek kat koy, 8 dakika pişir, yarısında çevir. İkisi yan yana sığmazsa sırayla pişir; süreye bu dahil. Kürdanları çıkar, 2 dakika bekletip dilimle."
+  ]
+}

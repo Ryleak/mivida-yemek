@@ -1,0 +1,44 @@
+{
+  "ad": "Labneli mısırlı tavuk",
+  "ozet": "Tatlı mısır, biber ve ekmeğe gelen sos.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 160
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 100
+    },
+    {
+      "urun": "labne",
+      "miktar": 70
+    },
+    {
+      "urun": "fume-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Mısırı süz. Kapya biberi küçük küp doğra. Tavuğu ayrı tahtada 1 santim ince şeritlere kes, tuz ve paprikayla karıştır.",
+    "Tencereyi yağla yüksek ateşte ısıt. Tavuğu 5 dakika, iki yüzü renk alana kadar kızart; o sırada tahtayı köpüklü sıcak suyla yıka.",
+    "Biberi ve mısırı ekle, 3 dakika çevir.",
+    "Ateşi kıs, labneyi ve 60 ml suyu karıştır, kaynatmadan 2 dakika ısıt. Bir şeridi böl, ortası beyaz olmalı.",
+    "Ekmeği kızart, sosa banarak ye."
+  ]
+}

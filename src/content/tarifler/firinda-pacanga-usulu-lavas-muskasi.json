@@ -1,0 +1,42 @@
+{
+  "ad": "Fırında paçanga usulü lavaş muskası",
+  "ozet": "Kızartmadan pastırmalı, kaşarlı börek tadı.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pastirma",
+      "miktar": 110
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 70
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "carliston",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesin çekirdekli suyunu ayır, etini küçük doğra. Çarlistonu ince halka kes.",
+    "Her lavaşı uzunlamasına iki banda böl. Kaşarı rendele, pastırmayı küçük parçalara ayır.",
+    "Bantların ucuna pastırma, kaşar, domates ve çarlistonu paylaştır. Üçgen katlayarak kapat; dört muska çıkar. Pastırma tuzludur, tuz ekleme.",
+    "Muskaları tepsiye katlı ucu altta koy, üstlerine zeytinyağı sür.",
+    "Orta rafta 3 dakika pişir, çevir, 2-3 dakika daha tut. Lavaş çabuk yanar, başından ayrılma."
+  ]
+}

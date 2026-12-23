@@ -1,0 +1,50 @@
+{
+  "ad": "Hindi kıymalı mantar dolması",
+  "ozet": "Harç önceden kavrulur, fırında yalnız kızarır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "mantar",
+      "miktar": 400
+    },
+    {
+      "urun": "labne",
+      "miktar": 50
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kuru-maydanoz",
+      "miktar": 2
+    },
+    {
+      "urun": "etimek",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. İri mantarların saplarını çıkar, ince kıy. Şapkaları yağın yarısıyla ov, çukuru alta gelecek şekilde tepside 6 dakika önden pişir.",
+    "Tavada kalan yağla kıymayı ve sapları 7 dakika, suyu ve pembesi kalmayana kadar kavur. Son dakikada ezilmiş sarımsağı ekle.",
+    "Ateşten al, labneyi, kuru maydanozu ve az tuzu karıştır. Mantarları çevir, biriken suyu dök, harcı doldur.",
+    "Etimeği ufala, rendelenmiş parmesanla karıştırıp üstlerine serp. Parmesan tuzludur, tuzu ona göre ayarla.",
+    "10 dakika, üstü kızarana kadar pişir. 2 dakika beklet, içi çok sıcak olur."
+  ]
+}

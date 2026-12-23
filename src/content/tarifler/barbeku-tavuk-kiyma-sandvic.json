@@ -1,0 +1,50 @@
+{
+  "ad": "Barbekü soslu tavuk kıyma sandviçi",
+  "ozet": "Kıyma köfte yapılmadan, sosla dağınık pişer.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 2
+    },
+    {
+      "urun": "barbeku-sos",
+      "miktar": 50
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 8
+    },
+    {
+      "urun": "sogan",
+      "miktar": 70
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 80
+    },
+    {
+      "urun": "tursu",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Soğanı ince doğra, lahanayı incecik kıy, turşuyu dilimle.",
+    "Tavayı orta ateşte ısıt, hamburger ekmeklerinin kesik yüzünü 1 dakika kızart, tabağa al.",
+    "Yağı koy, ateşi yükselt. Tavuk kıymayı ve soğanı ezerek 7 dakika kavur. Hiç pembe parça kalmasın, çıkan su uçsun.",
+    "Salçayı ekle, yarım dakika çevir. Barbekü sosu ve 50 ml suyu kat, 2 dakika, sos kıymaya yapışana kadar pişir.",
+    "Tadına bak, tuzu ona göre at. Kıymayı ekmeğe doldur, üstüne lahana ve turşu koy."
+  ]
+}

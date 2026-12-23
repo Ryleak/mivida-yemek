@@ -1,0 +1,54 @@
+{
+  "ad": "Airfryer edamame köftesi",
+  "ozet": "Yeşil, naneli, yoğurt soslu.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 320
+    },
+    {
+      "urun": "yulaf-unu",
+      "miktar": 50
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "nane",
+      "miktar": 8
+    },
+    {
+      "urun": "limon",
+      "miktar": 40
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Kabuksuz donuk edamameyi kaynar suda 4 dakika haşla, süz, soğuk sudan geçir, iyice kurula.",
+    "Edamame, taze soğan, nanenin yarısı, yumurta, yulaf unu ve tuzu robotta iri taneli kalacak şekilde çek. 5 dakika beklet; yulaf harcı toplar.",
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Islak elle 1,5 santim kalınlıkta 8 köfte yap, yağı iki yüzüne sür.",
+    "Tek kat diz, 12 dakika pişir, 7. dakikada çevir. Ortası ıslak kalmamalı.",
+    "Salatalığı rendele, suyunu sık. Süzme yoğurt, kalan nane, limon suyu ve tuzla karıştır, köftelerin yanında ye."
+  ]
+}

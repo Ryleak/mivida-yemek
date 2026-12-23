@@ -1,0 +1,42 @@
+{
+  "ad": "Kavurmalı patates tavası",
+  "ozet": "Patates kavurmanın kendi yağında kızarır.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 230
+    },
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Patatesi soy, 1,5 santimlik küpler doğra, suda çalkala, kurula. Soğanı ve biberi iri doğra.",
+    "Kavurmanın donmuş yağından 1 kaşığı geniş tavada erit. Patatesi tek sıra yay, kapağı kapalı orta ateşte 9 dakika pişir, arada bir salla.",
+    "Kapağı aç, 4 dakika daha, kenarları kızarana kadar çevir. Bıçak kolayca girmeli.",
+    "Soğanı ve biberi ekle, 3 dakika kavur. Kavurmayı parçalayıp kekikle kat, 3 dakika, iyice ısınana kadar çevir.",
+    "Kavurma tuzludur; önce tat, gerekirse tuz at. Yoğurtla ye."
+  ]
+}

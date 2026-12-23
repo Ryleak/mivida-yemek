@@ -1,0 +1,40 @@
+{
+  "ad": "Avokado çukurunda yumurta",
+  "ozet": "Kaşıkla yenen sıcak kahvaltı.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "malzemeler": [
+    {
+      "urun": "avokado",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fırını 200 dereceye ısıt. Avokadoyu ikiye böl, çekirdeğini çıkar, çukuru genişletmek için ortasından birer kaşık oy.",
+    "Yarımları küçük bir fırın kabına sıkışık yerleştir, devrilmesin. Limon suyunu sür, tuzla.",
+    "Her çukura bir yumurta kır, taşan akı kaba bırak. Cherry domatesleri ikiye bölüp yanlarına koy.",
+    "15-17 dakika, yumurtanın akı tümüyle katılaşana kadar pişir. Son 2 dakikada ekmeği yanında kızart.",
+    "Oyduğun avokadoyu ekmeğe ez, pul biberi yumurtalara serp."
+  ]
+}

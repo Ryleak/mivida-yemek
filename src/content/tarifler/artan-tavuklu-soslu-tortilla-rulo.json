@@ -1,0 +1,46 @@
+{
+  "ad": "Artan tavukla soslu tortilla rulo",
+  "ozet": "Dünkü tavuk yeni yemeğe döner.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 260
+    },
+    {
+      "urun": "tortilla",
+      "miktar": 2
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 160
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Önceden pişmiş, en çok iki gündür dolapta duran tavuk göğsünü didikle.",
+    "Tavuğu, süzülmüş mısırı, kimyonu, pul biberi ve domates sosunun yarısını tavada 4 dakika, her yerinden buhar çıkana kadar ısıt.",
+    "Harcı tortillalara paylaştır, rulo yap, birleşme yeri altta kalacak biçimde küçük fırın kabına koy.",
+    "Kalan sosu üstlerine sür, rendelenmiş kaşarı serp. Orta rafta 4 dakika, peynir kabarıp benek benek kızarana kadar pişir.",
+    "Kap çok sıcaktır; 1 dakika bekleyip tabağa al."
+  ]
+}

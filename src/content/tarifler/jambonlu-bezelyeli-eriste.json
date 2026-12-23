@@ -1,0 +1,42 @@
+{
+  "ad": "Tek tavada jambonlu erişte",
+  "ozet": "Erişte sosunun içinde pişer, süzmek yok.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-jambon",
+      "miktar": 180
+    },
+    {
+      "urun": "eriste",
+      "miktar": 130
+    },
+    {
+      "urun": "bezelye",
+      "miktar": 120
+    },
+    {
+      "urun": "krema",
+      "miktar": 40
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Jambonu 1 santim eninde şerit kes, taze soğanı ince doğra.",
+    "Derin tavada tereyağını erit, jambonu 3 dakika, kenarları kızarana kadar çevir, tabağa al.",
+    "Aynı tavaya 450 ml sıcak su koy, kaynat. Erişteyi ekle, orta ateşte karıştırarak 6 dakika pişir.",
+    "Donuk bezelyeyi ekle, 3 dakika daha pişir; erişte yumuşayıp suyun çoğunu çekmeli. Kuru kalırsa az sıcak su kat.",
+    "Kremayı, jambonu ve karabiberi karıştır, 1 dakika ısıt. Taze soğanı serp. Jambon tuzlu olduğundan tuzu en son tadarak ayarla."
+  ]
+}

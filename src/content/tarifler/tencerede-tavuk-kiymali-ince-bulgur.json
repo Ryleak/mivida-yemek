@@ -1,0 +1,44 @@
+{
+  "ad": "Tavuk kıymalı sıcak ince bulgur",
+  "ozet": "Kısır malzemesi, sıcak ve etli hali.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "ince-bulgur",
+      "miktar": 120
+    },
+    {
+      "urun": "biber-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "nar-eksisi",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Taze soğanı ve maydanozu ince kıy.",
+    "Tencerede yağı kızdır. Tavuk kıymasını koy, kaşıkla ezerek 6 dakika, suyu uçup pembeliği kalmayana kadar kavur.",
+    "Biber salçasını ve tuzu ekle, 1 dakika çevir. İnce bulguru kat, salçaya bulansın.",
+    "160 ml kaynar su dök, karıştır. Ocağı kapat, kapağı ört, bulgur suyunu çekene kadar 6 dakika beklet.",
+    "Taze soğan, maydanoz ve nar ekşisini karıştır. Çiğ kıymanın değdiği yeri sıcak köpüklü suyla yıka."
+  ]
+}

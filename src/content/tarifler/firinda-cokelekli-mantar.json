@@ -1,0 +1,50 @@
+{
+  "ad": "Çökelek dolgulu mantar",
+  "ozet": "Mantarın sapı da harca girer.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "mantar",
+      "miktar": 400
+    },
+    {
+      "urun": "cokelek",
+      "miktar": 200
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 15
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "tam-bugday-ekmegi",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. İri mantarları nemli bezle sil, saplarını çıkar, sapları ince kıy.",
+    "Mantar başlarını yağın yarısıyla ovala, çukur yüzleri altta tepsiye diz, 7 dakika önden pişir.",
+    "Çökeleği mantar sapı, kıyılmış ceviz, maydanoz, ezilmiş sarımsak ve pul biberle karıştır. Tadına bak, çökelek tuzluysa tuz atma.",
+    "Mantarları çevir, biriken suyu dök. Harcı doldur, kalan yağı gezdir. 10-11 dakika, üstü kızarana kadar pişir.",
+    "Ekmeği son 2 dakikada tepsinin boş yerinde kızart, mantarlarla ye."
+  ]
+}

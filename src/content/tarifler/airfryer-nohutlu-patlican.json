@@ -1,0 +1,48 @@
+{
+  "ad": "Airfryer nohutlu patlıcan",
+  "ozet": "Tahinli yoğurt üstünde ılık tabak.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 320
+    },
+    {
+      "urun": "patlican",
+      "miktar": 400
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "tahin",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "isot",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı 2 santimlik küp doğra. Nohudu süz, durula, kurula.",
+    "Airfryer'ı 200 derecede 3 dakika ısıt. Patlıcanı yağın üçte ikisi ve tuzla karıştır, sepete yay, 10 dakika pişir, bir kez salla.",
+    "Nohudu kalan yağ ve isotla karıştır, patlıcanın yanına ekle, 9 dakika daha pişir. Patlıcanın içi yumuşacık olmalı.",
+    "O sırada yoğurdu tahin, ezilmiş sarımsak ve bir tutam tuzla çırp, tabağa yay.",
+    "Nohutlu patlıcanı üstüne koy, kıyılmış maydanozu serp."
+  ]
+}

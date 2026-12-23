@@ -1,0 +1,40 @@
+{
+  "ad": "Airfryer parmesanlı çıtır edamame",
+  "ozet": "Cips yerine kase dolusu protein.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "malzemeler": [
+    {
+      "urun": "edamame",
+      "miktar": 300
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "limon",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Kabuksuz donuk edamameyi kaynar suda 4 dakika haşla, süz, kağıt havluyla iyice kurula.",
+    "Airfryer'ı 195 derecede 3 dakika ısıt. Edamameyi yağ, sarımsak tozu ve az tuzla karıştır.",
+    "Sepete tek kat yay, 9 dakika pişir. İki kez salla; taneler renk alıp kabuk bağlamalı.",
+    "İnce rendelenmiş parmesanı serp, 2 dakika daha tut.",
+    "Pul biberi ve limonu ekle. Sıcakken ye, bekledikçe yumuşar."
+  ]
+}

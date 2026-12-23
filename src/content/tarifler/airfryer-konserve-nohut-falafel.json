@@ -1,0 +1,64 @@
+{
+  "ad": "Airfryer nohut köfteli dürüm",
+  "ozet": "Haşlanmış nohutla falafel tadı, ıslatma yok.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 360
+    },
+    {
+      "urun": "un",
+      "miktar": 30
+    },
+    {
+      "urun": "sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "kisnis",
+      "miktar": 2
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "tahin",
+      "miktar": 30
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "domates",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Nohudu süz, durula, kağıt havluyla kurula. Islak nohut köfteyi dağıtır.",
+    "Nohut, soğan, maydanoz, sarımsak, kimyon, kişniş, un ve tuzu robotta kısa kısa çek. İri taneli kalsın, püre olmasın.",
+    "Airfryer'ı 195 derecede 3 dakika ısıt. Harçtan 1,5 santim kalınlıkta 10 yassı köfte yap, yağı iki yüzüne sür.",
+    "Köfteleri aralıklı, tek kat diz. 13 dakika pişir, 8. dakikada çevir; dışı sert ve kızarmış olmalı.",
+    "Tahini limon suyu ve 2 kaşık suyla çırp. Domatesi doğra. Köfteleri lavaşa koy, sosu gezdir, sar."
+  ]
+}

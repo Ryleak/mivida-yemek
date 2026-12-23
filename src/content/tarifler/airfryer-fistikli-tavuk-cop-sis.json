@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer fıstık soslu tavuk çöp şiş",
+  "ozet": "Küçük küp, kısa süre.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 35
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 15
+    },
+    {
+      "urun": "misket-limonu",
+      "miktar": 1
+    },
+    {
+      "urun": "kori",
+      "miktar": 3
+    },
+    {
+      "urun": "bal",
+      "miktar": 5
+    },
+    {
+      "urun": "kirmizi-lahana",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 200 derecede ısıtmaya başla. Tahta çubukları sepete göre kısalt, suya batır. Tavuğu yıkamadan 1,5 santimlik küp doğra.",
+    "Tavuğu köri, yağ ve soya sosunun yarısıyla karıştır, çubuklara sıkıştırmadan diz. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
+    "Şişleri tek kat koy, 8 dakika pişir, yarısında çevir. Bir küpü kes; içi bembeyaz, suyu berrak olmalı.",
+    "Fıstık ezmesi, bal, kalan soya sosu, misket limonunun yarısı ve 2 kaşık sıcak suyu temiz bir kasede çırp.",
+    "Lahanayı ince kıy, kalan limonla ov. Şişleri sosla üstüne koy. Soya yeterince tuzlu, tuz ekleme."
+  ]
+}

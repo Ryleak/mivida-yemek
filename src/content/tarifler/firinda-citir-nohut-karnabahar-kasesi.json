@@ -1,0 +1,48 @@
+{
+  "ad": "Çıtır nohutlu karnabahar kasesi",
+  "ozet": "Baharatlı tepsi, soğuk nane yoğurdu.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 360
+    },
+    {
+      "urun": "karnabahar",
+      "miktar": 300
+    },
+    {
+      "urun": "garam-masala",
+      "miktar": 4
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "nane",
+      "miktar": 8
+    },
+    {
+      "urun": "roka",
+      "miktar": 40
+    },
+    {
+      "urun": "kabak-cekirdegi",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 225 dereceye, içindeki geniş tepsiyle ısıt. Nohudu süz, durula, kağıt havluyla iyice kurula.",
+    "Karnabaharı 2 santimlik küçük çiçeklere ayır. Nohut, garam masala, zeytinyağı ve tuzla karıştır.",
+    "Kızgın tepsiye tek kat yay. 20 dakika pişir, yarısında karıştır; nohut çıtır, karnabahar yumuşak olmalı.",
+    "Kabak çekirdeğini son 2 dakikada tepsiye serp. Yoğurdu kıyılmış nane ve az tuzla çırp.",
+    "Kaselere yoğurdu yay, üstüne rokayı ve sıcak nohutlu karışımı koy."
+  ]
+}

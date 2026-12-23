@@ -1,0 +1,44 @@
+{
+  "ad": "Salamlı bazlama arası",
+  "ozet": "Büfe usulü, bol sebzeli.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "salam",
+      "miktar": 130
+    },
+    {
+      "urun": "bazlama",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 80
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 40
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yenmeye hazır dana salam al, paketin üstünden denetle. Domatesi ve salatalığı ince halkalar halinde kes.",
+    "Bazlamaları yandan aç ama dibini ayırma, içi dolabilsin.",
+    "Yoğurdu ve hardalı karıştır, bazlamaların içine ince bir kat sür.",
+    "Marulu alta ser, salam dilimlerini katlayarak diz, domates ve salatalıkla doldur.",
+    "Kapatıp avucunla bastır, ikiye böl. Salam ve hardal tuzludur, sebzeye tuz serpme."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ad": "Fırında ton balıklı domates çanağı",
+  "ozet": "Pirinçsiz, hafif bir dolma.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 170
+    },
+    {
+      "urun": "domates",
+      "miktar": 450
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 70
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesleri enine ikiye böl, içini kaşıkla oy; suyunu at, etli kısmını kıy.",
+    "Domates yarımlarını kesik yüzü üstte tepsiye diz, orta rafta 3 dakika pişir.",
+    "Ton balığını süz. Kıyılmış domates, dereotu, galeta ununun yarısı ve yağın yarısıyla karıştır. Balık tuzluysa tuz koyma.",
+    "Harcı domateslere doldur. Üstüne mozzarella parçalarını, kalan galeta ununu ve yağı paylaştır.",
+    "Orta rafta 5 dakika, peynir kabarıp üstü hafif kızarana kadar pişir."
+  ]
+}

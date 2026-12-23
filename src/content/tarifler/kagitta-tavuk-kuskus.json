@@ -1,0 +1,46 @@
+{
+  "ad": "Kağıtta tavuk ve kuskus",
+  "ozet": "Kuskus paketin buharında kabarır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 0,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 320
+    },
+    {
+      "urun": "kuskus",
+      "miktar": 90
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "limon",
+      "miktar": 60
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Kabağı yarım santimlik yarım ay, limonu ince dilim kes.",
+    "Tavuğu 1 santim kalınlıkta dilimle; yağın yarısı, paprika ve tuzla ov. Bıçağı ve tahtayı sıcak köpüklü suyla yıka.",
+    "İki büyük pişirme kağıdının kenarını yukarı kıvır. Her birine kuskusun yarısını, bir tutam tuzu, kalan yağı ve 70 ml kaynar suyu koy.",
+    "Üstüne kabağı, tavuğu, naneyi ve limonu diz. Kağıdın ağzını sıkıca kıvırıp kapat, tepsiye al, 16-17 dakika pişir.",
+    "Paketi 2 dakika kapalı beklet, buharına dikkat ederek aç. Kalın bir dilimi böl: pembeyse kapatıp 3 dakika daha pişir."
+  ]
+}

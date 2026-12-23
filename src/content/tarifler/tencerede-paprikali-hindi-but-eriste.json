@@ -1,0 +1,48 @@
+{
+  "ad": "Paprikalı hindi but ve erişte",
+  "ozet": "Erişte hindinin suyunda pişer, süzülmez.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "hindi-but",
+      "miktar": 320
+    },
+    {
+      "urun": "eriste",
+      "miktar": 120
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 5
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Soğanı ve kapya biberi ince dilimle. Kemiksiz hindi butunu ayrı tahtada 1,5 santim küp kes. Tahtayı ve bıçağı köpüklü sıcak suyla yıka.",
+    "Tencerede yağı yüksek ateşte ısıt, hindiyi 5 dakika kızart. Soğanı ve biberi ekle, 3 dakika çevir.",
+    "Salçayı, paprikayı ve tuzu 30 saniye karıştır. 500 ml sıcak su dök, kapaklı 6 dakika kaynat.",
+    "Erişteyi ekle, kapaksız 8 dakika, arada karıştırarak pişir. Dipte biraz sos kalsın, kurursa az su kat. Hindinin ortası pembe kalmasın.",
+    "Ocağı kapat, 2 dakika beklet. Süzme yoğurdu bir kaşık sıcak sosla açıp üstüne koy."
+  ]
+}

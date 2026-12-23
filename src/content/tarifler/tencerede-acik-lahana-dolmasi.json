@@ -1,0 +1,48 @@
+{
+  "ad": "Sarmadan lahana dolması",
+  "ozet": "Dolma harcı doğranmış lahanayla pişer.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "lahana",
+      "miktar": 400
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 20
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Lahananın kalın damarını çıkar, 1 santim şeritlere kes. Soğanı kıy, pirinci yıka. Isıtıcıda su kaynat.",
+    "Tencerede yağı ısıt, kıymayı 5 dakika kavur. Soğanı ekle, 2 dakika daha çevir, pembelik kalmasın.",
+    "Salçayı, naneyi ve tuzu kat, 1 dakika kavur. Lahanayı ekle, 2 dakika karıştırarak söndür.",
+    "Pirinci araya serp, 300 ml kaynar su dök. Kapaklı, orta kısık ateşte 14 dakika, pirinç yumuşayana kadar pişir.",
+    "Ocağı kapat, 3 dakika dinlendir, yoğurtla ye."
+  ]
+}

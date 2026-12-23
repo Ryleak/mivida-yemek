@@ -1,0 +1,50 @@
+{
+  "ad": "Tavada kuzu kıymalı çıtır pide",
+  "ozet": "Et pidenin içinde pişer, yağı ekmeği kızartır.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "pide",
+      "miktar": 1
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Soğanı rendele, suyunu sık. Maydanozu ince kıy. Kıymayı soğan, maydanoz, kimyon, paprika ve tuzla 2 dakika yoğur.",
+    "Pideyi dört parçaya böl, her parçayı bir kenarı bitişik kalacak biçimde yatay yar. Harcı yarım santim kalınlığında, kenarlara kadar yay ve hafifçe bastır.",
+    "Yağsız tavayı orta ateşte ısıt. Pideleri koy, kapağı kapalı 4 dakika pişir, çevir, 4 dakika daha tut.",
+    "Kapağı aç, etli kenarları tavaya dik tutup toplam 2 dakika kızart. Birini kes: kıymada pembelik kalmasın.",
+    "Salatalığı rendele, yoğurt ve tuzla karıştır, sıcak pideyle ye."
+  ]
+}

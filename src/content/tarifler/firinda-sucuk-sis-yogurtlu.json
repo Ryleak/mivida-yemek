@@ -1,0 +1,42 @@
+{
+  "ad": "Fırında sucuk şiş ve yoğurt",
+  "ozet": "Mangal tadı, balkona çıkmadan.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "sucuk",
+      "miktar": 120
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 200
+    },
+    {
+      "urun": "carliston",
+      "miktar": 100
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "ekmek",
+      "miktar": 100
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Sucuğun zarını soy, 1 santim kalınlıkta dilimle. Çarlistonu 3 santimlik parçalara kes.",
+    "Sucuk, cherry domates ve çarlistonu metal şişlere sırayla geçir. Tel ızgaraya koy, yağı toplasın diye altına tepsi yerleştir.",
+    "Üstten ikinci rafta 4 dakika pişir, çevir, 4 dakika daha tut. Sucuğun ortasında çiğ, koyu pembe yer kalmasın.",
+    "Süzme yoğurdu kuru naneyle karıştır. Sucuk tuzludur, ne şişe ne yoğurda tuz koy.",
+    "Ekmeği son 1 dakikada telin kenarında ısıt. Şişleri yoğurt ve ekmekle ye."
+  ]
+}

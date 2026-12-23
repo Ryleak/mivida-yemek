@@ -1,0 +1,54 @@
+{
+  "ad": "Tatlı acılı hindi köftesi, biber ve mantar",
+  "ozet": "Köfteler sosu fırında çeker.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "tatli-aci-sos",
+      "miktar": 50
+    },
+    {
+      "urun": "istiridye-mantari",
+      "miktar": 150
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 20
+    },
+    {
+      "urun": "zencefil-toz",
+      "miktar": 2
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 30
+    },
+    {
+      "urun": "susam",
+      "miktar": 5
+    },
+    {
+      "urun": "susam-yagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Mantarı elinle şeritlere ayır, biberi ince uzun kes. İkisini susam yağı ve az tuzla tepsiye yay.",
+    "Hindi kıymayı galeta unu, zencefil, ince doğranmış taze soğanın yarısı ve tuzla 1 dakika karıştır.",
+    "Islak elle 3 santimlik 14 yuvarlak yap, sebzenin aralarına koy. Kabı ve ellerini köpüklü sıcak suyla yıka.",
+    "12 dakika pişir. Tatlı acı sosu köftelere gezdir, tepsiyi salla, 4-5 dakika daha tut.",
+    "Bir köfteyi ortadan böl; pembelik varsa 2 dakika daha ver. Susamı ve kalan taze soğanı serp."
+  ]
+}

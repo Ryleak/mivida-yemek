@@ -1,0 +1,44 @@
+{
+  "ad": "Nohutlu soğuk ayran çorbası",
+  "ozet": "Yaz öğlesi için naneli, serin çorba.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 300
+    },
+    {
+      "urun": "salatalik",
+      "miktar": 150
+    },
+    {
+      "urun": "nane",
+      "miktar": 6
+    },
+    {
+      "urun": "dereotu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Konserve nohudu süz, akan suda durula. Salatalığı küçük küpler halinde doğra.",
+    "Yoğurdu derin kapta çırp. 200 mililitre çok soğuk suyu azar azar ekle, topaksız ve içilecek kıvamda olsun.",
+    "Nohudu, salatalığı, kıyılmış dereotunu ve nanenin yarısını kat, tuzunu ayarla.",
+    "Zeytinyağını pul biberle karıştır. Çorbayı kaselere bölüştür, yağı damlat, kalan naneyi serp.",
+    "Hemen ye; bekleyecekse kapağını kapatıp dolaba koy, servisten önce karıştır."
+  ]
+}

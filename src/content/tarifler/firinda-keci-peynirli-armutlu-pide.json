@@ -1,0 +1,44 @@
+{
+  "ad": "Keçi peynirli armutlu pide",
+  "ozet": "Tuzlu peynir, tatlı armut, taze roka.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "pide",
+      "miktar": 1
+    },
+    {
+      "urun": "keci-peyniri",
+      "miktar": 120
+    },
+    {
+      "urun": "armut",
+      "miktar": 150
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "roka",
+      "miktar": 40
+    },
+    {
+      "urun": "bal",
+      "miktar": 6
+    },
+    {
+      "urun": "balzamik",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Armudu soymadan 3 milimlik ince dilimle, cevizi iri kır.",
+    "Pideyi yatay ikiye aç, kesik yüzleri üste gelecek biçimde tepside boş olarak 3 dakika ısıt.",
+    "Armudu yay, keçi peynirini parçalayıp üstüne dağıt. Peynir tuzludur, tuz ekleme.",
+    "7 dakika pişir. Cevizi serp, 2 dakika daha tut; daha uzun kalırsa acılaşır.",
+    "Rokayı balzamikle karıştırıp sıcak pidenin üstüne koy, balı ince gezdir."
+  ]
+}

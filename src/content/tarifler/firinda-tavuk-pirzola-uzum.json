@@ -1,0 +1,46 @@
+{
+  "ad": "Fırın üzümlü tavuk pirzola",
+  "ozet": "Üzüm patlar, etin suyuyla sos olur.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "tavuk-pirzola",
+      "miktar": 380
+    },
+    {
+      "urun": "uzum",
+      "miktar": 180
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 2
+    },
+    {
+      "urun": "sirke",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 4
+    },
+    {
+      "urun": "roka",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Soğanı ince halka kes, üzümü sapından ayır. İkisini yağla tepside karıştır.",
+    "Kemiksiz pirzolaları kurula, 1,5 santimden kalın yerlerini hafifçe yar. Biberiye, tuz ve karabiberle ov, derisi üstte sebzenin üstüne koy.",
+    "Etin değdiği tahtayı ve bıçağı sıcak köpüklü suyla yıka. Tepsiyi üst rafta 18-20 dakika pişir.",
+    "En kalın yeri kes: et pembe olmamalı, suyu berrak akmalı. Deri solgunsa üst ızgarayı 2 dakika aç.",
+    "Sirkeyi tepsideki üzümlere karıştır. Eti 2 dakika dinlendir, roka ve tepsinin suyuyla ye."
+  ]
+}

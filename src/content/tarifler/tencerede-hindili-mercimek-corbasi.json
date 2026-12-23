@@ -1,0 +1,48 @@
+{
+  "ad": "Hindi parçalı kırmızı mercimek çorbası",
+  "ozet": "Blender gerekmez, mercimek dağılır.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "corba",
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 220
+    },
+    {
+      "urun": "kirmizi-mercimek",
+      "miktar": 90
+    },
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Mercimeği suyu berraklaşana kadar yıka. Soğanı kıy, havucu rendele. Hindiyi ayrı tahtada 1 santim küp doğra, tahtayı ve elini köpüklü sıcak suyla yıka.",
+    "Tencerede yağı ısıt, soğanı ve hindiyi 4 dakika çevir. Salçayı ve kimyonu ekle, 1 dakika kavur.",
+    "Mercimeği, havucu ve 800 ml sıcak suyu kat. Kaynayınca üstündeki köpüğü al.",
+    "Kapağı aralık bırak, orta kısık ateşte 16 dakika pişir. Mercimek ezilsin, hindinin içi pembe kalmasın.",
+    "Tuzu sonda at, çırpıcıyla hızlı karıştırıp koyulaştır. Limon suyunu ekleyip ye."
+  ]
+}

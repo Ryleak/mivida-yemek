@@ -1,0 +1,40 @@
+{
+  "ad": "Salçalı kıymalı şehriye",
+  "ozet": "Pilav gibi, ama pirinçten çabuk.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "sehriye",
+      "miktar": 120
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "biber",
+      "miktar": 80
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Isıtıcıda su kaynat. Biberi küçük doğra.",
+    "Tencereyi yüksek ateşte ısıt, kıymayı yağsız 5 dakika, suyu uçup pembesi kalmayana kadar kavur.",
+    "Tereyağını, biberi ve salçayı ekle, 1 dakika çevir. Tel şehriyeyi kat, tuzla, 1 dakika kavur.",
+    "240 ml kaynar su dök, kapaklı, orta kısık ateşte 5 dakika, su çekilene kadar pişir. Yarısında bir kez karıştır.",
+    "Ocaktan al, 2 dakika beklet, üstüne beyaz peyniri ufala."
+  ]
+}

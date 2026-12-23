@@ -1,0 +1,50 @@
+{
+  "ad": "Elmalı hindi ve kereviz sapı",
+  "ozet": "Elma yumuşar, hardalla sos olur.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 340
+    },
+    {
+      "urun": "yesil-elma",
+      "miktar": 200
+    },
+    {
+      "urun": "kereviz-sapi",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "adacayi",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "findik",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Elmayı ince dilimle, kereviz sapını ve soğanı 1 santim doğra. Yağın yarısıyla tepside karıştır, 6 dakika önden pişir.",
+    "Hindiyi 2 santimlik küçük küplere böl, kurula. Hardal, adaçayı, kalan yağ ve tuzla ov.",
+    "Tahta ile bıçağı sıcak köpüklü suyla yıka. Hindiyi elmaların üstüne aralıklı yay.",
+    "12-13 dakika pişir, son 3 dakikada kıyılmış fındığı serp. Hindi yağsızdır, uzatırsan kurur.",
+    "Büyük bir küpü böl: içi beyaz, suyu berrak olmalı. Tepsinin suyunu üstüne gezdir."
+  ]
+}

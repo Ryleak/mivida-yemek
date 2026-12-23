@@ -1,0 +1,50 @@
+{
+  "ad": "Fırında kimyonlu mezgit dürüm",
+  "ozet": "Turşulu, yoğurtlu balık dürüm.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 340
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "marul",
+      "miktar": 60
+    },
+    {
+      "urun": "tursu",
+      "miktar": 50
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    }
+  ],
+  "adimlar": [
+    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Mezgit filetoların kılçığını parmakla yokla, kağıt havluyla kurula.",
+    "Yağı, kimyonu, paprikayı ve az tuzu karıştırıp balığa sür. 1 santim kalınlığındaki filetoları tepsiye tek kat diz.",
+    "Orta rafta 6 dakika, çevirmeden pişir. En kalın yeri çatalla kolayca lif lif ayrılmalı.",
+    "Bu arada marulu ince kıy, turşuyu dilimle. Balığı çıkarınca lavaşları kapalı fırının sıcaklığında 1 dakika ısıt.",
+    "Lavaşa yoğurt sür; marul, turşu ve iri parçalanmış balığı koyup sıkı sar."
+  ]
+}

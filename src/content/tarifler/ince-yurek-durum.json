@@ -1,0 +1,50 @@
+{
+  "ad": "Maydanoz soslu dana yürek dürümü",
+  "ozet": "İnce dilim, çok sıcak tava.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yurek-dana",
+      "miktar": 300
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 4
+    },
+    {
+      "urun": "sirke",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    }
+  ],
+  "adimlar": [
+    "Yüreği kasaptan temizlenmiş al. Kalan yağı ve damarı ayır, lifine dik, 3 milimlik ince dilimler kes, kurula.",
+    "Maydanozu ve sarımsağı çok ince kıy. Sirke, pul biber, tuz ve yağın üçte ikisiyle karıştır. Domatesi dilimle.",
+    "Tavayı en yüksek ateşte 2 dakika ısıt. Yüreği kalan yağla iki seferde pişir: her sefer 2-3 dakika, çevirerek. Dilimlerde pembelik kalmasın.",
+    "Ateşi kapat, sosun yarısını tavada etle çevir. Lavaşı sıcak tavaya kapatıp yarım dakika yumuşat.",
+    "Eti ve domatesi lavaşa koy, kalan sosu gezdir, sıkıca sar."
+  ]
+}

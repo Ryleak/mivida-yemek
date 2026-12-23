@@ -1,0 +1,45 @@
+{
+  "ad": "Tavada çıtır dil peyniri",
+  "ozet": "Çift kat galeta peyniri içeride tutar.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "alet": "tava",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "dil-peyniri",
+      "miktar": 180
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 45
+    },
+    {
+      "urun": "un",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    },
+    {
+      "urun": "aycicek-yagi",
+      "miktar": 20
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Dil peynirini 6 santim boyunda, 1,5 santim kalınlığında çubuklar kes, kurula.",
+    "Yumurtayı kapta çırp. Unu bir tabağa, kekikle karışık galeta ununu başka tabağa yay. Çubukları una, yumurtaya, galetaya bula; sonra bir kez daha yumurta ve galetadan geçir.",
+    "Tavada yağı orta ateşte 2 dakika ısıt. Çubukları aralıklı diz, toplam 4 dakika, dört yüzü kızarana kadar çevir. Peynir sızmaya başlarsa hemen al.",
+    "Kağıt havluya koy. Domates sosunu silinmiş tavada 1 dakika ısıt, çubukları batırarak ye. Peynir tuzludur, ayrıca tuz atma."
+  ]
+}

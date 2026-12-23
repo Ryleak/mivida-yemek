@@ -1,0 +1,50 @@
+{
+  "ad": "Airfryer lorlu ıspanak topları",
+  "ozet": "Etsiz akşam yemeği, bol protein.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 320
+    },
+    {
+      "urun": "ispanak",
+      "miktar": 100
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "yulaf-unu",
+      "miktar": 50
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı 190 derecede 3 dakika ısıt. Ispanağı yıka, kurula, çok ince kıy; az tuzla ov, suyunu sık.",
+    "Suyu süzülmüş loru ıspanak, rendelenmiş kaşar, yulaf unu, yumurta ve sarımsak tozuyla yoğur. Harç ele yapışırsa 2 dakika beklet.",
+    "Islak elle 3 santimlik 12 top yap. Sepete pişirme kağıdı ser, topları aralıklı diz, üstlerine yağ sür.",
+    "11 dakika pişir. Dışı kızarmış, içi toparlanmış olmalı; ıslaksa 2 dakika daha tut.",
+    "Domates sosunu küçük bir kapta son 3 dakika sepetin kenarında ısıt, topları batırarak ye."
+  ]
+}

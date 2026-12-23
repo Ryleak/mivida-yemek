@@ -1,0 +1,48 @@
+{
+  "ad": "Tahinli fasulye piyazı",
+  "ozet": "Antalya usulünden, yumurtasız.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 400
+    },
+    {
+      "urun": "tahin",
+      "miktar": 45
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 15
+    },
+    {
+      "urun": "sirke",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi süz, akan suda köpüğü bitene kadar durula, süzgeçte beklet.",
+    "Soğanı yarım ay dilimle, bir çimdik tuzla ov, durulayıp sık. Domatesi küp doğra, maydanozu kıy.",
+    "Tahini, sirkeyi, limon suyunu ve ezilmiş sarımsağı çırp. Önce katılaşır; kaşık kaşık soğuk su ekle, akıcı olsun.",
+    "İki kaşık fasulyeyi çatalla ezip sosa kat; sos taneye daha iyi tutunur.",
+    "Fasulyeyi sosla karıştır, tuzunu ayarla. Soğan, domates ve maydanozu üstüne yay."
+  ]
+}
