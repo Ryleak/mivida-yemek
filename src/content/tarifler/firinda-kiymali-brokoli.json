@@ -1,0 +1,45 @@
+{
+  "ad": "Peynirli kıyma ve brokoli",
+  "ozet": "Makarnasız fırın yemeği.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 350
+    },
+    {
+      "urun": "labne",
+      "miktar": 80
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "muskat",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Brokoliyi küçük çiçeklere ayır, kaynar tuzlu suda 2 dakika haşla, iyice süz.",
+    "Tavada yağla kıymayı 6 dakika kızart. Sarımsağı ekle, 30 saniye çevir, tuzla.",
+    "Ateşten al, labne, muskat ve 3 kaşık sıcak suyu karıştır. Brokoliyi kat, fırın kabına yay.",
+    "Rendelenmiş kaşarı serp. 12 dakika, üstü kızarana kadar pişir."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Fırın ızgarasında antrikot ve kuşkonmaz",
+  "ozet": "Tek tepsi, üstten ateş.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 400
+    },
+    {
+      "urun": "kuskonmaz",
+      "miktar": 250
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırının ızgarasını tepsiyle birlikte en yüksek ayarda 10 dakika ısıt. Eti kurula, tuz, karabiber ve sarımsak tozuyla ov.",
+    "Kuşkonmazın odunsu ucunu kır, domateslerle birlikte yağ ve tuzla karıştır.",
+    "2 santimlik antrikotu kızgın tepsiye koy, sebzeyi yanına yay. Üst rafta 4 dakika pişir.",
+    "Eti çevir, orta pişmiş için 3-4, iyi pişmiş için 6 dakika daha tut. 3 dakika dinlendir, limon suyuyla ye."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ad": "Fırında bonfile ve mantar",
+  "ozet": "Önce tavada kızarır, fırında biter.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 360
+    },
+    {
+      "urun": "mantar",
+      "miktar": 300
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "biberiye",
+      "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Eti dolaptan çıkar, kurula, tuzla. Fırını 200 dereceye ısıt. Mantarı ikiye böl, yağ ve tuzla tepside 8 dakika pişir.",
+    "Tavayı yüksek ateşte 2 dakika ısıt. 3-4 santimlik bonfile dilimlerinin her yüzünü 2 dakika kızart.",
+    "Eti mantarın yanına koy, üstüne tereyağı, ezilmiş sarımsak ve biberiyeyi bırak.",
+    "Orta pişmiş için 5-6 dakika, iyi pişmiş için 9-10 dakika tut. 5 dakika dinlendir, tepsideki yağı gezdir."
+  ]
+}

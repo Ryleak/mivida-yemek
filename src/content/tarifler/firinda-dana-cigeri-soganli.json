@@ -1,0 +1,49 @@
+{
+  "ad": "Fırında dana ciğeri",
+  "ozet": "Kızartma kokusu yok.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-cigeri",
+      "miktar": 350
+    },
+    {
+      "urun": "un",
+      "miktar": 20
+    },
+    {
+      "urun": "sogan",
+      "miktar": 120
+    },
+    {
+      "urun": "sumak",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "lavas",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını içindeki tepsiyle 230 dereceye ısıt. Ciğerin zarını çek, 1 santim şeritlere kes, kurula.",
+    "Unu ve pul biberi karıştır, ciğeri bula, fazlasını silkele. Yağla karıştır.",
+    "Kızgın tepsiye tek kat yay, 5 dakika pişir, çevir, 4-5 dakika daha tut. Ortası pembe kalmasın ama uzatma, sertleşir. Tuzu şimdi at.",
+    "Soğanı ince dilimle, sumak ve maydanozla ov. Lavaşla birlikte ye."
+  ]
+}

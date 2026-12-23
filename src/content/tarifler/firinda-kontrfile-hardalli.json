@@ -1,0 +1,45 @@
+{
+  "ad": "Hardallı kontrfile, taze fasulye",
+  "ozet": "Hardal kabuğu eti kurutmaz.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 380
+    },
+    {
+      "urun": "taze-fasulye",
+      "miktar": 300
+    },
+    {
+      "urun": "hardal",
+      "miktar": 20
+    },
+    {
+      "urun": "bal",
+      "miktar": 6
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "badem",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Fasulyenin ucunu kes, yağ ve tuzla tepside karıştır, 10 dakika önden pişir.",
+    "Hardalı, balı ve kekiği karıştır. Eti kurula, tuzla, sosu iki yüzüne sür.",
+    "Fasulyeyi kenara it, 2 santimlik kontrfileyi tepsiye koy. 5 dakika pişir, çevir, 4-6 dakika daha tut.",
+    "Kıyılmış bademi son 2 dakikada fasulyeye serp. Eti 4 dakika dinlendir, liflere dik dilimle."
+  ]
+}

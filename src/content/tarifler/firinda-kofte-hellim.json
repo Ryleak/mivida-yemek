@@ -1,0 +1,41 @@
+{
+  "ad": "Tepside hazır köfte ve hellim",
+  "ozet": "Hazır köfteyle en az iş.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kofte-hazir",
+      "miktar": 320
+    },
+    {
+      "urun": "hellim",
+      "miktar": 80
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 200
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Kabağı yarım santim halka, hellimi parmak kalınlığında dilimle.",
+    "Kabağı ve domatesleri yağ ve kekikle tepside karıştır. Köfteleri aralarına diz.",
+    "10 dakika pişir. Köfteleri çevir, hellimi ekle.",
+    "8-9 dakika daha, hellim kızarana kadar pişir. Köftenin içi pembe kalmasın. Hellim tuzludur, tatmadan tuz atma."
+  ]
+}

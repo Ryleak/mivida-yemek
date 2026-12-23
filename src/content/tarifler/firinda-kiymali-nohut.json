@@ -1,0 +1,49 @@
+{
+  "ad": "Tepside çıtır kıyma ve nohut",
+  "ozet": "Nohut kavrulur, yoğurtla serinler.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 240
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "tatli-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Nohudu süz, kağıt havluyla iyice kurula. Soğanı dilimle.",
+    "Nohudu, soğanı, yağı, kimyonun yarısını ve tuzu geniş tepside karıştır, 8 dakika pişir.",
+    "Kıymayı paprika, kalan kimyon ve tuzla karıştır, küçük parçalar halinde tepsiye dağıt.",
+    "12-14 dakika daha pişir, yarısında karıştır. Kıymada pembelik kalmasın. Yoğurt ve maydanozla ye."
+  ]
+}

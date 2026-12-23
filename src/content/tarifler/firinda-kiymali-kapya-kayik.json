@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı kapya kayığı",
+  "ozet": "Biber ince, iç harcı önceden kavrulur.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 280
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 350
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Biberleri boyuna ikiye böl, çekirdeğini al, kesik yüzü üstte tepsiye diz, 10 dakika önden pişir.",
+    "O sırada tavada yağla kıymayı 5 dakika kızart. Doğranmış soğanı ekle, 2 dakika çevir.",
+    "Salçayı, küçük doğranmış domatesi, kekiği ve tuzu kat, 3 dakika suyunu çektir.",
+    "Harcı biberlere doldur, rendelenmiş kaşarı serp. 9-10 dakika, peynir kızarana kadar pişir."
+  ]
+}

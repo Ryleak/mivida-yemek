@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı tatlı patates tepsisi",
+  "ozet": "Küçük doğrayınca yarım saate sığar.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "tatli-patates",
+      "miktar": 350
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "fume-paprika",
+      "miktar": 3
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 80
+    },
+    {
+      "urun": "taze-sogan",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Tatlı patatesi soy, 1 santim küp doğra. Soğan, yağ ve tuzla tepside karıştır.",
+    "Tek kat yay, 12 dakika pişir.",
+    "Kıymayı paprika, kimyon ve tuzla karıştır, küçük parçalar halinde patateslerin arasına dağıt.",
+    "12-13 dakika daha pişir, yarısında karıştır. Patates yumuşak, kıyma pembesiz olmalı. Süzme yoğurt ve taze soğanla ye."
+  ]
+}

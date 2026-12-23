@@ -1,0 +1,41 @@
+{
+  "ad": "Fırın ızgarasında köfte",
+  "ozet": "Duman yok, ızgara tadı var.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "sogan",
+      "miktar": 70
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "kofte-baharati",
+      "miktar": 5
+    },
+    {
+      "urun": "biber",
+      "miktar": 120
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Fırının ızgarasını en yüksek ayarda ısıt. Soğanı rendele, suyunu sık.",
+    "Kıyma, soğan, galeta unu, köfte baharatı ve tuzu 3 dakika yoğur. Islak elle 1 santim kalınlıkta 10 yassı köfte yap.",
+    "Köfteleri, biberleri ve ikiye kesilmiş domatesleri tel ızgaraya diz, altına tepsi koy; yağ oraya damlar.",
+    "Üstten ikinci rafta 6 dakika pişir, çevir, 5 dakika daha tut. Ortası pembe kalmasın."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ad": "Naneli kuzu köfte ve kabak",
+  "ozet": "Hafif, yaz işi tepsi.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "kabak",
+      "miktar": 350
+    },
+    {
+      "urun": "nane",
+      "miktar": 8
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "ezine",
+      "miktar": 40
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Kabağı yarım santim halka kes, yağ ve tuzla geniş tepsiye tek kat yay.",
+    "Kuzu kıymayı kıyılmış nane, galeta unu, ezilmiş sarımsak ve tuzla 2 dakika yoğur. 10 küçük yassı köfte yap.",
+    "Köfteleri kabakların yanına diz. 9 dakika pişir, köfteleri ve kabağı çevir.",
+    "7-8 dakika daha pişir. Köftenin içi pembe kalmasın. Ezineyi ufalayıp ye."
+  ]
+}

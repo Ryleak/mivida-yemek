@@ -1,0 +1,54 @@
+{
+  "ad": "Fırında acılı kıyma şiş",
+  "ozet": "Kuzu ve dana karışık, sumaklı soğanla.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 180
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 60
+    },
+    {
+      "urun": "isot",
+      "miktar": 3
+    },
+    {
+      "urun": "pul-biber-aci",
+      "miktar": 2
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "sumak",
+      "miktar": 3
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "lavas",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Kapya biberi çok ince kıy, suyunu avucunda iyice sık.",
+    "İki kıymayı biber, isot, pul biber ve tuzla 3 dakika, yapışkan olana kadar yoğur.",
+    "Islak elle 6 yassı uzun şiş biçimi ver, tel ızgaraya diz, altına tepsi koy.",
+    "6 dakika pişir, çevir, 6 dakika daha tut. Kesince içi pembe olmamalı.",
+    "Soğanı ince dilimle, sumak ve maydanozla ov. Lavaşı fırında 1 dakika ısıt, şişleri soğanla içine koy."
+  ]
+}

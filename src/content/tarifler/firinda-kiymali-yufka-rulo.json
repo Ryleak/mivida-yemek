@@ -1,0 +1,49 @@
+{
+  "ad": "Kıymalı yufka rulo",
+  "ozet": "Tek yufkadan çıtır börek.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 260
+    },
+    {
+      "urun": "yufka",
+      "miktar": 150
+    },
+    {
+      "urun": "sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    },
+    {
+      "urun": "corek-otu",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 210 dereceye ısıt. Kıymayı ve ince doğranmış soğanı tavada yağın yarısıyla 7 dakika, suyu kalmayana kadar kavur. Tuzla, maydanozu kat.",
+    "Yumurtayı, yoğurdu ve kalan yağı çırp. Yufkayı ser, bu karışımın üçte ikisini sür.",
+    "Kıymayı yay, sıkmadan rulo yap, 6 parçaya kes. Parçaları aralıklı diz.",
+    "Kalan karışımı üstlerine sür, çörek otu serp. 16-18 dakika, altı üstü kızarana kadar pişir."
+  ]
+}

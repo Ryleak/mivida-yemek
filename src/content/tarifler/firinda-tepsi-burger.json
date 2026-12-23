@@ -1,0 +1,49 @@
+{
+  "ad": "Fırında tepsi burger",
+  "ozet": "Burgerler ızgarada, mutfak temiz kalır.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 300
+    },
+    {
+      "urun": "hamburger-ekmegi",
+      "miktar": 2
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
+    },
+    {
+      "urun": "marul",
+      "miktar": 40
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "hardal",
+      "miktar": 10
+    },
+    {
+      "urun": "ketcap",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını 230 dereceye ısıt. Kıymayı fazla yoğurmadan tuzla, 1,5 santim kalınlıkta 2 geniş burger yap, ortasına parmağınla çukur bas.",
+    "Tel ızgarayı tepsinin üstüne koy, burgerleri yerleştir. 7 dakika pişir, çevir, 6 dakika daha tut.",
+    "Ortası pembe kalmadığında cheddarı koy, 1 dakika erit. Ekmekleri aynı anda fırında ısıt.",
+    "Hardal ve ketçap sür. Marul, domates, soğan ve burgeri dizip kapat."
+  ]
+}

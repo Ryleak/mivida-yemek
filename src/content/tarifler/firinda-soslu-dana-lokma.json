@@ -1,0 +1,41 @@
+{
+  "ad": "Teriyaki soslu bonfile lokma",
+  "ozet": "Tepside parlayan küçük lokmalar.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 340
+    },
+    {
+      "urun": "brokoli",
+      "miktar": 250
+    },
+    {
+      "urun": "teriyaki",
+      "miktar": 50
+    },
+    {
+      "urun": "zencefil",
+      "miktar": 5
+    },
+    {
+      "urun": "susam",
+      "miktar": 6
+    },
+    {
+      "urun": "susam-yagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fırını içindeki tepsiyle 230 dereceye ısıt. Brokoliyi küçük çiçeklere ayır, susam yağının yarısıyla karıştır, 6 dakika pişir.",
+    "Bonfileyi 2,5 santim küp doğra, kurula. Kalan yağ ve rendelenmiş zencefille karıştır.",
+    "Eti tepsiye aralıklı koy, 5 dakika pişir.",
+    "Teriyakiyi gezdir, karıştır, 2-3 dakika daha tut. Sos tuzludur, tuz atma. Susamla ye."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ad": "Fırında kuzu şiş",
+  "ozet": "Küçük doğranır, çabuk pişer.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kusbasi",
+      "miktar": 360
+    },
+    {
+      "urun": "kapya-biber",
+      "miktar": 120
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 80
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "nane",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Fırını 240 dereceye ısıt. Kuzuyu 2 santim küp doğra, sinirini ayıkla; iri kalırsa sert olur.",
+    "Eti yağ, kimyon, kekik ve tuzla ov. Biber ve soğanla sırayla şişe diz.",
+    "Şişleri tepsinin kenarlarına dayayıp havada bırak; et suyunda haşlanmaz. 8 dakika pişir.",
+    "Çevir, 7-8 dakika daha, kenarları kızarana kadar tut. Yoğurdu kıyılmış nane ve tuzla karıştırıp yanına koy."
+  ]
+}

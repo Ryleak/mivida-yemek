@@ -1,0 +1,45 @@
+{
+  "ad": "Fırın ızgarasında kekikli pirzola",
+  "ozet": "Patatessiz, çabuk olanı.",
+  "sure": 22,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "pirzola",
+      "miktar": 500
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 3
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "domates",
+      "miktar": 150
+    },
+    {
+      "urun": "carliston",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırının ızgarasını en yüksek ayarda ısıt. Pirzolaları kurula, yağ, ezilmiş sarımsak, kekik ve tuzla ov.",
+    "Pirzolaları, domates dilimlerini ve çarlistonu tel ızgaraya diz, altına tepsi koy.",
+    "Üstten ikinci rafta 5 dakika pişir, çevir, 4-5 dakika daha tut. İyi pişmiş istersen 2 dakika ekle.",
+    "Limon suyunu sık, 3 dakika dinlendirip ye."
+  ]
+}

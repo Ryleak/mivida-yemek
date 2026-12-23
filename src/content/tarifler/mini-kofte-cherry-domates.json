@@ -1,0 +1,45 @@
+{
+  "ad": "Fırında mini köfte ve cherry domates",
+  "ozet": "Domates kendi sosunu yapar.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 320
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 300
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 60
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 25
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını 220 dereceye ısıt. Kıyma, galeta unu, ezilmiş sarımsağın yarısı, tuz ve karabiberi 2 dakika yoğur.",
+    "Islak elle 3 santimlik 16 küçük köfte yap. Elini ve kabı köpüklü sıcak suyla yıka.",
+    "Domatesleri zeytinyağı, kalan sarımsak ve kuru fesleğenle fırın kabında karıştır, köfteleri aralarına diz.",
+    "14 dakika pişir. Mozzarellayı parçalayıp üstüne koy, 3 dakika daha tut. Bir köfteyi kes, içi pembe olmamalı."
+  ]
+}
