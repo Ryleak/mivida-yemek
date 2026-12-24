@@ -1,0 +1,37 @@
+{
+  "ad": "Fırında lorlu tavuk köfte",
+  "ozet": "Ekmeksiz; bağlayan şey lor.",
+  "sure": 32,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "lor",
+      "miktar": 100
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser, yapışmayı o önler. Fırın ısınmadan tepsiyi verirsen köfte yayılır, kızarmaz.",
+    "Karıştır: Geniş kâseye {lor} loru koy, çatalla ez. {tavuk-kiyma} tavuk kıymayı dolaptan çıkarıp ekle. {kimyon} kimyonu, {tuz:3} tuzu ve {karabiber:0.5} karabiberi at, çatalla 1 dakika karıştır. Lor hem nem hem kıvam verir.",
+    "Şekil ver: Ellerini ıslat; karışım yapışkandır. On eşit parça al, 2 cm kalınlığında yassı köfte yap. Her üç köftede bir elini yeniden ıslat. Köfteler eş kalınlıkta olsun, aynı anda pişsin. Karışımı fazla sıkıştırma; gevşek kalan köfte daha yumuşak olur.",
+    "Tepsiye diz: Aralarında iki parmak boşluk bırak. Ellerini, çatalı ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Fırınla: Orta rafta 10 dakika pişir, spatulayla çevir, 8 dakika daha pişir. Altları altın rengi olur, üstte lor benekleri görünür. Yapışıyorsa çevirmek için 1 dakika daha bekle.",
+    "Kontrol et: Birini ortadan ayır. İçi beyaz ve nemli olmalı, pembe yer kalmamalı (74 °C). Lor taneleri beyaz görünür, çiğlikle karıştırma. 3 dakika dinlendir, sonra kâğıttan kaldır."
+  ],
+  "puf": [
+    "Lor sulu geldiyse süzgeçte 10 dakika süz, yoksa köfte yayılır.",
+    "Karışım çok yumuşaksa 15 dakika dolapta beklet; soğuyunca şekil tutar.",
+    "Saklama: Pişmişi dolapta 3 gün, dondurucuda 2 ay durur."
+  ]
+}

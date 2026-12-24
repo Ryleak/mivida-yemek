@@ -1,0 +1,32 @@
+{
+  "ad": "Kavurmalı bulgur",
+  "ozet": "Kavurmanın yağı pilavı kendi yağlar.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kavurma",
+      "miktar": 120
+    },
+    {
+      "urun": "bulgur",
+      "miktar": 150
+    }
+  ],
+  "adimlar": [
+    "Kavurmayı erit: Orta boy, kapaklı tencereyi orta ateşte 1 dakika ısıt. {kavurma} kavurmayı dolaptan çıkarıp koy, tahta kaşıkla parçala. 3 dakikada yağı erir, et tel tel ayrılır. Ayrıca yağ koyma.",
+    "Bulguru kavur: {bulgur} pilavlık bulguru yıkamadan ekle, 2 dakika karıştır. Taneler yağla parlasın, hafif fındık kokusu gelsin. Bu adım bulguru tane tane tutar. Bulgurun rengi koyulaşıyorsa ateş yüksektir, hemen suya geç.",
+    "Suyu ekle: {su:300} kaynar suyu dök, {karabiber:0.5} karabiberi at. Kavurma tuzludur; suyun tadına bak, eksikse {tuz:1} tuz kat. Bir kez karıştır, sonra kaşığı çek.",
+    "Kısıkta pişir: Kaynayınca ateşi en kısığa indir, kapağı kapat, 12–14 dakika pişir. Kapağı açma. Üstünde küçük delikler oluşup su görünmez olunca pişmiştir. Dipten cızırtı duyarsan su bitmiştir; ocağı kapat, kalan pişme demlenirken tamamlanır.",
+    "Demlendir: Ocağı kapat. Kapağın altına temiz bir bez ya da kâğıt havlu ger, 10 dakika beklet. Bez buharı emer, pilav lapalaşmaz.",
+    "Havalandır: Çatalla dipten yukarı kaldırarak karıştır. Kavurma eşit dağılsın, dumanı tütsün. Tabağa al, sıcakken ye; yağı soğuyunca donar. Tuzuna şimdi yeniden bak."
+  ],
+  "puf": [
+    "Kavurmanın üstünde kalın yağ varsa bir kaşığını ayır; hepsi pilavı ağırlaştırır.",
+    "Bulgur diri kaldıysa iki üç kaşık kaynar su serp, kapağı kapatıp 5 dakika daha tut.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Isıtırken bir kaşık su kat."
+  ]
+}

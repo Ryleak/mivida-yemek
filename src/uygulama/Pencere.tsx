@@ -23,8 +23,8 @@ export default function Pencere({
   geri?: (() => void) | undefined;
   /** Başlıkla birlikte üstte kalır. */
   ust?: ComponentChildren;
-  /** Altta kalır. */
-  alt?: ComponentChildren;
+  /** Altta kalır; işlev verilirse pencereyi geldiği yere indirip kapatan `kapan`ı alır. */
+  alt?: ComponentChildren | ((kapan: () => void) => ComponentChildren);
   children: ComponentChildren;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -90,7 +90,7 @@ export default function Pencere({
       </div>
       <div class="pencere-ic">
         {children}
-        {alt && <div class="alt-cubuk">{alt}</div>}
+        {alt && <div class="alt-cubuk">{typeof alt === 'function' ? alt(kapan) : alt}</div>}
       </div>
     </dialog>
   );

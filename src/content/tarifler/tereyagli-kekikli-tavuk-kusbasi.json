@@ -1,0 +1,37 @@
+{
+  "ad": "Tereyağlı kekikli tavuk kuşbaşı",
+  "ozet": "Paketten tavaya on iki dakika.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 400
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Eti hazırla: {tavuk-kusbasi} tavuk kuşbaşını dolaptan şimdi çıkar, yıkama. Kâğıt havlunun üstüne dök, bir havluyla da üstünden bastır. Kuru yüzey kızarır. Parçaların boyu çok farklıysa irileri önce tavaya koy, küçükleri bir dakika sonra ekle.",
+    "Tavayı ısıt: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {tereyagi:6} tereyağını koy; köpüğü sönmeye başlayınca tavuğu ekle. Tava küçükse iki partide yap. Yağ tabana eşit yayılsın.",
+    "Dokunma: Tavuğu tek sıra yay, 3 dakika hiç karıştırma. Altı altın rengi olunca et tavadan kolay ayrılır.",
+    "Çevirerek pişir: Ateşi ortaya indir, 4–5 dakika çevir. Tavada su birikirse ateşi yükselt, uçsun. En iri parçayı ortadan ayır; içi bembeyaz, suyu berrak olmalı (74 °C). Pembe yer görürsen bir dakika daha çevir ve yeniden bak. Çiğ ete değen tabağı pişmişini koymadan önce sıcak, köpüklü suyla yıka.",
+    "Kekiği aç: {tuz:4} tuzu ekle. {kekik} kekiği avucunda ovarak serp, {tereyagi:6} tereyağını koy. 30 saniye karıştır; koku çıkınca ocağı kapat. Baştan konan kekik yanar.",
+    "Tabağa al: Tavaya {su:20} sıcak su dök, tortuyu kazıyıp tavuğun üstüne gezdir. Hemen ye, bekleyen küçük parça çabuk kurur."
+  ],
+  "puf": [
+    "Bu yemekte sıkışık tava en büyük hatadır; tavuk kendi suyunda haşlanır, beyaz kalır.",
+    "Tereyağı kararıyorsa tava fazla kızmıştır. Tavayı ateşten çek, yarım dakika bekle, sonra eti koy.",
+    "Kuşbaşı yerine tavuk butu alırsan 3 dakika daha pişir; daha sulu olur."
+  ]
+}

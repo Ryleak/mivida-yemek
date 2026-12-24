@@ -1,0 +1,28 @@
+{
+  "ad": "Haftalık haşlanmış tavuk göğsü",
+  "ozet": "Bir kez pişir, üç gün ye.",
+  "sure": 30,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 800
+    }
+  ],
+  "adimlar": [
+    "Tencereye diz: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama. Orta boy, kapaklı tencereye tek kat yerleştir. Üst üste binen göğüsler eşit pişmez. Tencere darsa iki göğsü yan yana, ikisini sonraki partide pişir. Ellerini ve paketi koyduğun yeri sıcak, köpüklü suyla yıka.",
+    "Soğuk suyla başla: {su:1200} soğuk suyu dök, etin iki parmak üstüne çıksın. {tuz:10} tuzu ve {karabiber:1} karabiberi ekle. Kaynar suya atarsan dışı sertleşir, içi geç pişer.",
+    "Yavaş ısıt: Orta ateşte ısıt, 8–10 dakikada kenarda küçük kabarcık başlar. Üstte biriken gri köpüğü kaşıkla al. Fokur fokur kaynatma; et lif lif sertleşir.",
+    "Kısıkta pişir: Ateşi en kısığa indir, kapağı kapat, 10–12 dakika pişir. Sonra ocağı kapat ve kapağı açmadan 5 dakika beklet. Kapalı bekleyen sıcak su eti yavaşça tamamlar; bu yüzden kapağı kaldırıp bakma.",
+    "Pişmeyi ölç: En kalın göğsü sudan alıp ortasına termometre batır; 74 °C olmalı. Termometre yoksa çatalla arala: içi beyaz ve mat olmalı. Pembe yer varsa kısık ateşte 4 dakika daha tut.",
+    "Tel tel ayır: Tabağa al, 5 dakika soğut. İki çatalı ters yöne çekerek liflerine ayır. Üstüne iki üç kaşık haşlama suyu gezdir; kurumaz."
+  ],
+  "puf": [
+    "Haşlama suyunu dökme. Dolapta 3 gün, dondurucuda 2 ay durur; pilav ve çorba suyu olur.",
+    "Eti suyuyla birlikte saklarsan üçüncü gün bile yumuşak kalır. Kapaklı kapta dolapta 3 gün içinde ye.",
+    "Göğüsler 250 gramdan büyükse kısık ateşteki süreye 4 dakika ekle."
+  ]
+}

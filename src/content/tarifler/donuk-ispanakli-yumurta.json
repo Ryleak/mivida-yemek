@@ -1,0 +1,36 @@
+{
+  "ad": "Donuk ıspanaklı yumurta",
+  "ozet": "Yıkama ve ayıklama yok.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "donuk-ispanak",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1,5 dakika ısıt. {donuk-ispanak} donuk ıspanağı dondurucudan şimdi çıkar, çözdürme. Buz kristallerini tavaya dökme, fazla su pişmeyi uzatır.",
+    "Ispanağı çöz: Ispanağı tavaya koy, kapağı kapat, 4 dakika bekle. Buzu suya döner. Kalıp hâlindeyse 2. dakikada spatulayla böl.",
+    "Suyunu uçur: Kapağı aç, orta-yüksek ateşte 3 dakika karıştır. Tabanda su görünmeyince {tereyagi} tereyağını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle, 1 dakika çevir. Su kalırsa yumurta dibe çöker, haşlanır.",
+    "Yuva aç: Ateşi kısığa indir. Ispanağı tabana eşit yay, kaşığın sırtıyla iki çukur bastır. Çukurun dibinde ince bir ıspanak tabakası kalsın, yumurta tavaya yapışmaz.",
+    "Yumurtayı kır: {yumurta} yumurtayı çukurlara birer birer kır. Kapağı kapat, 5 dakika pişir. Akı mat beyaz, sarısı koyulaşmış olmalı. Akı saydamsa 1 dakika daha tut. Buhar akın üstünü pişirir, bu yüzden ilk 4 dakika kapağı açma. Kabuk düştüyse kabuğun büyük parçasıyla al.",
+    "Tabağa al: Kapağı aç, yarım dakika bekle. Geniş spatulayla dipten kaldır, tabağa kaydır. Dumanı tüterken ye. Sarısını kır, ıspanağa karışsın."
+  ],
+  "puf": [
+    "Ispanağın suyunu ayrı kapta sıkmana gerek yok; açık tavada yüksek ateş aynı işi yapar.",
+    "Tereyağını baştan koyarsan suyla karışıp sıçrar ve tadı kaybolur.",
+    "Ispanak bölümü dolapta 2 gün durur. Yumurtayı her zaman o gün kır."
+  ]
+}

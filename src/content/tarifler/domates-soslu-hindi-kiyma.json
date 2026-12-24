@@ -1,0 +1,41 @@
+{
+  "ad": "Domates soslu hindi kıyma",
+  "ozet": "Kaşıkla yenir, makarnaya da olur.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hindi-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 250
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 26 cm'lik derin tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca hazırdır. Yağı tavayı eğerek tabana yay; hindi kıyma yağsız kalan yere hemen yapışır.",
+    "Kıymayı kızart: {hindi-kiyma} hindi kıymayı dolaptan şimdi çıkar, tavaya yay. 2 dakika dokunma, sonra 4 dakika ufalayarak çevir. Renk almadan sos koyarsan yemek yavan olur. Pembe yer kalmamalı ve tavada su birikmemeli. Su varsa ateşi yükselt, uçana kadar çevir.",
+    "Sosu dök: {domates-sosu} domates sosunu ekle, dipteki tortuyu kazı. {tuz:2} tuz ve {karabiber:0.5} karabiber at. Kavanoz sosu tuzluysa tuzu sona bırak.",
+    "Kısıkta pişir: Kaynayınca ateşi kısığa indir, kapağı aralık bırak, 6–7 dakika pişir. İki kez karıştır. Sos kıymayı sarmalı, tabanda çizgi çekince yavaş kapanmalı. Kapağı aralık bırakmak hem sıçramayı önler hem fazla suyu uçurur.",
+    "Fesleğeni kat: {kuru-feslegen} kuru fesleğeni avucunda ov, serp, 30 saniye daha karıştır. Baştan koyarsan kokusu uçar.",
+    "Kontrol et, sun: Bir parçayı ez, içinde pembe yer kalmamalı (74 °C). Sos koyuysa iki kaşık sıcak su aç. Kâseye al, kaşıkla ye. Artan sos koyulaşırsa suyla aç."
+  ],
+  "puf": [
+    "Sos ekşi geldiyse 3 dakika daha kısık ateşte pişir; uzun pişen domates tatlanır.",
+    "İki katını yap: dolapta 3 gün, dondurucuda 3 ay durur.",
+    "Sos sıçratıyorsa kapağı yarım ört, tamamen kapatma; suyu uçmaz."
+  ]
+}

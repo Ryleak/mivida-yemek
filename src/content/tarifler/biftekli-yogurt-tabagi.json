@@ -1,0 +1,41 @@
+{
+  "ad": "Yoğurt üstünde biftek",
+  "ozet": "Et, yoğurt, kızgın tereyağı.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "biftek",
+      "miktar": 180
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Eti hazırla: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar. Kâğıt havluyla kurula, {tuz:2} tuz ve {karabiber:0.5} karabiber serp. Islak et kızarmaz, gri kalır. Çiğ ete değen tabağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Yoğurdu yay: {suzme-yogurt} süzme yoğurdu tabağa koy, {tuz:0.5} tuzla karıştırıp yay. Et pişene kadar tezgâhta ılısın.",
+    "Tavayı kızdır: 26 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {tereyagi:4} tereyağını at, köpüğü sönünce bifteği yatır. Bir damla su değdir, yuvarlanıp kaçıyorsa tava hazırdır. Köpük kahverengiye döndüyse fazla kızmıştır, yarım dakika çek.",
+    "Eti pişir: 2 cm'lik bifteği yüz başına 3 dakika, 1 cm'lik bifteği yüz başına 1,5 dakika pişir. Ortası 63 °C olmalı. Sonra tabakta 3 dakika dinlendir. İlk yüzde hiç oynatma, kabuk o sırada oluşur. Çevirmek için maşa kullan, çatal suyunu akıtır.",
+    "Biberli yağı yap: Tavayı ateşten al, {tereyagi:4} tereyağını ve {pul-biber} pul biberi koy. Kalan ısıda 20 saniyede erir, kırmızı olur. Dipteki et tortusunu da kaşıkla kazı.",
+    "Birleştir: Eti yoğurdun üstüne yatır, biberli yağı gezdir. Et ince geldiyse çatalla ayrılır, kalınsa sofrada kes."
+  ],
+  "puf": [
+    "Marketin ince tavalık biftekleri bu yemek için en kolayıdır; dinlenmesi de 1 dakika kısalır.",
+    "Pul biber kahverengiye döndüyse yanmıştır, tadı acı olur. Yağı dök, yeniden yap.",
+    "Et artarsa yoğurttan ayrı kapta dolapta 3 gün durur."
+  ]
+}

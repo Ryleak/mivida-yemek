@@ -1,0 +1,36 @@
+{
+  "ad": "Tortillaya yapışık yumurta",
+  "ozet": "Yumurta tortillayı tutar, dürüm olur.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tortilla",
+      "miktar": 1
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle. Çatalla yarım dakika çırp, akla sarı birbirine karışsın.",
+    "Tavayı ısıt: Tortilladan biraz geniş, 26 cm'lik yapışmaz tavayı orta-kısık ateşte 1,5 dakika ısıt. Yağ koyma; yapışmaz tavada gerek yoktur, yağlı tortilla çıtırlaşmaz.",
+    "Yumurtayı dök: Yumurtayı dök, tavayı çevirerek ince yay. 30 saniye bekle; altı tutsun, üstü ıslak kalsın. Kenarda kabarcık çıkıyorsa ateş yüksektir, kıs.",
+    "Tortillayı yapıştır: {tortilla} tortillayı ıslak yumurtanın üstüne kapat, avucunla değil spatulayla hafifçe bastır. 1–1,5 dakika tut. Yumurta pişerken tortillaya yapışır.",
+    "Çevir, peynirle: Geniş spatulayla tek parça çevir. {kasar} kaşarı yumurtalı yüze serp; rendelenmiş satılanı al. 1 dakika daha ısıt, peynir erisin ve tortillanın altı benek benek kızarsın. Çevirmeden önce spatulayı bütün kenardan gezdir, yapışan yer kalmasın. Peynir kenara çok yakın olmasın, sararken taşar.",
+    "Sar: Tahtaya kaydır. Sıcakken rulo yap, birleşme yeri altta 30 saniye beklet; peynir donup tutar. Yumurtada akışkan yer kalmadığını sararken görürsün."
+  ],
+  "puf": [
+    "Yumurta tuttuktan sonra tortilla yapışmaz. Üstü ıslakken kapatmak bu yüzden önemli.",
+    "Çevirirken yırtılmasından korkuyorsan tavanın üstüne tabak kapat, ters çevir, geri kaydır.",
+    "Folyoya sarıp yanında götürebilirsin; 2 saat içinde ye."
+  ]
+}

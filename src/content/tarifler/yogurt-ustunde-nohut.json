@@ -1,0 +1,40 @@
+{
+  "ad": "Yoğurt üstünde kızgın nohut",
+  "ozet": "Soğukla sıcağın buluşması.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 160
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, durula, kâğıt havluyla kurula. Yağa girecek nohutta su kalırsa sıçrar ve elini yakar. Soyulan kabukları at, tavada önce onlar yanar. İki üç dakika açıkta beklerse daha da kurur.",
+    "Yoğurdu yay: {suzme-yogurt} süzme yoğurdu {tuz:1} tuzla karıştır, tabağa kalınca yay, kaşıkla ortasını çukurlaştır. Tezgâhta dursun. Buzdolabından yeni çıkan yoğurt nohudun yağını dondurur, bu yüzden erken çıkar.",
+    "Tavayı ısıt: 22–24 cm'lik tavayı orta ateşte 2 dakika ısıt. {tereyagi:6} tereyağını koy; köpüğü sönmeye başlayınca nohudu ekle. Tereyağı kararmasın, ateşi orta tut.",
+    "Kızart: 5–6 dakika pişir, dakikada bir salla. Nohutlar kabarıp yer yer kahverengi olur, tavada tıkırdar. {karabiber:0.5} karabiber serp. Bir tane dene; dışı gergin ve hafif çıtır, içi unlu olmalı. Olmadıysa 1–2 dakika daha çevir.",
+    "Biberli yağ: Tavayı ateşten al. {tereyagi:6} tereyağını ve {pul-biber} pul biberi ekle, 15 saniye çevir. Kalan ısı yağı eritir, biberi yakmadan rengini çıkarır.",
+    "Birleştir: Nohudu yağıyla yoğurdun çukuruna dök. Karıştırmadan, hemen ye; nohut çıtır, yoğurt serin olmalı. Beklerse nohut yumuşar."
+  ],
+  "puf": [
+    "Nohut kapaklı pişmez. Kapak buharı tutar, çıtırlık kaybolur.",
+    "Tereyağı erken kararırsa tavayı ateşten çek, yarım dakika soğut, kısık ateşte sürdür.",
+    "Artan nohudu yoğurttan ayrı sakla; dolapta 3 gün durur, tavada 3 dakikada yeniden kızarır."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Fırında peynirli nohut",
+  "ozet": "Nohut kızarır, peynir yumuşar.",
+  "sure": 38,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 300
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Nohudun kuruması için 10–12 dakikalık bu süre iyi gelir.",
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, durula, kâğıt havluya yayıp avucunla yuvarla. Islak nohut fırında kızarmaz, yalnız ısınır. Soyulan kabukları at, fırında önce onlar yanar ve acılaşır.",
+    "Kapta yağla: Nohudu geniş bir fırın kabına dök. {zeytinyagi:10} zeytinyağını, {kekik} kekiği, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle, kaşıkla çevir. Tek kat yay.",
+    "Önce nohudu kızart: Orta rafta 15 dakika pişir. Taneler büzülür, kenardakiler altın rengi olur. Bir tanesini soğutup ısır; dışı hafif çıtır, içi yumuşak olmalı. Hâlâ ıslaksa peyniri koymadan 5 dakika daha pişir.",
+    "Peyniri koy: Kabı çıkar, nohudu bir kez çevir. {beyaz-peynir} beyaz peyniri elinle iri parçalara ayırıp üstüne yerleştir, {zeytinyagi:4} zeytinyağını gezdir. 10 dakika daha fırınla. Peynirin köşesi renk almalı. Peynir erimez, yalnız yumuşar.",
+    "Karıştır, ye: 2 dakika beklet. Peynirin yarısını çatalla ezip nohuda karıştır; tanelere tutunan bir sos olur. Kalanı iri parça bırak, sıcakken ye."
+  ],
+  "puf": [
+    "Peyniri nohutla aynı anda koyarsan nohut kızarana kadar peynir kurur.",
+    "Peynir çok tuzluysa tuzu hiç koyma. Sonradan eklemek kolay, çıkarmak zordur.",
+    "Saklama: Dolapta 2 gün durur, çıtırlığı gider. Tavada 3 dakika ısıt."
+  ]
+}

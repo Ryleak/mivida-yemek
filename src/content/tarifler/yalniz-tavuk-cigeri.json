@@ -1,0 +1,37 @@
+{
+  "ad": "Tavada yalnız tavuk ciğeri",
+  "ozet": "Ucuz, hızlı, demiri bol.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-cigeri",
+      "miktar": 350
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Ciğeri hazırla: {tavuk-cigeri} tavuk ciğerini dolaptan şimdi çıkar, yıkama. Yeşil leke gören parçayı at, acı tadı ondan gelir. Kâğıt havluyla iki kez kurula; ıslak ciğer yağı sıçratır.",
+    "Tavayı ısıt: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {tereyagi:8} tereyağını koy, köpüğü sönünce ciğeri tek sıra yay. Sıçramaya karşı kapağı yanında tut. Bir damla su cızırdayıp yuvarlanıyorsa tava hazırdır; ılık tavada ciğer kızarmaz, kanını salar.",
+    "Bir yüzünü kızart: 3 dakika hiç dokunma. Altı koyu kahverengi kabuk tutar. Erken oynatırsan yapışır ve dağılır.",
+    "Çevir: Parçaları tek tek çevir, ateşi ortaya indir, 3–4 dakika daha pişir. Yüzeyde kan noktası kalmamalı. Kalın loblar tavanın ortasında, inceler kenarda dursun. Çiğ ciğere değen tabağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "İçine bak: En iri parçayı ayır. İçi açık kahverengi olmalı, kırmızı su akmamalı (74 °C). Hafif nemli kalsın; kuruyan ciğer ufalanır. Kırmızıysa 1 dakika daha tut.",
+    "Baharatla: {tuz:3} tuzu, {karabiber:0.5} karabiberi, {pul-biber} pul biberi ve {tereyagi:7} tereyağını ekle, 30 saniye çevir. Tuzu baştan atarsan ciğer sertleşir. Hemen tabağa al."
+  ],
+  "puf": [
+    "Ciğer ufalanıyorsa fazla pişmiştir. Bir dahaki sefere ikinci yüzde 3. dakikada içine bak.",
+    "Tavuk ciğeri A vitamini bakımından çok yoğundur. Haftada bir porsiyon yeter; hamileyken yeme.",
+    "Artanı kapaklı kapta dolapta 2 gün durur, yeniden ısınınca sertleşir; soğuk ezmesi daha iyidir."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ad": "Haftalık haşlanmış yumurta",
+  "ozet": "Altı yumurta, tek tencere, hazır protein.",
+  "sure": 18,
+  "porsiyon": 3,
+  "ogun": "kahvalti",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 6
+    }
+  ],
+  "adimlar": [
+    "Suyu kaynat: Orta boy tencereye {su:1500} su koy, yüksek ateşte kaynat. Yumurtayı kaynar suya koymak kabuğun kolay soyulmasını sağlar; soğuk suda ısınan yumurtanın zarı kabuğa yapışır. Suyun yumurtaların üstünü bir parmak geçmesi yeter.",
+    "Yumurtaları indir: {yumurta} yumurtayı dolaptan şimdi çıkar. Kepçeyle birer birer suya indir, düşürme. Ateşi ortaya al; su fokurdasın ama yumurtalar tencerede çarpışmasın.",
+    "Dakikayı tut: Bütün yumurtalar girince süreyi başlat. Kayısı kıvamı için 8 dakika, katı sarı için 10–11 dakika pişir. Saklayacaksan katı pişir.",
+    "Soğut: Suyu dök, tencereyi soğuk suyla doldur, bir dakikada bir suyu değiştirip 5 dakika beklet. Pişme durur, sarının çevresinde yeşil halka oluşmaz. Buz varsa suya kat, bir kez doldurman yeter. Yumurta elinde soğuk duruyorsa içi de soğumuştur; ılık yumurtanın akı soyulurken kabuğa yapışır.",
+    "Soy: Yumurtayı tezgâhta hafifçe yuvarlayıp kabuğu çatlat. Geniş ucundan başla, akan suyun altında soy; su zarın altına girip ayırır. Yiyeceğin kadarını soy.",
+    "Tuzla, ye: İki yumurtaya {tuz:0.5} tuz ve {karabiber:0.5} karabiber serp. Kalanları kabuğuyla kurula, kapaklı kapta dolaba koy."
+  ],
+  "puf": [
+    "Çok taze yumurta zor soyulur. Dolapta bir hafta durmuş olanı haşlamak için daha iyidir.",
+    "Çatlayan yumurtanın akı suya yayılır; zararı yoktur, o gün ye.",
+    "Kabuklu katı yumurta dolapta 1 hafta durur. Soyulmuşunu 2 gün içinde bitir, 2 saatten çok dışarıda bırakma."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Domates sosunda yumurta",
+  "ozet": "Menemenin doğramasız hâli.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "domates-sosu",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 22–24 cm'lik kapaklı tavayı orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve hemen ardından {domates-sosu} domates sosunu koy. Kızgın yağa giren sos sıçrar, bu yüzden yağı uzun ısıtma.",
+    "Sosu koyulaştır: Kapağı aralık bırak, 4–5 dakika fokurdat. Kaşıkla çizdiğin yol hemen kapanmıyorsa olmuştur. Sulu sosta yumurta dağılır. Yarısında bir kez dipten karıştır. Sıçrıyorsa kapağı biraz daha kapat, tamamen kapatırsan suyu uçmaz.",
+    "Tadına bak: {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle. Hazır sosun çoğunda tuz vardır, kaşığın ucuyla tadıp karar ver.",
+    "Yumurtayı kır: Ateşi kısığa indir, kaşığın sırtıyla iki çukur aç. {yumurta} yumurtayı çukurlara kır, akın üstüne biraz sos çek. Kabuk düştüyse kabuğun büyük parçasıyla al. Çukur kapanıyorsa sos hâlâ suludur, 1 dakika daha kaynat.",
+    "Kapakta pişir: Kapağı kapat, 5–6 dakika pişir. Akı mat olmalı, sarısı sallanınca titrememeli. Sos dibe tutuyorsa kenardan {su:15} su ver.",
+    "Tavadan ye: Ocağı kapat, 1 dakika beklet. Kaşıkla sosuyla birlikte tabağa al, sarısını sosa karıştırarak ye. Bekledikçe yumurta sosun sıcağıyla pişmeyi sürdürür, sarısı sertleşir."
+  ],
+  "puf": [
+    "Tava geniş olursa sos incelir ve yanar. Tek kişilikte küçük tava kullan.",
+    "Sosu iki katı yapıp dolapta 3 gün tutabilirsin; yumurtayı yiyeceğin zaman kır.",
+    "Yumurtaları çırpıp sosa dökersen menemene yaklaşır; 2–3 dakika karıştırman yeter."
+  ]
+}

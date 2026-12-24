@@ -1,0 +1,40 @@
+{
+  "ad": "Yoğurtlu hazır mercimek",
+  "ozet": "Kutudan kâseye, ocaksız öğün.",
+  "sure": 6,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 250
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 7
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 0.5
+    }
+  ],
+  "adimlar": [
+    "Mercimeği durula: {haslanmis-mercimek} haşlanmış mercimeği süzgece boşalt, soğuk suyla durula. Süzgeci salla, 2 dakika süzülsün. Islak kalırsa yoğurt akar.",
+    "Yağla ve tuzla: Mercimeği yiyeceğin kâseye al. {zeytinyagi} zeytinyağını, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi ekleyip karıştır. Yağ yoğurttan önce girerse taneleri kaplar, sulanmayı geciktirir.",
+    "Yoğurdu aç: {suzme-yogurt} süzme yoğurdu kendi kabında kaşıkla karıştırıp yumuşat. Çok katıysa {su:10} su kat. Kaşıktan ağır düşen bir kıvam yeter.",
+    "Üstüne koy: Yoğurdu mercimeğin ortasına koy, kaşığın sırtıyla yay. Tam karıştırırsan rengi grileşir; tabağın yarısı beyaz, yarısı kahverengi kalsın.",
+    "Naneyi serp: {kuru-nane} kuru naneyi avucunda ovarak üstüne dök. Ovmak kokusunu açar. Her kaşıkta ikisini birlikte alarak ye. Ilık istersen mercimeği yoğurttan önce mikrodalgada 1 dakika ısıt."
+  ],
+  "puf": [
+    "Yoğurdu sıcak mercimeğe hemen koyma, 2 dakika beklet; yoksa kesilir.",
+    "Yanında götürecekse mercimeği alta, yoğurdu üste koy, yerken karıştır.",
+    "Dolapta kapaklı kapta 1 gün durur."
+  ]
+}

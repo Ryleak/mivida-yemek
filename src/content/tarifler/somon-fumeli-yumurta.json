@@ -1,0 +1,36 @@
+{
+  "ad": "Somon fümeli yumurta",
+  "ozet": "Yumuşak yumurta, ısınmamış füme.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "somon-fume",
+      "miktar": 50
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fümeyi ayır: {somon-fume} somon fümeyi dolaptan çıkar, dilimleri elinle iki üç parçaya kopar. Tavaya girmeyecek; ısınan füme sertleşir ve tuzu artar. Buzdolabından yeni çıkan dilimler birbirine yapışıktır; bir dakika beklersen yırtılmadan ayrılır.",
+    "Yumurtayı çırp: {yumurta} yumurtayı kâseye kır, {su:15} suyu ve {karabiber:0.5} karabiberi ekleyip çatalla 20 kez çırp. Tuz koyma, füme yeter.",
+    "Tavayı ısıt: 20–22 cm'lik yapışmaz tavayı kısık-orta ateşte 1 dakika ısıt. {tereyagi} tereyağını koy, erisin ama kızarmasın. Bir damla yumurta değdir: sessizce beyazlaşmalı, cızırdamamalı. Cızırdıyorsa tavayı yarım dakika ocaktan çek.",
+    "Yumurtayı topla: Yumurtayı dök, 15 saniye bekle. Spatulayı tabanda gezdirerek ağır ağır ortaya topla, 2–3 dakika sürer. Akışkan yer kalmamalı, parçalar yumuşak ve nemli durmalı. Spatulayı kenarlarda da gezdir, önce orası tutar. Parçaları küçültme; iri kalırsa içi nemli durur.",
+    "Ateşten al: Ocağı kapat, yumurtayı hemen tabağa boşalt. Sıcak tavada kalan her saniye onu kurutur.",
+    "Fümeyi yatır: Fümeyi yumurtanın üstüne koy, 30 saniye bekle; buharla ılınır, yağı parlar. Çatalla ikisini birlikte alarak ye."
+  ],
+  "puf": [
+    "Füme pişmemiş balıktır. Hamileyken ve küçük çocuğa verirken bunun yerine pişmiş somon kullan.",
+    "Paketi açılan füme dolapta 2–3 gün durur; kapağı iyi kapat.",
+    "Yumurta topaklanıp su bıraktıysa ateş yüksektir, bir dahaki sefere tavayı ara ara ateşten çek."
+  ]
+}

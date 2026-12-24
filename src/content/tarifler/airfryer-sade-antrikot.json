@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer'da sade antrikot",
+  "ozet": "Tavayı, dumanı, yağ sıçramasını unut.",
+  "sure": 17,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "dana-antrikot",
+      "miktar": 400
+    },
+    {
+      "urun": "tane-karabiber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Eti dinlendir: {dana-antrikot} antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar. İki parça ve 2–2,5 cm kalınlıkta olsun. Kâğıt havluyla kurula; yüzey ne kadar kuruysa o kadar kızarır.",
+    "Baharatla: {tane-karabiber} tane karabiberi bir bardağın dibiyle iri iri ez. {tuz:4} tuzla birlikte etin iki yüzüne bastır. Yağ sürme, antrikotun damar yağı yeter.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 5 dakika çalıştır. Et kızgın sepete girmezse renk almadan pişer.",
+    "Pişir: Etleri yan yana, değmeden koy. 200 derecede 5 dakika pişir, maşayla çevir, 4 dakika daha pişir. Kenar yağı saydamlaşıp kızarmalı. Etler üst üste gelirse sıcak hava dolaşmaz, gri kalır; sepetin küçükse sırayla pişir. İkinci et beklerken tezgâhta dursun.",
+    "Ölç: En kalın yere termometre batır; 63 °C olunca al. Ortası pembe, bastırınca yaylanan bir et olur. Tam pişmiş istiyorsan 2–3 dakika ekle.",
+    "Dinlendir, ye: Tabakta 3 dakika beklet, üstünü örtme. Tabağa akan suyu etin üstüne dök. Çiğ ete değen tabağı ve maşayı sıcak, köpüklü suyla yıka. Bu üç dakikada ısı ortaya kadar yayılır, su ete geri çekilir. Hemen kesilen antrikotun suyu tabakta kalır."
+  ],
+  "puf": [
+    "Et 1,5 cm'den inceyse toplam 6 dakika yeter; ince et airfryer'da çabuk kurur.",
+    "Yağı çok antrikotta hazneye iki kaşık su koy, duman çıkmaz.",
+    "Kenar yağı kıvrılıyorsa eti çevirirken ters yöne yatır, düzelir."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ad": "Ton balıklı süzme yoğurt",
+  "ozet": "Ateş yok, bulaşık bir kâse.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "ton-baligi",
+      "miktar": 160
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tonu süz: {ton-baligi} ton balığını kutunun kapağıyla bastırarak süz, kâğıt havlunun üstünde yarım dakika beklet. Su kalırsa yoğurt cıvıklaşır ve balık kokusu öne çıkar.",
+    "Yoğurdu çırp: Yiyeceğin kâsede {suzme-yogurt} süzme yoğurdu, {limon-suyu} limon suyunu ve {karabiber:0.5} karabiberi çatalla karıştır. Limon balığın ağır kokusunu alır.",
+    "Tonu kat: Tonu ekle, çatalla iki üç kez çevir. Parçalar bütün kalsın; çok karıştırırsan macuna döner. Tuzuna bak, çoğu kutu tonun tuzu yeter. İçinde kılçık parçası görürsen ayır.",
+    "Dinlendir: Vaktin varsa üstü kapalı olarak dolapta 10 dakika beklet, tadı oturur. Yoksa hemen yiyebilirsin.",
+    "Bitir: Üstüne {zeytinyagi} zeytinyağını gezdir. Kaşıkla ye. Dolaptan yeni çıkan yoğurt tadı kapatır; beklettiysen masada 5 dakika dursun."
+  ],
+  "puf": [
+    "Yoğurt suluysa üstte biriken suyu dök, karıştırma.",
+    "Suda ton hafif, yağda ton daha doyurucudur. Yağda olanı iyi süz ve zeytinyağını azalt.",
+    "Kapaklı kapta dolapta 1 gün durur; ertesi gün suyunu süzüp karıştır."
+  ]
+}

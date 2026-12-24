@@ -45,7 +45,7 @@ const ELLE: Partial<Record<TurKimligi, string[]>> = {
     'meyve-suyu kola limonata soguk-cay gazoz sporcu-icecegi enerji-icecegi portakal-suyu nar-suyu kombucha boza',
   ),
   'yagli-protein': kume('sardalya-konserve'),
-  sebze: kume('domates-konserve mantar-konserve'),
+  sebze: kume('domates-konserve mantar-konserve koz-patlican'),
 };
 const ELLE_TUR = new Map(
   Object.entries(ELLE).flatMap(([tur, idler]) =>

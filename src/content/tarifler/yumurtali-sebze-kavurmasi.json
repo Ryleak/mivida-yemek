@@ -5,6 +5,7 @@
   "porsiyon": 2,
   "ogun": "ana",
   "sekil": "tava",
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "karisik-sebze",

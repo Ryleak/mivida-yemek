@@ -1,0 +1,32 @@
+{
+  "ad": "Kendi közlenen patlıcan üstünde kıyma",
+  "ozet": "Patlıcan airfryer'da bütün pişer, kaşıkla açılır.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "airfryer",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "patlican",
+      "miktar": 500
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu arada {patlican} patlıcanı yıka, kâğıt havluyla kurula. Kabuğunu soyma, sapını da kesme.",
+    "Patlıcanı del: Çatalı her patlıcana 8–10 yerinden batır. Delinmeyen patlıcanın içinde buhar sıkışır ve patlar.",
+    "Bütün közle: Patlıcanları sepete aralıklı koy, 200 derecede 25–30 dakika pişir. 15. dakikada maşayla çevir. Kabuk buruşup kararmalı, maşayla sıkınca içi pelte gibi çökmeli. Sert yer varsa 5 dakika daha tut.",
+    "Kıymayı kavur: Patlıcanın son 10 dakikasında 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan çıkarıp yağsız koy, ufalayarak 6–7 dakika kavur. Pembe yer kalmayınca pişmiştir (71 °C). {tuz:2} tuz ve {karabiber:1} karabiber ekle.",
+    "Patlıcanı aç: Patlıcanları tabağa al, 3 dakika soğusun. Kabuğu ortasından çatalla yırtıp iki yana aç. İçini kaşıkla ez, {tuz:1} tuz serp. Kabuk çanak olur, ayrıca tabak kirlenmez. Sapın dibindeki sert bölümü yeme, içi lifli kalır.",
+    "Kıymayı doldur: Sıcak kıymayı tavadaki yağıyla birlikte patlıcanların içine paylaştır. Yerken kaşıkla kabuğu sıyır; kabuk acıysa bırak. Patlıcan sıcakken kıymanın yağını daha iyi çeker."
+  ],
+  "puf": [
+    "Uzun ve ince patlıcan daha çabuk pişer. Tanesi 300 gramı geçiyorsa süreye 8–10 dakika ekle.",
+    "Patlıcanın içi hâlâ beyaz ve süngerse pişmemiştir; acı tadı da bundan gelir. Kapatıp pişirmeyi sürdür.",
+    "Közlenen patlıcanı fazla yaparsan içini kaşıkla sıyırıp kapaklı kapta dolapta 3 gün sakla."
+  ]
+}

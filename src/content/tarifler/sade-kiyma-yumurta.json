@@ -1,0 +1,33 @@
+{
+  "ad": "Yalnız kıyma ve yumurta",
+  "ozet": "İki malzeme, tek tava.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 20–22 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 1,5 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Yağ koyma. Kıyma bu sırada dolapta kalsın.",
+    "Kıymayı yay: {kiyma} kıymayı dolaptan çıkar çıkmaz tavaya koy, spatulayla bastırıp ince bir tabaka yap. 1,5 dakika hiç dokunma; altı kahverengi olunca tadı oradan gelir.",
+    "Ufala, kavur: Spatulanın kenarıyla parçala, 3–4 dakika çevir. Tavada su varsa çekilmesini bekle. Pembe yer kalmayınca pişmiştir (71 °C). {tuz:1} tuz ve {karabiber:0.5} karabiber ekle, 20 saniye daha karıştır. İri topları spatulanın ucuyla ez, ortaları pembe kalmasın.",
+    "Yumurtayı kır: Kıymayı tabana eşit dağıt, ortada iki boşluk aç. {yumurta} yumurtayı boşluklara kır. Kabuk düştüyse kabuğun büyük parçasıyla al. Ellerini sabunla yıka.",
+    "Kapağı kapat: Ateşi kısığa indir, kapağı kapat, 4–5 dakika pişir. Akı bembeyaz ve mat olmalı, sarısı bastırınca akmamalı. Kapaktaki buhar üstünü pişirir; yumurtayı çevirmen gerekmez.",
+    "Tabağa kaydır: Ocağı kapat, kapağı açıp yarım dakika bekle. Tavayı eğip hepsini tek parça hâlinde tabağa kaydır. Tavada kalan yağı üstüne gezdirme, fazlası ağır gelir."
+  ],
+  "puf": [
+    "Yumurtayı çırpıp kıymanın üstüne dökersen omlet gibi olur; o zaman kapakta 3 dakika yeter.",
+    "Kıyma top top kaldıysa kaşık yerine çatalın sırtıyla ez. İri topların ortası çiğ kalabilir.",
+    "Kıymanın yarım kiloluk paketini tek seferde kavurup dolapta 3 gün tutarsan bu yemek 7 dakikaya iner."
+  ]
+}

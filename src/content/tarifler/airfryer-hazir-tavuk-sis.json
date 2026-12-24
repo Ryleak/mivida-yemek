@@ -1,0 +1,29 @@
+{
+  "ad": "Airfryer'da hazır tavuk şiş",
+  "ozet": "Paketi aç, diz, ye.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-sis",
+      "miktar": 450
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Soğuk sepette şiş kızarmadan suyunu salar.",
+    "Etikete bak: {tavuk-sis} tavuk şişi dolaptan çıkar, yıkama. Paketinde marine ya da tuz yazıyorsa tuz ekleme. Sadeyse {tuz:2} tuz ve {karabiber:0.5} karabiber serp.",
+    "Fazla sosu al: Marineli şişi kâğıt havluya hafifçe dokundur, akan sosu bırak. Üstünde ince tabaka kalsın. Damlayan sos haznede yanar, duman yapar. Biberli ya da şekerli sos çabuk karardığı için kalın bırakma. Ellerini bu adımdan sonra da yıka.",
+    "Sepete diz: Şişleri tek sıra, aralıklı koy. Tahta çubuk uzun gelirse sepete çapraz yerleştir; kapağa değen çubuk yanar. Ellerini köpüklü suyla yıka. Sığmayanı ikinci partide pişir.",
+    "Pişir: 200 derecede 6 dakika pişir, maşayla çevir, 5–6 dakika daha pişir. Etin köşeleri kahverengi olmalı. Şişin alt yüzü soluk kaldıysa bir çeyrek tur daha döndür. Hava her yanına değmezse et kendi buharında yumuşar.",
+    "Ortasındaki lokmaya bak: Şişin ortasındaki eti çubuktan sıyırıp ayır; en geç orası pişer. İçi beyaz ve suyu berraksa hazırdır (74 °C). Pembeyse 2 dakika daha tut, sonra 2 dakika dinlendir."
+  ],
+  "puf": [
+    "Etler çubukta sıkışıksa araları çiğ kalır. Parmağınla kaydırıp aralarında ince boşluk bırak.",
+    "Tahta çubuğu 10 dakika suda bekletirsen ucu yanmaz; vaktin yoksa atlayabilirsin.",
+    "Artanı çubuktan sıyır, kapaklı kapta dolapta 3 gün sakla."
+  ]
+}

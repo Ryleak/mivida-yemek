@@ -1,0 +1,40 @@
+{
+  "ad": "Donuk ıspanaklı nohut",
+  "ozet": "Dondurucu ve kiler yemeği.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "donuk-ispanak",
+      "miktar": 300
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, durula, kâğıt havluyla kurula. {donuk-ispanak} donuk ıspanağı dondurucudan yalnız kullanacağın an çıkar.",
+    "Tavayı ısıt: 28 cm'lik derin, kapaklı tavayı orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:7} zeytinyağını koy, nohudu yay. Yağı tavayı eğerek yay; nohut yağsız yerde kızarmak yerine kurur ve sertleşir.",
+    "Nohudu kızart: 4 dakika pişir, iki kez salla. Kabuğu yer yer kızarsın. {sarimsak-tozu} sarımsak tozunu serpip hemen sonraki adıma geç; kuru tavada yanar.",
+    "Ispanağı ekle: Ispanağı nohudun üstüne koy, kapağı kapat, orta ateşte 5 dakika tut. Çözülen buz tozu ıslatır ve sosa çevirir. Kalıp varsa spatulayla parçala.",
+    "Suyu uçur: Kapağı aç, {tuz:2.5} tuz ve {karabiber:1} karabiber ekle. Ateşi yükselt, 4 dakika karıştır. Tabanda su kalmamalı ama ıspanak parlak durmalı. Spatulayı tabanda gezdirince arkasından su yürümüyorsa olmuştur. Tuzuna bak; konserve nohut tuzluysa verilen ölçünün yarısı yeter.",
+    "Yağla bitir: Ocağı kapat, {zeytinyagi:7} zeytinyağını gezdir, bir kez çevir. Pişmeyen yağın kokusu yemeğe kalır. İki tabağa al, sıcak ya da ılık ye."
+  ],
+  "puf": [
+    "Ispanak konserve nohuttan daha az tuzludur; tadına ikisini birlikte alarak bak.",
+    "Nohudun bir kısmını tavada ezersen yemek koyulaşır, tadı da yumuşar.",
+    "Saklama: Dolapta 2 gün durur. Soğuk da yenir, ısıtırsan dumanı tütene kadar ısıt."
+  ]
+}

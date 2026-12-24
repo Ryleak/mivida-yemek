@@ -1,0 +1,33 @@
+{
+  "ad": "Fırında pestolu tavuk",
+  "ozet": "Bir kavanoz, bir paket et.",
+  "sure": 32,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "pesto",
+      "miktar": 45
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Isınması 10–12 dakika sürer. Küçük bir fırın kabını hazırla, yağlama; pestonun yağı yeter.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula; ıslak ette pesto kayar. İki yüzüne {tuz:2} tuz serp. Pesto tuzlu olduğu için ölçü düşüktür. Bir göğüs ötekinden belirgin kalınsa avucunla bastırıp yassılt; ikisi aynı anda pişsin, ince olan kurumasın.",
+    "Pestoyu sür: {pesto:30} pestoyu göğüslerin üstüne ve yanına kaşığın sırtıyla yay. Kaşığı kavanoza geri sokma, çiğ ete değdi. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Kabı orta rafa koy, 22–24 dakika pişir. Pestonun üstü koyu yeşile döner, kenarda yağı köpürür. Erken kararıyorsa üstüne gevşekçe pişirme kâğıdı ört. Çevirmen gerekmez, üstü kuru kalsın.",
+    "Kontrol et: En kalın yeri çatalla arala. İçi beyaz ve suyu berraksa pişmiştir (74 °C); değilse 3–4 dakika daha pişir.",
+    "Taze pestoyla bitir: Kapta 5 dakika dinlendir. {pesto:15} pestoyu temiz kaşıkla üstüne koy; pişmemiş pesto rengini ve kokusunu geri getirir. Kaptaki yağlı suyla birlikte tabağa al."
+  ],
+  "puf": [
+    "Pestoyu ince sür. Kalın tabaka fırında yanar, altındaki et haşlanır.",
+    "Göğüs 250 gramdan büyükse 5–6 dakika daha ister; dereceyi yükseltme, dışı kurur.",
+    "Saklama: Dolapta 3 gün durur. Soğuk hâli de iyidir, ısıtmadan yenir."
+  ]
+}

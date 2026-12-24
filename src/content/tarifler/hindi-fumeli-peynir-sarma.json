@@ -1,0 +1,32 @@
+{
+  "ad": "Hindi fümeli peynir sarma",
+  "ozet": "Sar ve ye. Ocak yok, bıçak yok.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "ocaksiz",
+  "bulasik": 0,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hindi-fume",
+      "miktar": 80
+    },
+    {
+      "urun": "dil-peyniri",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Fümeyi ser: {hindi-fume} hindi füme dilimlerini dolaptan şimdi çıkar, tabağa yan yana ser. Paketteki su üstünde kaldıysa kâğıt havluyla kurula; ıslak dilim kayar, sarma açılır. Yırtık dilimleri ikişer üst üste koy.",
+    "Peyniri ayır: {dil-peyniri} dil peynirini uzunlamasına elinle tel tel ayır. Lifli bir peynir olduğu için bıçaksız ayrılır. Dilim sayısı kadar demet yap, her demet serçe parmağından ince olsun.",
+    "Baharatla: Fümenin üstüne {karabiber:0.5} karabiber serp. Tuz ekleme; iki malzeme de tuzludur. Karabiberi içe koymak dışarıda dökülmesini önler.",
+    "Sar: Peyniri dilimin sana yakın kenarına koy. Fümeyi peynirin üstüne kıvır, hafifçe sıkarak ileri yuvarla. Gevşek sarılan ısırınca açılır, çok sıkılan yırtılır.",
+    "Dinlendir, ye: Birleşme yeri altta kalacak biçimde tabağa diz, 1 dakika beklet. Dilim kendi nemiyle yapışır, kürdan gerekmez. Elinle al ve ye; dışarıda 2 saatten çok bırakma."
+  ],
+  "puf": [
+    "Peyniri dolaptan 10 dakika önce çıkarırsan daha kolay liflenir, soğukken kırılır.",
+    "Yanında götürecekse sarmaları kapaklı kaba sıkışık diz ve soğuk tut.",
+    "Kapaklı kapta dolapta 1 gün durur; ikinci gün füme su bırakır."
+  ]
+}

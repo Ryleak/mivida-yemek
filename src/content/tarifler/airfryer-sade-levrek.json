@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer'da sade levrek fileto",
+  "ozet": "Balık, zeytinyağı, tuz.",
+  "sure": 16,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "levrek",
+      "miktar": 350
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Bu sırada balığı hazırla, ısınma bitince beklemeden koyarsın.",
+    "Levreği kurula: {levrek} levrek filetoyu dolaptan şimdi çıkar, yıkama. Derisini kâğıt havluyla bastırarak kurula. Parmağını etin üstünde gezdir, batan kılçığı cımbızla çek.",
+    "Yağla: {zeytinyagi} zeytinyağını iki yüzüne sür. {tuz:3} tuz ve {karabiber:0.5} karabiber serp. Limonu şimdi koyma; asit eti pişmeden ağartır ve gevşetir. Yağ ince bir tabaka olsun; damlayan yağ haznede yanıp balığa koku verir. Ellerini sıcak, köpüklü suyla yıka.",
+    "Sepete koy: Filetoları derisi üstte, yan yana yerleştir. Deri üstte olursa sıcak hava onu kurutup çıtırlatır, altındaki et de korunur.",
+    "Pişir: 190 derecede 8–10 dakika tut. Deri kabarır, kenarı kahverengi olur. 1,5 cm'den ince filetoya 7 dakika yeter. İlk 7 dakika sepeti açma, ısı kaçar ve deri yumuşak kalır. Kalın fileto için süre 11 dakikaya çıkabilir.",
+    "Kontrol et, limonla: En kalın yeri çatalla arala; et mat ve beyaz olmalı, yaprak yaprak ayrılmalı (63 °C). Tabağa al, {limon-suyu} limon suyunu etin üstüne gezdir, deriye dökme. Alırken geniş spatula kullan, maşa pişmiş levreği ortadan ayırır."
+  ],
+  "puf": [
+    "Fileto kıvrıldıysa derisi büzülmüştür. Pişirmeden önce derisini çatalla birkaç yerinden del.",
+    "Hava akımı hafif filetoyu kaldırabilir; üstüne küçük bir metal ızgara koymak yeter.",
+    "Dolapta 1–2 gün durur. Soğukken deriyi sıyırıp eti ufala."
+  ]
+}

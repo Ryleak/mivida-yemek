@@ -1,0 +1,33 @@
+{
+  "ad": "Fırında pestolu mezgit",
+  "ozet": "Balığın üstüne sür, fırına ver.",
+  "sure": 24,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 400
+    },
+    {
+      "urun": "pesto",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Bir fırın kabı seç; filetolar yan yana sığsın, arası çok boş kalmasın. Balık kaba koyulunca fırın hazır olmalı; tezgâhta bekleyen fileto suyunu salar.",
+    "Balığı kurula: {mezgit} mezgit filetoyu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla iki yüzünü bastırarak kurula. Beyaz balık çok su bırakır, kurulamazsan pestosu akar.",
+    "Diz ve tuzla: Filetoları kaba tek kat yerleştir, {tuz:2} tuz serp. İnce kuyruk ucunu altına kıvır, kalın yerle aynı anda pişsin.",
+    "Pestoyu yay: {pesto} pestoyu kaşığın sırtıyla üstüne ince yay. Kaşığı kavanoza geri sokma. Pestonun yağı balığı korur, ayrıca yağ koyma. Tabaka alttaki balığı gösterecek kadar ince olsun, kalın sürülen pesto pişmeden kararır. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Orta rafta 12–14 dakika pişir. Balık saydamdan mat beyaza döner, pesto kenarda köpürür. İlk 10 dakika fırının kapağını açma, ısı kaçar.",
+    "Kontrol et: Çatalı kalın yere sokup döndür. Yaprak yaprak ayrılıyorsa hazırdır (63 °C). Lastik gibi direniyorsa 2 dakika daha tut. Kabın yeşil suyunu kaşıkla üstüne gezdirip ye."
+  ],
+  "puf": [
+    "Donmuş filetoyu dolapta bir gecede çözdür. Tezgâhta çözdürme, dışı ısınırken içi donuk kalır.",
+    "Kapta çok su biriktiyse balık ıslak girmiştir; suyu eğip dök, tadı toplanır.",
+    "Dolapta 1 gün durur. Isıtmak kurutur, soğuk ufalayıp ye."
+  ]
+}

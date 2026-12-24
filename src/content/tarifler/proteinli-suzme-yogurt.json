@@ -1,0 +1,32 @@
+{
+  "ad": "Proteinli süzme yoğurt",
+  "ozet": "Kaşıkla yenen protein.",
+  "sure": 6,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu yumuşat: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, geniş bir kâseye koy. Çatalla yarım dakika çırp; katı yoğurt açılsın. Toz, katı yoğurdun üstünde topaklanır, yumuşayanın içine karışır.",
+    "Sıvısını ayarla: {su:30} suyu azar azar ekleyip çevir. Protein tozu sıvıyı hızla emer; su koymazsan karışım macun gibi olur ve ağza yapışır.",
+    "Tozu ele: {whey} protein tozunu bir kerede dökme. Üçe böl, her bölümü kaşıktan sallayarak serp ve öncekini karıştırmadan yenisini ekleme. Topak kalırsa kâsenin kenarına bastırıp ez.",
+    "Çırp: Hepsi girince 1 dakika çatalla hızlı çırp. Rengi eşit, yüzeyi parlak olmalı. Kaldırınca kaşıktan ağır ağır düşüyorsa kıvamı tamamdır. Koyuysa {su:10} su daha kat.",
+    "Dinlendir, ye: Dolapta 5 dakika beklet; toz tam çözülür, kumlu his kaybolur. Bekleyince biraz koyulaşır, yemeden önce bir kez çevir. Tatlandırma gerekmez, çoğu protein tozu tatlıdır."
+  ],
+  "puf": [
+    "Şekerli bir tat istemiyorsan aromasız toz seç; bu ölçüde tadı neredeyse hiç duyulmaz.",
+    "Ölçü kaşıkları markaya göre değişir. Bir kez tartıp kaşığını tanı.",
+    "Kapaklı kapta dolapta 1 gün durur; ertesi gün bir kaşık suyla aç."
+  ]
+}

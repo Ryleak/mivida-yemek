@@ -1,0 +1,40 @@
+{
+  "ad": "Haşlanmış yumurtalı çılbır",
+  "ozet": "Suda dağılan yumurta derdi yok.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Yumurtayı haşla: Küçük tencerede {su:1000} suyu kaynat. {yumurta} yumurtayı kaşıkla indir, orta ateşte 8 dakika pişir. Akı tutar, sarısı kayısı gibi yumuşak kalır. Tam katı istersen 10 dakika tut. Yumurtaları suya indirirken kaşığı dibe değdir ki kabuk çatlamasın. Süreyi yumurta suya girince başlat.",
+    "Yoğurdu hazırla: Yumurta pişerken {suzme-yogurt} süzme yoğurdu bir kâsede {tuz:1} tuzla karıştır. Tabağa yay, tezgâhta ılısın; buz gibi yoğurt yumurtayı hemen soğutur.",
+    "Soğut ve soy: Yumurtayı soğuk suda 1 dakika tut, sadece elini yakmayacak kadar soğusun. Kabuğunu çatlatıp akan suyun altında soy. Kabuk kırıntısı kalmasın.",
+    "Yoğurda oturt: Yumurtayı yoğurdun üstüne koy. Kaşığın kenarıyla ikiye aç, sarısı yoğurda aksın. Sarısı tam sertse sorun değil, kaşıkla ezip yoğurda karıştır.",
+    "Biberli yağı yap: Boş tencereyi kurula, kısık ateşte {tereyagi} tereyağını erit. Köpürünce ocağı kapat, {pul-biber} pul biberi at, 15 saniye çevir. Yağ kırmızı olmalı, kahverengi değil. Tencerede su kalırsa yağ sıçrar, bu yüzden kurulamayı atlama.",
+    "Dök, ye: Kızgın yağı yumurtanın üstüne gezdir. Hemen ye; yağ donarsa yoğurdun üstünde tabaka olur."
+  ],
+  "puf": [
+    "Pul biber yandıysa acılaşır. Yağı dök ve yeniden yap, bir dakikalık iştir.",
+    "Yumurtayı önceden haşladıysan kabuğuyla 2 dakika sıcak suda beklet, ılınsın.",
+    "Yoğurt suluysa tabağın dibinde su birikir; süzme yoğurt kullan ya da suyunu dök."
+  ]
+}

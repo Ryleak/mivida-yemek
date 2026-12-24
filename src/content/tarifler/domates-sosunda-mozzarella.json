@@ -1,0 +1,37 @@
+{
+  "ad": "Domates sosunda mozzarella",
+  "ozet": "Hamursuz pizza tadı.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "domates-sosu",
+      "miktar": 200
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 100
+    },
+    {
+      "urun": "kuru-feslegen",
+      "miktar": 0.5
+    }
+  ],
+  "adimlar": [
+    "Sosu ısıt: 20–22 cm'lik kapaklı tavayı orta ateşte 1 dakika ısıt. {domates-sosu} domates sosunu dök, {karabiber:0.5} karabiber serp. Tavan daha genişse sos ince yayılır ve kenardan yanar; böyle bir durumda ateşi bir kademe kıs.",
+    "Koyulaştır: Kapağı aralık bırakıp 5 dakika kaynat, iki kez karıştır. Peynir su bırakacak; sos şimdiden koyu olmalı ki sonunda cıvımasın. Kaşığı tabanda gezdir; açtığın yol iki saniye açık kalıyorsa kıvam yerindedir. Sıçrıyorsa ateş yüksektir.",
+    "Peyniri kurula: {mozzarella} mozzarellayı dolaptan çıkar, suyunu süz, kâğıt havluyla sık. Elinle 3 cm kadar parçalara kopar. Kopan yüzey düz yüzeyden daha iyi erir. Parçalar eşit olsun, küçükler erirken büyükler ortada soğuk kalmasın.",
+    "Peyniri göm: Ateşi kısığa indir. Parçaları sosun içine aralıklı bastır, üstleri açıkta kalsın.",
+    "Erit: Kapağı kapat, 2–3 dakika bekle. Peynir yayılıp parlamalı ama şeklini az çok korumalı. Kaynatırsan ipliklenir ve sertleşir.",
+    "Bitir: Ocağı kapat, {kuru-feslegen} kuru fesleğeni ovup serp. 1 dakika beklet, tavadan kaşıkla al. Peynir donmadan, sıcakken ye. Tuzuna bu sırada bak; sosun da peynirin de tuzu vardır, çoğu zaman eklemek gerekmez."
+  ],
+  "puf": [
+    "Üstünde su birikirse peynir ıslak girmiştir. Kapaksız 1 dakika daha tut, uçar.",
+    "Rendelenmiş mozzarella da olur ama kapakta 1 dakikada erir, uzatma.",
+    "Sos ekşiyse peynirden önce 3 dakika daha kaynat."
+  ]
+}

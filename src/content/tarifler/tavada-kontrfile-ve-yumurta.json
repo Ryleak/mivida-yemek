@@ -1,0 +1,37 @@
+{
+  "ad": "Kontrfile ve yumurta",
+  "ozet": "Et tavadan çıkar, yumurta onun yağında pişer.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "dana-kontrfile",
+      "miktar": 180
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Eti oda ısısına getir: {dana-kontrfile} kontrfileyi pişirmeden 20–30 dakika önce dolaptan çıkar. Buz gibi et tavayı soğutur, dışı yanarken içi çiğ kalır. Kâğıt havluyla iki yüzünü kurula, {tuz:2} tuz ve {karabiber:0.5} karabiber serp.",
+    "Tavayı kızdır: 26 cm'lik kalın tavayı yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca eti yatır. Koyduğun an yüksek bir cızırtı duymalısın. Yağ duman çıkarırsa tavayı bir an ocaktan çek.",
+    "Eti mühürle: 2 cm kalınlıktaki eti her yüzünden 3 dakika pişir, arada oynatma. Yağlı kenarını maşayla dik tutup yarım dakika tavaya bastır.",
+    "Dinlendir: Eti tabağa al. En kalın yer 63 °C göstermeli; bastırınca yaylanır, ortası pembe kalabilir. 3 dakika dinlensin. Bu adım güvenlik içindir, atlama.",
+    "Yumurtayı pişir: Ateşi orta-kısığa indir, tava yarım dakika soğusun. {yumurta} yumurtayı etin yağına kır, kapağı kapatıp 3–4 dakika tut. Akı matlaşmalı, sarısı koyulaşmalı. Kapak buharı tutar ve sarının üstünü pişirir, bu yüzden yumurtayı çevirmek gerekmez.",
+    "Sun: Yumurtayı etin yanına kaydır, tabakta biriken et suyunu üstüne dök. Eti liflerine dik yönde bölerek ye; böyle daha yumuşak gelir."
+  ],
+  "puf": [
+    "Et 3 cm kalınsa yüz başına 1 dakika ekle. İnceyse 2 dakika yeter.",
+    "Tava çok ıslaksa et kızarmaz. Tuz serptikten sonra yüzeyde su biriktiyse yeniden kurula.",
+    "Dökme demir tavada yumurta yapışıyorsa yumurtadan önce tabanı kâğıt havluyla sil, ince bir yağ tabakası kalsın."
+  ]
+}

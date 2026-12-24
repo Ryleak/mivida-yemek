@@ -5,6 +5,7 @@
   "porsiyon": 3,
   "ogun": "atistirmalik",
   "sekil": "firin",
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",

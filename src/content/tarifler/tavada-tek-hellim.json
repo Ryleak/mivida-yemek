@@ -1,0 +1,32 @@
+{
+  "ad": "Tavada hellim",
+  "ozet": "Yağsız tavada, altı dakika.",
+  "sure": 7,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hellim",
+      "miktar": 200
+    },
+    {
+      "urun": "kekik",
+      "miktar": 0.5
+    }
+  ],
+  "adimlar": [
+    "Kurula: {hellim} hellimi dolaptan çıkar, suyunu dök. Dilimli satılanı al; yarım santimden kalın dilim en iyisidir, ince olan kurur. Kâğıt havluyla iki yüzünü kurula. Dilimler suyunun içinde bekledikçe yumuşar, tavaya koymadan hemen önce çıkar.",
+    "Tavayı ısıt: 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Yağ koyma. Hellimin kendi yağı vardır, ek yağ onu ağırlaştırır. Kapak da gerekmez, buhar kızarmayı önler.",
+    "İlk yüzü kızart: Dilimleri aralıklı diz, 2 dakika dokunma. Önce su bırakır ve cızırdar. Su uçunca alt yüz altın rengi olur. Tava kalabalık olursa su uçmaz, peynir haşlanır; gerekirse iki partide pişir.",
+    "Çevir: Spatulayla çevir, 1–1,5 dakika daha pişir. İki yüzde de kahverengi benekler olmalı, bastırınca ortası yumuşak gelmeli.",
+    "Baharatla, ye: Ocağı kapat. {kekik} kekiği avucunda ovup serp, sıcaklık kokusunu açar. Tuz ekleme. Hemen tabağa al; beş dakikada sertleşir ve dişe gıcırdar.",
+    "Sertleşirse: Hellim soğuyup sertleştiyse atma. Aynı tavada kısık ateşte yüz başına yarım dakika ısıt, yeniden yumuşar. İkinci ısıtmadan sonra ise kurur; bu yüzden yiyeceğin kadarını kızart, gerisini paketinde bırak."
+  ],
+  "puf": [
+    "Hellim suyunu bırakırken ateşi yükseltme. Su uçmadan kızarmaz, yalnız kenarı yanar.",
+    "Çok tuzlu geliyorsa dilimleri 15 dakika soğuk suda beklet ve yeniden kurula.",
+    "Açılmış hellim kendi suyunda, dolapta 1 hafta durur."
+  ]
+}

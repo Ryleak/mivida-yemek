@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer'da tek malzemeli köfte",
+  "ozet": "Şekil ver, sepete diz, bitti.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Kızgın sepete değen köfte yapışmaz.",
+    "Kıymayı baharatla: {kiyma} kıymayı dolaptan şimdi çıkar, geniş bir kâseye koy. {kimyon} kimyonu, {tuz:3} tuzu ve {karabiber:1} karabiberi üstüne serpip parmak uçlarınla yarım dakika karıştır. Uzun yoğurma, köfte sertleşir.",
+    "Şekil ver: Ellerini ıslat. Kıymayı altı parçaya ayır, 2 cm kalınlığında yassı köfteler yap. Hepsi eş kalınlıkta olsun ki aynı anda pişsin. Sonra ellerini ve kâseyi sıcak, köpüklü suyla yıka. Kenarları çatlıyorsa ıslak parmağınla düzelt.",
+    "Sepete diz: Köfteleri birbirine değmeden tek sıra koy. Yağ sürme; kıymanın yağı sepetin altına akar, köfte kendi yağında kızarır.",
+    "Pişir, çevir: 190 derecede 6 dakika pişir, maşayla çevir, 4–5 dakika daha pişir. Dışı koyu kahverengi olmalı, bastırınca yaylanmalı. Çevirirken yapışıyorsa zorlama, yarım dakika sonra kendiliğinden bırakır. İnce yaptıysan toplam 8 dakikada bakmaya başla.",
+    "Kontrol et: En kalın köfteyi ortadan ayır. İçi baştan sona kahverengiyse ve suyu berraksa hazırdır (71 °C); pembelik varsa 2 dakika daha tut. Tabakta 2 dakika dinlendir, sonra ye."
+  ],
+  "puf": [
+    "Cihaz duman çıkarırsa haznedeki yağ yanıyordur. Durdur, haznenin yağını dök, altına iki kaşık su koy.",
+    "İkinci parti yapacaksan süreyi 1 dakika kısalt; sepet artık daha sıcaktır.",
+    "Saklama: Dolapta 3 gün durur. 180 derecede 4 dakikada, ortası dumanı tütene kadar ısıt."
+  ]
+}

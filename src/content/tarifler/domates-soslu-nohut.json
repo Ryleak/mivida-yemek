@@ -1,0 +1,40 @@
+{
+  "ad": "Domates soslu nohut",
+  "ozet": "Bir kutu, bir kavanoz.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 300
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 250
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla durula, sallayarak süz. Konserve suyu sosu tuzlu ve yapışkan yapar. Köpük bitene kadar durulamak yeter. Soyulan kabukları ayıklaman gerekmez, sosu onlar da koyulaştırır.",
+    "Tavayı ısıt: 26 cm'lik derin tavayı orta ateşte 1,5 dakika ısıt. {zeytinyagi} zeytinyağını koy, nohudu ekle, 3 dakika çevir. Taneler yağla kaplanıp hafif cızırdamalı.",
+    "Kimyonu aç: {kimyon} kimyonu ve {karabiber:0.5} karabiberi serp, 20 saniye karıştır. Kokusu yükselince hemen sosa geç, kimyon çabuk yanar.",
+    "Sosu dök: {domates-sosu} domates sosunu ve {su:80} sıcak suyu ekle, dipteki baharatı kazı. {tuz:1} tuz at; sosun tuzluysa bekle, sonda karar ver. Kavanozun dibinde kalan sosu verilen sıcak suyla çalkalayıp tavaya dök, ziyan olmasın.",
+    "Kısıkta pişir: Kapağı aralık bırak, 7–8 dakika fokurdat. Nohut sosun tadını bu sürede çeker. Sos koyulaşıp tanelere tutunmalı. İki kez dipten karıştır. Bir tane ye; nohut yalnız dıştan değil içten de ısınmış olmalı.",
+    "Bir kısmını ez: Nohudun birkaç kaşığını tavanın kenarında ez, karıştır; sos kendiliğinden bağlanır. Tadına bak, kâseye al, kaşıkla ye."
+  ],
+  "puf": [
+    "Sos çok koyulaştıysa sıcak su aç. Soğuk su yemeğin kaynamasını keser, tadı yavanlaşır.",
+    "Ekşiliği fazlaysa 3–4 dakika daha kısık ateşte tut.",
+    "Saklama: Dolapta 3 gün durur, ertesi gün tadı daha oturmuştur. Dondurucuda 2 ay kalır."
+  ]
+}

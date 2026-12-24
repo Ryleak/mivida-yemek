@@ -1,0 +1,36 @@
+{
+  "ad": "Tek tencere kıymalı makarna",
+  "ozet": "Makarna sosun içinde haşlanır, süzgeç yok.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "makarna",
+      "miktar": 160
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 250
+    }
+  ],
+  "adimlar": [
+    "Kıymayı kavur: Geniş, kalın tabanlı tencereyi orta ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan çıkarıp yağsız koy. 6 dakika ufalayarak kavur; suyu çekilsin, pembe yer kalmasın (71 °C).",
+    "Sosu ekle: {domates-sosu} domates sosunu dök, dipteki tortuyu tahta kaşıkla kazı. {tuz:3} tuz ve {karabiber:1} karabiber at, 1 dakika kaynat. Sosun etiketinde tuz yüksekse tuzu yarıya indir.",
+    "Suyu koy: {su:500} kaynar suyu ekle, ateşi yükselt. Su kaynar girerse makarna hamurlaşmaz, süre de uzamaz.",
+    "Makarnayı pişir: {makarna} makarnayı at, hepsi suyun altında kalsın. Orta ateşte, kapak yarı açık, paketteki süreden 1–2 dakika uzun pişir; çoğu kısa makarnada 11–12 dakikadır. İki dakikada bir dibinden karıştır, nişasta dibe tutar.",
+    "Kıvamına bak: Bir makarnayı ısır; ortasında beyaz nokta kalmamalı. Sos makarnayı sarmalı, tencerenin dibinde iki kaşık koyu sos kalmalı. Suluysa kapaksız 1–2 dakika kaynat. Kuruyup makarna sert kaldıysa {su:60} sıcak su ekle.",
+    "Dinlendir: Ocağı kapat, kapağı kapatıp 2 dakika beklet. Sos koyulaşır, makarnaya oturur. Bir kez karıştırıp tabağa al. Beklerken kapağı açma, buhar makarnayı yumuşak tutar."
+  ],
+  "puf": [
+    "Uzun makarna bu yöntemde topaklanır. Burgu, kalem ya da fiyonk seç.",
+    "Tencere darsa makarna üst üste biner ve eşit pişmez; en az 24 cm genişlik iyidir.",
+    "Saklama: Dolapta 2 gün durur. Makarna sosu çeker, ısıtırken iki üç kaşık su kat."
+  ]
+}

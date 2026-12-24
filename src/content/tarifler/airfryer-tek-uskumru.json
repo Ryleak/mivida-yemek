@@ -1,0 +1,29 @@
+{
+  "ad": "Airfryer'da uskumru",
+  "ozet": "Kendi yağıyla kızarır, yağ istemez.",
+  "sure": 17,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "uskumru",
+      "miktar": 400
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Haznenin dibine iki kaşık su koy; uskumrunun yağı damlayıp duman yapmasın.",
+    "Balığı kurula: {uskumru} uskumru filetoyu dolaptan şimdi çıkar, yıkama; kılçığı alınmış satılanını iste. Kâğıt havluyla iki yüzünü kurula. Parmağını etin ortasında gezdir; batan küçük kılçık kaldıysa cımbızla, yattığı yöne doğru çek.",
+    "Tuzla: {tuz:3} tuz ve {karabiber:1} karabiberi serp. Yağ sürme; uskumru yağlı balıktır, derisi kendi yağında çıtırlaşır. Baharatı daha çok etli yüze ver, derideki tuz su çıkarıp çıtırlığı bozar. Ellerini ve tabağı sıcak, köpüklü suyla yıka.",
+    "Diz: Filetoları derisi üstte, yan yana koy. Üst üste binen kuyruklar yumuşak kalır.",
+    "Pişir: 200 derecede 8–10 dakika tut, çevirme. Deri kabarıp koyu altın rengi olur, kenarda yağ kabarcıkları görünür. Fileto 1 cm'den inceyse 7. dakikada bakmaya başla; yağlı olsa bile uzun süre sıcak havada kurur.",
+    "Kontrol et: Kalın yeri çatalla arala; koyu renkli bölüm bile mat olmalı, et yaprak yaprak ayrılmalı (63 °C). Saydamsa 2 dakika daha pişir. 1 dakika dinlendirip ye. Tabağa alırken geniş spatulayı derinin altına sok, maşa eti ortasından koparır."
+  ],
+  "puf": [
+    "Uskumru bayatlayınca çabuk ağır kokar. Aldığın gün pişir, dolabın en soğuk yerinde tut.",
+    "Kokusu mutfağa sindiyse sepeti ve hazneyi sıcakken köpüklü suyla yıka.",
+    "Artanı dolapta 1 gün durur; soğuk ufalayıp ye."
+  ]
+}

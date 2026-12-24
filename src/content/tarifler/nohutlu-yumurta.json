@@ -1,0 +1,40 @@
+{
+  "ad": "Nohutlu yumurta",
+  "ozet": "Ekmeksiz doyuran kahvaltı.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 140
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 7
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla durula, kâğıt havluyla kurula. Kuru nohut kızarır, ıslak nohut patlayıp yağ sıçratır. Kabukların bir kısmı havluda kalır, onları at; tavada önce onlar yanar.",
+    "Tavayı ısıt: 22–24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalansın.",
+    "Nohudu kızart: Nohudu tek sıra yay, 4 dakika pişir, tavayı dakikada bir salla. Kabuklar yer yer altın rengi olunca {kimyon} kimyonu ve {tuz:1} tuzu at, 20 saniye çevir. Bir tanesini ısır; dışı gerilmiş, içi yumuşak olmalı. Kimyonun kokusu hemen yükselir, bu sırada ocaktan ayrılma.",
+    "Ez, yay: Nohudun üçte birini çatalın sırtıyla tavada ez. Ezilen bölüm taban olur, yumurta tanelerin arasından kaçmaz.",
+    "Yumurtayı kır: Ateşi kısığa indir. {yumurta} yumurtayı nohudun üstüne kır, kapağı kapat, 4–5 dakika pişir. Akı mat, sarısı sert olmalı. Akın bir kısmı nohutların arasına iner ve onları birbirine bağlar. Kapağı 4. dakikadan önce açma, buhar kaçar.",
+    "Tabağa al: {karabiber:0.5} karabiber serp. Spatulayı tabana kazıyarak sok, çıtır nohut tabakasını da al. Sıcakken ye."
+  ],
+  "puf": [
+    "Kimyonu nohuttan önce koyma, kızgın yağda yanar.",
+    "Konserve nohudun tuzu fazlaysa yemeğe tuz ekleme, tadına baktıktan sonra karar ver.",
+    "Kutudan artan nohudu kapaklı kapta, suyun içinde dolapta 3 gün sakla."
+  ]
+}

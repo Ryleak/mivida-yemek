@@ -46,4 +46,6 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Kolay bulma: Tarifler resimli çeşitlerle açılır, süzgeçler tek “Süz” penceresinde, geri hareketi süzgeçten girişe döner; arama yazım hatasını anlar
 - [x] Tariften “Öğüne koy”; Yemek seç’te plana uyan azsa başka yemekler de gelir; Mutfak’ta arama; alışverişte “mutfağa koy” hep görünür
 - [x] Bekleyen değişiklik yoksa öteki cihazın kaydı sormadan alınır (ADR-0013)
+- [x] 90 yeni “Doğramadan” tarifi: her protein kaynağından bir, iki, en çok üç malzemeyle, soğansız ve bıçaksız; Tarifler’de tek dokunuşluk “Doğramadan” seçimi, kataloğa köz patlıcan
+- [x] Tarif ekranı son düzeltme: hızlı seçimler tek satır, dar telefonda ikişerli; bölüm ve adım başlıkları sıralı boyda, adımlar ferah; “Göster” pencereyi geldiği yere indirir; “kontrastı artır” ayarına uyar
 - [ ] Telefonda deneme ve onay

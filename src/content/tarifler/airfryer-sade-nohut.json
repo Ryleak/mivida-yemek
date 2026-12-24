@@ -1,0 +1,36 @@
+{
+  "ad": "Airfryer'da çıtır nohut",
+  "ozet": "Cips yerine bir kâse protein.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "sekil": "airfryer",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 6
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, durula. İki kat kâğıt havlunun üstüne yay, üstünü de havluyla ört, avucunla yuvarla. Soyulan kabukları at; yanarak acılaşır. Beş dakika açıkta bekletirsen yüzeyi daha da kurur. Havlu ıslandıysa yenisini kullan.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Nohut bu sırada havada biraz daha kurur.",
+    "Yağla: Nohudu kâsede {zeytinyagi} zeytinyağı ve {tuz:1.5} tuzla çevir. Her tane parlasın, dipte yağ birikmesin. Toz biberi şimdi koyma, 200 derecede yanar.",
+    "Pişir: Sepete tek sıraya yakın yay. 200 derecede 13–15 dakika pişir, 5. ve 10. dakikada sepeti salla. Sepeti sallayınca kuru, tıkırtılı bir ses gelmeli. Son iki dakikada başında dur; nohut altın renginden kahverengiye çok çabuk geçer. Küçük taneler önce kızarır, onları alıp gerisini sürdürebilirsin.",
+    "Bir tane dene: Birini al, yarım dakika soğut, ısır. Dışı çıtır, ortası hafif unlu olmalı. Ortası yumuşaksa 2 dakika daha tut.",
+    "Baharatla: Sıcak nohudu kâseye geri dök, {kirmizi-toz-biber} kırmızı toz biberi serp, salla. Baharat sıcak yağa yapışır. 5 dakika açıkta soğut; soğudukça daha çok çıtırlaşır."
+  ],
+  "puf": [
+    "Yumuşak kalmasının nedeni hemen her zaman ıslaklıktır. Kurulamaya 1 dakika fazla ver.",
+    "Kapaklı kaba koyma, buharı onu yumuşatır. Ağzı açık kâsede oda sıcaklığında o gün bitir.",
+    "Küçük çocuğa bütün nohut verme, boğazına kaçabilir; ezerek ver."
+  ]
+}

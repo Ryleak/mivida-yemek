@@ -1,0 +1,32 @@
+{
+  "ad": "Fırında çıtır kalçalı but",
+  "ozet": "Yalnız but, tuz ve sıcak fırın.",
+  "sure": 55,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 800
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 12 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Derisini kurula: {tavuk-kalcali-but} kalçalı butu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla özellikle derisini kurula. Deride su kalırsa çıtırlaşmak yerine haşlanır.",
+    "Tuzla: {tuz:5} tuzu, {kirmizi-toz-biber} kırmızı toz biberi ve {karabiber:1} karabiberi karıştır. Yarısını etli yüze, yarısını derinin üstüne ov. Yağ koyma, derinin altındaki yağ yeter. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Butları derisi üstte, birbirine değmeden koy. 40–45 dakika pişir, çevirme. 25. dakikada tepsideki yağı kaşıkla derinin üstüne gezdir. Tepsi doluysa butlar kızarmaz, buharda pişer; aralarında iki parmak boşluk kalsın. İnce uç kararırsa üstüne küçük bir folyo parçası koy.",
+    "Kemik dibine bak: Butla kalçanın birleştiği yere çatal batır. Akan su berrak olmalı, et kemikten çekilmeli (74 °C). Pembe su geliyorsa 7 dakika daha pişir.",
+    "Dinlendir: Tepsiden al, derisi üstte 5 dakika beklet, örtme. Kapatırsan buhar deriyi yumuşatır. Tepsinin suyunu ayrı kâsede ver, derinin üstüne dökme."
+  ],
+  "puf": [
+    "Deri açık renkte kaldıysa son 3 dakika ısıyı 230 dereceye çıkar, başında bekle.",
+    "Butların altına fazla kâğıt taşırma; kenarı kıvrılan kâğıt havayı keser.",
+    "Saklama: Dolapta 3 gün durur. Fırında 180 derecede 10 dakikada, derisi yeniden çıtırlaşır."
+  ]
+}

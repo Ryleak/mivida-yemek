@@ -550,6 +550,9 @@ html:has(.pencere[open]) {
   place-items: center;
   flex: none;
 }
+.adim button {
+  transition: transform 0.1s ease-out;
+}
 .adim button:active {
   transform: scale(0.94);
 }

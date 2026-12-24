@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { basligiAyir, miktarHatalari } from './adim';
+import { urunler } from './katalog';
 import { miktarYaz, tarifSemasi, type Tarif } from './tarif';
 
 const tarif = (urun: string) => ({
@@ -71,6 +72,22 @@ function eksikleri(t: Tarif): string[] {
     olmali(/\d cm/.test(metin) && /ısıt|kızdır|ısın/i.test(metin), 'tavanın boyu ve ısıtılması');
   return l;
 }
+
+// "Doğramadan" seçimindeki tarif söz verdiği gibi olmalı: az malzeme, bıçak işi yok.
+const SOS = /sosu?$|-sos$|pesto|mayonez|salca|teriyaki|ketcap|sriracha/;
+const YAG = /^(su|zeytinyagi|aycicek-yagi|tereyagi|kabartma-tozu)$/;
+const DOGRAMA =
+  /(?<!\p{L})(doğra(yıp)?|dilimle(yip)?|rendele(yip)?|kıy(ıp)?|soyup|küp|şerit|yarım ay)(?!\p{L})/iu;
+const anaMalzeme = ({ urun }: { urun: string }) =>
+  !YAG.test(urun) && (urunler[urun]?.reyon !== 'Sos ve baharat' || SOS.test(urun));
+
+describe('doğramadan yapılan tarif', () => {
+  it.each(Object.entries(tarifler).filter(([, t]) => t.kolay))('%s', (_, t) => {
+    expect(t.malzemeler.filter(anaMalzeme).length).toBeLessThanOrEqual(3);
+    expect(t.malzemeler.filter((m) => /sogan$|^sarimsak$/.test(m.urun))).toEqual([]);
+    expect(t.adimlar.filter((a) => DOGRAMA.test(a))).toEqual([]);
+  });
+});
 
 describe('tarif yapılışı', () => {
   it.each(Object.entries(tarifler))('%s baştan sona anlatılmış', (_, t) => {

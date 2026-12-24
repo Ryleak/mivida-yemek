@@ -1,0 +1,37 @@
+{
+  "ad": "Fırında yoğurtlu tavuk göğsü",
+  "ozet": "Yoğurt eti yumuşatır, üstünde kabuk olur.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Küçük bir fırın kabı çıkar; geniş tepside yoğurt yayılıp yanar.",
+    "Sosu kapta karıştır: Fırın kabının içinde {suzme-yogurt} süzme yoğurdu, {kirmizi-toz-biber} kırmızı toz biberi, {tuz:4} tuzu ve {karabiber:0.5} karabiberi karıştır. Ayrı kâse kirletmene gerek yok.",
+    "Tavuğu bula: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Sosun içinde çevir, her yanı kaplansın; kalın tabaka üstte kalsın. Vaktin varsa üstü kapalı olarak dolapta 30 dakika beklet, yoksa hemen pişir. Kalın ucu avucunla bastırıp incelt, göğüs eşit pişsin. Sonra ellerini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Fırınla: Kabı orta rafa koy, 22–25 dakika pişir. Kabı açma, tavuğu çevirme. Yoğurt önce sulanır, sonra kurur ve üstünde yer yer kahverengi benek çıkar.",
+    "Pişti mi bak: En kalın yeri çatalla arala; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 4 dakika daha tut.",
+    "Dinlendir, sosla: Kapta 5 dakika beklet. Dipteki sulu yoğurdu kaşıkla karıştırıp tavuğun üstüne dök. Hafif kesik görünmesi doğaldır, tadı bozulmaz."
+  ],
+  "puf": [
+    "Normal yoğurt kullanırsan fazla su salar; önce kâğıt havlu serili süzgeçte yarım saat süz.",
+    "Üstü renk almadıysa son 2 dakika kabı üst ızgaraya yaklaştır, başından ayrılma.",
+    "Saklama: Dolapta 3 gün durur. Kapağı kapalı tavada kısık ateşte ısıt; yüksek ısı yoğurdu topaklar."
+  ]
+}

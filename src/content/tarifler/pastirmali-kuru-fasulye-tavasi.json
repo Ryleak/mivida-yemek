@@ -1,0 +1,35 @@
+{
+  "ad": "Pastırmalı fasulye tavası",
+  "ozet": "Konserve fasulye, on dakikada.",
+  "sure": 10,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "pastirma",
+      "miktar": 60
+    },
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi süz: {fasulye-konserve} fasulye konservesini süzgece boşalt, soğuk suyla durula, 2 dakika süzülsün. Konservenin koyu suyu tavada yapışır ve tuzludur.",
+    "Pastırmayı ayır: {pastirma} pastırmayı dolaptan çıkar, dilimleri elinle iki üç parçaya kopar. Çemeni yoğunsa bir kısmını bıçak sırtıyla sıyır; çemen tavada çabuk yanar.",
+    "Tavayı ısıt: 26 cm'lik tavayı orta ateşte 1,5 dakika ısıt. {tereyagi} tereyağını koy, köpürünce fasulyeyi ekle. Tereyağı kararmadan fasulyeyi kat, köpük söndüyse sıra gelmiştir.",
+    "Fasulyeyi ısıt: 4 dakika pişir, dakikada bir tavayı sallayarak çevir. Kaşıkla karıştırırsan taneler ezilir. Kabukları gerilip yer yer renk almalı. {su:60} sıcak suyu ekle; tabanda ince bir sos oluşur. Sos çok çabuk çekildiyse ateşi bir kademe kıs; fasulye kuru tavada kabuğundan ayrılır.",
+    "Pastırmayı kat: Pastırmayı üstüne dağıt, ateşi kısığa indir, 1 dakika çevir. Rengi koyulaşıp kenarı kıvrılınca dur. Uzun pişen pastırma sertleşir ve daha da tuzlanır.",
+    "Tadına bak, sun: {karabiber:0.5} karabiberi serp. Tuz ekleme; pastırma yemeğe yeter. Sosuyla tabağa al, fasulyenin ortası da dumanı tütecek kadar sıcak olmalı."
+  ],
+  "puf": [
+    "Tuzlu geldiyse iki kaşık sıcak su ekleyip yarım dakika çevir, sos tuzu dağıtır.",
+    "Çemen kokusu ertesi gün ağırlaşır. Artanı kapaklı kapta sakla, 2 gün içinde ye."
+  ]
+}

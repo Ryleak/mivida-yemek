@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer'da parmesanlı mezgit",
+  "ozet": "Unsuz, yumurtasız çıtır balık.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "mezgit",
+      "miktar": 400
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Balık narin olduğu için sıcak sepete koymak yapışmayı azaltır.",
+    "Balığı kurula: {mezgit} mezgit filetoyu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla iki yüzünü kurula. {tuz:2} tuz ve {karabiber:0.5} karabiber serp. İnce kuyruk ucunu altına kıvır, kalın yerle aynı anda pişsin.",
+    "Yağla: {zeytinyagi} zeytinyağını parmaklarınla üst yüze sür. Peyniri tutan bu ince yağdır.",
+    "Peyniri bastır: {parmesan} rendelenmiş parmesanı üst yüze serp, avucunla hafifçe bastır. Dökülen bölümü toplayıp yeniden koy. Ellerini köpüklü suyla yıka. Peynir tabakası balığın her yerini örtsün; açık kalan yer sıcak havada kurur.",
+    "Pişir: Filetoları peynirli yüzü üstte, tek sıra yerleştir. 190 derecede 9–11 dakika pişir, çevirme. Peynir kabarıp altın rengi bir kabuk olur. Alt yüz peynirsiz olduğu için kendi suyunu sepetin altına bırakır, üstü kuru kalır. İlk 8 dakika sepeti çekme, kabuk kayar.",
+    "Kontrol et: Kalın yere çatal batırıp döndür; et mat olmalı, yaprak yaprak ayrılmalı (63 °C). İki spatulayla altından destekleyerek tabağa al, balık kolay kırılır. Kabuk 1 dakikada sertleşir, sonra ye."
+  ],
+  "puf": [
+    "Fileto 1 cm'den inceyse 7. dakikada bak. İnce balık bir dakikada kurur.",
+    "Kutu parmesan tozu yanabilir; iri rendelenmiş olan daha iyi kabuk yapar.",
+    "Kabuklu balık bekletilmez. Artarsa dolapta 1 gün durur, 180 derecede 3 dakika ısıt."
+  ]
+}

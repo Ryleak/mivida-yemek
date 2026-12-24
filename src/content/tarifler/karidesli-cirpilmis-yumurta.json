@@ -1,0 +1,37 @@
+{
+  "ad": "Karidesli çırpılmış yumurta",
+  "ozet": "İki protein, tek tava.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Yumurtayı çırp: {yumurta} yumurtayı kâseye kır, {su:15} suyu ve {tuz:0.5} tuzu ekle. Çatalla 20 kez çırp. Su, tavada buhar olup yumurtayı kabartır.",
+    "Karidesi kurula: {karides} ayıklanmış karidesi dolaptan çıkar, kâğıt havluyla kurula. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Karidesin sırtında siyah çizgi varsa kürdanla kaldırıp çek. Sonra ellerini sabunla yıka.",
+    "Karidesi pişir: 24 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {tereyagi:5} tereyağını koy, karidesi tek sıra diz. Yüz başına 1,5–2 dakika pişir; pembe, mat ve C harfi gibi kıvrık olunca (63 °C) tabağa al. Karides erken pişerse bekletme, tabakta kendi sıcağıyla pişmeyi sürdürür. Tavada kalan suyu kâğıt havluyla al.",
+    "Yumurtayı dök: Ateşi kısığa indir, tava yarım dakika soğusun. {tereyagi:5} tereyağını erit, yumurtayı dök. 20 saniye dokunma. Tava çok sıcaksa yumurta hemen kabarır, o zaman ocaktan çek.",
+    "Topla: Spatulayla kenardan ortaya ağır ağır çek, 2–3 dakika sürsün. İri, yumuşak parçalar oluşur. Akışkan yer kalmayınca karidesi geri koy, bir kez çevir.",
+    "Tabağa al: Ocağı kapat, hemen tabağa boşalt. Tavada bekleyen yumurta sertleşir ve su bırakır."
+  ],
+  "puf": [
+    "Karidesle yumurtayı birlikte pişirme; karides su salar, yumurta sulanır.",
+    "Yumurta kuru ve ufak ufak olduysa ateş yüksektir.",
+    "Artmayacak kadar yap. Bu yemek ısıtılınca tadını yitirir."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ad": "İki malzemeli lor lavaşı",
+  "ozet": "Unsuz; yalnız lor ve yumurta.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 250
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya tak. Tepsiye pişirme kâğıdı ser. Kâğıtsız denemede hamur tepsiden kalkmaz.",
+    "Loru ez: {lor} loru derin kâseye koy, çatalla topak kalmayana kadar ez. El blenderin varsa 20 saniye çalıştır, daha pürüzsüz olur. Suluysa önce süzgeçte 10 dakika süz. Lorun tuzuna bak; tuzluysa sonraki adımda tuz ekleme.",
+    "Yumurtayı kat: {yumurta} yumurtayı kır, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. 1 dakika çırp. Koyu boza gibi akan bir karışım olmalı.",
+    "Yay: Karışımı kâğıdın ortasına dök, kaşığın sırtıyla yarım santim kalınlığında, 20×25 cm dikdörtgen yap. Kenarı ince bırakma, önce orası yanar. Kaşığı suya batırıp yayarsan karışım yapışmaz. Kalınlık her yerde aynı olsun; kalın kalan bölüm ıslak, ince kalan bölüm kuru olur.",
+    "Pişir: Orta rafta 28–32 dakika tut. Üstü altın rengi benekli, ortası kuru olmalı; parmağınla basınca iz kalmamalı. Islaksa 5 dakika daha ver. Kenarı erken kararırsa rafı bir kat aşağı al.",
+    "Soğut: Tepside 5 dakika beklet. Sıcakken kâğıda yapışıktır, soğudukça bırakır. Kâğıdı alttan sıyır, ikiye böl; dürüm gibi sar ya da elle bölerek ye."
+  ],
+  "puf": [
+    "Yırtılıyorsa az pişmiştir. Fırına geri ver, 4–5 dakikada toparlar.",
+    "Taneli lor da olur ama yüzeyi pürüzlü çıkar; tadı değişmez.",
+    "Saklama: Arasına kâğıt koyup kapaklı kapta dolapta 2 gün tut. Kuru tavada yüz başına 1 dakika ısıt."
+  ]
+}

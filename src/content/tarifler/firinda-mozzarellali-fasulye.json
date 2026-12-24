@@ -1,0 +1,36 @@
+{
+  "ad": "Fırında mozzarellalı fasulye",
+  "ozet": "Hepsi aynı kapta, karıştır ve ver.",
+  "sure": 32,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 200
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 20 cm kadar bir fırın kabı çıkar; yemek bu kapta hem karışacak hem pişecek.",
+    "Fasulyeyi durula: {fasulye-konserve} fasulye konservesini süzgeçte soğuk suyla durula, 2 dakika süz. Köpük bitince konserve tadı da gider.",
+    "Kapta karıştır: Fasulyeyi kaba koy, {domates-sosu} domates sosunu, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Kaşıkla çevir. Fasulyelerin üstü sosla örtülsün, açıkta kalan kurur. Sosun kıvamı boza gibi olmalı. Çok koyuysa kavanozu çalkaladığın {su:30} suyu ekle; fırında azalacak.",
+    "Önce sosu pişir: Orta rafta 12 dakika tut. Kenar kabarcıklanır, sos koyulaşır. Peyniri baştan koyarsan sos ısınana kadar yanar.",
+    "Peyniri ekle: {mozzarella} mozzarellayı kâğıt havluyla kurula, elinle kopar, üstüne dağıt. 8–10 dakika daha pişir. Peynir eriyip yer yer kahverengi benek tutmalı. Son iki dakikada başında dur, peynir altın renginden kahverengiye çabuk geçer.",
+    "Dinlendir: Fırından çıkar, 4 dakika beklet; sos o arada bağlanır, yoksa kaşıktan akar. Ortasından derin bir kaşık al, dumanı tütmeli. İki tabağa paylaştır."
+  ],
+  "puf": [
+    "Üstünde su biriktiyse mozzarella ıslaktır; kâğıt havluyu kenarına değdirip çek.",
+    "Fasulye ezik çıkan konserve alma; fırında bulamaç olur. İri taneli olan iyi durur.",
+    "Saklama: Dolapta 3 gün durur. Fırında 170 derecede 12 dakikada ısınır."
+  ]
+}

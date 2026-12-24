@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında kıyma yuvasında yumurta",
+  "ozet": "Kıyma tabak olur, yumurta içinde pişer.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Kıymayı tuzla: {kiyma} kıymayı dolaptan çıkar, tepsinin üstünde {tuz:3} tuz ve {karabiber:1} karabiberle parmak uçlarınla karıştır. Yarım dakika yeter. Ayrı kâse kirlenmez.",
+    "Yuva yap: Kıymayı ikiye ayır. Her birini 1,5 cm kalınlığında, 13 cm genişliğinde daire yap. Kenarını parmağınla 2 cm yükselt; et pişerken küçülür, alçak kenardan yumurta taşar. Ortasını çatalla birkaç yerinden del. Ellerini köpüklü suyla yıka. İki yuva birbirine değmesin.",
+    "Önce eti pişir: Tepsiyi orta rafa koy, 14 dakika pişir. Etin rengi kahverengiye döner, çukurda su ve yağ birikir. Bu suyu kâğıt havluyla al, yoksa yumurta suda yüzer.",
+    "Yumurtayı kır: Her yuvaya bir tane olmak üzere {yumurta} yumurtayı kır. Yuvaya sığmazsa akın fazlası tepside pişsin, zararı yok.",
+    "Fırına geri ver: 8–10 dakika daha pişir. Akı mat beyaz, sarısı dokununca sert olmalı. Etin kenarında pembelik kalmamalı (71 °C).",
+    "Dinlendir: Tepside 2 dakika beklet, spatulayla altından kaldırıp tabağa al. Yumurtayı kırınca sarısı ete sos olur."
+  ],
+  "puf": [
+    "Yuva çatladıysa parmağını ıslatıp yapıştır. Çatlaktan akan yumurta eti tepsiye yapıştırır.",
+    "Sarısını akışkan bırakma; çiğ yumurta riski taşır. Çocuk ya da hamile yiyecekse tam pişir.",
+    "Etli yuvayı yumurtasız pişirip dolapta 3 gün tutabilirsin; yumurtayı ısıtırken ekle."
+  ]
+}

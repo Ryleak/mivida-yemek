@@ -5,6 +5,7 @@
   "porsiyon": 3,
   "ogun": "ana",
   "sekil": "tencere",
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "pirinc",

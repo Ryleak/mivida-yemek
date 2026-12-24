@@ -1,0 +1,37 @@
+{
+  "ad": "Hellimli yumurta",
+  "ozet": "Hellim kızarır, yumurta arasına akar.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hellim",
+      "miktar": 60
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Hellimi hazırla: {hellim} hellimi dolaptan çıkar, kâğıt havluyla kurula. Dilimli satılanını al ya da elinle iri parçalara kopar. Suyu üstünde kalırsa yağ sıçratır.",
+    "Tavayı ısıt: 22–24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, kâğıt havluyla tabana ince yay. Fazla yağ hellimin tuzlu suyuyla karışınca sıçrar, tabanın hafif parlaması yeter.",
+    "Hellimi kızart: Hellimi aralıklı diz, 2 dakika dokunma. Altı altın rengi olunca çevir, 1 dakika daha tut. Hellim erimez, yalnız yumuşar; şekli bozulmaz. Önce su bırakıp cızırdar; ses azalınca kızarmaya başlamıştır. Küçük parçaları tavanın kenarına koy, çabuk yanarlar.",
+    "Yumurtayı kır: Ateşi kısığa indir. {yumurta} yumurtayı hellimlerin arasına kır, akı boşluklara yayılsın. {karabiber:0.5} karabiber serp. Tuz koyma, hellim çok tuzludur.",
+    "Kapakta bitir: Kapağı kapat, 4 dakika pişir. Akı mat beyaz ve sarısı sert olunca hazırdır. Akışkansa 1 dakika daha beklet.",
+    "Hemen ye: Tavayı eğip tabağa kaydır. Hellim soğudukça sertleşir ve dişe gıcırdar, bekletme. Yumurtayla hellimi aynı lokmada al, yumurta peynirin tuzunu dengeler."
+  ],
+  "puf": [
+    "Tuzu fazla geliyorsa hellimi 15 dakika soğuk suda beklet, sonra iyi kurula.",
+    "Hellim tavaya yapıştıysa erken çevirmişsindir; kızaran yüz kendiliğinden kalkar.",
+    "Açılan hellimi kendi suyunda, kapaklı kapta dolapta 1 hafta sakla."
+  ]
+}

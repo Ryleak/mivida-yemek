@@ -1,0 +1,33 @@
+{
+  "ad": "Derisi çıtır somon",
+  "ozet": "Tek malzeme, tek tava.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 320
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Somonu kurula: {somon} somonu dolaptan pişirmeden hemen önce çıkar; derili iki fileto olsun, yıkama. Derisini kâğıt havluyla üç dört kez bastırarak kurula. Çıtır derinin bütün sırrı bu kuruluktur. Parmağını etin üstünde gezdir, batan kılçığı cımbızla çek. Sonra ellerini ve tahtayı köpüklü suyla yıka.",
+    "Tuzla: {tuz:3} tuzu ve {karabiber:0.5} karabiberi iki yüzüne serp. Tuz deride su çıkarmadan tavaya girsin, bekletme.",
+    "Tavayı ısıt: 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tabana ince bir tabaka yay. Yağ dalgalanınca hazırdır.",
+    "Derili yüzü pişir: Somonu derisi altta koy, spatulayla 15 saniye bastır; deri büzülmesin. 6–7 dakika dokunma. Etin rengi alttan yukarı açık pembeye döner, dörtte üçü dönünce çevirme zamanıdır. Bu sırada yanından bak: renk değişimi ortaya kadar yürümüş olmalı. Yağ duman çıkarırsa ateşi bir kademe kıs.",
+    "Çevir: Spatulayla çevir, 1–2 dakika daha pişir. Çatalı en kalın yere sokup hafifçe döndür; et yaprak yaprak ayrılmalı (63 °C).",
+    "Tabağa al: Derisi üstte koy, 1 dakika beklet. Altta kalan deri buharda yumuşar. Tavadaki yağı üstüne dökme, deri çıtır kalsın."
+  ],
+  "puf": [
+    "Deri tavaya yapıştıysa zorlama, 1 dakika daha bekle; kızaran deri kendiliğinden bırakır.",
+    "Yanından çıkan beyaz pıhtı proteindir, zararı yoktur. Çoksa ateş yüksektir.",
+    "Saklama: Dolapta 1–2 gün durur. Soğukken çatalla ufalayıp ye, ısıtınca kokusu ağırlaşır."
+  ]
+}

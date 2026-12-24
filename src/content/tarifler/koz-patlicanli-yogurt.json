@@ -1,0 +1,39 @@
+{
+  "ad": "Köz patlıcanlı yoğurt",
+  "ozet": "Kavanozdan kâseye meze.",
+  "sure": 8,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "sekil": "ocaksiz",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "koz-patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 250
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "sarimsak-tozu",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı süz: {koz-patlican} köz patlıcanı süzgece boşalt. Kaşığın sırtıyla bastır, 4 dakika süzülmeye bırak. Mezenin sulanmasının tek nedeni burada kalan sudur.",
+    "Yoğurdu hazırla: Beklerken kâsede {suzme-yogurt} süzme yoğurdu, {sarimsak-tozu} sarımsak tozunu ve {tuz:1.5} tuzu karıştır. Toz sarımsak ayıklama işini kaldırır, birkaç dakikada açılır.",
+    "Patlıcanı ez: Süzülen patlıcanı süzgecin içinde çatalla ez. İri lifler kalsın; tam püre olursa mezenin dokusu kaybolur. Ezdikten sonra bir kez daha bastır, içinden biraz daha su çıkar.",
+    "Birleştir: Patlıcanı yoğurda kat, alttan üste çevir. Yoğurt patlıcanı sarmalı, dipte su görünmemeli. Tadına bak; tuzu eksikse bir tutam ekle, çünkü kavanozun tuzu markadan markaya değişir.",
+    "Dinlendir, yağla: Üstü kapalı olarak dolapta 10 dakika tutarsan tadı oturur; vaktin yoksa atla. Tabağa yay, kaşıkla çukur aç, {zeytinyagi} zeytinyağını çukura dök. Kaşıkla ye."
+  ],
+  "puf": [
+    "Kavanoz patlıcanı sirkeliyse önce soğuk suyla durula, sonra süz.",
+    "Sulandıysa bir kaşık süzme yoğurt daha kat, tuz ekleme; tuz daha çok su çıkarır.",
+    "Kapaklı kapta dolapta 2 gün durur. Üstte biriken suyu dök, sonra karıştır."
+  ]
+}

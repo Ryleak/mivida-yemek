@@ -27,6 +27,7 @@ function kelimeleri(t: UygulamaTarifi): Kelimeler {
         YEMEK_TURLERI[yemekTuru(t)],
         kaynak && PROTEINLER[kaynak],
         sekil && SEKILLER[sekil],
+        t.kolay && 'kolay basit doğramadan',
       ]
         .filter(Boolean)
         .join(' '),

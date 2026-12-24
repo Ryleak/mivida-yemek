@@ -1,0 +1,37 @@
+{
+  "ad": "Mercimekli yumurta",
+  "ozet": "Hazır haşlanmış mercimek, üstüne yumurta.",
+  "sure": 13,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-mercimek",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış mercimeği süzgece boşalt, soğuk suyla bir kez durula, sallayarak süz. Suyunda bırakırsan yemek çorba olur. Taneler eziliyorsa suyu yavaş akıt; bütün kalan mercimek tavada daha iyi kavrulur.",
+    "Tavayı ısıt: 22–24 cm'lik kapaklı tavayı orta ateşte 1,5 dakika ısıt, {tereyagi} tereyağını koy. Köpürünce mercimeği ekle.",
+    "Mercimeği kavur: 3 dakika ara sıra çevir. Suyu uçar, taneler tereyağıyla parlar. {tuz:1.5} tuz ve {karabiber:0.5} karabiber at. Çok karıştırırsan ezilir. Tavayı sallamak kaşıktan iyidir. Tadına bak; konserve mercimeğin tuzu varsa verilen tuzun yarısını koy.",
+    "Nemlendir: {su:40} sıcak suyu gezdir, tabana eşit yay. Bu su kapağın altında buhar olur, yumurtanın üstünü pişirir ve mercimek kurumaz.",
+    "Yumurtayı kır: Ateşi kısığa indir, iki çukur aç, {yumurta} yumurtayı kır. Kapağı kapat, 5 dakika tut. Akı bembeyaz, sarısı sertleşmiş olmalı. Çukurun dibinde ince mercimek tabakası kalsın. İlk 4 dakikada kapağı açma, buhar kaçarsa üstü pişmez.",
+    "Ye: Kapağı aç, yarım dakika bekle. Sarısını kaşıkla kır, mercimeğe karışsın; sos yerine geçer. Tabağa alıp sıcakken bitir."
+  ],
+  "puf": [
+    "Mercimeği kendin haşlayacaksan yeşil mercimeği 25–30 dakika pişir; üç günlüğünü birden yapıp dolapta tut.",
+    "Mercimek dibe tuttuysa ateş yüksektir. Bir kaşık su ver, kazıma, kendiliğinden kalkar.",
+    "Yumurtasız bölümü dolapta 3 gün durur."
+  ]
+}

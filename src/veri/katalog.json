@@ -3818,6 +3818,17 @@
     "renk": "#c83a2a",
     "esAd": ["konserve domates"]
   },
+  "koz-patlican": {
+    "ad": "Köz patlıcan",
+    "birim": "g",
+    "reyon": "Kuru gıda",
+    "yer": "kiler",
+    "rafOmru": 600,
+    "paket": 500,
+    "cizim": "kavanoz",
+    "renk": "#6e5a48",
+    "esAd": ["közlenmiş patlıcan"]
+  },
   "mantar-konserve": {
     "ad": "Konserve mantar",
     "birim": "g",

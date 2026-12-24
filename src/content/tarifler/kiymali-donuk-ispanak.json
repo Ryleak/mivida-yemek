@@ -1,0 +1,33 @@
+{
+  "ad": "Kıymalı donuk ıspanak",
+  "ozet": "Ayıklama, yıkama, doğrama yok.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 250
+    },
+    {
+      "urun": "donuk-ispanak",
+      "miktar": 400
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 28 cm'lik derin tavayı orta ateşte 2 dakika ısıt. {donuk-ispanak} donuk ıspanağı dondurucudan şimdi çıkar; çözdürmen gerekmez.",
+    "Kıymayı kavur: {kiyma} kıymayı dolaptan çıkar, yağsız koy, 1 dakika dokunma. Orta-yüksek ateşte 6 dakika ufalayarak çevir. Suyu çekilip cızırtı başlayınca ve pembe yer kalmayınca pişmiştir (71 °C). İri topları spatulanın kenarıyla ez, ortası çiğ kalmasın.",
+    "Baharatla: {tuz:3} tuz ve {karabiber:1} karabiber ekle, yarım dakika karıştır. Tuzu şimdi koymanın nedeni kıymanın önce kızarması; baştan tuzlanan kıyma su salar.",
+    "Ispanağı ekle: Donuk ıspanağı kıymanın üstüne koy, kapağı kapat, orta ateşte 5 dakika bekle. Kalıp hâlindeyse 3. dakikada spatulayla parçala. Tavanın dibinde yeşil su toplanır. Kapağı açtığında ıspanağın her yeri yeşil ve yumuşak olmalı, buzlu parça kaldıysa bir dakika daha kapat.",
+    "Suyunu çektir: Kapağı aç, ateşi orta-yükseğe al, 4–5 dakika karıştırarak pişir. Spatulayı tabanda gezdirince arkasından su yürümüyorsa olmuştur.",
+    "Tadına bak: Bir çatal al; ıspanak yumuşak, kıyma nemli olmalı. Kuruysa {su:30} sıcak su gezdir, 30 saniye çevir. İki tabağa paylaştır."
+  ],
+  "puf": [
+    "Islak ıspanağın tadı yavandır. Son açık pişirme adımını atlama; lezzet su uçunca toplanır.",
+    "Yaprak hâlinde donmuş ıspanak kalıptan 2 dakika çabuk çözülür, kapaklı süreyi kısalt.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Tavada dumanı tütene kadar ısıt."
+  ]
+}

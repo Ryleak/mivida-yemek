@@ -1,0 +1,37 @@
+{
+  "ad": "Tereyağlı donuk karides",
+  "ozet": "Beş dakikada protein.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "donuk-karides",
+      "miktar": 400
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Karidesi çözdür: {donuk-karides} donuk jumbo karidesi süzgece koy, soğuk akan suyun altında 5 dakika tut, arada karıştır. Ayıklanmış satılanı al. Sıcak suyla çözdürme; dışı pişer, içi donuk kalır. Birbirinden ayrılan ve eğilince kırılmadan bükülen karides çözülmüştür. Sırtında siyah çizgi kaldıysa kürdanla kaldırıp çek.",
+    "Kurula: Kâğıt havluya yay, ikinci bir havluyla bastır. Hemen pişirmeyeceksen dolaba koy. {tuz:3} tuz ve {karabiber:0.5} karabiber serp.",
+    "Tavayı ısıt: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {tereyagi:8} tereyağını koy, köpüğü sönmeye başlayınca karidesi tek sıra diz.",
+    "İki yüzünü pişir: 1,5–2 dakika dokunma, altı pembeleşsin. Çevir, 1–1,5 dakika daha pişir. Gri yer kalmayınca ve gövdesi C harfi gibi kıvrılınca pişmiştir (63 °C). İlk koyduğundan başlayarak sırayla çevir ki hepsi eş süre pişsin. Küçük karideste toplam iki dakika yeter.",
+    "Sosunu yap: Ocağı kapat. {tereyagi:12} tereyağını ve {limon-suyu} limon suyunu koy, tavayı sallayarak 20 saniye çevir. Yağ limonla birleşip parlak bir sos olur.",
+    "Hemen ye: Karidesi sosuyla sıcak olmayan bir tabağa al. Tavada bırakırsan pişmeyi sürdürür ve lastikleşir."
+  ],
+  "puf": [
+    "Halka gibi sımsıkı kapanan karides fazla pişmiştir. C harfi doğru, O harfi geçtir.",
+    "Karides su saldıysa tava kalabalıktır. Suyu dök, iki partide pişir.",
+    "Önceden pişmiş, pembe satılan karidesi yalnız 1 dakika ısıt."
+  ]
+}

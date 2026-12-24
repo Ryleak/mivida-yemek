@@ -1,0 +1,41 @@
+{
+  "ad": "Kaşarlı tavuk kıyma",
+  "ozet": "Tavada kavrulur, peynirle birleşir.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 7
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 26 cm'lik kapaklı, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy. Tavuk kıymanın yağı azdır, yağsız tavaya yapışır.",
+    "Kıymayı yay: {tavuk-kiyma} tavuk kıymayı dolaptan çıkar çıkmaz tavaya koy, spatulayla bastırıp yay. 2 dakika dokunma, altı renk alsın. Kıymanın paketine değen ellerini hemen sıcak, köpüklü suyla yıka.",
+    "Ufala, pişir: Spatulanın kenarıyla küçük parçalara böl, 5 dakika çevir. Tavuk kıyma topaklanmayı sever; iri topları ez. İçinde pembe yer kalmamalı, hepsi beyaza dönmeli (74 °C).",
+    "Baharatla: {kirmizi-toz-biber} kırmızı toz biberi, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle, yarım dakika karıştır. {su:30} sıcak suyu gezdir, dipteki tortu çözülsün, kıyma nemlensin.",
+    "Peyniri erit: Ateşi kısığa indir. {kasar} kaşarı üstüne dağıt; rendelenmiş satılanı al ya da dilimini elinle kopar. Kapağı kapat, 1,5–2 dakika bekle. Peynir eriyip kıymayı tutmalı. Kapağın altında biriken buhar peyniri ateşi yükseltmeden eritir. Peynir yağını bıraktıysa fazla ısınmıştır, hemen ocaktan al.",
+    "Sun: Ocağı kapat, 1 dakika bekle. Spatulayla ikiye ayır, tabağa kaydır. Peynir donmadan ye."
+  ],
+  "puf": [
+    "Kıyma suyunu saldıysa ateşi yükselt ve suyu uçur; peyniri suyun üstüne koyarsan ip gibi topaklanır.",
+    "Tavuk kıymanın raf ömrü kısadır. Aldığın gün pişir ya da dondur.",
+    "Saklama: Dolapta 3 gün durur. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt."
+  ]
+}

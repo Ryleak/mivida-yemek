@@ -1,0 +1,33 @@
+{
+  "ad": "Kuzu kıymalı kekikli köfte",
+  "ozet": "Kuzu kıyma ve kekik, airfryer'da.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kuzu-kiyma",
+      "miktar": 350
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1.5
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Haznenin dibine iki kaşık su koy; kuzunun yağı çoktur, su dumanı önler.",
+    "Kıymayı karıştır: {kuzu-kiyma} kuzu kıymayı dolaptan şimdi çıkar. {kekik} kekiği avucunda ovup üstüne serp, {tuz:3} tuz ve {karabiber:1} karabiber ekle. Parmak uçlarınla yarım dakika karıştır. Kuzu yağı elin sıcağında erir, uzatma.",
+    "Parmak köfte yap: Ellerini ıslat, kıymayı sekiz parçaya ayır. Her birini başparmağından biraz kalın, 8 cm uzunluğunda yuvarla. İnce uç bırakma, önce orası yanar.",
+    "Sepete diz: Köfteleri aralarında birer parmak boşlukla tek sıra koy. Ellerini ve kabı sıcak, köpüklü suyla yıka.",
+    "Pişir: 190 derecede 5 dakika pişir, sepeti çekip maşayla çevir, 4–5 dakika daha pişir. Her yanı kahverengi olmalı, yağı altta toplanmalı. Köfteler birbirine yapıştıysa maşayla ayır, değen yerler soluk kalır. Haznede yağ çok biriktiyse çevirirken dök.",
+    "Kontrol et, dinlendir: Birini ortadan böl; pembe yer kalmamalı, suyu berrak akmalı (71 °C). 2 dakika tabakta dinlendir. Kuzu yağı çabuk donar, bu yüzden tabağı önce sıcak suyla ısıtıp kurula ve bekletmeden ye."
+  ],
+  "puf": [
+    "Kuzunun kokusu ağır gelirse yarısını dana kıymayla değiştir; süre aynı kalır.",
+    "Köfteler çatladıysa kıyma kurudur. Şekil verirken elini daha sık ıslat.",
+    "Saklama: Dolapta 3 gün durur. Soğukken yağı beyazlaşır, bozulmamıştır; ısıtınca erir."
+  ]
+}

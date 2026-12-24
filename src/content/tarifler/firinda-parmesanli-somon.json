@@ -1,0 +1,37 @@
+{
+  "ad": "Fırında parmesanlı somon",
+  "ozet": "Üstü altın kabuk, içi sulu.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "somon",
+      "miktar": 320
+    },
+    {
+      "urun": "mayonez",
+      "miktar": 30
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Kabuğu karıştır: Küçük bir kâsede {mayonez} mayonezi, {parmesan} parmesanı ve {karabiber:0.5} karabiberi karıştır. Parmesanı rendelenmiş satılanından al. Koyu bir macun olmalı.",
+    "Somonu kurula: {somon} somonu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla üstünü ve yanını kurula, tepsiye derisi altta koy. {tuz:2} tuz serp; parmesan da tuzludur, artırma. Parmağını etin üstünde gezdir, batan kılçığı cımbızla çek.",
+    "Kabuğu sür: Karışımı yalnız balığın üstüne, kaşığın sırtıyla yarım santim kalınlıkta yay. Yana taşan bölüm tepside yanar. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Orta rafta 12–14 dakika pişir. Üstü kabarıp altın rengi olur. 2 cm'den ince parçaya 10 dakika yeter. Fırının kapağını ilk 10 dakika açma. Kabuk kararmaya başladı ama balık pişmediyse rafı bir kat aşağı al.",
+    "Pişmeyi kontrol et: Çatalı yandan kalın yere sok; et mat olmalı ve yaprak yaprak ayrılmalı (63 °C). Ortası saydamsa 2 dakika daha tut. Tepside 2 dakika beklet, spatulayla deriden sıyırıp tabağa al."
+  ],
+  "puf": [
+    "Mayonez fırında yağlı kalmaz, balığı kurumaktan korur. Miktarı artırırsan akar.",
+    "Üstü renk almadıysa tepsiyi son 1 dakika üst rafa al, başından ayrılma.",
+    "Kabuklu balık yeniden ısıtılınca yumuşar. Kapaklı kapta dolapta 1 gün durur, soğuk ye."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ad": "Sardalyalı etimek",
+  "ozet": "Kutuyu aç, üstüne yatır.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 0,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "sardalya-konserve",
+      "miktar": 90
+    },
+    {
+      "urun": "etimek",
+      "miktar": 40
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Sardalyayı süz: {sardalya-konserve} sardalya konservesinin kapağını yarım aç, yağını bir kâğıt havluya akıt. Yağın hepsini dökme; bir kaşık kadarı kutuda kalsın, etimeği o yumuşatır.",
+    "Etimekleri diz: {etimek} etimeği tabağa yan yana koy. Kırık olanları alta getir, balığın ağırlığını sağlam olan taşısın.",
+    "Yağı gezdir: Kutuda kalan yağı kaşıkla etimeklerin üstüne damlat. Yarım dakika bekle; yüzeyi yumuşar, altı çıtır kalır. Kuru etimeğe konan balık kayar.",
+    "Balığı yatır: Her etimeğin üstüne bir parça sardalya koy, çatalın sırtıyla hafifçe bastırıp yay. Ortadaki kılçık konservede yumuşamıştır, yenir ve kalsiyumu ondadır. İstemezsen çatalla kaldır.",
+    "Limonla: {limon-suyu} limon suyunu damlat, {karabiber:0.5} karabiber serp. Tuz gerekmez, konserve tuzludur. Hemen ye; beş dakika sonra etimek yumuşar ve elinde dağılır."
+  ],
+  "puf": [
+    "Kokusu ağır geliyorsa kutuyu açmadan önce 1 saat dolapta soğut, limonu da artır.",
+    "Artan sardalyayı kutuda bırakma; kapaklı cam kaba al, dolapta 2 gün içinde ye.",
+    "Çantada götürürken etimekle balığı ayrı taşı, yiyeceğin zaman birleştir."
+  ]
+}

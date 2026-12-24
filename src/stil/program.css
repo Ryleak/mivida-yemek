@@ -315,6 +315,7 @@ details a {
 }
 .pky {
   margin: 3px 0;
+  font-variant-numeric: tabular-nums;
 }
 .pky i {
   font-style: normal;
@@ -322,6 +323,12 @@ details a {
   padding: 1px 6px;
   border-radius: 7px;
   background: var(--yuz2);
+}
+/* Dar telefonda üç rozet çoğu kartta tek satıra sığar. */
+@media (max-width: 345px) {
+  .pky i {
+    padding: 1px 4px;
+  }
 }
 .hafta-bas {
   display: flex;
@@ -775,6 +782,21 @@ details a {
   margin: 0;
   border-radius: 999px;
 }
+/* Hızlı seçimler tek satırdır; dar telefonda ikişer ikişer, yalnız kalan olmaz. */
+.hizli-sec {
+  gap: 6px;
+}
+.hizli-sec .cip {
+  flex: 1 1 auto;
+  justify-content: center;
+  padding: 0 8px;
+  white-space: nowrap;
+}
+@media (max-width: 374px) {
+  .hizli-sec:has(> :nth-child(4)) .cip {
+    flex-basis: calc(50% - 3px);
+  }
+}
 .suz-dugme {
   min-height: 48px;
   padding: 0 16px;
@@ -1006,6 +1028,8 @@ button.kart:disabled {
 }
 /* Basınca hemen tepki: düğme parmağın altında küçülür. */
 .tik svg,
+.suz-dugme,
+.izgara .kutu.tarif,
 .cip,
 .kucuk-dugme,
 .disarida,
@@ -1017,6 +1041,11 @@ button.kart:disabled {
 .su-satir button:active:not(:disabled) {
   transform: scale(0.9);
 }
+/* Büyük kart az küçülür, küçük düğme çok. */
+.izgara .kutu.tarif:active {
+  transform: scale(0.98);
+}
+.suz-dugme:active,
 .cip:active,
 .kucuk-dugme:active,
 .disarida:active,

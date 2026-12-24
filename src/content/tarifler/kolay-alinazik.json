@@ -1,0 +1,37 @@
+{
+  "ad": "Kolay alinazik",
+  "ozet": "Köz patlıcan, yoğurt, kıyma. Doğrama yok.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "koz-patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı süz: {koz-patlican} köz patlıcanı süzgece koy, 5 dakika bekletip kaşıkla bastır. Çatalla püre gibi ez. Suyu kalırsa yoğurdu cıvıtır.",
+    "Yoğurtla karıştır: Patlıcanı bir kâseye al, {suzme-yogurt} süzme yoğurdu ve {tuz:1} tuzu ekleyip karıştır. İki tabağa yay, kaşığın sırtıyla ortasını çukurlaştır. Tezgâhta dursun; ılık yoğurt kıymanın yanında daha iyi gider.",
+    "Tavayı ısıt: 26 cm'lik tavayı orta ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan çıkarıp yağsız yay, 1 dakika dokunma. Patlıcanlı tabaklar hazır olsun ki kıyma pişince beklemesin.",
+    "Kıymayı kavur: Ateşi orta-yükseğe al, 6 dakika ufalayarak çevir. Önce suyunu bırakır, sonra yağında kızarmaya başlar. Pembe yer kalmayınca pişmiştir (71 °C). İri topları spatulanın kenarıyla ez. Tavanın dibi kahverengileşiyorsa doğru gidiyorsun, sosun tadı oradan gelecek.",
+    "Baharatla: {tuz:2} tuz ve {karabiber:1} karabiber at, yarım dakika karıştır. {su:30} sıcak suyu dökülüp dipteki kahverengi tortuyu kazı; bu, kıymanın sosu olur. Yarım dakikada koyulaşır.",
+    "Birleştir: Kıymayı sosuyla patlıcanlı yoğurdun çukuruna paylaştır. Hemen ye; beklerse kıymanın yağı donar."
+  ],
+  "puf": [
+    "Patlıcan ezmesini ısıtmak istersen yoğurdu katmadan önce tavada 2 dakika çevir. Yoğurtlu karışımı ateşe koyma, kesilir.",
+    "Patlıcanlı yoğurdu bir gün önceden yapıp kapaklı kapta dolapta tutabilirsin. Kıymayı yiyeceğin zaman pişir.",
+    "Kavanoz patlıcan ekşiyse soğuk suyla durulayıp yeniden süz."
+  ]
+}

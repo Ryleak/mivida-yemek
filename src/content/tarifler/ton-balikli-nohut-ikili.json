@@ -1,0 +1,40 @@
+{
+  "ad": "Ton ve nohut ikilisi",
+  "ozet": "İki kutu aç, karıştır.",
+  "sure": 6,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "ton-baligi",
+      "miktar": 160
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 12
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
+    }
+  ],
+  "adimlar": [
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süzgece boşalt, soğuk suyla köpüğü bitene kadar durula. Konserve suyu hem tuzlu hem kaygandır. Süzgeci sallayıp 2 dakika süzülmeye bırak.",
+    "Tonu süz: {ton-baligi} ton balığının suyunu kutunun kapağıyla bastırıp dök. Kapağın kenarı keskindir, parmağını içeri sokma.",
+    "Sosu kâsede kur: Büyük kâseye {zeytinyagi} zeytinyağını, {limon-suyu} limon suyunu, {tuz:1} tuzu ve {karabiber:0.5} karabiberi koy, çatalla yarım dakika çırp. Koyulaşıp bulanık olunca birleşmiştir.",
+    "Nohudu ez: Nohudu ekle, üç dört kaşık kadarını çatalın sırtıyla kâsenin kenarında ez. Ezilen nohut sosu tutar, gerisi tane kalır.",
+    "Tonu ekle: Tonu iri parçalar hâlinde üstüne koy, alttan üste iki üç kez çevir. Tadına bak; yavan kaldıysa bir tutam tuz ekle. 5 dakika bekletirsen nohut sosu çeker."
+  ],
+  "puf": [
+    "Nohudu sıcak suyla durularsan sosu daha iyi emer, yemek de ılık olur.",
+    "Çantada taşıyacaksan sızdırmaz kapta, buz aküsüyle götür; 2 saatten çok sıcakta kalmasın.",
+    "Kapaklı kapta dolapta 2 gün durur, yemeden önce bir kez karıştır."
+  ]
+}

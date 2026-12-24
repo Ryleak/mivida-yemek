@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer'da sade tavuk göğsü",
+  "ozet": "Bütün pişer, sulu kalır.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Sıcak sepet göğsün altını hemen mühürler, et yapışmaz. Bu sırada eti hazırla.",
+    "Göğsü kurula: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama; iki parça olsun. Kâğıt havluyla kurula. Kalın ucuna avucunla bastırıp yassılt, iki ucu yakın kalınlıkta olsun.",
+    "Baharatla: {zeytinyagi} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {tuz:4} tuzu ve {karabiber:0.5} karabiberi etin üstünde karıştırıp her yanına sür. Ayrı kâse gerekmez, bekletmek de gerekmez. Ellerini sıcak, köpüklü suyla yıka. Tuzu iki yüze eşit dağıt, kalın ucuna biraz daha çok ver.",
+    "Pişir: Göğüsleri aralıklı koy, 190 derecede 8 dakika pişir. Maşayla çevir, 7–8 dakika daha pişir. Üstü altın rengi olmalı. Göğüsler birbirine değerse değen yer soluk ve ıslak kalır; sepetin küçükse sırayla pişir.",
+    "Pişmeyi ölç: En kalın yere termometre batır, 74 °C görmelisin. Termometre yoksa oradan çatalla arala: içi beyaz, suyu berrak olmalı. Pembeyse 2 dakika daha tut.",
+    "Dinlendir: Tabağa al, 5 dakika bekle. Hemen açarsan suyu tabağa boşalır, et kurur. Sonra çatalla liflerine ayırıp ye."
+  ],
+  "puf": [
+    "Kuru tavuğun tek nedeni fazla pişmedir. 200 gramlık göğüste 14. dakikada bakmaya başla.",
+    "Göğüslerin biri küçükse önce onu al; ikisini aynı anda çıkarmak zorunda değilsin.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğukken tel tel ayırıp her öğüne koyabilirsin."
+  ]
+}

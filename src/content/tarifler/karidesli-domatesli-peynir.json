@@ -1,0 +1,37 @@
+{
+  "ad": "Karides, domates sosu, peynir",
+  "ozet": "Üç malzeme, ekmeksiz de doyurur.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "karides",
+      "miktar": 350
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 250
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Karidesi hazırla: {karides} ayıklanmış karidesi dolaptan çıkar, yıkama. Kâğıt havluyla kurula, {karabiber:0.5} karabiber serp. Tuz koyma; peynir ve sos tuzludur. Karidesin sırtında siyah çizgi kaldıysa kürdanla kaldırıp çek. Hazırlık bitince tabağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Sosu koyulaştır: 26 cm'lik kapaklı tavayı orta ateşte 1 dakika ısıt, {domates-sosu} domates sosunu dök. Kapağı aralık bırakıp 5 dakika kaynat. Kaşıkla çizdiğin yol yavaş kapanınca kıvamı tamamdır.",
+    "Karidesi göm: Karidesi sosun içine tek sıra yerleştir, üstüne biraz sos çek. 2 dakika pişir, altı pembeleşir. Karides sosun altında kalmazsa üstü kurur. Tavaya sığmıyorsa üst üste koyma, ikinci seferde pişir.",
+    "Çevir: Her birini çevir. {beyaz-peynir} beyaz peyniri elinle ufalayıp üstüne serp.",
+    "Kapakta bitir: Kapağı kapat, kısık ateşte 2–3 dakika tut. Peynir yumuşar ama erimez. Karideste gri yer kalmamalı, eti mat ve C harfi gibi kıvrık olmalı (63 °C). İçi camsı görünüyorsa 1 dakika daha kapalı tut.",
+    "Sun: Ocağı kapat, kapağı aç, 1 dakika beklet. Sosun tadına bak; tuz ancak şimdi, gerekiyorsa bir tutam eklenir. Tavadan kaşıkla kâseye al."
+  ],
+  "puf": [
+    "Karidesi soğuk sosa koyma. Sos ısınana kadar et sertleşir.",
+    "Ekşi sosu düzeltmek için karidesten önce 3 dakika fazla kaynat.",
+    "Deniz ürünü yeniden ısınınca lastikleşir. Artarsa dolapta 1 gün durur; kısık ateşte ısıt."
+  ]
+}

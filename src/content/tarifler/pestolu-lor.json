@@ -1,0 +1,36 @@
+{
+  "ad": "Pestolu lor",
+  "ozet": "Bir kâse, bir çatal, üç dakika.",
+  "sure": 4,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 200
+    },
+    {
+      "urun": "pesto",
+      "miktar": 15
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Loru süz: {lor} loru dolaptan çıkar. Paketinde su varsa süzgeçte 2 dakika tut, kaşıkla bastır. Sulu lor pestoyu seyreltir, kâsenin dibinde yeşil su kalır.",
+    "Loru kremala: Loru yiyeceğin kâseye koy, {yogurt} yoğurdu ekle. Çatalın sırtıyla 1 dakika ez. Kuru taneler yumuşar, sürülebilir bir kıvam olur. Hâlâ kuruysa {su:10} su kat.",
+    "Tadına bak: {karabiber:0.5} karabiberi ekleyip karıştır, bir çatal tat. Lorun tuzu markaya göre değişir. Pesto da tuz getirecek, bu yüzden tuz eklemeyi pestodan sonraya bırak.",
+    "Pestoyu çevir: {pesto} pestoyu ortasına koy, çatalla iki üç geniş tur at. Tam karıştırma; yeşil damarlar kalsın, her lokmada tadı değişir. Eksikse şimdi {tuz:0.5} tuz serp.",
+    "Ye ya da beklet: Hemen yiyebilirsin. Üstü kapalı olarak dolapta 15 dakika durursa lor pestonun yağını çeker, tadı koyulaşır. Yemeden önce bir kez daha çevir; üstte toplanan yağ geri karışsın."
+  ],
+  "puf": [
+    "Kavanozdan pestoyu kuru ve temiz kaşıkla al. Islak kaşık kavanozu küflendirir.",
+    "Pestonun üstünü ince yağ tabakası kapatsın; dolapta öyle 1 hafta durur.",
+    "Karışım kapaklı kapta dolapta 2 gün içinde yenir."
+  ]
+}

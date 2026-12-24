@@ -1,0 +1,29 @@
+{
+  "ad": "Tek malzemeli bütün tavuk",
+  "ozet": "Fırın çalışır, sen oturursun.",
+  "sure": 105,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "butun-tavuk",
+      "miktar": 1600
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı alttan ikinci sıraya tak. Tavuk rafın ortasına denk gelsin, üstü ızgaraya yaklaşmasın.",
+    "Tavuğu kurula: {butun-tavuk} bütün tavuğu dolaptan çıkar, yıkama; su sıçrayınca mikrop tezgâha yayılır. İçindeki poşeti al. Kâğıt havluyla dışını ve içini kurula.",
+    "Tuzla: {tuz:12} tuzu ve {karabiber:2} karabiberi karıştır. Bir kısmını içine, kalanını göğsüne ve butlarına ov. Kemik ağırlığı yüzünden bu ölçü fazla değildir. Kanat uçlarını sırtının altına sıkıştır, yanmasın.",
+    "Tepsiye koy: Göğsü üstte olacak biçimde derin tepsiye oturt. Yağ ve su ekleme; kendi yağı yirmi dakikada akmaya başlar. Ellerini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Fırınla: 75–85 dakika pişir. 45. dakikada tepsideki yağı kaşıkla üstüne gezdir. Göğsü çabuk kararırsa üstüne gevşekçe folyo koy.",
+    "Pişti mi bak: Butun gövdeyle birleştiği en kalın yere, kemiğe değmeden termometre batır; 74 °C olmalı. Termometre yoksa orayı çatalla del: su berrak akmalı, but elle oynatınca gevşek dönmeli.",
+    "Dinlendir: Tepside 15 dakika beklet, su ete geri dağılır. Butları elinle bükerek ayır, göğsü kemikten çatalla sıyır. Tepsinin suyunu üstüne dök."
+  ],
+  "puf": [
+    "Akşamdan tuzlayıp dolapta üstü açık bırakırsan deri kurur, çok daha çıtır olur.",
+    "Ağırlık değişirse her yarım kilo için 20 dakika, üstüne bir 15 dakika hesapla.",
+    "Saklama: Eti kemikten ayırıp kapaklı kapta dolapta 3 gün tut. Kemikleri suda kaynatıp çorba suyu yap."
+  ]
+}

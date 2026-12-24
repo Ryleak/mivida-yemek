@@ -1,0 +1,36 @@
+{
+  "ad": "Fırında soyalı kanat",
+  "ozet": "Tepsiye dök, sosla, bekle.",
+  "sure": 50,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kanat",
+      "miktar": 800
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 30
+    },
+    {
+      "urun": "bal",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. Tepsiye pişirme kâğıdı ser; bal kâğıtsız tepsiye yapışıp yanar.",
+    "Kanadı kurula: {tavuk-kanat} tavuk kanadı dolaptan çıkar, yıkama. Tepsinin üstünde kâğıt havluyla kurula, {karabiber:1} karabiber serp. Tuz koyma, soya sosu tuzludur.",
+    "Önce sade pişir: Kanatları kalın derisi üstte, aralıklı diz. 25 dakika fırınla. Yağı erir, deri büzülüp açık sarı olur. Bu aşamada sos koyarsan deri yumuşak kalır. Kanatlar değerse değen yer yumuşak kalır.",
+    "Sosu karıştır: Bir bardakta {soya-sosu} soya sosunu ve {bal} balı çatalla çırp. Bal çözülmezse bir kaşık sıcak suyla aç.",
+    "Sosla, kızart: Tepsiyi çıkar, biriken yağı bir kaba dök. Sosu kanatların üstüne gezdir, maşayla çevir. 12–14 dakika daha pişir, yarısında bir kez çevir. Sos koyulaşıp kanada yapışmalı.",
+    "Kontrol et: En iri kanadın ekleminden bük; kolay ayrılmalı, içi beyaz olmalı (74 °C). Tepside 3 dakika beklet, sos parlayıp tutunsun. Tepside kalan koyu sosu kanatlara sür. Eklemde pembe su varsa 5 dakika daha pişir. Çiğ kanada değen maşayı pişmiş kanadı almadan önce sıcak, köpüklü suyla yıka."
+  ],
+  "puf": [
+    "Bal son dakikalarda hızla kararır. Son 5 dakikada fırının ışığını aç, başında dur.",
+    "Tepside yağ kaldıysa sos tutunmaz, akar. Yağı dökme adımını atlama.",
+    "Saklama: Dolapta 3 gün durur. 180 derecelik fırında 8 dakikada ısınır."
+  ]
+}

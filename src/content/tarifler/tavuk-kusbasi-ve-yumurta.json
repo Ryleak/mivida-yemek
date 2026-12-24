@@ -1,0 +1,37 @@
+{
+  "ad": "Tavuklu bütün yumurta",
+  "ozet": "Tavuk ve yumurta, başka bir şey yok.",
+  "sure": 16,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 22–24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {tavuk-kusbasi} tavuk kuşbaşını dolaptan çıkarıp kâğıt havluyla kurula, yıkama. Parçalar farklı boydaysa irileri tavanın ortasına, küçükleri kenara koy; ortası daha sıcaktır.",
+    "Tavuğu kızart: {zeytinyagi} zeytinyağını koy, tavuğu tek sıra yay. 3 dakika dokunma, sonra çevirip 4 dakika daha pişir. Dışı altın rengi, içi bembeyaz olmalı (74 °C). En iri parçayı çatalla ayırıp içine bak, pembeyse 1–2 dakika daha çevir. Tavada su biriktiyse uçmasını bekle.",
+    "Baharatla: {tuz:2} tuz ve {karabiber:0.5} karabiber serp, bir kez çevir. Tavuğu tavanın kenarına doğru it, ortası açılsın. Tuzu şimdi ver, sonra karışmaz.",
+    "Yumurtayı kır: Ateşi orta-kısığa indir. {yumurta} yumurtayı ortaya kır, akı tavuğun arasına yayılsın. Kabuklara değen elini sabunla yıka.",
+    "Kapakta pişir: Kapağı kapat, 4 dakika tut. Akı mat beyaz, sarısı koyu sarı ve sert olmalı. Akışkan yer varsa 1 dakika daha beklet. Buhar akın üstünü pişirir, bu yüzden ilk 3 dakika kapağı açma.",
+    "Tabağa kaydır: Kapağı aç, buhar yarım dakika çıksın. Tavayı eğ, hepsi tek parça kaysın. Tavuğu yumurtaya batırarak ye."
+  ],
+  "puf": [
+    "Tavuk pişmeden yumurtayı kırma. Yumurta 4 dakikada olur, çiğ tavuk o sürede yetişmez.",
+    "Dünden kalan pişmiş tavuğun varsa 2 dakika ısıtıp doğrudan yumurtaya geç.",
+    "Altı kahverengiyse ateş yüksektir; bir dahaki sefere bir kademe kıs."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "Fırında bütün çipura",
+  "ozet": "Balıkçı temizler, fırın pişirir.",
+  "sure": 38,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "cipura",
+      "miktar": 700
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı temiz al: Balıkçıya pulunu ve içini aldır. {cipura} çipurayı dolaptan pişireceğin zaman çıkar. İçinde kan kaldıysa soğuk suyla bir kez durula, hemen kurula.",
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Kurula, tuzla: Kâğıt havluyla dışını ve karın boşluğunu kurula. {tuz:5} tuzu ve {karabiber:0.5} karabiberi dışına ve içine paylaştır. {zeytinyagi} zeytinyağını derisine sür; kâğıda yapışmaz. Sonra ellerini ve tezgâhı köpüklü suyla yıka.",
+    "Fırınla: Balıkları aralıklı yatır. 350 gramlık balığı orta rafta 20–22 dakika pişir, çevirme. Derisi gerilir, yer yer kabarır, gözü bembeyaz olur. Balıklar değerse derisi yırtılır. Tepsi küçükse baş ve kuyruğu ters yönde yatır, ikisi yan yana sığar.",
+    "Kılçıktan anla: Sırt yüzgecini çek; kolayca çıkıyorsa pişmiştir. Sırtın kalın yerini çatalla arala, et kemikten ayrılmalı, yaprak yaprak olmalı (63 °C). Yapışıksa 3 dakika daha tut.",
+    "Aç, ye: 3 dakika beklet. Çatalı sırt boyunca gezdir, üst filetoyu iki parça hâlinde kaldır. Ortadaki kılçığı kuyruktan tutup çek, alt fileto temiz kalır. Küçük kılçıklara dikkat et."
+  ],
+  "puf": [
+    "Balık 500 gramsa 28 dakika hesapla. Ağırlık arttıkça dereceyi değil süreyi artır.",
+    "Yüzgeç ve kuyruk yanarsa zararı yoktur, etin kendisi derinin altında korunur.",
+    "Artan eti kılçıktan ayır, kapaklı kapta dolapta 1–2 gün sakla."
+  ]
+}

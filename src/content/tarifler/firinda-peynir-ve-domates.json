@@ -1,0 +1,40 @@
+{
+  "ad": "Fırında bütün peynir ve domates",
+  "ozet": "Domates patlar, sos olur.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 200
+    },
+    {
+      "urun": "cherry-domates",
+      "miktar": 300
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 20 cm kadar bir fırın kabı seç; geniş kapta domatesin suyu yanar.",
+    "Domatesi yıka: {cherry-domates} çeri domatesi yıka, saplarını kopar, kurula. Bütün bırak; fırında kendiliğinden patlayacak.",
+    "Kaba yerleştir: Domatesleri kaba koy, {zeytinyagi:10} zeytinyağı ve {karabiber:0.5} karabiberle elinle çevir. Tuz ekleme. {beyaz-peynir} beyaz peyniri suyunu süzüp tek parça olarak ortaya oturt. Peynir kabın ortasında dursun ki domatesin suyu çevresinde toplansın.",
+    "Peyniri yağla: Peynirin üstüne {zeytinyagi:5} zeytinyağını gezdir, {kekik} kekiği ovarak serp. Yağ peynirin yüzeyini kurumaktan korur.",
+    "Fırınla: Orta rafta 22–25 dakika pişir. Domateslerin kabuğu çatlar, suyu kabarcıklanır. Peynir erimez; yumuşar, köşeleri altın rengi olur. Domatesler 20. dakikada hâlâ bütünse ısı düşüktür, 5 dakika daha ver. Kenarda koyulaşan su yanık değildir, en tatlı yer orasıdır.",
+    "Ez, karıştır: Kabı çıkar, 2 dakika beklet. Domatesleri çatalla bastırıp patlat; suyu yüzünü yakabilir, ağır bastır. Peyniri ez, ikisini karıştır. Koyu, pembe bir sos olur; kaşıkla ye."
+  ],
+  "puf": [
+    "Peyniri klasik, tam yağlı seç. Az yağlı olan fırında kuruyup kum gibi olur.",
+    "Çok tuzlu peyniri 20 dakika soğuk suda beklet, sonra kurula.",
+    "Saklama: Dolapta 2 gün durur. Kısık ateşte bir kaşık suyla ısıt."
+  ]
+}

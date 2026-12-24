@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer'da barbekü soslu baget",
+  "ozet": "Sos sonda sürülür, yanmaz.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-baget",
+      "miktar": 700
+    },
+    {
+      "urun": "barbeku-sos",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Bageti kurula: {tavuk-baget} tavuk bageti dolaptan şimdi çıkar, yıkama. Kâğıt havluyla derisini iyice bastırarak kurula. {tuz:4} tuz ve {karabiber:1} karabiberi her yanına sür.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Ellerini ve tezgâhı sıcak, köpüklü suyla yıka. Baharatlanan bageti bekletmek gerekmez; tuz deriyi ıslatmadan sepete girsin.",
+    "Sossuz pişir: Bagetleri birbirine değmeden diz. 190 derecede 12 dakika pişir, maşayla çevir, 8 dakika daha pişir. Deri gerilip açık kahverengi olur, yağı altta toplanır. Sepete sığmıyorsa kalın uçları dönüşümlü diz, bir kalın bir ince gelsin. Haznede çok yağ biriktiyse sosa geçmeden önce dök, yoksa duman yapar.",
+    "Sosu sür: {barbeku-sos} barbekü sosunu kaşıkla bagetlerin üstüne paylaştır, kaşığın sırtıyla yay. Sosta şeker vardır; baştan sürersen dışı yanar, içi çiğ kalır.",
+    "Yapıştır: 190 derecede 3–4 dakika daha pişir. Sos koyulaşıp parlamalı ama kararmamalı.",
+    "Kemiğin dibine bak: En iri bagetin en kalın yerini kemiğe kadar arala. Et kemikten ayrılmalı, akan su berrak olmalı (74 °C). Kemik dibi kırmızıysa 4 dakika daha tut. 3 dakika dinlendir, elle ye."
+  ],
+  "puf": [
+    "Kemiğin çevresindeki koyu renk her zaman çiğlik değildir; akan suyun rengine ve ısısına bak.",
+    "Bagetler çok iriyse sayıyı azaltma, süreyi uzat: sossuz bölüme 4 dakika ekle.",
+    "Saklama: Dolapta 3 gün durur. 170 derecede 6 dakika ısıt, yüksek ısıda sos yanar."
+  ]
+}

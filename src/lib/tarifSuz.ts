@@ -10,6 +10,7 @@ import { turdeMi, YEMEK_TURLERI, type YemekTuru } from './yemekTuru';
 const SABIT = {
   dolap: { evde: 'Evde var', az: 'En çok 2 eksik' },
   favori: { evet: 'Favoriler' },
+  kolay: { evet: 'Doğramadan' },
   tur: YEMEK_TURLERI,
   kaynak: PROTEINLER,
   sekil: SEKILLER,
@@ -40,6 +41,7 @@ export function suzgecDegistir(s: TarifSuzgeci, k: SuzgecAnahtari, deger: string
 const SIRA: SuzgecAnahtari[] = [
   'dolap',
   'favori',
+  'kolay',
   'tur',
   'kaynak',
   'cins',
@@ -79,6 +81,7 @@ export function tarifleriSuz(l: Oneri[], s: TarifSuzgeci, favori: ReadonlySet<st
     ({ tarif: t, eksik }) =>
       (s.dolap === undefined || eksik.length <= (s.dolap === 'evde' ? 0 : 2)) &&
       (s.favori === undefined || favori.has(t.id)) &&
+      (s.kolay === undefined || t.kolay === true) &&
       (s.sure === undefined || t.sure <= Number(s.sure)) &&
       (s.kaynak === undefined || proteinKaynagi(t) === s.kaynak) &&
       (s.cins === undefined || etCinsi(t) === s.cins) &&

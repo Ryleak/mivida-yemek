@@ -32,6 +32,25 @@ export const TABAKTA = {
       />
     </>
   ),
+  patlican: (
+    <>
+      <path
+        d="M-28 6q-3-17 12-21 14-4 27 1 17 5 17 19-2 15-20 15-10-1-18 1-15 1-18-15z"
+        fill="#5b3a5e"
+      />
+      <path
+        d="M-22 5q-1-12 9-15 13-3 23 1 12 4 12 14-3 9-16 9-9 0-15 1-11 0-13-10z"
+        fill="#b79a6c"
+      />
+      <path
+        d="M-13 0q9-5 18 0M-9 9q9-5 20-1"
+        fill="none"
+        stroke="#7d6340"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+    </>
+  ),
   baget: (
     <>
       <path d="M8 8l14 12" stroke="#f6ead6" stroke-width="7" stroke-linecap="round" />

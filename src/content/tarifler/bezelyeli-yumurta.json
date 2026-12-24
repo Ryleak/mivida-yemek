@@ -1,0 +1,36 @@
+{
+  "ad": "Donuk bezelyeli yumurta",
+  "ozet": "Dondurucu ve yumurta kutusu yeter.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "bezelye",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavayı ısıt: 24 cm'lik kapaklı tavayı orta ateşte 1 dakika ısıt. {bezelye} donuk bezelyeyi dondurucudan çıkarıp çözdürmeden dök. Paketteki buz kristallerini tavaya dökme; fazla su bezelyeyi yumuşatır ve süreyi uzatır.",
+    "Buharda çöz: {su:60} suyu ekle, kapağı kapat, 4 dakika pişir. Bezelye parlak yeşil olur, kaşıkla bastırınca ezilir. Sert kalırsa 1 dakika daha tut.",
+    "Yağla: Kapağı aç, kalan suyu uçur. {tereyagi} tereyağını, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi ekle, 1 dakika çevir. Bezelyeler yağla kaplanıp parlamalı. Tereyağı kararmadan karıştırmaya başla, ateş ortada kalsın. Bir tane tat, tuzunu şimdi ayarla; yumurtadan sonra karıştıramazsın.",
+    "Çukur aç: Ateşi kısığa indir. Bezelyeyi tabana yay, dörtte birini kaşığın sırtıyla ez; ezilen bölüm yumurtayı tutar. İki çukur aç.",
+    "Yumurtayı kır: {yumurta} yumurtayı çukurlara kır, kapağı kapat, 5 dakika pişir. Akı mat beyaz, sarısı sert olmalı. Kapağın içinde buhar damlaları toplanır, bunlar yumurtanın üstünü pişirir. İlk 4 dakikada kapağı açma.",
+    "Sun: Ocağı kapat, yarım dakika beklet. Kaşıkla dipten alıp tabağa koy. Sarısını kırıp bezelyeye karıştır, ayrı sos gerekmez."
+  ],
+  "puf": [
+    "Bezelyeyi uzun pişirme; rengi zeytin yeşiline döner ve kabuğu buruşur.",
+    "Tavada su kalırsa yumurtanın altı haşlanır. Kapağı açıp uçurma adımını atlama.",
+    "Bezelye bölümü dolapta 2 gün durur, yumurtayı yerken ekle."
+  ]
+}

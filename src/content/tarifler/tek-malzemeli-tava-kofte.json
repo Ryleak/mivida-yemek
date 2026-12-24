@@ -1,0 +1,29 @@
+{
+  "ad": "Tek malzemeli tava köfte",
+  "ozet": "Yalnız kıyma: ekmek, soğan, yumurta yok.",
+  "sure": 14,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 350
+    }
+  ],
+  "adimlar": [
+    "Kıymayı böl: {kiyma} kıymayı dolaptan pişireceğin anda çıkar. Dört eşit parçaya ayır, her birini avucunda hafifçe yuvarla. Yoğurma ve sıkma; çok ellenen et sert olur.",
+    "Yassılt: Topları avucunla 1,5 cm kalınlığa indir. Ortasına başparmağınla hafif bir çukur bastır, pişerken kubbeleşmesin. Yüzlerine {tuz:3} tuz ve {karabiber:1} karabiber serp. Tuzu içine katma, eti lastik gibi yapar.",
+    "Tavayı kızdır: 28 cm'lik tavayı orta ateşte 2 dakika ısıt. Yağ gerekmez; kıyma bir dakikada kendi yağını bırakır. Beklerken ellerini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Köfteleri aralıklı koy, 4–5 dakika dokunma. Alt yüz koyu kahverengi olunca köfte tavadan kendiliğinden ayrılır; yapışıyorsa daha çevirme zamanı gelmemiştir.",
+    "Çevir: Spatulayla çevir, 4 dakika daha pişir. Üstüne bastırma; akan su köftenin nemidir. Yağ sıçrıyorsa tavanın üstüne tel süzgeç kapat; kapak kapatırsan köfte buharda yumuşar.",
+    "Kontrol et, dinlendir: Birini ortadan ayır; içinde pembelik kalmamalı (71 °C). Pembeyse 1–2 dakika daha tut. Tabakta 2 dakika beklet, suyu ete geri çekilsin. Tavada kalan yağı dök, köfteyi kendi suyuyla ye."
+  ],
+  "puf": [
+    "Yağsız kıymayla yapma, kurur. Orta yağlı kıyma bu yemekte hem yağ hem bağlayıcıdır.",
+    "Köfte dağılıyorsa kıyma ısınmıştır. Şekil verdikten sonra 10 dakika dolapta beklet.",
+    "Saklama: Pişmişi kapaklı kapta dolapta 3 gün durur. Çiğ köfteyi arasına pişirme kâğıdı koyup 2 ay dondurabilirsin."
+  ]
+}

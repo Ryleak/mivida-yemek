@@ -10,6 +10,7 @@ Kuralların sayılabilenlerini `src/lib/tarif.test.ts` denetler.
 - `puf`: 2–4 madde. Neden, en sık yapılan hata ve nasıl kurtarılacağı, uygunsa saklama. Adımı tekrar etmez.
 - `sure`: ilk hazırlıktan tabağa kadar geçen gerçek süre. Aynı anda yürüyen işler bir kez sayılır. İsteğe bağlı bekletme sayılmaz; zorunlu bekletme (hamurun dinlenmesi, pişenin soğuması) sayılır. Bir saat ve üstü zorunlu bekletme (dondurma, geceden ıslatma) ve çözdürme sayılmaz ama ilk adımda söylenir; bir saati aşan bekletme özette de yazar ("2 saat donar."). Süre şişirilmez: işler aynı anda yürütülecek biçimde sıralanır.
 - Yağ: kızartmada bile listedeki yağ yenen yağ sayılır ve kaloriye girer. Yapışmaz tava ve ince yağ katmanı yeter; yağı artırmadan önce iki kez düşün.
+- `kolay`: `true` ise tarif “Doğramadan” seçiminde çıkar. En çok üç ana malzeme (tuz, yağ, baharat sayılmaz; tercihen bir ya da iki), soğan ve sarımsak yok, hiçbir adımda doğrama, dilimleme, rendeleme yok. Hazır satılan biçim yazılır: kuşbaşı, fileto, donuk ıspanak, köz patlıcan. `tarif.test.ts` denetler.
 - `sekil`: yemeğin asıl piştiği yer: `airfryer`, `firin`, `tava`, `tencere`, `ocaksiz`. Yalnız `alet` yazmayan tarifte.
 
 ## 2. Miktar

@@ -63,7 +63,7 @@ export default function Yapilis<K extends Kalem>({ t, ekran, kat }: Ozellik<K>) 
     return <p class="soluk">Yapılışı yükleniyor. Uzun sürerse internet bağlantını kontrol et.</p>;
   return (
     <>
-      <h2>Yapılışı</h2>
+      <h2 class="bolum-baslik">Yapılışı</h2>
       <ol class="adimlar yapilis">
         {t.adimlar.map((a, i) => {
           // Kullanıcının kendi tarifi yazdığı gibi kalır.
@@ -80,7 +80,7 @@ export default function Yapilis<K extends Kalem>({ t, ekran, kat }: Ozellik<K>) 
       </ol>
       {(t.puf?.length ?? 0) > 0 && (
         <>
-          <h2>Püf noktaları</h2>
+          <h2 class="bolum-baslik">Püf noktaları</h2>
           <ul class="adimlar">
             {t.puf?.map((a, i) => (
               <li key={i}>

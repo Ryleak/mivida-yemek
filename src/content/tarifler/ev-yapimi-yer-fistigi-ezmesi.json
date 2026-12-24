@@ -6,6 +6,7 @@
   "ogun": "kahvalti",
   "sekil": "tava",
   "bulasik": 1,
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "yer-fistigi",

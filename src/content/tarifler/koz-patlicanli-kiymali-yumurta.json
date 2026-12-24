@@ -1,0 +1,38 @@
+{
+  "ad": "Köz patlıcanlı kıymalı yumurta",
+  "ozet": "Altı köz patlıcan, ortası kıyma, üstü yumurta.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "koz-patlican",
+      "miktar": 250
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 220
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı süz: {koz-patlican} köz patlıcanı süzgece boşalt, kaşığın sırtıyla bastırıp suyunu akıt. İri parçaları çatalla ez; bıçak gerekmez. Sulu kalan patlıcan kıymayı haşlar, bu yüzden 5 dakika süzgeçte beklesin.",
+    "Tavayı ısıt: 26 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan bu sırada çıkar, tezgâhta bekletme. Yağ koyma; kıymanın kendi yağı yeter.",
+    "Kıymayı kavur: Kıymayı tavaya yay, 1 dakika dokunma. Sonra ateşi orta-yükseğe al, spatulanın kenarıyla ufalayarak 6 dakika çevir. Suyunu salıp çeker, cızırtı başlar. Hiç pembe yer kalmayınca pişmiştir (71 °C). {tuz:2} tuz ve {karabiber:1} karabiber kat, bir kâseye al.",
+    "Patlıcanı yay: Ateşi ortaya indir. Aynı tavaya patlıcanı koy, tabana eşit kalınlıkta yay. 2 dakika ısıt; kalan suyu uçsun, kıymanın yağını çeksin. Üstüne {tuz:1} tuz serp.",
+    "Kıymayı ve yumurtayı koy: Kıymayı patlıcanın üstüne dağıt. Kaşığın sırtıyla iki çukur aç, {yumurta} yumurtayı çukurlara birer birer kır.",
+    "Kapakta pişir: Kapağı kapat, kısık ateşte 5–6 dakika pişir. Akı mat beyaz, sarısı bastırınca sert olunca hazırdır. Akı saydamsa 1 dakika daha tut.",
+    "Tabağa al: Ocağı kapat. Tavayı ortadan ikiye ayır, geniş spatulayı en alta sok. Patlıcan, kıyma ve yumurta kat kat gelsin."
+  ],
+  "puf": [
+    "Patlıcan suluysa yemek çorba gibi olur. Tavada su görürsen yumurtayı kırmadan önce 1–2 dakika daha kapaksız tut.",
+    "Kavanozun etiketine bak: sirkeli ya da tuzlu olanı soğuk suyla bir kez durula, patlıcanın tuzunu da atla.",
+    "Saklama: Yumurtasız hâli kapaklı kapta dolapta 3 gün durur. Isıtırken yumurtayı o gün kır."
+  ]
+}

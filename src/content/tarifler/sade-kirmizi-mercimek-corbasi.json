@@ -1,0 +1,40 @@
+{
+  "ad": "Yalnız mercimek çorbası",
+  "ozet": "Soğan, havuç, patates yok.",
+  "sure": 28,
+  "porsiyon": 3,
+  "ogun": "corba",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kirmizi-mercimek",
+      "miktar": 180
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Mercimeği yıka: {kirmizi-mercimek} kırmızı mercimeği süzgeçte, suyu berraklaşana kadar akan suda durula. Bulanık su çorbada köpük yapar. Islatmak gerekmez. İçinde taş ya da siyah tane görürsen ayır.",
+    "Kaynat: Mercimeği derin bir tencereye koy, {su:1200} suyu dök. Yüksek ateşte kaynayınca üstte biriken köpüğü kaşıkla al. Köpük taşar, bu sırada tencerenin başında dur.",
+    "Kısıkta pişir: Ateşi kısığa indir, kapağı aralık bırak, 16–18 dakika pişir. Üç kez dipten karıştır. Taneler dağılıp şeklini yitirince olmuştur. Tencerenin dibini kazıyarak karıştır; koyulaşan mercimek dibe tutar ve çorbaya yanık tadı verir. Kapağı tam kapatma, taşar.",
+    "Pürüzsüzleştir: {tuz:6} tuzu ve {kimyon} kimyonu ekle. Tel çırpıcıyla 1 dakika hızlı çırp; mercimek kendiliğinden ezilir, makine gerekmez. Koyuysa {su:100} sıcak su aç, suluysa 3 dakika kapaksız kaynat.",
+    "Yağını yap: Küçük bir cezvede {tereyagi} tereyağını kısık ateşte erit. Köpürünce ocağı kapat, {pul-biber} pul biberi at, 10 saniye çevir. Yanan biber çorbayı acılaştırır.",
+    "Sun: Çorbayı kâselere paylaştır, biberli yağı üstüne gezdir. İlk dakikalarda çok sıcaktır, kaşığın ucuyla dene."
+  ],
+  "puf": [
+    "Çorba bekledikçe koyulaşır. Isıtırken yarım bardak sıcak su kat ve tuzuna yeniden bak.",
+    "Tuzu baştan atma; mercimeğin yumuşamasını geciktirir.",
+    "Saklama: Dolapta 3 gün, dondurucuda 2 ay durur."
+  ]
+}

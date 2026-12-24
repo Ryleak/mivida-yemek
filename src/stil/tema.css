@@ -54,6 +54,17 @@
   --golge-ust: 0 6px 24px rgba(0, 0, 0, 0.5);
   color-scheme: dark;
 }
+/* Telefonda "kontrastı artır" açıksa çizgiler ve soluk yazı belirginleşir. */
+@media (prefers-contrast: more) {
+  :root {
+    --cizgi: #85788a;
+    --soluk: #463b4a;
+  }
+  [data-tema='koyu'] {
+    --cizgi: #9c8fa2;
+    --soluk: #ddd3e1;
+  }
+}
 * {
   box-sizing: border-box;
   margin: 0;
@@ -290,9 +301,20 @@ h2 {
 }
 .yapilis h3 {
   margin: 0;
+  font-size: var(--y-l);
+  line-height: 1.3;
 }
 .yapilis p {
   margin: 2px 0 0;
+}
+/* Ocak başında okunur: satır arası gövdeden açık, adım numarası başlıkla aynı boyda. */
+.adimlar {
+  line-height: 1.5;
+}
+.yapilis li::marker {
+  font-size: var(--y-l);
+  font-weight: 700;
+  color: var(--ana-yazi);
 }
 .cipler {
   display: flex;

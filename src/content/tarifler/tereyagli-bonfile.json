@@ -1,0 +1,33 @@
+{
+  "ad": "Tereyağlı bonfile",
+  "ozet": "Yalnız et ve tereyağı.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "bonfile",
+      "miktar": 200
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 20–30 dakika önce çıkar, tezgâhta bir tabakta beklet. Kâğıt havluyla her yanını kurula. {tuz:2} tuz ve {karabiber:1} karabiberi iki yüzüne ve kenarına serp.",
+    "Tavayı ısıt: 24 cm'lik kalın tavayı orta-yüksek ateşte 2 dakika ısıt. Bir damla su yuvarlanıp kaçıyorsa hazırdır. {tereyagi:4} tereyağını koy, köpüğü sönünce eti yatır; beklersen tereyağı kararır.",
+    "İlk yüzü kızart: 2,5–3 cm kalınlıktaki eti 4 dakika dokunmadan pişir. Altı koyu kahverengi kabuk tutmalı. Tereyağı kararmaya başlarsa ateşi ortaya indir.",
+    "Çevir, yağla: Eti maşayla çevir, {tereyagi:8} tereyağını yanına koy. Tavayı eğ, eriyen yağı kaşıkla etin üstüne 1 dakika dök. Sonra 3 dakika daha pişir. Yağ dökmek üst yüzü de ısıtır, et içten eşit pişer. Et 2 cm kadar inceyse ikinci yüzde 2 dakika yeter.",
+    "Pişmeyi ölç: Termometreyi yandan ortasına batır; 63 °C görmelisin. Termometre yoksa bastır: avucunun başparmak dibi gibi yaylanmalı. Yumuşak ve gevşekse 1 dakika daha tut.",
+    "Dinlendir: Tabağa al, 3 dakika bekle. Kesmeden önce dinlenen etin suyu içinde kalır. Tavadaki tereyağını üstüne gezdir."
+  ],
+  "puf": [
+    "Bonfilede yağ azdır, orta pişmişten öteye geçince kurur. Fazla pişmiş seviyorsan kontrfile seç.",
+    "Çatalla çevirme; delikten su akar.",
+    "Artanı kapaklı kapta dolapta 3 gün durur. Soğukken ince ayırıp yemek, yeniden ısıtmaktan iyidir."
+  ]
+}

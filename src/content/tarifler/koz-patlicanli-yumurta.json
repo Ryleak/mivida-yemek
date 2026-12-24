@@ -1,0 +1,36 @@
+{
+  "ad": "Köz patlıcanlı yumurta",
+  "ozet": "Kavanoz, iki yumurta, on iki dakika.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "koz-patlican",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Patlıcanı süz: {koz-patlican} köz patlıcanı süzgece boşalt, kaşıkla bastır, 3 dakika süzülsün. Çatalla kabaca ez; iplik iplik kalması iyidir. Kabuk parçası ya da yanık siyah kırıntı görürsen çatalın ucuyla ayır, acılığı onlardan gelir.",
+    "Tavayı ısıt: 22–24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1,5 dakika ısıt. {tereyagi} tereyağını koy, köpürsün.",
+    "Patlıcanı kavur: Patlıcanı ekle, {tuz:1} tuz ve {karabiber:0.5} karabiber serp. 3 dakika çevir; suyu uçar, rengi koyulaşır, is kokusu belirginleşir. Spatulayı tabanda gezdirince arkasından su yürümüyorsa yumurtaya geçebilirsin.",
+    "Çukur aç: Patlıcanı tabana yay, kaşığın sırtıyla iki çukur aç. Ateşi kısığa indir. Patlıcan yüksek ateşte dibe tutar ve acılaşır. Çukurun dibinde ince bir patlıcan tabakası bırak; yumurta tavaya değmeyince altı sertleşmez.",
+    "Yumurtayı pişir: {yumurta} yumurtayı çukurlara kır, kapağı kapat. 5 dakika tut; akı bembeyaz, sarısı bastırınca sert olmalı. Değilse 1 dakika daha beklet.",
+    "Ye: Ocağı kapat, kapağı aç, buharı çıksın. Tavadan kaşıkla, patlıcanı ve yumurtayı birlikte alarak tabağa koy. Sarısını kaşığın kenarıyla kır, patlıcana karışınca sos olur. Bekletme, patlıcan soğudukça su bırakır."
+  ],
+  "puf": [
+    "Kavanoz patlıcan ekşiyse soğuk suyla durula ve yeniden süz. Tereyağı kalan ekşiliği yumuşatır.",
+    "Yumurtaları patlıcana karıştırıp çırpılmış da yapabilirsin; o zaman 3 dakika yeter.",
+    "Açılan kavanoz dolapta 3–4 gün durur; patlıcanın üstü suyunun altında kalsın."
+  ]
+}

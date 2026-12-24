@@ -3,7 +3,8 @@ import { TABAKTA } from './yemekCizimleri';
 type Yiyecek = keyof typeof TABAKTA;
 const ESLE: [RegExp, Yiyecek][] = [
   [/^yumurta$/, 'yumurta'],
-  [/peynir|^lor$|cokelek|mozzarella|labne|yogurt/, 'lor'],
+  [/peynir|^lor$|cokelek|mozzarella|labne|yogurt|hellim|kasar|cheddar/, 'lor'],
+  [/patlican/, 'patlican'],
   [/ekme|etimek|lavas|tortilla|bazlama|^pide$|yufka/, 'ekmek'],
   [/salatalik|kabak|^biber$|kapya|dolmalik/, 'salatalik'],
   [/domates$/, 'domates'],
@@ -16,7 +17,7 @@ const ESLE: [RegExp, Yiyecek][] = [
     /kiyma|kusbasi|biftek|bonfile|pirzola|dana|kuzu|kofte|kavurma|pastirma|iskembe|^paca$|sucuk|fasulye|nohut|mercimek/,
     'kiyma',
   ],
-  [/karides|mezgit|somon|levrek|cipura|hamsi|balig/, 'mezgit'],
+  [/karides|mezgit|somon|levrek|cipura|hamsi|uskumru|sardalya|balig|balik/, 'mezgit'],
   [/patlagi/, 'patlak'],
   [/karabugday|bulgur|makarna|kinoa|yulaf/, 'karabugday'],
   [/pirinc/, 'pirinc'],

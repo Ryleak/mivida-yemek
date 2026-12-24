@@ -1,0 +1,36 @@
+{
+  "ad": "Fırında kaşarlı yumurta kapları",
+  "ozet": "Altı küçük kap, üç kahvaltı.",
+  "sure": 30,
+  "porsiyon": 3,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 6
+    },
+    {
+      "urun": "kasar",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya tak. Yumurta yüksek ısıda süngerleşir, dereceyi artırma.",
+    "Kalıbı yağla: Altı gözlü muffin kalıbını {zeytinyagi} zeytinyağıyla, kâğıt havluyla köşelerine kadar sil. Yağsız kalıptan yumurta çıkmaz. Silikon kalıpta da ince yağ iyi olur.",
+    "Yumurtayı çırp: {yumurta} yumurtayı ağzı akıtmalı bir kaba kır, {tuz:1.5} tuz ve {karabiber:0.5} karabiber ekle. Çatalla 1 dakika çırp, beyaz iplik kalmasın. Dökerken kolaylık olsun diye ağzı akıtmalı kap seç; yoksa küçük bir kepçe kullan.",
+    "Peyniri paylaştır: {kasar} kaşarı gözlere dağıt. Rendelenmiş satılanı al ya da dilimini elinle kopar. Yumurtayı üstüne dök, gözün üçte ikisini geçme; pişerken kabarır.",
+    "Fırınla: Orta rafta 15–18 dakika pişir. Kabarır, ortası basınca geri yaylanır. Bir kürdan batır, ıslak yumurta bulaşmamalı (71 °C). Fırının kapağını ilk 12 dakika açma, kabaran yumurta söner ve ortası çöker. Kalıbın kenardaki gözleri önce pişer, bu yüzden denemeyi ortadakinde yap.",
+    "Soğut, çıkar: Fırından alınca biraz söner, bu doğaldır. 3 dakika beklet, kaşığı kenarından gezdirip kaldır. İkişer ikişer tabağa koy."
+  ],
+  "puf": [
+    "Kalıp yoksa ısıya dayanıklı küçük kâseler olur; süreye 4–5 dakika ekle.",
+    "Altı ıslak çıktıysa peynir su bırakmıştır; kâğıt havluya oturt, bir dakikada çeker.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Mikrodalgada 30–40 saniyede, dumanı tütene kadar ısıt."
+  ]
+}

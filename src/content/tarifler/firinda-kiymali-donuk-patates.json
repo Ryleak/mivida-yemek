@@ -1,0 +1,37 @@
+{
+  "ad": "Fırında kıymalı donuk patates",
+  "ozet": "Tepsiye yay, fırına ver.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "donuk-patates",
+      "miktar": 400
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "kasar",
+      "miktar": 40
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya tak. 12–15 dakikada ısınır. Donuk patatesi bu sırada dondurucuda tut; çözülen patates yumuşar ve yağ çeker.",
+    "Patatesi yay: Tepsiye pişirme kâğıdı ser. {donuk-patates} donuk patatesi üst üste binmeden tek sıra yay. Yağ ekleme, önceden kızartılmış satılır. Orta rafta 12 dakika pişir.",
+    "Kıymayı hazırla: Patates pişerken {kiyma} kıymayı dolaptan çıkar, bir kâsede {tuz:2} tuz ve {karabiber:1} karabiberle çatalla karıştır. Ellerini sıcak, köpüklü suyla yıka.",
+    "Kıymayı dağıt: Tepsiyi çıkar, patatesi spatulayla çevir. Kıymayı fındık büyüklüğünde parçalar hâlinde koparıp üstüne serp. Küçük parça patatesle aynı anda pişer; iri parça çiğ kalır.",
+    "Birlikte pişir: Tepsiyi geri ver, 12 dakika pişir. Kıyma kahverengi olmalı, yağı patatese akmalı. Bir parçayı ez; pembe yer kalmamalı (71 °C). Kenardaki patatesler önce kızarır, ortadakilerle yer değiştir.",
+    "Peyniri erit: {kasar} kaşarı üstüne serp; rendelenmiş satılanı al ya da dilimini elinle kopar. 3–4 dakika daha fırınla, peynir eriyip kenarı renk alsın. Kâğıdıyla tabağa kaydır, sıcakken ye."
+  ],
+  "puf": [
+    "Tepsi doluysa patates kızarmaz, buharda yumuşar. İki kişiden fazlası için iki tepsi kullan.",
+    "Patatesin paketinde tuz yazıyorsa kıymadaki tuz yeter, üstüne ekleme.",
+    "Bu yemek bekletilmez; dolapta patates yumuşar. Artarsa 200 derecede 6 dakika ısıt."
+  ]
+}

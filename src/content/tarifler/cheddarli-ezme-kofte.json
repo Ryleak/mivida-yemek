@@ -1,0 +1,33 @@
+{
+  "ad": "Cheddarlı ezme köfte",
+  "ozet": "İncecik, kenarı çıtır, üstü erimiş peynir.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 160
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Topları hazırla: {kiyma} kıymayı dolaptan pişireceğin anda çıkar, iki eşit top yap. Sıkıştırma, gevşek dursun. {cheddar} cheddarı da iki parçaya ayırıp yanına koy; dilimli satılanı en kolayıdır.",
+    "Tavayı iyi kızdır: 28 cm'lik ağır tavayı yüksek ateşte 2–3 dakika ısıt. Bu iş için döküm ya da çelik tava en iyisidir. Yapışmaz tavan varsa orta-yüksek ateşte 2 dakikayı geçme. Yağ koyma.",
+    "Bastır: Topları aralıklı koy. Üstüne küçük bir pişirme kâğıdı ört, geniş spatulayla 10 saniye kuvvetle bastırıp yarım santime indir. Kâğıdı kaldır. Bunu yalnız ilk yarım dakikada yap; sonra basarsan suyu akar.",
+    "Kenarını kızart: Üstüne {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. 2 dakika dokunma. Kenarları koyulaşıp dantel gibi olur, üst yüzün çoğu griye döner.",
+    "Çevir, peynirle: Spatulayı tavaya kazıyarak altına sok, çevir. Peyniri hemen üstüne koy, 1 dakika daha pişir. Köfte ince olduğu için bu süre yeter; ortasında pembe yer kalmamalı (71 °C).",
+    "Üst üste koy: Ocağı kapat, birini ötekinin üstüne oturt, 30 saniye bekle. Peynir arada erisin. Tabağa al, sıcakken ye. Tabağı önceden hazırla, ince köfte bir dakikada soğur."
+  ],
+  "puf": [
+    "Çıtır kenar tavaya yapışan yerden gelir. Spatulayı yatık tutup kazı, kopan parça tavada kalmasın.",
+    "Tava küçükse köfteleri sırayla pişir. Sıkışan et buhar yapar, kızarmaz.",
+    "Ocağın havalandırmasını aç; yüksek ateşte kıyma yağı duman yapar."
+  ]
+}

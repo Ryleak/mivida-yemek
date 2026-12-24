@@ -1,0 +1,29 @@
+{
+  "ad": "Fırında tek malzemeli incik",
+  "ozet": "Folyoya sar, fırında unut.",
+  "sure": 165,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kuzu-incik",
+      "miktar": 900
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 170 dereceye getir (fanlıda 150), rafı alttan ikinci sıraya tak. Bu et düşük ısıda uzun sürede yumuşar; ısıyı yükseltmek süreyi kısaltmaz, eti kurutur.",
+    "İnciği tuzla: {kuzu-incik} kuzu inciği dolaptan çıkar, kâğıt havluyla kurula. {tuz:7} tuzu ve {karabiber:2} karabiberi her yanına ovarak yedir. Kemikli olduğu için tuzu çok gibi görünür, ete yetecek kadardır.",
+    "Sar: İki kat alüminyum folyo aç, inciği ortasına koy. {su:60} suyu dibine dök, folyonun ağzını üstte sıkıca kıvır. Delik kalırsa buhar kaçar ve et kurur. Paketi tepsiye oturt.",
+    "Yavaş pişir: 2 saat 15 dakika fırınla, kapağı açma. Bu sürede kemiğin çevresindeki sert doku erir. Mutfağa et kokusu yayılması iyi işarettir.",
+    "Yumuşadı mı bak: Folyoyu yüzünü uzak tutarak aç, buhar yakar. Çatalı kemiğin yanına sok; et kemikten kolayca ayrılmalı. Ayrılmıyorsa sarıp 20 dakika daha pişir.",
+    "Üstünü kızart: Folyoyu aç, ısıyı 220 dereceye çıkar, 10 dakika tut. Üstü koyu altın rengi olur. Folyoda biriken suyu önce bir kaba al, yoksa üstü kızarmaz.",
+    "Dinlendir: Fırından çıkar, 5 dakika beklet. Folyoda biriken suyu üstüne dökerek tabağa al."
+  ],
+  "puf": [
+    "Folyo yerine kapaklı fırın kabı da olur; kapak tam oturmuyorsa kenarına ıslak pişirme kâğıdı sıkıştır.",
+    "Biriken suyu atma. Dolapta donunca üstündeki yağı kaşıkla al, altındaki jöle en iyi çorba suyudur.",
+    "Saklama: Kendi suyunda kapaklı kapta dolapta 3 gün durur."
+  ]
+}

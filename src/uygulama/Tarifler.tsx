@@ -40,11 +40,21 @@ const SAYFA = 20;
 /** Girişte "evdekilerle" bölümünde görünen yemek. */
 const GIRIS = 4;
 const HIZLI: [SuzgecAnahtari, string][] = [
+  ['kolay', 'evet'],
   ['dolap', 'evde'],
   ['sure', '15'],
   ['favori', 'evet'],
 ];
-const GRUPLAR: SuzgecAnahtari[] = ['tur', 'kaynak', 'cins', 'sekil', 'sure', 'dolap', 'sira'];
+const GRUPLAR: SuzgecAnahtari[] = [
+  'kolay',
+  'tur',
+  'kaynak',
+  'cins',
+  'sekil',
+  'sure',
+  'dolap',
+  'sira',
+];
 
 /** Başka ekrana gidip dönünce arama ve gösterilen sayı yerinde kalsın. */
 let kalinan = { suz: '', arama: '', kac: SAYFA };

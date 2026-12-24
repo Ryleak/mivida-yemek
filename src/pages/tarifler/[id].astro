@@ -35,7 +35,7 @@ const evden = evdenKullanilan(data);
         Eksikleri sepete koy
       </a>
       <section class="kutu">
-        <h2>Malzemeler</h2>
+        <h2 class="bolum-baslik">Malzemeler</h2>
         <ul class="malzeme">
           {data.malzemeler.map((m) => (
             <li>
@@ -52,7 +52,7 @@ const evden = evdenKullanilan(data);
         {evden.length > 0 && <p class="soluk">Ayrıca evden: {evden.join(', ')}.</p>}
       </section>
       <section class="kutu">
-        <h2>Yapılış</h2>
+        <h2 class="bolum-baslik">Yapılış</h2>
         <ol class="adimlar yapilis">
           {data.adimlar.map(basligiAyir).map(({ baslik, metin }) => (
             <li>
@@ -64,7 +64,7 @@ const evden = evdenKullanilan(data);
       </section>
       {data.puf && (
         <section class="kutu">
-          <h2>Püf noktaları</h2>
+          <h2 class="bolum-baslik">Püf noktaları</h2>
           <ul class="adimlar">
             {data.puf.map((a) => (
               <li>{yaz(a).map((p) => (typeof p === 'string' ? p : <b>{p.olcu}</b>))}</li>

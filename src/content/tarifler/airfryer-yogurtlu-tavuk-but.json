@@ -1,0 +1,37 @@
+{
+  "ad": "Airfryer'da yoğurtlu tavuk but",
+  "ozet": "Kemiksiz but kurumaz, acemiye en uygunu.",
+  "sure": 25,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-but",
+      "miktar": 450
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "kori",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Karışımı yap: Geniş bir kâsede {yogurt} yoğurdu, {kori} köriyi, {tuz:4} tuzu ve {karabiber:0.5} karabiberi karıştır. Körinin rengi yoğurda geçsin. Yoğurt suluysa üstte biriken suyu önce dök, sos ete tutunsun.",
+    "Butu bula: {tavuk-but} kemiksiz tavuk butu dolaptan çıkar, yıkama. Kâğıt havluyla kurula, yoğurtta iki yüzünü çevir. Vaktin varsa üstü kapalı olarak dolapta 30 dakika bekler; vaktin yoksa hemen pişir.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada ellerini sıcak, köpüklü suyla yıka.",
+    "Sepete aç: Butların fazla yoğurdunu kâsenin kenarına sıyır. Katlanan yerlerini açarak sepete tek sıra yay; katlı kalan yer geç pişer.",
+    "Pişir, çevir: 200 derecede 7 dakika pişir, maşayla çevir, 6–7 dakika daha pişir. Kenarları koyulaşmalı, üstündeki yoğurt kuruyup benek benek kızarmalı. Parçalar farklı kalınlıktaysa incesini iki dakika erken al. Kararan yer yoğurttur, etin yandığını göstermez.",
+    "Kontrol et: En kalın yeri arala; içinde pembe jöle gibi yer kalmamalı, suyu berrak akmalı (74 °C). Değilse 2–3 dakika daha tut. 3 dakika dinlendirip ye. Dinlenirken üstünü örtme, kabuk yumuşar."
+  ],
+  "puf": [
+    "Kalın yoğurt tabakası sepete yapışır. Sıyırmayı atlama, sepete pişirme kâğıdı da serebilirsin ama kâğıdı boş ısıtırken koyma.",
+    "But göğüsten daha koyu renklidir, içinin krem rengi olması çiğ olduğunu göstermez; suyuna bak.",
+    "Saklama: Dolapta 3 gün durur. 180 derecede 5 dakikada ısınır."
+  ]
+}

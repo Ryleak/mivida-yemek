@@ -1,0 +1,40 @@
+{
+  "ad": "Ton balıklı hazır fasulye",
+  "ozet": "Piyazın soğansız kısa yolu.",
+  "sure": 7,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "fasulye-konserve",
+      "miktar": 300
+    },
+    {
+      "urun": "ton-baligi",
+      "miktar": 160
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 14
+    },
+    {
+      "urun": "sirke",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Fasulyeyi durula: {fasulye-konserve} fasulye konservesini süzgeçte soğuk suyla durula, köpük bitsin. 2 dakika süzülsün. Sert karıştırma, kabuğu ayrılır.",
+    "Sosu kur: Geniş kâseye {zeytinyagi} zeytinyağını, {sirke} sirkeyi, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi koy. Çatalla yarım dakika çırp, bulanıklaşınca hazırdır.",
+    "Fasulyeyi sosla: Fasulyeyi kâseye al, kaşıkla alttan üste çevir. 3 dakika beklet; tane sirkeyi içine çeker, sonradan dökülen sos yalnız üstte kalır.",
+    "Tonu ekle: {ton-baligi} ton balığını kutunun kapağıyla bastırarak süz. İri parçalar hâlinde fasulyenin üstüne koy, yalnız iki kez çevir. Ton dağılırsa salata bulanık görünür.",
+    "Tat, sun: Bir kaşık al; yavansa bir iki damla sirke, sonra gerekirse bir tutam tuz ekle. İki tabağa paylaştır, dipte kalan sosu üstüne gezdir. Dolaptan yeni çıktıysa 5 dakika tezgâhta beklet, zeytinyağı açılsın."
+  ],
+  "puf": [
+    "Durulanan fasulyeyi 1 dakika sıcak suda tutarsan sosu çok daha iyi çeker.",
+    "Sirke sert geldiyse bir kaşık su kat; yağ eklemek kaloriyi artırır, ekşiliği az değiştirir.",
+    "Kapaklı kapta dolapta 2 gün durur. Yemeden önce alttan bir kez karıştır."
+  ]
+}

@@ -38,6 +38,8 @@ export const tarifSemasi = z.strictObject({
   alet: aletSemasi.optional(),
   /** Tabak ve bıçak dışında yıkanacak kap. */
   bulasik: z.number().int().min(0).max(2).optional(),
+  /** Kesip doğramadan, en çok üç ana malzemeyle yapılır → docs/tarif-yazimi.md §1 */
+  kolay: z.literal(true).optional(),
   malzemeler: z
     .array(
       z.strictObject({

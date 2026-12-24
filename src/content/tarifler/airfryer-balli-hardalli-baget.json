@@ -6,6 +6,7 @@
   "ogun": "ana",
   "alet": "airfryer",
   "bulasik": 1,
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "tavuk-baget",

@@ -1,0 +1,37 @@
+{
+  "ad": "Domates soslu donuk balık",
+  "ozet": "Dondurucudan fırına, çözdürmeden.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "donuk-balik-fileto",
+      "miktar": 400
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 400
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. Isınması 12 dakika sürer. Balık bu süre içinde dondurucuda kalsın.",
+    "Sosu kapta kur: Derin bir fırın kabına {domates-konserve} domates konservesini boşalt. {zeytinyagi} zeytinyağını, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle, kaşıkla karıştır. İri domates parçaları kaldıysa kaşığın sırtıyla bastırıp ez, sos daha çabuk koyulaşır.",
+    "Önce sosu ısıt: Kabı fırına ver, 8 dakika tut. Kenarı kabarcıklanmalı. Sos sıcak olursa donuk balık alttan da pişmeye başlar.",
+    "Balığı yerleştir: {donuk-balik-fileto} donuk balık filetoyu paketten çıkar, yüzeydeki buzu kâğıt havluyla sil. Sosun içine yan yana oturt, {tuz:2} tuz serp, üstüne iki kaşık sos gezdir.",
+    "Fırınla: 20–22 dakika pişir. Balığın bıraktığı su sosu açar, sonra yeniden koyulaşır. Üstü matlaşıp beyazlaşır. Ortasına geldiğinde kaptaki sosu kaşıkla bir kez daha balığın üstüne al, yüzü kurumasın.",
+    "Ortasına bak: En kalın filetoyu çatalla arala. Ortası sıcak ve mat olmalı, yaprak yaprak ayrılmalı (63 °C). Donuk ya da saydam yer varsa 4 dakika daha pişir. Sosuyla kâseye al."
+  ],
+  "puf": [
+    "Üst üste yapışmış filetoları soğuk suyun altında ayır; blok hâlinde pişerse ortası çiğ kalır.",
+    "Sos suluysa balığı tabağa alıp sosu fırında 4 dakika daha tut.",
+    "Artanı kapaklı kapta dolapta 1–2 gün durur. Kısık ateşte, sosunun içinde ısıt."
+  ]
+}

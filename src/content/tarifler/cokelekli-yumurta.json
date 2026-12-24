@@ -1,0 +1,41 @@
+{
+  "ad": "Çökelekli yumurta",
+  "ozet": "Çökelek nem verir, yumurta tutar.",
+  "sure": 9,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "cokelek",
+      "miktar": 100
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 0.5
+    }
+  ],
+  "adimlar": [
+    "Çökeleği ufala: {cokelek} çökeleği dolaptan çıkar, paketinde çatalla ufala. Tadına bak; tuzluysa yemeğe tuz koyma. Tuzsuz çökelekte {tuz:0.5} tuz yeter.",
+    "Tavayı ısıt: 22–24 cm'lik yapışmaz tavayı orta ateşte 1,5 dakika ısıt. {tereyagi} tereyağını koy, köpürünce hazırdır. Köpük sönüp fındık kokusu gelirse tereyağı kızarmaya başlamıştır, çökeleği hemen ekle.",
+    "Çökeleği kavur: Çökeleği ekle, 2 dakika karıştır. Önce yumuşar, sonra tane tane ayrılır, kokusu belirginleşir. Kahverengiye döndürme, kuruyup sertleşir. Topak kalan yerleri spatulanın ucuyla böl; iri topağın ortası soğuk kalır ve yumurtayı eşit tutmaz.",
+    "Yumurtayı kır: Ateşi kısığa indir. {yumurta} yumurtayı doğrudan tavaya, çökeleğin üstüne kır. Spatulanın ucuyla sarısını patlat. Kabuk düştüyse kabuğun büyük parçasıyla al, sonra elini sabunla yıka.",
+    "Karıştır: 2–3 dakika, kenardan ortaya ağır ağır çevir. Yumurta çökeleği sarmalı, akışkan yer kalmamalı. Karışım nemli dururken ocağı kapat. Karışım tavanın kenarına yapışıyorsa ateş yüksektir; tavayı 20 saniye ocaktan çek ve çevirmeyi sürdür.",
+    "Baharatla: {pul-biber} pul biberi serp, bir kez çevir. Tabağa al ve hemen ye; tavada bekleyince su bırakır."
+  ],
+  "puf": [
+    "Çökelek çok kuruysa bir kaşık su kat, yoksa yemek boğazda kalır.",
+    "Yumurtayı çırpmadan kırmak ayrı kap kirletmemek içindir. Daha pürüzsüz istersen önce çırp.",
+    "Artmayacak kadar yap; yeniden ısınınca lastikleşir."
+  ]
+}

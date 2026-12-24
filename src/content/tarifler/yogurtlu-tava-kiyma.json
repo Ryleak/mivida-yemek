@@ -1,0 +1,37 @@
+{
+  "ad": "Yoğurt üstünde kıyma",
+  "ozet": "Soğuk yoğurt, kızgın kıyma.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 150
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 150
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Yoğurdu ılıt: {suzme-yogurt} süzme yoğurdu tabağa koy, {tuz:0.5} tuzla karıştırıp kaşığın sırtıyla yay. Sen kıymayı pişirirken dolabın soğuğu kırılır. Kıyma ise tavaya girene kadar dolapta kalsın.",
+    "Tavayı ısıt: 24 cm'lik tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdıyorsa hazırdır. {kiyma} kıymayı yağsız koy, spatulayla bastırıp yay. Ellerini ve kıymanın paketini koyduğun yeri sıcak, köpüklü suyla yıka.",
+    "Kızart: 2 dakika dokunma, altı renk alsın. Sonra ateşi orta-yükseğe al, ufalayarak 4–5 dakika çevir. Suyu çekilsin, yağı cızırdasın; kıyma tane tane ve koyu kahverengi olmalı. Kıyma suyunu saldıysa karıştırmayı bırak, su uçana kadar bekle; sonra çevirmeye devam et.",
+    "Pişmeyi kontrol et: En iri parçayı ez, içinde pembe yer kalmamalı (71 °C). {tuz:1} tuz ekle, bir kez karıştır. Pembeyse 1 dakika daha çevir.",
+    "Biberi yağda aç: Tavayı ateşten al. Kıymayı kenara it, tabanda biriken yağa {pul-biber} pul biberi at, 15 saniye karıştır. Yağ kırmızıya döner. Ateşin üstünde yaparsan biber yanar ve acılaşır.",
+    "Yoğurda dök: Kıymayı biberli yağıyla yoğurdun ortasına boşalt. Karıştırmadan, her kaşıkta ikisinden de alarak ye."
+  ],
+  "puf": [
+    "Sulu yoğurtta kıymanın yağı dibe iner, tabak çorbaya döner. Süzme bulamazsan yoğurdu kâğıt havlu serili süzgeçte yarım saat süz.",
+    "Yoğurdu tavaya koyma; kızgın yağda kesilir.",
+    "Artan kıymayı yoğurttan ayrı kapta sakla, dolapta 3 gün durur."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "Fırında butlu pilav",
+  "ozet": "Pirinç, butun yağında pişer.",
+  "sure": 70,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kalcali-but",
+      "miktar": 700
+    },
+    {
+      "urun": "pirinc",
+      "miktar": 160
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Suyu kaynatmaya koy; soğuk suyla pirinç geç pişer.",
+    "Pirinci yıka: {pirinc} pirinci süzgeçte, suyu berrak akana kadar durula ve süz. Yaklaşık 25 cm'lik derin bir fırın kabına yay. Islatmak gerekmez, fırında uzun kalacak. Pirinç dibe eşit yayılsın.",
+    "Butu tuzla: {tavuk-kalcali-but} kalçalı butu dolaptan çıkar, yıkama, kâğıt havluyla kurula. {tuz:5} tuz ve {karabiber:1} karabiberi her yanına sür. Ellerini sıcak, köpüklü suyla yıka.",
+    "Suyu dök: Pirincin üstüne {su:320} kaynar suyu ve {tuz:2} tuzu koy, bir kez karıştır. Butları derisi üstte, pirincin üstüne oturt.",
+    "Kapalı pişir: Kabı folyoyla sıkıca kapat, 35 dakika fırınla. Pirinç suyu çeker, butun yağı altına iner. Folyo gevşekse buhar kaçar, pirinç diri kalır. Bu süre bitmeden folyoyu aralama, içeride pişiren şey buhardır.",
+    "Açık kızart: Folyoyu yüzünden uzak tutarak aç, 15 dakika daha pişir. Deri altın rengi olur. But kemiğinin dibi 74 °C olmalı, akan su berrak gelmeli.",
+    "Demlendir: Fırından çıkar, folyoyu gevşekçe ört, 8 dakika beklet. Butu tabağa al, pilavı çatalla havalandırıp yanına koy."
+  ],
+  "puf": [
+    "Pirinç diri kaldıysa üç kaşık kaynar su gezdir, folyoyu kapatıp 8 dakika daha pişir.",
+    "Kap çok genişse su çabuk uçar. Pirinç kabın tabanında iki parmak kalınlığında durmalı.",
+    "Saklama: Pilavı 1 saat içinde soğutup dolaba koy, 1 gün içinde ye. But 3 gün durur."
+  ]
+}

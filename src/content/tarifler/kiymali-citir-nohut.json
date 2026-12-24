@@ -1,0 +1,37 @@
+{
+  "ad": "Kıymalı çıtır nohut",
+  "ozet": "Bir kutu nohut, bir avuç kıyma.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kiyma",
+      "miktar": 200
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 280
+    },
+    {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla durula. Kâğıt havlunun üstüne yayıp avucunla yuvarlayarak kurula. Islak nohut tavada patlar ve çıtırlaşmaz.",
+    "Tavayı ısıt: 28 cm'lik tavayı orta ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan çıkarıp yağsız koy, spatulayla yay. Kıyma ince yayılırsa çabuk kızarır, kalın kalırsa haşlanır.",
+    "Kıymayı kavur: 1 dakika dokunma, sonra orta-yüksek ateşte 5 dakika ufala ve çevir. Kıyma suyunu çekip yağını bırakmalı; nohut bu yağda kızaracak.",
+    "Nohudu ekle: Nohudu tavaya dök, tek sıra yayılması için tavayı salla. 5–6 dakika pişir, dakikada bir çevir. Nohudun kabuğu gerilir, yer yer kahverengi olur, tavada tıkırdar. Tava kalabalıksa nohut kızarmaz; gerekirse kıymayı bir tabağa al, nohudu yağda tek başına çevir, sonra birleştir.",
+    "Baharatı kat: Ateşi kısığa indir. {kirmizi-toz-biber} kırmızı toz biberi, {tuz:2} tuzu ve {karabiber:0.5} karabiberi serp, 30 saniye karıştır. Toz biber yüksek ateşte yanıp acılaşır.",
+    "Kontrol et, sun: Kıymada pembe yer kalmamış olmalı (71 °C). Nohut dıştan çıtır, içten yumuşaktır. Tabağa al ve sıcakken ye; bekledikçe yumuşar."
+  ],
+  "puf": [
+    "Nohudu kıymadan önce koyma. Kıymanın suyu nohudu haşlar.",
+    "Konserve nohut tuzluysa tuzu yarıya indir, tadına bakıp tamamla.",
+    "Artanı dolapta 3 gün durur. Tavada yağsız 4 dakikada yeniden çıtırlaşır."
+  ]
+}

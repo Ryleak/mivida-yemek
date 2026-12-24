@@ -6,6 +6,7 @@
   "ogun": "atistirmalik",
   "sekil": "ocaksiz",
   "bulasik": 1,
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "yogurt",

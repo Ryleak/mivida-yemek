@@ -1,0 +1,33 @@
+{
+  "ad": "Kendi kendine pişen kuşbaşı",
+  "ozet": "İki malzeme, tencere işini kendi görür.",
+  "sure": 105,
+  "porsiyon": 4,
+  "ogun": "ana",
+  "sekil": "tencere",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kusbasi",
+      "miktar": 700
+    },
+    {
+      "urun": "domates-konserve",
+      "miktar": 400
+    }
+  ],
+  "adimlar": [
+    "Eti kurula: {kusbasi} kuşbaşını dolaptan çıkar, hazır doğranmış satılanı al. Kâğıt havluyla kurula, {tuz:4} tuzu serp. Yağlı parçaları ayıklama; uzun pişince eriyip suyu koyulaştırır.",
+    "Tencereyi ısıt: Kalın tabanlı, kapaklı geniş tencereyi orta-yüksek ateşte 2 dakika ısıt. Etin yarısını tek sıra koy, 4 dakika bir yüzünü kızart. Yağ gerekmez; et önce yapışır, kızarınca bırakır.",
+    "Kalanı ekle: İkinci yarıyı da ekle, 3 dakika çevir. Etin hepsini birden koyarsan suyunu salar ve haşlanır, tadı buradan kaybolur.",
+    "Domatesi dök: {domates-konserve} domates konservesini suyuyla ekle, dipteki kahverengi tortuyu tahta kaşıkla kazı. {karabiber:2} karabiberi ve {su:200} sıcak suyu koy. Su etin yarısına gelsin.",
+    "Kısıkta bırak: Kaynayınca ateşi en kısığa indir, kapağı kapat. 80–90 dakika pişir. Yarım saatte bir bak; dibi kuruyorsa {su:100} sıcak su ekle. Fokurdamasın, yalnız ara sıra kabarcık çıksın.",
+    "Yumuşadı mı bak: Bir parçaya çatal batır; kendi ağırlığıyla ayrılıyorsa olmuştur. Direniyorsa 15 dakika daha tut. Bu ette dereceye değil yumuşaklığa bakılır.",
+    "Koyulaştır: Kapağı aç, orta ateşte 5 dakika kaynat. Sos kaşığın sırtını kaplayınca ocağı kapat, 5 dakika dinlendirip paylaştır."
+  ],
+  "puf": [
+    "Et sert kaldıysa pişmemiş değil, az pişmiştir. Uzun süre her zaman yumuşatır, yüksek ateş her zaman sertleştirir.",
+    "Düdüklüde kızarttıktan sonra 30–35 dakika yeter; suyu yarıya indir.",
+    "Saklama: Dolapta 3 gün, dondurucuda 3 ay durur. Ertesi gün tadı daha iyidir."
+  ]
+}

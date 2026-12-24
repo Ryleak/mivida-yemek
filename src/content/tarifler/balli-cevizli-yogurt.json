@@ -5,6 +5,7 @@
   "porsiyon": 1,
   "ogun": "atistirmalik",
   "sekil": "ocaksiz",
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "yogurt",

@@ -17,6 +17,7 @@ export interface UygulamaTarifi {
   kendi: boolean;
   alet?: Alet | undefined;
   bulasik?: number | undefined;
+  kolay?: true | undefined;
   sekil?: Sekil | undefined;
   puf?: string[] | undefined;
 }

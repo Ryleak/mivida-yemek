@@ -1,0 +1,37 @@
+{
+  "ad": "Lavaşa yapışık kıyma",
+  "ozet": "Çiğ kıyma lavaşa sürülür, ikisi birlikte pişer.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "lavas",
+      "miktar": 1
+    },
+    {
+      "urun": "kiyma",
+      "miktar": 120
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Kıymayı sür: {lavas} lavaşı tahtaya ser. {kiyma} kıymayı dolaptan şimdi çıkar, parça parça lavaşın bir yüzüne dağıt. Parmaklarını ıslatıp kenara kadar yarım santimden ince yay. Kalın kalan yer çiğ kalır.",
+    "Tuzla: Kıymanın üstüne {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Avucunla bir kez bastır, et lavaşa tutunsun. Ellerini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Yağ koyma; kıyma yağını bırakınca lavaşın kenarı da kızarır. Bir damla su cızırdıyorsa hazırdır.",
+    "Etli yüzü pişir: Lavaşı kıymalı yüzü alta gelecek biçimde koy. Spatulayla her yerine hafifçe bastır, 3–4 dakika pişir. Kenardan bak; et koyu kahverengi olmuşsa çevir. Et piştikçe biraz büzülür, lavaşın kenarı açıkta kalır; bu normaldir. Yağ çok biriktiyse tavayı eğip kaşıkla al.",
+    "Lavaşı çıtırlat: Çevir, ateşi ortaya indir, 1–2 dakika daha tut. Lavaşın altı benek benek kızarmalı. Etin üstünde pembe yer kalmışsa yeniden çevirip 1 dakika daha pişir (71 °C).",
+    "Yoğurdu koy, katla: Tabağa al. {yogurt} yoğurdu ortasına kaşıkla yay, ikiye katla ve bekletmeden ye. Yoğurt lavaşı 5 dakikada yumuşatır."
+  ],
+  "puf": [
+    "Kıyma çok yağlıysa çevirmeden önce tavadaki yağı kâğıt havluyla al, yoksa lavaş yağ çeker.",
+    "Büyük lavaş tavaya sığmazsa elinle ikiye böl, iki seferde pişir.",
+    "Kıymalı çiğ lavaşı bekletme; yarım saatte ıslanır, tavada yırtılır."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ad": "Ton balıklı omlet",
+  "ozet": "Bir kutu, üç yumurta.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 2,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "ton-baligi",
+      "miktar": 80
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tonu süz: {ton-baligi} ton balığını süzgece boşalt, çatalla bastırıp suyunu akıt. Islak kalırsa omletin içi sulanır. İri parçaları çatalla ayır. Suyunu lavaboya akıtırken kapağı hafif aralık tut, keskin kenarına dokunma.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle. Çatalla yarım dakika çırp. Ton tuzlu olduğu için tuzu artırma.",
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı orta-kısık ateşte 1,5 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı eğerek yay. Bir damla yumurta değdir; hafifçe cızırdayıp hemen beyazlaşıyorsa ısı doğrudur, kabarıp kahverengileşiyorsa ateşi kıs.",
+    "Yumurtayı dök: Yumurtayı dök, kenarı tutunca spatulayla ortaya çek, akışkan bölüm boşluğa aksın. 1–1,5 dakika sürer. Bunu tavanın dört yanında birer kez yap, sonra spatulayı bırak ki tabanı düz kalsın.",
+    "Tonu koy: Tonu omletin yarısına yay. Kapağı kapat, kısık ateşte 2 dakika tut. Üstü mat olmalı, ıslak parlak yer kalmamalı.",
+    "Katla: Boş yarısını tonun üstüne kapat, 30 saniye daha ısıt. Tabağa kaydır, hemen ye. Omlet 1 dakika içinde kendi sıcağıyla biraz daha toparlanır, bu yüzden tavada beklemesin."
+  ],
+  "puf": [
+    "Yağda satılan tonu iyi süz, yoksa omlet yağ içinde kalır.",
+    "Omlet yırtılırsa katlama; tonla karıştırıp bırak, tadı aynıdır.",
+    "Açılan kutuda kalan tonu kapaklı cam kaba al, dolapta 2 gün içinde bitir."
+  ]
+}

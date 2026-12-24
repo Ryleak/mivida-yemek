@@ -1,0 +1,41 @@
+{
+  "ad": "Kremalı hardallı tavuk",
+  "ozet": "Tek tavada, sosu kendinden.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kusbasi",
+      "miktar": 400
+    },
+    {
+      "urun": "krema",
+      "miktar": 120
+    },
+    {
+      "urun": "hardal",
+      "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Tavuğu kurula: {tavuk-kusbasi} tavuk kuşbaşını dolaptan çıkar, hazır doğranmış satılanı al, yıkama. Kâğıt havluyla kurula. Sulu tavuk kızarmaz, sos da tatsız olur.",
+    "Tavayı kızdır: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca tavuğu tek sıra yay. Bir damla su yuvarlanıp kaçıyorsa hazırdır. Tavuk sığmıyorsa iki partide kızart, üst üste koyma.",
+    "Kızart: 3 dakika oynatma, altı altın rengi olsun. Çevir, 4 dakika daha pişir. En iri parçayı ayır; içi beyaz olmalı (74 °C). {tuz:3} tuz ve {karabiber:0.5} karabiber serp.",
+    "Sosu kur: Ateşi kısığa indir. {su:40} sıcak suyu dök, dipteki kahverengi tortuyu kazı. {hardal} hardalı ekleyip karıştır. Su tavayı soğutur, krema kesilmez.",
+    "Kremayı bağla: {krema} kremayı dök, 2–3 dakika kısık ateşte karıştır. Kenarda küçük kabarcık çıksın ama kaynamasın. Sos kaşığın sırtını kaplayınca hazırdır. Bu sırada karıştırmayı bırakma, sos dibe tutar. Tadına bak; hardal tuzludur, eksik gelmedikçe tuz ekleme.",
+    "Sun: Ocağı kapat, 1 dakika bekle; sos biraz daha koyulaşır. Tavukla sosu birlikte tabağa al, tavada kalanı kaşıkla sıyır."
+  ],
+  "puf": [
+    "Sos çok koyulaştıysa bir iki kaşık sıcak su aç. Suluysa 1 dakika daha pişir.",
+    "Kremayı kızgın tavaya dökersen yağı ayrılır. Ayrıldıysa ateşten al, bir kaşık soğuk su katıp hızlı karıştır.",
+    "Saklama: Dolapta 2–3 gün durur. Kısık ateşte ısıt, kaynatma."
+  ]
+}

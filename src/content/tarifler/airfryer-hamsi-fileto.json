@@ -1,0 +1,33 @@
+{
+  "ad": "Airfryer'da sade hamsi fileto",
+  "ozet": "Ayıklanmış al, unsuz pişir.",
+  "sure": 15,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hamsi-fileto",
+      "miktar": 350
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Hamsiyi durula: {hamsi-fileto} hamsi filetoyu dolaptan şimdi çıkar. Süzgeçte soğuk suyla bir kez durula, kalan pul ve kan gitsin. Bekletme, hamsi çabuk yumuşar.",
+    "Kurula: Kâğıt havluya derisi altta yay, üstünü de havluyla bastır. Islak hamsi sepete yapışır ve dağılır. Havlu ıslanınca yenisiyle değiştir. Hazırlık bitince ellerini ve tezgâhı köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Hamsi 5 dakikada piştiği için sepetin baştan kızgın olması önemlidir, yoksa kızarmadan kurur.",
+    "Yağla: Hamsiyi geniş bir tabakta {zeytinyagi} zeytinyağı, {tuz:3} tuz ve {karabiber:0.5} karabiberle parmak uçlarınla çevir. Fileto ince olduğu için ezmeden karıştır.",
+    "Diz, pişir: Hamsileri derisi üstte, sepete tek sıra yerleştir. Sığmayanı ikinci partide pişir. 200 derecede 5–6 dakika tut, çevirme. Deri gerilip kahverengi benekler çıkar. Hava akımı ince filetoyu kaldırıyorsa uçlarını birbirine değdir. İkinci partide sepet sıcak olduğu için 1 dakika erken bak.",
+    "Kontrol et: Birini ikiye ayır; eti beyaz ve mat olmalı, yaprak yaprak ayrılmalı. Saydam yer varsa 1 dakika daha pişir. Geniş spatulayla alttan kaldırıp tabağa al, çıtırken ye."
+  ],
+  "puf": [
+    "Hamsi üst üste gelirse haşlanır. İkinci parti 5 dakika sürer, beklemeye değer.",
+    "Kokuyu azaltmak için sepeti sıcakken köpüklü suya koy.",
+    "Hamsi bekletilmez; artanı dolapta 1 gün durur, soğuk ye."
+  ]
+}

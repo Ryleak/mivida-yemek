@@ -3,6 +3,7 @@ import { adresCoz } from './adres';
 import { tarifMakro } from './diyet';
 import { urunler } from './katalog';
 import { oneriler, siteTarifi } from './oneri';
+import { PROTEINLER } from './protein';
 import type { Tarif } from './tarif';
 import {
   CESITLER,
@@ -54,6 +55,14 @@ describe('tarif süzgeci', () => {
     expect(suz({ sure: '15' }).every((o) => o.tarif.sure <= 15)).toBe(true);
     const id = hepsi[3]?.tarif.id ?? '';
     expect(suz({ favori: 'evet' }, [id]).map((o) => o.tarif.id)).toEqual([id]);
+  });
+
+  it('her protein kaynağında doğramadan yapılan çok tarif var', () => {
+    for (const kaynak of Object.keys(PROTEINLER)) {
+      const l = suz({ kolay: 'evet', kaynak });
+      expect(l.every((o) => o.tarif.kolay)).toBe(true);
+      expect(l.length, kaynak).toBeGreaterThanOrEqual(8);
+    }
   });
 
   it('proteine göre sıralar', () => {

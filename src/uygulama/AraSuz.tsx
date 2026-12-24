@@ -13,6 +13,7 @@ import Pencere from './Pencere';
 const BASLIK: Record<SuzgecAnahtari, string> = {
   dolap: 'Mutfağında',
   favori: 'Beğendiklerin',
+  kolay: 'Az malzemeli',
   tur: 'Yemek türü',
   kaynak: 'Protein',
   cins: 'Etin cinsi',
@@ -91,30 +92,34 @@ export default function AraSuz({
           {secili.length > 0 && <b>{secili.length}</b>}
         </button>
       </div>
-      <div class="cipler" role="group" aria-label="Hızlı seçim">
+      <div class="cipler hizli-sec" role="group" aria-label="Hızlı seçim">
         {hizli.map(([k, d]) => cip(k, d, secenekler(k, suzgec)[d] ?? d))}
-        {oburleri.map(({ k, deger, ad }) => (
-          <button
-            key={`${k}:${deger}`}
-            type="button"
-            class="cip"
-            aria-pressed="true"
-            aria-label={`${ad}: kaldır`}
-            onClick={() => suz(suzgecDegistir(suzgec, k, deger))}
-          >
-            {ad}
-            <svg class="carpi" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M6 6l12 12M18 6L6 18" />
-            </svg>
-          </button>
-        ))}
       </div>
+      {oburleri.length > 0 && (
+        <div class="cipler" role="group" aria-label="Öbür seçimlerin">
+          {oburleri.map(({ k, deger, ad }) => (
+            <button
+              key={`${k}:${deger}`}
+              type="button"
+              class="cip"
+              aria-pressed="true"
+              aria-label={`${ad}: kaldır`}
+              onClick={() => suz(suzgecDegistir(suzgec, k, deger))}
+            >
+              {ad}
+              <svg class="carpi" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </button>
+          ))}
+        </div>
+      )}
       {acik && (
         <Pencere
           baslik="Yemekleri süz"
           kapat={() => setAcik(false)}
           tam
-          alt={
+          alt={(kapan) => (
             <div class="ikili">
               <button
                 type="button"
@@ -124,11 +129,11 @@ export default function AraSuz({
               >
                 Temizle
               </button>
-              <button type="button" class="dugme" onClick={() => setAcik(false)}>
+              <button type="button" class="dugme" onClick={kapan}>
                 {sayi > 0 ? `Göster (${sayi})` : 'Uyan yemek yok'}
               </button>
             </div>
-          }
+          )}
         >
           {gruplar.map((k) => {
             const l = Object.entries(secenekler(k, suzgec));

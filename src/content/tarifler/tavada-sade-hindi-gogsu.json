@@ -1,0 +1,37 @@
+{
+  "ad": "Tavada sade hindi göğsü",
+  "ozet": "İnce dilim, altı dakika.",
+  "sure": 12,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "hindi-gogsu",
+      "miktar": 350
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Hindiyi hazırla: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar; dilimlenmiş, 1 cm kalınlıkta satılanı al. Yıkama, kâğıt havluyla kurula. {tuz:3} tuz ve {karabiber:0.5} karabiberi iki yüzüne serp. Dilimlerin biri belirgin kalınsa avucunla bastırıp incelt. Çiğ ete değen tabağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, 20 saniyede dalgalanır.",
+    "İlk yüzü pişir: Dilimleri yan yana koy, 3 dakika dokunma. Kenardan beyazlaşma yukarı doğru yürür, altı altın rengi olur. Sığmayanı ikinci seferde pişir. Et tavadan kolay kalkmıyorsa yarım dakika daha bekle, zorlarsan kabuğu tavada kalır.",
+    "Çevir: Maşayla çevir, 2–3 dakika daha pişir. Hindi yağsızdır; bir dakika fazlası bile kurutur.",
+    "Kontrol et: Kalın dilimi ortadan ayır, içi beyaz ve suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut.",
+    "Limonla bitir: Ateşi kapat. {limon-suyu} limon suyunu ve {su:15} suyu tavaya dök, tortuyu kazı, dilimleri bu suda bir kez çevir. Tabağa al, suyunu üstüne gezdir. Limonlu su kızgın tavada hemen köpürür, yüzünü uzak tut. Birkaç saniyede koyulaşıp etin üstüne tutunur."
+  ],
+  "puf": [
+    "Dilimler kıvrılıyorsa kenarındaki ince zar büzülmüştür; spatulayla yarım dakika bastır.",
+    "Limonu baştan koyma, eti pişmeden sertleştirir ve kızarmasını önler.",
+    "Saklama: Dolapta 3 gün durur. Soğuk yenince daha yumuşaktır, ısıtma kurutur."
+  ]
+}

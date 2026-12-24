@@ -5,6 +5,7 @@
   "porsiyon": 1,
   "ogun": "kahvalti",
   "sekil": "tava",
+  "kolay": true,
   "malzemeler": [
     {
       "urun": "lor",
