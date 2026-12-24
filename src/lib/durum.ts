@@ -49,6 +49,37 @@ export const durumSemasi = z.looseObject({
 });
 export type Durum = z.infer<typeof durumSemasi>;
 
+/** İçinde yazılı bir şey var; boş metin, boş liste ve içi hep boş nesne sayılmaz. */
+const doluMu = (x: unknown): boolean =>
+  typeof x === 'object' && x !== null ? Object.values(x).some(doluMu) : Boolean(x);
+
+/**
+ * Kullanıcının girdiği hiçbir kayıt yok; ayar ve örnek veri kayıt sayılmaz.
+ * `ornek.ts` içindeki bosMu yalnız kurulum yapılmış mı diye bakar; bu ondan sıkıdır.
+ */
+export const bosMu = (d: Durum): boolean =>
+  d.ornek === true ||
+  ![
+    d.stok,
+    d.program,
+    d.gunluk,
+    d.sepet?.elle,
+    d.sepet?.tarifler,
+    d.sepet?.alinan,
+    d.favoriler,
+    d.diyet,
+    d.besin,
+    d.olcumler,
+    d.yemek?.plan,
+    d.yemek?.son,
+    d.istemem,
+    d.favoriUrunler,
+    d.tarifler,
+    d.enAz,
+    d.fiyat,
+    d.harcama,
+  ].some(doluMu);
+
 /** Eski ortak Mivida kaydında olup öteki uygulamalara kalan alanlar. */
 export const YABANCI = {
   durum: [

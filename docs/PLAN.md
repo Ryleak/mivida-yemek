@@ -45,4 +45,5 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Market fiyatı: yaklaşık liste tutarı, haftalık harcama, porsiyon maliyeti
 - [x] Kolay bulma: Tarifler resimli çeşitlerle açılır, süzgeçler tek “Süz” penceresinde, geri hareketi süzgeçten girişe döner; arama yazım hatasını anlar
 - [x] Tariften “Öğüne koy”; Yemek seç’te plana uyan azsa başka yemekler de gelir; Mutfak’ta arama; alışverişte “mutfağa koy” hep görünür
+- [x] Bekleyen değişiklik yoksa öteki cihazın kaydı sormadan alınır (ADR-0013)
 - [ ] Telefonda deneme ve onay
