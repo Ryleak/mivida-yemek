@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Jambonu 1 santim eninde şerit kes, taze soğanı ince doğra.",
-    "Derin tavada tereyağını erit, jambonu 3 dakika, kenarları kızarana kadar çevir, tabağa al.",
-    "Aynı tavaya 450 ml sıcak su koy, kaynat. Erişteyi ekle, orta ateşte karıştırarak 6 dakika pişir.",
-    "Donuk bezelyeyi ekle, 3 dakika daha pişir; erişte yumuşayıp suyun çoğunu çekmeli. Kuru kalırsa az sıcak su kat.",
-    "Kremayı, jambonu ve karabiberi karıştır, 1 dakika ısıt. Taze soğanı serp. Jambon tuzlu olduğundan tuzu en son tadarak ayarla."
+    "Malzemeyi doğra: {dana-jambon} dana jambonu dolaptan çıkar, 1 cm eninde şeritler kes, yapışan dilimleri birbirinden ayır. {taze-sogan} taze soğanı yıka, kökünü kes, ince halkalar doğra. {bezelye} bezelyeyi dondurucuda bırak, çözdürme; çözülen bezelye tencerede ezilir.",
+    "Jambonu kızart: Doğrama biterken 28 cm'lik derin tavayı orta ateşte 2 dakika ısıt, {tereyagi} tereyağını erit. Jambonu yay, 3 dakika arada bir çevir. Kenarları kızarıp hafif kıvrılınca tabağa al. Jambon pişmiş üründür, burada yalnız tadı ve rengi açılır.",
+    "Suyu kaynat: Aynı tavaya {su:450} sıcak su dök, dipteki tortuyu tahta kaşıkla kazı. Ateşi yükselt, fokurdayana kadar 2 dakika bekle. Kaynar su kullan, soğuk suya giren erişte birbirine yapışır. Bu suyu süzmeyeceksin, sosun kendisi olacak.",
+    "Erişteyi pişir: {eriste} erişteyi suya yay, hemen karıştır. Ateşi ortaya indir, kapak kapatmadan 6 dakika pişir; dakikada bir dibini sıyırarak karıştır. Su nişastayla koyulaşır, bu yüzden karıştırmazsan dibi tutar.",
+    "Bezelyeyi ekle: Bezelyeyi donuk hâliyle koy, karıştır. Su yeniden kaynayınca 3–4 dakika daha pişir. Bir erişte ısır; yumuşak ama ortası hafif dişe gelir olmalı. Bezelye parlak yeşil kalmalı. Su erken biterse 3–4 kaşık sıcak su kat, erişte hâlâ sertse 1–2 dakika uzat.",
+    "Sosu bağla: Tavanın dibinde bir parmaktan az su kalınca ateşi kıs. {krema} kremayı, jambonu ve {karabiber:1} karabiberi ekle, 1 dakika karıştır. Sos erişteye ince bir tabaka gibi sarılsın. Suluysa 1 dakika daha pişir, koyuysa 2 kaşık sıcak su kat.",
+    "Tadına bak, tabağa al: Jambon tuzludur, önce tadına bak; eksikse {tuz:1} tuzu ekle. Ocağı kapat, 1 dakika beklet, sos bu sürede yerine oturur. İki tabağa paylaştır, taze soğanı üstüne serp. Beklerse erişte sosu çeker, hemen ye."
+  ],
+  "puf": [
+    "Eriştenin kalınlığı markadan markaya değişir. Paketinde yazan süreden 2 dakika önce tatmaya başla; ev eriştesi daha çabuk pişer.",
+    "Erişteyi önceden yıkama ya da ayrı haşlama. Sosu koyulaştıran, yüzeyindeki nişastadır.",
+    "Kremayı su fokurdarken dökme, kesilir. Ateş kısıldıktan sonra girerse pürüzsüz kalır.",
+    "Saklama: Kapaklı kapta dolaba koy, 1–2 gün içinde ye. Katılaşır; kısık ateşte 3–4 kaşık sıcak suyla, dumanı tütene kadar ısıt."
   ]
 }

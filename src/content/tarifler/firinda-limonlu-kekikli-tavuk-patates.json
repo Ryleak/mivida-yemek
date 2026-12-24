@@ -1,7 +1,7 @@
 {
   "ad": "Fırında limonlu kekikli tavuk, patates",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 42,
+  "sure": 45,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 10 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ve patatesi başlat: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. {patates} patatesi soy, 2 cm'lik küpler doğra, soğuk suda 5 dakika beklet. Su bulanır; giden nişastadır, kalırsa küpler yapışır.",
+    "Kurula ve yağla: Patatesi süz, kâğıt havlunun arasında iyice kurut. Tepsiye pişirme kâğıdı ser. Patatesi üstünde {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır, aralıklı tek sıra yay.",
+    "Patatesi öne al: Fırın ısınınca patatesi 13 dakika tek başına pişir. Göğüs eti 17 dakikada pişer, patates yarım saat ister; bu ara farkı kapatır. Süre dolunca alt yüzleri açık sarı ve kuru olmalı.",
+    "Tavuğu doğra: Patates pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla her yanını kurula. Liflerine dik yönde 3 cm'lik eş küpler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Limonlu sosu yap: Bir kapta {zeytinyagi:5} zeytinyağı, {limon-suyu} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberi çırp. Tavuğu at, çevir. Patatesin süresi dolana kadar üstü kapalı, dolapta dursun; daha uzun bekletmen gerekmez.",
+    "Birlikte pişir: Tepsiyi çıkar, patatesi spatulayla çevirip kenarlara çek. Tavukları ortaya, birbirine değmeden koy. 8 dakika pişir, tavuğu çevir, 8–9 dakika daha pişir. Patatesin köşeleri altın rengi ve sert, tavuğun üstü benek benek kızarmış olmalı.",
+    "Kontrol et, topla: En iri küpü kes; içi bembeyaz, akan suyu berrak olmalı (74 °C). Patatese bıçak batır, ortası direnmemeli. Tavuk piştiyse ama patates sertse tavuğu alıp patatesi 4 dakika daha tut. 2 dakika beklet, tepsideki kekikli yağa bulayıp tabağa al."
+  ],
+  "puf": [
+    "Limonlu sosu patatese dökme. Ekşi sıvı patatesin yumuşamasını geciktirir, yüzünü de ıslatıp kızarmasını önler.",
+    "Patatesi çevirirken kâğıda yapışıyorsa henüz hazır değildir. 2 dakika daha bekle, kabuk bağlayınca kendiliğinden ayrılır.",
+    "Patates yeşermişse ya da filizlenmişse o kısımları kalın kes; geniş bir yeri yeşilse kullanma, acıdır ve dokunur.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. 200 derece fırında 8 dakikada, et dumanı tütene kadar ısıt; patates yeniden kızarır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 22,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "700 ml suyu bulyonla tencerede kaynat. Zencefili rendele, taze soğanı ince doğra, mısırı süz.",
-    "Tavuğu ayrı tahtada 1 santim ince şeritlere kes. Kaynayan suya zencefille birlikte at, kısık ateşte 7 dakika pişir. Tahtayı köpüklü sıcak suyla yıka.",
-    "Bir şeridi kes, içi beyaz olmalı. Mısırı ekle, 3 dakika kaynat.",
-    "Nişastayı 40 ml soğuk suyla aç, karıştırarak dök, 1 dakika koyulaştır.",
-    "Yumurtayı çırp, çorbayı yavaşça döndürürken ince ince akıt, 1 dakika dokunmadan pişir. Susam yağı ve taze soğanla ye. Bulyon tuzlu olduğundan tuzu tadarak at."
+    "Suyu kaynat: Orta boy tencereye {su:700} suyu ve {tavuk-bulyon} tavuk bulyonu koy, yüksek ateşte kaynat; 4–5 dakika sürer. Bulyonu kaşıkla ezip erit. O sırada {zencefil} zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. {taze-sogan} taze soğanı ayıkla, yıka, ince halka doğra.",
+    "Tavuğu şeritle: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1 cm eninde, 4–5 cm boyunda ince şeritler kes; ince kesilen göğüs suda sertleşmeden pişer. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuğu haşla: Kaynayan suya zencefili at, şeritleri birer ikişer bırak ki birbirine yapışmasın. Ateşi kısığa al, 5–6 dakika pişir. Su hafifçe kıpırdasın. Yüzeyde toplanan beyaz köpüğü kaşıkla al, çorba berrak kalır.",
+    "Mısırı ekle: {misir-konserve} konserve mısırı süzgece dök, soğuk suyla durula, süz. En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha bekle. Mısırı ekle, orta ateşte 3 dakika kaynat.",
+    "Çorbayı koyulaştır: {nisasta} nişastayı küçük kâsede {su:40} soğuk suyla topaksız aç. Çorba kaynarken karıştırarak ince ince dök. 1 dakika kaynat; su bulanıklıktan çıkıp parlar ve kaşığın sırtını ince kaplar. Bu koyuluk yumurtanın dibe çökmesini önler.",
+    "Yumurtayı tel tel akıt: {yumurta} yumurtayı bir kâsede çatalla 20 saniye çırp. Ateşi en kısığa al, çorbayı kaşıkla tek yöne yavaşça döndür. Yumurtayı 20–25 santim yukarıdan, çatalın dişleri üzerinden ip gibi akıt. Kaşığı çek, 1 dakika hiç dokunma; teller donsun.",
+    "Tadına bak, bitir: Dipten bir kez yavaşça karıştır. Yumurtada akışkan yer kalmamalı. Ocağı kapat, {susam-yagi} susam yağını gezdir. Bulyon tuzludur; önce tat, düz geliyorsa {tuz:1} tuz at. İki kâseye tavuğu ve mısırı dipten alarak paylaştır, taze soğanı serp."
+  ],
+  "puf": [
+    "Yumurta tel yerine bulut gibi dağıldıysa çorba hızlı kaynıyordu ya da hemen karıştırdın. Tadı aynıdır, bir dahaki sefere ateşi kısıp bekle.",
+    "Nişasta bekleyince dibe çöker. Dökmeden önce kâseyi yeniden karıştır, yoksa dibinde kalır ve çorba sulu olur.",
+    "Susam yağının kokusu kaynarken uçar. Bu yüzden ocak kapandıktan sonra girer.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Kısık ateşte karıştırarak dumanı tütene kadar ısıt; koyulduysa birkaç kaşık sıcak su ekle."
   ]
 }

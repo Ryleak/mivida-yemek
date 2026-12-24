@@ -1,7 +1,7 @@
 {
   "ad": "Ev usulü tavuk burger",
   "ozet": "Tavuk kıyması, bol marul, yoğurtlu sos.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -57,10 +57,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, galeta unu, sarımsak, kimyon ve karabiberle bir dakika yoğur.",
-    "Elini ıslatıp iki köfte yap; ekmekten biraz geniş olsun, pişince toplar. Ortasına parmağınla çukur bas.",
-    "Yağı orta ateşte ısıt. Köfteleri her yüzü 5-6 dakika pişir; içi 74 °C olmalı, pembelik kalmamalı.",
-    "Ekmeğin içini aynı tavada yarım dakika kızart. Yoğurdu hardalla karıştırıp ekmeğe sür.",
-    "Marul, köfte ve domatesi yerleştir, kapat. Bir dakika bekleyince sos ekmeğe oturur."
+    "Sebzeyi ve sosu hazırla: {marul} marulu yıka, bezle kurula. {domates} domatesi yarım santim kalınlığında halkalara kes, kâğıt havluya yatır; suyu ekmeği ıslatmasın. {yogurt} yoğurdu ve {hardal} hardalı küçük bir kâsede çırp, dolaba koy. Bunları çiğ etten önce bitir ki tahta temiz kalsın.",
+    "Harcı yoğur: {sogan} soğanı rendele, avucunda sıkıp suyunu at; sulu harç tavada dağılır. {sarimsak} sarımsağı ez. {tavuk-kiyma} tavuk kıymasını dolaptan şimdi çıkar; soğan, sarımsak, {galeta-unu} galeta unu, {kimyon} kimyon, {karabiber} karabiber ve {tuz:3} tuzla 1 dakika yoğur. Harç elinden topluca ayrılınca dur, uzun yoğrulan tavuk lastikleşir.",
+    "Köfteyi şekillendir: Elini soğuk suyla ıslat, harcı ikiye böl. Her birini 1,5 cm kalınlığında, ekmekten 1 cm geniş bir yuvarlak yap; pişerken toplanıp ekmeğin boyuna iner. Ortasına başparmağınla sığ bir çukur bas, yoksa ortası kubbe gibi kabarır. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tabana yay. Harçtan küçük bir parça değdir; hemen cızırdarsa tava hazırdır.",
+    "Köfteyi pişir: Köfteleri koy, orta ateşte 5–6 dakika oynatma. Kenarı yarıya kadar beyazlayıp altı kahverengi olunca geniş spatulayla tek seferde çevir. Öteki yüzü de 5–6 dakika pişir. Spatulayla bastırma; akan su köftenin yumuşaklığıdır.",
+    "İçini kontrol et, dinlendir: Köftenin yanından ortasına kadar bıçak ucuyla aç; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha tut. Temiz bir tabağa al, 2 dakika beklet; suyu içine geri yayılır.",
+    "Ekmeği kızart: Köfte dinlenirken {hamburger-ekmegi} hamburger ekmeğini aç, kesik yüzünü tavada kalan yağa bastır. Orta ateşte 30–60 saniye, altın rengi olana kadar tut.",
+    "Burgeri kur: Yoğurtlu sosu iki ekmek yüzüne de sür. Alta marulu koy, üstüne köfteyi, sonra domatesi yerleştir; marul köftenin suyunu tutar, alt ekmek dağılmaz. Kapat, avucunla hafifçe bastır, 1 dakika beklet. Ortadan ikiye kesersen yemesi kolay olur."
+  ],
+  "puf": [
+    "Tavuk kıyması danadan yumuşaktır, elinde akar gibi durur. Şekil tutmuyorsa üstünü kapatıp dolapta 10 dakika beklet; galeta unu suyu çeker, harç toparlanır.",
+    "Dışı kararıp içi pembe kalan köftede ateş yüksektir. Ateşi orta-kısığa indir, kapağı kapat; buhar içini yakmadan pişirir.",
+    "Sosu köfteye değil ekmeğe sür. Yağlı ekmek yüzü sosu tutar, sıcak köfteye sürülen yoğurt akıp gider.",
+    "Saklama: Pişmiş köfte dolapta 3 gün durur, dumanı tütene kadar ısıtılır. Çiğ köfteyi aralarına pişirme kâğıdı koyup 1 ay dondurabilirsin; dolapta çözdür."
   ]
 }

@@ -41,10 +41,17 @@
     }
   ],
   "adimlar": [
-    "Rokayı yıka, iyice kurula. Sert bir armut seç, çekirdeğini al, ince dilimle; kararmasın diye limon suyunun yarısını sür.",
-    "Salata kabında kalan limon suyunu, balı ve yağı çırp. Hindi füme ve parmesan tuzludur, tuz ekleme.",
-    "Rokayı ve armudu sosla nazikçe karıştır.",
-    "Hindi fümeyi iri parçalara ayırıp araya kat. Parmesanı soyacakla ince yapraklar halinde üstüne al.",
-    "Fındığı bıçakla iri kır, en son serp ki kıtır kalsın."
+    "Rokayı yıka: {roka} rokayı bol soğuk suda çalkala, elinle sudan çıkar; kum kabın dibinde kalır. Kalın sapları kopar. Temiz bir bezin arasında ya da kurutucuda suyu kalmayana kadar kurula; ıslak yaprağa sos tutunmaz.",
+    "Armudu dilimle: {armut} armudu yıka, kabuğunu soyma. Dörde böl, çekirdek yatağını kes, 3 milim kalınlığında dilimle. {limon-suyu:5} limon suyunu üstüne gezdir, elinle bula; armut havayla kararır, limon bunu geciktirir.",
+    "Sosu çırp: Geniş salata kabına {limon-suyu:10} limon suyunu ve {bal} balı koy, bal eriyene kadar çatalla karıştır. {zeytinyagi} zeytinyağını ince ince dökerken çırp; sos koyulaşıp bulanık bir renk alır. Tuz ekleme, hindi füme ve parmesan yeterli tuzu veriyor.",
+    "Fındığı kır: {findik} fındığı tahtaya koy, geniş bıçağın yanıyla bastırıp ikiye üçe böl. Kenarda beklet; salataya en son girerse kıtır kalır.",
+    "Hindi fümeyi ayır: {hindi-fume} hindi fümeyi dolaptan şimdi çıkar. Pişmiş üründür, ısıtma ve yıkama gerekmez. Dilimleri elinle iki parmak eninde şeritlere ayır, gevşekçe katla; üst üste yapışık kalırsa salatada topak durur.",
+    "Karıştır ve bitir: Rokayı ve armudu sosun olduğu kaba al, iki elinle alttan üste 4–5 kez çevir. Hindi fümeyi araya kat, iki tabağa paylaştır. {parmesan} parmesanı sebze soyacağıyla ince yapraklar hâlinde üstüne kazı, fındığı serp ve hemen ye."
+  ],
+  "puf": [
+    "Armut sapının dibine basınca azıcık esnemeli ama dilimlerken dağılmamalı. Yumuşak armut salatada ezilir, sosu bulandırır.",
+    "Sosu bekletebilirsin, salatayı bekletemezsin. Roka limonla karşılaşınca 10 dakikada söner; karıştırmayı sofraya otururken yap.",
+    "Roka çok acı geldiyse armudu artırmana gerek yok, yaprakları sosla bir kez daha çevir; bal ve yağ acıyı bastırır.",
+    "Saklama: Sosu, kurulanmış rokayı ve hindi fümeyi ayrı kaplarda dolaba koyarsan ertesi gün birleştirirsin. Armudu o anda kes."
   ]
 }

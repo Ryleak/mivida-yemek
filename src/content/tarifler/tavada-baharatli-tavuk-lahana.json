@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Lahanayı incecik şeritler kes, bir tutam tuzla 1 dakika ovala; çabuk yumuşar.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Lahanayı ekle, yüksek ateşte 7 dakika, kenarları kızarana kadar çevir.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Lahanayı ince kes: {lahana} lahananın dıştaki yıpranmış yaprağını at, sert koçanını çıkar. Yıka, suyunu silkele, yarım santim genişliğinde şeritler doğra. {tuz:1} tuz serp, elinle 1 dakika ovala; lifi kırılır, tavada çabuk yumuşar.",
+    "Tavuğu küp doğra: {tavuk-gogsu} tavuk göğsünü dolaptan al, yıkama. Üstünü altını kâğıt havluyla kurula, 3 cm'lik eş küpler kes. Çiğ tavuğun değdiği tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla: Tavuğu bir kaba al. {zeytinyagi:5} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu ve {tuz:1.5} tuzu ekle, her küp kızıla boyanana kadar karıştır. Beklemesi gerekmez, yağ baharatı ete hemen yapıştırır.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Geniş olsun; lahana pişmeden önce çok yer kaplar. Bir küp tavuk değdir, hemen cızırdıyorsa hazırdır.",
+    "Tavuğu kızart: Küpleri aralıklı yay, 3 dakika kımıldatma. Çevir, 5–6 dakika daha, iki dakikada bir döndürerek pişir. En iri küpü kes; ortası beyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Lahanayı kızart: Ovduğun lahananın saldığı suyu avucunda sık. Aynı tavaya {zeytinyagi:3} zeytinyağıyla koy, ateşi orta-yükseğe çıkar. İlk 2 dakika yayıp bekle, sonra 5 dakika çevirerek pişir. Hacmi yarıya inmeli, uçları kahverengileşmeli, sapları hafif diri kalmalı.",
+    "Birleştirip ye: Tavuğu ve tabakta biriken suyunu lahananın üstüne dök. 1 dakika çevir; su dipteki baharatı çözer, lahanaya bulaşır. Tadına bak, tuzu eksikse bir tutam at. Lahanayı tabağa yay, tavuğu üstüne diz."
+  ],
+  "puf": [
+    "Toz biber yüksek ateşte saniyeler içinde yanar ve acılaşır. Tavuk pişerken ateşi ortanın üstüne çıkarma.",
+    "Lahana kızaracağına soluk kalıyorsa sıkılmamıştır ya da fazla karıştırılıyordur. Yay, bir dakika bekle, sonra çevir.",
+    "Sapları hâlâ sertse iki kaşık su at, kapağı 2 dakika kapat, sonra açıp suyunu uçur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada, dumanı tütene kadar ısıtınca lahana yeniden kızarır."
   ]
 }

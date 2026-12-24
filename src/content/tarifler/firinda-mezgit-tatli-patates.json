@@ -3,6 +3,9 @@
   "ozet": "Tek tepside balık ve sebze.",
   "sure": 35,
   "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "mezgit",
@@ -19,17 +22,26 @@
     {
       "urun": "karisik-sebze",
       "miktar": 100
+    },
+    {
+      "urun": "limon",
+      "miktar": 25
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra, yağın yarısı ve tuzla harmanla.",
-    "Pişirme kâğıdı serili tepsiye yay, 15 dakika pişir; daha geç piştiği için önce girer.",
-    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla kurula, kalan yağ ve tuzla ov.",
-    "Balığı ve sebzeyi tepsiye ekle, üst üste gelmesin. 15-20 dakika daha pişir; balığı çevirme.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyorsa hazır. Limonla ye."
+    "Mezgiti çözdür: {mezgit} mezgit filetosu donmuşsa bir gece önceden, tabak içinde dolaba al. Pişirme anına kadar orada kalsın. Karışık sebzeyi ise çözdürme; dondurucudan doğrudan tepsiye girecek.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Geniş bir tepsiye pişirme kâğıdı ser.",
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi soy, 1,5 cm'lik küpler kes. Kabuğu ve eti serttir; önce boyuna ikiye böl, düz yüzünü tahtaya oturt, öyle doğra. Kâğıt havluyla kurula. Tepside {zeytinyagi:3} zeytinyağı ve {tuz:1} tuzla karıştırıp tepsinin bir yarısına aralıklı yay.",
+    "Önden pişir: Isınmış fırının orta rafında 11 dakika pişir. Küplerin kenarı koyulaşmaya başlar, ortası serttir. Tatlı patates şekerlidir, çabuk renk alır; rengine bakıp pişti sanma.",
+    "Balığı hazırla: Bu arada mezgiti dolaptan çıkar, yıkama. Kâğıt havluyla iki yüzüne bastırarak kurula. {zeytinyagi:2} zeytinyağını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi iki yüzüne elinle sür; kâğıt serili tepside bu kadar yağ yeter. Ellerini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi ve balığı ekle: {karisik-sebze} karışık sebzeyi süzgeçte silkele, buz kırıntısı düşsün. Tepsiyi çıkar, patatesi çevir. Sebzeyi boş yarıya ince yay, {tuz:0.5} tuz serp. Balığı patatesle sebzenin arasına koy; sebzenin altına girmesin, eriyen su onu haşlar.",
+    "Birlikte pişir: Orta rafta 12–14 dakika daha pişir. Yedinci dakikada sebzeyi karıştır, balığı çevirme. Sebzenin suyu uçmuş, bezelye ve havuç gibi taneler dumanı tütecek kadar ısınmış olmalı.",
+    "Kontrol et, tabağa al: Balığın en kalın yerine çatal batır; mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C), değilse 2 dakika daha ver. Patatesi çatalla ez, ezilmiyorsa balığı alıp 4 dakika daha tut. Hepsini tabağa al, {limon} limonu üstüne sık."
   ],
-  "ogun": "ana",
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Tepsinin altında su birikiyorsa sebze fazla buzludur. Tepsiyi son 4 dakika üst rafa al, su daha çabuk uçar.",
+    "Tatlı patates beyaz patates gibi çıtır olmaz, içi kremsi kalır. Kıtır olsun diye süreyi uzatırsan şekeri yanıp acılaşır.",
+    "Limonu balık fırından çıkınca sık. Tatlı patatesin şekerini dengeler; atlarsan tabak yavan kalır.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. 180 derecelik fırında ya da kapaklı tavada, dumanı tütene kadar ısıt."
+  ]
 }

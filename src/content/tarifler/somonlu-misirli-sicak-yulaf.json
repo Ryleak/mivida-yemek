@@ -1,9 +1,10 @@
 {
   "ad": "Somonlu mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve somon.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, somonu üstüne ekle ve sıcak ye."
+    "Somonu hazırla: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin kalın yerinde gezdir, ucu batan kılçıkları cımbızla çek. Derisini ve etini kâğıt havluyla bastırarak kurula. Üstünü örtüp dolaba geri koy; tezgâhta bekletmen gerekmez. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {ispanak} ıspanağı bol suda iki kez yıka, kalın saplarını at, silkeleyip iki parmak eninde doğra. {misir-konserve} konserve mısırı süz, soğuk suyla durula. {parmesan} parmesanı ince rendele.",
+    "Somonu tavaya koy: 24–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koyup yay; miktarı bilerek küçük, somon kendi yağını salar. Balığa {tuz:1.5} tuz ve {karabiber:1} karabiber serp, derisi alta gelecek biçimde yatır. 5 dakika oynatma.",
+    "Yulafı aynı anda pişir: Somon tavaya girer girmez küçük tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika, tahta kaşıkla dibini sıyırarak karıştır. Kaşığın arkasında kalan iz yavaşça kapanınca lapa olmuştur; ateşini en kısığa al.",
+    "Somonu çevir: Balığa yandan bak; açık pembe renk kalınlığın üçte ikisine çıktıysa geniş spatulayla bir kez çevir. 2–3 dakika daha pişir. Çatalı en kalın yere sokup hafifçe döndür; et mat pembe olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası koyu ve camsıysa 1–2 dakika daha tut.",
+    "Dinlendir, lapayı bitir: Somonu tabağa al, {limon-suyu} limon suyunu gezdir, 2 dakika beklet. Bu sürede mısırı ve ıspanağı lapaya kat, 1–2 dakika, yapraklar sönene kadar çevir. Tencereyi ocaktan al, parmesanı ve {karabiber:1} karabiberi karıştır. Koyuysa {su:50} sıcak suyla aç.",
+    "Kâseye al: Lapanın tadına bak, eksikse {tuz:0.5} tuz ekle ve kâseye yay. Somonu derisinden ayırıp iri parçalara böl, lapanın üstüne diz. Tabakta kalan limonlu suyu gezdir. Kıtır deriyi seviyorsan ufalayıp en üste serp, hemen ye."
+  ],
+  "puf": [
+    "Tavada biriken turuncu yağı lapaya dökme. Balık kokusu ağır basar, parmesanlı lapa da yağlı gelir; kâğıt havluya emdirip at.",
+    "Somonun yanından beyaz bir sıvı çıkıyorsa ateş fazladır. Zararsızdır; kaşıkla sıyır, ateşi bir kademe kıs.",
+    "Fileto 3 cm'den kalınsa çevirdikten sonra kapağı kapat, 2 dakika ekle. Lapa bu arada katılaşırsa sıcak suyla açılır.",
+    "Artan somon ve lapa ayrı kapaklı kaplarda dolapta 1–2 gün durur. Somonu kısık ateşte, kapağı kapalı ve dumanı tütene kadar ısıt."
   ]
 }

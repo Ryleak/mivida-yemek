@@ -1,7 +1,7 @@
 {
   "ad": "Fırında limonlu kekikli somon, taze fasulye",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 35,
+  "sure": 32,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Fasulyeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Somonu ve fasulyeyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 15 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ve suyu ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser. Orta boy bir tencerede {su:1000} suyu ve {tuz:8} tuzu yüksek ateşte, kapağı kapalı kaynat. İkisi de 10 dakika kadar sürer.",
+    "Fasulyeyi ayıkla: {taze-fasulye} taze fasulyeyi yıka. İki ucunu kır, ucundan tutup yanındaki ipliği aşağı doğru çek; iplik gelmiyorsa fasulye kılçıksızdır. 4–5 cm boyunda böl.",
+    "Fasulyeyi haşla: Su fokurdayınca fasulyeyi at, kapağı açık 7 dakika haşla. Rengi parlak yeşil olur, ısırınca hafif diri kalır. Fasulye çiğ yenmez ve yalnız fırında bu sürede yumuşamaz, bu yüzden haşlamayı atlama. Süz, süzgeçte 1 dakika buharını bırak, kâğıt havluyla kurula.",
+    "Sosu çırp: Fasulye haşlanırken küçük bir kâsede {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi karıştır.",
+    "Somonu hazırla: {somon} somonu dolaptan çıkar, yıkama. Kâğıt havluyla kurula, etin üstünde parmağını gezdirip kalan kılçığı cımbızla çek. Sosu üstüne ve yanlarına sür. Hemen fırına girecek, bekletme. Tabağı ve cımbızı sıcak, köpüklü suyla yıka.",
+    "Tepsiyi doldur, fırınla: Fasulyeyi tepside {zeytinyagi:5} zeytinyağıyla karıştır; haşlama suyundan tuz aldı, ayrıca tuzlama. Tek sıra yay, ortasına somonu derisi altta koy. Orta rafta 12–14 dakika pişir. Yedinci dakikada fasulyeyi çevir, balığı oynatma.",
+    "Kontrol et, tabağa al: Somonun en kalın yerini çatalla arala. Yaprak yaprak ayrılıyor, ortası mat pembeyse hazırdır (63 °C); koyu ve saydamsa 2 dakika daha pişir. Fasulyenin kabuğu yer yer büzülmüş ve kızarmış olmalı. Balığı 2 dakika dinlendir, fasulyenin üstüne koy, kâğıtta kalan limonlu yağı gezdir."
+  ],
+  "puf": [
+    "Fasulyeyi süzünce kurulamayı atlama. Üstünde su kalırsa fırında kızarmaz, solup yumuşar.",
+    "Haşlamayı sabahtan yapabilirsin. Süzdüğün fasulyeyi soğuk sudan geçir, kapaklı kapta dolaba koy, akşam doğrudan tepsiye yay.",
+    "Somonun kuyruk parçası incedir, 9 dakikada pişer. Kalın sırt parçasıyla aynı süreyi verirsen kurur.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Kısık ateşte, kapaklı tavada dumanı tütene kadar ısıt."
   ]
 }

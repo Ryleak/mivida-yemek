@@ -4,6 +4,7 @@
   "sure": 90,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -43,10 +44,20 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tencerede tereyağının üçte biriyle 8 dakika kızart. Soğanı 3 dakika çevir, salçayı ve rendelenmiş domatesi ekle.",
-    "2 su bardağı sıcak su ve tuz koy, kısık ateşte 60 dakika, et dağılacak kadar yumuşayana kadar pişir.",
-    "Patlıcanları bıçakla del, 230 derece fırında 35 dakika közle. Kabuğunu soy, süzgeçte 5 dakika suyunu bırak, ince kıy.",
-    "Kalan tereyağında unu 2 dakika kavur. Soğuk sütü çırparak ekle, 3 dakikada koyulaştır. Patlıcanı ve kaşarı kat, tuzla.",
-    "Püreyi tabağa yay, eti suyuyla üstüne koy."
+    "Eti ve sebzeyi hazırla: {kusbasi} kuşbaşı eti dolaptan çıkar, kâğıt havluyla kurula; 3 cm'den iri parçaları ikiye böl. {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küpler yap. {domates} domatesi ikiye böl, rendenin iri tarafında rendele, kabuğunu at.",
+    "Eti kızart: Geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt. {tereyagi:10} tereyağını koy, köpürünce etin yarısını tek sıra diz. 2 dakika oynatma, sonra 2–3 dakika çevir; her yanı kahverengi olsun. Tereyağı kararmaya başlarsa ateşi ortaya indir. Tabağa al, öbür yarıyı da kızart. Hepsini birden koyarsan et su salar ve grileşir.",
+    "Sosu kur: Ateşi ortaya indir, soğanı aynı tencerede 4–5 dakika, kenarları şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını ekle, 1 dakika kavur. Domatesi kat, dipteki kahverengi tortuyu tahta kaşıkla kazı, 3 dakika pişir.",
+    "Eti kısık ateşe bırak: Eti biriken suyuyla tencereye koy. {su:400} sıcak su, {tuz:5} tuz ve {karabiber:1} karabiber ekle. Kaynayınca ateşi en kısığa al, kapağı kapat, 60–65 dakika pişir. 20 dakikada bir bak; su etin yarısının altına inerse {su:100} sıcak su ekle. Et çatalla bastırınca dağılmalı.",
+    "Patlıcanı közle: Eti kısığa alır almaz fırını alt-üst ayarda 230 dereceye (fanlıda 210) aç. {patlican} patlıcanı yıka, kurula, her birini çatalla 10 yerinden del; delinmeyen patlar. Kâğıt serili tepside, ortanın bir üstündeki rafa ver. Isınma dahil 40–45 dakika, kabuğu kararıp içi çökene kadar tut, yarısında çevir.",
+    "Patlıcanı soy: Patlıcanı 3 dakika ılıt, boydan yar, içini kaşıkla çıkar. Yapışan kabukları ayıkla. Süzgeçte 5 dakika suyunu bırak, sonra tahtada bıçakla ince kıy; püre pürüzsüz değil, lifli olur.",
+    "Unu kavur: Küçük bir tencerede {tereyagi:20} tereyağını kısık-orta ateşte erit. {un} unu ekle, çırpma teliyle 2 dakika kavur. Çiğ un kokusu gitmeli ama rengi açık sarı kalmalı; koyulaşırsa püre esmer olur.",
+    "Beğendiyi bağla: {sut} soğuk sütü üç seferde ekle, her seferinde topak kalmayana kadar çırp. 3–4 dakikada muhallebi gibi koyulaşır. Patlıcanı kat, 3 dakika daha karıştırarak ısıt. Ocaktan al, {kasar} kaşarı rendeleyip ekle, {tuz:3} tuz at, peynir eriyene kadar karıştır.",
+    "Kıvama bak, tabağa al: Beğendi kaşıktan ağır ağır düşmeli. Katıysa {su:30} sıcak su kat, cıvıksa 2 dakika daha karıştırarak pişir. Etin suyu bolsa kapağı açıp 3–4 dakika kaynat. Beğendiyi dört tabağa yay, ortasını çukurlaştır, eti sosuyla ortasına koy."
+  ],
+  "puf": [
+    "Un topaklandıysa tencereyi ateşten çek, sütün kalanını eklemeden önce hızla çırp. Kaybolmazsa süzgeçten geçir, sonra patlıcanı kat.",
+    "Et sertse ateşi yükseltme; hızlı kaynayan et daha da sıkılaşır. Kısık ateşte 15–20 dakika daha tut.",
+    "Beğendiyi en sona bırak. Bekleyince katılaşır; katılaştıysa kısık ateşte 1–2 kaşık sütle çırparak aç.",
+    "Saklama: Et kapaklı kapta dolapta 3 gün, beğendi 2 gün durur. İkisini ayrı kaplarda sakla, ayrı ısıt."
   ]
 }

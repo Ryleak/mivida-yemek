@@ -1,7 +1,7 @@
 {
   "ad": "Tavada baharatlı hindi dürüm",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 24,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Hindiyi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Hindiyi geri koy, birlikte 1 dakika ısıt.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Kabağı ve biberi doğra: {kabak} kabağı yıka, iki ucunu kes, kabuğunu soyma; kabuk dağılmasını önler. 5 cm boyunda, 1 cm kalınlığında çubuklar yap. {kapya-biber} kapya biberin çekirdeğini ayır, aynı kalınlıkta şerit kes. Uzun parça dürümden düşmez.",
+    "Hindiyi ince kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1 cm kalınlığında şeritler kes; dürümde kalın et ısırınca bütün hâlde çekilir. {tuz:1.5} tuzla bula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatı ez: Küçük bir kapta {kirmizi-toz-biber} kırmızı toz biberi, {kimyon} kimyonu, {sarimsak-tozu} sarımsak tozunu ve {su:30} suyu karıştır, akıcı bir macun olsun. Kuru toz biber kızgın tavada saniyeler içinde kararır; su onu korur.",
+    "Hindiyi kızart: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy, ateşi orta-yükseğe çıkar. Yağ dalgalanınca şeritleri tek sıra yay, 2–3 dakika oynatma. Altı altın rengi olunca çevir, 2 dakika daha pişir, tabağa al.",
+    "Sebzeyi yüksek ateşte çevir: Aynı tavaya {zeytinyagi:4} zeytinyağını, kabağı ve biberi koy, ateşi yükselt. 2 dakika dokunma, sonra 3 dakika çevir. Kabağın kenarları kahverengi benek almalı, ortası diri kalmalı. {tuz:1} tuzu en sonda at; erken atarsan kabak su salar.",
+    "Baharatla birleştir: Ateşi ortaya indir, hindiyi suyuyla geri koy, baharat macununu dök. 1–2 dakika karıştır; baharat ete yapışsın, dipte su kalmasın. En kalın şeridi kes, içi beyaz ve suyu berrak olmalı (74 °C). Harcı tabağa al.",
+    "Lavaşı ısıt ve sar: Tavayı kâğıt havluyla sil, {lavas} lavaşı orta ateşte her yüzü 15 saniye ısıt; soğuk lavaş sararken çatlar. Tezgâha ser, harcı ortasına uzun bir şerit gibi diz, alttan üç parmak boş bırak. Alt ucu harcın üstüne katla, bir yandan sıkıca yuvarla. İkiye kesip hemen ye."
+  ],
+  "puf": [
+    "Dürümün altı ıslanıyorsa kabak sulu kalmıştır. Harcı lavaşa koymadan önce delikli kaşıkla al, suyu tavada kalsın.",
+    "Baharat dibe yapışıp koyulaşırsa hemen 1 kaşık su kat ve kazı. Siyaha dönmüşse acıdır, o kısmı karıştırma.",
+    "Lavaşı ocakta uzun tutma. 15 saniyeyi geçince kurur, sararken kırılır; kuruduysa üstüne ıslak elini gezdirip temiz bezin altında 1 dakika beklet.",
+    "Saklama: Yalnız harcı sakla, dolapta kapaklı kapta 3 gün durur. Sarılmış dürüm bekleyince hamurlaşır; harcı dumanı tütene kadar ısıtıp taze lavaşa sar."
   ]
 }

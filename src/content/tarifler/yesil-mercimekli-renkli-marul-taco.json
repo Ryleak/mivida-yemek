@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı yeşil mercimek.",
-  "sure": 23,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; mercimeği en üste koy. Elinle katlayıp ye."
+    "Mercimeği süz ve kurut: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece dök, köpüğü gidene kadar soğuk suyla durula. Süzgeci silkele, mercimeği kâğıt havluya yayıp üstüne hafifçe bastır. Islak mercimek tavada kızarmaz, lapa olur. Kuru mercimekten kendin haşlayacaksan bir gün önce haşla, dağılmadan, dişe gelirken al.",
+    "Lahanayı ov: {kirmizi-lahana} kırmızı lahanayı bıçakla olabildiğince ince, tel gibi kıy. {limon-suyu:6} limon suyu ve {tuz:0.5} tuzla 1 dakika, parmaklarının arasında ezerek ov. Pembeleşip gevşeyince kenara al; asit çiğ lahananın sertliğini kırar.",
+    "Marulu ve mısırı hazırla: {marul} marulun çanak biçimli 4–5 iç yaprağını bütün ayır, yıka, iki yüzünü kâğıt havluyla kurula. {misir-konserve} konserve mısırı süz, durula, süzgeçte suyunu bıraksın.",
+    "Mercimeği tavada ısıt: 26 cm'lik yapışmaz tavayı orta ateşte 1,5 dakika ısıt; bir damla su cızırdamalı. {zeytinyagi} zeytinyağını koy, yayılınca mercimeği tek kat dök. 2 dakika dokunma, sonra spatulayla alttan çevirerek 2 dakika daha tut. Taneler matlaşır, bazılarının kabuğu çatlayıp çıtırlaşır. Sıçrarsa ateşi biraz kıs.",
+    "Kimyonu ekle: {kimyon} kimyonu ve {tuz:0.5} tuzu mercimeğin üstüne serp, 30 saniye çevir; kokusu çıkınca ocağı kapat. Kimyonu baştan koyarsan yanar, acılaşır. {limon-suyu:6} limon suyunu gezdir, karıştır, tavada 2 dakika ılısın. Kaynar mercimek marulu pörsütür.",
+    "Avokado sosunu çırp: Mercimek ılınırken {avokado} avokadoyu çatalla ez; bu, orta boy bir avokadonun dörtte biridir. {yogurt} yoğurdu, {limon-suyu:6} limon suyunu ve {tuz:0.5} tuzu ekle, pürüzsüze yakın olana kadar 30 saniye çırp.",
+    "Doldur ve katla: Yaprakları tabağa diz, her birinin ortasına bir kaşık sos sür. Lahanayı ve mısırı paylaştır, ılık mercimeği en üste koy. Sos altta kalınca mercimek ona yapışır ve ısırınca dökülmez. Uzunlamasına katla, bekletmeden ye."
+  ],
+  "puf": [
+    "Mercimek tavada lapa olduysa çok ıslaktı ya da fazla karıştırıldı. Çatalla büsbütün ez, sosun üstüne sür; tadı aynı kalır, dökülmesi de azalır.",
+    "Konservenin tuzu markaya göre değişir. Duruladıktan sonra bir tane tat; tuzluysa tavaya koyacağın tuzu atla.",
+    "Marul çok yumuşaksa yaprakları buzlu suda 5 dakika tut, sonra kurula; dirileşir ve katlarken yırtılmaz.",
+    "Artan mercimek ve lahana ayrı kapaklı kaplarda dolapta 3 gün durur. Avokado sosu kararır, onu yalnız yiyeceğin kadar yap."
   ]
 }

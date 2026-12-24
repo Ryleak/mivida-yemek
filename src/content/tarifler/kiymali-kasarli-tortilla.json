@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı kaşarlı tortilla",
   "ozet": "Katla, bastır, kızart.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Biberi küçük küp doğra, kaşarı rendele, mısırı süz.",
-    "Kıymayı kızgın tavada yağsız 5 dakika kavur. Biberi, mısırı, kimyonu, pul biberi ve tuzu ekle, 2 dakika çevir, tabağa al.",
-    "Tortillayı tavaya ser. Yarısına kaşarın yarısını, kıymayı, kalan kaşarı yay, öbür yarısını üstüne kapat.",
-    "Orta ateşte bastırarak her yüzünü 1-2 dakika kızart. Peynir eriyince al, 1 dakika bekleyip üçgen kes."
+    "Malzemeyi hazırla: {kapya-biber} kapya biberin çekirdeğini çıkar, yarım santimlik küp doğra; iri parça tortillayı deler. {kasar} kaşarı rendele, ikiye ayır. {misir-konserve} konserve mısırı süzgece al, soğuk sudan geçir, iyice süz.",
+    "Tavayı ısıt: Son işi yaparken 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Yağ koyma; tortillanın çıtır olması için tava kuru kalmalı.",
+    "Kıymayı kavur: Kıymayı tavaya yayıp bastır, ateşi orta-yükseğe çıkar, 2 dakika dokunma. Altı renk alınca küçük küçük ufala, 3 dakika daha çevir. Pembe yer kalmamalı (71 °C), su uçmuş olmalı. Elini sıcak, köpüklü suyla yıka.",
+    "Biberi ve baharatı kat: Kapya biberi, mısırı, {kimyon} kimyonu, {pul-biber} pul biberi ve {tuz:1} tuzu ekle. 2 dakika çevir; biber yumuşasın, harç kuru dursun. Tuz az tutuldu, kaşar da tuzludur. Harcı tabağa al.",
+    "Tortillayı doldur: Tavayı kâğıt havluyla sil, ateşi orta-kısığa indir, {tortilla} tortillayı ser. Yarısına kaşarın ilk payını, üstüne harcı, en üste kalan kaşarı yay; kenarda bir parmak boşluk bırak. Alttaki ve üstteki peynir eriyince iki yüzü birbirine yapıştırır. Boş yarıyı üstüne kapat.",
+    "Bastırarak kızart: Spatulayla hafifçe bastır, 2 dakika pişir. Altı altın benekli olunca spatulayı altına sok, açık ağzı yukarıda kalacak biçimde çevir, öbür yüzünü 1–2 dakika kızart. Kenardan peynir ipliklenince hazırdır.",
+    "Beklet ve kes: Tahtaya al, 1 dakika beklet. Hemen kesersen erimiş kaşar bıçakla birlikte dışarı akar; biraz koyulaşınca içinde kalır. Keskin bıçakla üç üçgene böl, sıcak ye."
+  ],
+  "puf": [
+    "Ateş yüksekse tortilla 1 dakikada kararır, peynir sert kalır. Dışı hızlı kızarıyorsa ateşi kıs, kapağı 1 dakika kapat.",
+    "Harç sulu kalırsa tortilla ıslanıp yırtılır. Mısırı iyi süz, harcı tabağa almadan önce dipteki suyu uçur.",
+    "Çevirirken içi dökülüyorsa fazla doldurmuşsundur. Dökülen harcı kenara topla, tortillanın yanında ye.",
+    "Saklama: Harcı kapaklı kapta dolapta 3 gün tut. Dumanı tütene kadar ısıt, tortillayı yiyeceğin zaman doldur; kızarmış hâli bekleyince lastikleşir."
   ]
 }

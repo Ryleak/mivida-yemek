@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kavurma",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Karalahananın kalın sapını çıkar, yaprakları yıka, üst üste koyup ince ince kıy. Soğanı doğra, fasulyeyi süzüp durula.",
-    "Isıtıcıda kaynattığın suyu tencereye al, karalahanayı 4 dakika haşla, süz.",
-    "Kavurmayı aynı tencerede 2 dakika erit, fazla yağını al. Soğanı ekle, 3 dakika çevir.",
-    "Karalahanayı, fasulyeyi, pul biberi ve 300 ml sıcak suyu kat, kapaklı 10 dakika pişir.",
-    "Mısır ununu serpip karıştır, 4 dakika daha kaynat, suyu bağlansın. Kavurma tuzunu verir, önce tat."
+    "Karalahanayı kıy: Isıtıcıda su kaynat. {karalahana} karalahanayı yaprak yaprak yıka. Ortadaki kalın damarı bıçakla iki yanından kesip çıkar; pişse de odun gibi kalır. Yaprakları üst üste koy, rulo yap, yarım santim genişliğinde şeritler kes. İnce kıyılan yaprak bu sürede yumuşar.",
+    "Karalahanayı haşla: {su:1500} kaynar suyu ve {tuz:5} tuzu orta boy tencereye koy, karalahanayı at. Kapağı açık, yüksek ateşte 5 dakika haşla. Sert ve buruk tadı suya geçer, rengi koyu yeşile döner. Süzgece dök, kaşıkla bastırıp suyunu çıkar. Isıtıcıyı yemeğin suyu için yeniden doldur.",
+    "Kavurmayı erit: Lahana haşlanırken {kavurma} kavurmayı dolaptan çıkar, 2 cm'lik lokmalara ayır. 24 cm'lik kalın tabanlı ikinci tencereye soğukken koy, orta ateşte 2–3 dakika ısıt. Donmuş yağ çözülüp şeffaflaşınca 1 yemek kaşığı bırak, fazlasını kaşıkla bir kâseye al. Kavurma erirken {sogan} soğanı yarım santimden küçük küp doğra.",
+    "Soğanı çevir: Lahanayı beklemeden soğanı kavurmanın yanına ekle. Orta ateşte 3 dakika, şeffaflaşana kadar karıştır. {pul-biber-aci} acı pul biberi at, 15 saniye çevir, yanmadan lahanayı ekle.",
+    "Fasulyeyle pişir: {fasulye-konserve} konserve kuru fasulyeyi süz, köpüğü bitene kadar durula, tencereye koy. {su:300} sıcak suyu ekle, kaynat. Kapağı kapat, kısık-orta ateşte 10–12 dakika pişir. Bir şeridi ısır; diri ama kolay çiğnenir olmalı.",
+    "Mısır ununu aç: Bu arada {misir-unu} mısır ununu küçük kâsede {su:60} soğuk suyla topak kalmayana kadar karıştır. Kuru serpersen kaynar suda hemen topaklanır, içi un kalır.",
+    "Suyunu bağla: Mısır unlu suyu ince ince dökerken öbür elinle karıştır. Kapağı açık, kısık ateşte 5 dakika kaynat, dibinden sık sık karıştır. Suyu koyulaşıp lahanaya yapışmalı, çiğ mısır tadı kalmamalı. Çok koyulaştıysa 3–4 kaşık sıcak su kat.",
+    "Tadına bak: Kavurma ve konserve fasulye tuzludur, tuzu ancak şimdi, tattıktan sonra ayarla. Etin ortasından dumanı tütmeli. Ocağı kapat, 1–2 dakika beklet, derin tabağa et üstte kalacak biçimde al."
+  ],
+  "puf": [
+    "Kışın geç toplanan iri yapraklar serttir. 10 dakika sonunda çiğnenmiyorsa mısır ununu koymadan 5–10 dakika daha pişir; un girince dibi tutar.",
+    "Haşlama suyunu yemeğe koyma. Karalahananın burukluğu ve koyu rengi o suya geçer.",
+    "Mısır unu topaklandıysa topakları tencerenin kenarında kaşıkla ez, 2 kaşık sıcak suyla aç.",
+    "Saklama: Dolapta kapaklı kapta 2–3 gün durur, ertesi gün koyulaşır. Yarım çay bardağı suyla, dumanı tütene kadar ısıt."
   ]
 }

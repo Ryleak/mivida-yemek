@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu bulgur pilavı",
   "ozet": "Tek tencere.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 2 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Soğanı ince doğra, domatesi rendele.",
-    "Tencerede yağı ısıt, tavuğu 5 dakika, her yanı beyazlayana kadar çevir.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Domatesi ekle, 2 dakika pişir. Bulguru ekle, 1 dakika çevir.",
-    "450 ml sıcak su ve tuzu ekle. Kaynayınca kapağı kapat, en kısık ateşte 15 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, 10 dakika demlendir."
+    "Tavuğu küp doğra: {tavuk-gogsu} tavuk göğsünü pişirmeden hemen önce dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes. Küçük kesersen pilavın altında 12 dakikada kupkuru olur. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu mühürle: 24–26 cm'lik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:10} zeytinyağını koy, dalgalanınca tavuğu tek sıra yay. 2–3 dakika dokunma, altı sararınca çevir, 2 dakika daha tut. {tuz:2} tuzu serp, tabağa al. İçi çiğdir, bulgurun buharında tamamlanacak.",
+    "Sebzeyi hazırla: Tavuk kızarırken temiz bir tahtada {sogan} soğanı yarım santimden küçük küpler hâlinde doğra. {domates} domatesi rendele, elinde kalan kabuğu at.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, tencereye {zeytinyagi:5} zeytinyağını ve soğanı koy, 3 dakika çevir. Soğanın suyu dipteki kahverengi tortuyu çözer, spatulayla kazı. {domates-salcasi} domates salçasını ekle, 1 dakika kavur.",
+    "Domatesi ve bulguru ekle: Domatesi koy, 2 dakika kaynat. {bulgur} pilavlık bulguru yıkamadan ekle, 1 dakika çevir; taneler kırmızıya boyanıp parlasın.",
+    "Suyu ve tavuğu koy: {su:450} kaynar suyu, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle, bir kez karıştır. Tavuğu tabakta biriken suyuyla bulgurun üstüne dağıt, kaşıkla hafifçe batır. Dibe inmesin; altta kalan tavuk hem kurur hem yapışır.",
+    "Kapalı pişir: Kaynayınca kapağı kapat, en kısık ateşte 13 dakika pişir, kapağı açma. Sonra en iri tavuk parçasını kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ya da dipte su varsa kapağı kapatıp 2–3 dakika daha tut.",
+    "Demle ve kabart: Ocağı kapat, kapağın altına kâğıt havlu ser, 10 dakika beklet. Hem bulgur kalan nemi çeker hem tavuk suyunu toplar. Çatalla alttan üste kabart, tavukları her tabağa eşit paylaştır."
+  ],
+  "puf": [
+    "Tavuğu iki kez pişiriyor gibi görünüyorsun ama ilk kızartma lezzet içindir. Kızarmadan suya giren göğüs haşlanmış ve soluk olur.",
+    "But kullanırsan 4 dakika fazladan kızart. But daha geç pişer ama pilavın altında kurumaz.",
+    "Pilav diri kaldıysa üç kaşık kaynar su serp, kapağı kapat, en kısık ateşte 3 dakika tut. Suyu bir yere değil, her yere serp.",
+    "Soğuyunca, en geç 2 saat içinde dolaba koy, 2 gün içinde ye. Isıtırken iki kaşık su ekle; tavuğun ortası da dumanı tütecek kadar ısınsın."
   ]
 }

@@ -1,9 +1,11 @@
 {
   "ad": "Tek tencerede tavuklu makarna",
   "ozet": "Tek kap, yüksek protein.",
-  "sure": 22,
+  "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 2 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Biberi küçük doğra.",
-    "Geniş tencere ya da derin tavada yağı yüksek ateşte ısıt, tavuğu 5 dakika her yanı kızarana kadar çevir.",
-    "Biberi ekle, 2 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Makarnayı, 450 ml sıcak suyu ve tuzu ekle.",
-    "Kaynayınca kısık-orta ateşte, ara ara karıştırarak 12 dakika, su çekilip makarna yumuşayana kadar pişir.",
-    "Bir tavuk parçasını kes: içi bembeyaz olmalı."
+    "Suyu ve biberi hazırla: {su:450} suyu su ısıtıcısında kaynamaya bırak; makarna sıcak suyla buluşursa tencere soğumaz. {biber} yeşil biberin sapını ve çekirdeğini çıkar, 1 cm'lik parçalar doğra.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Kabı kızdır: Kapağı olan 28 cm'lik derin tavayı ya da geniş tencereyi orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay.",
+    "Tavuğu kızart: Küpleri tek sıra yay, 2 dakika oynatma, çevir, 2 dakika daha kızart. Temiz bir tabağa al. Ortası çiğ kalsın; makarnayla baştan kaynarsa 12 dakikada kupkuru olur, bu yüzden sona doğru geri dönecek.",
+    "Biberi ve salçayı kavur: Ateşi ortaya indir, aynı kaba biberi koy, 2 dakika çevir. {domates-salcasi} domates salçasını ekle, kaşıkla ezerek 1 dakika kavur; rengi koyulaşsın, çiğ kokusu gitsin.",
+    "Makarnayı pişir: {makarna} makarnayı ekle; burgu ya da kalem gibi kısa bir çeşit seç. Kaynar suyu, {tuz:4} tuzu ve {karabiber:0.5} karabiberi koy, dibini kazıyarak karıştır. Kaynayınca ateşi kısık-ortaya al, kapağı aralık kapat. 8 dakika pişir, 2 dakikada bir alttan karıştır; az suda pişen makarna dibe kolay yapışır.",
+    "Tavuğu geri koy: Tavuğu biriken suyuyla ekle, kapak aralık 3–4 dakika daha pişir. Bir makarna ısır; ortası hafif diri olmalı. Su bittiyse ve makarna hâlâ sertse 3–4 kaşık sıcak su ekle, 2 dakika daha tut.",
+    "Kontrol et, dinlendir: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Ocağı kapat, kapağı kapalı 2 dakika beklet. Dipteki nişastalı su koyulaşıp makarnayı sarar. Karıştır, tabaklara al."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Bu makarna süzülmez. Suda kalan nişasta sosu bağlar; suyu baştan fazla koyarsan sos yerine çorba olur.",
+    "Uzun makarna kullanacaksan ortadan ikiye kır, yoksa suyun dışında kalan uçlar çiğ kalır.",
+    "Sulu kaldıysa kapağı aç, orta ateşte 1–2 dakika karıştırarak kaynat. Dinlenince biraz daha koyulaşacağını hesaba kat.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur, makarna suyu çeker. 3–4 kaşık suyla, dumanı tütene kadar karıştırarak ısıt."
+  ]
 }

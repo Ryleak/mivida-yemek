@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Kılçığı alınmış uskumru filetolarını kurula, yağla sil, tuzla.",
-    "Filetoları derisi üstte, tek kat koy. 2 santim kalınlıkta fileto için 8 dakika pişir.",
-    "Soğanı ince dilimle, sumakla ov. Domatesi dilimle, ekmeği boyuna aç.",
-    "Balığın en kalın yeri çatalla lif lif ayrılmalı, içi opak olmalı. Kalan kılçıkları ayıkla.",
-    "Ekmeği sepette 1 dakika ısıt. Marul, domates, soğan ve balıkla doldur, limonu sık."
+    "Sumaklı soğanı hazırla: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. {kirmizi-sogan} kırmızı soğanı kâğıt gibi ince yarım ay doğra. {sumak} sumak ve {tuz:0.5} tuzla parmaklarının arasında 30 saniye ov, bir kenara bırak. Balık pişene kadar yumuşar, acısı gider.",
+    "Uskumruyu ayıkla: {uskumru} uskumru filetosunu dolaptan pişireceğin an çıkar, yıkama. Kâğıt havluyla iki yüzünü kurula. Parmağını ortadaki çizgide gezdir; sıra hâlindeki kılçıkları cımbızla, kafa yönüne doğru çek. Derisine 2 cm arayla sığ çizikler at.",
+    "Yağla, tuzla: {zeytinyagi:4} zeytinyağını filetoların derisine sür, {tuz:2.5} tuzu iki yüzüne serp. Uskumru kendi yağını salar, fazlası duman yapar. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Balığı pişir: Filetoları sepete derisi üstte, tek kat koy. 200 derecede 8–9 dakika pişir, çevirme. Deri kabarıp yer yer kahverengi olmalı. Fileto 1,5 santimden inceyse 6. dakikada bak.",
+    "İç malzemeyi hazırla: Balık pişerken {domates} domatesi yarım santim kalınlığında dilimle. {marul} marulu yıka, kurula, elinle kopar. {ekmek} ekmeği iki kişilik ayır: somunsa ikiye kesip yanından aç, dilimse karşılıklı eşle. {limon} limonu dilim kes.",
+    "Kontrol et, ekmeği ısıt: Balığın en kalın yerini çatalla arala; mat olmalı, yaprak yaprak ayrılmalı (63 °C). Değilse 2 dakika daha tut. Balığı tabağa al. Ekmeği kesik yüzü üstte sepete koy, 1 dakika ısıt; dibine akan balık yağı ekmeğe koku verir.",
+    "Doldur: Balıkta kalan kılçığa son kez parmakla bak. Ekmeğe önce marulu, sonra domatesi, balığı ve sumaklı soğanı koy. Limonu balığın üstüne sık, ekmeği kapatıp avucunla hafifçe bastır. Marul altta kalınca ekmek ıslanmaz."
+  ],
+  "puf": [
+    "Deriyi üste koymanın nedeni sıcak havanın yukarıdan gelmesidir. Alta gelirse kendi yağında yumuşar, çekilmesi zor bir zar olur.",
+    "Balık kokusu kalmasın diye sepeti daha ılıkken sıcak, köpüklü suda beklet. Kuruyan yağ sonra çıkmaz.",
+    "Bütün uskumru aldıysan balıkçıya iki fileto çıkarttır, orta kılçık çizgisini de kestir. Evde yapmak 10 dakikadan uzun sürer.",
+    "Sandviçi bekletme, ekmek yumuşar. Artan balığı kapaklı kapta dolapta 1 gün tut, soğuk olarak marulla ye."
   ]
 }

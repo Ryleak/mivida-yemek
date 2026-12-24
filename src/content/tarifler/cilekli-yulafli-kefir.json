@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,9 +25,15 @@
     }
   ],
   "adimlar": [
-    "Yulafı blenderda tek başına toz haline getir, içecek pütürlü olmaz.",
-    "Kefiri ve balı ekleyip karıştır, 2 dakika beklet; yulaf şişer.",
-    "Donuk çileği ekle, pürüzsüz olana kadar bir dakika çalıştır. Blender zorlanırsa biraz su ver.",
-    "Hemen iç, bekledikçe koyulaşır. Koyu bırakırsan kaşıkla da yenir."
+    "Yulafı toz yap: {yulaf} yulafı kuru blender haznesine koy, kapağı kapat, 20–30 saniye çek. Pudra gibi ince olmalı. Yulaf sıvıyla birlikte girerse bıçaktan kaçar, içecekte pütür kalır.",
+    "Kefirle şişir: {kefir} kefiri dolaptan çıkar, şişesini çalkala, yulafın üstüne dök. {bal} balı ekle, 10 saniye çalıştır. Kapağı kapalı 2 dakika beklet; yulaf sıvıyı çeker, içecek koyulaşır ve çiğ yulaf tadı azalır.",
+    "Çileği hazırla: Bu sırada {donuk-cilek} donuk çileği dondurucudan çıkar, çözdürme. Birbirine yapışan taneleri ayır, çok iri olanları büyük bıçakla ikiye böl. İçeceği buz koymadan soğutan ve koyultan şey çileğin donuk olmasıdır.",
+    "Pürüzsüz çek: Çileği hazneye at, 45–60 saniye yüksek hızda çalıştır. Rengi her yerde aynı pembe olunca ve bıçağın sesi düzelince tamamdır. Bıçak boşa dönerse durdur, kaşıkla bastır, {su:30} soğuk su ekleyip yeniden çalıştır.",
+    "Bardağa al: Büyük bir bardağa dök ve hemen iç; yulaf sıvıyı çekmeye devam eder, 10 dakika sonra iyice koyulaşır. Koyu seversen suyu hiç ekleme, kâseye alıp kaşıkla ye."
+  ],
+  "puf": [
+    "Hazneyi yulaftan önce kurula. Islak haznede yulaf dibe hamur gibi yapışır, toz olmaz.",
+    "Ekşi geldiyse sebebi kefirdir; bekledikçe ekşir. Yeni açılmış kefirle içecek daha yumuşak olur.",
+    "Saklama: Kapaklı şişede dolapta 1 gün durur. Koyulaşır ve ayrışır; içmeden önce 2 kaşık suyla kuvvetlice çalkala. Bal olduğu için 1 yaşından küçük bebeğe verme."
   ]
 }

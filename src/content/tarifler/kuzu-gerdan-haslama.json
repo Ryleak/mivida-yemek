@@ -1,9 +1,10 @@
 {
   "ad": "Kuzu gerdan haşlama",
   "ozet": "Ucuz parça, dolu tat.",
-  "sure": 130,
+  "sure": 140,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuzu-gerdan",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Gerdanı soğuk suyla tencereye koy, kaynayınca 3 dakika tut, suyu dök, eti durula; suyu berrak olur.",
-    "Üstünü geçecek kadar temiz sıcak su, bütün soğan ve defne koy. Kısık ateşte 90 dakika pişir.",
-    "İri doğranmış patates, havuç ve tuzu ekle, 25 dakika daha pişir.",
-    "Üstte biriken yağın fazlasını kaşıkla al. Ezilmiş sarımsak ve limon suyunu kat, maydanozla ye."
+    "Gerdanı ön haşla: {kuzu-gerdan} kuzu gerdanı kasapta 3–4 cm kalınlığında halka kestir. Dolaptan çıkar, yıkama. 26 cm'lik derin tencereye koy, {su:2000} soğuk su ekle, yüksek ateşte kaynat. Kaynayınca 3 dakika tut. Gerdan kemikli ve kanlı bir parçadır; bu ilk su kanı, kemik kırığını ve ağır kokuyu alır.",
+    "Süz ve durula: Isıtıcıda temiz su kaynat. İlk suyu lavaboya dök, gerdanı ılık akan suda durula; kemik aralarındaki kırık parçaları parmağınla yokla, çıkar. Tencerenin kenarındaki köpüğü sil. {sogan} soğanı soy, bütün bırak.",
+    "Yeni suyla kaynat: Gerdanı tencereye geri koy, soğanı, {defne} defneyi ve {su:1800} kaynar suyu ekle. Su etin üstünü 2 cm geçsin. Orta ateşte kaynat, çıkan son köpüğü de al.",
+    "Kısık ateşte pişir: Ateşi en kısığa al, kapağı 1 cm aralık bırak, 90 dakika pişir. Su sessizce kıpırdamalı. Yarım saatte bir bak; etin üstü açıkta kaldıysa bir çay bardağı sıcak su ekle.",
+    "Sebzeyi doğra ve ekle: Son 10 dakikada {patates} patatesi ve {havuc} havucu soy. Patatesi 4 cm'lik parçalara böl, havucu 2 cm kalınlığında yuvarlak kes. {tuz:11} tuzla birlikte tencereye kat, kısık-orta ateşte, kapağı kapalı 25 dakika pişir. Et kemikten çatalla itince ayrılmalı, patates ezilmeden bölünmeli. Et direniyorsa sebzeyi çıkar, eti 15 dakika daha pişir.",
+    "Yağını al: Ocağı kapat, 2 dakika bekle; yağ yüzeyde toplanır. Tencereyi hafif eğip kaşıkla üstteki saydam yağın çoğunu al, yüzeyde birkaç damla kalsın yeter. Soğanı ve defneyi çıkar, tatlarını verdiler.",
+    "Sarımsağı ve limonu kat: {sarimsak} sarımsağı soyup ez, {limon-suyu} limon suyu ve bir kepçe sıcak et suyuyla karıştır, tencereye dök. {karabiber:1} karabiber at, tuzuna bak. {maydanoz} maydanozu kıy.",
+    "Tabağa al: Gerdan parçalarını derin tabaklara koy, sebzeyi çevresine diz, sıcak suyunu gezdir, maydanozu serp. Yerken küçük boyun kemiklerine dikkat et."
+  ],
+  "puf": [
+    "Bütün gerdan bu sürede ortasına kadar yumuşamaz. Halka kestiremediysen kısık ateşteki pişmeyi 45 dakika uzat, sebzeyi yine en sona bırak.",
+    "Düdüklüde ön haşlamadan sonra düdük çıkınca 35 dakika yeter; sebzeyi kapağı açınca ekleyip normal pişir.",
+    "Çok yağlı geldiyse yemeği bir gece dolapta tut. Yağ üstte beyaz bir kapak gibi donar, tek parça kalkar.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Küçük çocuğa vermeden önce eti kemiğinden ayır, parmağınla yokla."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Roka salatası",
-  "ozet": "Peynirli.",
-  "sure": 8,
+  "ozet": "Domatesli, cevizli, parmesanlı.",
+  "sure": 10,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "roka",
@@ -31,10 +32,16 @@
     }
   ],
   "adimlar": [
-    "Rokayı yıka, salata kurutucusunda ya da bezle iyice kurula; ıslak roka sosu tutmaz.",
-    "Domatesi dilimle ya da küp doğra.",
-    "Yağ, limon ve tuzu çırp.",
-    "Rokayı ve domatesi sosla harmanla.",
-    "Parmesanı soyacakla ince yaprak yaprak üstüne kes, cevizi kırıp serp. Hemen ye."
+    "Rokayı yıka: {roka} rokayı demetinden çöz, geniş bir kapta soğuk suya batır. 1 dakika beklet ki kumu dibe insin, yaprakları üstten al; kabı süzgece boşaltırsan kum geri gelir. Su kumluysa bir kez daha yıka.",
+    "Rokayı kurula: Yaprakları salata kurutucusunda çevir ya da temiz bir beze sarıp bastır, üstünde damla kalmasın. Kalın sapları kopar, uzun yaprakları elinle ikiye böl. Bıçakla kesilen roka kenarından kararır ve acılaşır.",
+    "Domatesi doğra: {domates} domatesi yıka, sapının sert göbeğini çıkar. 1,5 cm'lik küpler doğra, süzgeçte bırak; fazla suyu aksın. Domatesin suyu salataya karışırsa roka hemen yumuşar.",
+    "Sosu çırp: {limon} limonu küçük bir kâseye sık, çekirdeğini al. Orta boy limon yüz gram gelir; iki parmak kalınlığında bir dilim bu iş için yeterlidir. {zeytinyagi} zeytinyağını ve {tuz:0.5} tuzu ekle, bulanıklaşana kadar çatalla çırp. Tuz bilerek azdır, parmesan kendi tuzunu getirecek.",
+    "Cevizi ve parmesanı hazırla: {ceviz} cevizi avucunda iri kır. {parmesan} parmesanı dolaptan yeni çıkmışken soyacakla ince yapraklar hâlinde aç; ılınınca kırılıp ufalanır. Soyacağın yoksa rendenin iri gözünü kullan.",
+    "Harmanla, hemen ye: Rokayı ve domatesi geniş bir kâsede sosun yarısıyla ellerini kaldırarak çevir. Yapraklar parlıyorsa dur, sönük kaldıysa sosun gerisini ekle. İki tabağa kabarık bırak, bastırma. Cevizi ve parmesanı üstüne dağıt; roka sönmeden, 5 dakika içinde ye."
+  ],
+  "puf": [
+    "Roka çok acıysa yıkarken soğuk suda 5 dakika daha tut, acısı hafifler. İri ve koyu yaprak küçük yapraktan acıdır.",
+    "Sosu fazla kaçan roka ıslak kâğıt gibi yatar. O zaman yeni roka ekle ya da biriken sosu kâsenin dibinde bırakıp yaprakları üstten al.",
+    "Saklama: Yıkanmış ve kurulanmış roka, kâğıt havlu serili kapaklı kapta dolapta 2 gün dayanır. Soslandıktan sonra saklanmaz."
   ]
 }

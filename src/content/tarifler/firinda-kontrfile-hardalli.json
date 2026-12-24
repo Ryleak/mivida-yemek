@@ -1,7 +1,7 @@
 {
   "ad": "Hardallı kontrfile, taze fasulye",
   "ozet": "Hardal kabuğu eti kurutmaz.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Fasulyenin ucunu kes, yağ ve tuzla tepside karıştır, 10 dakika önden pişir.",
-    "Hardalı, balı ve kekiği karıştır. Eti kurula, tuzla, sosu iki yüzüne sür.",
-    "Fasulyeyi kenara it, 2 santimlik kontrfileyi tepsiye koy. 5 dakika pişir, çevir, 4-6 dakika daha tut.",
-    "Kıyılmış bademi son 2 dakikada fasulyeye serp. Eti 4 dakika dinlendir, liflere dik dilimle."
+    "Eti çıkar: {dana-kontrfile} kontrfileyi pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta beklet. 2 cm kalınlığında dilim bu süreye uyar. Kâğıt havluyla iki yüzünü bastırarak kurula; ıslak ete sos tutunmaz, akar.",
+    "Fırını aç, fasulyeyi ayıkla: Fırını alt-üst ayarda 230 dereceye aç (fanlıda 210), rafı ortanın bir üstüne koy. {taze-fasulye} taze fasulyeyi yıka, kurula. İki ucunu kes, yanında kılçık varsa çekip at, 5–6 cm'lik parçalara böl.",
+    "Fasulyeyi önden pişir: Kenarlı tepsiye pişirme kâğıdı ser. Fasulyeyi üstünde {zeytinyagi} zeytinyağı ve {tuz:2} tuz ile karıştır, tek kat yay. Fırının tam ısınmasını beklemeden ver, 12 dakika tut. Fasulye etten çok geç yumuşar; önce girmesinin nedeni budur.",
+    "Sosu ve bademi hazırla: {hardal} hardalı, {bal} balı ve {kekik} kekiği küçük bir kapta karıştır. {badem} bademi bıçakla iri kıy, ayrı tut; toz hâline getirme, çabuk yanar.",
+    "Eti kapla: Fasulyenin süresi dolmak üzereyken etin iki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp. Hardal da tuzludur, artırma. Sosu kaşığın tersiyle iki yüze ince bir kat sür. Bekletme, doğrudan fırına girecek.",
+    "Eti pişir: Tepsiyi çıkar, fasulyeyi karıştırıp kenarlara it, eti ortaya koy. 5 dakika pişir, maşayla çevir. Ortası pembe olsun dersen 4 dakika, iyi pişmiş için 6 dakika daha tut. Hardal kuruyup altın kahverengi bir kabuk olur.",
+    "Bademi ekle, kontrol et: Son 2 dakikada bademi fasulyenin üstüne serp. Etin en kalın yeri 63 °C olmalı; bastırınca yaylanmalı. Fasulyeyi ısır; gıcırdıyorsa eti alıp fasulyeyi 3–4 dakika daha fırında tut.",
+    "Dinlendir, dilimle: Eti tahtada 3 dakika beklet, suyu içinde kalır. Liflere dik, 1 cm kalınlığında dilimle. Bademli fasulyeyi tabağa yay, eti üstüne diz, tahtadaki suyu gezdir."
+  ],
+  "puf": [
+    "Bal şekerlidir, kalın sürülürse etten önce yanar. Kenarı kararmaya başladıysa eti bir alt rafa indir.",
+    "Kontrfilenin kenarındaki yağ şeridine 3 cm arayla çizik at. Çizmezsen yağ büzülür, et tepside kamburlaşır.",
+    "Fasulye incecikse önden 8 dakika yeter, kalın ve kılçıklıysa 16 dakikaya çıkar.",
+    "Saklama: Et ve fasulye kapaklı kapta dolapta 3 gün durur. Eti ince dilimleyip fasulyeyle birlikte tavada dumanı tütene kadar ısıt."
   ]
 }

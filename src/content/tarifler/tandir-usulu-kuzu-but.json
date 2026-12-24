@@ -4,6 +4,7 @@
   "sure": 230,
   "porsiyon": 6,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kuzu-but",
@@ -35,10 +36,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 160 dereceye ısıt. Butun kalın yerlerine bıçakla 10 kesik at, sarımsak dişlerini göm.",
-    "Biber salçası, kekik, limon suyu, yağ ve tuzu karıştır, etin her yanına sür.",
-    "Tepsiye defneyi ve 1 su bardağı suyu koy, eti yerleştir. İki kat folyoyla hava almayacak kadar sıkı kapat.",
-    "195 dakika pişir. Kemiği tutup çevirince et bırakmalı. Folyoyu aç, 220 derecede 15 dakika üstünü kızart.",
-    "Folyo altında 15 dakika dinlendir, elle iri parçalara ayır."
+    "Fırını ısıt, budu hazırla: Fırını alt-üst ayarda 160 dereceye getir (fanlıda 140), rafı ortanın bir altına koy. {kuzu-but} kemikli kuzu budu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Üstündeki yağ yarım santimden kalınsa incelt; ince bir kat kalsın, eti kurumaktan korur.",
+    "Sarımsağı göm: {sarimsak} sarımsağı soy, her dişi boyuna üçe böl. Budun kalın yerlerine sivri bıçakla 3 cm derinliğinde 12 kadar kesik aç, her birine bir parça sok. Yüzeyde kalan sarımsak kızartma sırasında yanar, sonuna kadar it.",
+    "Sosu sür: {biber-salcasi} biber salçasını, {zeytinyagi} zeytinyağını, {limon-suyu} limon suyunu, {kekik} kekiği, {tuz:18} tuzu ve {karabiber:2} karabiberi karıştır. Budun her yanına, kesiklerin içine de elinle sür. Bekletmen gerekmez; vaktin varsa üstünü kapatıp dolapta bir gece tut. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Tepsiyi kapat: Kenarı yüksek bir tepsinin dibine {defne} defneyi koy, {su:200} sıcak suyu dök, budu yağlı yüzü üste gelecek biçimde yerleştir. Etin üstüne pişirme kâğıdı, onun üstüne iki kat folyo ört; salça ve limon folyoya değmesin. Kenarları sıkıca bastır. Et tandırdaki gibi kendi buharında yumuşar.",
+    "Kapalı pişir: Ortanın altındaki rafta 195 dakika pişir. Folyoyu arada açma, buhar kaçar. Mutfağa koku yayılması olağandır; yanık kokusu gelirse su bitmiştir, bir kenardan {su:100} sıcak su dök ve yeniden kapat.",
+    "Yumuşaklığı dene: Tepsiyi çıkar, folyoyu önce senden uzak köşesinden aç, buhar yakar. Kemiğin ucunu bezle tutup çevir; et bırakmalı, çatal en kalın yere direnmeden girmeli. Direniyorsa kapat, 30 dakika daha tut.",
+    "Üstünü kızart: Fırını 220 dereceye çıkar. Tepsideki sudan birkaç kaşık alıp budun üstüne gezdir. Üstü açık, aynı rafta 15 dakika tut; yüzü kızıl kahverengi olup cızırdamalı. Kararan yer olursa o yeri folyoyla ört.",
+    "Dinlendir: Tepsiyi tezgâha al, folyoyu gevşekçe ört, 10 dakika beklet. Kaynar sıcakken ayırırsan suyu tepside kalır, et tabakta kurur. Bu sırada tepsideki suyun üstünde toplanan yağı kaşıkla al.",
+    "Ayır, tabağa al: Kemiği çekip çıkar. Eti bıçakla değil iki çatalla, iri parçalar hâlinde ayır. Altı tabağa paylaştır, tepsinin suyunu üstüne gezdir. Tadına bak, iç kısımlar tuzsuz gelirse şimdi bir tutam serp."
+  ],
+  "puf": [
+    "Bu etin yumuşaması dereceyle değil zamanla olur. 74 °C'de güvenlidir ama hâlâ serttir; lif lif ayrılması için 90 °C'yi geçmesi gerekir.",
+    "But tepsine sığmıyorsa kasaba alt eklemini kestir ya da kemiğin ucunu dışarıda bırakıp folyoyu çevresine sar.",
+    "1,5 kg'lık but 165 dakikada, 2,5 kg'lık but 225 dakikada olur. Süreyi ağırlığa göre ayarla, sonra yine çatalla dene.",
+    "Saklama: Eti suyuyla birlikte kapaklı kapta dolapta 3 gün tut. Folyo altında 160 derecede 20 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Mantarlı pizza şinitzel",
   "ozet": "Hazır şinitzel hamurun yerini tutar.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Donuk şinitzelleri çözdürmeden tel ızgaraya koy, altına kağıtlı tepsi yerleştir. 10 dakika pişir.",
-    "Mantarı olabildiğince ince dilimle, zeytini halka kes.",
-    "Şinitzelleri çevir. Domates sosunu kenarda boşluk bırakıp ince sür; çok sos kaplamayı ıslatır.",
-    "Mozzarellayı, mantarı, zeytini ve kekiği üstüne koy. 6-8 dakika daha, peynir kızarana kadar tut. Hazır ürün tuzludur, tuz ekleme.",
-    "En kalın yerinden kes, içi beyaz ve çok sıcak olmalı; paket süresi uzunsa ona uy. Rokayı limon suyuyla karıştırıp yanına koy."
+    "Fırını ve teli hazırla: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ısınır. Tepsiye pişirme kâğıdı ser, üstüne fırının tel ızgarasını oturt. Telde alttan da sıcak hava geçer, kaplama iki yüzde de çıtır olur. Telin yoksa doğrudan kâğıda koy.",
+    "Şinitzeli fırına ver: Fırın ısınınca {tavuk-sinitzel} tavuk şinitzeli dondurucudan çıkar. Çözdürme, buzdolabında da bekletme; çözülen kaplama ıslanıp dökülür. Aralıklı olarak tele diz, 10 dakika pişir. Yağ sürmene gerek yok, kaplamasında var.",
+    "Mantarı ve zeytini doğra: Bu sırada {mantar} mantarı nemli kâğıt havluyla sil, suya sokma; suyu çeker, peynirin üstüne bırakır. 2–3 mm incelikte dilimle, kalın dilim 8 dakikada pişmez. {zeytin} zeytinin çekirdeğini çıkar, halka halka kes.",
+    "Peyniri ve rokayı hazırla: {mozzarella} mozzarellayı rendele; suda satılan yumuşak türdense ince dilimleyip kâğıt havluyla bastırarak kurula. {roka} rokayı yıka, kurula, kalın saplarını kes.",
+    "Çevir ve sosu sür: Tepsiyi çıkar, şinitzelleri maşayla çevir. {domates-sosu} domates sosunu kaşığın tersiyle ince bir kat yay, kenarlarda 1 cm boş bırak. Kalın sos kaplamayı ıslatır, kenar çıtır kalmaz.",
+    "Üstünü diz: Önce mozzarellanın yarısını, sonra mantarı ve zeytini koy, kalan mozzarellayı serp; eriyen peynir mantarı yerinde tutar. {kekik} kekiği üstüne ufala. Tuz koyma; şinitzel, zeytin ve sos zaten tuzludur.",
+    "Peyniri kızart: 7–8 dakika daha pişir. Peynir eriyip kabarcıklanmalı, yer yer açık kahverengi lekeler oluşmalı, mantarın kenarı büzülmeli. Peynir hâlâ beyazsa tepsiyi 1–2 dakika üst rafa al, başından ayrılma.",
+    "Kontrol et, rokayla ver: En kalın şinitzeli ortasından kes; içi bembeyaz ve dumanı tüter olmalı (74 °C). Pembe ya da ılıksa üstüne folyo ört, 3–4 dakika daha tut. Telde 2 dakika beklet, peynir otursun. Rokayı {limon-suyu} limon suyuyla karıştır, şinitzelin üstüne değil yanına koy; üstünde solar."
+  ],
+  "puf": [
+    "Paketin üstünü oku. Çiğ satılan şinitzelin süresi uzundur; orada 20 dakikadan fazla yazıyorsa ilk pişirmeyi o kadar uzat.",
+    "Altı yumuşak kaldıysa sos çok gelmiştir. Şinitzeli tele geri koy, tepsiyi alt rafa al, 2–3 dakika daha tut.",
+    "Mantarı sosun içine gömme. Üstte ve tek kat durursa suyu uçar, altta kalırsa kaplamayı ıslatır.",
+    "Saklama: Dolapta kapalı kapta 2 gün durur. Mikrodalgada lastikleşir; 200 derece fırında 8 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

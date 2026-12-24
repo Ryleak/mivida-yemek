@@ -1,7 +1,7 @@
 {
   "ad": "Hindili bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte hindi.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, hindiyi üstüne diz. Açık ya da kapalı servis et."
+    "Bezelyeyi süz: {bezelye-konserve} konserve bezelyeyi süz, soğuk suyla durula, kâğıt havlu serili tabağa yay. Hindiyi hazırlarken kendi kendine kurusun.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü pişirmeden hemen önce dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde, 1 cm kalınlığında ve parmak boyunda şeritler kes. Lifleri kısa kesmek önemli: hindi göğsü yağsızdır, uzun lifli kalırsa ekmekten kopmaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla: Şeritleri {zeytinyagi:3} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla bir kapta karıştır. Bekletmen gerekmez, hemen tavaya girecek.",
+    "Ezmeyi yap: Bezelyeyi, {yogurt} yoğurdu, {kuru-nane} kuru naneyi, {limon-suyu} limon suyunu ve {tuz:0.5} tuzu kâsede çatalla ez. Pürüzsüz olması gerekmez, taneler yer yer görünsün.",
+    "Hindiyi pişir: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koy. Şeritleri aralıklı diz, 3 dakika oynatma. Altları kızarınca tek tek çevir, 3 dakika daha pişir. Ateşi yükseltme, toz biber yanıp kararır.",
+    "Piştiğini kontrol et: En kalın şeridi ortadan kes. İçi beyaz, suyu berrak olmalı (74 °C); pembelik varsa 1 dakika daha tut. Pişince hemen tabağa al, üstünü gevşekçe kapat. Tavada bırakırsan kurur.",
+    "Ekmeği aynı tavada kızart: Tavayı silme, orta ateşe geri koy. {tam-bugday-ekmegi} tam buğday ekmeğini baharatlı yağın üstüne yatır, her yüzünü 1,5–2 dakika kızart. Tavadaki siyah kırıntıları önce kâğıt havluyla al, acı olurlar.",
+    "Tostu kur: Ezmeyi ekmeğe kalın sür, hindi şeritlerini yan yana diz. Tabakta biriken suyu üstüne gezdir. Açık bırak ya da öbür dilimle kapatıp elinle 10 saniye bastır, ortadan kes."
+  ],
+  "puf": [
+    "Hindi göğsü tavuktan daha çabuk kurur. Dakikaya değil kesitine bak; pembesi gider gitmez almak yumuşak kalmasının tek yoludur.",
+    "Kuru olduysa şeritleri ince doğrayıp ezmenin içine karıştır. Yoğurt eti toparlar, tostu yine yersin.",
+    "Çiğ hindiyi kestiğin tahtada ekmek kesme. Ekmeği ya önce kes ya da ayrı tahta kullan.",
+    "Pişmiş hindi kapaklı kapta dolapta 3 gün durur. Ertesi gün tavada bir kaşık suyla, dumanı tütene kadar ısıtıp yeni kızarmış ekmeğe koy."
   ]
 }

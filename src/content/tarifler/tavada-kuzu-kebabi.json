@@ -1,7 +1,7 @@
 {
   "ad": "Tavada acılı kuzu kebabı",
   "ozet": "Kuzu kıymasından, şişsiz.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Kapya biberi çok ince kıy, suyunu sık. Kıyma, kıyılmış biber, isot, pul biber ve tuzu 4 dakika, ele yapışana kadar yoğur.",
-    "Islak elle 6 uzun, yassı şerit yap. 5 dakika dolapta tut.",
-    "Kırmızı soğanı ince doğra, sumak ve maydanozla ov.",
-    "Tavayı yüksek ateşte ısıt, yağ koyma; kuzunun yağı yeter. Şeritleri her yüzü 4 dakika pişir, içi pembe kalmasın.",
-    "Eti kenara al. Kalan yağda domates ve biberi 4 dakika közler gibi kızart. Hepsini sumaklı soğanla ye."
+    "Biberi kıy, suyunu sık: {kapya-biber} kapya biberin çekirdeğini çıkar, bıçakla kum gibi incelene kadar kıy. Avcuna ya da temiz bir beze alıp suyunu sık. Bu su harçta kalırsa kebap tavada dağılır.",
+    "Harcı yoğur: {kuzu-kiyma} kuzu kıymayı dolaptan çıkar. Biber, {isot} isot, {pul-biber} pul biber ve {tuz:3.5} tuzla 4 dakika yoğur. Avcunla kâsenin kenarına bastırarak çalış. Bir parçayı ters çevirdiğin avcunda tut; düşmüyorsa harç bağlanmıştır.",
+    "Kebapları yap: Elini ıslat, harcı 6 parçaya böl. Her birini 12 cm boyunda, 4 cm eninde, 1,5 cm kalınlığında yassı şerit yap. Üstlerine parmağınla sık aralıklı çukurlar bas, eşit pişsin. Tabağa diz, üstünü kapat, salata hazırlanırken 5 dakika dolapta tut. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Soğanı ov, sebzeyi böl: {kirmizi-sogan} kırmızı soğanı kâğıt inceliğinde yarım ay kes. {tuz:0.5} tuz ve {sumak} sumakla yarım dakika ov, {maydanoz} maydanozu iri kıyıp karıştır. {domates} domatesi dörde böl, {biber} yeşil biberleri bütün bırak, bıçak ucuyla birer kez del; delinmeyen biber tavada patlar.",
+    "Tavayı ısıt: 28 cm'lik geniş, kalın tabanlı tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su yuvarlanıyorsa hazırdır. Yağ koyma; kuzu kıyması ilk dakikada kendi yağını bırakır. Pencereyi aç, biraz duman çıkar.",
+    "Kebapları kızart: Şeritleri aralıklı diz, 4 dakika hiç oynatma. Altı koyu kahverengi olunca ince bir spatulayla boydan boya kaldırıp çevir. Ateşi ortaya indir, 4–5 dakika daha pişir. Birini ortadan böl: pembelik kalmamalı, suyu berrak olmalı (71 °C). Tabağa al, üstüne gevşekçe folyo ört.",
+    "Sebzeyi közle: Tavada 1 kaşıktan çok yağ biriktiyse fazlasını kâğıt havluya çektir. Biberleri ve domatesi kalan yağa koy, orta-yüksek ateşte 4–5 dakika, iki kez çevirerek kızart. Biberin kabuğu kararıp kabarmalı, domatesin kesik yüzü kahverengi olmalı.",
+    "Tabağı kur: Sumaklı soğanı tabağa yay, kebapları üstüne diz. Közlenmiş domates ve biberi yanına koy, etin tabakta bıraktığı suyu gezdir. Kuzu yağı soğuyunca donar, bekletmeden ye."
+  ],
+  "puf": [
+    "Kebap çevrilirken kırılıyorsa altı daha kabuk tutmamıştır. Bir dakika daha bekle; kırılanı spatulayla birleştirip bastır.",
+    "İsot yüksek ateşte yanar ve acılaşır. İlk yüz kızarınca ateşi indirmenin nedeni budur.",
+    "Kıymayı yağsız isteme. Kuzunun yağı hem kebabı sulu tutar hem tavanın yağı olur.",
+    "Saklama: Kebap kapaklı kapta dolapta 3 gün durur. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt; soğanı taze hazırla."
   ]
 }

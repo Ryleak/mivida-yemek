@@ -37,11 +37,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Kıymayı galeta unu, kimyon, tuz ve karabiberle 2 dakika yoğur. Islak elle 8 yassı köfte yap. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Patatesi yarım cm kalınlığında halka, domatesi halka, biberi iri doğra.",
-    "Tepsiye patates, domates ve köfteleri sırayla diz, biberi aralara koy. Tuzla, yağı gezdir, yarım su bardağı su ekle.",
-    "35 dakika, patates yumuşayıp köfteler kızarana kadar pişir.",
-    "Bir köfteyi ortadan kes: içi pembe kalmamalı."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. Yaklaşık 10 dakikada ısınır; patatesi bu arada dilimlersin.",
+    "Patatesi dilimle: {patates} patatesi soy, yarım santim kalınlığında halka kes. Dilimler eş kalınlıkta olsun, yoksa bir kısmı sert kalır. Kâğıt havluyla kurula. Yaklaşık 25x35 cm'lik kenarlı tepsiye koy, {zeytinyagi} zeytinyağı ve {tuz:2} tuz ile elinle karıştır, ince bir kat hâlinde yay.",
+    "Patatesi önden pişir: Tepsiyi orta rafa sür, 15 dakika pişir. Dilimlerin kenarı şeffaflaşır ama ortası hâlâ diridir. Patates köfteden geç piştiği için önce girer; köfteyi bu sürede hazırla.",
+    "Köfteyi yoğur: Geniş bir kapta {galeta-unu} galeta ununu {su:45} suyla ıslat, 2 dakika beklet; yağsız kıymanın köftesi böylece kuru olmaz. {yagsiz-kiyma} kıymayı dolaptan şimdi çıkar, kaba koy. {kimyon} kimyon, {tuz:4} tuz ve {karabiber:1} karabiber ekle. Elinle 2 dakika, karışım toparlanana kadar yoğur; uzatırsan köfte lastik gibi olur.",
+    "Köfteleri biçimlendir: Elini suyla ıslat, harcı 8 eşit parçaya böl. Her birini yuvarlayıp 1,5 cm kalınlığında yassılt. Harcı dolapta bekletmen gerekmez. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Domatesi ve biberi hazırla: {domates} domatesi ikiye böl, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, at. Domatese {su:100} sıcak su ve {tuz:1} tuz kat. {biber} biberin sapını ve çekirdeğini çıkar, 3 cm'lik parçalara böl.",
+    "Tepsiyi birleştir: Tepsiyi çıkar, domatesli suyu patatesin üstüne gezdir. Köfteleri aralarında 2 cm boşluk bırakarak patatesin üstüne diz, biberi aralara koy. Köfteler sosun içinde değil üstünde dursun; suya gömülen köfte kızarmaz.",
+    "Köfteyle pişir: Orta rafta 18–20 dakika daha pişir. Köftelerin üstü kızarır, sos kenarlarda kabarcıklanır, bıçak patatese direnmeden girer. Patates sertse 5 dakika daha tut.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan kes; içinde pembelik kalmamalı (71 °C). Pembeyse tepsiyi 3 dakika daha fırına ver. Tezgâhta 2 dakika beklet, patatesi altından spatulayla kaldır, köfteyi ve biberi üstüne koyup sosundan gezdir."
+  ],
+  "puf": [
+    "Köfteyi patatesle aynı anda fırına verirsen patates yumuşayana kadar yağsız kıyma kurur. İki aşamalı pişirmenin nedeni budur.",
+    "Sos fazla suluysa köfteleri tabağa al, tepsiyi üst rafta 3–4 dakika daha tut. Tepsi kuruduysa kenarından yarım çay bardağı sıcak su dök.",
+    "Harç ele yapışıyorsa elini yeniden ıslat, galeta ekleme; köfte sertleşir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Üstünü folyoyla örtüp 180 derecede 12–15 dakika, ortası da dumanı tütene kadar ısıt."
   ]
 }

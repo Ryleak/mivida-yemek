@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer ıspanaklı yumurta kapları",
   "ozet": "Ertesi güne de kalır.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 165 derecede 3 dakika ısıt. 4 silikon kek kabını yağla sil.",
-    "Ispanağı yıka, iyice kurula, ince kıy. Biberi küçük küp doğra, ikisini kaplara paylaştır.",
-    "Yumurtaları az tuzla çırp, kapların dörtte üçüne kadar dök; pişerken kabarır. Beyaz peyniri ufalayıp ekle.",
-    "Kapları sepete düz yerleştir, 12 dakika pişir. Ortasına batırdığın bıçak kuru çıkmalı, sıvı yumurta kalmamalı.",
-    "2 dakika beklet, kaptan çıkar. Kalanı soğutup buzdolabına kaldır, ertesi gün iyice ısıtıp ye."
+    "Ispanağı hazırla: {ispanak} ıspanağın kalın saplarını kes. Yaprakları geniş kâsede soğuk suya bas, kaldır, suyu dök; dipte kum kalmayana kadar yinele. Beze sarıp sık, yarım santim genişliğinde şeritler kes. Islak ıspanak yumurtanın altında su bırakır.",
+    "Biberi ve peyniri doğra: {kapya-biber} kapya biberin çekirdeklerini çıkar, yarım santimlik küp doğra; bu boyda çiğ kalmaz. {beyaz-peynir} beyaz peyniri çatalla ufala. Airfryer'ı 165 derecede boş olarak 3 dakika ısınmaya bırak.",
+    "Kapları doldur: 6 küçük silikon kek kabının içini {zeytinyagi} zeytinyağıyla fırçayla yağla, dip kenarını atlama. Ispanağı ve biberi paylaştır, parmağınla bastır. Ispanak kabı doldurmuş görünür, pişince üçte birine iner.",
+    "Yumurtayı dök: {yumurta} yumurtayı dolaptan çıkar, ağzı akıtmalı bir kaba kır. {tuz:1} tuz ve {karabiber:0.5} karabiberle, ak ile sarı birleşene kadar 20 saniye çırp. Kapların dörtte üçüne kadar dök; yumurta kabarır, dolu kap taşar. Peyniri üstlerine paylaştır, çatalla bir kez dürt ki yumurta alta insin.",
+    "Airfryer'da pişir: Kapları sıcak sepete tek tek, düz oturacak biçimde yerleştir. Silikon yumuşaktır, dolu kabı iki elle tut. 165 derecede 12 dakika pişir. Ortası kabarmış ve sıkı olmalı, batırdığın bıçakta akışkan yumurta kalmamalı (71 °C). Kalıyorsa 2 dakika daha tut.",
+    "Dinlendir ve çıkar: Kapları sepetten maşayla al, 2 dakika beklet. Kabaran yumurta biraz iner, bu normaldir; bu sürede kenarları kendiliğinden ayrılır. Kabı ters çevirip tabanından bastır. Kişi başına üç tane düşer."
+  ],
+  "puf": [
+    "Kapların altı sulu çıkıyorsa ıspanak ıslak kalmıştır. Çıkardıktan sonra kâğıt havluya oturt, fazla suyu çeksin.",
+    "Üstü kızarıp ortası akışkan kalıyorsa ısı yüksektir. 150 dereceye indir, 4 dakika daha pişir.",
+    "Sepetine altı kap sığmazsa üçer üçer pişir. Bekleyen yumurtayı dökmeden önce yeniden çırp, tuz dibe çöker.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. 160 derecede 4 dakika, ortası da dumanı tütene kadar ısıt."
   ]
 }

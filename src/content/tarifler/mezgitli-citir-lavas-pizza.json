@@ -45,10 +45,20 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Mezgidi lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Mezgidi tuzla: {mezgit} mezgit filetosunu dolaptan çıkar; donuk aldıysan geceden dolapta çözdür. Yıkama. Parmağını orta çizgide gezdirip batan kılçıkları çek, kâğıt havluyla kurula. {tuz:1.5} tuzu iki yüzüne serp, tabağıyla dolaba koy, 5 dakika beklet. Mezgit çok sulu bir balıktır, tuz fazla suyunu dışarı çeker. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Üst malzemeyi hazırla: Balık beklerken {domates} domatesi rendele, kabuğunu at, rendeyi süzgeçte suyu damlasın diye bırak. {roka} rokayı yıkayıp kurula. {mozzarella} mozzarellayı dilimle, ıslaksa kâğıt havluyla bastır.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı çevirerek her yere yay. Yağ dalgalanınca hazırdır; duman çıkarsa ocaktan çekip yarım dakika bekle.",
+    "Balığı yeniden kurula: Tuzun çıkardığı suyu yeni bir kâğıt havluyla iyice al; havlu kuru kalana kadar bastır. {karabiber} karabiberi serp. İnce kuyruk ucunu altına katla, yoksa ortası pişene kadar o uç kurur.",
+    "Mezgidi pişir: Filetoyu tavaya koy, 3 dakika hiç oynatma. Kenarları beyazlaşıp altı sararınca geniş spatulayla bir kez çevir, 2 dakika daha tut. Kırılırsa sorun değil, nasılsa parçalanacak. Çatalla itince yaprak yaprak ayrılmalı, içinde saydam yer kalmamalı (63 °C). Tabağa al, {limon-suyu} limon suyunu gezdir.",
+    "Domatesi koyult: Tavayı kâğıt havluyla sil. Süzülen domatesi ve {kekik} kekiği koy, orta ateşte 1–2 dakika karıştır; koyulaşıp parlak bir ezme olsun. Kaba al, tavayı yeniden sil.",
+    "Lavaşı çıtırlat: {tam-bugday-lavas} tam buğday lavaşını yağsız tavaya ser, kısık-orta ateşte 2 dakika ısıt. Taşan kenarı içe katla. Altı kahverengi benekli ve sert olunca çevir.",
+    "Peyniri erit: Domatesi çıtır yüze ince sür, mozzarellayı yay, kapağı kapat. Kısık ateşte 3–4 dakikada peynir erir. Bu sırada mezgidi çatalla iri lokmalara ayır, tabakta biriken suyu balıkla birlikte taşıma; tabanı ıslatır.",
+    "Balığı koy, kes: Kapağı aç, mezgit parçalarını peynirin üstüne diz, 1 dakika daha açıkta tut. Pizzayı tahtaya kaydır, rokayı yay, dörde kes. İlk dakikalarda ye; lavaş soğudukça yumuşar."
+  ],
+  "puf": [
+    "Tavada su birikiyorsa balık ıslak girmiştir. Suyu kâğıt havluyla çek, ateşi biraz yükselt, çevirmek için altının sararmasını bekle.",
+    "5 dakikalık tuzlama zamanın yoksa atlanabilir; o zaman balığı iki kat havluyla kurula ve tuzu pişerken serp.",
+    "Mezgidin tadı hafiftir. Limonu tavada değil tabakta dökmek hem kızarmayı bozmaz hem kokusunu diri tutar.",
+    "Artan balığı ayrı, kapaklı kapta dolaba koy, ertesi gün ye. Pizza kurulduktan sonra saklanmaz."
   ]
 }

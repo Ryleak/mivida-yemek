@@ -1,7 +1,7 @@
 {
   "ad": "Tatlı acılı hindi köftesi, biber ve mantar",
   "ozet": "Köfteler sosu fırında çeker.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Mantarı elinle şeritlere ayır, biberi ince uzun kes. İkisini susam yağı ve az tuzla tepsiye yay.",
-    "Hindi kıymayı galeta unu, zencefil, ince doğranmış taze soğanın yarısı ve tuzla 1 dakika karıştır.",
-    "Islak elle 3 santimlik 14 yuvarlak yap, sebzenin aralarına koy. Kabı ve ellerini köpüklü sıcak suyla yıka.",
-    "12 dakika pişir. Tatlı acı sosu köftelere gezdir, tepsiyi salla, 4-5 dakika daha tut.",
-    "Bir köfteyi ortadan böl; pembelik varsa 2 dakika daha ver. Susamı ve kalan taze soğanı serp."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya koy. 12–15 dakikada ısınır. Geniş tepsiye pişirme kâğıdı ser; tatlı sos çıplak tepside yanıp yapışır.",
+    "Mantarı ve biberi hazırla: {istiridye-mantari} istiridye mantarının sert kökünü kes, tozunu nemli kâğıt havluyla sil. Elinle lif yönünde 2 cm eninde şeritler yırt. {kapya-biber} kapya biberin çekirdeğini al, 1 cm eninde uzun şeritler kes. Tepside {susam-yagi:4} susam yağı ve {tuz:1} tuzla karıştır, yay.",
+    "Köfte harcını yap: {taze-sogan} taze soğanı ince kıy, yarısını sona ayır. {hindi-kiyma} hindi kıymayı dolaptan o anda çıkar. Kıymaya {galeta-unu} galeta ununu, {zencefil-toz} toz zencefili, soğanın öteki yarısını ve {tuz:2} tuzu ekle. Elinle 1 dakika karıştır; uzun yoğurma hindi kıymayı lastik gibi yapar.",
+    "Köfteleri yuvarla: Avucunu {susam-yagi:2} susam yağıyla yağla, harç yapışmasın. Harcı 14 parçaya böl, her birini 3 cm'lik top yap. Mantarla biberin arasında boş yer aç, topları kâğıdın üstüne, birbirine değmeden koy. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk pişirme: Isınan fırında 11–12 dakika pişir. Köftelerin altı kızarır, üstü mat ve beyaz olur; mantarın kenarları kıvrılıp kurumaya başlar.",
+    "Sosu gezdir: Tepsiyi çek, {tatli-aci-sos} tatlı acı sosu kaşıkla köftelerin üstüne dök. Tepsiyi iki yana salla, köfteler sosta yuvarlansın. 4–5 dakika daha pişir. Sos koyulaşıp köpürmeli ve köfteye parlak bir kat gibi yapışmalı. Baştan dökülseydi şekeri yanardı.",
+    "Kontrol et, serp: Bir köfteyi ortadan böl; içi beyaz, suyu berrak olmalı (74 °C). Pembelik varsa 2 dakika daha tut. Tepside 2 dakika beklet, sos biraz donsun. {susam} susamı ve ayırdığın taze soğanı serp. Mantarı ve biberi alta, köfteleri üstüne koy."
+  ],
+  "puf": [
+    "Harç elinde dağılıyorsa kabı üstü kapalı olarak dolaba koy, 10 dakika beklet. Galeta unu kıymanın suyunu çeker, toparlanır.",
+    "Sosun kenarı kararıyorsa tepsiyi hemen çıkar, köfteleri sıcak sosun içinde çevir. Yanık sos acıdır, tabağa kazıma.",
+    "İstiridye mantarını bıçakla değil elle ayırmanın nedeni budur: yırtık kenar daha çok kızarır, sosu da tutar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, kapağı kapalı 5 dakika, dumanı tütene kadar ısıt; sos yeniden parlar."
   ]
 }

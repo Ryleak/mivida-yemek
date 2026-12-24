@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer kıymalı kabak kayık",
   "ozet": "Az karbonhidratlı akşam.",
-  "sure": 28,
+  "sure": 29,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Kabakları boyuna böl, içini kaşıkla oy, tuzla. Airfryer'da 180 derecede 6 dakika önden pişir.",
-    "Kabağın içini ince kıy, suyunu sık. Kıyma, rendelenmiş soğan, küçük doğranmış domates, fesleğen ve tuzla karıştır.",
-    "Kabaklara doldur, 13 dakika pişir.",
-    "Mozzarellayı koy, 3 dakika daha tut. Kıymada pembelik kalmasın."
+    "Kabakları oy: Airfryer'ı boş olarak 180 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {kabak} kabakları yıka, uçlarını al, boyuna ikiye böl. İçini çay kaşığıyla oy, kenarda ve dipte 1 cm et bırak; daha incesi pişince çöker. Çıkan içi atma, harca girecek.",
+    "Önden pişir: Kabakların içine {tuz:1.5} tuz serp, oyuk yüzü üstte sepete yan yana koy. 180 derecede 6 dakika pişir. Kabak çiğ doldurulursa kıyma pişer, o sert kalır. Kenarı hafif yumuşayınca hazırdır; içinde su biriktiyse kâğıt havluyla al.",
+    "Sebzeyi kıy: Bu sırada kabağın içini ince kıy, avucunda sıkıp suyunu at. {domates} domatesin çekirdekli sulu kısmını çıkar, kalanını yarım santimlik küp doğra. {sogan} soğanı ince rendele, suyunu sık. Bu üç suyu şimdi atmazsan kayık yüzer.",
+    "Harcı karıştır: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Kabak içi, domates, soğan, {kuru-feslegen} kuru fesleğen, {tuz:2.5} tuz ve {karabiber:1} karabiberle elinle 1 dakika karıştır. Topak kalmasın ama macun da olmasın.",
+    "Kayıkları doldur: Sepeti çek, kabaklar sıcak, maşayla tut. Harcı kaşıkla paylaştır, kabağın kenarını 1 cm'den çok aşmayacak kalınlıkta yay ve hafif bastır. Elini, kabı ve kaşığı sıcak, köpüklü suyla yıka.",
+    "Kıymayı pişir: Dolu kabakları 180 derecede 12 dakika pişir, çevirme. Harcın üstü kahverengileşmeli, kenarında berrak su kaynamalı. Ortasını bıçakla arala; pembelik kalmamalı (71 °C). Pembeyse 3 dakika daha tut.",
+    "Mozzarellayı erit: {mozzarella} mozzarellayı ince parçalara böl. Suda satılan cinsse kâğıt havluyla sıkıp kurula. Harcın üstüne bastırarak koy, 3 dakika daha pişir; erisin, birkaç yeri altın renge dönsün.",
+    "Dinlendir: Kayıkları geniş spatulayla altından tutup tabağa al, 2 dakika beklet. Kabağın içindeki su yerine çekilir, kesince akmaz. Bıçak kabağın dibine direnmeden girmeli. Tabakta biriken su kabağın suyudur, yemeden önce dök."
+  ],
+  "puf": [
+    "Kısa ve kalın kabak seç. Sepete uzun geliyorsa oymadan önce enine ikiye böl, süre değişmez.",
+    "Kayıkların altı sulandıysa kabağın içi sıkılmamıştır. Suyu dök, 200 derecede 2 dakika daha tut.",
+    "Kabak devriliyorsa altından ince bir şerit alıp düz bir taban aç. Harç dökülmez, eşit pişer.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ama su bırakır. Suyunu süz, 180 derecede 6 dakikada dumanı tütene kadar ısıt."
   ]
 }

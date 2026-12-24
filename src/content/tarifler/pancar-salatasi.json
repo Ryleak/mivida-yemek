@@ -1,9 +1,10 @@
 {
   "ad": "Pancar salatası",
   "ozet": "Pembe yoğurtlu.",
-  "sure": 50,
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "pancar",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Pancarın yapraklarını kes, kökünü bırak; kesersen rengi suya geçer. Fırçayla yıka.",
-    "Üstünü geçecek kadar suda kaynat, kısık ateşte 40 dakika, bıçak kolayca girene kadar pişir. Düdüklüde 15 dakika yeter.",
-    "Soğuk suya al, eldivenle ya da poşetle kabuğunu sıyır; eller boyanır.",
-    "Pancarı rendele.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, pancarla karıştır.",
-    "Cevizi kırıp üstüne serp. Dolapta 3 gün durur."
+    "Pancarı temizle: {su:1500} suyu su ısıtıcısında kaynamaya bırak. {pancar} pancarın yapraklarını kes ama 2 cm sap bırak, alttaki ince kökü de kesme. Kabuğunu soymadan, akan suda fırçayla ovarak yıka. Kesilen ya da soyulan yerden rengi ve tadı suya akar.",
+    "Kısık ateşte haşla: Pancarları 18–20 cm'lik tencereye yan yana koy, kaynar suyu üstlerini 2 cm geçecek kadar dök. Yüksek ateşte fokurdayınca ateşi kısığa al, kapağı kapat, 35–40 dakika pişir. Su eksilir de pancarın üstü açılırsa sıcak su ekle.",
+    "Yumuşadığını yokla: 35. dakikada en iri pancara ince bir bıçak sok. Dirençsiz ortasına kadar girmeli ve pancar bıçaktan kayıp düşmeli. Takılıyorsa 5 dakika daha tut, yine dene. Az pişen pancar rendelenir ama yerken çıtır ve topraksı gelir.",
+    "Cevizi kavur: Pancar pişerken {ceviz} cevizi elinle iri kır, küçük kuru bir tavada orta-kısık ateşte 2–3 dakika, sallayarak ısıt. Kokusu çıkınca hemen tabağa al. Rengi koyulaşana kadar tutma, acılaşır.",
+    "Soğut ve kabuğunu sıyır: Pancarı soğuk su dolu kaba al, 3 dakika beklet. Eline eldiven ya da poşet geçir, boyası deriden zor çıkar. Sapını ve kökünü kes, kabuğu başparmağınla iterek sıyır; pişmiş pancarın kabuğu kendiliğinden kayar.",
+    "Rendele ve ılıt: Pancarı rendenin iri yüzünden geçir. Geniş bir tabağa ince yay, 5 dakika beklet; dokununca sıcak gelmemeli. Sıcak pancar yoğurdu keser ve sulandırır. Tabakta biriken pembe suyu dök.",
+    "Yoğurdu çırp: {sarimsak} sarımsağı soy, {tuz:2} tuzla birlikte bıçağın yanıyla ez. Orta boy bir kâsede {yogurt} yoğurtla, pürüzsüz ve akışkan olana kadar çırp. Yoğurdun üstünde su varsa karıştırmadan önce süz.",
+    "Karıştır ve ye: Pancarı yoğurda kat, rengi eşit pembe olana kadar kaşıkla 6–7 kez çevir. Beyaz damarlar kalsın istersen 3 kez yeter. Tuzuna bak, üç tabağa paylaştır, cevizi yemeden hemen önce üstüne serp."
+  ],
+  "puf": [
+    "Eş boyda, 5–6 cm çapında küçük pancar seç. Elindeki 7–8 cm ise 15–20 dakika daha pişir; kısalsın diye kesme, rengi suya akar.",
+    "Düdüklü tencerede, düdük ötmeye başladıktan sonra kısık ateşte 15 dakika yeter. Buharı insin, sonra kapağı aç ve bıçakla yokla.",
+    "Tahtaya ve tezgâha bulaşan rengi beklemeden sil. Yedikten sonra idrarın pembe çıkabilir; pancarın rengidir, zararı yoktur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, rengi gittikçe koyulaşır. Cevizi baştan karıştırma, yumuşar ve morarır."
   ]
 }

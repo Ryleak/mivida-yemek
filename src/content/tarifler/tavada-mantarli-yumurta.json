@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı nemli bezle sil, ince dilimle.",
-    "Tavayı yüksek ateşte ısıt, yağı koy. Mantarı tek kat yay, 3 dakika dokunma; kızarsın.",
-    "Karıştırıp 2 dakika daha çevir. Tuzu şimdi at; erken atarsan sulanır.",
-    "Ateşi orta yap. Çırpılmış yumurtayı dök, kenardan ortaya çekerek 2 dakikada katılaştır.",
-    "Ocağı kapat, karabiber ve maydanozu serp."
+    "Mantarı hazırla: {mantar} mantarı nemli bezle tek tek sil, yıkama; ıslanan mantar kızaracağına su salar. Sapının kuruyan ucunu kes, 3–4 mm kalınlığında dilimle. Çok ince dilersen tavada kuruyup kaybolur.",
+    "Yumurtayı ve otu hazırla: {maydanoz} maydanozu yıka, kurula, yapraklarını ince kıy. {yumurta} yumurtayı bir kâseye kır, çatalla 20 saniye çırp. Tuz koyma; bu yemekte tuz mantara atılacak, yumurta ondan alır.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {zeytinyagi} zeytinyağını koy, dalgalanınca ateşi orta-yükseğe aç. Geniş tava şart, mantarın suyu ancak yayılınca hemen uçar.",
+    "Mantarı kızart: Dilimleri tek kat ser, 3 dakika hiç dokunma. Altları altın kahverengi olunca çevir, 2 dakika daha kızart. Tavada cızırtı sürmeli; ses kesilip su biriktiyse ateşi bir kademe aç ve suyu bitene kadar bekle.",
+    "Tuzunu at: {tuz:1} tuzu ve {karabiber} karabiberi serp, 20 saniye çevir. Mantar kızardıktan sonra tuzlanınca içini bırakmaz, lezzeti üstünde kalır. Bir dilimin tadına bak; mantar hafif tuzlu gelmeli ki yumurtayla dengelensin.",
+    "Yumurtayı pişir: Ateşi orta-kısığa indir, 20 saniye bekle, yumurtayı mantarların üstüne gezdir. 15 saniye dokunma, sonra spatulayla kenardan ortaya geniş hareketlerle çek. 2 dakikada iri kıvrımlar oluşur; parlak, akışkan yer kalmayınca pişmiştir.",
+    "Maydanozla bitir: Ocağı kapat, maydanozu serp, bir kez alttan çevir. Maydanoz ocak açıkken girerse kararır, kokusu uçar. Tavada bekletmeden tabağa al, yumurta kendi sıcağında kurumasın."
+  ],
+  "puf": [
+    "Mantarı sürekli karıştırma. Kızarma, dilim tavaya dokunup kaldığında olur; çevrilip duran mantar yalnız terler.",
+    "Tavan 24 cm ise mantarı iki seferde kızart. Üst üste binen dilimler kendi suyunda haşlanır, gri kalır.",
+    "Yumurta suluysa mantarın suyu bitmemiştir. Tavayı eğ, suyu kaşıkla al, 30 saniye daha pişir.",
+    "Dilimlenmiş mantarı bekletme, kesik yüzü kararır. Alırken kapağı kapalı ve sapı sıkı olanı seç, dolapta kâğıt torbada tut."
   ]
 }

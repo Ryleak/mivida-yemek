@@ -1,9 +1,10 @@
 {
   "ad": "Bonfileli mantar çorbası",
   "ozet": "Et ayrı kızarır, sonda döner, sertleşmez.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bonfile",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Bonfileyi kurula, liflere dik, yarım santim ince ve kısa şeritlere kes. Tahtayı köpüklü sıcak suyla yıka. Mantarı dilimle, soğanı kıy.",
-    "Tencerede zeytinyağını iyice kızdır, eti tek kat yay, 2 dakika kızart, tabağa al.",
-    "Aynı tencerede tereyağıyla soğanı ve mantarı 7 dakika, mantarın suyu uçana kadar çevir. Unu serp, 1 dakika kavur.",
-    "400 ml sıcak suyu çırparak dök, tuzla. 7 dakika kısık ateşte pişir. Sütü ve muskatı ekle, taşırmadan ısıt.",
-    "Eti suyuyla birlikte tencereye al, 2 dakika kaynat. Ortasında kırmızılık kalmasın, hemen ye."
+    "Sebzeyi doğra: Su ısıtıcıda yarım litre su kaynat. {mantar} mantarı nemli kâğıt havluyla sil, suya sokma; ıslak mantar geç kızarır. Sap uçlarını kes, mantarları yarım santim kalınlığında dilimle. {sogan} soğanı yarım santimden küçük doğra.",
+    "Bonfileyi şeritle: {bonfile} bonfileyi dolaptan şimdi çıkar. Soğuk et düzgün kesilir; şeritler ince olduğu için oda sıcaklığını beklemene gerek yok. Yıkama, kâğıt havluyla kurula. Liflerine dik yönde yarım santim kalınlığında, 3 cm boyunda şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti hızla kızart: 3–4 litrelik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, 20 saniye sonra dalgalanınca eti tek kat yay. 1 dakika dokunma, sonra 1 dakika çevir. Dışı kahverengi, içi hâlâ pembe olmalı. Temiz bir tabağa al; pişmesi en sonda çorbada tamamlanacak.",
+    "Soğanı ve mantarı kavur: Ateşi ortaya indir, aynı tencerede {tereyagi} tereyağını erit. Soğanı 2 dakika çevir, dipteki kahverengi tortuyu kaşıkla kazı. Mantarı ve {tuz:2} tuzu ekle, ateşi orta-yükseğe al. Mantar 2–3 dakikada suyunu bırakır. Su uçup kenarlar kahverengileşene kadar, toplam 7 dakika kavur.",
+    "Unu kavur: Ateşi ortaya indir. {un} unu mantarın üstüne eleyerek serp, 1 dakika durmadan karıştır. Un mantara yapışır ve dipte ince bir tabaka yapar; bu tabaka suyla çözülecek. Kararmasına izin verme.",
+    "Suyu yedir: {su:400} sıcak suyu üç seferde dök, her seferinde çırpma teliyle dibi de tarayarak karıştır. Kaynayınca ateşi kıs, kapağı aralık bırak, 5 dakika pişir. Çorba hafifçe koyulaşır, çiğ un tadı gider.",
+    "Sütü ekle: {sut} sütü ince ince dökerken karıştır. {muskat} muskatı, {tuz:3} tuzu ve {karabiber:1} karabiberi kat. Kısık ateşte 2 dakika, kenarda küçük kabarcıklar çıkana kadar ısıt. Fokurdatma; süt taşar ve pütürlenir.",
+    "Eti geri koy: Eti tabakta biriken suyuyla çorbaya al. Kısık ateşte 1–2 dakika, kaynatmadan ısıt. En kalın şeridi kes; ortasında kırmızılık kalmamalı (63 °C). Kaşığın sırtını kaplayan bir kıvam ara; koyuysa 2–3 kaşık sıcak su kat. Mantarı ve eti iki kâseye eşit paylaştırıp hemen ye."
+  ],
+  "puf": [
+    "Eti baştan çorbada kaynatırsan ince şerit birkaç dakikada sertleşir. Kızartıp ayırmanın ve en sonda koymanın nedeni budur.",
+    "Tencere darsa eti iki seferde kızart. Üst üste gelen şeritler su salar, grileşir ve çorbaya kızarmış et tadı vermez.",
+    "Un topaklandıysa çorbayı eti koymadan önce 1 dakika hızlı hızlı çırp. Açılmazsa el blenderını birkaç saniye çalıştır; mantarın bir bölümü ezilir, çorba da koyulaşır.",
+    "Kapaklı kapta dolapta 2 gün durur. Kısık ateşte karıştırarak dumanı tütene kadar ısıt; et ikinci ısıtmada sertleşeceği için bekletmeden bitirmek daha iyidir."
   ]
 }

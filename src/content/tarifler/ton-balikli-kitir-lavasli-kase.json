@@ -49,10 +49,17 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, ton balığını ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece al; ağırlık süzülmüş balık içindir. Kaşığın sırtıyla bastırıp suyunu akıt, içinde kalan su kâseyi sulandırır. Balık kutuda pişmiştir, yeniden pişirmen gerekmez. Süzülürken öbür işlere geç.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı 8 üçgene kes, yağsız tavaya tek sıra diz. Her yüzünü 1–2 dakika tut; üstünde kahverengi benekler belirince al. Tabağa tek kat yay, soğudukça sertleşir.",
+    "Sebzeyi doğra: Lavaş soğurken {marul} marulu yıkayıp kurula, iki parmak genişliğinde kes. {domates} domatesi ve {salatalik} salatalığı 1 cm'lik küp doğra; ton balığı ufak parçalıdır, sebze de ona denk olsun. Kâseye yay.",
+    "Yoğurdu çırp: {yogurt} yoğurdu ve {sumak} sumağı küçük bir kapta pürüzsüz olana kadar karıştır. Tuz ekleme; ton balığının tuzu bütün kâseye yeter.",
+    "Balığı çeşnilendir: Ton balığını bir kaba al, çatalla iri parçalara ayır. {limon-suyu} limon suyunu, {zeytinyagi} zeytinyağını ve {karabiber} karabiberi ekle. Alttan üste iki üç kez çevir ve bırak; çok karıştırırsan macuna döner.",
+    "Kâseyi kur: Ton balığını sebzenin ortasına topla, yoğurdu kenarına kaşıkla. Lavaşları kâsenin kenarına dik daya. Tadına bak, tuzu eksik gelirse şimdi bir tutam serp. Lavaşla balığı ve yoğurdu birlikte al, hemen ye."
+  ],
+  "puf": [
+    "Lavaşı gözünün önünden ayırma; benekler çıktıktan sonra yarım dakikada yanar. Tava çok ısındıysa ikinci yüzü daha kısa tut.",
+    "Yağda ton balığı kullanıyorsan onu da süz ve zeytinyağını koyma; kutudaki yağ yeter.",
+    "Limon ton balığının ağır kokusunu keser. Balığı bastırarak süzmezsen limon sulanır, tadı da kokuyu kesmesi de zayıf kalır.",
+    "Açılan ton balığı kutuda bekletilmez. Artanı kapaklı cam kapta dolapta 1–2 gün durur, soğuk yenir."
   ]
 }

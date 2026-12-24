@@ -1,7 +1,7 @@
 {
   "ad": "Tavada limonlu kekikli hindi, ıspanak, karabuğday patlağı",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Hindiyi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Hindiyi geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, karabuğday patlağını yanına koy; üstüne koyarsan yumuşar."
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini kes. Yaprakları bol soğuk suyla dolu kapta iki kez çalkala, her seferinde elinle kaldırarak al ki kum dipte kalsın. Süzgeçte silkele, avucunda sıkıp suyunu gider, iri doğra. Yapraklar ıslak girerse tava göle döner.",
+    "Hindiyi ince kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1 cm kalınlığında şeritler kes. İnce et hem çabuk pişer hem limonu içine alır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kekikle bula: Hindiyi bir kapta {zeytinyagi:3} zeytinyağı, {kekik} kekik, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır. Limonu şimdi koyma; ekşi, etin yüzünü ıslatıp kızarmasını önler. Bekletmek gerekmez.",
+    "Hindiyi kızart: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:5} zeytinyağını koy, ateşi orta-yükseğe çıkar. Yağ dalgalanınca şeritleri tek sıra yay, 3 dakika dokunma. Altı altın rengi olunca çevir, 2 dakika daha pişir. En kalın şeridi kes: içi beyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Ispanağı söndür: Ateşi ortaya indir. {sarimsak-tozu} sarımsak tozunu tavada kalan yağa at, 10 saniye karıştır; hemen ardından ıspanağı ve {tuz:1} tuzu ekle. 2 dakika çevir. Yapraklar küçülüp parlak yeşil olunca dur; fazlası rengi karartır, suyunu bıraktırır.",
+    "Limonla birleştir: Hindiyi biriken suyuyla geri koy, {limon-suyu} limon suyunu dök. 1 dakika karıştır, dipteki kahverengi tortuyu kazı; limonla çözülüp sos olur. Dipte su birikmişse ateşi yükselt, yarım dakikada uçar.",
+    "Tabağa al: Ispanağı alta yay, hindiyi üstüne diz, tavadaki limonlu suyu gezdir. {karabugday-patlagi} karabuğday patlağını yanına koy. Yemeğin üstüne koyarsan buharla yumuşar; yanında çıtır kalır, her lokmayla ayrı ısırırsın."
+  ],
+  "puf": [
+    "Sarımsak tozu ete bulanıp kızgın tavaya girerse yanar ve acılaşır. Bu yüzden hindi çıktıktan sonra, ateş inince eklenir.",
+    "Ispanak tavaya sığmıyorsa iki seferde koy. İlk avuç birkaç saniyede söner, ikincisine yer açılır.",
+    "Limon fazla geldiyse 1–2 kaşık su kat, yarım dakika kaynat. Tuz ekleyerek dengelemeye çalışma, yemek yalnız tuzlu olur.",
+    "Saklama: Hindiyi ve ıspanağı kapaklı kapta dolaba koy, 2 gün içinde ye. Dumanı tütene kadar bir kez ısıt; patlağı ağzı kapalı pakette, dışarıda tut."
   ]
 }

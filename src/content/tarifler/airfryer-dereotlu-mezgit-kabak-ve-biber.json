@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Balığı ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 10 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti kurula: {mezgit} mezgit donmuşsa akşamdan dolaba, derin bir tabağa al; çözülürken çok su bırakır, o suyu dök. Pişireceğin zaman çıkar, yıkama. Kâğıt havluyla iki yüzüne bastır, havlu ıslanırsa değiştir. Kılçığını parmağınla yokla, cımbızla çek, sırası gelene kadar dolapta tut.",
+    "Sebzeyi doğra: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Bu sırada {kabak} kabağı yıka, uçlarını kes, boyuna ikiye böl, 1 cm kalınlığında yarım ay doğra. {kapya-biber} kapya biberi çekirdeğinden ayırıp 3 cm'lik kare kes. İkisini de kurula, {zeytinyagi:4} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Sebzeyi başlat: Sebzeyi sepete tek kat yay, 190 derecede 3 dakika pişir. Kabağın kenarları matlaşıp kurumaya başlar; balık gelince bıraktığı su azalmış olur.",
+    "Balığı sarımsakla yağla: {sarimsak} sarımsağı ez, {zeytinyagi:3} zeytinyağı, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır. Mezgitin iki yüzüne elinle hafifçe sür; bastırırsan eti yarılır. İnce kuyruk ucunu altına katla. Elini ve tabağı sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Sepeti salla, ortada yer aç. Balığı boyuna göre kestiğin delikli pişirme kâğıdının üstünde ortaya koy; mezgitin derisi yoktur, sepete yapışınca parçalanır. 190 derecede 8–10 dakika pişir. Balığı çevirme, 5. dakikada yalnız sebzeyi maşayla karıştır.",
+    "Dereotlu sosu çırp: Balık pişerken {dereotu} dereotunu yıka, kurula, kalın saplarını at, ince kıy. {limon-suyu} limon suyu ve {zeytinyagi:4} zeytinyağıyla küçük bir kapta 20 saniye çırp. Dereotu sepette kuruyup kararır; bu sosta yeşil ve kokulu kalır.",
+    "Kontrol et, sosla: Balığın en kalın yerine çatal batırıp hafif çevir; mat beyaz ve yaprak yaprak ayrılıyor olmalı (63 °C). Ortası camsıysa 2 dakika daha tut. Kâğıdı iki ucundan tutup balığı tabağa kaydır, sebzeyi yanına al. Sosu sıcak balığın üstüne gezdir, 1 dakika beklet ki eti çeksin."
+  ],
+  "puf": [
+    "Pişirme kâğıdını boş sepete koyup ısıtma. Üstünde ağırlık olmayınca fan onu kaldırır, ısıtıcıya değip yanar.",
+    "Balığın çevresinde beyaz su birikiyorsa iyi kurulanmamıştır. Sepeti çek, suyu kâğıt havluya emdir, pişirmeyi sürdür.",
+    "Balık kırıldıysa dert etme. Parçaları sebzeyle karıştır, dereotlu sosu üstüne dök; tadı aynıdır.",
+    "Artan balık kapaklı kapta dolapta 1 gün durur. Sosu ayrı sakla ve soğuk ye; ikinci ısıtmada mezgit kurur."
   ]
 }

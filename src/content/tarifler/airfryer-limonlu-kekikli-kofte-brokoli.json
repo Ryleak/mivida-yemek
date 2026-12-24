@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer limonlu kekikli köfte, brokoli",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Köfteleri sepete tek sıra yay, 4 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Brokoliyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 8 dakika daha pişir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Kıymayı baharatla: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Bir kapta {sarimsak-tozu} sarımsak tozu, {kekik:0.5} kekik, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle 2–3 dakika yoğur. İçinde bağlayıcı olmadığı için yoğurma önemlidir; harç kabın dibinden tek parça kalkana kadar sürdür.",
+    "Köfteleri yap: Elini ıslat, kişi başı beş yassı köfte yap; 1,5 cm kalınlığında olsunlar. Ortalarına parmağınla sığ bir çukur bas, pişerken top gibi şişmezler. Üstlerine {zeytinyagi:3} zeytinyağını sür. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Brokoliyi hazırla: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Bu sırada {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır, sapını soyup ince dilimle. Kâğıt havluyla kurula, {zeytinyagi:4} zeytinyağı ve {tuz:1} tuzla karıştır.",
+    "Köfteyi başlat: Köfteleri sepete tek sıra, birbirine değmeden diz. 190 derecede 3 dakika pişir; alt yüzleri bozarıp sepetten ayrılır.",
+    "Birlikte pişir: Köfteleri maşayla çevir, brokoliyi çevrelerine tek kat yay. 7 dakika daha pişir, 4. dakikada sepeti hafifçe salla. Brokolinin uçları kahverengileşmeli, sapı bıçakla kolay kesilmeli.",
+    "Sosu karıştır: Bunlar pişerken küçük bir kapta {limon-suyu} limon suyunu, {zeytinyagi:4} zeytinyağını ve {kekik:0.5} kekiği çatalla 20 saniye çırp. Limonu çiğ ete dökme, bu sosa sakla; ekşisi ve kokusu böyle belli olur.",
+    "Kontrol et, sosla: Bir köfteyi ortadan kes; içi kahverengi, suyu berrak olmalı (71 °C). Pembeyse 2 dakika daha tut. Köfteyi ve brokoliyi tabağa al, sosu üstlerine gezdir, 2 dakika beklet ki köfte sosu çeksin."
+  ],
+  "puf": [
+    "Yağsız kıyma 190 derecede 10 dakikada pişer. Brokoli diri kaldıysa köfteleri tabağa al, brokoliyi tek başına 2 dakika daha tut.",
+    "Kekik sepette yanınca acılaşır. Bu yüzden yarısı kıymanın içine, yarısı sosa gider; üstüne serpme.",
+    "Brokoliyi yıkadıktan sonra kurulamazsan uçları kızarmaz, yumuşak ve sulu kalır.",
+    "Saklama: Köfte kapaklı kapta dolapta 3 gün durur. Sosu ayrı sakla; limon brokoliyi bir gecede sarartır."
   ]
 }

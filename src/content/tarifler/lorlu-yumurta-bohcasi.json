@@ -4,6 +4,7 @@
   "sure": 13,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Domatesleri dörde böl, maydanozu kıy. Lor ve kekikle karıştırıp içi hazırla.",
-    "Yumurtaları çırp. Yağı geniş yapışmaz tavada orta-kısık ateşte ısıt, yumurtayı dökerek krep gibi ince yay.",
-    "Üstü neredeyse kuruyunca, 2 dakika sonra, içi ortasına koy.",
-    "Dört kenarı ortaya katlayıp kare yap. Kapağı kapat, 2 dakika daha tut; yumurtada akışkan yer kalmasın.",
-    "Katlı yüzü alta gelecek biçimde tabağa çevir, ortadan kes."
+    "Domatesi hazırla: {cherry-domates} çeri domatesleri yıka, kurula, dörde böl. Süzgece koy, kaşıkla hafifçe bastır, sulu çekirdeği aksın. Islak iç ince omleti yırtar ve bohça açılır. Süzgeçte bırak, öteki işlere geç.",
+    "İçi karıştır: {maydanoz} maydanozu yıka, kurula, saplarını ayır ve yapraklarını ince kıy. Bir kâsede {lor} lor, {kekik} kekik ve {tuz:0.5} tuzla çatalla ezerek karıştır. Süzülen domatesi en son ekle, ezmeden iki kez çevir. İç elinde topaklanacak kadar toplu olmalı.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, {tuz:0.5} tuz ekle, çatalla 30 saniye çırp. Beyaz iplik kalmasın; çırpılmamış beyaz tavada kalın kalır ve orası katlanmaz.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 1,5 dakika ısıt. {zeytinyagi} zeytinyağını koy, kâğıt havluyla tabana ve kenara yay. Yumurtadan bir damla düşür; hemen beyazlaşıyor ama kahverengileşmiyorsa ısı doğrudur.",
+    "İnce omleti yay: Ateşi orta-kısığa indir. Yumurtayı ortaya dök, tavayı kaldırıp çevirerek bütün tabana ince bir tabaka hâlinde yay. 1,5–2 dakika dokunma. Kenarları kendiliğinden kalkacak, üstü mat ve hafif nemli olacak; akışkan yer kaldıysa yarım dakika daha bekle.",
+    "Bohçayı kapat: İçi omletin tam ortasına, 10 cm'lik bir kare olacak biçimde koy ve düzle. Spatulayla önce sağ ve sol kenarı, sonra alt ve üst kenarı içe katla, uçlar ortada üst üste binsin. Yırtılırsa kopan parçayı üstüne yama gibi koy, pişerken tutar.",
+    "İçini ısıt: Ateşi kısığa indir, kapağı kapat, 2–3 dakika tut. Buhar loru ısıtır, kat yerlerindeki yumurtayı da pişirir. Bıçağın ucunu ortaya batırıp 3 saniye bekle; bıçak sıcak çıkıyor ve ucunda çiğ yumurta görünmüyorsa hazırdır.",
+    "Ters çevirip kes: Tabağı tavanın üstüne kapat, ikisini birlikte çevir; katlı yüz altta kalsın ve bohça açılmasın. 1 dakika beklet, iç toparlansın. Keskin bıçakla ortadan ikiye kes, sıcakken ye."
+  ],
+  "puf": [
+    "Tava küçükse omlet kalınlaşır ve katlarken çatlar. 28 cm'lik tavan yoksa yumurtayı ikiye böl, iki küçük bohça yap.",
+    "Omleti kurutana kadar pişirip katlama. Üstü nemliyken katlanan yumurta esnektir, kuruyan kırılır.",
+    "Lor çok suluysa içe girmeden süzgeçte kaşıkla bastır. İç akıyorsa ortaya az koy, kalanını tabakta yanına al.",
+    "Yarısını saklayacaksan soğuyunca kapaklı kapta dolaba koy, ertesi gün kısık ateşte kapak altında, içi dumanı tütene kadar ısıt."
   ]
 }

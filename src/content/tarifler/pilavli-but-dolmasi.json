@@ -1,9 +1,10 @@
 {
   "ad": "Pilavlı but dolması",
-  "ozet": "Butun içinde iç pilav.",
-  "sure": 75,
+  "ozet": "Budun içinde iç pilav.",
+  "sure": 85,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -43,9 +44,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt. Tereyağında soğanı 4 dakika, fıstığı 1 dakika çevir. Pirinci ekle, 2 dakika kavur.",
-    "Üzüm, yenibahar, tarçın, tuz ve 150 mililitre sıcak su koy, 9 dakika pişir; pirinç diri kalsın. Soğut.",
-    "Kemiksiz butları aç, iç pilavı ortaya koy, kenarları altına topla, sıkışık diz.",
-    "Salçayı 1 çay bardağı suyla aç, dök. 45-50 dakika pişir. Et kısmı beyaz, su berrak olmalı. 10 dakika dinlendir."
+    "Pirinci ve soğanı hazırla: {pirinc} pirinci süzgeçte, akan su berraklaşana kadar soğuk suda yıka, suyunu akıt. {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küpler yap. {kuru-uzum} kuru üzümü ılık suda beklet, kullanırken süz. Islatılan üzüm pilavda şişer, sert kalmaz.",
+    "Soğanı kavur: Küçük, kalın tabanlı tencerede {tereyagi} tereyağını orta ateşte erit, köpürünce soğanı ekle. 4 dakika, kenarları şeffaflaşana kadar karıştır. {fistik} Antep fıstığını at, 1 dakika çevir. Pirinci ekle, taneler parlayana kadar 2 dakika kavur.",
+    "İç pilavı yarım pişir: Süzdüğün üzümü, {yenibahar} yenibaharı, {tarcin} tarçını, {tuz:2} tuzu ve {su:150} sıcak suyu ekle. Kaynayınca ateşi en kısığa al, kapağı kapat, 9 dakika pişir. Su çekilmiş, pirincin ortası hâlâ diri olmalı; kalanını budun suyuyla fırında pişirecek. Tabağa yay, 5 dakika ılısın.",
+    "Fırını ısıt: Pilav ocaktayken rafı ortaya tak, fırını alt-üst ayarda 190 dereceye getir (fanlıda 170). Dolmaların yan yana sıkışacağı, 20x25 cm kadar bir fırın kabı seç; sıkışık durunca açılmazlar.",
+    "Butları aç: {tavuk-but} kemiksiz tavuk budunu (5–6 parça) dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Derisi varsa alta gelecek biçimde tahtaya ser. Kalın yerlerini yarıp yana aç, et 1 cm kalınlıkta olsun. İç yüzünü {tuz:5} tuz ve {karabiber:1} karabiberle ov.",
+    "Doldur: Her budun ortasına 2 dolu kaşık iç pilav koy, bastırma; pirinç şişecek. Kenarları pilavın üstüne kapat, bohça yap, kapanan yeri alta gelecek biçimde kaba sıkışık diz. Artan pilavı aralara koy. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Bekletmeden fırına ver.",
+    "Kapalı, sonra açık pişir: {domates-salcasi} domates salçasını {su:100} sıcak suda erit, dolmaların üstüne dök. Kabı folyoyla sıkıca kapat, orta rafta 30 dakika pişir; buhar pirinci yumuşatır. Folyoyu aç, dipteki sudan üstlerine gezdir, 15–18 dakika daha pişir. Üstleri kızarmış olmalı.",
+    "Ortasından kontrol et: En iri dolmayı ortadan kes. Et beyaz, suyu berrak, pirinç yumuşak olmalı; termometre içteki pilavda da 74 °C göstermeli. Değilse folyoyla kapatıp 8 dakika daha pişir. 5 dakika dinlendir, hemen kesilirse pilav dağılır. Kabın suyunu üstüne gezdirerek sun."
+  ],
+  "puf": [
+    "Pilavı tam pişirirsen fırında lapa olur, hiç pişirmezsen et bitince pirinç sert kalır. 9 dakika bu yüzden önemlidir.",
+    "Bohça açılıyorsa fazla doldurmuşsundur. Kapanan yeri kürdanla tuttur, sunmadan önce kürdanları sayarak çıkar.",
+    "İç pilavı önceden yaptıysan tezgâhta bırakma, dolapta tut. Soğuk içle doldurulan dolma fırında 10 dakika daha ister.",
+    "Saklama: İçinde pilav olduğu için en geç 1 saat içinde dolaba koy, ertesi gün bitir. Folyo altında 180 derecede 20 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

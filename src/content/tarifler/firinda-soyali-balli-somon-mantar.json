@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Mantarı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 4 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Somonu ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. En geniş tepsine pişirme kâğıdı ser; mantar çok su bırakır, o suyun uçması için yer ister.",
+    "Mantarı temizle, böl: {mantar} mantarı nemli kâğıt havluyla tek tek sil. Suya sokma, sünger gibi emer ve fırında haşlanır. Sapının kuru ucunu kes. Küçükleri ikiye, irileri dörde böl.",
+    "Mantarı önden pişir: Mantarı tepside {zeytinyagi:6} zeytinyağıyla karıştır, kesik yüzleri kâğıda gelecek biçimde yay. Tuz atma; tuz suyunu bir anda boşaltır, soya sosu zaten tuzludur. Isınmış fırının orta rafında 6 dakika pişir.",
+    "Sosu karıştır: {zencefil} zencefilin kabuğunu kazıyıp ince rendele. Küçük bir kâsede {soya-sosu} soya sosu, {bal} bal ve {zeytinyagi:3} zeytinyağıyla karıştır. Bal dibe çökerse kaşıkla ezerek erit.",
+    "Somonu sosla: Mantar fırındayken {somon} somonu dolaptan çıkar, yıkama. Kâğıt havluyla kurula, elinle yoklayıp kalan kılçığı cımbızla çek. Sosun yarısını üstüne ve yanlarına sür, {susam} susamı üst yüzüne serpip parmağınla hafifçe bastır. Bekletme, tuzlu sos balığın suyunu çeker.",
+    "Balığı ekle: Tepsiyi çıkar, mantarı çevir ve kenarlara it. Dipte su varsa kâğıt havluyla al. Somonu ortaya derisi altta koy, kalan sosu mantara gezdir. Orta rafta 12–14 dakika daha pişir. Sosu sürdüğün kaşığı ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Kontrol et, tabağa al: Somonu en kalın yerinden çatalla arala. Üstü koyu ve parlak görünür, sen ortasına bak: mat pembe ve yaprak yaprak ayrılıyorsa hazırdır (63 °C), saydamsa 2 dakika daha tut. Mantar küçülmüş, kenarları kızarmış olmalı. Balığı 2 dakika dinlendir, mantarla birlikte tabağa al."
+  ],
+  "puf": [
+    "Balın içindeki şeker 10. dakikadan sonra hızla koyulaşır. Üstü çok kahverengiyse folyoyla gevşekçe ört, süreyi kısaltma.",
+    "Mantar hâlâ sulu ve solgunsa balığı tabağa al, tepsiyi üst rafta 4 dakika daha tut; suyu uçunca tadı yoğunlaşır.",
+    "Tuzu az soya sosu kullanıyorsan mantarı fırından çıkınca tat, gerekiyorsa o zaman bir tutam tuz at.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Kapaklı tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

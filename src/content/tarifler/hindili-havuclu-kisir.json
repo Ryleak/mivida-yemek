@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, hindiyi üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. {ince-bulgur} ince bulguru yıkamadan derin bir kâseye koy, {tuz:1} tuzla karıştır. {su:60} kaynar suyu her yerine gezdir, üstünü tabakla sıkıca kapat. En az 10 dakika açma; buğusu kaçarsa ortası sert kalır.",
+    "Hindiyi hazırla: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm'lik küpler doğra. {tuz:1} tuz ve {kekik} kekiği serp, elinle karıştır; bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka; sebze aynı tahtaya gelecek.",
+    "Tavayı ısıt: 28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt, su damlası yuvarlanınca {zeytinyagi:4} zeytinyağını koy. 20 saniyede dalgalanır, hindi o an girer.",
+    "Hindiyi kızart: Ateşi orta-yükseğe al, küpleri aralıklı diz, 3 dakika oynatma. Altları altın rengi olunca çevir, 4 dakika daha, arada bir döndürerek pişir. En iri küpü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Tabağa al, üstünü kapatma, kabuğu yumuşamasın.",
+    "Salçayı aynı tavada kavur: Tavayı silme. Ateşi kısığa indir, {zeytinyagi:2} zeytinyağı, {domates-salcasi} domates salçası ve {kirmizi-toz-biber} kırmızı toz biberi koy, 1 dakika ezerek çevir. {su:15} sıcak suyu dökünce dipteki kızartıyı kazı; hindinin tadı kısıra böyle geçer. Ocağı kapat.",
+    "Sebzeleri doğra: {havuc} havucu yıka, soy, ince rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, ince kıy. Hindi kızarırken başlarsan bulgurla aynı anda biter.",
+    "Kısırı karıştır: Bulguru çatalla kabart, salçalı karışımı ve {nar-eksisi} nar ekşisini dök. Beyaz tane kalmayana kadar 1–2 dakika karıştır, havucu ekle. Kâseye dokununca ılıksa salatalığı ve maydanozu kat. Bulgur hâlâ sertse bir kaşık sıcak suyla 3 dakika daha kapat.",
+    "Tabağa kur: Tadına bak, tuzu düzelt. Kısırı tabağa yay, hindiyi ve tabağında biriken suyunu üstüne dök; o su kısırı kurutmaz, lezzetini artırır."
+  ],
+  "puf": [
+    "Toz biberi hindinin üstüne değil salçaya koymanın nedeni ateştir: yüksek ateşte 7 dakikada yanar, salçayla 1 dakikada rengini verir.",
+    "Hindi göğsü yağsızdır. Küpler 2 cm'den küçük olursa kızarana kadar kurur; küçük kestiysen toplam süreyi 5 dakikaya indir.",
+    "Bu kısırda ekşiyi yalnız nar ekşisi verir. Markasına göre tatlılığı değişir, önce yarısını koy, tat, kalanını ekle.",
+    "Saklama: Hindi 3 gün, kısır 2 gün, ayrı kaplarda dolapta durur. Kısırı soğuk ye, hindiyi dumanı tütene kadar ısıt."
   ]
 }

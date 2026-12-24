@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Kabağı iri rendele, az tuzla karıştır, 3 dakika beklet, suyunu avucunda sıkıca sık.",
-    "Loru kabak, kıyılmış dereotu, rendelenmiş parmesan ve karabiberle karıştır.",
-    "Yufkayı dörde kes. 24 santimlik kaba her katın arasına yağ sürerek yerleştir, kenarları sarksın.",
-    "Harcı 1,5 santim kalınlıkta yay. Sarkan yufkayı kenara doğru kıvır, kalan yağı sür, susam serp.",
-    "16-17 dakika, alt rafta yufkanın altı ve kenarı kızarana kadar pişir. 2 dakika beklet, dilimle."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), teli alttan ikinci rafa tak. Yufkanın altı ancak aşağıdan gelen ısıyla çıtırlaşır. 24 cm'lik metal kalıp seç; cam kap geç ısınır, altı yumuşak kalır.",
+    "Kabağın suyunu al: {kabak} kabağı yıka, soymadan rendenin iri gözüyle rendele. {tuz:1} tuzla karıştır, süzgeçte 5 dakika beklet; tuz suyunu dışarı çeker. Sonra avucunda sık, damla kesilene kadar bastır. Sıkılmayan kabak yufkayı hamur gibi yapar.",
+    "Harcı karıştır: Kabak beklerken {dereotu} dereotunu ince kıy, {parmesan} parmesanı rendele. İkisini {lor} lorla ve {karabiber:1} karabiberle çatalla ez, kabağı en son kat. Tadına bak; lorun tuzsuzsa {tuz:1} tuz daha ekle. Harç kaşıkta durmalı, akmamalı.",
+    "Yufkayı döşe: {yufka} yufkayı dört parçaya kes, sırasını bekleyenleri nemli bezin altında tut; kuruyan yufka kırılır. {zeytinyagi:8} zeytinyağını fırçayla kalıba ve her katın üstüne ince sür. Katları birbirine çapraz yerleştir, uçları kalıptan dışarı sarksın.",
+    "Doldur ve kıvır: Harcı yufkanın üstüne 1 cm kalınlığında, eşit yay. Sarkan uçları içeri, kenarın üstüne buruşturarak kıvır; ortası açık kalacak. Kıvrımlara {zeytinyagi:4} zeytinyağı sür, {susam} susamı serp.",
+    "Pişir: Alttan ikinci rafta 16–18 dakika pişir. Kıvrımlar koyu altın rengi olmalı, harcın üstü kuru görünmeli. Bıçağın ucuyla kenarı kaldır, altına bak; solgunsa kalıbı en alt rafa indir, 3 dakika daha tut.",
+    "Dinlendir, kes: Kalıbı telin üstüne al, 2–3 dakika beklet; lor bu sürede toparlanır. Tırtıklı bıçakla dörde böl, bastırmadan ileri geri kes. Dilimleri spatulayla alttan destekleyip tabağa al."
+  ],
+  "puf": [
+    "Harcı tutan yalnız lordur, bu yüzden dilim yumuşak durur. Sıcakken dağılıyorsa 5 dakika daha bekle, soğudukça sıkılaşır.",
+    "Yağı katlara fırçayla sür, dökme. Yağın toplandığı yer ıslak kalır, yağsız kalan yer kurur ve kırılır.",
+    "Lor çok suluysa önce süzgeçte bastır. Su kalırsa harcın çevresinde halka olur ve yufkanın altı pişmez.",
+    "Dolapta 2 gün durur. Mikrodalga yufkayı yumuşatır; 180 derecelik fırında 8 dakika ısıt."
   ]
 }

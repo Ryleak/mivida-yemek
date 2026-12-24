@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "mantar",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Mantarı nemli kâğıt havluyla sil, dörde böl.",
-    "Tavayı yüksek ateşte ısıt, yağın yarısını koy, mantarı tek sıra yay.",
-    "Önce suyunu salar; suyu çekip kenarları kızarana kadar 6-7 dakika kavur. Tuzla.",
-    "Tabağa al, ılımasını bekle.",
-    "Ezilmiş sarımsak, limon, kalan yağ ve kıyılmış maydanozla karıştır."
+    "Mantarı temizle: {mantar} mantarın toprağını nemli kâğıt havluyla tek tek sil, sapının kuru ucunu kes. Suya sokma; mantar suyu çeker, tavada kızarmak yerine haşlanır. Küçükleri ikiye, büyükleri dörde böl, parçalar 2–3 cm olsun. Daha ince kesersen pişince yok denecek kadar küçülür.",
+    "Tavayı kızdır: Mantarı doğrarken 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 1,5–2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:7} zeytinyağını koy, tavayı eğerek yay. Yağ dalgalanınca mantarı kesik yüzleri alta gelecek biçimde tek sıra yay.",
+    "Mantarı kızart: 3 dakika hiç karıştırma. Önce tavanın dibinde su birikir, bu olağandır; kapağı açık tut, su uçsun. Sonra ara ara çevirerek 4–5 dakika daha pişir. Dipte su kalmayıp kenarlar kahverengileşince ve cızırtı yükselince pişmiştir.",
+    "Sosu hazırla: Mantar pişerken {maydanoz} maydanozu yıka, kâğıt havluyla kurula, yapraklarını ince kıy. {sarimsak} sarımsağı soyup bıçağın yanıyla ez, sonra ince kıy. {limon} limonun suyunu geniş bir kâseye sık, sarımsağı ve {zeytinyagi:8} zeytinyağını ekle, çatalla 15 saniye çırp.",
+    "Tuzla, ılıt: Ocağı kapat, mantara {tuz:2} tuz ve {karabiber:0.5} karabiber at, bir kez çevir. Geniş bir tabağa yay, 3 dakika beklet. Dumanı tüten mantar maydanozu karartır, tamamen soğuyan mantar ise sosu içine çekmez.",
+    "Sosla ve tabağa al: Ilık mantarı sosun içine at, 5–6 kez çevir ve 1 dakika beklet; parlayıp sosu emmeli. Maydanozu en son kat. Tadına bak, ekşisi fazla geldiyse bir tutam tuz dengeler. İki tabağa böl, dipte kalan sosu üstüne gezdir, ılıkken ye."
+  ],
+  "puf": [
+    "Tavan 24 cm ise mantarı iki seferde kızart. Üst üste gelen mantar kendi suyunda haşlanır, gri ve lastik gibi kalır.",
+    "Tuzu pişmeden atma. Tuz mantarın suyunu bir anda boşaltır, kızarması iki katı sürer.",
+    "Mantar suyunu 8 dakikada çekmediyse ateş düşüktür. Yüksek ateşe al, 1–2 dakika karıştırmadan bekle.",
+    "Kapaklı kapta dolapta 2 gün durur, soğuk da yenir. Yemeden 10 dakika önce çıkar ki donan zeytinyağı çözülsün."
   ]
 }

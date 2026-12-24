@@ -1,7 +1,7 @@
 {
   "ad": "Nohutlu bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte nohut.",
-  "sure": 18,
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, nohudu üstüne diz. Açık ya da kapalı servis et."
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süzgeçte köpüğü bitene kadar soğuk suyla durula. Temiz bir beze ya da kâğıt havluya yay, üstünü de örtüp avucunla yuvarla. Islak nohut hem kızarmaz hem yağda patlayıp sıçrar. Elinde kalan ince kabukları at.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Nohut tek sıra sığsın diye geniş tava seç.",
+    "Nohudu çıtırlat: Nohudu tavaya yay, 2 dakika dokunma. Sonra tavayı sapından tutup ileri geri sallayarak 3–4 dakika daha kızart. Kabukları gerilip yer yer kahverengi olmalı, sallayınca kuru takırtı gelmeli. {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye çevir.",
+    "Ezmeyi yap: Nohut kızarırken {bezelye-konserve} konserve bezelyeyi süz, durula, kurula. Kâsede {yogurt} yoğurt, {kuru-nane} kuru nane ve {limon-suyu:10} limon suyuyla çatalla ez. Bu ezme öbürlerinden ekşi olmalı; nohut unlu bir tattır, ekşi onu açar.",
+    "Bir kısmını ez: Ocağı kapat. Nohudun üçte birini tavanın kenarında çatalla ez, {limon-suyu:5} limon suyunu üstüne dök, bütün nohutla karıştır. Ezilen kısım harç gibi olur, bütün taneler ekmekten yuvarlanmaz. Tabağa al.",
+    "Ekmeği kızart: Tavadaki kırıntıyı kâğıt havluyla sil. {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya koy, orta ateşte her yüzünü 1,5–2 dakika kızart. Sert ve altın rengi olmalı; bu tost ağırdır, yumuşak ekmek altında çöker.",
+    "Tostu kur: Ezmeyi ekmeğe sür, nohudu üstüne yığ ve kaşığın sırtıyla bastır. Açık yiyeceksen tabakta çatal bıçakla ye. Kapatacaksan üstüne elinle 10 saniye bas, ortadan ikiye kes."
+  ],
+  "puf": [
+    "Kızartırken nohut patlayıp sıçrıyorsa tavanın kapağını aralık tut. Tam kapatırsan buhar içeride kalır, nohut yumuşar.",
+    "Nohut 6 dakikadan uzun kalırsa taş gibi sertleşir. Kabuğu çıtır, içi yumuşakken al.",
+    "Kendi haşladığın nohut da olur: geceden ıslat, tane parmağının arasında ezilene kadar 60–90 dakika haşla, soğuyunca kurula.",
+    "Artan nohut kapaklı kapta dolapta 3 gün durur ama çıtırlığı gider. Tavada 2 dakika çevirince geri gelir."
   ]
 }

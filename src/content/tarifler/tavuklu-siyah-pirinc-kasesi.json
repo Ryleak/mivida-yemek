@@ -3,6 +3,8 @@
   "ozet": "Sote tavuk ve yeşillikle doyurucu bir kâse.",
   "sure": 45,
   "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -19,14 +21,24 @@
     {
       "urun": "yesillik",
       "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Siyah pirinci yıka. 3 katı suyla kaynat, kısık ateşte 35-40 dakika, yumuşayıp hafif diri kalana kadar haşla, süz.",
-    "Bu arada tavuğu 3 cm'lik küpler doğra, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu 3 dakika oynatmadan, çevirip 3-4 dakika daha pişir. Bir parçayı kes: içi beyaz olmalı.",
-    "Yeşilliği yıka, kurula.",
-    "Pirinci kaseye al, tavuğu ve yeşilliği üstüne koy. Limon ya da soya sosu iyi gider."
+    "Pirinci haşlamaya koy: {siyah-pirinc} siyah pirinci süzgeçte bir kez yıka; suyu mor akar, bu normaldir. Küçük tencerede {su:700} suyu kaynat, {tuz:3} tuzu ve pirinci at. Kaynayınca ateşi kısık-ortaya al, kapağı aralık bırak.",
+    "Pirinci pişir: 30–35 dakika, arada bir karıştırarak haşla. Kabuğu üstünde olduğu için beyaz pirinçten geç pişer. Bir tane ısır: içi yumuşak, kabuğu hafif diri olmalı, ortasında sert nokta kalmamalı. Su azalırsa sıcak su ekle.",
+    "Yeşilliği hazırla: Pirinç pişerken {yesillik} yeşilliği soğuk suda yıka, kâğıt havluyla kurula, iri yaprakları elinle böl. Dolapta beklet, sosu en son girecek.",
+    "Tavuğu hazırla: Pirincin bitmesine 15 dakika kala {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama. Kâğıt havluyla kurula, 3 cm'lik küp doğra. {tuz:1.5} tuz ve {karabiber:0.5} karabiberle ov. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 24 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koy, ateşi orta-yükseğe aç. Yağ dalgalanınca tavuğu aralıklı yay, 3 dakika oynatma. Çevirip 5 dakika daha, her yüzü kızarana kadar pişir. En iri parçayı kes; içi beyaz, suyu berrak olmalı (74 °C).",
+    "Süz ve sosu çırp: Pirinci süz, süzgeçte 2 dakika buharı çıksın; ıslak kalırsa kâsenin dibi sulanır. {limon-suyu} limon suyunu, {zeytinyagi:2} zeytinyağını ve {tuz:0.5} tuzu küçük kapta çırp.",
+    "Kâseyi kur: Pirinci kâsenin dibine yay. Yeşilliği limonlu sosla harmanlayıp bir yana koy, tavuğu öbür yana al. Tavuğun tavada kalan suyunu pirincin üstüne gezdir."
   ],
-  "ogun": "ana"
+  "puf": [
+    "Siyah pirincin rengi bulaşır. Süzerken lavaboda bekletme, tahta kaşık yerine metal ya da silikon kaşık kullan.",
+    "Pirinci akşamdan soğuk suda, dolapta ıslatırsan haşlama 25 dakikaya iner. Islatmadıysan süreyi kısaltma, ortası sert kalır.",
+    "Pirinci iki üç öğünlük haşlayabilirsin. Yayıp çabuk soğut, kapaklı kapta dolapta 1–2 gün tut, dumanı tütene kadar ısıt."
+  ]
 }

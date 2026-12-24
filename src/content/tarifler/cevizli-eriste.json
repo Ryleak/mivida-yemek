@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "eriste",
@@ -23,11 +24,18 @@
     }
   ],
   "adimlar": [
-    "Bol suyu kaynat, tuzla. Erişteyi at, paketteki süre kadar, genelde 8-10 dakika, ara ara karıştırarak haşla.",
-    "Bir çay bardağı haşlama suyu ayırıp süz.",
-    "Cevizi elinle iri parçala.",
-    "Tavada tereyağını kısık ateşte erit, cevizi ekle, 2 dakika kokusu çıkana kadar çevir.",
-    "Erişteyi ve 3 kaşık haşlama suyunu ekle, 1 dakika karıştır; su yağı bağlar, parlar.",
-    "Tabağa al, beyaz peyniri üstüne ufala."
+    "Suyu kaynat: {su:1800} suyun üçte ikisini ısıtıcıda, kalanını geniş tencerede, kapağı kapalı ve yüksek ateşte aynı anda ısıt; ikisi de 4 dakikada kaynar. Tencerede birleştir, {tuz:14} tuzu at. Peynir de tuzlu olduğu için suyun tuzu biraz azdır.",
+    "Erişteyi at: {eriste} erişteyi kaynayan suya serpiştir, hemen karıştır. Unlu yüzü ilk dakikada yapışır, o yüzden 1 dakika boyunca başında dur. Kapağı kapatma, köpürüp taşar. Paketteki süreye bak; çoğu 7–9 dakikada pişer.",
+    "Cevizi ve peyniri hazırla: Erişte pişerken {ceviz} cevizi elinle ya da bıçakla yarım santimlik parçalara böl. Toz hâline getirme, yağı çekip bulamaç olur. {beyaz-peynir} beyaz peyniri dolaptan çıkar, çatalla iri ufala.",
+    "Cevizi tereyağında kavur: Eriştenin bitmesine 3 dakika kala 26–28 cm'lik tavayı kısık-orta ateşe koy, {tereyagi} tereyağını erit. Köpürünce cevizi ekle, 2 dakika durmadan karıştır. Kokusu çıkıp bir ton koyulaşınca ateşi kapat; ceviz yanarsa bütün yemek acır.",
+    "Tat ve süz: Bir erişteyi ısır; ortası yumuşak ama diri olmalı, çiğ hamur tadı gelmemeli. Yarım su bardağı haşlama suyunu ayır, erişteyi süz. Suyla durulama; yüzündeki nişasta yağı tutacak.",
+    "Tavada buluştur: Erişteyi tavaya al, ayırdığın sudan 3 yemek kaşığı dök, orta ateşte 1 dakika çevir. Su ile tereyağı birleşip erişteyi parlatır. Kuru duruyorsa birer kaşık daha su kat.",
+    "Peynirle bitir: Ocağı kapat, {karabiber:0.5} karabiberi serp, tabaklara böl. Tavanın dibinde kalan cevizi üstüne sıyır. Beyaz peyniri en son dağıt; tavada karıştırırsan yumuşayıp dağılır, erişteyi topaklar. Bekletmeden ye."
+  ],
+  "puf": [
+    "Cevizi önce tat. Dolapta uzun bekleyen ceviz acılaşır, kavrulunca acısı artar; acıysa kullanma.",
+    "Erişte süzgeçte beklerse tek parça olur. Yapıştıysa üstüne yarım bardak sıcak su dök, çatalla aç, hemen tavaya al.",
+    "Ev eriştesi kalınsa 10–12 dakika ister, inceyse 5 dakikada biter. Süreyi pakete değil, tadına göre kes.",
+    "Saklama: Dolapta 1–2 gün durur. Tavada 3 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt; mikrodalgada ceviz yumuşar."
   ]
 }

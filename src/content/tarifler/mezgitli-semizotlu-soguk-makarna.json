@@ -1,9 +1,10 @@
 {
   "ad": "Mezgitli semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve mezgit.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Mezgidi üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Mezgidi çözdür ve kurut: {mezgit} mezgit filetosu donuksa bir gece önceden tabağa koyup dolapta çözdür; bu, süreye girmez. Pişirmeden önce çıkan suyu dök, yıkama. Kâğıt havluya yatır, üstüne de havlu bastır, ıslanınca değiştir. Mezgit çok su tutar; kurumazsa tavada parçalanır. Tavaya girene kadar yeniden dolaba koy, elini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Makarnayı haşla: {su:600} suyu ısıtıcıda kaynatıp tencereye al, yüksek ateşte yeniden fokurdayınca {tuz:6} tuz at, {tam-bugday-makarna} tam buğday makarnayı ekle. İlk dakika karıştır, sonra kapaksız, orta-yüksek ateşte paket süresi kadar pişir; genellikle 9–10 dakikadır.",
+    "Kalanları hazırla: Makarna kaynarken {semizotu} semizotunun yapraklarını ayır, kum bitene kadar bol suda çalkalayıp kurula. {domates} domatesi 1 cm'lik küp doğra. {yogurt} yoğurdu {tuz:0.5} tuz ve kıyılmış {feslegen} fesleğenle geniş bir kapta çırp.",
+    "Makarnayı serinlet: Süzgece dök, soğuk suyu üstünde gezdirerek 30 saniye karıştır. Parmağına serin gelince suyu kapat, süzgeci silkele ve lavaboda damlamaya bırak.",
+    "Mezgidi tavaya koy: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını dibe yay. Filetolara {tuz:1.5} tuz ve {karabiber} karabiber serp, aralıklı diz. 3 dakika oynatma; kenarı beyazlaşır, altı açık altın rengi olur.",
+    "Bir kez çevir: Geniş spatulayı filetonun altına boydan boya sok, öteki elindeki kaşıkla üstten destekle, tek seferde çevir. 1,5–2 dakika daha pişir. Ortası bembeyaz ve mat olmalı, çatalın ucuyla yaprak yaprak ayrılmalı (63 °C). Dağılırsa tadı bozulmaz, parçalı koyarsın.",
+    "Karıştır, üstüne diz: Makarnayı ve domatesi yoğurtla bula, semizotunu ekleyip bir iki kez çevir, tabağa al. Mezgidi iri parçalar hâlinde üstüne koy, {limon-suyu} limon suyunu balığın üstünden gezdir. Balık ılıkken, makarna serinken ye."
+  ],
+  "puf": [
+    "Mezgit tatlı ve yumuşak etlidir, somon gibi uzun pişmez. Beyazlaşan mezgidi tavada tutarsan kurur, ufalanır.",
+    "Yarı donuk fileto tavada önce suyunu bırakır. Ortasına bastır; sertlik varsa ağzı kapalı poşette 10 dakika soğuk suda tut.",
+    "Fileto çok inceyse ikiye katlayıp pişirme, içi çiğ kalır. Yüz başına 2 dakika yeter.",
+    "Saklama: Mezgit en iyi piştiği gün yenir. Artanı kapaklı kapta dolapta 1 gün durur, soğuk olarak makarnaya karıştır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu avucunla sık; su kalırsa köfte dağılır.",
-    "Maydanozu ince kıy. Kıyma, soğan, maydanoz, galeta unu, yumurta, kimyon, tuz ve karabiberi 3 dakika yoğur.",
-    "Kabın üstünü kapat, dolapta 15 dakika dinlendir; şekil daha kolay olur.",
-    "Islak elle lokma büyüklüğünde köfteler yap, hafif yassılt. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Tavayı orta-yüksek ateşte ısıt, birkaç damla yağ koy. Köfteleri aralıklı diz, 4 dakika oynatmadan pişir.",
-    "Çevir, 4 dakika daha pişir. Birini ortadan kes: içi pembe kalmamalı."
+    "Soğanı rendele: {sogan} soğanı soy, rendenin ince yüzüyle rendele. Avucuna alıp suyunu lavaboya sık; su kalırsa köfte tavada dağılır. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, kalın saplarını atıp ince kıy.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar, geniş kaba koy. Soğanı, maydanozu, {galeta-unu} galeta ununu, {yumurta} yumurtayı, {kimyon} kimyonu, {tuz:5} tuzu ve {karabiber:1} karabiberi ekle. Elinle 3 dakika yoğur. Harç kabın kenarından ayrılıp avucuna hafifçe yapışınca olmuştur.",
+    "İlk sekiz köfteyi yap: Harcı dörde, her dörtte biri yine dörde böl; 16 eş parça olur. Elini suyla ıslat ki harç yapışmasın. Sekiz parçayı yuvarla, avucunda bastırıp 1,5 cm kalınlığında, 6 cm genişliğinde yassılaştır. Kenarındaki çatlakları parmağınla kapat; çatlak pişerken yarılır.",
+    "Tavayı ısıt: Son köfteleri yaparken 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanmalı. Ayrıca yağ koyma; kıyma ilk dakikada kendi yağını bırakır.",
+    "İlk tavayı pişir: Sekiz köfteyi aralarında birer parmak boşlukla diz. Orta ateşte 4–5 dakika oynatma; altı kahverengi olunca spatulaya kendiliğinden gelir. Çevir, 4 dakika daha pişir. Bu sırada kalan sekizini şekillendir, elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Kontrol et: En kalın köfteyi ortadan böl. İçinde pembelik olmamalı, akan su berrak olmalı (71 °C). Pembeyse kapağı kapat, kısık ateşte 2 dakika daha tut. Pişenleri tabağa al, üstünü kapat.",
+    "İkinci tavayı pişir: Dipte kalan yanık kırıntıyı kâğıt havluyla al, yağı bırak. Kalan köfteleri aynı biçimde 4–5 dakika bir yüzünü, 4 dakika öbür yüzünü pişir. Birini yine kesip bak. Hepsini tabağa al, ilk pişenleri alta, sıcakları üste koy ki ılınanlar ısınsın; tavadaki suyu üstlerine gezdir."
+  ],
+  "puf": [
+    "Vaktin varsa harcı üstü kapalı kapta, dolapta 15 dakika beklet. Galeta unu suyu çeker, şekil vermek kolaylaşır; vaktin yoksa hemen pişir.",
+    "Köfteyi spatulayla bastırma. Tavaya akan her damla, köftenin içinden giden sudur.",
+    "Harç elinde dağılıyorsa soğan sulu kalmıştır. 2 dakika daha yoğur, 10 dakika dolapta tut; un ya da su ekleme.",
+    "Saklama: Pişmişi dolapta kapaklı kapta 3 gün durur. Çiğ köfteyi aralarına yağlı kâğıt koyup dondurucuda 2 ay sakla, bir gece dolapta çözdür."
   ]
 }

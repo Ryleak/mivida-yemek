@@ -1,9 +1,10 @@
 {
   "ad": "Mercimekli cevizli salata",
   "ozet": "Pişirmeden, tok tutan salata.",
-  "sure": 9,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-mercimek",
@@ -28,13 +29,24 @@
     {
       "urun": "zeytinyagi",
       "miktar": 4
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Tam pişmiş yeşil mercimeği süz. Hazır ürünse durula.",
-    "Havucu rendele, salatalığı küp kes. Maydanozu yıka, kurut ve kıy.",
-    "Mercimeğin dörtte birini yağla hafifçe ezerek bağlayıcı bir doku elde et.",
-    "Kalan mercimeği ve sebzeleri dağılmayacak şekilde karıştır.",
-    "Cevizi elinle iri kırıp en son koy. Çok lifli gelirse küçük porsiyonla başla."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece dök; bu ölçü suyu süzülmüş hâlidir. Soğuk suyun altında köpük kalmayana kadar durula, konservenin suyu tuzlu ve bulanıktır. Süzgeci birkaç kez salla, sebzeyi hazırlarken lavaboda dursun. Islak mercimek sosu sulandırır.",
+    "Havucu ve salatalığı kes: {havuc} havucu soy, rendenin iri yüzünde rendele. {salatalik} salatalığı yıka, kabuğunu soymadan boyuna ikiye yar. Ortası iri çekirdekli ve suluysa o kısmı kaşıkla sıyırıp at; salatanın dibinde su biriktiren odur. Kalanını 1 cm'lik küp doğra.",
+    "Maydanozu kıy: {maydanoz} maydanozu yıka, kâğıt havluya sarıp sıkarak kurut. Kalın saplarını ayır, yaprağını ince kıy. Islak maydanoz bıçağın altında ezilir, salatada topak topak kalır.",
+    "Sosu kur: Geniş bir kâseye mercimekten 3 yemek kaşığı koy. {zeytinyagi} zeytinyağını, {limon-suyu} limon suyunu, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Çatalın sırtıyla 1 dakika ez; koyu, sürülebilir bir bulamaç olsun. Sos bu kadar koyu olunca bir kaşık yağ bile salatanın hepsine yeter.",
+    "Karıştır: Kalan mercimeği, havucu, salatalığı ve maydanozu kâseye koy. Büyük kaşıkla alttan üste 5–6 kez çevir, ezilen mercimek hepsine bulaşsın. Hızlı karıştırırsan bütün taneler de dağılır.",
+    "Cevizi koy, tat: {ceviz} cevizi elinle ikiye üçe kır, üstüne serp. Tadına bak; konserveden tuz geldiği için eksik kalması beklenmez, yavan gelirse bir tutam tuz at. Bekletmeden ye; tuz salatalığın suyunu çeker, 20 dakika sonra dibi sulanır."
+  ],
+  "puf": [
+    "Cevizi kuru tavada, orta ateşte 2 dakika sallayarak ısıtırsan kokusu artar, acılığı azalır. Rengi koyulaşmadan tabağa al; kızgın tavada kavrulmayı sürdürür.",
+    "Mercimeği evde haşlayacaksan 80 gram kurusu bu ölçüyü verir. Bol suda 25–30 dakika pişir, dağılmadan süz, soğuk suyla durulayıp soğut.",
+    "Mercimek çok lifli gelir. Bakliyata alışık değilsen ilk gün yarısını ye, kalanını dolaba koy.",
+    "Saklama: Cevizsiz hâliyle kapaklı kapta dolapta 1 gün durur. Yemeden önce biriken suyu süz, cevizi o zaman ekle."
   ]
 }

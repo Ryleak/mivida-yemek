@@ -1,9 +1,10 @@
 {
   "ad": "Peynirli patlıcan rulo",
   "ozet": "Fırında.",
-  "sure": 40,
+  "sure": 50,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patlican",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Patlıcanı boyuna 5 mm kalınlığında dilimle, tuzla, 10 dakika beklet, kurula.",
-    "Dilimlere yağın yarısını sür, pişirme kâğıdı serili tepside 12 dakika yumuşayana kadar pişir; kırılmadan kıvrılmalı.",
-    "Domatesi rendele, kalan yağ ve tuzla tavada 5 dakika pişir.",
-    "Loru bir tutam tuz ve karabiberle karıştır. Her dilimin geniş ucuna bir kaşık koy, sar.",
-    "Ruloları fırın kabına ek yeri altta diz, domates sosunu dök, rendelenmiş kaşarı serp.",
-    "Fırını 180 dereceye indir, 15 dakika peynir kızarana kadar pişir."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Fırının en geniş tepsisine pişirme kâğıdı ser. Bir de rulolar için 20×25 cm kadar bir fırın kabı çıkar.",
+    "Patlıcanı boyuna dilimle: {patlican} patlıcanı yıka, kurula, sapını kes. Yanından ince bir dilim al ki tahtada yuvarlanmasın, sonra boyuna 6–7 mm kalınlığında dilimle; 12 kadar dilim çıkar. Kalınlık her yerde aynı olsun. Kalın dilim kıvrılırken kırılır, ince dilim yırtılır.",
+    "Dilimleri yumuşat: Dilimlerin iki yüzüne {zeytinyagi:9} zeytinyağını fırçayla sür, {tuz:2} tuz serp, tepsiye tek kat diz; sığmayan olursa ikinci tepsiyi alt rafa koy, yarıda yerlerini değiştir. 16–18 dakika pişir, 9. dakikada çevir. Dilim elinle kaldırınca bez gibi sarkmalı. Dik duruyorsa 3 dakika daha ver.",
+    "Domates sosunu pişir: Bu sırada {domates} domatesi ikiye kes, rendele, elinde kalan kabuğu at. Küçük tavayı orta ateşte 1 dakika ısıt, {zeytinyagi:6} zeytinyağını, domatesi ve {tuz:1} tuzu koy. Açıkta 6–7 dakika, arada karıştırarak pişir. Kaşığı dipte gezdirdiğinde açılan yol hemen dolmuyorsa sos koyulmuştur.",
+    "Harcı hazırla: {lor} loru küçük bir kâsede çatalla ez, {tuz:1} tuz ve {karabiber:1} karabiber kat. Lorun tuzluysa tuzu atla. Harç avucunda sıkınca topak olmalı; dağılıyorsa domates sosundan bir kaşık ekle.",
+    "Sar: Patlıcanı 2 dakika soğut, parmağını yakmasın. Dilimin geniş ucuna silme bir yemek kaşığı harç koy, dar uca doğru sıkmadan yuvarla. Sıkarsan lor yanlardan çıkar. Ruloları fırın kabına ek yeri altta kalacak biçimde yan yana diz; birbirine yaslanınca açılmazlar.",
+    "Sosla ve kaşarla pişir: Sosu ruloların üstüne kaşıkla yay. {kasar} kaşarı rendeleyip serp. Orta rafta 10–12 dakika pişir. Kaşar eriyip yer yer kızarmalı, kabın kenarında sos kaynamalı.",
+    "Dinlendir, tabağa al: Kabı fırından çıkar, 3 dakika beklet; lor toparlanır, rulo kaldırırken açılmaz. Kişi başı 4 ruloyu spatulayla alttan al, kapta kalan sosu üstüne gezdir."
+  ],
+  "puf": [
+    "Dilimler kıvrılırken çatlıyorsa az pişmiştir. Tepsiyi temiz bir bezle örtüp 5 dakika beklet; kendi buharında yumuşar.",
+    "Tuzlu suda bekletmen gerekmez, taze patlıcan acı olmaz. Kesince içi koyu renkli iri çekirdekliyse dilimleri tuzlayıp 10 dakika beklet, sonra kurula.",
+    "Ruloları sosla buluşturmadan önceki hâliyle sabahtan hazırlayıp dolapta tutabilirsin. Soğuk girince son pişirmeyi 5 dakika uzat.",
+    "Artanı kapaklı kapta 2 gün dolapta durur. 180 derecede 10 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

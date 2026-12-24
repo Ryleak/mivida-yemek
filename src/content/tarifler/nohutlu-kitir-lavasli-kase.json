@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve nohut.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -48,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, nohudu ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz; ağırlık süzülmüş nohut içindir. Soğuk suyla durula, bir havlunun üstüne dök ve ikinci havluyla üstünden hafifçe yuvarla. Soyulan zarları at; tavada önce onlar yanar. Kuru nohut kızarır, ıslak olan yağı sıçratır.",
+    "Kâsenin altını hazırla: {marul} marulu yıkayıp kurula, iki parmak genişliğinde kes. {domates} domatesi 1,5 cm'lik küp, {salatalik} salatalığı yarım santim kalınlığında yarım ay doğra. Hepsini servis kâsesine yay.",
+    "Sumaklı yoğurdu çırp: {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu küçük bir kapta kaşıkla pürüzsüz hâle getir. Dolapta beklesin.",
+    "Lavaşı kuru tavada tut: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı üçgenlere kes, yağ koymadan tek sıra diz. Her yüzü 1–2 dakika kalsın; kabarcıkların tepesi kahverengileşince çevir. Tabağa tek kat al, soğurken kıtırlaşır.",
+    "Nohudu kızart: Ateşi orta-yükseğe çıkar, tavaya {zeytinyagi} zeytinyağını koy, dalgalanınca nohudu tek kat dök. 2 dakika dokunma, sonra tavayı arada bir sallayarak 3 dakika daha tut. Kabuğu altın rengi olur, birkaç tanesi hafifçe patlar.",
+    "Baharatla ve bir kısmını ez: Ocağı kapat, {kimyon} kimyonu ve {tuz:0.5} tuzu serp, tavanın sıcağında 30 saniye çevir. {limon-suyu} limon suyunu dök. Nohudun üçte birini tahta kaşığın sırtıyla tavada ez; ezilen kısım limonla bağlanır, kalan taneler lavaştan yuvarlanıp düşmez.",
+    "Kâseyi kur: Yoğurdu sebzenin bir yanına yay, nohudu yarısı yoğurdun üstüne gelecek biçimde koy. Lavaşları kenara dik yerleştir. Lavaşla alttan kepçeleyerek, nohut sıcakken ye."
+  ],
+  "puf": [
+    "Nohudu tavada metal çatalla ezme, yapışmaz kaplamayı çizer. Tahta kaşığın yoksa ezme işini kâsede yap.",
+    "Kimyonu ocak yanarken baştan koyarsan 5 dakikada yanar ve acılaşır. Kapalı ocağın sıcağı kokusunu açmaya yeter.",
+    "Kendin haşladıysan nohut parmak arasında ezilecek kadar yumuşak olmalı. Diri nohut tavada yumuşamaz, daha da sertleşir.",
+    "Artan nohut kapaklı kapta dolapta 3 gün durur. Kıtırlığı gider; tavada 2–3 dakika çevirince geri gelir."
   ]
 }

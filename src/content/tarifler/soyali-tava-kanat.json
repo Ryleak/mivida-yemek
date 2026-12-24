@@ -1,7 +1,7 @@
 {
   "ad": "Tavada soyalı kanat",
   "ozet": "Kendi suyunda pişer, sonra parlar.",
-  "sure": 35,
+  "sure": 38,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Kanatları eklemden ikiye böl, kurula. Yağsız tavada orta-yüksek ateşte her yüzünü 4 dakika kızart, çıkan yağı dök.",
-    "Soya sosu, bal, rendelenmiş zencefil, sarımsak ve 1 su bardağı suyu ekle.",
-    "Kapağı aralık, orta ateşte 18 dakika pişir.",
-    "Kapağı aç, ateşi yükselt, 4 dakika çevirerek sosu kanada yapıştır. Et kemikten ayrılmalı. Susam serp."
+    "Kanatları ayır: {tavuk-kanat} tavuk kanadını dolaptan şimdi çıkar, yıkama. Kanadı ger, eklemi parmağınla bul, bıçağı tam o çukura koyup bastır; kemiğe değil ekleme girersen kolay ayrılır. Sivri uçları kes, bu yemekte yanar. Bütün parçaları kâğıt havluyla bastırarak kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu hazırla: {zencefil} zencefili kaşık kenarıyla soyup ince rendele, {sarimsak} sarımsağı ez. Bir kâsede {soya-sosu} soya sosunu, {bal} balı, zencefili, sarımsağı ve {su:180} sıcak suyu bal eriyene kadar karıştır. Kanada tuz atma; sosun suyu uçtukça tuzu yoğunlaşacak.",
+    "Tavaya diz: 28–30 cm'lik, kapaklı ve yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Kanatları kalın derili yüzü altta, tek sıra diz. Yağ koyma, deriden çıkan yağ yeter. Sığmıyorsa üst üste yığma, kalanını ilk parti renk alınca yaparsın.",
+    "İki yüzünü kızart: Ateşi orta-yükseğe çıkar, 4–5 dakika oynatma. Deri altın rengi olup tavadan ayrılınca maşayla çevir, öteki yüzü 4 dakika kızart. Tavada biriken yağı kaşıkla al ya da ocağı kapatıp dikkatle bir kâseye dök. Kalan yağ sosun üstünde yüzer, sosu kanada tutundurmaz.",
+    "Sosta pişir: Ateşi ortaya indir, sosu dök; sıçrar, tavayı kendinden uzağa eğ. Kaynayınca kapağı bir parmak aralık bırak, 15 dakika pişir. Yarısında kanatları çevir. Sos ince ince kaynamalı; hızlı azalıyorsa ateşi kıs, dibi görünürse yarım çay bardağı sıcak su ekle.",
+    "Piştiğini anla: En kalın kanadı al, kemiğin yanından kes. Et kemikten kolay ayrılmalı, suyu berrak olmalı, kemik dibinde pembelik kalmamalı (74 °C). İçi pişmiş ama et kemikten zor ayrılıyorsa 3–4 dakika daha tut; kanat uzun piştikçe yumuşar.",
+    "Sosu yapıştır: Kapağı aç, ateşi orta-yükseğe çıkar. 4–5 dakika, kanatları sürekli çevirerek sosu koyult. Kabarcıklar irileşir, sos koyu kahverengi olup deriye ağır bir cila gibi oturur. Kaşığın izi dipte bir an açık kalınca hemen ocağı kapat; bundan sonra bal yanar.",
+    "Tabağa al: Kanatları geniş bir tabağa çıkar, tavada kalan sosu kaşıkla üstüne sür, {susam} susamı sıcakken serp ki yapışsın. 3 dakika beklet; sos çok sıcaktır, dili yakar, bu arada biraz daha koyulaşır. Elle yenir, yanına kemik için boş bir tabak koy."
+  ],
+  "puf": [
+    "Kanat baştan sosa girerse deri haşlanır ve lastik gibi kalır. Önce kızart, sonra sosta pişir.",
+    "Sos koyulmadan başından ayrılma. Bal son iki dakikada karamelden yanığa çabuk geçer; koyulaştıysa 2 kaşık sıcak su döküp çevir, açılır.",
+    "Kanadın ucunu atma, dondurucuda biriktir. Bir tencerede suyla 1 saat kaynatınca iyi bir tavuk suyu olur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 3 kaşık suyla, kapağı kapalı, kemiğin yanı da dumanı tütene kadar ısıt."
   ]
 }

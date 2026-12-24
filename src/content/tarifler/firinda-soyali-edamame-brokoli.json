@@ -1,7 +1,7 @@
 {
   "ad": "Tepside edamame, brokoli ve kaju",
   "ozet": "Tatlı tuzlu sos son dakikada kabuk tutar.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Donuk ve ayıklanmış edamameyi süzgeçte 1 dakika sıcak su altında çöz, kurula.",
-    "Brokoliyi 2 santimlik çiçeklere ayır. Edamame ve susam yağıyla geniş tepsiye tek kat yay.",
-    "12 dakika pişir. Brokolinin sapına bıçak girmeli, edamamenin içi sıcak olmalı.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır. Soya sosu tuzludur, tuz ekleme.",
-    "Sosu, kajuyu ve susamı tepsiye kat. 4 dakika daha, sos parlayana kadar tut."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Geniş, kenarlı bir tepsiye pişirme kâğıdı ser; son dakikada giren ballı sos çıplak tepside yanıp yapışır.",
+    "Edamameyi çöz: {edamame} donuk edamameyi süzgece koy, 1–2 dakika sıcak su altında tut, buzu çözülsün. Kabukluysa tanelerini sıkıp çıkar, kabuğu yenmez. Kâğıt havluya yay, üstünden bastırıp kurula. Kalan su brokoliyi haşlar.",
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, iyice silkele. 2–3 cm'lik çiçeklere ayır, kalın sapın kabuğunu soyup yarım santim dilimle; sap da yenir, yeter ki ince olsun. Çiçeklerin arasında kalan suyu kâğıt havluyla al.",
+    "Yağla ve yay: Edamameyi ve brokoliyi tepside {susam-yagi} susam yağıyla elinle karıştır, çiçeklerin ucuna da yağ değsin. Tek kat yay, brokolinin kesik yüzü tepsiye baksın. Tuz atma; soya sosu sonradan tuzunu verecek.",
+    "Sebzeyi pişir: Orta rafta 12 dakika pişir, yarısında tepsiyi bir kez salla. Brokolinin uçları kahverengileşmeli, bıçak sapına hafif dirençle girmeli. Birkaç edamame tat; içi sıcak ve yumuşak olmalı.",
+    "Sosu karıştır: Bu sırada {zencefil} taze zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. {soya-sosu} soya sosu ve {bal} balla çırp, bal dipte kalmasın. {kaju} kajunun irilerini ikiye böl.",
+    "Sosla ve parlat: Tepsiyi çıkar, sosu her yere gezdir, kajuyu ve {susam} susamı serp, spatulayla karıştır. Fırına geri ver, 4 dakika daha tut. Sos köpürüp sebzeye yapışmalı, kaju açık altın rengi olmalı. Bal çabuk yanar, son dakikada camdan izle.",
+    "Tabağa al: Tepsiyi çıkar çıkmaz karışımı bir kez daha çevir, dibindeki koyu sosu sebzeye sıvazla. İki derin tabağa paylaştır. Tepside bekletirsen sos soğuyup kâğıda yapışır."
+  ],
+  "puf": [
+    "Sosu baştan koyma. Bal ve soya 16 dakika fırında kalırsa yanar, brokoli de sulanıp yumuşar.",
+    "Brokoli solgun ve ıslak kaldıysa kurulanmamıştır. Sosu eklemeden önce tepsiyi bir üst rafa al, 3 dakika daha ver.",
+    "Tadı fazla tuzlu gelirse bir yemek kaşığı su gezdirip karıştır; tuz ekleyerek değil, sosu açarak düzelir.",
+    "Dolapta 2 gün durur, soğuk da yenir. Tavada orta ateşte 3–4 dakika ısıt; mikrodalgada brokoli ezilir."
   ]
 }

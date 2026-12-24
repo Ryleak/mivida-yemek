@@ -1,6 +1,6 @@
 {
   "ad": "Airfryer fıstık soslu tavuk çöp şiş",
-  "ozet": "Küçük küp, kısa süre.",
+  "ozet": "İnce şerit tavuk, fıstık sosu, limonlu lahana.",
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Tahta çubukları sepete göre kısalt, suya batır. Tavuğu yıkamadan 1,5 santimlik küp doğra.",
-    "Tavuğu köri, yağ ve soya sosunun yarısıyla karıştır, çubuklara sıkıştırmadan diz. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
-    "Şişleri tek kat koy, 8 dakika pişir, yarısında çevir. Bir küpü kes; içi bembeyaz, suyu berrak olmalı.",
-    "Fıstık ezmesi, bal, kalan soya sosu, misket limonunun yarısı ve 2 kaşık sıcak suyu temiz bir kasede çırp.",
-    "Lahanayı ince kıy, kalan limonla ov. Şişleri sosla üstüne koy. Soya yeterince tuzlu, tuz ekleme."
+    "Cihazı ve çubukları hazırla: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. 8 ince tahta çubuğu sepetin boyuna göre kısalt ve soğuk suya batır; ıslak çubuk kararmaz.",
+    "Tavuğu şerit kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Uzunlamasına, 1 cm kalınlığında 8 şerit kes; kalın olanı bıçağın yanıyla bastırıp incelt. Uzun şeridi çubuğa geçirmek küp dizmekten çok daha çabuktur ve ince et eşit pişer.",
+    "Bula, çubuğa geçir: Tavuğu {kori} köri, {zeytinyagi} zeytinyağı ve {soya-sosu:8} soya sosuyla karıştır. Çubuğu şeridin içinden dikiş diker gibi bir üstten bir alttan geçir, eti hafifçe yay. Çubuğun ucu boş kalmasın, orası yanar. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Şişleri pişir: Şişleri sepete tek kat, birbirine değmeden koy. 200 derecede 4 dakika pişir, maşayla çevir, 3–4 dakika daha pişir. Kenarları altın kahverengi olmalı. Sığmayanı ikinci seferde pişir; üst üste duran et beyaz ve ıslak kalır.",
+    "Fıstık sosunu çırp: Şişler pişerken temiz bir kâsede {fistik-ezmesi} fıstık ezmesini, {bal} balı, {soya-sosu:7} soya sosunu ve {misket-limonu:0.5} misket limonunun suyunu karıştır. Önce koyulaşıp kaşığa yapışır. {su:30} sıcak suyu üç seferde ekleyip çırp; parlak olsun, kaşıktan ağır ağır aksın.",
+    "Lahanayı ov: {kirmizi-lahana} kırmızı lahanayı olabildiğince ince kıy. {misket-limonu:0.5} misket limonunun suyunu sık, {tuz:0.5} tuz ekle, elinle 30 saniye ov. Rengi mordan parlak pembeye döner, sertliği kırılır.",
+    "Kontrol et, sun: En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Lahanayı tabağa yay, şişleri üstüne diz, 1 dakika beklet. Sosun yarısını gezdir, kalanını banmak için yanına koy."
+  ],
+  "puf": [
+    "Etin tuzu soya sosundan gelir, ayrıca tuzlama. Soya sosunun az tuzlusunu kullanıyorsan tuzu sofrada ayarla.",
+    "Sos bekledikçe katılaşır; bir tatlı kaşığı sıcak suyla açılır. Pürtüklü olduysa soğuk su yüzündendir, sıcak suyla yeniden çırp.",
+    "Balı ete sürme, yalnız sosa koy. Bal 200 derecede birkaç dakikada kararır, ince şeridin tadını acılaştırır.",
+    "Saklama: Tavuğu çubuktan çıkar, kapaklı kapta dolapta 3 gün tut. Sos ayrı kavanozda 3 gün durur; ikisini soğuk olarak lahanayla karıştırıp yiyebilirsin."
   ]
 }

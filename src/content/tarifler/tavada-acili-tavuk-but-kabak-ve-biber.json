@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Butları orta ateşte tek sıra yay, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 13 dakikaya tamamla. En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Sebzeyi kes: {kabak} kabağı ve {kapya-biber} kapya biberi yıka, kurula. Kabağın iki ucunu at, kabuğunu soyma; boyuna ikiye böl, 1 cm kalınlığında yarım ay kes. Daha ince kesersen tavada dağılır. Biberin çekirdeğini ayır, 3 cm'lik kareler doğra.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan pişireceğin an çıkar, yıkama, kâğıt havluyla kurula. Kenarındaki sarı yağ topaklarını al. 4 cm'lik parçalara böl, kalın yerlerin ortasına bıçakla bir çizik at ki incelerle birlikte pişsin. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Acı sosa bula: Bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:5} zeytinyağını, {pul-biber} pul biberi, {kimyon} kimyonu, {tuz:1} tuzu ve {su:10} suyu ezerek karıştır. Butları at, her yanı kızarana kadar çevir. Bekletmek gerekmez; vaktin varsa üstünü kapatıp dolapta 30 dakika tut.",
+    "Budu pişir: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; damlattığın su cızırdamalı. Butları tek sıra yay, 4 dakika dokunma. Sonra 2 dakikada bir çevirerek 8–9 dakika daha pişir. Ateşi yükseltme, salça etten önce yanar.",
+    "İçine bak: En kalın parçayı kes. Pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse kapağı kapatıp 2 dakika daha tut. Olanları temiz bir tabağa al, tavayı yıkama.",
+    "Sebzeyi çevir: Ateşi orta-yükseğe çıkar, aynı tavaya {zeytinyagi:3} zeytinyağını, biberi ve kabağı koy. 5–6 dakika, dakikada bir çevir. Kabağın yüzünde kahverengi benekler çıkmalı, ortası diri kalmalı. {tuz:1} tuzu en sonda at; baştan girerse kabak suyunu bırakır.",
+    "Birleştir: Budu suyuyla geri koy, {su:30} suyu dök ve tavanın dibindeki salçayı tahta kaşıkla kazı. 1 dakikada kırmızı, koyu bir sos olur. Önce sebzeyi, üstüne budu, en üste tavada kalan sosu koyup ye."
+  ],
+  "puf": [
+    "But göğüs gibi kurumaz. Piştiğinden emin değilsen 2 dakika fazla tutmaktan çekinme.",
+    "Tavanın dibi kararmaya başlarsa hemen bir kaşık su at ve ateşi kıs. Yanık salça yemeğin tamamını acılaştırır.",
+    "Kabak sulandıysa tava kalabalık ya da ateş kısıktır. Ateşi yükselt, kapağı kapatma, suyu uçana kadar çevir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Isıtınca kabak yumuşar; tavada, kapağı açık ısıt, eti dumanı tütene kadar beklet."
   ]
 }

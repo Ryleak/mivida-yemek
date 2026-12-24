@@ -1,9 +1,10 @@
 {
   "ad": "Fasulye dolgulu tatlı patates",
   "ozet": "Dilimler ince, bütün patates kadar beklemezsin.",
-  "sure": 30,
+  "sure": 33,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tatli-patates",
@@ -43,10 +44,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Tatlı patatesi iyice yıka, soymadan boyuna 1 santimlik dilimle, yağ ve tuzla ovup tepsiye diz.",
-    "17 dakika pişir, yarısında çevir. Bıçak ortasına kolay girmeli.",
-    "Fasulyeyi ve mısırı süz, durula. Fasulyenin yarısını ez; mısır, kimyon, paprika ve az tuzla karıştır.",
-    "Harcı dilimlerin üstüne yay, rendelenmiş cheddarı serp. 5-6 dakika, fasulye ısınıp peynir eriyene kadar pişir.",
-    "Yoğurdu misket limonunun suyuyla karıştırıp üstüne gezdir."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Geniş tepsiye pişirme kâğıdı ser; tatlı patatesin şekeri fırında akar, çıplak tepside yanıp yapışır.",
+    "Tatlı patatesi dilimle: {tatli-patates} tatlı patatesi fırçayla yıka, kurula, soyma. Boyuna 8–10 mm kalınlığında, tekne gibi uzun dilimler kes. Sert olduğu için bıçak kayabilir; önce altından ince bir dilim al, düz yüzü tahtaya otursun.",
+    "Yağla ve diz: Dilimleri tepside {zeytinyagi} zeytinyağı ve {tuz:2} tuzla ov, iki yüzü de parlasın. Aralarında boşluk bırakarak tek kat diz. Üstüne harç geleceği için geniş dilimleri ortaya koy.",
+    "Önce patatesi pişir: Orta rafta 15–16 dakika pişir, 8. dakikada çevir. Kenarları kabarıp kahverengileşmeli, bıçak ortasına takılmadan girmeli. Sertse 3 dakika daha tut; harç gelince ısı alttaki dilime zor ulaşır.",
+    "Harcı ez: Patates pişerken {fasulye-konserve} konserve fasulyeyi ve {misir-konserve} konserve mısırı süzgeçte durula, suyunu iyice akıt. Fasulyenin yarısını kâsede çatalla ez. Kalan fasulyeyi, mısırı, {kimyon} kimyonu, {fume-paprika} füme paprikayı ve {tuz:1} tuzu ekleyip karıştır. Ezilen kısım öbür taneleri tutar, dilimin üstünden dökülmez.",
+    "Doldur, peyniri erit: {cheddar} cheddarı rendele. Tepsiyi çıkar, harcı dilimlerin üstüne bastırarak yay, cheddarı serp. Orta rafta 5–6 dakika daha pişir. Peynir eriyip köpürmeli, harcın ortası parmağınla dokununca sıcak olmalı.",
+    "Limonlu yoğurtla bitir: {misket-limonu} misket limonunu ikiye kes, suyunu sık. {yogurt} yoğurda azar azar kat, kaşıktan akacak kıvama gelince dur. Dilimleri spatulayla tabaklara al, yoğurdu üstlerine gezdir. Çatal bıçakla ye."
+  ],
+  "puf": [
+    "Dilimler elde eğiliyor ve ortası ıslaksa üst üste gelmiştir. Tepsiyi 3 dakika üst rafa al, fazla nem uçar.",
+    "Tatlı patatesin kenarı şekerinden dolayı çabuk kararır. Koyu kahverengi sorun değil, siyah kısım acıdır; onu kesip at.",
+    "Harcı peynirle birlikte ekle. Fasulye tek başına fırında kurur ve çatlar, peynir üstünü örter.",
+    "Dolapta 2 gün durur, yoğurdu ayrı sakla. 200 derecelik fırında 8 dakika, harcın ortası dumanı tütene kadar ısıt."
   ]
 }

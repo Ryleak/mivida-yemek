@@ -1,8 +1,10 @@
 {
   "ad": "Kıymalı karabuğday pilavı",
   "ozet": "Tek tencerede tamamlanan pilav.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -18,11 +20,17 @@
     }
   ],
   "adimlar": [
-    "Karabuğdayı yıka, süz.",
-    "Tencerede yağı ısıt, kıymayı ekle, kaşıkla ufalayarak 6 dakika rengi tamamen dönene kadar kavur.",
-    "Karabuğdayı ekle, 1 dakika çevir.",
-    "1 su bardağı sıcak su ve tuzu ekle. Kaynayınca kapağı kapat, en kısık ateşte 15 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, 5 dakika demlendir."
+    "Karabuğdayı yıka: {karabugday} karabuğdayı ince süzgeçte, akan soğuk suyun altında 30 saniye yıka; tozu gitmezse pilav yapış yapış olur. Süzgeci sallayıp suyunu akıt, sen kıymayı kızartırken süzülsün. Islatma; karabuğday kısa sürede pişer, ıslanınca lapa olur. Isıtıcıda su kaynat.",
+    "Tencereyi ısıt: Tek kişilik bu miktar için 16–18 cm'lik küçük, kalın tabanlı bir tencere seç. Geniş tencerede su yayılıp uçar, karabuğday çiğ kalır. Orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy, dibe yaydır.",
+    "Kıymayı kızart: {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp tencereye bastır, 2 dakika dokunma. Sonra kaşıkla ufala, 5 dakika daha çevir. Suyu uçup cızırdamalı, pembelik kalmamalı, dipte kahverengi iz oluşmalı (71 °C). Bu pilavın bütün tadı o izden gelir.",
+    "Karabuğdayı kavur: Ateşi ortaya indir. Süzülen karabuğdayı ekle, 1–2 dakika çevir. Taneler kıymanın yağıyla parlayıp hafif kavruk kokunca dur. Yağla kaplanan tane pişerken birbirine daha az yapışır.",
+    "Suyu ekle: {su:130} kaynar suyu dök, {tuz:2} tuzu ve {karabiber:1} karabiberi at. Dipteki kahverengi izi kaşıkla kazı, bir kez karıştır. Su az görünür ama taneleri ancak örtmesi yeterlidir; fazlası lapa yapar.",
+    "Kısık ateşte pişir: Kaynayınca kapağı kapat, ocağı en kısığa al. 12–14 dakika pişir ve kapağı açıp karıştırma, buhar kaçar. Süre dolunca bak: yüzeyde küçük delikler açılmış, su çekilmiş olmalı. Tane hâlâ sertse 2 kaşık sıcak su serp, 3 dakika daha tut.",
+    "Demlendir: Ocağı kapat, kapağı açmadan 5 dakika beklet. Taneler kalan buharla açılır ve birbirinden ayrılır. Çatalla alttan üste doğru havalandır, tuzuna bakıp tabağa al."
   ],
-  "ogun": "ana"
+  "puf": [
+    "Karabuğday iki türlü satılır. Kahverengi olan kavrulmuştur, 12 dakikada tane tane pişer; yeşilimsi çiğ olan daha yumuşak kalır, suyunu 1–2 kaşık azalt.",
+    "Lapa olduysa kapağı aç, orta ateşte 1–2 dakika karıştırmadan tut, fazla su uçsun. Kaşıkla ezersen düzelmez.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

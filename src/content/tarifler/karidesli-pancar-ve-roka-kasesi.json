@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; karidesleri ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Karidesi hazırla: {karides} ayıklanmış karides donuksa geceden dolaba indir; unuttuysan ağzı kapalı poşette soğuk suda 20 dakikada çözülür, bu süre tarife girmez. Sırtını bıçağın ucuyla hafifçe çiz, siyah damarı çek. Kâğıt havluyla tek tek kurula ve tavaya girene kadar dolapta tut. Elini, bıçağı ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Pancarı beklemeye al: Eldivenle {pancar} pancarı soy, rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştır, kâsede bırak. Karides birkaç dakikada pişeceği için pancarı mutlaka ondan önce hazırla.",
+    "Salatanın kalanını kes: {roka} rokayı yıkayıp kâğıt havluda kurut, kâsenin yarısına yay. {elma} elmayı kabuğuyla kibrit çöpü gibi çubuk kes. {ceviz} cevizi iri kır. {sarimsak} sarımsağı soyup incecik kıy; ezersen tavada daha çabuk yanar.",
+    "Tavayı kızdır: 24–26 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tavayı eğerek yay. Karidese {tuz:1} tuzu tam bu sırada serp; erken tuzlanan karides sulanır.",
+    "Karidesi pişir: Karidesleri tek sıra, birbirine değmeden diz ve 1,5–2 dakika dokunma. Kenarları pembeleşip altı renk alınca maşayla çevir, 1 dakika daha pişir. Gri ve yarı saydam yer kalmamalı, her biri C harfi gibi kıvrılmalı.",
+    "Sarımsağı ekle: Ateşi kısığa indir. Sarımsağı ve {pul-biber} pul biberi karideslerin arasına, yağın üstüne at, 30 saniye çevir. Sarımsağın kokusu çıkınca, rengi dönmeden tavayı ocaktan al. Karidesi hemen tabağa boşalt; sıcak tavada kalırsa pişmeye devam eder.",
+    "Kâseyi kur: Pancarı suyuyla rokanın yanına koy. Karidesleri ortaya diz, tavadaki sarımsaklı yağı rokanın üstüne gezdir. Elmayı ve cevizi serp. Karides sıcakken, karıştırarak ye."
+  ],
+  "puf": [
+    "Halka gibi kapanan karides fazla pişmiştir ve lastikleşir. Hepsi aynı anda pişmez; C olanı tavadan al, kalanı bekle.",
+    "Ayıklanmış ve önceden haşlanmış, pembe karides aldıysan pişirme. Sarımsaklı yağda yalnız 1 dakika çevirip ısıt.",
+    "Sarımsağı baştan koyarsan karides kızarana kadar kararır ve bütün yağı acılaştırır. Karardıysa yağı dök, tavayı sil.",
+    "Karidesi soğuk suya açıkta koyup çözme, tadı suya geçer. Çözülen karidesi yeniden dondurma, aynı gün pişir."
   ]
 }

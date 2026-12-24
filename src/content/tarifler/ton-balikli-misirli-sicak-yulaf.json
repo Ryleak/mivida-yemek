@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, ton balığını üstüne ekle ve sıcak ye."
+    "Sebzeleri hazırla: Yulafın suyu için su ısıtıcıyı doldurup çalıştır. {ispanak} ıspanağı yaprakların arasında kum kalmayana kadar iki su yıka, sapların kalınını at, kalanını ince ince doğra. {misir-konserve} konserve mısırı süzgece boşalt, soğuk suyla durula ve bir kâseye al. {parmesan} parmesanı ince rendele.",
+    "Ton balığını süz: {ton-baligi} ton balığını boşalan süzgece al, kaşığın tersiyle bastırıp suyunu ya da yağını akıt; süzülmeyen ton lapayı sulandırır. Konserve ton pişmiştir, ocağa girmez. Bir kapta çatalla 2 cm'lik iri parçalara ayır, ezme.",
+    "Tonu limonla tatlandır: {limon-suyu} limon suyunu, {zeytinyagi} zeytinyağını ve {karabiber:1} karabiberi tona gezdir, kaşıkla alttan üste iki kez çevir. Tuz koyma, konserve zaten tuzludur. Lapa pişerken tezgâhta dursun; bu 8 dakikada hem limonu çeker hem soğukluğu kırılır.",
+    "Yulafı kaynat: 16–18 cm'lik küçük tencereye {su:200} sıcak su ve {yulaf} yulaf ezmesini koy, orta ateşe al. Kaynayınca ateşi orta-kısığa indir, kapağı açık 5 dakika pişir. Yarım dakikada bir dibini sıyırarak karıştır. Taneler yumuşayıp şişmeli, su lapaya dönmeli.",
+    "Ispanağı ve mısırı kat: İkisini birlikte ekle, 1–2 dakika karıştır. Yapraklar sönüp parlak koyu yeşil olunca tamamdır; daha uzun pişerse rengi donuklaşır. Lapa koyuysa {su:30} sıcak su ekle, suluysa 1 dakika daha kaynat.",
+    "Parmesanı erit: Ocağı kapat. Parmesanı ve kalan {karabiber:1} karabiberi ekle, peynir ipliksi parçalar bırakmadan eriyene kadar yarım dakika karıştır. Tadına bak; ton da tuz getireceği için ayrıca tuz atma.",
+    "Tonla birleştir: Lapayı kâseye al, ortasına kaşıkla bir çukur aç. Tonu çukura koy, kabın dibinde kalan limonlu yağı üstüne gezdir. Karıştırmadan ye ki sıcak lapa ile serin, limonlu ton ayrı ayrı tadılsın."
+  ],
+  "puf": [
+    "Tonu tencereye katma. Zaten pişmiş balık kaynayınca kurur, lifleri ayrılır ve kokusu ağırlaşır.",
+    "Yulaf ilk dakikalarda köpürüp taşabilir. Köpük yükselirse tencereyi ateşten kaldır, karıştır ve ateşi bir kademe kıs.",
+    "Lapanın dibi tuttuysa kazıma. Üstünü başka kaba al, yanık tadı alttaki tabakada kalır.",
+    "Saklama: Açılan tonu kutusunda bırakma; kapaklı kapta dolapta 2 gün durur. Lapayı da ayrı sakla ve yalnız lapayı ısıt."
   ]
 }

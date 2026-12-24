@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Köfteleri bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Köfteleri diz, 4 dakika dokunma, çevir. İki yüzü kızarınca ateşi kıs, 10 dakikaya tamamla. Bir köfteyi ortadan kes: içinde pembelik kalmamalı. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Köfteleri geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Sebzeyi doğra: {kabak} kabağı yıka, kabuğunu soyma; boyuna ikiye böl, 1 cm kalınlığında yarım ay kes. {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kare doğra. İkisini de kâğıt havluyla kurula. Kabak inceyse tavada ezilir, bu kalınlıkta dışı kızarır içi diri kalır.",
+    "Harcı yoğur: {yagsiz-kiyma} kıymayı dolaptan çıkar, bir kâseye koy. {kirmizi-toz-biber:2} toz biber, {kimyon} kimyon, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {su:15} soğuk suyu ekle. 2 dakika, baharat her yere eşit dağılıp harç toparlanana kadar yoğur.",
+    "Köfteleri yap: Elini ıslat, harcı 5 parçaya böl. Her birini avcunda yuvarla, 5 cm çapında, 1,5 cm kalınlığında yassılt. Ortasına parmağınla hafif çukur bas; kenarı ile ortası aynı anda pişsin. Elini, kâseyi ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {zeytinyagi:3} zeytinyağını koy, tavayı eğip tabana yay.",
+    "Köfteleri pişir: Köfteleri aralıklı diz, orta ateşte 4–5 dakika oynatma. Altında kahverengi kabuk oluşunca çevir, 4–5 dakika daha pişir. Ateşi yükseltme; köftenin yüzündeki toz biber yüksek ateşte kararır. Birini ortadan kes: pembelik kalmamalı, suyu berrak olmalı (71 °C). Tabağa al.",
+    "Sebzeyi kızart: Aynı tavaya {zeytinyagi:5} zeytinyağını koy, ateşi yükselt. Kabağı kesik yüzü tavaya gelecek biçimde yay, 2 dakika dokunma. Biberi ekle, 4 dakika daha, arada bir çevirerek pişir. Kabağın yüzü benek benek kızarmalı, bıçak ucu hafif dirençle girmeli.",
+    "Baharatla, birleştir: Ateşi kıs, sebzeye {tuz:0.5} tuz ve {kirmizi-toz-biber:1} toz biber serp, yarım dakika çevir. Köfteleri tabakta biriken suyuyla geri koy, 1 dakika birlikte ısıt. Sebzeyi tabağa yay, köfteleri üstüne diz, tavada kalan kırmızı yağı gezdir."
+  ],
+  "puf": [
+    "Tuzu kabağa baştan atma. Tuz suyunu çeker, tavada kızarma durur ve kabak lapa olur.",
+    "Kabak yine de sulandıysa ateşi yüksekte tut, karıştırmayı bırak; su bir iki dakikada uçar.",
+    "Köfte tavaya yapıştıysa zorlama. Altı kabuk bağlayınca kendiliğinden bırakır, yarım dakika daha bekle.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada kapağı kapalı, 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

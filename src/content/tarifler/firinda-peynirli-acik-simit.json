@@ -4,6 +4,7 @@
   "sure": 18,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "simit",
@@ -35,9 +36,17 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Simidi yatay ikiye ayır, kesik yüzleri üste gelecek biçimde tepsiye koy.",
-    "Kapya biberi küçük küp doğra, dereotunu kıy. İkisini lorla karıştır; simit ve kaşar tuzlu olduğu için tuz atma.",
-    "Lorlu karışımı simitlerin üstüne sür. Rendelenmiş kaşarı ve çörek otunu serp.",
-    "7-8 dakika, kaşar eriyip kenarlar çıtırlaşana kadar pişir. Dilimlenmiş salatalıkla ye."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 200 dereceye ayarla (fanlıda 180). Isınması 10 dakika sürer. Harcı bu arada hazırlarsan simit bekleyip ıslanmaz.",
+    "Simidi ikiye ayır: {simit} simidi tezgâha yatır, bir elinle üstünden bastır, tırtıklı bıçakla yandan yatay kesip iki halka yap. Tepsiye pişirme kâğıdı ser, halkaları kesik yüzleri üste gelecek biçimde koy. Simit bayat ve sertse kesik yüzlere {su:5} suyu parmağınla sür; fırında yeniden yumuşar.",
+    "Biberi doğra: {kapya-biber} kapya biberi yıka, çekirdeğini çıkar, kurula. Yarım santimlik küp doğra; bu kısa sürede ancak küçük parça yumuşar. {dereotu} dereotunun kalın saplarını at, kalanını ince kıy.",
+    "Harcı karıştır: {lor} loru çatalla ez, biberi ve dereotunu kat. Harç kaşıkla bastırınca bir arada durmalı. Dağılıyorsa {su:10} su ekle. Simit ve kaşar tuzlu olduğu için tuz atma.",
+    "Simidi kapla: Harcı iki halkaya paylaştır, kaşığın tersiyle kenarlara kadar yay ve hafifçe bastır. {kasar} kaşarı rendele, harcın üstüne dağıt; eriyince loru yerinde tutan odur. {corek-otu} çörek otunu en üste serp.",
+    "Pişir: Tepsiyi orta rafa sür, 7–8 dakika pişir. Kaşar tamamen eriyip yer yer sararmalı, simidin kenarı dokununca çıtır gelmeli. Kaşar eridi ama rengi solgunsa tepsiyi en üst rafa al, 1 dakika daha tut ve başında bekle.",
+    "Salatalıkla ye: Simit fırındayken {salatalik} salatalığı yıka, yarım santimlik halkalar kes. Simidi tepside 1 dakika beklet, kaşar toparlansın; hemen kesersen harç kayar. Her halkayı ikiye böl, salatalıkla tabağa koy ve sıcakken ye."
+  ],
+  "puf": [
+    "Taze simitte su sürme; yumuşak hamur harcın altında ıslak kalır. Bir iki günlük simit bu iş için daha iyidir.",
+    "Simidin ortasındaki boşluğa düşen lor tepside yanar. Harcı halkanın üstünde tut, taşanı kaşıkla geri topla.",
+    "Pişmişi bekletme, simit sertleşir. Harcı önceden karıştırıp kapaklı kapta dolapta 1 gün tutabilirsin, sabah yalnız fırınlamak kalır."
   ]
 }

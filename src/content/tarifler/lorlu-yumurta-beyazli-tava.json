@@ -4,6 +4,8 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,12 +29,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi küçük küp doğra.",
-    "Yapışmaz tavada orta ateşte 3 dakika, suyunu çekene kadar çevir.",
-    "Yumurta ve yumurta beyazını bir tutam tuzla çırp, tavaya dök.",
-    "Ateşi kıs, spatulayla yavaşça karıştırarak 3-4 dakika, tamamen katılaşana kadar pişir.",
-    "Ocaktan almadan loru ve karabiberi ekle, bir kez karıştır."
+    "Domatesi doğra: {domates} domatesi yıka, sap yerini kes, kabuğuyla 1 cm'lik küpler doğra. Tahtada biriken suyu da kâseye al. Bu yemekte yağ yok; tavayı ıslak tutan domatesin suyudur, dökme.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, {yumurta-beyazi} yumurta beyazını ve {tuz:1} tuzu ekle. Çatalla 20–30 saniye, tek renk olana kadar çırp. {lor} loru ayrı bir yerde çatalla 1 cm'den küçük parçalara ufala; yumurtaya şimdi katma.",
+    "Domatesi pişir: 24 cm'lik yapışmaz tavayı boşken orta ateşte 1 dakika ısıt. Domatesi suyuyla dök, arada bir karıştırarak 3–4 dakika pişir. Küplerin kenarı yumuşayacak, spatulayı çekince açılan yolda su birikmeyecek. Dipte hâlâ su varsa 1 dakika daha bekle, yoksa yumurta sulanır.",
+    "Yumurtayı dök: Ateşi kısığa indir, çırpılmış yumurtayı domatesin üstüne dök. 20 saniye dokunma, tabanı tutsun. Sonra silikon spatulayla kenardan ortaya doğru geniş hareketlerle it. Hızlı karıştırırsan yumurta kum gibi ufalanır.",
+    "Yumurtayı pişir: Kısık ateşte 2–3 dakika, her 10 saniyede bir iterek sürdür. İri ve yumuşak kıvrımlar oluşacak. Parlak, akışkan yer kalmayınca pişmiştir. Dibe yapışmaya başlarsa tavayı ocaktan kaldır, yarım dakika kendi sıcağıyla karıştır, geri koy.",
+    "Loru kat: Ocak kısıkken loru ve {karabiber} karabiberi serp. Bir iki kez alttan üste çevir, 30–40 saniye ısıt. Lor beyaz parçalar hâlinde kalmalı; uzun tutarsan suyunu bırakır ve sertleşir.",
+    "Tabağa al: Tavayı ocaktan alır almaz tabağa boşalt; tavanın sıcağı yumurtayı pişirmeyi sürdürür ve kurutur. Tadına bak, lorun tuzu markaya göre değişir; tuzsuz geldiyse bir tutam ekle. Bekletmeden, sıcakken ye."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Yağsız pişirmek yalnız çizilmemiş yapışmaz tavada olur. Tavan eskiyse çelik ya da döküm deneme, yumurta kazınarak çıkar.",
+    "Domatesin suyunu çektirmeden yumurtayı dökmek en sık hatadır; tabakta pembe su birikir. Olduysa tavayı eğ, suyu kaşıkla al.",
+    "Yumurta beyazı tek başına kuru olur. Loru sona bırakmak ona nem verir, bu yüzden baştan karıştırma.",
+    "Bu tabak saklamaya gelmez, yeniden ısıtınca sulanır. Vaktin darsa akşamdan yalnız domatesi doğrayıp kapaklı kapta dolaba koy."
+  ]
 }

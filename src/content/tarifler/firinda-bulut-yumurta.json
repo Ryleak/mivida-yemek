@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,10 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Yumurtaların akını ve sarısını ayır; sarıları dört küçük kapta tut.",
-    "Akları bir tutam tuzla mikserde 3 dakika, kap eğilince akmayana kadar çırp. Rendelenmiş parmesanı ve kıyılmış taze soğanı ezmeden kat.",
-    "Pişirme kağıtlı tepsiye 4 yığın yap, ortalarını kaşıkla çukurlaştır. 4 dakika pişir.",
-    "Çukurlara birer sarı bırak, ekmek dilimlerini boş köşeye koy. 4-5 dakika daha, sarının dışı katılaşana kadar tut.",
-    "Bulutları kızarmış ekmeğin üstüne al, dilimlenmiş domatesle ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. Tepsiye pişirme kâğıdı ser. Akı çırptıktan sonra bekletemezsin, bu yüzden fırın önceden ısınmış olmalı; yaklaşık 10 dakika sürer.",
+    "Yanındakileri hazırla: {parmesan} parmesanı rendenin ince yüzüyle rendele. {taze-sogan} taze soğanı yıka, kurula, ince halka kıy. {cherry-domates} çeri domatesi yıka, dörde böl. Bunları şimdi bitir; köpük hazır olunca eline yalnız katmak kalsın.",
+    "Yumurtayı ayır: {yumurta} yumurtanın akını derin, kuru bir kaba, sarılarını tek tek dört küçük kâseye al. Her akı önce ayrı bir bardağa ayır, sonra kaba ekle. Aka bir damla sarı ya da yağ karışırsa köpürmez; karışırsa o yumurtayı başka yemeğe ayır, yenisini kır.",
+    "Akı köpürt: Akı {tuz:0.5} tuzla mikserin orta devrinde 1 dakika, sonra yüksek devrinde 2 dakika çırp. Köpük parlak olmalı, çırpıcıyı kaldırınca ucu dik durmalı, kabı eğince kaymamalı. Pütürlü ve sulu görünüyorsa fazla çırpılmıştır.",
+    "Peyniri kat: Parmesanı ve taze soğanı köpüğün üstüne serp. Spatulayı dipten yukarı 6–8 kez çevir, peynir dağılınca dur. Uzun karıştırırsan içindeki hava kaçar, bulut yassılır.",
+    "Bulutları pişir: Köpükten tepsiye 10 cm genişliğinde dört yığın koy. Ortalarını kaşığın sırtıyla sarı sığacak kadar çukurlaştır, dibi delinmesin. Orta rafta 220 derecede 4 dakika pişir; tepeleri açık altın rengi olur.",
+    "Sarıyı ekle: Tepsiyi çıkar, her çukura bir sarı kaydır. {tam-bugday-ekmegi} tam buğday ekmeğini tepsinin boş yerine koy. 4–5 dakika daha pişir. 4. dakikada sarının dışı zar bağlar, içi akar. Tam katı istersen 2 dakika daha tut (71 °C).",
+    "Tabağa al: Kızaran ekmekleri tabaklara koy. Bulutları spatulayla kâğıttan kaldır, her dilimin üstüne ikişer tane yerleştir. {karabiber:0.5} karabiberi serp, domatesi yanına diz. Bekletme; köpük 5 dakikada iner."
+  ],
+  "puf": [
+    "Plastik kap yıkansa da yağ tutar ve akın köpürmesini engeller. Cam ya da çelik kap kullan, içini kâğıt havluyla sil.",
+    "Yumurtayı dolaptan yeni çıkmışken ayır, sarı soğukken dağılmaz. Soğuk ak da köpürür, çırpması yalnız 1 dakika uzar.",
+    "Köpüğün altından su sızıyorsa ak az pişmiştir. Sarıyı koymadan önce 1 dakika daha fırında tut.",
+    "Akışkan sarı çocuk, hamile ve yaşlı için uygun değildir; onların bulutunu sarıyı koyduktan sonra 2 dakika uzun pişir."
   ]
 }

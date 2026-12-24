@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı fasulye tenceresi",
   "ozet": "Baharatlı, kaşıkla yenir.",
-  "sure": 25,
+  "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -47,9 +48,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi süz, durula. Soğanı ve biberi küçük küp doğra, sarımsağı ez, domatesi rendele.",
-    "Tencerede yağı yüksek ateşte ısıt, kıymayı 5 dakika kızart. Soğanı ve biberi ekle, 4 dakika çevir.",
-    "Salçayı, sarımsağı, kimyonu ve toz biberi ekle, 1 dakika karıştır; baharat yağda açılsın.",
-    "Domatesi, fasulyeyi, yarım su bardağı suyu ve tuzu koy. Kısık ateşte kapağı aralık 12 dakika, koyulaşana kadar pişir."
+    "Fasulyeyi durula: {fasulye-konserve} konserve fasulyeyi süzgece boşalt, köpüğü gidene kadar soğuk suda durula, süzülmeye bırak. Kutunun suyu hem tuzludur hem sosu bulandırır. Fasulye zaten pişmiş, tencerede yalnız sosu içine alacak.",
+    "Sebzeyi hazırla: {sogan} soğanı ve çekirdeği ayrılmış {kapya-biber} kapya biberi 1 cm'lik küp doğra. {sarimsak} sarımsağı ez. {domates} domatesi ikiye kesip rendele, kabuğunu at. Baharatı da ölçüp küçük bir kaba koy; salçadan sonra işler hızlanacak.",
+    "Kıymayı kızart: Geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp dibe yay, 3 dakika dokunma. Altı kahverengi kabuk tutunca iri parçalara ayır, 3–4 dakika daha çevir. Bu yemekte kıymayı toz gibi ufalama, kaşığa gelen parçalar kalsın.",
+    "Soğanla biberi çevir: Ateşi ortaya al, soğanı ve biberi ekle. 5 dakika, soğan şeffaflaşıp biber yumuşayana kadar karıştır. Kahverengi tortuyu kazı.",
+    "Baharatı yağda aç: {domates-salcasi} domates salçasını ve sarımsağı koy, 1 dakika ez. {kimyon} kimyonu ve {kirmizi-toz-biber} toz biberi ekle, 30 saniye çevir; koku yükselince dur. Toz biber dipte yanarsa bütün yemek acılaşır, o yüzden domatesi hemen arkasından dök.",
+    "Kısık ateşte koyulaştır: Rendelenmiş domatesi, fasulyeyi, {su:50} sıcak suyu, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. Kaynayınca ateşi kısığa al, kapağı aralık bırak. 10–12 dakika pişir, 4–5 dakikada bir dibinden yavaşça karıştır.",
+    "Kıvamını ayarla: Kaşığı dipte gezdir; açılan yol bir an açık kalıyorsa olmuştur. Suluysa kapağı açıp 2–3 dakika daha kaynat, koyuysa 2–3 kaşık sıcak su kat. İri bir kıyma parçasını böl, pembelik olmamalı (71 °C). Tuzuna şimdi bak.",
+    "Dinlendir: Ocağı kapat, 3 dakika beklet; sos fasulyeye tutunur ve ağzı yakmaz. Kâselere paylaştır, dipteki koyu sosu her birine eşit böl."
+  ],
+  "puf": [
+    "Sos bir türlü koyulmuyorsa 3–4 kaşık fasulyeyi tencerenin kenarında kaşıkla ez ve karıştır; ezilen fasulye suyu bağlar.",
+    "Kimyonu fazla kaçırırsan acımsı olur. Bir rendelenmiş domates daha katıp 5 dakika pişirmek tadını dengeler.",
+    "Ertesi gün daha lezzetlidir. Dolapta 3 gün, buzlukta 2 ay durur; dumanı tütene kadar ısıt."
   ]
 }

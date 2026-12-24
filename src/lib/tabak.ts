@@ -71,20 +71,14 @@ function topla(...listeler: Malzeme[][]): UygulamaTarifi['malzemeler'] {
     birim: urunler[urun]?.birim ?? 'g',
   }));
 }
-const yag = (l: Malzeme[]) => l.find((m) => m.urun === 'zeytinyagi')?.miktar ?? 0;
 
-/** Seçilen ana malzeme, tabak ve sostan tek porsiyonluk tarif. */
+/** Seçilen ana malzeme, tabak ve sostan tek porsiyonluk tarif; her parça yağın kendi payını yazar. */
 export function tabakKur(s: TabakSecimi): UygulamaTarifi | null {
   const ana = ANALAR.find((x) => x.id === s.ana);
   const tabak = TABAKLAR.find((x) => x.id === s.tabak);
   const sos = SOSLAR.find((x) => x.id === s.sos);
   const yontem = ana?.yontemler.find((y) => y.alet === s.alet);
   if (!ana || !tabak || !yontem || (s.sos !== '' && !sos)) return null;
-  const yaglar = [
-    ['ana malzemeye', yag(ana.malzemeler)],
-    ['tabağa', yag(tabak.malzemeler)],
-    ['sosa', yag(sos?.malzemeler ?? [])],
-  ].filter(([, n]) => n);
   // Tencere isteyen tabak tek aletle bitmez; "Ne yesem?" süzgecine de girmez.
   const tek = tabak.kap === undefined || tabak.kap === 'isi' || tabak.kap === s.alet;
   const alet = tek ? s.alet : tabak.kap === 'tava' && s.alet === 'ocaksiz' ? 'tava' : undefined;
@@ -99,14 +93,11 @@ export function tabakKur(s: TabakSecimi): UygulamaTarifi | null {
     alet,
     malzemeler: topla(ana.malzemeler, tabak.malzemeler, sos?.malzemeler ?? []),
     adimlar: [
-      ...(yaglar.length > 1
-        ? [`Zeytinyağını ayır: ${yaglar.map(([ad, n]) => `${ad} ${n} g`).join(', ')}.`]
-        : []),
       ...tabak.hazirlik,
       ana.hazirlik,
       yontem.metin,
       ana.pisti,
-      ...(sos ? [`Sos: ${sos.adim}`] : []),
+      ...(sos ? [sos.adim] : []),
       ...tabak.bitir,
     ],
   };

@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını içindeki tepsiyle 220 dereceye ısıt. Brüksel lahanalarının sapını kes, irilerini dörde, ufaklarını ikiye böl.",
-    "Lahanayı yağın çoğu ve tuzla karıştır, kesik yüzü alta gelecek şekilde kızgın tepsiye diz. 7 dakika önden pişir.",
-    "Tavuğu 2 santimlik küp doğra; kalan yağ, sarımsak tozu, tuz ve karabiberle ov. Elini ve tahtayı köpüklü sıcak suyla yıka.",
-    "Tavuğu lahananın arasına koy, 9 dakika pişir. Balzamiği ve balı karıştırıp üstüne gezdir, kırılmış cevizi serp.",
-    "3 dakika daha tut. Tavuğun ortası beyaz, lahananın kenarı koyu kahverengi olmalı."
+    "Fırını tepsiyle ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ikisi de ısınır. Kızgın tepsiye değen lahana hemen kızarmaya başlar, soğuk tepside ise terler.",
+    "Lahanaları böl: {bruksel-lahanasi} brüksel lahanasını yıka. Kuru sap uçlarını ince kes, sararmış dış yaprakları ayır. Küçükleri ortadan ikiye, 3 cm'den irileri dörde böl; yaprakları tutan sap parçada kalsın ki dağılmasın. Kâğıt havluyla kurula, {zeytinyagi:8} zeytinyağı ve {tuz:2} tuzla karıştır.",
+    "Önden pişir: Kızgın tepsiyi kalın eldivenle çıkar, tezgâhta ısıya dayanıklı bir yere koy. Lahanaları kesik yüzleri alta gelecek biçimde tek sıra diz, orta rafa sür, 7 dakika pişir. Lahana tavuktan serttir, bu yüzden önce girer.",
+    "Tavuğu hazırla: Lahana pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik eş küpler doğra. {zeytinyagi:4} zeytinyağı, {sarimsak-tozu} sarımsak tozu, {tuz:3} tuz ve {karabiber:1} karabiberle karıştır; bekletmesine gerek yok. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu ekle: Tepsiyi çıkar, lahanaları kenara topla. Tavuğu ortaya, birbirine değmeden yay. 8 dakika pişir. Bu sırada {balzamik} balzamik sirkeyi ve {bal} balı bir kâsede pürüzsüz olana kadar karıştır, {ceviz} cevizi elinle iri kır.",
+    "Sosla bitir: Tepsiyi çıkar, balzamikli karışımı gezdir, cevizi serp, her şeyi spatulayla bir kez çevir. 3 dakika daha pişir. Sos kabarcıklanıp tavuğa yapışmalı, ceviz kokmaya başlamalı.",
+    "Kontrol et, tabağa al: En iri tavuk küpünü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Lahananın sapına bıçak batır, hafif dirençle girmeli. Pembelik varsa 2 dakika daha tut. Tepsideki koyu sosu spatulayla kazıyıp üstüne aktar, hemen tabağa koy."
+  ],
+  "puf": [
+    "Balzamiği baştan koyma. İçindeki şeker ve bal 220 derecede yanar; son 3 dakika parlaması için yeter.",
+    "Lahanaların kesik yüzü koyu kahverengi olmalı. Solgun kaldıysa ya tepsi soğuktu ya parçalar üst üste geldi; tavuğu al, lahanayı 3 dakika daha tut.",
+    "Dökülen tek yaprakları atma, tepsinin kenarına serp. Cips gibi kurur; erken kararırsa ilk çıkardığında ayır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada orta ateşte, dumanı tütene kadar ısıt; mikrodalgada lahana yumuşar, kokusu ağırlaşır."
   ]
 }

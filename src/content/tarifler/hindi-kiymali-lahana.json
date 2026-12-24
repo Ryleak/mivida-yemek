@@ -1,7 +1,7 @@
 {
   "ad": "Hindi kıymalı lahana kavurma",
   "ozet": "Hafif, kocaman porsiyon.",
-  "sure": 15,
+  "sure": 17,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,17 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince kıy, havucu rendele, soğanı ince doğra.",
-    "Geniş tavada yağı yüksek ateşte ısıt, hindi kıymayı ve soğanı 5 dakika ezerek pişir; pembe yer kalmasın.",
-    "Salça, kimyon ve pul biberi 1 dakika kavur.",
-    "Lahana, havuç ve tuzu ekle, 2 kaşık su koy, 6 dakika sık sık çevir. Lahana hafif diri kalsın."
+    "Lahanayı kıy: {lahana} lahananın dış yaprağını at, kalanı yıka, silkele. Sert kökünü kes, yaprakları üst üste koyup yarım santimden ince şeritler doğra. Kalın kesilen şerit 6 dakikada pişmez, ağızda çiğ kalır.",
+    "Soğanı doğra, tavayı ısıt: {sogan} soğanı yarım santimden küçük küp doğra. O sırada 28–30 cm'lik geniş, derin tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy.",
+    "Kıymayı kavur: {hindi-kiyma} hindi kıymasını dolaptan şimdi çıkarıp tavaya koy, tahta kaşıkla tabana yay. 2 dakika dokunma, altı renk alsın; bu sırada elini sıcak, köpüklü suyla yıka, {havuc} havucu soyup rendenin iri tarafıyla rendele. Soğanı ekle, topakları ezerek 2 dakika daha kavur. İri pembe topak kalmasın; kıyma lahanayla birlikte 6–7 dakika daha pişecek.",
+    "Salçayı ve baharatı kavur: Ateşi ortaya indir. {domates-salcasi} domates salçasını, {kimyon} kimyonu ve {pul-biber} pul biberi ekle, 1 dakika ezerek çevir. Salça koyulaşıp yağı kırmızıya dönünce hazırdır; dibe yapışıyorsa beklemeden sonraki adıma geç.",
+    "Lahanayı ekle: Lahanayı, havucu, {tuz:4} tuzu, {karabiber:0.5} karabiberi ve {su:45} sıcak suyu koy. Tava başta dolup taşacak gibi görünür, 2 dakikada yarıya iner. Ateşi orta-yükseğe al, 5–6 dakika, alttan üste sık sık çevir.",
+    "Tadına bak, bitir: Bir şerit ısır; yumuşamış ama hâlâ hafif çıtır olmalı. En iri kıyma topağını böl; içi bembeyaz olmalı (74 °C). Lahana sertse 2 kaşık su ekle, kapağı 2 dakika kapat. Dipte su kaldıysa kapağı aç, ateşi yükselt, 1 dakikada uçur. Ocağı kapatıp hemen tabaklara al; tavada bekleyen lahana yumuşamayı sürdürür."
+  ],
+  "puf": [
+    "Lahanayı kapağı kapalı uzun pişirirsen suyu çıkar ve ağır bir koku yayılır. Kapak açık, ateş canlı, süre kısa olsun.",
+    "Kıyma su salıp haşlandıysa sorun değil: ateşi yükselt, su bitene kadar karıştırmadan bekle, kızarma ondan sonra başlar.",
+    "Tuzu lahanadan önce atma. Tuz kıymanın suyunu çıkarır, kıyma renk almaz.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada kapağı açık, dumanı tütene kadar ısıt."
   ]
 }

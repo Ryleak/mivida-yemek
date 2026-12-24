@@ -1,7 +1,7 @@
 {
   "ad": "Kayısılı kuzu ve kuskus",
   "ozet": "Et küçük doğranır, kuskus ocağa girmeden şişer.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu 1,5 santimlik parçalara böl, kurula. Soğanı ince, kayısıyı şerit doğra.",
-    "Kuskusu tuzla bir kaba koy, üstüne 150 ml kaynar su dök, kapat; et pişene kadar beklesin.",
-    "Geniş tavayı yüksek ateşte ısıt. Yağı ve kuzuyu tek sıra koy, 6 dakika, her yanı kızarana kadar çevir.",
-    "Ateşi orta yap. Soğanı, bademi, kimyonu ve tarçını ekle, 4 dakika kavur. Kayısıyı ve 80 ml suyu kat, 4 dakika, su azalana kadar pişir, tuzla.",
-    "Kuskusu çatalla kabart, etli harcı üstüne al, maydanoz serp."
+    "Doğranacakları doğra: {sogan} soğanı yarım santimden küçük küpler hâlinde doğra. {kuru-kayisi} kuru kayısıyı ılık suda çalkala, yarım santim eninde şerit kes. {maydanoz} maydanozu, ayrı bir köşede {badem} bademi iri kıy. Her birini ayrı tut, tavaya farklı zamanda girecekler.",
+    "Kuskusu demle: {kuskus} kuskusu ve {tuz:1.5} tuzu kapaklı bir kâseye koy. Üstüne {su:150} kaynar su dök, bir kez karıştır, kapağı kapat. Tezgâhta et pişene kadar dursun; 10 dakikada suyu çekip şişer. Kapağı arada açma, buharıyla yumuşuyor.",
+    "Kuzuyu doğra: Buttan, sinirsiz kuşbaşı kullan; kol ve gerdan bu kadar kısa sürede yumuşamaz. {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, yıkama. 1,5 cm'lik parçalara böl, kâğıt havluyla kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Bademi kavur: 28 cm'lik geniş tavayı orta ateşe koy, bademi kuru tavada 2–3 dakika karıştır. Rengi açık kahverengi olup kokusu çıkınca bir kâseye al; tavada kalırsa yanmaya devam eder. Tava da ete hazır, sıcak kaldı.",
+    "Kuzuyu kızart: Ateşi orta-yükseğe al, {zeytinyagi:4} zeytinyağını koy. Etin yarısını tek sıra yay, 2 dakika dokunma, 1 dakika çevir, tabağa al. Kalanını da böyle pişir. {tuz:3} tuz serp. Bir parçayı kes: ortası hafif pembe olabilir (63 °C). Et tabakta dinlensin.",
+    "Soğanı ve baharatı kavur: Ateşi ortaya indir, {zeytinyagi:4} zeytinyağını ve soğanı koy. 4 dakika, soğan şeffaflaşıp kenarları sararana kadar çevir. {kimyon} kimyonu ve {tarcin} tarçını ekle, 30 saniye karıştır; tarçın çabuk yanar, daha fazla bekletme.",
+    "Kayısıyı pişir: Kayısıyı ve {su:80} sıcak suyu ekle, dipteki tortuyu tahta kaşıkla kazı. 3 dakika, kayısı yumuşayıp su yarıya inene kadar kaynat. Eti biriken suyuyla geri koy, 1 dakika çevir. Tavada parlak, kaşığa yapışan 3–4 kaşık sos kalmalı; kuruduysa 2 kaşık sıcak su kat.",
+    "Kabart, tabağa al: Kuskusun kapağını aç, çatalla dipten yukarı didikleyerek taneleri ayır. Hâlâ sertse 2 kaşık kaynar su serpip 3 dakika daha kapat. Tabaklara yay, etli harcı sosuyla üstüne dök, bademi ve maydanozu serp."
+  ],
+  "puf": [
+    "Kuskusu kaşıkla karıştırma, ezilip lapa olur. Çatalın ucuyla havalandır.",
+    "Kayısı çok kuru ve sertse doğramadan önce 10 dakika sıcak suda beklet, süz, sonra kes.",
+    "Eti kayısıyla birlikte kaynatmak budu sertleştirir. Bu yüzden et kızarıp çıkar, sona döner.",
+    "Saklama: Et ve kuskus ayrı kaplarda dolapta 2 gün durur. Kuskusa 1 kaşık su serp, kapalı tavada, eti de sosuyla dumanı tütene kadar ısıt."
   ]
 }

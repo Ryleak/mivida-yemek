@@ -4,6 +4,7 @@
   "sure": 35,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -43,10 +44,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Kıyma, rendelenip suyu sıkılmış soğan, maydanoz, pul biberin yarısı ve tuzu 3 dakika yoğur.",
-    "İki uzun rulo yap, tepside 18 dakika pişir. İçinde pembelik kalmasın.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, oda sıcaklığında beklet.",
-    "Ruloları lavaşa sıkıca sar, 5 dakika daha fırınla, 3 santim dilimle.",
-    "Tereyağında salçayı ve kalan pul biberi 1 dakika çevir, yarım çay bardağı suyla aç. Dilimleri yoğurdun üstüne diz, sosu gezdir."
+    "Fırını ve yoğurdu hazırla: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 10 dakika ısınsın. Rafı ortaya tak, geniş tepsiye pişirme kâğıdı ser. {yogurt} yoğurdu dolaptan çıkar, {sarimsak:3} sarımsağı ezip {tuz:1} tuzla birlikte çırp, tezgâhta bırak; sıcak köftenin altına soğuk girmesin.",
+    "Harcı yoğur: {sogan} soğanı ince rendele, suyunu avucunda sık. {maydanoz} maydanozu yıka, kurula, ince kıy. {kiyma} kıymayı dolaptan şimdi çıkar; soğanı, maydanozu, ezilmiş {sarimsak:3} sarımsağı, {pul-biber:1.5} pul biberi, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. 3–4 dakika, harç uzayıp eline yapışana kadar yoğur; içinde bağlayıcı yok, onu yoğurma tutar.",
+    "Uzun rulo yap: Harcı ikiye böl. Elini ıslat, tepsinin üstünde her birini 3 cm kalınlığında, 30 cm kadar uzunlukta, lavaşın eninden kısa bir rulo yap. Her yeri eş kalınlıkta olsun, çatlakları ıslak parmakla kapat. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Köfteyi pişir: Orta rafta 16–17 dakika pişir, yarısında ruloyu iki spatulayla alttan tutup yarım tur çevir. Üstü kahverengi olur, tepsiye berrak yağ akar. Ortadan kes ve bak; içi pembe olmamalı (71 °C). Pembeyse 3 dakika daha tut, çiğ köfteyi lavaşa sarma.",
+    "Lavaşa sar: {lavas} lavaşı tezgâha ser. Her ruloyu bir kenara koy, sıkıca sar, ucu alta gelsin. Tepsideki köfte yağını fırçayla ya da kaşığın tersiyle lavaşların üstüne sür. Fırına geri ver, 4–5 dakika, lavaş altın rengi olup kıtırlaşana kadar tut.",
+    "Sosu yap: Lavaş kızarırken küçük tavada {tereyagi} tereyağını orta ateşte erit. {domates-salcasi} domates salçasını ekle, 1 dakika ezerek kavur; rengi koyulaşır. {pul-biber:1.5} pul biberi at, 10 saniye çevir, hemen {su:75} sıcak su ekle. 1 dakika kaynasın, kaşıktan akan parlak bir sos olsun.",
+    "Dilimle ve diz: Ruloları tahtaya al, 2 dakika dinlendir; hemen kesersen lavaş açılır. Testere dişli bıçakla 3 cm'lik dilimler kes. Yoğurdu tabağın ortasına yay, dilimleri kesik yüzü görünecek biçimde çevresine diz, sıcak sosu üstlerine gezdir. Lavaş kıtırken ye."
+  ],
+  "puf": [
+    "Rulo pişerken ortasından çatlarsa sorun değildir, lavaş örter. Çok dağıldıysa soğanın suyu iyi sıkılmamıştır.",
+    "Lavaş kuruyup kırılıyorsa sarmadan önce fırında 20 saniye ısıt ya da nemli bezle 2 dakika ört.",
+    "Salça sosunu yoğurdun üstüne kaynarken dökme; yoğurt pütürlenir. Bir dakika beklet, sonra gezdir.",
+    "Saklama: Pişmiş köfteyi lavaşa sarmadan dolapta 3 gün tut. Yiyeceğin zaman sar, 200 derecede 8–10 dakika, ortasının dumanı tütene kadar ısıt."
   ]
 }

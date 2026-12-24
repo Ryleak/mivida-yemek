@@ -1,7 +1,7 @@
 {
   "ad": "Edamameli kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve edamame.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, edamameyi ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Lavaşı kes, tavayı ısıt: Isıtıcıda su kaynat. 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bu arada {tam-bugday-lavas} tam buğday lavaşı önce dörde, sonra her parçayı ikiye bölüp avuç içi kadar üçgenler kes. Küçük kesersen kaşık gibi kullanamazsın.",
+    "Lavaşı kıtırlaştır: Üçgenleri kuru tavaya, yağsız ve üst üste gelmeden diz; sığmazsa iki seferde yap. Her yüzünü 1–1,5 dakika tut, üstünde açık kahverengi benekler çıksın. Tavadan esnek çıkar, soğurken sertleşir. Tabağa tek sıra yay; üst üste yığarsan buğudan yumuşar.",
+    "Edamameyi pişir: {edamame} edamameyi çözdürmeden boşalan sıcak tavaya koy, {su:100} kaynar suyu dök ve kapağı kapat. Orta ateşte 5 dakika pişir. Bir taneyi ısır; yumuşak ama diri olmalı, ortası soğuk kalmamalı. Kabuklu aldıysan taneleri çıkar, kabuğu yenmez.",
+    "Sebzeleri doğra: Edamame pişerken {marul} marulu yıka, kâğıt havluyla iyice kurula, lokmalık parçalara elinle böl. {domates} domatesi 1,5 cm'lik küp doğra, çekirdekli suyunu tahtada bırak. {salatalik} salatalığı kabuğuyla yarım santim kalınlığında yarım ay dilimle.",
+    "Sumaklı yoğurdu çırp: {yogurt} yoğurdu dolaptan çıkar, {sumak} sumak ve {tuz:0.5} tuzla pembeleşip pürüzsüz olana kadar karıştır. Kaşıktan akacak kadar açık olsun; çok katıysa 1 tatlı kaşığı soğuk su kat.",
+    "Edamameyi kızart: Kapağı aç, kalan su uçana kadar yarım dakika bekle. {zeytinyagi} zeytinyağını ekle, orta-yüksek ateşte 2 dakika, tanelerde kahverengi benekler çıkana kadar çevir. {pul-biber} pul biberi ve {tuz:0.5} tuzu at, 30 saniye karıştır. Ocağı kapat, {limon-suyu} limon suyunu gezdir.",
+    "Kâseyi kur: Marulu kâsenin dibine yay, domatesi ve salatalığı üstüne dağıt. Edamameyi ortaya, yoğurdu kenarına koy. Sıcak edamameyi marulun üstüne doğrudan dökme, yaprak pörsür; araya sebze girsin. Lavaşı kenara dik diz, sosa batırarak ya da kaşık gibi kullanarak ye."
+  ],
+  "puf": [
+    "Lavaş soğuduğu hâlde yumuşaksa içinde nem kalmıştır. Kuru tavada kısık ateşte her yüzünü 1 dakika daha tut; yüksek ateş yakar, kurutmaz.",
+    "Lavaşı önce yapmanın nedeni tavanın temiz ve kuru olmasıdır. Yağlı tavada lavaş kıtırlaşmaz, yağ çekip ağırlaşır.",
+    "Marul ıslak kalırsa yoğurt akıp kâsenin dibinde su birikir. Yıkadıktan sonra havluya sarıp birkaç kez silkele.",
+    "Saklama: Edamame dolapta kapaklı kapta 3 gün durur, soğuk da yenir. Lavaşı ağzı kapalı kuru kapta ertesi güne sakla; sebzeyi yerken doğra."
   ]
 }

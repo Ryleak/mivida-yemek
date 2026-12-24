@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer mısır gevrekli tavuk",
-  "ozet": "Kovadan çıkmış gibi, yağsız.",
-  "sure": 20,
+  "ozet": "Kovadan çıkmış gibi; kızartma yağı yok.",
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu parmak kalınlığında şerit kes, kurula, tuz ve paprikayla karıştır. Gevreği iri kır, acı biberi kat.",
-    "Şeritleri önce una, sonra çırpılmış yumurtaya, sonra gevreğe bula, bastır.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Tek sıra diz, yağı üstüne sürt.",
-    "6 dakika pişir, çevir, 5 dakika daha pişir. En kalın şeridin içi beyaz olmalı."
+    "Gevreği kır: {misir-gevregi} sade, şekersiz mısır gevreğini buzdolabı poşetine koy, ağzını kapat, üstünden bardakla birkaç kez geç. Kırıklar yarım santimden küçük olsun ama toza dönmesin; iri parça dökülür, toz çıtırlamaz.",
+    "Kaplamayı yağla: Kırığı geniş bir tabağa dök, {pul-biber-aci} acı pul biberi ve {zeytinyagi} zeytinyağını ekle, parmak uçlarınla 30 saniye ovala. Yağ her kırığa değsin; kaplama böyle eşit kızarır, sonradan üstüne yağ sürmen gerekmez.",
+    "Tavuğu şerit kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Uzunlamasına 2 cm kalınlığında şeritler kes. {tuz:3} tuz ve {tatli-paprika} tatlı paprikayla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Üç tabak hazırla: Birinci tabağa {un} unu koy. İkincisinde {yumurta} yumurtayı akı görünmeyene kadar çırp. Üçüncüsü yağlı gevrek olsun. Bir elinle kuru tabaklara, öteki elinle yumurtaya dokun; yoksa kaplama parmağına yapışır.",
+    "Tavuğu kapla: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. Şeridi una bula ve fazlasını silkele; un ince bir toz gibi kalsın. Yumurtaya batır, damlaması bitince gevreğe yatır, her yüzünü avucunla bastır. Biten şeritleri temiz bir tabağa yan yana diz. Tezgâhta bekletme; ara vereceksen dolaba koy.",
+    "Tek sıra diz: Şeritleri sıcak sepete, aralarında 1 cm boşlukla yerleştir. Üst üste gelen yerin kaplaması beyaz ve yumuşak kalır. Sığmıyorsa iki seferde pişir, bekleyenleri dolapta tut.",
+    "Pişir: 190 derecede 6 dakika pişir. Şeritleri maşayla alttan kavrayıp nazikçe çevir, 5–6 dakika daha pişir. Kaplama koyu altın rengi ve sert olmalı; 9. dakikada koyulaştıysa ısıyı 175 dereceye indir.",
+    "Kontrol et, beklet: En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Izgara telinde ya da kâğıt havlu üstünde 2 dakika beklet; kaplama ete tutunur. Tabağa tek sıra al, üst üste koyarsan altı yumuşar."
+  ],
+  "puf": [
+    "Kaplama dökülüyorsa tavuk ıslaktır ya da un atlanmıştır. Un etin nemini, yumurta unu, gevrek yumurtayı tutar.",
+    "Şekerli ya da ballı gevrek kullanma. Şekeri 190 derecede yanar, tavuk çiğken dışı kararır.",
+    "Sepeti sallama; kaplama kırılır. Bu tarifte şeritleri tek tek çevirmek gerekir.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 180 derecede 4–5 dakikada çıtırlığı döner, mikrodalgada kaplama yumuşar."
   ]
 }

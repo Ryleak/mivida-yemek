@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Yumurta şeritlerini brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Brokoliyi hazırla: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır, sapını soyup yarım santim kalınlığında dilimle. {sarimsak} sarımsağı ince kıy.",
+    "Bademi kavur: 24–26 cm'lik kapaklı, yapışmaz tavayı orta ateşe koy. {badem} bademi yağsız olarak 3 dakika sallayarak kavur, tahtaya al, soğuyunca iri doğra. Kırıntıyı kâğıt havluyla sil; yumurtada yanık benek bırakır.",
+    "Yumurtayı çırp: {yumurta} yumurtayı ve {yumurta-beyazi} yumurta beyazını bir kâseye al. {karabiber} karabiberi ve {tuz:1} tuzu ekle, çatalla 30 saniye, rengi tek olana kadar çırp.",
+    "Omleti pişir: Ateşi kısık-ortaya indir. {zeytinyagi:2} zeytinyağını tavaya yay, yumurtayı dök. Kenarı tutunca spatulayla ortaya it, tavayı eğip akışkan kısmı boşluğa akıt. 1 dakika sonra kapağı kapat, 2–3 dakika daha pişir. Üstünde akan yer kalmamalı (71 °C). Kaydırarak tahtaya al.",
+    "Brokoliyi pişir: Aynı tavaya brokoliyi, {su:60} sıcak suyu ve {tuz:1} tuzu koy. Kapağı kapatıp orta-yüksek ateşte 4 dakika pişir. Kapağı aç, su bitince {zeytinyagi:2} zeytinyağını, sarımsağı ve {pul-biber} pul biberi ekle, 1 dakika çevir.",
+    "Omleti şerit kes: Brokoli pişerken omleti rulo yap, 2 cm genişliğinde şeritlere kes. Tahtada 2 dakika beklemiş omlet toparlanır, keserken dağılmaz.",
+    "Birleştir: Ocağı kapat. Yumurta şeritlerini brokolinin üstüne koy, spatulayla bir iki kez hafifçe çevir; kalan ısı onları ısıtır. {limon-suyu} limon suyunu gezdir, bademi serp ve hemen tabağa al."
+  ],
+  "puf": [
+    "Yumurtayı doğrudan brokolinin üstüne kırma. Sebzenin suyuyla karışır, sulu bir karışık yumurta olur; ayrı pişen omlet şerit kalır.",
+    "Omlet kırılırsa sorun değil, iri parçalar hâlinde kullan. Asıl hata yüksek ateştir: altı kararır, üstü akar.",
+    "Şeritleri ateş açıkken tavaya atma. Bir dakikada sertleşip su bırakırlar.",
+    "Artanı kapaklı kapta dolapta 1 gün tut. Tavada kısık ateşte, kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

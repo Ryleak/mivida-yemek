@@ -29,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi 1,5 santim küp doğra, 5 dakika suda beklet, iyice kurula, yağ ve tuzla karıştır.",
-    "Airfryer'da 190 derecede 15 dakika pişir, yarısında salla.",
-    "Sucuk ve biberi ekle, 4 dakika daha pişir. Hepsini sepete giren yağlı bir kaba al.",
-    "Yumurtaları kır, 170 derecede 6-7 dakika, beyazı tamamen tutana kadar pişir."
+    "Patatesi doğra: Airfryer'ı 200 derecede boş olarak 3 dakika ısınmaya bırak. {patates} patatesi soy, 1 cm'lik küp doğra; daha iri kesersen içi yazılan sürede yumuşamaz. Soğuk suda bir kez çalkala, süz. Beze sarıp ovarak kurula; üstünde nişasta ve su kalan patates birbirine yapışır.",
+    "Patatesi yağla: Küpleri kâseye al, {zeytinyagi} zeytinyağını ve {tuz:2} tuzu ekle, her yanı parlayana kadar elinle karıştır. Yağ yalnız patatesedir; sucuk kendi yağını salar.",
+    "Patatesi kızart: Küpleri sıcak sepete yay, 200 derecede 12 dakika pişir. 6. dakikada sepeti kuvvetlice salla. Sonunda kenarları sararmış, çatal içine kolay giriyor olmalı. Giriyor ama solgunsa sorun değil, daha 4 dakikası var.",
+    "Sucuğu ve biberi hazırla: Patates pişerken {sucuk} sucuğun zarını soy, yarım santim kalınlığında dilimle, dilimleri ikiye böl. {biber} yeşil biberin sapını ve çekirdeklerini çıkar, 2 cm'lik parçalara kes. {yumurta} yumurtayı dolaptan çıkar, bir kâseye kırıp hazır tut; sarıları dağıtma.",
+    "Sucukla biberi ekle: Sucuğu ve biberi patatesin üstüne dağıt, bir kez karıştır. 200 derecede 4 dakika pişir. Sucuğun kenarları kıvrılır, yağı patatese akar. Daha uzun tutma; yumurtayla birlikte pişmeyi sürdürecek.",
+    "Yumurtayı kabın içine dök: Hepsini sepete sığan 18–20 cm'lik metal ya da seramik fırın kabına aktar. Kaşığın tersiyle dört çukur aç. Yumurtaları çukurlara gelecek biçimde yavaşça dök, aklara {tuz:0.5} tuz serp. Kabı eldivenle sepete yerleştir.",
+    "Yumurtayı pişir: Isıyı 170 dereceye indir, 7–8 dakika pişir; seramik kap geç ısınır, onda 2 dakika ekle. Kabı hafifçe salladığında ak titrememeli, şeffaf yer kalmamalı. Sarısını katı istersen ya da çocuğa, hamileye vereceksen 2 dakika daha tut. Kabı eldivenle çıkar, 1 dakika bekle, spatulayla ikiye bölüp tabaklara al."
+  ],
+  "puf": [
+    "Patatesi suda bekletmek kabuğunu biraz daha sertleştirir ama burada gerekmez; nişastayı çalkalayıp iyi kurulamak bu boyda yeter.",
+    "Üstü kızarıp yumurtanın akı hâlâ akışkansa kabın üstüne folyo ört, kenarını kaba sık. Isı alta iner, üstü yanmaz.",
+    "Sucuk tuzludur, ayrıca tuz ekleme. Dilimler çok yağ saldıysa kaba aktarırken yağı sepetin altında bırak.",
+    "Saklama: Yumurtası üstünde bekletme, taze ye. Patatesle sucuğu fazla yaparsan yumurtasız kısmı dolapta 2 gün durur."
   ]
 }

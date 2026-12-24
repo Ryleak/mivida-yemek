@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla, süz.",
-    "Bu arada kaşarı rendele.",
-    "Tencerede tereyağını kısık ateşte erit, unu ekle, 1 dakika karıştır.",
-    "Soğuk sütü azar azar ekle, çırpma teliyle topaksız karıştır. 2-3 dakika, kaşığın arkasını kaplayana kadar pişir.",
-    "Ocaktan al, kaşarı ekle, eriyene kadar karıştır; ocakta eritirsen peynir yağını salar.",
-    "Makarnayı sosa kat, karabiberle ye."
+    "Suyu kaynat: {su:1800} suyun üçte birini büyük tencereye koy, kapağını kapat, yüksek ateşi yak. Kalanını aynı anda ısıtıcıda kaynat; böylece 4 dakikada hepsi kaynar. Tencerede birleştir, {tuz:16} tuzu at. Bu yemekte paketinde 8–9 dakika yazan kısa makarna seç; hem sosu içine alır hem süreye uyar.",
+    "Kaşarı rendele: Su kaynarken {kasar} kaşarı dolaptan çıkar, rendenin iri yüzünde rendele. Dilim hâlinde atılan peynir topaklanır. {sut} sütü ölç, elinin altına koy.",
+    "Makarnayı haşla: {makarna} makarnayı kaynayan suya at, ilk dakika karıştır. Kapaksız, fokurdayarak pişsin. Paketteki süreden 1 dakika erkene saat kur; sosun içinde biraz daha yumuşayacak.",
+    "Unu yağda çevir: Küçük, kalın tabanlı ikinci tencerede {tereyagi} tereyağını kısık-orta ateşte erit. {un} unu serp, çırpma teliyle 1 dakika karıştır. Karışım köpürür, çiğ un kokusu gider. Rengi koyulaşmadan süte geç.",
+    "Sütü yedir: Sütü dörde bölerek ekle. İlk seferde karışım topak gibi katılaşır, telle ezince açılır; sonra ötekini koy. Orta ateşte 2–3 dakika, dipten karıştırarak pişir. Kabarcıklanıp kaşığın sırtını kaplayınca tamamdır. Ocaktan çek.",
+    "Peyniri erit: Tencere ocağın dışındayken kaşarı üç seferde at, her seferinde eriyene kadar karıştır. Sosun sıcaklığı yeter. Ocakta kaynarken eritirsen kaşar yağını salar, ip ip olur. {karabiber:0.5} karabiberi ekle.",
+    "Makarnayı süz: Bir tane ısır; ortası hafif diri olmalı. 5–6 yemek kaşığı haşlama suyu ayır, makarnayı süz, durulamadan boş tencereye geri koy.",
+    "Karıştır, tabağa al: Peynirli sosu makarnanın üstüne dök, ateşi yakmadan 1 dakika çevir. Sos koyu kaldıysa haşlama suyunu birer kaşık kat; kaşıktan uzayarak akmalı. Tuzunu tat, derin tabaklara böl, 5 dakika içinde ye; bekleyince donar."
+  ],
+  "puf": [
+    "Un topaklandıysa ateşi kapat, telle hızlıca 30 saniye çırp. Açılmazsa sosu süzgeçten geçir, peyniri sonra ekle.",
+    "Hazır rendelenmiş kaşar topaklanmasın diye nişastalanır ve zor erir. Kalıptan rendelediğin peynir sosu pürüzsüz yapar.",
+    "Peynir sosta pütürlü kaldıysa sos soğumuştur. Tencereyi en kısık ateşte 20 saniye tut, çek, yeniden karıştır.",
+    "Saklama: Dolapta 1–2 gün durur ve katılaşır. Yarım çay bardağı suyla, kısık ateşte karıştırarak dumanı tütene kadar ısıt."
   ]
 }

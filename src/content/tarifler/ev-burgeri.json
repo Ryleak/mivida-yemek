@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -35,11 +36,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı ikiye ayır. Yoğurmadan, avucunda bastırarak ekmekten biraz büyük, 1,5 cm kalınlığında köfte yap; ortasına başparmakla çukur aç, şişip top olmaz.",
-    "Elini sıcak, köpüklü suyla yıka. Domatesi ve soğanı halka doğra, marulu yıka, kurula.",
-    "Ekmeği ortadan kes, kesik yüzünü kuru tavada 1 dakika kızart, kenara al.",
-    "Tavayı yüksek ateşte iyice ısıt. Köftelerin iki yüzünü tuzla, tavaya koy, 5 dakika oynatma.",
-    "Çevir, 4 dakika pişir; son dakikada kaşarı üstüne koy, kapağı kapat, erisin.",
-    "Bir köfteyi kenarından kes: içi pembe kalmamalı. Ekmeğe hardal sür, marul, köfte, domates ve soğanı diz."
+    "Sebzeyi ve ekmeği hazırla: {domates} domatesi yarım santim kalınlığında, {sogan} soğanı ondan da ince halka kes. {marul} marulu yıka, kâğıt havluyla kurula; ıslak yaprak ekmeği hamurlaştırır. {ekmek} ekmeği iki kişilik ayır: somunsa iki eş parça kesip yatay yar, dilimse karşılıklı eşle. {kasar} kaşarı iki ince dilime ayır.",
+    "Köfteleri şekillendir: {kiyma} kıymayı dolaptan şimdi çıkar, ikiye böl. Yoğurmadan, avucunda hafifçe bastırarak 1,5 cm kalınlığında, ekmekten bir parmak geniş iki yuvarlak yap; pişerken küçülür. Ortalarına başparmağınla sığ bir çukur aç, yoksa şişip top gibi olur. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşe koy. Ekmeklerin kesik yüzünü kuru tavaya yatır, tava ısınırken 2 dakikada altın rengi olurlar. Kızaran yüz, etin suyunu içine çekmez. Kenara al.",
+    "İlk yüzü pişir: Köftelerin iki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp. Ateşi orta-yükseğe çıkar, köfteleri aralıklı koy; kıymanın kendi yağı yeter, ayrıca yağ gerekmez. 5 dakika oynatma, üstüne spatulayla bastırma; bastırınca suyu tavaya akar. Kenarında kahverengi bir çizgi görününce altı hazırdır.",
+    "Çevir, kaşarı erit: Köfteleri çevir, 3 dakika daha pişir. Kaşarı üstlerine koy, kapağı kapat, ateşi ortaya indir. 1–2 dakikada peynir kenarlardan sarkar.",
+    "Kontrol et, dinlendir: Bir köfteyi yanından kes, ortasında pembelik olmamalı (71 °C). Pembeyse kapağı kapatıp 1–2 dakika daha tut. Tabağa al, 2 dakika beklet; suyu içine yayılır, ısırınca ekmeğe boşalmaz.",
+    "Burgeri kur: Alt ekmeğe {hardal} hardalın yarısını, üst ekmeğe kalanını sür. Alta marulu, üstüne köfteyi, sonra domatesi ve soğanı diz. Marul altta kalınca ekmek kuru durur. Üstünü kapat, elinle hafifçe bastır, bekletmeden ye."
+  ],
+  "puf": [
+    "Tuzu kıymaya karıştırma, tavaya girmeden hemen önce yüzüne serp. Karıştırılan tuz kıymayı sıkılaştırır, burger ısırınca lastik gibi direnir.",
+    "Tava çok kızar ve duman çıkarsa ateşi ortaya indir. Kalın köftenin dışı yanarken içi çiğ kalır.",
+    "Kıymanın yağı az ise (yüzde 15'in altı) burger kurur. Kasaptan burgerlik, orta yağlı dana kıyma iste.",
+    "Saklama: Pişmiş köfte kapaklı kapta dolapta 3 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt; ekmeği ve sebzeyi yemeden önce ekle."
   ]
 }

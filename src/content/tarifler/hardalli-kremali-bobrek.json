@@ -1,7 +1,7 @@
 {
   "ad": "Hardallı kremalı böbrek",
   "ozet": "Kızarmış ekmek sosu toplar.",
-  "sure": 15,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Böbrekleri boyuna ikiye böl, ortadaki beyaz yağı ve damarı makasla çıkar. Soğuk suda çalkala, 1 santim dilimle, iyice kurula. Soğanı ince kıy.",
-    "Ekmeği kuru tavada iki yüzü kızarana kadar 2 dakika tut, tabağa al.",
-    "Tavayı yüksek ateşte ısıt, tereyağını erit. Böbreği tek sıra koy, 4 dakika çevir. Soğanı ekle, 2 dakika daha kavur.",
-    "Ateşi kıs. Hardalı ve kremayı kat, 1 dakika, böbreğin içi pembe kalmayana kadar pişir. Uzun pişerse lastikleşir.",
-    "Tuzu ve karabiberi en son at. Ekmeğin üstüne al, maydanoz serp."
+    "Böbreği temizle, beklet: {kuzu-bobrek} kuzu böbreğini dolaptan çıkar, zarını soy, boyuna ikiye böl. Ortadaki beyaz damarı ve çevresindeki yağı makasla dibinden kes. Bir kâsede {su:500} soğuk suya {tuz:5} tuz karıştır, böbreği koy, üstü kapalı dolapta, sos ve ekmek hazırlanırken 10 dakika beklet; kokusu suya geçer, tuzlu su sonra dökülecek.",
+    "Sosu hazırla: Çiğ böbreğin değdiği yeri ve makası sıcak, köpüklü suyla yıka. {sogan} soğanı yarım santimden küçük küp doğra, {maydanoz} maydanozu kıy. {krema} kremayı, {hardal} hardalı ve {su:30} suyu bir kâsede pürüzsüz olana kadar çırp.",
+    "Ekmeği kızart: {ekmek} ekmeği dilimle. 28 cm'lik tavayı orta ateşte 2 dakika ısıt, dilimleri kuru tavaya koy, her yüzünü 1–2 dakika, altın rengi olana kadar kızart. İki tabağa paylaştır. Ekmek sosu çekeceği için sert kızarsın.",
+    "Böbreği kurula, dilimle: Böbreği süz, suyunu dök. Kâğıt havluyla bastırarak kurula, 1 cm kalınlığında dilimle, yeniden kurula. Islak böbrek tavaya su bırakır, kızarmaz ve kokusu artar.",
+    "Böbreği kızart: Tavanın kırıntısını sil, orta-yüksek ateşte 1 dakika ısıt. {tereyagi} tereyağını koy, köpüğü sönmeye başlayınca böbreği tek sıra yay. 2 dakika oynatma, çevirip 1 dakika daha pişir. Dışı kahverengi, içi hâlâ pembe olacak; tabağa al, sosta tamamlanır.",
+    "Sosu pişir: Ateşi ortaya indir, soğanı tavada kalan yağa koy, 3 dakika, şeffaflaşana kadar çevir. Hardallı kremayı dök, dipteki tortuyu kazı, 1 dakika hafif kaynat. Sos kaşığın sırtını kaplamalı; koyuysa 1 kaşık sıcak su ekle.",
+    "Böbreği sosta bitir: Böbreği tabaktaki suyuyla sosa koy, kısık-orta ateşte 1–2 dakika çevir. En kalın dilimi kes; içi gri-kahve olmalı, pembe su akmamalı (71 °C). {tuz:2} tuzu ve {karabiber:1} karabiberi ekle, tadına bak. Ocağı kapat, 1 dakika beklet, kızarmış ekmeğin üstüne paylaştır, maydanozu serp."
+  ],
+  "puf": [
+    "Hardal kaynadıkça acılaşır, krema da kesilir. Sos girince ateş yükselmesin.",
+    "Böbreği iki aşamada pişirmenin nedeni bu: önce kabuk, sonra sosta bir iki dakika. Baştan sona tavada kalırsa lastikleşir.",
+    "Sos kesilip pürüzlendiyse tavayı ateşten al, 1 kaşık soğuk su ekleyip hızla karıştır; çoğu zaman düzelir.",
+    "Ekmeğin üstüne koyduğunu beklemeden ye, ekmek yumuşar. Artan böbreği ekmeksiz olarak dolaba koy, ertesi gün kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

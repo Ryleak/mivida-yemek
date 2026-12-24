@@ -49,13 +49,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Köfteleri tepsiye tek sıra yay, 4 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 16 dakika daha pişir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Yeşilliği ve salatalığı doğra, limonu sık. Sıcak yemeği yeşilliğin üstüne koy; suyu sosu olur."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), 10 dakika ısınsın. Rafı ortanın bir üstüne tak, tepsiye pişirme kâğıdı ser.",
+    "Yeşilliği hazırla: {yesillik} yeşilliği bol suda yıka, süz, temiz beze sarıp kurula; ıslak yaprak sosu tutmaz. Lokmalık kopar. {salatalik} salatalığı yıka, yarım santim halka kes. İkisini tabağa koyup dolaba al, köfte pişene kadar diri kalır.",
+    "Köfteyi yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {sumak:1} sumağı, {kuru-nane} kuru naneyi, {tuz:1.5} tuzu, {karabiber:0.5} karabiberi ve {su:15} soğuk suyu ekle, 2–3 dakika, harç yapışkan olana kadar yoğur. Elini ıslat, 1,5 cm kalınlığında 5 yassı köfte yap. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Domatesi ve biberi diz: {domates} domatesi dörde böl, {biber} yeşil biberi boyuna yarıp çekirdeklerini al. {zeytinyagi:4} zeytinyağı ve {tuz:0.5} tuzla karıştır. Tepsinin bir yanına, domatesin kabuğu alta gelecek biçimde yay; böylece suyu dışarı akmaz.",
+    "Hepsini birlikte pişir: Köfteleri tepsinin boş yanına aralıklı diz, üstlerine {zeytinyagi:3} zeytinyağını sür. 9 dakika pişir, köfteleri ve biberleri çevir, domatese dokunma. 7–8 dakika daha pişir. Köfte kahverengi, biber yumuşak ve benekli, domates kenarlarından büzülmüş olmalı.",
+    "Sumaklı sosu yap: {limon} limonu sık, çekirdeğini ayır. Suyunu {limon-suyu} limon suyu, {zeytinyagi:4} zeytinyağı ve {sumak:1} sumakla çırp. Yarısını ayır, öteki yarısını yeşilliğe dök, elinle karıştır. Bunu en son dakikada yap; yeşillik sosta beklerse söner.",
+    "Kontrol et, sun: Bir köfteyi ortadan kes; içi pembe olmamalı (71 °C). Pembeyse 2 dakika daha tut, sonra 2 dakika dinlendir. Domatesi ve biberi yeşilliğin yanına al, köfteleri üste koy, ayırdığın sosu ve tepsideki domates suyunu gezdir."
+  ],
+  "puf": [
+    "Sumağın bir kısmını köfteye, bir kısmını sosa koymanın nedeni şudur: fırında ekşiliği azalır, çiğ sumak onu geri getirir.",
+    "Domates fazla sulandıysa suyunu dökme; bir kaşığını sosa kat, salatanın tuzu da ondan gelir.",
+    "Sıcak köfteyi yeşilliğin tam ortasına yığma, yapraklar anında söner. Köfteyi 2 dakika dinlendirmek bunu önler.",
+    "Saklama: Köfte, domates ve biber dolapta 3 gün durur. Yeşillik soslandıktan sonra saklanmaz, yiyeceğin kadarını sosla."
   ]
 }

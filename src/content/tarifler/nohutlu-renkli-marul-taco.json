@@ -4,6 +4,7 @@
   "sure": 23,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "airfryer",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; nohudu en üste koy. Elinle katlayıp ye."
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süzgeçte durula, silkele. Kâğıt havluya yay, üstüne ikinci havluyu koyup avucunla yuvarlayarak kurula; çıkan zarları at. Nohudun çıtır olması buna bağlıdır, üstünde ıslak parlaklık kalmasın.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada nohudu bir kapta {zeytinyagi} zeytinyağı ve {tuz:1} tuzla, her tane parlayana kadar karıştır. Kimyonu henüz koyma; bu sıcakta 15 dakikada yanıp acılaşır.",
+    "Nohudu çıtırlat: Nohudu sepete tek kat yay, 200 derecede 13–15 dakika pişir. 5. ve 10. dakikada sepeti çekip salla. Dışı kuruyup altın kahverengi olmalı, sallayınca kuru bir tıkırtı gelmeli. Hâlâ yumuşaksa 2 dakika daha tut.",
+    "Lahanayı ov: Nohut pişerken {kirmizi-lahana} kırmızı lahanayı kökünden ayır, ince teller hâlinde kıy. {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla 1 dakika, rengi parlayana kadar ov. Kâsede 8–10 dakika beklesin.",
+    "Marulu ve mısırı hazırla: {marul} marulun göbeğe yakın 4–5 kıvrık yaprağını yıka, kâğıt havluyla kurula. {misir-konserve} konserve mısırı durulayıp süz. Yaprak ne kadar kuruysa nohut o kadar uzun çıtır kalır.",
+    "Sosu ez: {avokado} avokadoyu çatalla ez, {yogurt} yoğurdu, {limon-suyu:10} limon suyunu ve {tuz:0.5} tuzu ekleyip çırp. Nohut kuru olduğu için sos bol ve yumuşak olmalı; koyuysa {su:15} su kat.",
+    "Kimyonla harmanla: Nohudu sepetten kâseye boşalt, sıcakken {kimyon} kimyonu serp ve 10 saniye çevir. Baharat ancak sıcak ve yağlı taneye tutunur. 2 dakika açıkta beklet; soğudukça dışı biraz daha sertleşir.",
+    "Tacoları doldur: Yapraklara sosu kalınca sür, sıkılmış lahanayı ve mısırı paylaştır. Nohudu en son koy, kaşığın sırtıyla sosa hafifçe bastır ki yuvarlanmasın. Hemen katlayıp ye; nohut sosun içinde birkaç dakikada yumuşar."
+  ],
+  "puf": [
+    "Nohut patlayıp sıçrayabilir, bu zarın altındaki buhardır. Sepeti pişirirken yarısından fazla doldurma ve çekerken yüzünü yaklaştırma.",
+    "Nohut taş gibi olduysa fazla kalmıştır. Sosa karıştırıp 5 dakika beklet, yumuşar ve yine yenir.",
+    "Çıtırlığı kapaklı kap öldürür. Kalan nohudu açık bir kâsede tut, aynı gün ye; ertesi güne kalacaksa dolaba koy.",
+    "Dolaptaki nohut 3 gün durur ama yumuşar. Airfryer'da 200 derecede 3–4 dakika tutunca çıtırlığının çoğu geri gelir."
   ]
 }

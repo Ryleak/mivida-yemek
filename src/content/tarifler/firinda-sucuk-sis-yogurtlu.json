@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Sucuğun zarını soy, 1 santim kalınlıkta dilimle. Çarlistonu 3 santimlik parçalara kes.",
-    "Sucuk, cherry domates ve çarlistonu metal şişlere sırayla geçir. Tel ızgaraya koy, yağı toplasın diye altına tepsi yerleştir.",
-    "Üstten ikinci rafta 4 dakika pişir, çevir, 4 dakika daha tut. Sucuğun ortasında çiğ, koyu pembe yer kalmasın.",
-    "Süzme yoğurdu kuru naneyle karıştır. Sucuk tuzludur, ne şişe ne yoğurda tuz koy.",
-    "Ekmeği son 1 dakikada telin kenarında ısıt. Şişleri yoğurt ve ekmekle ye."
+    "Izgarayı ısıt: Fırını ızgara ayarına (yalnız üst ısıtıcı) al, 250 dereceye getir; üst ısıtıcı 5–6 dakikada kızarır. Teli üstten ikinci rafa, kenarlı bir tepsiyi hemen altındaki rafa tak; sucuğun yağı tepsiye damlar. Izgara ayarın yoksa alt-üst 240 dereceyi tam ısıt; ısınması 10–12 dakika sürer, yemek 25 dakikayı bulur.",
+    "Sucuğu dilimle: {sucuk} sucuğu dolaptan çıkar, soğukken zarını boyuna çiz ve soy; ılıyınca zar ete yapışır. 1 cm kalınlığında dilimle. Daha ince dilim şişte yırtılır, daha kalınının ortası çiğ kalır.",
+    "Sebzeyi hazırla: {cherry-domates} çeri domatesleri yıka, kurula, bütün bırak; kesersen suyu akar. {carliston} çarlistonun sapını ve çekirdeğini çıkar, 3 cm'lik parçalara kes.",
+    "Şişe diz: Metal şişe sırayla sucuk, biber ve domates geçir. Sucuğu yan yüzünden, dilimin içinden geçirerek tak; geniş yüzü ısıya baksın. Parçaların arasında yarım santim boşluk bırak, sıkışan yer pişmez. Dört şiş çıkar.",
+    "Izgarada pişir: Şişleri telin üstüne koy, üstten ikinci rafta 4 dakika pişir. Şişin ucunu eldivenle tutup çevir, 4 dakika daha ver; ızgarasız fırında toplam 10–11 dakika tut. Domates kabuğu çatlamalı, biberin kenarı kararmaya başlamalı.",
+    "Yoğurdu ve ekmeği hazırla: Şişler pişerken {suzme-yogurt} süzme yoğurdu {kuru-nane} kuru naneyle çırp, iki tabağa yay. {ekmek} ekmeği dilimle, son 1 dakikada telin boş kenarına koy; ısınsın, kurumasın.",
+    "Kontrol et, tabağa al: Bir sucuk dilimini ortadan kes; içi kızıl kahverengi olmalı, çiğ koyu pembe yer kalmamalı (71 °C). Kaldıysa 1–2 dakika daha tut. Şişleri yoğurdun üstüne koy, ekmeği yanına al. Sucuk tuzludur, ne şişe ne yoğurda tuz kat."
+  ],
+  "puf": [
+    "Tahta şiş kullanacaksan önce 20 dakika suda beklet, yoksa ızgarada yanar. Metal şiş hem beklemez hem içeriden ısıtır.",
+    "Alttaki tepsiye yarım parmak su koyarsan damlayan yağ tütmez, mutfak duman olmaz.",
+    "Sucuk kendi yağıyla kızarır, şişe ayrıca yağ sürme. Uzun tutarsan yağını bırakıp kuru ve sert kalır.",
+    "Yoğurdu sıcak şişin altına koymadan önce dolaptan yeni çıkar; soğuk yoğurt sucuğun yağını ve acısını dengeler."
   ]
 }

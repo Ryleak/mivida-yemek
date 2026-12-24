@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Levreği bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Levreği derisi alta gelecek biçimde koy, ilk dakika spatulayla hafifçe bastır. 5 dakika sonra çevirip 8 dakikaya tamamla. Çatalla ayrılıyor ve eti mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Levreği geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Levreği hazırla: {levrek} levrek filetosunu pişirmeden hemen önce dolaptan çıkar, yıkama. Parmağını etli yüzünde baştan kuyruğa gezdir, takılan kılçığı cımbızla çek. Derisine enine iki sığ çizik at; ete yalnız değsin, deri büzülüp filetoyu kıvırmasın. İki yüzünü kurula, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp, dolapta tut. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {domates} domatesi soyup 1 cm'lik küp doğra, akan suyunu da kapta tut. {biber} yeşil biberi sapından ve çekirdeğinden temizle, boyuna ikiye böl, 3 cm'lik parçalara kes.",
+    "Biberi kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını ve biberi koy. 3 dakika, kabuğu yer yer kabarıp kızarana kadar çevir.",
+    "Sosu pişir: {domates-salcasi} domates salçasını biberin yanına koy, 1 dakika ezerek kavur; rengi kiremite döner. Domatesi, {kekik} kekiği, {karabiber:0.5} karabiberi ve {su:30} sıcak suyu ekle. Kapağı açık, 4–5 dakika, domates dağılıp kaşığın ardında iz kalana kadar pişir. Tuzunu tat, salça tuzludur. Sosu servis tabağına al, üstünü kapat.",
+    "Deriyi kızart: Tavayı kâğıt havluyla sil, orta ateşte {zeytinyagi:4} zeytinyağını ısıt. Yağ dalgalanınca levreği derisi alta gelecek biçimde koy, ilk 30 saniye spatulayla düz bastır. Sonra 3 dakika oynatma. Et kenardan ortaya doğru beyazlaşır, deri kendiliğinden kalkar.",
+    "Çevir ve kontrol et: Filetoyu bir kez çevir, 1–2 dakika daha pişir. En kalın yere çatal bastır; et mat beyaz ve yaprak yaprak ayrılıyorsa pişmiştir (63 °C). Ortası camsıysa 1 dakika daha tut.",
+    "Sosun üstüne koy: Levreği sıcak sosun üstüne derisi yukarı bakacak biçimde yatır. Sosu derinin üstüne dökme, çıtırlığı gider. Bekletmeden, her lokmada altındaki sostan alarak ye."
+  ],
+  "puf": [
+    "Levreği salçaya bulayıp kızartma. Salça balıktan çok önce yanar, deri de çıtırlaşmaz.",
+    "Deri tavaya yapıştıysa ya ıslaktı ya da tava soğuktu. Zorlama, yarım dakika daha bekle; kızaran deri kendiliğinden bırakır.",
+    "Fileto 1 cm'den inceyse ikinci yüze yarım dakika yeter. Levrek fazla pişince kuru ve lifli olur.",
+    "Saklama: Balığı ve sosu ayrı kaplarda dolaba koy, ertesi gün ye. Balığı sosun içinde, kapaklı tavada dumanı tütene kadar ısıt."
   ]
 }

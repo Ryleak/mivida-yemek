@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 3,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Soğanı ve sarımsağı ince doğra.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir, sarımsağı ekle, 30 saniye çevir.",
-    "Nohudu, kimyonu ve 700 ml sıcak suyu ekle. Kaynayınca kısık ateşte 10 dakika pişir.",
-    "Yarısını el blenderıyla ez; çorba koyulaşır, taneler de kalır.",
-    "Tuzla, limonu sık. İstersen pul biberli yağ gezdir."
+    "Soğanı ve sarımsağı doğra: Su ısıtıcıda 1 litre su kaynat. {sogan} soğanı yarım santimden küçük doğra. {sarimsak} sarımsağı incecik kıy, ayrı tut; soğandan 5 dakika sonra girecek.",
+    "Soğanı yumuşat: 3 litrelik tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve soğanı koy, 5 dakika, saydamlaşıp kenarları hafif sararana kadar karıştır.",
+    "Nohudu durula: Soğan yumuşarken {haslanmis-nohut} haşlanmış nohudu süzgece dök; ağırlık süzülmüş nohut içindir. Soğuk suyla köpüğü bitene kadar durula, süzülmeye bırak. Konserve suyu tuzlu ve metal tatlıdır, çorbaya girmesin.",
+    "Kimyonu aç: Sarımsağı ve {kimyon} kimyonu soğana at, 30 saniye durmadan çevir. Kokusu yükselince beklemeden nohudu dök; kimyon da sarımsak da birkaç saniyede yanar. Nohudu 1 dakika bu yağda çevir.",
+    "Suyla pişir: {su:700} kaynar suyu ekle, dibini kazı. Kaynayınca ateşi kıs, kapağı aralık bırak, 8 dakika pişir. Nohut zaten pişmiştir; bu süre onu daha da yumuşatır ve tadını suya geçirir. Bir taneyi kaşıkla bastır, kolayca ezilmeli.",
+    "Yarısını ez: Tencereyi ocaktan al. El blenderını dibe daldır, 3 saniye çalıştırıp dur, yerini değiştir; bunu 4–5 kez yap. Çorba krem rengine dönüp koyulaşmalı, tanelerin yarısı bütün kalmalı. Blender yoksa nohudun yarısını kepçeyle alıp çatalla ezerek geri koy.",
+    "Tuzla ve limonla bitir: {tuz:4} tuzu kat, tencereyi 1 dakika daha ısıt, sonra ocağı kapat. {limon} limonun suyunu süzgeçten geçirerek sık ki çekirdeği düşmesin. Koyuysa 3–4 kaşık sıcak su ekle. Tadına bakıp üç kâseye paylaştır."
+  ],
+  "puf": [
+    "Hepsini çekersen çorba macun gibi koyulaşır. Fazla ezdiysen yarım bardak kaynar suyla aç ve 1 dakika kaynat.",
+    "Limon kaynayan çorbada kokusunu yitirir. Ocak kapandıktan sonra sık, artanı ısıtırken de yeniden tadına bak.",
+    "Tuz az yazıldı, çünkü konserve nohut durulansa da tuzlu kalır. Evde tuzsuz haşladığın nohutla yapıyorsan bir çay kaşığı kadar artır.",
+    "Kapaklı kapta dolapta 3 gün durur. Isıtırken dibi çabuk tutar; bir iki kaşık su ekleyip karıştırarak dumanı tütene kadar ısıt."
   ]
 }

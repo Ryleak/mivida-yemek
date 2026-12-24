@@ -1,9 +1,10 @@
 {
   "ad": "Sulu köfte",
   "ozet": "Çorba ile yemek arası.",
-  "sure": 40,
+  "sure": 55,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka, süz. Kıyma, pirinç, tuz ve karabiberi 2 dakika yoğur.",
-    "Islak elle nohut büyüklüğünde köfteler yuvarla. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Patatesi ve havucu küçük küp doğra.",
-    "Tencerede salçayı 1 litre sıcak suda aç, sebzeyi ve tuzu ekle, kaynat.",
-    "Köfteleri tek tek at, kapağı aralık, kısık ateşte 25 dakika pişir. Bir köfteyi kes: içi pembe kalmamalı, pirinç yumuşamış olmalı.",
-    "Tereyağını küçük tavada erit, naneyi ekle, köpürünce yemeğe gezdir."
+    "Harcı yoğur: {pirinc} pirinci süzgeçte su berraklaşana kadar yıka, iyice süz. {kiyma} kıymayı dolaptan şimdi çıkar, geniş kaba al. Pirinci, {tuz:4} tuzu ve {karabiber:1} karabiberi ekleyip 3–4 dakika yoğur. Harcı bir arada tutacak başka bir şey yok; köfteyi, yoğururken yapışkanlaşan kıyma tutar.",
+    "Köfteleri yuvarla: Yanına bir kâse su koy, avucunu ıslat. Harçtan iri misket boyunda, 2,5 cm'lik toplar yuvarla; 45–50 tane çıkar. Pirinç taneleri dışarı batmasın. Tepsiye diz, sen sebzeyi doğrarken dolapta beklesin. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Salçalı suyu kaynat: Geniş tencerede {domates-salcasi} domates salçasını {su:1100} sıcak suyun bir kepçesiyle ez, kalan suyu dök. {tuz:5} tuzu at, kapağını kapat, yüksek ateşe koy. Salçayı önce az suda ezmezsen topak kalır. Su kaynarken sebzeye geç.",
+    "Sebzeyi doğra: {havuc} havucu soyup 1 cm'lik, {patates} patatesi soyup 1,5 cm'lik küp kes. Patatesi soğuk suya koy. Bu yemek kaşıkla yendiği için sebze köfteden iri olmamalı.",
+    "Köfteleri bırak: Su fokurdayınca havucu at. Köfteleri dolaptan alıp kaşıkla teker teker kaynayan suya bırak; hepsini birden dökersen birbirine yapışır. 2–3 dakika karıştırma, dışları beyazlaşsın. Çıkan köpüğü kaşıkla al.",
+    "Kısık ateşte pişir: Ateşi kısığa al, kapağı aralık bırak, 10 dakika pişir. Patatesi süzüp ekle, 15 dakika daha pişir. Su sürekli hafif kıpırdasın. Azalırsa yarım su bardağı sıcak su kat; bu yemek sulu yenir.",
+    "Kontrol et: Bir köfteyi kaşığın kenarıyla böl. Pirinç tanesi şişip yumuşamış, etin içi tamamen kahverengi-gri olmalı (71 °C). Patates ezilmeden bölünmeli. Pirinç hâlâ sertse 5 dakika daha tut, sonra ocağı kapat.",
+    "Naneli yağı gezdir: {tereyagi} tereyağını küçük tavada orta ateşte 1 dakika erit. Köpürünce ocaktan çek, {kuru-nane} kuru naneyi tavanın kalan sıcağında 10 saniye çevir; ocakta kalan nane kararıp acılaşır. Yemeğe dök, bir kez karıştır, 3 dakika dinlendirip derin kâselere bol suyuyla koy."
+  ],
+  "puf": [
+    "Köfte suda dağılıyorsa harç az yoğrulmuştur ya da su fokurduyordur. Önce bir taneyi dene; dağılırsa harcı 2 dakika daha yoğur.",
+    "Patatesi baştan koyma. Pirinçli köfte 25 dakika ister, patates o sürede ezilip suyu bulandırır.",
+    "Kıyma daha önce donmadıysa yuvarladığın çiğ köfteyi tepside dondurup poşete alabilirsin. Çözdürmeden kaynar suya at, süreye 5 dakika ekle.",
+    "Saklama: Dolapta 3 gün durur. Pirinç suyu çeker; ısıtırken yarım su bardağı sıcak su kat, dumanı tütsün."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve yeşil mercimek.",
-  "sure": 22,
+  "sure": 27,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Röştiyi tabağa al, mercimeği üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgeçte soğuk suyla durula, silkele ve kâğıt havluya yay. Röşti pişerken kurusun. Mercimeği kendin haşlayacaksan 25–30 dakika önce başla ve taneler dişe gelirken süz; ezilen mercimek tavada bulamaç olur.",
+    "Patatesi rendele ve sık: {patates} patatesi ve {sogan} soğanı soyup rendenin iri gözünde rendele. Bir mutfak bezine al, burarak 1 dakika sık. Kâsenin dibinde su birikmemeli. {tuz:1.5} tuzu ekleyip parmak uçlarınla tellere dağıt.",
+    "Röştiyi tavaya bas: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy. Yağ dalgalanınca patatesi 17–18 cm çapında yay, spatulanın tersiyle 1 cm'den ince olana kadar bastır. Orta ateşte 7 dakika bırak; mutfağa kızarmış patates kokusu yayılmalı, kenar altın rengi olmalı.",
+    "Ters çevir: Röştiyi tabağa kaydır, ikinci tabağı kapatıp çevir. {zeytinyagi:3} zeytinyağını tavaya koy, açık renkli yüz alta gelecek biçimde geri kaydır. 5–6 dakika daha pişir. Bıçağın ucu ortasına takılmadan girince tel ızgaraya al.",
+    "Yoğurdu çırp: Röşti pişerken {dereotu} dereotunu ince kıy, {yogurt} yoğurt ve {tuz:0.5} tuzla karıştır. Mercimek toprak gibi ağır bir tat verir; serin ve otlu yoğurt onu dengeler.",
+    "Mercimeği çevir: Boş tavaya {zeytinyagi:3} zeytinyağını koy, mercimeği tek kat yay. Orta ateşte 1 dakika oynatma, sonra 2–3 dakika tavayı sallayarak çevir. Taneler matlaşıp ayrı ayrı durunca {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye karıştır.",
+    "Limonla bitir, tabağa al: Ocağı kapat, {limon-suyu} limon suyunu mercimeğe dök ve bir kez çevir; limon dipteki kimyonu da toplar. Röştiyi tabağa koy, mercimeği üstüne yay. Yoğurdu yanına bırak, patatesin üstüne dökme."
+  ],
+  "puf": [
+    "Konserve mercimek çok yumuşaksa tavada 2 dakika yeter. Uzun çevirirsen kabuğundan çıkıp püre olur.",
+    "Röştiyi çevirmek gözünü korkutuyorsa dörde böl, parçaları spatulayla tek tek çevir. Tadı değişmez.",
+    "Limonu ocak açıkken dökme. Kızgın tavada hemen uçar, geriye yalnız acımsı ekşiliği kalır.",
+    "Saklama: Mercimek kapaklı kapta dolapta 3 gün, röşti 1 gün durur. Mercimeği 1 kaşık suyla, röştiyi yağsız tavada ısıt; ikisinin de dumanı tütsün."
   ]
 }

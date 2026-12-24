@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve somonu ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula. Gazlı ocağın orta-yüksek alevine yatır, 2 dakikada bir maşayla döndür; 8 dakikada kabuğu kararıp kabarır, biber pörsür. Kâseye al, tabakla kapat, 5 dakika beklet. Gazlı ocak yoksa boyuna böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Somonu hazırla: {somon} somonu dolaptan şimdi çıkar, yıkama. Parmağını en kalın yerinde gezdir, ucu gelen kılçıkları cımbızla yattıkları yöne doğru çek. Kâğıt havluyla her yanını, en çok da derisini kurula. {tuz:1.5} tuz ve {karabiber} karabiberi iki yüzüne serp.",
+    "Tavayı ısıt: 24–26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup tabana yay. Bu kadarı yeter; somon kendi yağını da bırakacak.",
+    "Somonu pişir: Somonu derisi alta koy, 10 saniye bastır, sonra 5 dakika oynatma. Yandan bak: açık pembe renk alttan yukarı doğru ilerler, kalınlığın üçte ikisine gelince çevir. Öteki yüzü 2–3 dakika pişir. En kalın yerine çatal sok; yaprak yaprak ayrılıyorsa ve ortası saydam değilse pişmiştir (63 °C).",
+    "Sosu ve marulu hazırla: Somonun derisi kızarırken {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır. Topaklanan karışıma {su:15} ılık suyu yavaşça kat, akıcı olana kadar çırp. Somon yağlı olduğu için sos burada biraz daha açık olsun. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Limonla, parçala: Somonu tabağa al, {limon-suyu:10} limon suyunu gezdir ve 2 dakika beklet; suyu etin içine çekilir. Derisini çatalla sıyır, çıtırsa ince şerit kesip dürüme kat. Eti 3 cm'lik iri parçalara ayır.",
+    "Biberi soy, sar: Biberin kabuğunu sıyır, sapını ve çekirdeğini at, suya tutmadan 1 cm'lik şeritler kes. {tam-bugday-lavas} lavaşı silinmiş tavada her yüzü 15–20 saniye ısıt. Sosu ortasına sür, marulu ser, biberi ve somonu diz. Alt kenarı içe katla, yandan sıkıca yuvarla, eğik kesip ikiye böl ve sıcakken ye."
+  ],
+  "puf": [
+    "Somonun yüzünde beyaz köpük gibi bir şey çıkarsa pişen proteinidir, zararsızdır. Çok çıkıyorsa ateş fazladır, kıs.",
+    "Çevirdiğinde deri tavada kaldıysa tava yeterli ısınmamıştır. Dert etme; eti al, deriyi 1 dakika daha kızartıp spatulayla kaldır.",
+    "Kuyruk tarafı ince olur ve önce pişer. Parçanın kalınlığı çok farklıysa ince ucu kes, 2 dakika sonra tavaya koy.",
+    "Saklama: Pişmiş somon kapaklı kapta dolapta 1–2 gün durur. Soğuk hâliyle ufalayıp sar; ısıtınca kokusu ağırlaşır, eti kurur."
   ]
 }

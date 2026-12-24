@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "ekmek",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Ekmeği 1,5 cm kalınlığında dilimle.",
-    "Beyaz peyniri çatalla ez. Rendelenmiş kaşar, yumurta ve ince kıyılmış maydanozla karıştır.",
-    "Harcı dilimlerin üstüne kenarlara kadar sür.",
-    "Pişirme kâğıdı serili tepsiye diz, 10 dakika pişir.",
-    "Üstü kabarıp kızarınca, yumurtalı harç tamamen pişmiş olur. Sıcak ye."
+    "Izgarayı aç: Rafı ortaya koy, fırını ızgara ayarına, yani yalnız üst ısıtıcıya al ve en yüksek dereceye getir; 5 dakikada kızarır. Izgara ayarın yoksa alt-üst 200 dereceyi (fanlıda 180) tam ısıt, 10 dakika sürer; ekmeği önceden kızartmadan harçla kapla ve 10 dakika pişir. Yemek o zaman 22 dakikayı bulur.",
+    "Ekmeği dilimle: {ekmek} ekmeği 1,5 cm kalınlığında dilimle. İnce dilim harcın altında ıslanıp bükülür, kalın dilimin ortası soğuk kalır. Dilimleri aralıksız, çıplak tepsiye diz; ızgaranın altında pişirme kâğıdı kullanma, kâğıt tutuşabilir.",
+    "Harcı karıştır: Kapta {beyaz-peynir} beyaz peyniri çatalla ez. {kasar} kaşarı rendele, {maydanoz} maydanozun kalın saplarını atıp yapraklarını ince kıy. {yumurta} yumurtayla birlikte peynire kat, koyu bir macun olana kadar karıştır. İki peynir de tuzlu, tuz atma; {karabiber:0.5} karabiber yeter.",
+    "Bir yüzünü kızart: Tepsiyi orta rafa sür, dilimlerin üstü açık altın rengi olana kadar 1–2 dakika tut. Çıkarıp dilimleri ters çevir. Kızaran yüz artık altta; harcın suyunu geçirmez ve ekmek çıtır kalır.",
+    "Harcı sür: Harcı dilimlere paylaştır, yarım santim kalınlığında ve kenarlara kadar yay. Açıkta kalan kenar ızgarada yanar, kalın yığılan harcın ise içi çiğ kalır.",
+    "Pişir: Tepsiyi orta rafa geri koy, 5–6 dakika pişir. Harç kabarmalı, üstü benek benek kızarmalı. Bir dilimin ortasına bıçak ucu batır; ıslak yumurta gelmiyorsa pişmiştir (71 °C). Üstü kızardı ama içi ıslaksa rafı bir sıra indirip 2 dakika daha tut.",
+    "Tabağa al: Dilimleri spatulayla al, 1 dakika beklet. Kabaran harç hafifçe iner ve sıkılaşır, ısırınca kaymaz. Üst üste koyma; altta kalan buğudan yumuşar. Sıcakken ye."
+  ],
+  "puf": [
+    "Beyaz peynir suluysa harç akar. Ezmeden önce peyniri kâğıt havluya sarıp avucunda bir kez sık.",
+    "Izgara çok yakındaysa yumurta pişmeden kaşar yanar. Tepsi ile üst ısıtıcı arasında bir karış açıklık olsun.",
+    "Bir günlük ekmek tazesinden iyidir; içi daha kurudur, harcın nemini alınca hamurlaşmaz.",
+    "Saklama: Pişenleri kapaklı kapta dolapta 1 gün tut. Fırında 180 derecede 5–6 dakikada, ortası dumanı tütecek kadar ısıt; mikrodalgada ekmek lastikleşir."
   ]
 }

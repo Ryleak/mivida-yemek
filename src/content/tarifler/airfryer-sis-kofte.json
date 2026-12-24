@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu iyice sık. İki kıymayı soğan, maydanoz, kimyon, isot ve tuzla 3 dakika yoğur.",
-    "Islak elle 6 uzun yassı köfte yap, istersen kısa şişe geçir.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Köfte ve biberleri koy, 6 dakika pişir.",
-    "Çevir, 5 dakika daha pişir. Kesince içi pembe olmamalı."
+    "Soğanı sık: {sogan} soğanı ince rendele, avucuna alıp suyunu sıkarak dök. Bu köftede galeta yoktur, soğanın suyunu tutacak bir şey olmadığı için sulu harç uzun köftede hemen kopar. {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Harcı yoğur: {kuzu-kiyma} kuzu kıymayı ve {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Soğan, maydanoz, {kimyon} kimyon, {isot} isot ve {tuz:4} tuzla 3–4 dakika, avucunla bastırıp ileri iterek yoğur. Harcın bir parçasını avucuna yapıştırıp elini ters çevir; düşmüyorsa olmuştur.",
+    "Uzun köfteler yap: Elini ıslat, kişi başı üç köfte çıkacak biçimde böl. Tezgâhta ya da avucunda 12 cm uzunluğunda yuvarla, 2 cm kalınlığa bastır, parmak uçlarınla enine sığ çizgiler yap. Şiş gerekmez, köfte kendi biçimini tutar. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Isıt ve biberi del: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada {biber} yeşil biberi yıka, kurula, sapını bırak. Her birini bıçak ucuyla iki yerinden del; delinmeyen biber sepette patlar.",
+    "İlk yüzü pişir: Köfteleri sepete yan yana, aralarında yarım santim boşlukla diz, biberleri kenarlara koy. 200 derecede 6 dakika pişir. Köftenin üstünde yağ köpürmeli, çizgilerin kenarı koyulaşmalı.",
+    "Çevir ve bitir: Köfteleri iki ucundan maşayla tutup çevir, biberleri de döndür. 4–5 dakika daha pişir. Biberin kabuğu kabarıp kararınca erken bittiyse onu tabağa al.",
+    "Kontrol et, dinlendir: Bir köfteyi ortasından kes; pembelik kalmamalı, suyu berrak akmalı (71 °C). Kalmışsa 2 dakika daha pişir. Tabakta 2 dakika beklet, közlenmiş biberle yan yana koy; sepetin altında biriken yağı üstüne dökme, ağır olur."
+  ],
+  "puf": [
+    "Kuzu kıyma yağı ve kokuyu, yağsız dana kıyma sıkılığı verir. Yalnız yağsız kıymayla yaparsan süreyi 1 dakika kısalt, yoksa kurur.",
+    "Köfte kopuyorsa harç ısınmıştır. Kabı 10 dakika dolapta tut, yağ sertleşir ve şekil verilir.",
+    "Kuzu yağı 200 derecede duman yapabilir. Pişirmeden önce sepetin altındaki hazneye iki kaşık su koyarsan damlayan yağ yanmaz.",
+    "Saklama: Pişmiş köfte kapaklı kapta dolapta 3 gün durur. 180 derecede 4 dakikada ortası sıcak olana kadar ısıt; mikrodalgada kuzu yağı ağır kokar."
   ]
 }

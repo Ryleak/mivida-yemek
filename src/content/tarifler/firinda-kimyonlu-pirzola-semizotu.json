@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Kabağı 1 santimlik halka kes, yağ ve tuzla tepsiye yay.",
-    "Kemiksiz pirzolaları kurula; kimyon, kişniş, soğan tozu ve tuzla ov. Kalınlığı 1,5 santimi geçen yeri bıçakla aç.",
-    "Pirzolaları derisi üste gelecek şekilde kabakların arasına koy. Tahtayı, bıçağı ve elini köpüklü sıcak suyla yıka.",
-    "Üst rafta 18-20 dakika pişir. Kalın yerini kes; pembelik yoksa ve suyu berraksa hazırdır.",
-    "Semizotunu bol suda yıkayıp süz, iri doğra. Yoğurt, ezilmiş sarımsak ve tuzla karıştır, etin yanına koy."
+    "Fırını ısıt: Rafı ortanın bir üstüne tak, fırını alt-üst ayarda 220 dereceye getir; fanlıda 200 derece. 12 dakikada ısınır. Büyük tepsiye pişirme kâğıdı ser.",
+    "Kabağı dilimle: {kabak} kabağı yıka, soyma, uçlarını kes, 1 cm kalınlığında halkalar yap. Kâğıt havluyla iki yüzünü kurula. {zeytinyagi} zeytinyağı ve {tuz:1.5} tuzla elinle karıştır, tepsiye tek sıra yay; ortada pirzolalara yer bırak.",
+    "Pirzolayı baharatla: {tavuk-pirzola} kemiksiz tavuk pirzolayı dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1,5 cm'den kalın yeri varsa bıçakla yatay açıp düzle, her yanı aynı anda pişsin. {kimyon} kimyon, {kisnis} kişniş, {sogan-tozu} soğan tozu ve {tuz:3} tuzu karıştırıp iki yüzüne ov. Bekletmen gerekmez.",
+    "Tepsiye koy: Pirzolaları derisi varsa üste gelecek biçimde, kabakların arasındaki boşluklara koy; kabağın üstüne bindirme. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Pişir: Isınan fırında 10 dakika pişir. Tepsiyi çıkar, kabakları çevir, pirzolayı çevirme; üstü kuru kalırsa kızarır. 7–8 dakika daha pişir. Baharat koyulaşmalı, pirzolanın kenarı büzülmeli, kabakta kahverengi lekeler oluşmalı.",
+    "Semizotunu yıka: Et pişerken {semizotu} semizotunu bol suya bas, çalkala, suyu değiştirip iki kez daha yinele; yaprak diplerinde kum kalır. Süz, kâğıt havluyla kurula. Kalın sapların dibini at, kalanını 3 cm boyunda doğra.",
+    "Yoğurdu karıştır: {sarimsak} sarımsağı ez, {yogurt} yoğurt ve {tuz:1} tuzla çırp. Semizotunu tabağa koyacağın an yoğurda kat; önceden karışırsa yaprak suyunu salar, yoğurt cıvıklaşır.",
+    "Kontrol et, tabağı kur: En kalın pirzolayı ortasından kes; pembe yer kalmamalı, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. 2 dakika dinlendir. Yoğurtlu semizotunu tabağın bir yanına, kabağı ve pirzolayı öbür yanına koy; sıcakla soğuk ayrı dursun."
+  ],
+  "puf": [
+    "Kimyon ve kişniş yağsız yüzeyde çabuk yanar. Üstü 12. dakikada çok koyuysa tepsiyi bir raf aşağı al, süreyi değiştirme.",
+    "Kabaklar suya oturduysa tepsi kalabalıktır. Pirzolayı alınca kabağı tek başına 3–4 dakika daha tut.",
+    "Semizotunun hafif ekşi tadı vardır, bu yüzden yoğurda başka ekşi gerekmez. İnce sapları atma, gevrektir.",
+    "Saklama: Et ve kabak kapalı kapta dolapta 3 gün durur, dumanı tütene kadar ısıt. Yoğurtlu semizotu bekleyince sulanır, aynı gün bitir."
   ]
 }

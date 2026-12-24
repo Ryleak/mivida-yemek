@@ -4,6 +4,7 @@
   "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Patatesi iri küpler, soğanı dörde doğra. Yağın yarısı ve tuzla harmanlayıp tepsiye yay.",
-    "Butları kurula, kalın yerlerine 2-3 çizik at. Kalan yağ, kekik, tuz ve karabiberle ov. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
-    "Butları patatesin üstüne derisi yukarıda koy; yağı patatese süzülür.",
-    "50 dakika pişir; 25. dakikada patatesi karıştır.",
-    "En kalın butu kemiğe kadar kes: akan su berrak, et beyaz olmalı. Termometren varsa 74 derece."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir, fanlıysa 190 dereceye; 12 dakikada ısınır. Patateslerin tek sıra sığacağı geniş bir tepsi seç. Kâğıt gerekmez, patates tepsiye değdiği yerden kızarır.",
+    "Patatesi doğra: {patates} patatesi yıka, soy, 3 cm'lik küpler doğra. Kâğıt havluyla kurula. {sogan} soğanı soy, dörde ya da altıya böl; kök ucunu kesme, dilimler dağılmaz. Tepside {zeytinyagi:12} zeytinyağı, {kekik:1} kekik ve {tuz:4} tuzla karıştır, tek sıra yay.",
+    "Butları kurula: {tavuk-but} kemikli, derili tavuk budunu dolaptan şimdi çıkar, yıkama. Derisini kâğıt havluyla bastırarak kurula; ıslak deri kızarmaz. Her budun kalın yerine, kemiğe kadar inen 2–3 kesik at. Isı kemik dibine buradan girer.",
+    "Baharatla ov: {zeytinyagi:8} zeytinyağını, {kekik:2} kekiği, {tuz:6} tuzu ve {karabiber:1} karabiberi karıştır. Butların her yanını, kesiklerin içini ve derinin altını ov. Hemen pişebilir; vaktin varsa dolabın en alt rafında, üstü açık 1 saat beklet; derisi kurur, daha iyi kızarır. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Fırına ver: Butları derisi yukarıda, aralıklı olarak patateslerin üstüne koy; eriyen yağ patatesi pişirir. Tepsiyi orta rafa sür, 25 dakika pişir.",
+    "Patatesi çevir: Tepsiyi çıkar. Butları oynatmadan aralarındaki patatesi spatulayla altından kaldırıp çevir, tepside biriken yağdan butların derisine kaşıkla gezdir. 20 dakika daha pişir. Deri koyu altın rengi ve gergin, patatesin kenarları kızarmış olmalı.",
+    "Kontrol et, dinlendir: En kalın budu kemiğe kadar kes; akan su berrak olmalı, kemik dibinde pembe et kalmamalı (en az 74 °C). Patatese çatal kolayca girmeli. Olmadıysa 5–8 dakika daha tut. Butları tabakta, üstünü örtmeden 3 dakika beklet; örtersen deri yumuşar. Patatesi ve soğanı yanına al."
+  ],
+  "puf": [
+    "Patates yumuşak ama solgunsa butları tabağa al, tepsiyi üst rafta 5 dakika daha tut. Butların altındaki parçalar hep daha geç kızarır.",
+    "Butlar çok iriyse (tanesi avucundan büyük) süreye 10 dakika ekle. Deri erken koyulaşırsa üstüne gevşekçe folyo ört.",
+    "Kemiğe yakın ette koyu kırmızı bir leke görebilirsin, ilikten gelir. Çiğlik ölçüsü renk değil, suyun berrak akması ve derecedir.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde dolaba koy, 3 gün içinde ye. 180 derece fırında 15 dakikada, ortası dumanı tütecek kadar ısıt."
   ]
 }

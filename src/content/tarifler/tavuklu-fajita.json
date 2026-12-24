@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -22,6 +23,14 @@
       "miktar": 3
     },
     {
+      "urun": "kirmizi-toz-biber",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
       "urun": "lavas",
       "miktar": 2
     },
@@ -31,11 +40,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu parmak kalınlığında şeritler kes. Kimyon, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Biberi ve kırmızı soğanı ince şerit doğra.",
-    "Tavada yağın yarısını yüksek ateşte ısıt, tavuğu 6-7 dakika çevirerek pişir. En kalın şeridi kes: içi beyaz olmalı. Kenara al.",
-    "Kalan yağla biber ve soğanı 3-4 dakika, diri kalacak kadar çevir; kenarları hafif kararsın.",
-    "Tavuğu geri koy, 1 dakika karıştır.",
-    "Lavaşları kuru tavada 15 saniye ısıt. İçine doldurup ye; limon iyi gider."
+    "Sebzeleri şeritle: {kapya-biber} kapya biberi yıka, çekirdeğini çıkar, uzunlamasına yarım santimlik şeritler kes. {kirmizi-sogan} kırmızı soğanı soy, ikiye böl, yarım santim kalınlığında yarım ay doğra. İnce kesersen tavada erir, kalın kesersen lavaşın içinde sert kalır.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerin uzandığı yönü bul, bıçağı ona dik tut; 1 cm kalınlığında, parmak boyunda şeritler kes. Life dik kesilen et ısırınca kolay kopar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla: Şeritleri bir kapta {kimyon} kimyon, {kirmizi-toz-biber} kırmızı toz biber, {tuz:3} tuz, {karabiber:0.5} karabiber ve {zeytinyagi:3} zeytinyağıyla karıştır. Yağ, baharatın ete yapışmasını sağlar. Bekletmen gerekmez.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:3} zeytinyağını koy, tavayı eğip yay.",
+    "Tavuğu pişir: Şeritleri tek sıra yay, 2 dakika oynatma. Çevir, ara ara karıştırarak 3–4 dakika daha pişir. En kalın şeridi böl; içi bembeyaz, suyu berrak olmalı (74 °C). Temiz bir tabağa al. Baharat kararmaya başlarsa ateşi hemen ortaya indir.",
+    "Biberi ve soğanı çevir: Boşalan tavaya {zeytinyagi:4} zeytinyağını, soğanı ve biberi koy, {tuz:1} tuz serp. Orta-yüksek ateşte 4–5 dakika, yarım dakikada bir karıştır. Uçları yer yer kararmalı ama şeritler bükülünce hâlâ diri durmalı.",
+    "Birleştir: Tavuğu biriken suyuyla geri koy, {limon-suyu} limon suyunu dök, dipteki baharatlı tortuyu kazıyarak 1 dakika çevir. Dipte su kalmasın, yoksa lavaş ıslanır. Harcı tabağa al.",
+    "Lavaşı ısıt ve doldur: Tavayı kâğıt havluyla sil, orta ateşe koy. {lavas} lavaşı tek tek serip her yüzünü 15 saniye ısıt; yumuşar, katlanınca kırılmaz. Harcı ikiye böl, lavaşların ortasına uzunlamasına yay, alt ucunu içe katlayıp sar."
+  ],
+  "puf": [
+    "Sebzeyi tavukla birlikte tavaya atma. Biber su salar, tavuk kızaracağına haşlanır.",
+    "Harç sulu kaldıysa tavuğu çıkar, sebzeyi yüksek ateşte 1 dakika daha çevir, sonra karıştır.",
+    "Isıttığın lavaşları temiz bir bezin arasında üst üste tut; açıkta duran lavaş birkaç dakikada kurur.",
+    "Saklama: Harcı lavaşsız, kapaklı kapta dolapta 3 gün tut. Tavada dumanı tütene kadar ısıtıp taze ısıttığın lavaşa koy."
   ]
 }

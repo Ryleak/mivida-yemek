@@ -1,7 +1,7 @@
 {
   "ad": "Teriyaki biftekli pirinç kâsesi",
   "ozet": "Pirinç demlenirken et pişer.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Basmatiyi yıka. 210 ml su ve biraz tuzla kaynat, kapağı kapat, en kısık ateşte 11 dakika pişir, 5 dakika demlendir.",
-    "Eti liflerine dik ince şerit kes, kurula. Brokoliyi küçük çiçeklere ayır, havucu ince dilimle.",
-    "Tavada yağın yarısıyla sebzeyi 2 kaşık suyla, kapağı kapalı 4 dakika pişir, tabağa al.",
-    "Tavayı kızdır, kalan yağda eti 3 dakika kızart. Teriyakiyi dök, 1 dakika parlat. Pirincin üstüne et, sebze ve susam koy."
+    "Pirinci ocağa koy: {basmati} basmati pirinci süzgeçte, akan su berraklaşana kadar 1 dakika yıka; nişastası gidince taneler yapışmaz. Islatman gerekmez. Küçük, kapaklı bir tencerede {su:260} sıcak su ve {tuz:2} tuzla kaynat. Fokurdayınca bir kez karıştır, kapağı kapat, en kısık ateşte 12 dakika pişir.",
+    "Pirinci demle: Kapağı aç, su çekilmiş ve yüzeyde küçük delikler oluşmuş olmalı; dipte su varsa 2 dakika daha tut. Ocağı kapat, kapağı kapalı 10 dakika beklet. Nem tanelere eşit dağılır. Bu arada et ve sebzeyi pişireceksin.",
+    "Eti şeritle: {biftek} bifteği pişirmeden 20 dakika önce, pirinci yıkamaya başlarken dolaptan çıkar, yıkama. Liflerine dik yönde yarım santim kalınlığında şeritler kes; lifi kısalan et yumuşak kalır. Kâğıt havluyla kurula, sıra gelene kadar üstü kapalı beklet. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra, buharla: {brokoli} brokoliyi iki lokmalık çiçeklere ayır, {havuc} havucu soyup 3 milimlik yuvarlaklar kes. 28 cm'lik tavayı orta ateşte 1 dakika ısıt, {zeytinyagi:2} zeytinyağını, sebzeyi ve {su:45} suyu koy. Kapağı kapat, 4 dakika pişir. Kapağı aç, su uçana kadar 1 dakika çevir; brokoli parlak yeşil ve diri olunca tabağa al.",
+    "Tavayı kızdır: Tavanın içini kâğıt havluyla sil, orta-yüksek ateşte 1–2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:4} zeytinyağını koy, dalgalanmasını bekle. Tava ıslak ya da ılıksa et kızarmaz, haşlanır.",
+    "Eti kızart: Etin yarısını tek sıra yay, 2 dakika oynatma, çevirip 1 dakika daha tut ve tabağa al. Kalan yarıyı da aynı biçimde pişir. Dışı yer yer kahverengi olmalı; en kalın şeridi kes, içinde çiğ kırmızılık kalmasın (63 °C).",
+    "Teriyakiyle parlat: Ateşi ortaya indir, etin hepsini tavaya döndür, {teriyaki} teriyakiyi üstüne dök. 1 dakika sürekli çevir; sos kabarcıklanıp ete parlak bir cila gibi sarılınca hemen ocaktan al. Sos tuzludur, ayrıca tuz ekleme.",
+    "Kâseyi kur: Pirinci çatalla havalandır, ezmeden iki kâseye böl. Bir yanına eti sosuyla, öteki yanına brokoliyi ve havucu koy. {susam} susamı üstüne serp. Tavada kalan sosu pirincin üstüne gezdir."
+  ],
+  "puf": [
+    "Teriyaki şekerlidir, kızgın tavada yarım dakikada yanar. Etin kızarması bitmeden dökme; koyulaşıp yapıştıysa 1 kaşık su ekle, açılır.",
+    "Pirinç pişerken kapağı açma ve karıştırma. Buhar kaçarsa üst taneler sert kalır, karıştırılan pirinç lapa olur.",
+    "Pirinç demlenirken 10 dakikan var; eti doğramış ve kurulamış olursan kâse sıcak birleşir.",
+    "Saklama: Pirinci pişirdikten sonra tezgâhta bırakma, 1 saat içinde dolaba koy ve ertesi gün ye. Et ayrı kapta 3 gün durur; ikisini de dumanı tütene kadar ısıt."
   ]
 }

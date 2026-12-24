@@ -41,12 +41,19 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Hindiyi ve sebzeyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 20 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, karabuğday patlağını yanına koy; üstüne koyarsan yumuşar."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya koy; 12–15 dakikada ısınır. Geniş tepsiye pişirme kâğıdı ser. Kabak çok su salar, geniş tepside bu su hemen uçar.",
+    "Kabağı ve biberi doğra: {kabak} kabağı yıka, soyma. Boyuna ikiye böl, 1,5 cm kalınlığında yarım ay kes, kesik yüzlerini kâğıt havluyla kurula. {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kareler kes. İkisini {zeytinyagi:5} zeytinyağıyla karıştır, tuzunu şimdi koyma.",
+    "Sebzeyi önden pişir: Kabağı ve biberi tepsiye aralıklı yay, ısınan fırında 5 dakika pişir. Kabağın yüzü kurur, biberin kabuğu gerilir. Bu arada hindiyi hazırla.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Çizgilerine dik yönde parmak kalınlığında (1,5 cm) şeritler kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Sumağa bula: Kapta {sumak} sumağı, {kuru-nane} ovulmuş kuru naneyi, {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu ve {tuz:1.5} tuzu karıştır. Hindiyi at, bordo benekler her yanına dağılana kadar çevir. Bekletmen gerekmez, sumak ve limon tadını hemen verir.",
+    "Birlikte pişir: Tepsiyi çıkar, sebzeye {tuz:1} tuz serp, çevir ve kenarlara al. Hindiyi ortaya tek sıra diz. 7 dakika pişir, şeritleri çevir, 5–6 dakika daha pişir. Kabağın altı kahverengi, biberin uçları hafif kararmış olmalı.",
+    "Kontrol et, dinlendir: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Sumak dışını pembe gösterir, kararı kesik yüze bakarak ver. Pembelik içerideyse 2 dakika daha tut. Tepside 2 dakika beklet.",
+    "Patlakla tabakla: Hindiyi ve sebzeyi tabağa al, tepsinin ekşi suyunu üstüne gezdir. {karabugday-patlagi} karabuğday patlağını ayrı bir kenara koy, lokmalarla birlikte ye. Yemeğin üstüne koyarsan bir dakikada yumuşar, çıtırlığı gider."
+  ],
+  "puf": [
+    "Kabağı baştan tuzlarsan suyunu tepsiye bırakır ve hindi haşlanır. Tuz, yüzü kuruduktan sonra konur.",
+    "Sumağın kimisi tuzla karıştırılıp satılır. Tadına bak; tuzluysa hindiye koyduğun tuzu yarıya indir.",
+    "Kabak ezilip dağılıyorsa ince kesilmiş ya da uzun kalmıştır. Bir dahaki sefere hindiyle aynı anda ver.",
+    "Saklama: Hindiyi ve sebzeyi kapaklı kapta dolapta 3 gün tut, tavada dumanı tütene kadar ısıt. Patlağı ağzı kapalı poşette, dolap dışında sakla; nem alırsa bayat gibi olur."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 165 derecede 3 dakika ısıt. 18-20 santimlik kabı yağla sil, tortillayı kenarları yukarı çıkacak şekilde bastır.",
-    "Kabı sepete koy, tortillayı boş olarak 2 dakika pişir; altı hamur kalmaz.",
-    "Yumurtaları süt ve tuzla çırp. Kıyılmış taze soğanı ve rendelenmiş kaşarı kat, tortillanın içine dök.",
-    "Domatesleri ikiye böl, kesik yüzü üstte diz. 12 dakika pişir; kabı salladığında ortası oynamamalı.",
-    "Üstü erken kızarırsa kabı folyoyla sıkıca ört. 2 dakika beklet, dilimle."
+    "Kabı hazırla: Airfryer'ı 165 derecede boş olarak 3 dakika ısınmaya bırak. Sepete sığan 18 cm'lik, en az 3 cm kenarlı metal kabı {zeytinyagi} zeytinyağıyla fırçayla yağla. {tortilla} tortillayı içine bastır; kenarları yukarı çıksın, kıvrımları parmağınla kabın duvarına yatır.",
+    "Tortillayı kurut: Tortillanın ortasına temiz bir metal çatal koy ki fan kaldırmasın. Kabı sepete yerleştir, 165 derecede 2 dakika pişir. Yüzü kuruyup hafif sertleşir. Bu katı atlarsan yumurta tortillaya işler, altı hamur gibi kalır. Çatalı eldivenle al.",
+    "Yumurtayı çırp: Tortilla kururken {yumurta} yumurtayı dolaptan çıkar, kâseye kır. {sut} sütü, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle, çatalla 20 saniye çırp. Köpürtme; köpüklü karışım kabarır, sonra ortası çöker.",
+    "Kaşarı ve soğanı kat: {kasar} kaşarı iri gözde rendele. {taze-sogan} taze soğanın kökünü at, beyazını ve yeşilini yarım santimlik halka doğra. İkisini yumurtaya karıştır. {cherry-domates} çeri domatesi yıka, kurula, ikiye böl.",
+    "Doldur: Kabı sıcak sepette bırak, karışımı tortillanın içine yavaşça dök. Kenardan yarım santim aşağıda kalsın; taşan yumurta tortillanın arkasına akıp kaba yapışır. Domatesleri kesik yüzü üstte diz, suyu yumurtaya değil havaya çıkar.",
+    "Airfryer'da pişir: 165 derecede 12–13 dakika pişir. Kabı salladığında ortası oynamamalı, batırdığın bıçakta akışkan yumurta kalmamalı (71 °C). Üstü 8. dakikada kızardıysa folyoyu kabın kenarına sıkarak ört; gevşek folyoyu fan ısıtıcıya savurur.",
+    "Dinlendir ve dilimle: Kabı eldivenle çıkar, 2 dakika beklet. Yumurta oturur, kesince dağılmaz. İnce spatulayı kenardan sokup çepeçevre gevşet, bütün hâlde tahtaya kaydır. Keskin bıçakla dört dilime böl, kişi başına iki dilim ver."
+  ],
+  "puf": [
+    "Tortilla kaba girmiyorsa soğuktur. Isınan sepette 20 saniye tut; yumuşar, kıvırırken yırtılmaz.",
+    "Tortilla yırtıldıysa yırtığın üstüne kaşarın bir bölümünü serp. Eriyince deliği kapatır, yumurta akmaz.",
+    "Ortası geç pişiyorsa kap küçük ya da derindir. Isıyı artırma, 150 dereceye indirip 4–5 dakika uzat.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. 160 derecede 5 dakika ısıt, ortası da sıcak olsun."
   ]
 }

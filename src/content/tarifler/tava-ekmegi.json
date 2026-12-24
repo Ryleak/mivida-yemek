@@ -1,9 +1,10 @@
 {
   "ad": "Yoğurtlu tava ekmeği",
   "ozet": "Mayasız, bekletmeden.",
-  "sure": 20,
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "un",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Un, kabartma tozu ve bir tutam tuzu karıştır.",
-    "Yoğurdu ekle, ele yapışmayan yumuşak bir hamur olana kadar 3 dakika yoğur; yapışırsa bir kaşık un ekle.",
-    "Üstünü örtüp 10 dakika dinlendir, üçe böl.",
-    "Unlanmış tezgâhta elle ya da oklavayla tava büyüklüğünde, yarım cm kalınlığında aç.",
-    "Tavayı orta ateşte ısıt, yağla sil. Hamuru koy, kapağı kapat, 3 dakika pişir.",
-    "Çevir, 3 dakika daha pişir. Kabarıp benekli kızarınca hazır."
+    "Kuruları karıştır: {un:200} unu geniş bir kâseye al. {kabartma-tozu} kabartma tozunu ve {tuz:3} tuz ekle, kaşıkla 20 saniye karıştır. Bu hamurda maya yok, kabarmayı kabartma tozu yapar; eşit dağılmazsa bir yanı şişer, öteki yanı yassı kalır.",
+    "Hamuru yoğur: Unun ortasını aç, {yogurt} yoğurdu koy. Önce kaşıkla karıştır, sonra elinle 2–3 dakika topla. Hamur yumuşak olacak ve parmağına hafifçe yapışacak, bu doğrudur. Avucunda bütün kalıyorsa dur; uzun yoğrulan hamur sertleşir ve açarken geri çekilir.",
+    "Dinlendir: Hamurun üstünü nemli bir bezle ört, tezgâhta 10 dakika beklet. Un yoğurdun suyunu çeker, hamur gevşer ve kolay açılır. Bu sırada 24–28 cm'lik kapaklı, yapışmaz tavayı ve oklavayı hazırla. Vaktin yoksa 5 dakika yeter, yalnız açarken biraz daha direnir.",
+    "Böl ve aç: Tezgâha {un:20} unu serp, bir kısmını avucuna al. Hamuru üç eşit parçaya böl, her birini yuvarla. İlk parçayı elinle bastırıp oklavayla yarım santim kalınlığında, 18 cm çapında aç. Daha ince olursa kuru ve gevrek, daha kalın olursa içi hamur kalır.",
+    "Tavayı ısıt: Tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {zeytinyagi} zeytinyağını küçük bir kâseye koy, fırçayla üçte birini tavaya sür. Kalan yağı öteki iki parça için ayır.",
+    "İlk yüzü pişir: Hamurun fazla ununu silkele, tavaya yatır. Kapağı kapat, orta ateşte 2–3 dakika pişir. Kapak buharı içeride tutar, üst yüz kurumadan kabarır. Üstünde kabarcıklar görünüp altı kahverengi benekler alınca çevir. O pişerken sıradaki parçayı aç.",
+    "Öteki yüzü pişir: Çevir, kapağı açık 2 dakika daha pişir. Ortasına bastırınca geri yaylanmalı, kenarında ıslak ve parlak hamur görünmemeli. Kalan iki parçayı da yağı sürerek aynı biçimde pişir. Tava giderek ısınır; ikinci parçada benek 1 dakikada koyulaşıyorsa ateşi kıs.",
+    "Beze sar: Pişenleri temiz bir beze sarıp üst üste koy, son parçadan sonra 2 dakika beklet. Kendi buharıyla kabuğu yumuşar, katlayınca kırılmaz. Elinle bölerek ye; bıçak içini sıkıştırıp hamur gibi yapar."
+  ],
+  "puf": [
+    "Hamur elinden ayrılmayacak kadar yapışıyorsa un eklemeden önce 5 dakika daha dinlendir. Çoğu zaman kendiliğinden toparlanır, fazla un taş gibi yapar.",
+    "Yoğurdun suyu üstte birikmişse kullanmadan önce dök. Sulu yoğurtla hamur açılamayacak kadar cıvık olur.",
+    "Üstü kızardı ama içi çiğse ateş yüksektir. Kapağı kapatıp en kısık ateşte 2 dakika daha tut, sonraki parçada ateşi baştan düşür.",
+    "Artanı soğuyunca torbaya koy, dolapta 2 gün, dondurucuda 1 ay durur. Kuru tavada kapağı kapalı 1–2 dakika ısıt."
   ]
 }

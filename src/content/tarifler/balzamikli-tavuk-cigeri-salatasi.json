@@ -1,7 +1,7 @@
 {
   "ad": "Tavuk ciğerli ılık salata",
   "ozet": "Balzamik tavada koyulur, salatanın sosu olur.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "salata",
   "alet": "tava",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Yeşilliği yıka, kurula, domatesi ikiye böl, tabaklara yay.",
-    "Ciğerin damarını ve yeşil lekeli yerini kes, iri lobları ikiye ayır. Yıkama, kağıt havluyla kurula. Değdiği yeri sıcak köpüklü suyla yıka.",
-    "Ekmeği küp doğra, tavada yağın üçte biriyle 2 dakika kızart, kenara al.",
-    "Kalan yağı ısıt. Ciğeri tek sıra koy, 3 dakika elleme, çevir, 3 dakika daha pişir. En kalın parçayı kes: içi pembe kalmasın, suyu berrak olsun.",
-    "Ateşi kıs, balzamiği, balı ve tuzu ekle, 1 dakika çevir. Ciğeri sosuyla salataya dök, ekmekleri serp."
+    "Kıtırı kızart: {ekmek} ekmeği 2 cm'lik küp doğra. 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy ve küpleri tek kat yay. 3–4 dakika, dakikada bir sallayarak kızart; köşeleri altın rengi ve sert olsun. Tabağa al, üst üste yığma. Tavayı ocaktan çek.",
+    "Tabakları hazırla: Ekmek kızarırken {yesillik} yeşilliği bol soğuk suda iki kez yıka, süz, temiz bezle kurula. {cherry-domates} çeri domatesi yıka, ikiye böl. İkisini iki geniş tabağa yay ve tezgâhın uzak ucuna koy. Çiğ yenecek sebze ciğerden önce hazırlanır ki ciğerin suyu ona hiç değmesin.",
+    "Ciğeri ayıkla: {tavuk-cigeri} tavuk ciğerini dolaptan şimdi çıkar, yıkama; ıslak ciğer tavada sıçrar. Beyaz damarını ve yağını kes. Yeşilimsi leke varsa çevresiyle birlikte kesip at, safradır ve acıdır. İri lobları ikiye ayır, parçalar 3–4 cm olsun. Kâğıt havluyla kupkuru yap.",
+    "Temizliği yap: Ciğerin değdiği tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. Ciğeri tuzlama; tuz suyunu dışarı çeker, ciğer kızarmaz ve sertleşir. {balzamik} balzamik sirkeyi, {bal} balı ve {tuz:2} tuz ile {karabiber:1} karabiberi bir bardakta karıştır, ocağın yanına koy.",
+    "Ciğeri kızart: Aynı tavayı yeniden orta-yüksek ateşe koy, 1 dakika ısıt, {zeytinyagi:8} zeytinyağını koy. Yağ dalgalanınca ciğeri tek sıra, aralıklı diz ve 3 dakika elleme. Yağ sıçrayabilir, geri dur. Altı koyu kahverengi olunca maşayla çevir, 3–4 dakika daha pişir.",
+    "Pişmesini kontrol et: En kalın parçayı ortadan kes. İçi açık kahverengi olmalı, kırmızı ya da pembe kalmamalı, suyu berrak akmalı (74 °C). Pembeyse ateşi ortaya al, 1–2 dakika daha tut. Tavuk ciğeri ortası pembe yenmez, ama fazla pişerse kuru ve kumlu olur.",
+    "Sosla parlat: Ateşi kısığa indir, balzamikli karışımı dök. Buharı keskindir, yüzünü uzak tut. Tavayı sallayarak 1 dakika pişir; sos ciğeri kaplayan parlak bir şuruba dönmeli. Şurup koyulaşıp yapışıyorsa {su:15} su ekle.",
+    "Sıcak servis et: Ciğeri sosuyla birlikte yeşilliğin üstüne paylaştır, tavada kalan şurubu kaşıkla domatesin üstüne gezdir. Kıtırları en son serp ki yumuşamasın. Ciğer sıcakken, yaprak sönmeden ye."
+  ],
+  "puf": [
+    "Tavayı doldurma. Üst üste gelen ciğer su salar, gri ve lastik gibi olur; tava küçükse iki seferde kızart.",
+    "Balzamiği baştan koyma. İçindeki şeker birkaç dakikada yanar, ciğer pişmeden sos acılaşır.",
+    "Ciğer dolapta en çok 1–2 gün durur, aldığın gün pişirmek en iyisidir. Ekşi ya da ağır kokuyorsa kullanma.",
+    "Artan ciğeri salatadan ayır, kapaklı kapta dolapta 2 gün tut. Kısık ateşte bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

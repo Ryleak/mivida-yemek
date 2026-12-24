@@ -29,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Pirinci su berraklaşana kadar yıka, süz.",
-    "Fırın kabında pirinç, bezelye, salça, yağ, tuz ve 320 ml kaynar suyu karıştır; salça tamamen erisin.",
-    "Tavuğu 3 cm'lik küpler doğra, tuzla, pirincin üstüne tek sıra diz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Kabı folyo ya da kapakla sıkıca kapat; buhar kaçarsa pirinç çiğ kalır.",
-    "35 dakika pişir. Pirinç suyunu çekmiş, tavuk içi bembeyaz olmalı. Kapalı 5 dakika dinlendir."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200); 12 dakikada ısınır. Yaklaşık 20x25 cm, kenarı en az 5 cm yüksek bir fırın kabı seç. Metal kap camdan çabuk ısınır, pirinç daha düzgün pişer.",
+    "Pirinci yıka: {pirinc} pirinci süzgeçte soğuk suyun altında, akan su berraklaşana kadar 1–2 dakika elinle çevirerek yıka. Nişastası giderse taneler birbirine yapışmaz. Islatman gerekmez, fırında uzun pişecek. Süzgeçte suyunu akıt.",
+    "Pirinci kaba kur: Kapta {domates-salcasi} domates salçasını, {zeytinyagi} zeytinyağını, {tuz:3} tuzu ve {su:320} kaynar suyu salça eriyene kadar karıştır. Pirinci ekle, düz bir kat yay; hepsi suyun altında kalsın. Suyun kaynar olması şarttır, ılık suyla pirinç geç pişer.",
+    "Kapalı pişir: Kabı folyoyla, kenarlarını sıkıca bastırarak kapat; buhar kaçarsa üst taneler çiğ kalır. Orta rafta 10 dakika pişir. Pirinç tavuktan geç piştiği için önce girer; ikisi birlikte girerse tavuk kurur.",
+    "Tavuğu hazırla: O sırada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra, {tuz:4} tuz ve {karabiber:1} karabiberle karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {bezelye} donuk bezelyeyi süzgeçte sıcak suyla durula; buzuyla girerse kabı soğutur.",
+    "Tavuğu üstüne diz: Kabı çıkar, folyonun bir kenarını kendinden uzağa doğru aç; buharı yakar. Bezelyeyi pirincin üstüne serp, tavuğu tek sıra diz. Pirinci karıştırma, lapa olur. Folyoyu yeniden sıkıca kapat, 18 dakika daha pişir.",
+    "Kontrol et, demle: En iri küpü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Kabın dibinde su görünmemeli, pirinç tanesi dişe gelmeden ezilmeli. Diriyse 2 kaşık kaynar su serp, kapatıp 5 dakika daha pişir. Fırından al, folyoyu açmadan 5 dakika demle. Pirinci kenardan çatalla kabart, tavukla birlikte tabağa al."
+  ],
+  "puf": [
+    "Pilav sulu kaldıysa folyoyu aç, fırında 3–4 dakika tut, sonra kapatıp demle. Karıştırarak kurutmaya çalışma.",
+    "Baldo ve osmancık gibi pilavlık pirinç kullan. Esmer pirinç bu süre ve suyla pişmez.",
+    "Folyonun sıkılığı bu yemeğin yarısıdır. Kabın kenarı çok sıcaksa folyoyu bezle bastır, üstüne ikinci bir kat ört.",
+    "Saklama: Pilavı oda sıcaklığında bırakma, en geç 1 saat içinde dolaba koy, ertesi gün bitir. 1 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

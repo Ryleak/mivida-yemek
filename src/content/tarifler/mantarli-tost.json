@@ -1,9 +1,10 @@
 {
   "ad": "Mantarlı kaşarlı tost",
   "ozet": "Kahvaltıya da akşama da.",
-  "sure": 12,
+  "sure": 14,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "ekmek",
@@ -23,9 +24,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı ince dilimle, kaşarı rendele.",
-    "Tavada tereyağını erit, mantarı yüksek ateşte suyunu salıp çekene kadar 5 dakika kavur, tuzla; sulu mantar tostu ıslatır.",
-    "Bir ekmeğe kaşarın yarısını, mantarı, kalan kaşarı koy, öbür ekmeği kapat.",
-    "Tost makinesinde 3-4 dakika ya da tavada üstüne ağır bir tencere koyarak her yüzü 2-3 dakika kızart."
+    "Mantarı dilimle: {mantar} mantarı suya sokma, nemli kâğıt havluyla sil; sünger gibi su çeker ve tavada haşlanır. Sapının kuruyan ucunu kes, mantarı 3–4 mm kalınlığında dilimle. Eş kalınlıkta dilim aynı anda kurur.",
+    "Mantarın suyunu uçur: 24 cm'lik kapaklı yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Mantarı yağsız koy, tek sıraya yakın yay, ateşi orta-yükseğe çıkar. 4–5 dakika, arada bir karıştırarak pişir. Önce ıslanır, sonra suyu biter ve cızırtısı değişir. Su kalırken tosta koyarsan ekmek ıslanır.",
+    "Kaşarı rendele: Mantar suyunu çekerken {kasar} kaşarı rendenin iri yüzünden geçir ve ikiye ayır. Rende, dilimden çabuk erir ve mantar dilimlerini birbirine tutturur.",
+    "Tereyağıyla kızart: Ateşi ortaya indir. {tereyagi} tereyağını, {tuz:0.5} tuzu ve {karabiber:0.2} karabiberi mantara ekle, 1 dakika çevir. Kenarları kahverengileşince kâseye al. Tavayı kâğıt havluyla sil, orta-kısık ateşe geri koy; tostu da aynı tavada yapacaksın.",
+    "Tostu kur: {ekmek:40} ekmeği 1–1,5 cm kalınlığında tek dilim olarak tahtaya koy, üstüne kaşarın yarısını yay. Mantarı kenardan 1 cm içeride kalacak biçimde düz bir kat yap, kalan kaşarla ört. {ekmek:40} ekmeği de üstüne kapat, elinle hafifçe bastır.",
+    "İki yüzünü kızart: Tostu tavaya koy, kapağı kapat, orta-kısık ateşte 3 dakika tut. Altı altın rengi olunca spatulayla çevir. Kapağı aç, 2–3 dakika daha kızart; kaşar kenardan görünüp uzamalı. Tost makinesinde kapağı kapalı toplam 4 dakika yeter.",
+    "Kes ve ye: Tostu tahtaya al, 1 dakika beklet; kaşar koyulaşıp mantarı tutar, keserken yana dökülmez. Tırtıklı bıçakla ortadan ikiye böl, sıcakken ye. Ortası ılık kaldıysa parçaları kapağı kapalı tavada 1 dakika daha tut."
+  ],
+  "puf": [
+    "Mantara tuzu baştan atma. Tuz suyunu bir anda çıkarır, dilimler kızaracağına kendi suyunda haşlanır.",
+    "Tavada su birikti ve gitmiyorsa ateşi yükselt, karıştırmayı bırak, 1–2 dakika bekle. Kalan suyu kâğıt havluyla da alabilirsin.",
+    "Üstüne ağır tencere koyup ezme. Mantar ve kaşar kenardan taşar; spatulayla 5 saniye bastırmak ekmeği tavaya oturtmaya yeter.",
+    "Mantarlı içi akşamdan kavurabilirsin. Kapaklı kapta dolapta 2 gün durur; sabah tostu kurup pişirmek 7–8 dakika sürer."
   ]
 }

@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tuzla. Rokayı yıkayıp kurula, armudu ince dilimle.",
-    "Tavayı yüksek ateşte 3 dakika ısıt, eti yağsız koy, her yüzünü 2-3 dakika kızart.",
-    "4 dakika dinlendir, liflerine dik dilimle.",
-    "Rokayı balzamik ve yağla karıştır. Üstüne armut, et, ufalanmış peynir ve kırılmış cevizi koy."
+    "Eti dolaptan çıkar: {biftek} bifteği pişirmeden 20–30 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet. Buz gibi et tavayı soğutur, dışı kızarana kadar içi kurur. Vaktin yoksa hemen başla ve her yüzü yarım dakika fazla tut. Eti yıkama.",
+    "Salatayı hazırla: {roka} rokanın kalın saplarını at, yapraklarını iki kez yıka, süz, temiz bezle kurula. {ceviz} cevizi elinle iri kır. {ezine} ezine peynirini 1 cm'lik parçalara ufala. Kâsenin dibinde {balzamik} balzamik sirke ile {zeytinyagi:4} zeytinyağını çatalla çırp, üstüne henüz bir şey koyma.",
+    "Eti kurula, yağla: Bifteğin iki yüzünü kâğıt havluyla bastırarak kupkuru yap; ıslak et kızarmaz, haşlanır. {zeytinyagi:2} zeytinyağını iki yüzüne elinle sür. {tuz:1.5} tuz ve {karabiber:0.5} karabiberi pişirmeden hemen önce serp. Yağı tavaya değil ete sürünce daha az duman çıkar.",
+    "Tavayı kızdır: Döküm ya da çelik, 24 cm'lik kalın tabanlı bir tavayı yüksek ateşte 2–3 dakika ısıt. Bir damla su değince boncuk gibi yuvarlanmalı. Tavan yapışmaz kaplamalıysa ateşi orta-yüksekte tut ve en çok 2 dakika ısıt, boşken fazla ısınması kaplamayı bozar. Aspiratörü aç.",
+    "Eti kızart: Bifteği tavaya koy, bir kez bastır ve oynatma. 1,5 cm kalınlıkta her yüz 2 dakika, 2 cm kalınlıkta 3 dakika. Maşayla çevir, kahverengi kabuk görünmeli. En kalın yeri 63 °C olunca ortası pembe kalır. Termometren yoksa parmağınla bastır; yumuşak ama geri yaylanıyorsa tamamdır, çökük kalıyorsa her yüzü yarım dakika daha tut.",
+    "Dinlendir, armudu dilimle: Eti tahtaya al, üstüne folyoyu gevşekçe ört, 4 dakika beklet; suyu içine dağılır, kesince akmaz. Bu sırada {armut} armudu yıka, çekirdek yatağını çıkar, 3 milimetrelik dilimler kes. Armut kesilince kararır, bu yüzden en son kesilir.",
+    "Dilimle ve tabağa al: Eti liflerine dik yönde yarım santimlik şeritler kes; liflere paralel kesersen çiğnemesi zor olur. Rokayı kâsedeki sosla iki üç kez çevirip tabağa yay. Armudu, eti, peyniri ve cevizi üstüne dağıt. Tahtada biriken et suyunu üstüne gezdir. Peynir tuzludur, başka tuz atma."
+  ],
+  "puf": [
+    "Eti çatalla çevirme ve pişerken kesip bakma. Her delikten su çıkar, tava soğur, et gri kalır.",
+    "Daha pişmiş seversen ateşi ortaya indirip her yüzü 1–2 dakika daha tut. Yüksek ateşte uzatırsan kabuk yanar, içi değişmez.",
+    "Armut diri olmalı. Sapının yanı hafif yumuşak, gövdesi sert armut seç; olgun armut sıcak etin altında ezilir.",
+    "Artan eti dilimlemeden kapaklı kapta dolaba koy, 3 gün içinde soğuk dilimleyip ye. Soslanmış roka saklanmaz."
   ]
 }

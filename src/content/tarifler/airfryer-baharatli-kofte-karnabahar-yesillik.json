@@ -45,12 +45,19 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Köfteleri ve karnabaharı sepete tek sıra yay; üst üste gelirse kızarmaz. 13 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Yeşilliği ve salatalığı doğra, limonu sık. Sıcak yemeği yeşilliğin üstüne koy; suyu sosu olur."
+    "Karnabaharı ayır: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {karnabahar} karnabaharı 3–4 cm'lik çiçeklere böl, büyük çiçeği sapından ikiye yar; düz kesik yüz sepete oturur ve kızarır. Yıka, silkele, kâğıt havluyla bastırarak kurula.",
+    "Yağla, sepete al: Karnabaharı {zeytinyagi:6} zeytinyağı, {kirmizi-toz-biber:1} kırmızı toz biber ve {tuz:1} tuzla elinle ov. Isınan sepete tek sıra yay, 190 derecede 4 dakika pişir. Köfteden 4 dakika fazla ister, bu yüzden önden girer.",
+    "Köfteyi yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {kirmizi-toz-biber:2} kırmızı toz biber, {sarimsak-tozu} sarımsak tozu, {kimyon} kimyon, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle 2 dakika yoğur. Baharatı üstüne serpmek yerine içine koy; dışarıda kalan toz biber sepette acılaşır.",
+    "Şekil ver: Elini ıslat, harçtan 5 köfte yap, 1,5 cm kalınlığa bastır, ortalarını parmağınla hafif çukurlaştır. {zeytinyagi:2} zeytinyağını iki yüzlerine sür. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka; birazdan çiğ yenecek yeşilliği tutacaksın.",
+    "Köfteyi ekle: Karnabaharı salla, köfteleri aralara koy. 190 derecede 5 dakika pişir, köfteleri çevir, karnabaharı karıştır, 5 dakika daha pişir. Çiçeklerin ucu koyu altın, köftenin yüzü kahverengi olmalı.",
+    "Yeşilliği hazırla: Bu arada {yesillik} yeşilliği bol suda yıka, süz, kurula. {salatalik} salatalığı yarım santim kalınlığında halka kes. Geniş tabağa yay ama henüz tuzlama ve soslama; sıcak yemek gelene kadar beklerse söner.",
+    "Kontrol et: Bir köfteyi ortadan kes; içinde pembelik kalmamalı, suyu berrak olmalı (71 °C). Karnabaharın sapına bıçak hafif dirençle girmeli. Pembe köfte ya da sert sap görürsen 2 dakika daha pişir.",
+    "Tabağı bitir: Yeşilliğe {zeytinyagi:3} zeytinyağını, {limon} limonun suyunu ve {tuz:0.5} tuzu gezdirip elinle çevir. Köfteleri ve karnabaharı üstüne koy, 2 dakika beklet. Etin sıcak suyu limonla karışıp sos olur; yeşillik alttan hafif yumuşar, kenarda diri kalır."
+  ],
+  "puf": [
+    "Karnabahar kızarmadan yumuşadıysa ıslak girmiştir. Köfteyi tabağa al, karnabaharı 200 derecede 2–3 dakika tek başına tut.",
+    "Köfteyi pişerken bastırma. Yağsız kıymanın azıcık suyu da akar, içi kuru kalır.",
+    "Yapraklar ıslaksa yağ tutunmaz, limonlu su tabağın dibinde kalır. Kurulamaya zaman ayır.",
+    "Saklama: Köfte ve karnabahar kapaklı kapta dolapta 3 gün durur. Soslanmış yeşillik beklemez, onu yiyeceğin kadar hazırla."
   ]
 }

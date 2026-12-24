@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Loru süzgeçte bastırıp suyunu al. Taze soğanı ve maydanozu ince kıy.",
-    "Lor, yulaf, yumurta, yeşillik ve baharatı yoğur. 5 dakika beklet; yulaf suyu çekince ele yapışmaz.",
-    "Pinpon topu büyüklüğünde parçalar alıp hafifçe bastır.",
-    "Yağı orta ateşte ısıt, köfteleri aralıklı diz. Her yüzü 3-4 dakika, koyu altın rengi olana kadar pişir. Erken çevirirsen dağılır.",
-    "Yumurtalı iç tamamen katılaşmış olmalı. Yoğurtla sıcak servis et."
+    "Lorun suyunu al: {lor} loru ince gözlü süzgece koy, kaşığın sırtıyla 1 dakika bastır. Süzgecin altına su damlamıyorsa hazırdır. Sulu lor harcı gevşetir, köfte tavada yayılır.",
+    "Harcı kur, beklet: Loru geniş bir kâsede çatalla topaksız olana kadar ez. {yumurta} yumurtayı kır, {yulaf} yulaf ezmesini, {pul-biber} pul biberi, {kekik} kekiği ve {tuz:2} tuzu ekle, kaşıkla karıştır. Tezgâhta 6 dakika beklet; yulaf suyu çekip şişer, harç toparlanır.",
+    "Yeşilliği doğra: Harç beklerken {taze-sogan} taze soğanın kökünü kes, beyazıyla yeşilini 2–3 milimlik ince halka doğra. {maydanoz} maydanozun kalın saplarını at, yapraklarını ince kıy. İri kalan parça köfteyi oradan çatlatır. İkisini de harca kat, bir kez yoğur.",
+    "Köfteleri yap: Elini suyla ıslat, harçtan 4 cm çapında top al, avcunda bastırıp 1,5 cm kalınlığında yassılt. 10–12 köfte çıkar. Kenarında çatlak varsa ıslak parmağınla kapat. Harç ele yapışıp biçim almıyorsa 3–4 dakika daha beklet.",
+    "Tavayı kızdır: Son köfteleri yaparken 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, eğerek tabana yay. Yağ dalgalanınca hazırdır; duman çıkarsa tavayı kenara çek, biraz bekle.",
+    "Köfteleri kızart: Köfteleri aralarında bir parmak boşlukla diz, 4 dakika hiç oynatma. Altı koyu altın rengi olup kenarı katılaşınca ince spatulayla çevir. Öteki yüzü 3–4 dakika pişir. Sığmıyorsa yağı bölüp iki seferde yap; altı hızla kararıyorsa ateşi kıs.",
+    "Piştiğini anla: Birini ortadan böl. İçi nemli ama tutmuş olmalı, akan yumurta görünmemeli (71 °C). Ortası hâlâ ıslaksa ateşi kısığa al, kapağı kapat, her yüzünü 1 dakika daha tut.",
+    "Tabakla: Köfteleri 1 dakika tabakta dinlendir, içi oturur ve keserken dağılmaz. {yogurt} yoğurdu çatalla pürüzsüz olana kadar çırp, yanına koy. Köfteyi sıcakken, soğuk yoğurda batırarak ye."
+  ],
+  "puf": [
+    "Erken çevirmek en sık yapılan hatadır. Altı kabuk tutmadan spatula girerse köfte ikiye ayrılır; dağılırsa kenarlarını bastırıp 1 dakika daha bekle.",
+    "Yulafı öğütme. İri ezme suyu yavaş çeker, köftenin içi yumuşak kalır; toz olursa hamur gibi olur.",
+    "Lorun tuzlusu da tuzsuzu da satılır. Harca tuz atmadan önce lorun ucundan tat, tuzluysa tuzu yarıya indir.",
+    "Saklama: Pişmiş köfte kapaklı kapta dolapta 1–2 gün durur. Yağsız tavada kısık ateşte, kapağı kapalı, ortasının dumanı tütene kadar ısıt. Yoğurdu ısıtma, ayrı sakla."
   ]
 }

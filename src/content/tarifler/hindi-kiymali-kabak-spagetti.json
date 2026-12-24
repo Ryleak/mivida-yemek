@@ -1,9 +1,10 @@
 {
   "ad": "Hindi kıymalı kabak spagetti",
   "ozet": "Makarnasız.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Hindiyi küçük doğrayıp robotta kıyma kıvamına gelene kadar çek ya da kasaptan çektir. Robotu sıcak, köpüklü suyla yıka.",
-    "Kabağı soyacakla ya da spiral kesiciyle uzun şeritler halinde kes.",
-    "Tavada yağı ısıt, hindiyi ekle, kaşıkla ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Ezilmiş sarımsağı ekle, 30 saniye çevir. Rendelenmiş domatesi ve tuzu ekle, 10 dakika koyulaşana kadar pişir.",
-    "Başka tavada kabak şeritlerini 2 dakika çevir; daha uzun tutma, sulanır.",
-    "Kabağı tabağa al, sosu üstüne dök."
+    "Hindiyi çek: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik küp doğra. Robota at, 1'er saniyelik kısa darbelerle 8–10 kez çek; ufak taneler seçilsin, macun olmasın. Kasaba çektirdiysen bu işi atla. Tahtayı, bıçağı ve robotu sıcak, köpüklü suyla yıka.",
+    "Domatesi hazırla: Çektiğin hindiyi, tava ısınana kadar üstü kapalı dolaba koy. {domates} domatesi ikiye kes, kesik yüzünü rendenin iri gözüne sürterek rendele; elinde kalan kabuğu at. {sarimsak} sarımsağı ince kıy.",
+    "Kıymayı kızart: 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Hindiyi yay, 2 dakika oynatma. Altı renk alınca tahta kaşıkla ufala, 4–5 dakika daha kavur. Yağsız et önce su salar; su uçup cızırtı başlayınca kızarır. Pembe yer kalmamalı.",
+    "Sosu pişir: Ateşi ortaya indir, sarımsağı ekle ve 30 saniye çevir. Domatesi, {tuz:4} tuzu ve {karabiber:1} karabiberi koy, dipteki tortuyu kazı. Kapaksız 10 dakika pişir, iki üç kez karıştır. Kaşıkla çizdiğin yol birkaç saniye açık kalıyorsa sos koyulmuştur.",
+    "Kabağı şerit yap: Sos kaynamaya başlayınca {kabak} kabağı yıka, uçlarını kes. Soyacakla ya da spiral kesiciyle uzun şeritler çıkar, çekirdekli göbeği ince dilimleyip aralarına kat. Hepsini kâğıt havluya yayıp üstünden bastır; bu kadar kabak epey su taşır.",
+    "Kabağı iki seferde çevir: Sosun son dakikalarında, onu beklemeden, ikinci bir geniş tavayı orta ateşte 2 dakika ısıt, ateşi orta-yükseğe al. Kabağın yarısını yağsız ve tuzsuz koy, maşayla 2 dakika çevir, süzgece al. Kalan yarıyı da aynı biçimde pişir. Şerit bükülüyor ama ısırınca diri geliyorsa tamamdır.",
+    "Sosu kontrol et: Sosun 10 dakikası dolunca iri bir et parçasını böl; içi beyaz olmalı (74 °C). Tadına bak. Sosu biraz koyu bırak, kabak tabakta suyunu verip açacak. Kabak bitmediyse sosun ocağını kapat, tavanın üstünü ört.",
+    "Tabağa al: Süzgeci silkele, kabağı tabaklara çatalla döndürerek böl, {tuz:1} tuz serp. Sıcak sosu üstüne dök. Sosu tavada kabakla karıştırıp bekletme; birkaç dakikada sulanır, tabakta buluşsunlar."
+  ],
+  "puf": [
+    "Göğüs eti yağsızdır, fazla kavrulursa kum gibi olur. Pembelik gittiği anda domatesi koy; sosun içinde yumuşar.",
+    "Tek tavan varsa sosu kapaklı bir kaba al, tavayı sil ve kabağı onda çevir. Yemek 3–4 dakika uzar.",
+    "Kabağın hepsini birden koyarsan üst üste gelir, buharlaşamayan su tavada birikir. İki sefer yalnız 2 dakika uzatır.",
+    "Saklama: Sosu tek başına kapaklı kapta dolapta 3 gün, buzlukta 2 ay sakla. Dumanı tütene kadar ısıt, kabağı o gün taze pişir."
   ]
 }

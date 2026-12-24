@@ -1,6 +1,6 @@
 {
   "ad": "Airfryer susamlı hindi parmak",
-  "ozet": "Tatlı acı sosa batır.",
+  "ozet": "Tatlı ekşi sosa batır.",
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Hindiyi yıkamadan 1,5 santim kalınlıkta uzun şeritler kes.",
-    "Şeritleri soya sosu, sarımsak tozu, nişasta ve yağla karıştır, susamı bastırarak kapla. Soya tuzludur, tuz atma.",
-    "Tahtayı, bıçağı, kabı ve elini sıcak köpüklü suyla yıka.",
-    "Şeritleri aralıklı, tek kat diz. 8 dakika pişir, 5. dakikada çevir.",
-    "En kalın parçayı kes; içi pembe olmamalı, suyu berrak akmalı. Tatlı acı sos ve salatalık çubuklarıyla ye."
+    "Hindiyi kes: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, sen hazırlanırken ısınır. {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Lifleri boyunca 1,5 cm kalınlığında, parmak uzunluğunda çubuklar kes; bu yönde kesilen çubuk çevirirken kopmaz.",
+    "Nişastalı sosu karıştır: Geniş bir kapta {soya-sosu} soya sosu, {nisasta} nişasta, {sarimsak-tozu} sarımsak tozu ve {zeytinyagi} zeytinyağını topak kalmayana kadar karıştır. Nişasta etin suyunu tutar ve susamı yapıştırır. Soya tuzlu olduğu için tuz koyma. Hindiyi ekleyip çevir.",
+    "Susama bastır: {susam} susamı düz bir tabağa yay. Çubukları tek tek koy, iki yüzünü avucunla hafifçe bastır, kaldırınca silkele. Boşta kalan susamı fan savurur, ısıtıcıda yakar. Tahtayı, bıçağı, tabağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tek kat diz: Çubukları sıcak sepete, aralarında yarım parmak boşlukla diz. 200 derecede 5 dakika pişir ve bu sürede sepeti sallama; susam henüz tutunmadı, dökülür. Sığmıyorsa iki seferde pişir.",
+    "Salatalığı çubukla: O sırada {salatalik} salatalığı yıka, boyuna dörde böl, sulu çekirdek kısmını bıçakla sıyır, hindi boyunda çubuklar kes. {tatli-aci-sos} tatlı ekşi sosu küçük bir kâseye koy.",
+    "Çevir, bitir: Hindiyi maşayla altından tutup çevir, 3–4 dakika daha pişir. Susam altın rengi, dokununca kaplama kuru olmalı. Susam koyu kahverengiye dönüyorsa ısıyı 180 dereceye indir; yanık susam acıdır.",
+    "Kontrol et, tabağa al: En kalın çubuğu ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha pişir. Tabağa yan yana diz, üst üste koyarsan buhar kaplamayı yumuşatır. Salatalığı ve sosu yanına koy, 1 dakika sonra batırarak ye."
+  ],
+  "puf": [
+    "Susam dökülüyorsa et ıslaktı ya da nişasta topaklandı. Kurulamayı ve silkelemeyi atlama.",
+    "Çubukları eş kalınlıkta kes. Uçtaki ince parça 6 dakikada pişer; ayrı bir köşeye koy, önce onu al.",
+    "Sosu etin üstüne dökme, yanında ver. Sos değen kaplama bir dakikada yumuşar.",
+    "Saklama: Dolapta 3 gün durur. Airfryer'da 180 derecede 4 dakikada, ortası dumanı tütene kadar ısıt; tavada susamı dökülür."
   ]
 }

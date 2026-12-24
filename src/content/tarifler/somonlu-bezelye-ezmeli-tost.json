@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte somon.",
-  "sure": 24,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, somonu üstüne diz. Açık ya da kapalı servis et."
+    "Somonu hazırla: {somon} somon filetosunu pişirmeden hemen önce dolaptan çıkar, yıkama. Etli yüzünü parmağınla yokla; kılçıklar ortadaki kalın çizgide dizilidir, cımbızla çek. Kâğıt havluyla her yanını, en çok derisini kurula. Etli yüzüne {tuz:1} tuzu ve {karabiber} karabiberi serp.",
+    "Tavayı ısıt: 24–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup yay. Az görünür ama yeter; somon pişerken kendi yağını bırakır.",
+    "Derili yüzü pişir: Somonu derisi alta gelecek biçimde koy, ilk 15 saniye spatulayla bastır. Kapağı kapatmadan 4–5 dakika oynatma. Yandan bak: koyu turuncu et alttan yukarı açık pembeye döner. Renk kalınlığın üçte ikisine çıkınca çevirme zamanıdır.",
+    "Ezmeyi yap: Balık derisinin üstünde pişerken {bezelye-konserve} konserve bezelyeyi süz, durula, kurula. {yogurt} yoğurt, {kuru-nane} kuru nane, {limon-suyu:10} limon suyu ve {tuz:0.5} tuzla çatalla ez. Somon yağlı bir balıktır, ezmedeki bol limon onu dengeler.",
+    "Çevir, bitir: Somonu bir kez çevir, 2–3 dakika daha pişir. En kalın yerini çatalla arala; et mat pembe olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası hâlâ koyu ve kaygansa 1 dakika daha tut. Tabağa al, {limon-suyu:5} limon suyunu gezdir.",
+    "Ekmeği kızart: Somon tabakta beklerken tavadaki yağı kâğıt havluyla sil, ince bir parlaklık kalsın. {tam-bugday-ekmegi} tam buğday ekmeğini orta ateşte her yüzü 1,5–2 dakika, altın rengi olana kadar kızart. Bu 3–4 dakikada balığın suyu içine dağılır.",
+    "Tostu kur: Ezmeyi ekmeklere kalın sür. Somonun derisini spatulayla sıyır, eti kendi yapraklarından iri parçalara ayırıp ezmenin üstüne diz. Deri çıtırsa ufalayıp üstüne serp, yumuşaksa at. Açık tost olarak ye."
+  ],
+  "puf": [
+    "Etin yanlarından beyaz, pıhtı gibi bir şey çıkıyorsa somon fazla ısınmıştır. Zararı yok, sıyır; bir dahaki sefere ateşi biraz kıs.",
+    "Fileto 3 cm'den kalınsa çevirdikten sonra ateşi kısık-ortaya al ve 2 dakika uzat. Yüksek ateşte dışı kurur, ortası çiğ kalır.",
+    "Somonu ezmeye karıştırıp macun yapma. İri parça kalırsa hem kurumaz hem tadı ezmenin altında kaybolmaz.",
+    "Artan somon kapaklı kapta dolapta 1–2 gün durur. Isıtınca kokusu ağırlaşır; soğuk olarak taze kızarmış ekmeğe koy."
   ]
 }

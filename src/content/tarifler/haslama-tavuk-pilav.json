@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu düğün pilavı",
   "ozet": "Haşlama suyuyla pişen pirinç.",
-  "sure": 65,
+  "sure": 75,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kalcali-but",
@@ -35,10 +36,20 @@
     }
   ],
   "adimlar": [
-    "Butları bütün soğan, defne ve tane karabiberle tencereye koy, üstünü geçecek su ekle. Kaynayınca köpüğünü al, kısık ateşte 35 dakika pişir.",
-    "Et kemikten ayrılıyorsa çıkar, didikle. Suyunu süz, 450 mililitresini ayır.",
-    "Pirinci yıka, süz. Tereyağında 3 dakika, taneler parlayana kadar çevir.",
-    "Nohudu, sıcak tavuk suyunu ve tuzu ekle, kapağı kapat, kısık ateşte 13 dakika pişir.",
-    "10 dakika demlendir. Tavuğu tereyağının tavada kalan izinde ısıtıp üstüne koy."
+    "Tavuğu ocağa koy: {tavuk-kalcali-but} kalçalı budu dolaptan şimdi çıkar, yıkama. {sogan} soğanı soyup bütün bırak. İkisini {defne} defne yaprağı, {tane-karabiber} tane karabiber ve {tuz:4} tuzla 5 litrelik tencereye al. {su:1500} sıcak suyu dök, etin üstünü 2 cm geçsin. Lavaboya ve tezgâha tavuk suyu sıçradıysa sıcak, köpüklü suyla sil.",
+    "Köpüğünü al, haşla: Orta-yüksek ateşte 6–7 dakikada kaynar, üstünde gri köpük toplanır; kaşıkla al, pilavın suyu berrak olsun. Ateşi kıs, kapağı aralık bırak, 35 dakika pişir. Su hafifçe kıpırdamalı. Hızlı kaynarsa hem et liflenir hem pilava kalacak su azalır.",
+    "Pirinci ıslat: Tavuk kaynamaya başlayınca {pirinc} pirinci bir kâseye al, {su:600} ılık su ve {tuz:5} tuz ekle, 20 dakika beklet. Sonra süzgeçte, akan su berraklaşana kadar yıka ve 5 dakika süzdür. Nişastası giden pirinç tane tane kalır. {haslanmis-nohut} haşlanmış nohudu süz, durula.",
+    "Budu çıkar, suyu ölç: Etin en kalın yerini kemiğe kadar kes; pembelik olmamalı, suyu berrak akmalı (74 °C) ve et kemikten kolay ayrılmalı. Direniyorsa 5 dakika daha pişir. Budu tabağa al. Suyu ince süzgeçten geçir, soğanı ve baharatı at, pilava girecek kadarını sıcak tut.",
+    "Pirinci kavur: Kalın tabanlı, kapaklı ikinci tencerede {tereyagi:22} tereyağını orta ateşte erit, köpüğü sönmeye başlasın. Süzülmüş pirinci ekle, 3 dakika kırmadan çevir. Taneler parlayıp birbirinden ayrılınca nohudu kat, yarım dakika daha karıştır. Pirinç renk almasın, sertleşir.",
+    "Tavuk suyuyla pişir: {su:540} sıcak tavuk suyunu ve {tuz:3} tuzu ekle, bir kez karıştırıp yüzeyi düzle. Kaynayınca kapağı sıkıca kapat, en kısık ateşte 12–13 dakika pişir. Kapağı açma, karıştırma. Süre dolunca bak; su çekilmiş, yüzeyde küçük delikler açılmış olmalı.",
+    "Demle: Tencereyi ateşten al. Kapakla tencerenin arasına temiz bir bez ya da kâğıt havlu koy, 12 dakika beklet. Bez buharı tutar, su damlayıp üstünü lapa yapmaz. Bir tane ısır; ortası sertse üstüne iki kaşık sıcak tavuk suyu serp, kapalı 5 dakika daha beklet.",
+    "Tavuğu didikle, kızart: Pilav demlenirken budun derisini ve kemiğini ayır, küçük kemik ve kıkırdak kalmasın. Eti 2–3 cm'lik iri parçalara böl. 28 cm'lik tavada {tereyagi:8} tereyağını orta ateşte erit, eti yay, 3–4 dakika çevir. Dumanı tütsün, kenarları hafif kızarsın. {karabiber:0.5} karabiber serp.",
+    "Kabart ve servis et: Pilavı çatalla ya da tahta kaşıkla kenardan ortaya doğru, ezmeden kabart. Geniş bir tabağa yığ, tavuğu üstüne yay, tavada kalan tereyağını gezdir. Kalan tavuk suyunu ısıtıp yanında kâseyle ver; pilav kuru gelirse kaşıkla üstüne dökülür."
+  ],
+  "puf": [
+    "Pilav lapa olduysa ya pirinç yıkanmamış ya da demlenmeden karıştırılmıştır. Geniş tepsiye yayıp 5 dakika açıkta beklet, fazla buharı gider.",
+    "Tavuk suyunu pirince soğuk dökme. Tencerenin ısısı düşer, tane pişmeden şişer ve çatlar.",
+    "Vaktin azsa tavuğu bir gün önce haşla, eti ve suyu ayrı kaplarda dolaba koy. Ertesi gün suyun üstünde donan yağı alır, pilavı yarım saatte bitirirsin.",
+    "Pilavı ve tavuğu 1 saat içinde soğutup dolaba koy, 2 gün içinde ye. Bekleyen pilavda zararlı bakteri çoğalır; bir kez, dumanı tütene kadar ısıt."
   ]
 }

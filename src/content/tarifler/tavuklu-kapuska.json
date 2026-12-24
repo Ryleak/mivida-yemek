@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu kapuska",
   "ozet": "Pirinçli lahana.",
-  "sure": 35,
+  "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,11 +32,20 @@
     }
   ],
   "adimlar": [
-    "Lahananın sert sapını çıkar, ince şerit doğra. Pirinci yıka. Soğanı ince doğra.",
-    "Tavuğu 2 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tencerede yağı ısıt, tavuğu 5 dakika, her yanı beyazlayana kadar çevir. Soğanı ekle, 3 dakika çevir.",
-    "Salçayı ekle, 1 dakika karıştır. Lahanayı ekle, 5 dakika sönene kadar çevir.",
-    "Pirinci, tuzu ve 1 su bardağı sıcak suyu ekle.",
-    "Kapağı kapalı, kısık ateşte 25 dakika, pirinç ve lahana yumuşayana kadar pişir."
+    "Lahanayı doğra: {lahana} lahananın dıştaki buruşuk yapraklarını at, dörde böl, ortadaki sert koçanı kes. Yaprakları 1 cm genişliğinde şerit doğra, geniş süzgeçte yıka, suyunu silkele.",
+    "Soğanı ve pirinci hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {pirinc} pirinci su berraklaşana kadar yıka, süz. Sulu yemekte pişeceği için ıslatmak gerekmez.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, 2 cm'lik küp doğra. Çiğ tavuğun değdiği tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma, çevirip 1–2 dakika daha tut. Dışı kızarınca bir tabağa al; göğüs eti yarım saat kaynarsa kurur, sona saklıyoruz.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı tencerede kalan yağa koy. 3–4 dakika, şeffaflaşana kadar karıştır. {domates-salcasi} domates salçasını ekle, 1 dakika ez; çiğ kokusu gitsin.",
+    "Lahanayı söndür: Lahanayı ekle, {tuz:5} tuzu serp. İlk başta tencereye sığmaz gibi durur. Alttan üste çevirerek 4–5 dakika karıştır; tuzla su salar, yarısına iner ve salçanın rengini alır.",
+    "Pirinçle pişir: Pirinci serp, {su:300} sıcak suyu dök, bir kez karıştır. Kaynayınca ateşi kısığa al, kapağı kapat, 14 dakika pişir. Ortasında bir kez dibinden karıştır, pirinç dibe çöker.",
+    "Tavuğu geri koy: Tavuğu biriken suyuyla ekle, {karabiber:1} karabiberi at. Kapak kapalı 6–7 dakika daha pişir. Pirinç yumuşak, lahana dişe hafif gelen ama ezilen kıvamda olmalı. En iri tavuğu kes; içi beyaz, suyu berrak olsun (74 °C).",
+    "Dinlendir: Ocağı kapat, 4 dakika kapaklı beklet; pirinç suyun fazlasını çeker. Yemek sulu olmalı ama lahana suda yüzmemeli. Kuruysa 3–4 kaşık sıcak su kat, suluysa kapağı açıp 2 dakika kaynat. Çukur tabağa, suyuyla al."
+  ],
+  "puf": [
+    "Lahananın koçanı ve kalın damarı en geç pişen yeridir. Damar kalınsa bıçakla incelt, yoksa yapraklar ezilirken o sert kalır.",
+    "Lahana kaynarken keskin kokar. Kapağı ilk 2 dakika aralık tutarsan koku azalır, sonra kapat.",
+    "Göğüs yerine but kullanıyorsan ayırma, baştan sona tencerede kalsın; uzun pişmede yumuşar.",
+    "Saklama: Dolapta 2 gün durur, pirinç bekledikçe suyu çeker. Isıtırken yarım çay bardağı su kat, dumanı tütene kadar kaynat."
   ]
 }

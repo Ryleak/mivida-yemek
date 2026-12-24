@@ -1,9 +1,10 @@
 {
   "ad": "Zeytinyağlı pırasa",
   "ozet": "Limonlu kış yemeği.",
-  "sure": 40,
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "pirasa",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Pırasanın kökünü ve koyu yeşil uçlarını kes, boyuna yar, katlar arasındaki toprağı akan suda yıka. 2 cm'lik parçalar doğra.",
-    "Havucu halka doğra, pirinci yıka.",
-    "Tencerede yağda havucu 3 dakika, pırasayı ekleyip 5 dakika orta ateşte çevir.",
-    "Pirinci, tuzu ve 1 su bardağı sıcak suyu ekle.",
-    "Kapağı kapalı, kısık ateşte 25 dakika, pirinç ve havuç yumuşayana kadar pişir.",
-    "Limon sık, tencerede soğumaya bırak. Ilık ya da soğuk ye."
+    "Pırasayı yıka: {pirasa} pırasanın saçaklı kökünü ve en üstteki koyu yeşil, sert yapraklarını kes. Açık yeşil kısım yenir, onu atma. Pırasayı boyuna ortadan yar, katlarını parmağınla aralayıp akan suda yıka. Toprak en çok yeşile yakın katlarda saklanır. Süzgece koy, suyu aksın.",
+    "Doğramayı bitir: Pırasayı 2 cm'lik parçalar kes. {havuc} havucu soy, yarım santimden ince halkalar kes; kalın havuç pırasadan geç yumuşar. {pirinc} pirinci süzgeçte, akan su berraklaşana kadar yıka. Islatmak gerekmez, yemeğin suyunda yavaş pişecek. Isıtıcıda su kaynat.",
+    "Havucu çevir: Geniş, kalın tabanlı bir tencereyi (24 cm) orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını koy, ardından havucu ekle. 3 dakika karıştır; yağ hafif turuncuya döner, havucun kenarı parlar. Kızartma, rengi açık kalsın.",
+    "Pırasayı soldur: Pırasayı ve {tuz:5} tuzu ekle. Orta ateşte 5 dakika, ara ara alttan üste çevirerek pişir. Tuz suyunu çıkarır, tencereyi dolduran pırasa yarıya iner. Kenarı kahverengileşirse ateşi biraz kıs; kızaran pırasa acılaşır.",
+    "Pirinci ve suyu ekle: Pirinci pırasanın üstüne eşit serp. {su:200} sıcak suyu kenardan dök, bir kez karıştır. Su pırasanın yarısına gelir, bu yeter; pırasa da kendi suyunu bırakacak. Kaynayana kadar 1–2 dakika bekle.",
+    "Kısık ateşte pişir: Kapağı kapat, ateşi kıs, 25 dakika pişir. 15. dakikada kapağı aç, tencereyi sapından tutup salla ve suya bak. Dibinde su görünmüyorsa 3–4 kaşık sıcak su ekle. Sık karıştırma, pırasa dağılır.",
+    "Piştiğini anla: Bir pirinç tanesini ve bir havuç halkasını tat. Pirincin ortası sert olmamalı, havuç çatalla kolayca delinmeli. Diri kaldıysa kapağı kapatıp 5 dakika daha tut. Ocağı kapat, {limon} limonu sıkıp suyunu çekirdeksiz olarak üstüne gezdir.",
+    "Ilıt ve sun: Kapağı aralık bırakıp tencerede en az 15 dakika beklet. Yemek ılınırken suyu koyulaşır, zeytinyağının tadı öne çıkar. Tuzuna bak. Geniş kaşıkla alttan alıp tabağa yay, tencerede kalan suyu üstüne dök."
+  ],
+  "puf": [
+    "Limon baştan girerse pırasa geç yumuşar ve rengi matlaşır. Bu yüzden ocak kapanınca sıkılır.",
+    "Kum dişe geliyorsa pırasa yarılmadan yıkanmıştır. Emin değilsen doğranmış pırasayı geniş kapta suya bas, 1 dakika bekle, elinle üstten al; kum dipte kalır.",
+    "Yemek sulu kaldıysa kapağı aç, orta ateşte 2–3 dakika kaynat. Kuru kaldıysa sıcak su ekle; soğuk su pirinci sertleştirir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Isıtmadan, dolaptan çıkarıp 15 dakika bekleterek ye; tadı ertesi gün daha oturmuştur."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Bamyalı kuzu",
   "ozet": "Bamya dağılmadan, limonlu.",
-  "sure": 70,
+  "sure": 95,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuzu-kusbasi",
@@ -35,9 +36,19 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu tencerede yağla 8 dakika kızart. Soğanı ekle, 3 dakika çevir.",
-    "Salçayı 1 dakika kavur, 2 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 35 dakika pişir.",
-    "Rendelenmiş domatesi, limon suyunu, tuzu ve donmuş bamyayı ekle. Çözdürme; limon sünmesini azaltır.",
-    "Karıştırmadan, tencereyi sallayarak 18-20 dakika pişir. 10 dakika kapalı dinlendir."
+    "Eti hazırla: {kuzu-kusbasi} kuzu kuşbaşıyı dolaptan şimdi çıkar, yıkama; tezgâhta bekletmek gerekmez. 3 cm'den iri parçaları ikiye böl. Kâğıt havluyla her yanını kurula; ıslak et kızarmaz, su salar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı doğra: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {donuk-bamya} donuk bamyayı buzluktan çıkarma; çözülünce içindeki sünen özsuyu akar. Isıtıcıda su kaynat.",
+    "Eti kızart: Geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti tek sıra yay, 3 dakika oynatma, çevirip 5 dakika daha kızart. Et su salarsa suyu uçana kadar bekle; kahverengi kabuk oluşmadan soğana geçme.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı ekle, 4 dakika şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını koy, 1 dakika ez. Dibe yapışan tortuyu kaşıkla kazı.",
+    "Eti yumuşat: {su:400} sıcak suyu dök, kaynayınca ateşi kısığa al, kapağı kapat. 45 dakika pişir. Bu süre bamyasız geçer, çünkü bamya 20 dakikada pişer, kuzu bir saatten uzun ister. 25. dakikada bak; su etin yarısından aşağıdaysa yarım su bardağı sıcak su ekle.",
+    "Domatesi ve limonu ekle: Et pişerken {domates} domatesi rendele, kabuğunu at. Ete domatesi, {limon-suyu} limon suyunu, {tuz:6} tuzu ve {karabiber:1} karabiberi kat, bir kez karıştır, 3 dakika kaynat. Asit bamyanın sünmesini azaltır; bu yüzden limon bamyadan önce girer.",
+    "Bamyayı pişir: Donuk bamyayı üstüne yay, sosa hafifçe bastır, orta ateşte yeniden kaynat. Ateşi kısığa al, kapağı aralık 18–20 dakika pişir. Kaşık sokma; karıştırman gerekince tencereyi kulplarından tutup salla. Ezilen bamya özsuyunu bırakır, yemek sünmeye başlar.",
+    "Kontrol et, dinlendir: Bir parça kuzuyu çatalla böl, direnmeden ayrılmalı. Bamya yumuşak ama bütün olmalı. Et sertse 10 dakika daha tut. Ocağı kapat, kapağı kapalı 5 dakika beklet. Geniş kaşıkla alttan alıp tabağa koy, ekşili suyunu gezdir."
+  ],
+  "puf": [
+    "Et hazır olmadan bamyayı ekleme. Sonradan uzayan pişme bamyayı eritir; geri dönüşü yoktur.",
+    "Yemek yine de sündüyse kapağı aç, orta ateşte karıştırmadan 3–4 dakika kaynat ve birkaç damla daha limon sık.",
+    "Taze bamya kullanırsan sapını külah gibi yont, içini delme. Delinen bamya bütün özsuyunu sosa bırakır.",
+    "Saklama: Dolapta 3 gün durur. Isıtırken karıştırma, kısık ateşte kapağı kapalı, dumanı tütene kadar beklet."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı fasulye.",
-  "sure": 23,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; fasulyeyi en üste koy. Elinle katlayıp ye."
+    "Fasulyeyi durula: {fasulye-konserve} konserve kuru fasulyeyi süzgeçte, köpük bitene kadar soğuk suyla durula. Silkele, kâğıt havluya yayıp kurula. Islak fasulye tavada kızarmaz, zarı soyulup bulamaca döner.",
+    "Lahanayı yumuşat: {kirmizi-lahana} kırmızı lahanayı kökünden ayırıp olabildiğince ince kıy. {limon-suyu:9} limon suyu ve {tuz:0.5} tuzla 1 dakika ov, kâsede bırak. Sen kalanı hazırlarken 10 dakikada yumuşar ve hafifçe ekşir.",
+    "Marulu ve mısırı hazırla: {marul} marulun göbeğe yakın, kıvrık yapraklarından 4–5 tane ayır; yıka, iki yüzünü kâğıt havluyla kurula. {misir-konserve} konserve mısırı durulayıp süz.",
+    "Avokado sosunu yap: {avokado} avokadoyu çatalla ez, {yogurt} yoğurdu, {limon-suyu:9} limon suyunu ve {tuz:0.5} tuzu kat, pürüzsüz olana kadar karıştır. Fasulye tok ve kuru bir tanedir; bu sos lokmayı ıslatır. Dolaba koy, soğuk kalsın.",
+    "Kimyonu yağda aç: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca {kimyon} kimyonu at ve kokusu çıkana kadar 20–30 saniye karıştır. Rengi koyulaşmadan bir sonraki adıma geç.",
+    "Fasulyeyi kızart: Fasulyeyi tavaya tek sıra yay, 2 dakika dokunma, sonra sallayarak 2–3 dakika daha pişir. Zarları yer yer çatlayıp kahverengi lekeler oluşunca tamamdır. Dumanı tütmeli, ortası da sıcak olmalı.",
+    "Üçte birini ez: Ateşi kıs, fasulyenin üçte birini tavada tahta kaşığın sırtıyla ez; metal çatal kaplamayı çizer. {su:30} su ekle, 1 dakika karıştır; ezilen kısım bütün taneleri birbirine bağlar. Tadına bak, konserve tuzluysa ekleme, değilse bir tutam tuz at. Ocaktan alıp 2 dakika ılıt.",
+    "Tacoları doldur: Yaprakları tabağa diz, içlerine önce sosu sür. Lahananın suyunu sıkıp mısırla birlikte paylaştır, üstüne ılık fasulyeyi kaşıkla. İki kenarı ortada buluşturup katla, eğmeden ye."
+  ],
+  "puf": [
+    "Bütün bırakılan fasulye katlanan yapraktan yuvarlanıp düşer. Bir kısmını ezmek, malzemeyi yaprağın içinde tutan harçtır.",
+    "Fasulye tavaya yapıştıysa kazıma. Bir kaşık su at, 20 saniye bekle; dibindeki kabuk yumuşayıp harca karışır.",
+    "Avokado sertse ezilmez. Seçerken sap dibine hafifçe bas; içe göçüyorsa olgundur. Sert olanı kâğıt torbada, oda sıcaklığında 1–2 gün beklet.",
+    "Saklama: Fasulye kapaklı kapta dolapta 3 gün durur, tavada bir kaşık suyla ısıtılır. Marulu ve sosu yiyeceğin gün hazırla."
   ]
 }

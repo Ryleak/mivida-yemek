@@ -1,7 +1,7 @@
 {
   "ad": "Ispanak dolgulu hindi katlama",
   "ozet": "İçi mantar ve ıspanak dolu ince hindi.",
-  "sure": 24,
+  "sure": 27,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -25,10 +25,17 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıka ve kurut. Mantarları ince kıy. Yağın yarısıyla tavada mantarın suyunu çektir, ıspanağı ekle.",
-    "İç malzemeyi temiz bir tabağa al. Hindiyi ince iki filetoya ayır. Gerekirse iki yağlı kâğıt arasında hafifçe incelt.",
-    "Kalan yağla filetoları tavada iki taraflı pişir. İç sıcaklık 74 °C’ye gelsin.",
-    "Pişmiş filetonun bir yarısına mantar ve ıspanağı koy, diğer yarısını üstüne katla.",
-    "Kapağı kapatıp bir dakika dinlendir. Artan iç harcı yanında sun."
+    "Ispanağı ve mantarı hazırla: {ispanak} ıspanağın köklerini kes, yapraklarını bol soğuk suda iki kez çalkala. Toprak dibe çöker; yaprakları sudan elinle kaldırarak al. Süz, avucunda sıkıp suyunu gider, iri doğra. {mantar} mantarı nemli bezle sil, yarım santimden küçük küp doğra. İri parça, katlanan etin arasından taşar.",
+    "Hindiyi incelt: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Elini üstüne düz bastır, bıçağı tezgâha paralel tutarak iki ince dilime ayır. Dilimleri iki yağlı kâğıdın arasına koy, merdaneyle ya da küçük bir tencerenin altıyla vurup yarım santime indir; kalın kalan et katlanırken yarılır. {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi iki yüzüne serp. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "İç harcı kavur: 28 cm'lik kapaklı yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:2} zeytinyağını koy, mantarı yay. Ateşi orta-yükseğe çıkar, 5 dakika pişir, arada bir karıştır. Mantar önce su salar; suyu uçup kenarları kahverengi olunca ıspanağı ve {tuz:1} tuzu ekle. 1–2 dakika, yaprak sönüp dipte su kalmayana kadar çevir. Temiz bir tabağa al.",
+    "İlk yüzü kızart: Tavayı kâğıt havluyla sil, orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi:4} zeytinyağını tabana yay. Yağ dalgalanınca iki dilimi yan yana koy, 2 dakika oynatma. Kenarları beyazlayıp altı altın rengi olunca çevir.",
+    "Doldur ve katla: Çevirir çevirmez ateşi ortaya indir. Harcı her dilimin yalnız bir yarısına paylaştır, kenarda bir parmak boşluk bırak. 1 dakika sonra boş yarıyı spatulayla harcın üstüne kapat, hafifçe bastır. Tavanın kapağını kapat, 2 dakika pişir; katlamaları çevir, 2 dakika daha tut.",
+    "Kontrol et, dinlendir: Katlamanın en kalın yerine küçük bir kesik at. Et baştan başa beyaz, suyu berrak olmalı (74 °C); pembe yer varsa kapağı kapatıp 1 dakika daha pişir. Tabağa al, 2 dakika beklet ki suyu kesince akmasın. Taşan harcı yanına koy, tavada kalan suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Eti tam pişmeden katlamanın nedeni esnekliğidir. Sonuna kadar pişmiş göğüs sertleşir, bükülünce ortadan kırılır.",
+    "Harç sulu kalırsa et kızarmaz, haşlanır. Tabakta su biriktiyse harcı doldurmadan önce kaşıkla bastırıp süz.",
+    "Katlarken et yarılırsa bozulmuş sayılmaz: yarık yeri üste getir, kapağı kapat, öyle bitir. Bir dahakine dilimi biraz daha ince döv.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

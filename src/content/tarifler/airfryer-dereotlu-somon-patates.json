@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Somonu ekle, üst üste gelmesin. 10 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Cihazı ısıt, patatesi doğra: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. Bu sırada {patates} patatesi soy, 2 cm'lik küpler doğra. Küpleri soğuk suda çalkala, süz ve kâğıt havluyla her yanını kurula. Yüzeydeki nişasta ve su kalırsa patates kızarmak yerine birbirine yapışır.",
+    "Patatesi önce pişir: Küpleri {zeytinyagi:5} zeytinyağı ve {tuz:1.5} tuzla bir kapta karıştır. Isınan sepete tek sıra yay, 200 derecede 10 dakika pişir; 5. dakikada sepeti bir kez salla. Süre dolunca köşeleri hafif sararır, içi hâlâ biraz diridir. Somondan geç piştiği için önden girer.",
+    "Somonu hazırla: Patates pişerken {somon} somonu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Parmağını kalın yerinde gezdir; ucu gelen kılçığı cımbızla, yattığı yöne doğru çek. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Dereotu karışımını sür: {sarimsak} sarımsağı ez, {dereotu:4} dereotunu ince kıy. İkisini {zeytinyagi:6} zeytinyağı, {limon-suyu} limon suyu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır. Somonun üstüne ve yanlarına sür, derisine sürme. Patatesin süresi dolana kadar beklemesi yeter, ayrıca bekletme.",
+    "Birlikte pişir: Isıyı 190 dereceye indir. Patatesleri kenarlara it, somonu ortaya, derili yüzü alta gelecek biçimde koy. 9–10 dakika pişir. 5. dakikada yalnız patatesleri maşayla karıştır, balığı oynatma; yarı pişmiş somon kırılır.",
+    "Piştiğini anla: Somonun en kalın yerine çatal batırıp hafifçe çevir. Yaprak yaprak ayrılıyor, ortası cam gibi değil mat pembe görünüyorsa hazırdır (63 °C). Patatese bıçak direnmeden girmeli. Yalnız patates sertse somonu al, patatesi 3 dakika daha pişir.",
+    "Tabağa al: Somonu geniş spatulayla altından kaldır; derisi sepete yapıştıysa eti derinin üstünden sıyır. Patatesi yanına koy. {dereotu:2} dereotunu kıyıp ikisinin üstüne serp; pişmeyen dereotu taze kokusunu korur."
+  ],
+  "puf": [
+    "Somonun yanlarından beyaz pıhtı çıkarsa bozulmamıştır, ısı yüksek gelmiştir. Bir dahaki sefere süreyi 1 dakika kısalt.",
+    "Kuyruk tarafı ince parça 7–8 dakikada pişer. Patatesin son 8 dakikası kaldığında koy ki kurumasın.",
+    "Sarımsağı dereotu ve yağın içinde bırak, üste ayrıca serpme. Açıkta kalan sarımsak 190 derecede kararır ve acılaşır.",
+    "Saklama: Somon kapaklı kapta dolapta 2 gün durur. Soğuk olarak didikleyip ye ya da airfryer'da 160 derecede 4–5 dakika, dumanı tütene kadar ısıt."
   ]
 }

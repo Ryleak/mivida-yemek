@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, yumurta, yenibahar ve tuzu 3 dakika yoğur. Misketten biraz büyük toplar yap.",
-    "Tavada tereyağını orta ateşte erit. Köfteleri sallayarak 10 dakika, her yanı kızarana kadar pişir, tabağa al.",
-    "Kalan yağa unu ekle, 1 dakika çevir. 1 su bardağı suyu çırparak kat, 3 dakika kaynat.",
-    "Kremayı ve hardalı ekle. Köfteleri geri koy, kısık ateşte 5 dakika pişir. Birini kes: içi pembe olmamalı."
+    "Harcı yoğur: {sogan} soğanı soy, ince rendele, avucunda sıkıp suyunu at. {kiyma} kıymayı dolaptan şimdi çıkar, geniş kaba koy. Soğanı, {galeta-unu} galeta ununu, {yumurta} yumurtayı, {yenibahar} yenibaharı, {tuz:4} tuzu ve {karabiber:0.5} karabiberi ekle. 3 dakika yoğur; harç kaptan ayrılıp tek parça olmalı.",
+    "Küçük toplar yap: Elini suyla ıslat. Harçtan parça kopar, avucunda yuvarla, 3,5 cm çapında yaklaşık 24 top yap. Boyları eşit olsun; küçükler kururken büyüklerin içi çiğ kalmasın. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Köfteleri kızart: Son topları yuvarlarken 28 cm'lik kapaklı yapışmaz tavayı orta ateşte 2 dakika ısıt, {tereyagi} tereyağını erit. Köpüğü inince köfteleri tek kat diz. 3 dakika oynatma, sonra tavayı sallayarak ve çevirerek 5 dakika daha pişir. Her yanı kahverengi olunca tabağa al; içi sosta pişecek.",
+    "Unu kavur: Tavada 1 yemek kaşığı kadar yağ kalsın, fazlasını kaşıkla al. Ateşi kısık-ortaya indir, {un} unu serp, 1 dakika karıştır. Un hafif sararıp kokusu değişince yeter; esmerleşirse sosu koyulaştırma gücü azalır.",
+    "Sosu kur: {su:200} sıcak suyu üç seferde dök, her seferinde çırpma teliyle topağı aç. Dipteki kahverengi tortuyu kazı, sosun rengi ve tadı oradan gelir. Orta ateşte 2 dakika kaynat; kaşığın sırtını ince bir kat kaplamalı.",
+    "Kremayı kat, köfteleri pişir: Ateşi kısığa indir, {krema} kremayı, {hardal} hardalı ve {tuz:1} tuzu karıştır. Köfteleri biriken suyuyla geri koy, kapağı aralık bırak, 5 dakika pişir, bir kez çevir. Sos yalnız kenardan kıpırdamalı; fokur fokur kaynarsa krema kesilir.",
+    "Kontrol et, tabağa al: En büyük köfteyi ortadan böl. İçinde pembelik olmamalı (71 °C); pembeyse 2 dakika daha tut. Sos koyuysa 2 kaşık sıcak su kat, suluysa kapağı açıp 1 dakika pişir. Ocağı kapat, 2 dakika beklet, köfteleri sosuyla derin tabağa al."
+  ],
+  "puf": [
+    "Topaklanan sosu atma. Tavayı ocaktan çek, çırpma teliyle hızla çırp, inatçı topağı kaşığın sırtıyla tavanın kenarında ez.",
+    "Krema kesilip yağı ayrıldıysa ateşi kapat, 2 kaşık soğuk su ekle ve çırp. Çoğu zaman yeniden birleşir.",
+    "Köfteler tavaya sığmıyorsa iki seferde kızart. Birbirine değen köfte kızarmaz, kendi buharında grileşir.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Kısık ateşte 2–3 kaşık suyla, kaynatmadan, dumanı tütene kadar ısıt."
   ]
 }

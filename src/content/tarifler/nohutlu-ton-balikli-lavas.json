@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka, çatalla iri iri ez.",
-    "Süzülmüş ton balığını, limonu, kimyonu ve tuzu ekle, karıştır.",
-    "Domatesi ince dilimle, çekirdeğini al; dürümü ıslatmasın.",
-    "Lavaşın alt üçte birine harcı ve domatesi yay, altını içe katla, sıkıca sar.",
-    "Hemen yemeyeceksen kâğıda sarıp dolapta tut, aynı gün ye."
+    "Balığı süz: Konserve ton balığını süzgece dök, çatalla bastırarak suyunu ya da yağını akıt. Süzülmüş {ton-baligi} ton balığı lazım. Dürümü en çok bozan şey ıslak harçtır, bu yüzden en baştan süzülmeye bırak.",
+    "Nohudu ez: {haslanmis-nohut} haşlanmış nohudu ikinci bir süzgeçte ya da aynı süzgecin boş yanında soğuk suyla durula. Bir kapta {su:15} su ile çatalla ez. Yarısı püre, yarısı iri parça olsun; püre balığı tutar, iri parça dişe gelir.",
+    "Harcı karıştır: Ezilen nohuda {limon-suyu} limon suyunu, {kimyon} kimyonu, {tuz:0.5} tuzu ve {karabiber:0.3} karabiberi kat. Ton balığını ekle, çatalla iri iri dağıt. Kaşığın tersiyle bastırınca harç bir arada durmalı; dağılıyorsa bir tatlı kaşığı su daha ver.",
+    "Domatesi hazırla: {domates} domatesi yıka, ikiye böl, sulu çekirdeğini kaşıkla al. Etini yarım santimlik şeritler hâlinde kes, kâğıt havluya bir kez bastır.",
+    "Lavaşı yumuşat: {lavas} lavaşı tezgâha ser. Kenarı bükünce çatlıyorsa ıslak elini üstüne gezdir, temiz bir havluyla örtüp 1 dakika beklet. Yumuşak ve taze lavaşta buna gerek yok.",
+    "Doldur: Harcı lavaşın sana yakın üçte birine, 5 cm genişliğinde bir şerit olarak yay. İki yanda üçer santim boşluk bırak. Domatesi harcın üstüne diz; doğrudan lavaşa değerse o nokta ıslanıp yırtılır.",
+    "Sar, ye: Yan kenarları içeri katla. Yakın kenarı harcın üstünden aşır, parmaklarınla geriye çekip sıkılaştır, sona kadar yuvarla. Birleşme yeri altta 1 dakika dursun, yapışır. Ortadan verev kes, soğuk ye."
+  ],
+  "puf": [
+    "Nohut taneleri lavaşı deliyorsa az ezilmiştir. Harcı kaba geri al, çatalla birkaç kez daha bastır.",
+    "Kimyon nohudun ağır kokusunu hafifletir. Baharatı limonla ıslatınca kokusu çabuk çıkar, kuru serpilen kimyon ağızda tozlu kalır.",
+    "Yanında götüreceksen dürümü pişirme kâğıdına sıkıca sar, soğuk çantada taşı ve aynı gün ye.",
+    "Harcı önceden yapabilirsin; kapaklı kapta dolapta 1 gün durur. Domatesi ve lavaşı yiyeceğin zaman ekle."
   ]
 }

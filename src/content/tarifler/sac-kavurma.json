@@ -1,7 +1,7 @@
 {
   "ad": "Sac kavurma",
   "ozet": "İnce doğranmış et, kızgın tava.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Eti liflerine dik yönde yarım santim şerit kes, kurula. Soğanı yarım ay, biberi iri doğra.",
-    "En geniş tavanı yüksek ateşte 3 dakika ısıt, yağın yarısını koy. Eti iki seferde, her seferinde 2-3 dakika kızartıp tabağa al.",
-    "Kalan yağda soğanı ve biberi 4 dakika çevir. Domatesi ekle, 3 dakika pişir.",
-    "Eti suyuyla geri koy, kekik, pul biber ve tuz ekle, 1 dakika çevirip hemen al; beklerse sertleşir."
+    "Eti doğra: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar, yıkama. Sinirini ayır, 1 cm'lik küçük küpler doğra; küçük parça kızgın sacda birkaç dakikada pişer ve sertleşmez. Kâğıt havluyla kurula, sebzeyi hazırlarken üstü kapalı tezgâhta beklet. Vaktin yoksa doğrar doğramaz pişirebilirsin. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı ve biberi doğra: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {biber} yeşil biberin çekirdeğini çıkar, 2 cm'lik parçalara böl. Kâğıt havluyla kurula, ıslak biber kızarmaz.",
+    "Sacı kızdır: Soğanı doğrarken sacı ya da 30 cm'lik döküm veya çelik tavayı boşken yüksek ateşte 3 dakika ısıt. Bir damla su boncuk gibi yuvarlanmalı. {zeytinyagi:5} zeytinyağını koy, tabana yay; dalgalanınca hazırdır, duman çıkarsa birkaç saniye ateşten çek.",
+    "Eti iki partide kavur: Etin yarısını tek sıra yay, 2 dakika hiç karıştırma. Altı kahverengi olunca çevirerek 1–2 dakika daha kavur, tabağa al. Kalan yarıyı aynı biçimde pişir. Et dokunmadan dururken {domates} domatesi soy, 1 cm'lik küp doğra, suyunu da sakla. Tavada su birikirse ateş düşük kalmıştır; yüksekte tut, su uçup et cızırdayana kadar bekle.",
+    "Soğanı ve biberi çevir: Ateşi orta-yüksek yap, {zeytinyagi:5} zeytinyağını, soğanı ve biberi koy. 4–5 dakika çevir; soğanın ucu kızarsın, biber yumuşasın ama dağılmasın. Sebzenin nemiyle tavanın dibindeki tortuyu kazı, kavurmanın tadı oradadır.",
+    "Domatesi ekle: Domatesi suyuyla koy, 3–4 dakika, ezilip suyunu çekene kadar açıkta pişir. Kavurma sulu olmaz; kaşığı çekince dipte su birikmemeli. {kekik} kekiği avucunda ovarak, {pul-biber} pul biberi ve {karabiber:1} karabiberi ekle, 30 saniye çevir.",
+    "Eti birleştir: Eti tabaktaki suyuyla geri koy, {tuz:5} tuzu serp, yüksek ateşte 1–2 dakika karıştır. En iri parçayı kes; içinde çiğ kırmızılık kalmamış, eti yumuşak olmalı (63 °C). Ocağı kapat, 2 dakika tavada dinlendir. Tavayı altlık üstünde sofraya koy, sıcak sacdan ye."
+  ],
+  "puf": [
+    "Tuz en sonda. Baştan tuzlanan küçük et suyunu bırakır, kavrulmaz haşlanır.",
+    "Et sertleştiyse fazla kalmıştır: 3 kaşık sıcak su ekle, kapağı kapat, en kısık ateşte 20–25 dakika pişir. Bu kez yumuşayana kadar beklemen gerekir.",
+    "Bu tarif biftek gibi yumuşak et içindir. Kuşbaşıyla yaparsan et ayrı tencerede bir saatten uzun pişmek ister, bu sürede çiğnenmez.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada orta ateşte, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer patlıcan pizza",
   "ozet": "Hamur yerine patlıcan dilimi.",
-  "sure": 20,
+  "sure": 24,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Patlıcanı 1 santim kalınlıkta yuvarlak dilimle, iki yüzüne yağ sür, hafif tuzla.",
-    "Dilimleri tek kat diz, 10 dakika pişir, 6. dakikada çevir. Çatal kolayca girmeli; sığmazsa iki dilim azalt.",
-    "Her dilime domates sosu sür, mozzarellayı koy, parmesan ve fesleğeni serp. Rendelenmiş peyniri bastır, uçmasın.",
-    "180 derecede 4 dakika, peynir eriyip benek benek kızarana kadar pişir. Spatulayla al."
+    "Patlıcanı dilimle: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. {patlican} patlıcanı yıka, kurula, iki ucunu kes. Soymadan 1,5 cm kalınlığında yuvarlak dilimle; kabuk dilimi bir arada tutar. İncesi pizza tabanı olamaz, peynirin altında çöker.",
+    "Yağla, tuzla: {zeytinyagi} zeytinyağını fırçayla dilimlerin iki yüzüne sür. Şişeden dökme; patlıcan yağı düştüğü yerde sünger gibi içer, öteki dilimlere kalmaz. {tuz:2} tuzu serp. Tuzlayıp bekletmek gerekmez, dilimler sepette suyunu verir.",
+    "Patlıcanı pişir: Dilimleri tek kat diz. Sepetin 25 cm'den küçükse iki seferde pişir, süreye 12 dakika ekle. 200 derecede 8 dakika pişir, maşayla çevir, 5 dakika daha tut. İki yüzü kahverengi olmalı, ortasına çatal direnmeden girmeli. Süngerimsi geliyorsa 2–3 dakika daha pişir.",
+    "Peyniri hazırla: Bu sırada {mozzarella} mozzarellayı yarım santim kalınlığında dilimle, kâğıt havluya yatırıp suyunu al. Rende mozzarella kullanıyorsan kurulaman gerekmez. {domates-sosu} domates sosuna {kuru-feslegen} kuru fesleğeni karıştır; sosun içinde nemlenir, kokusunu bırakır.",
+    "Üstünü kur: Sepeti çek, dilimleri yerinde bırak. Her birine bir tatlı kaşığı kadar sos sür, kenarda yarım santim boşluk kalsın. Mozzarellayı üstüne koyup parmağınla bastır, {parmesan} parmesanı en üste serp. Sepet sıcaktır, elini kenara değdirme.",
+    "Peyniri erit: Isıyı 180 dereceye indir, 4 dakika pişir. Mozzarella tümüyle erimeli, parmesan benek benek kızarmalı. Peynir erimiş ama solgunsa 1 dakika daha ver; daha uzun tutarsan yağı ayrılır, lastik gibi çeker.",
+    "Tabağa al: Cihazı kapat, dilimleri sepette 1 dakika beklet; peynir tutunur. Geniş spatulayı altına sokup birer birer kaldır, tabağa yan yana diz. Üst üste koyma, peynirleri birbirine yapışır."
+  ],
+  "puf": [
+    "Patlıcan peynirden önce tam pişmelidir. Üstü kapandıktan sonra 4 dakikada yumuşamaz, çiğ patlıcan ağızda acı ve süngerimsi kalır.",
+    "Sosu çok koyarsan dilim sulanır ve spatulada kırılır. Artan sosu yanında ver, banarak ye.",
+    "Çekirdeği iri ve koyu patlıcan acı olabilir. Dilimleri tuzlu suda 10 dakika bekletip çok sıkı kurula.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. 170 derecede 4–5 dakika, peynir yeniden yumuşayana kadar ısıt."
   ]
 }

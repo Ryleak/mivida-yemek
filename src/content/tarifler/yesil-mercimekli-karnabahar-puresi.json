@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli karnabahar püresi",
   "ozet": "Patatessiz, kremamsı karnabahar püresi ve yeşil mercimek.",
-  "sure": 21,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, mercimeği içine al. Cevizi üstüne kır."
+    "Mercimeği süz: Isıtıcıda su kaynat. {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgeçte soğuk suyla durula, silkele, kâğıt havluya yay. Mercimeği kendin haşlayacaksan 25–30 dakika önce başla ve taneler dağılmadan süz.",
+    "Karnabaharı doğra: {karnabahar} karnabaharı yıka, küçük çiçeklere ayır. Sapının sert dış kısmını soy, içini yarım santim kalınlığında dilimle. {yogurt} yoğurdu da dolaptan şimdi çıkar; buz gibi yoğurt püreyi anında soğutur.",
+    "Karnabaharı pişir: Küçük tencereye karnabaharı, {su:300} kaynar suyu ve {tuz:2} tuzu koy, kapağı kapat. Orta ateşte 10 dakika pişir. Su biterse yarım çay bardağı sıcak su ekle, tencere kuru kalırsa dibi yanar. Çiçekler çatalla bastırınca ezilmeli.",
+    "Mercimeği çevir: Karnabahar pişerken 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Mercimeği yay, 1 dakika oynatma, sonra 3 dakika tavayı sallayarak çevir. Üstü matlaşıp taneler ayrılınca {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye karıştır.",
+    "Limonla aç: Ocağı kapat. {limon-suyu} limon suyunu mercimeğe dök, bir kez çevir ve tavanın kapağını kapat. Mercimek bu yemekte çıtır değil nemli olmalı; kapağın altında sıcak bekler.",
+    "Püreyi ez: Karnabaharı süz, tencereye geri koy, kısık ateşte 1 dakika sallayarak kurut. Ocağı kapat, {tereyagi} tereyağını ekleyip ez. Yoğurdu ve {karabiber} karabiberi kat, pürüzsüz olana kadar karıştır. Kaşığın izi pürenin üstünde kalıyorsa kıvamı tamamdır.",
+    "Tabağa al: Püreyi tabağa yay, ortasına kaşıkla geniş bir çukur aç. Mercimeği limonlu suyuyla içine dök. {ceviz} cevizi iri kırıp üstüne serp. Kenardan ortaya doğru, her kaşıkta ikisini birlikte alarak ye."
+  ],
+  "puf": [
+    "Bu tabakta tuz iki yerden gelir: haşlama suyu ve mercimek. Birleştirmeden önce ikisini de ayrı ayrı tat.",
+    "Mercimek tavaya yapışıyorsa ıslak girmiştir. 1 dakika dokunma, suyu uçunca kendiliğinden bırakır; kazırsan ezilir.",
+    "Ceviz acıysa bayatlamıştır, bütün tabağı bozar. Serpmeden önce bir parça tat.",
+    "Saklama: Püre ve mercimek ayrı kapaklı kaplarda dolapta 3 gün durur. İkisini de 1 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Patates sulusu",
   "ozet": "Evde bir şey yokken.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,10 +28,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra, patatesi 2 cm'lik küpler doğra.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
-    "Salçayı ve pul biberi ekle, 1 dakika kokusu çıkana kadar karıştır.",
-    "Patatesi ekle, 2 dakika çevir. Üstünü geçecek kadar sıcak su ve tuzu koy.",
-    "Kaynayınca kapağı aralık, kısık ateşte 16 dakika, patates çatalla deliniyor olana kadar pişir."
+    "Soğanı ocağa koy: {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küp kes. 22–24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. Ateşi kısık-ortaya al; patatesi soyarken 5–6 dakikada kendi hâlinde yumuşasın, iki kez karıştır.",
+    "Patatesi doğra: {patates} patatesi soy, gözlerini bıçak ucuyla çıkar, yıka. 2 cm'lik eş küpler doğra. Küçük parça dağılıp suyu bulandırır, büyük parça ortası sert kalır. Kâğıt havluyla suyunu al. Bu sırada ısıtıcıda su kaynat.",
+    "Salçayı kavur: Soğan şeffaflaşınca ateşi ortaya al, {domates-salcasi} domates salçasını dibe yay, 1–2 dakika ez. Yağ kızarıp çiğ salça kokusu gidince {pul-biber} pul biberi at, 15 saniye karıştır. Daha uzun kalırsa kararır.",
+    "Patatesi çevir: Patatesi ekle, 2 dakika karıştır; her küp kırmızıya bulansın. Salçalı yağla kaplanan patatesin dışı toparlanır, suda daha geç dağılır.",
+    "Suyu ekle: {su:500} sıcak suyu dök, {tuz:5} tuzu ve {karabiber:0.5} karabiberi at. Su patatesin üstünü ancak örtmeli. Dibini bir kez kazı, ateşi yükselt, fokurdamasını bekle.",
+    "Kısık ateşte pişir: Kaynayınca ateşi kısığa al, kapağı aralık bırak, 15–16 dakika pişir. Su hafifçe kıpırdasın; fokurdarsa küpler birbirine çarpıp ezilir. 10. dakikada bir kez yavaşça karıştır.",
+    "Suyunu koyulaştır: Bir küpe çatal batır; direnmeden girmeli ama küp ikiye ayrılmamalı. Üç dört parçayı tencerenin kenarında ezip karıştır. Patatesin nişastası suyu 1 dakikada bağlar, yemek sulu ama çorba gibi değil, kaşığa tutunan kıvamda olur.",
+    "Tat ve dinlendir: Tuzuna bak; patates tuzu çok çeker, eksikse bir tutam daha at. Ocağı kapat, sofrayı kurarken kapağı kapalı 2 dakika bekle. Derin tabağa önce patatesi, sonra suyunu kepçeyle koy."
+  ],
+  "puf": [
+    "Patates eriyip dağıldıysa türü unludur. Sarı, sert etli, kızartmalık olmayan patates sulu yemekte biçimini korur.",
+    "Soğuk su dökersen kaynama durur, patatesin dışı yumuşarken içi sert kalır. Isıtıcıda kaynat, öyle ekle.",
+    "Soyduğun patates bekleyecekse soğuk suyun içinde tut, kararmaz. Tencereye girmeden kurula.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, suyunu çeker. Yarım çay bardağı sıcak suyla, dumanı tütene kadar ısıt. Dondurma, patates süngerleşir."
   ]
 }

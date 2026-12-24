@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu mısırlı tortilla",
   "ozet": "Peynirli, dışı çıtır.",
-  "sure": 15,
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu küçük doğra, kurula. Biberi ince doğra, mısırı süz, cheddarı rendele.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu 5 dakika kızart. Biber, mısır, baharat ve tuzu ekle, 2 dakika çevir. Tavuk tam beyaz olmalı.",
-    "Tortillanın yarısına peynirin yarısını, harcı, kalan peyniri koy, katla.",
-    "Orta ateşte bastırarak her yüzünü 2 dakika kızart, üçgen kes."
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1 cm'lik küçük küpler doğra; iri parça tortillayı deler ve katlanmasını engeller. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay, ateşi orta-yükseğe çıkar.",
+    "Tavuğu kızart: Küpleri tek sıra yay, 2 dakika oynatma, sonra 2–3 dakika çevir. Bu arada {kapya-biber} kapya biberi yarım santimlik küp doğra, {misir-konserve} konserve mısırı süzüp durula ve kâğıt havluda kurula, {cheddar} cheddarı rendenin iri tarafıyla rendele.",
+    "Harcı bitir: Ateşi ortaya indir. Biberi ve mısırı ekle, 2 dakika çevir. {kimyon} kimyonu, {kirmizi-toz-biber} kırmızı toz biberi, {tuz:1} tuzu ve {karabiber:0.3} karabiberi at, 20 saniye karıştır. En iri tavuğu böl; içi bembeyaz olmalı (74 °C). Harçta su kalmasın, kâseye al.",
+    "Doldur: {tortilla} tortillayı tahtaya ser. Yarısına, kenarda 1 cm boş bırakarak peynirin yarısını serp. Üstüne harcı ince bir kat yay, kalan peyniri dök, boş yarıyı üstüne katla. Peynir altta ve üstte olunca eriyip iki yüzü harca yapıştırır.",
+    "Çıtırlat: Tavayı kâğıt havluyla sil, kısık-orta ateşe koy, yağ ekleme. Tortillayı yatır, spatulayla hafif bastırarak 2 dakika kızart. Altında altın rengi benekler oluşunca açık ağzını yukarıda tutup dikkatle çevir, 2 dakika daha kızart. Peynir kenardan sızmaya başlamalı.",
+    "Dinlendir ve kes: Tahtaya al, 1 dakika bekle; hemen kesersen erimiş peynir harcı dışarı akıtır. Keskin bıçakla üç üçgene böl, sıcakken ye."
+  ],
+  "puf": [
+    "Dışı kızardı ama peynir erimediyse ateş yüksektir. Ateşi kıs, tavanın kapağını 1 dakika kapat.",
+    "Tortillayı tıka basa doldurma. Harç arttıysa yanına koy; şişkin tortilla çevirirken açılır.",
+    "Peyniri paketten rendelenmiş alma; topaklanmasın diye tozlanmıştır, daha geç erir.",
+    "Saklama: Harcı kapaklı kapta dolapta 3 gün tut. Dolu tortillayı tavada kısık ateşte, yağsız, içi dumanı tütene kadar ısıt."
   ]
 }

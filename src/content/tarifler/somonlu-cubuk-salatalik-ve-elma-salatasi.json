@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu çubuk salatalık ve elma salatası",
   "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve somon.",
-  "sure": 24,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 9-11 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, somonu yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. O sırada somonu hazırla.",
+    "Somonu hazırla: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin üstünde gezdir, ucu gelen kılçıkları cımbızla eğimi yönünde çek. Kâğıt havluyla kurula. {zeytinyagi} zeytinyağını etin üstüne sür, {tuz:1} tuz ve {karabiber} karabiberi serp. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Somonu pişir: Sepete balıktan biraz geniş pişirme kâğıdı koy, somonu derisi altta yerleştir. 190 derecede 9–11 dakika pişir, çevirme. Üstü hafifçe kızarmalı, bastırınca kat kat açılmalı. En kalın yerini çatalla arala; yaprak yaprak ayrılıyor ve ortası koyu, parlak değil mat pembeyse pişmiştir (63 °C).",
+    "Çubukları kes: Balık pişerken {salatalik} salatalığı yıka, 6 cm'lik parçalara böl, boyuna 1 cm kalınlığında çubuklar yap. {elma} elmayı yıkayıp çekirdek evini çıkar, kabuğuyla aynı boyda kes. {limon-suyu:5} limon suyunu elmanın üstüne döküp karıştır, kararmasın.",
+    "Yoğurdu çırp: {dereotu} dereotunu yıkayıp kurula, ince kıy. {yogurt} yoğurdu, {limon-suyu:5} limon suyunu, dereotunu ve {tuz:0.5} tuzu kaşığın izi kalmayana kadar çırp. Somon yağlı bir balıktır, bu sosun ekşisi belirgin olmalı.",
+    "Bademi kır: {badem} bademi tahtada bıçağın yanıyla bastırıp iri parçalara böl. Toz hâline getirme; yumuşak balığın yanında dişe gelen tek kuru parça odur.",
+    "Somonu dinlendir: Somonu tabağa al, {limon-suyu:5} limon suyunu gezdir, 2 dakika beklet. Spatulayı etle derinin arasına sokarsan et deriden bütün olarak ayrılır; deri kâğıtta yumuşak kalır, istemezsen at.",
+    "Tabağa kur: Salatalık ve elmayı tabağın bir yanına yığ, somonu iri iki üç parçaya ayırıp yanına koy. Yoğurdu ikisinin arasına dök, bademi serp. Somon ılıkken, çubuklar soğukken ye."
+  ],
+  "puf": [
+    "Kuyruk tarafından ince bir parça aldıysan süreyi 7–8 dakikaya indir. Kalın sırt parçası 11 dakikayı bulur; saate değil ortasına bak.",
+    "Üstünde beyaz topaklar çıkması fazla ısındığını gösterir. Yenir, ama bir dahaki sefere 1–2 dakika erken bak.",
+    "Elma ve salatalığı önceden kesip dolapta 15 dakika soğutursan sıcak somonun yanında daha diri durur; şart değil.",
+    "Artan somon kapaklı kapta dolapta 1 gün durur. Soğuk ye; yeniden ısıtınca kokusu ağırlaşır ve kurur."
   ]
 }

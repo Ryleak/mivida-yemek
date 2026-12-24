@@ -4,6 +4,7 @@
   "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, yumurta şeritlerini içine al. Cevizi üstüne kır."
+    "Karnabaharı doğra: Isıtıcıda su kaynat. {karnabahar} karnabaharı yıka, çiçeklerini ceviz büyüklüğünde ayır, sapını yarım santim kalınlığında dilimle. {yogurt} yoğurdu dolaptan çıkar, tezgâhta ılısın.",
+    "Karnabaharı pişir: Küçük tencereye karnabaharı, {su:300} kaynar suyu ve {tuz:2} tuzu koy. Kapağı kapat, orta ateşte 10 dakika pişir. Çatal sapa direnmeden girdiğinde ve çiçekler dokununca dağıldığında hazırdır.",
+    "Yumurtayı çırp: Karnabahar ocağa girince {yumurta} yumurtayı dolaptan çıkar, bir kâseye kır. {yumurta-beyazi} yumurta beyazını, {karabiber:1} karabiberi ve {tuz:1} tuzu ekle. Çatalla 1 dakika, beyazla sarı tek renk olup köpürene kadar çırp.",
+    "Omleti pişir: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1 dakika ısıt, ateşi orta-kısığa indir, {zeytinyagi} zeytinyağını yay. Yumurtayı dök, 1 dakika kenarını spatulayla ortaya it. Kapağı kapat, 3–4 dakika pişir. Ortası parmağının altında yaylanmalı, akışkan yer kalmamalı (71 °C).",
+    "Şerit kes: Omleti tahtaya kaydır, 2 dakika beklet; buharı çıkınca kesilirken yırtılmaz. Gevşekçe rulo yap, parmak kalınlığında dilimle, şeritleri aç. Üstünü ters bir tabakla ört ki püre hazır olana kadar soğumasın.",
+    "Karnabaharı kurut: Karnabaharı süzgece al, silkele. Boş tencereye geri koy, kısık ateşte 1 dakika kapaksız sallayarak buharını uçur, ocağı kapat. Omlet de yumuşak olduğu için püre sulu kalırsa tabak bütünüyle dağılır.",
+    "Püreyi ez: {tereyagi} tereyağını ve {karabiber:1} karabiberi ekle, ezeceğiyle ya da çatalla 1–2 dakika ez. Yoğurdu kat, tahta kaşıkla parlak ve topaksız olana kadar karıştır. Koyuysa 1 kaşık sıcak su ekle. Tadına bak, tuzunu tamamla.",
+    "Tabağa al: Püreyi tabağa yay, ortasını çukurlaştır, yumurta şeritlerini içine kabarık yığ. {ceviz} cevizi iri kırıp üstüne serp. Ceviz bu tabağın tek çıtır parçasıdır, en son koy ki yumuşamasın."
+  ],
+  "puf": [
+    "Omletin altı kahverengi olduysa ateş yüksektir. Yumurta orta-kısık ateşte açık sarı kalır, tadı da yumuşak olur.",
+    "Yumurtayı pürenin içine çiğ karıştırma. Pürenin sıcağı onu güvenli dereceye getirmez, akışkan kalır.",
+    "Beyazı kendin ayırdıysan sarıları kapaklı kapta dolaba koy, 2 gün içinde kullan. Hazır kutu beyaz da olur.",
+    "Saklama: Omlet dolapta kapaklı kapta 1 gün, püre 3 gün durur. İkisini ayrı ayrı, ortası da dumanı tütene kadar ısıt."
   ]
 }

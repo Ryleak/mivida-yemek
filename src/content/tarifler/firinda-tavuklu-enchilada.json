@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Tavuğu 1 santimlik küp doğra; tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "Tavada yağı kızdır, tavuğu kimyon, paprika ve tuzla 6 dakika çevir. İçinde pembe yer kalmasın. Süzülmüş mısırı ve domates sosunun üçte birini kat.",
-    "Harcı tortillalara paylaştır, sıkı sar. Kapanış yeri alta gelecek şekilde küçük fırın kabına koy.",
-    "Kalan sosu üstüne sür, cheddarı rendele. 10-12 dakika, peynir kabarana kadar pişir.",
-    "2 dakika beklet, taze soğanı ince doğrayıp serp."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ısınır; iç harç o sırada tavada pişer. İki rulonun yan yana sıkışık sığacağı, 20 cm'lik küçük bir fırın kabı seç; aralarında boşluk kalırsa sos dibe akar.",
+    "Tavuğu küçük doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1 cm'lik küpler doğra; iri parça ruloyu delip yırtar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {misir-konserve} konserve mısırı süzgeçte durula, suyunu akıt.",
+    "Tavayı kızdır: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlanmalı. {zeytinyagi} zeytinyağını koy, yayılınca tavuğu tek sıra ekle. 2 dakika oynatma, altı renk alsın.",
+    "İç harcı pişir: Tavuğu karıştırarak 3 dakika daha pişir; dışında pembe yer kalmasın. {kimyon} kimyonu, {tatli-paprika} tatlı paprikayı ve {tuz:2} tuzu ekle, 30 saniye çevir. Mısırı ve {domates-sosu:50} domates sosunu kat, 1 dakika kaynat. Harç nemli olmalı, tabakta su bırakmamalı. Ateşi kapat.",
+    "Tortillayı sar: {tortilla} tortillayı kuru tavada yüzü 10 saniye ısıt; soğuk tortilla katlanırken çatlar. Harcı ikiye böl, ortaya kalın bir şerit gibi koy. Alt kenarı harcın üstüne kapat, sıkıca yuvarla. Kapanan kenarı alta gelecek biçimde kaba yerleştir, ağırlığı ruloyu kapalı tutar.",
+    "Sosla ve peynirle ört: {domates-sosu:100} domates sosunu ruloların üstüne, uçlarına kadar sür; sossuz kalan yer fırında kuruyup sertleşir. {cheddar} cheddar peynirini iri rendele, üstüne eşit serp.",
+    "Pişir, dinlendir: Orta rafta 10–12 dakika pişir; peynir erimiş, kabarcıklı ve yer yer kızarmış, sos kenarda fokurduyor olmalı. Harcın ortası dumanı tütecek kadar sıcak olmalı (74 °C). Kapta 2 dakika beklet, peynir oturur. {taze-sogan} taze soğanı yıka, ince doğra, serp. Ruloları geniş spatulayla tabağa al."
+  ],
+  "puf": [
+    "Rulo dolmuyor, açılıyorsa harcı fazla koymuşsundur. Artanı kaba, ruloların yanına yay; sosla birlikte o da pişer.",
+    "Tavuk tavada tam pişmeli. Fırındaki süre peyniri eritmek içindir, çiğ kalan eti pişirmeye güvenme.",
+    "Hazır domates sosu tuzluysa harçtaki tuzu yarıya indir; cheddar da tuz taşır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Üstüne folyo örtüp 180 derece fırında 12–15 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

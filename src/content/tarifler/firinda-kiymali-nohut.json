@@ -1,7 +1,7 @@
 {
   "ad": "Tepside çıtır kıyma ve nohut",
   "ozet": "Nohut kavrulur, yoğurtla serinler.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Nohudu süz, kağıt havluyla iyice kurula. Soğanı dilimle.",
-    "Nohudu, soğanı, yağı, kimyonun yarısını ve tuzu geniş tepside karıştır, 8 dakika pişir.",
-    "Kıymayı paprika, kalan kimyon ve tuzla karıştır, küçük parçalar halinde tepsiye dağıt.",
-    "12-14 dakika daha pişir, yarısında karıştır. Kıymada pembelik kalmasın. Yoğurt ve maydanozla ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 10 dakika ısınsın. Rafı ortaya tak. En geniş tepsini al, pişirme kâğıdı serme; nohut çıplak tepside daha iyi çıtırlaşır.",
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süzgece al, köpüğü gidene kadar durula. Temiz bir beze yay, üstünden ovarak kurula; kabuğu çıkanları at. Kuru nohut çıtır olur, ıslak nohut unlu kalır.",
+    "Soğanla harmanla: {kirmizi-sogan} kırmızı soğanı yarım santim kalınlığında yarım ay dilimle. Nohudu ve soğanı tepside {zeytinyagi} zeytinyağı, {kimyon:1.5} kimyon ve {tuz:1} tuzla karıştır, tek sıra yay.",
+    "Önce nohudu pişir: Tepsiyi fırına ver, 8 dakika pişir. Nohudun dışı kurur, soğanın kenarları renk almaya başlar.",
+    "Kıymayı baharatla: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {tatli-paprika} tatlı paprika, {kimyon:1.5} kimyon, {tuz:2.5} tuz ve {karabiber:0.5} karabiberle elinde 1 dakika karıştır. Uzun yoğurma; köfte değil, ufalanan parça istiyoruz.",
+    "Kıymayı dağıt: Tepsiyi çıkar, nohudu karıştır. Kıymadan 2 cm'lik parçalar kopar, nohudun arasına aralıklı bırak. Elini sıcak, köpüklü suyla yıka. 6 dakika pişir, spatulayla altını üstüne getir, 5–6 dakika daha pişir. Kıymanın kenarları koyu kahverengi, nohut sallanınca tıkırdar gibi olmalı.",
+    "Kontrol et, yoğurtla sun: En iri kıyma parçasını ikiye böl; içinde pembelik kalmamalı (71 °C). Pembeyse 2 dakika daha tut. {yogurt} yoğurdu {tuz:0.5} tuzla pürüzsüz çırp, tabağa yay. Üstüne tepsidekileri koy, yıkayıp kıydığın {maydanoz} maydanozu serp. Nohudun çıtırlığı gitmeden, hemen ye."
+  ],
+  "puf": [
+    "Tepsiyi iki kat doldurma. Kıyma su salar, nohut o suda haşlanır; tepsin küçükse iki tepsi kullan, yarıda raflarını değiştir.",
+    "Nohut patlayıp sıçrayabilir. Fırının kapağını açınca birkaç saniye bekle, yüzünü yaklaştırma.",
+    "Soğan erken kararıyorsa dilimler incedir. Onları kıymaların altına it, üstleri korunur.",
+    "Saklama: Yoğurdu ayrı tut. Kıymalı nohut dolapta 3 gün durur; kızgın tavada yağsız 4–5 dakikada yeniden çıtırlaşır."
   ]
 }

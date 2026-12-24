@@ -1,7 +1,7 @@
 {
   "ad": "Pastırmalı sıcak humus",
   "ozet": "Tereyağında pastırma, sıcak nohut ezmesi.",
-  "sure": 10,
+  "sure": 13,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, durula. Tahin, limon suyu, sarımsak, yoğurt ve tuzla robotta pürüzsüz çek; koyuysa 2 kaşık su kat.",
-    "Humusu tavada kısık ateşte 2 dakika, karıştırarak ısıt, tabağa yay.",
-    "Aynı tavada tereyağını erit, pastırmayı her yüzü 30 saniye çevir; fazlası kurutur.",
-    "Pul biberi ekle, hemen humusun üstüne dök."
+    "Nohudu sıcak suyla durula: {haslanmis-nohut} haşlanmış nohudu süz, süzgeçte sıcak musluk suyuyla 30 saniye yıka. Köpüğü ve kutunun tuzu gider. Ilık nohut soğuğundan daha pürüzsüz çekilir. Kolayca ayrılan kabukları at, hepsini soymakla uğraşma.",
+    "Tahinli tabanı çek: Robota {tahin} tahini, {limon-suyu} limon suyunu, soyulmuş {sarimsak} sarımsağı, {tuz:2} tuzu ve {su:45} sıcak suyu koy. 30 saniye çek. Tahin ilk anda koyulaşıp topaklanır, su karışınca açılıp rengi beyazlar.",
+    "Nohudu pürüzsüz çek: Nohudu ekle, 2 dakika çek. Yarısında durup kenara sıçrayanı spatulayla aşağı sıyır. {suzme-yogurt} süzme yoğurdu koy, 15 saniye daha çevir. Kaşıktan ağır ağır düşmeli; topak hâlinde duruyorsa 1–2 yemek kaşığı sıcak su kat.",
+    "Humusu ısıt: 26 cm'lik yapışmaz tavaya humusu koy, kısık ateşte 3 dakika, dibini sıyırarak durmadan karıştır. Kenarından buhar çıkınca ocaktan al. Fokurdatma; yoğurt kesilir, humus pütürlü olur.",
+    "Tabağa yay: Humusu iki tabağa böl, kaşığın sırtıyla ortasını çukurlaştırıp kenarını yükselt. Yağ bu çukurda toplanacak. Üstlerini birer tabakla kapat ki pastırma pişerken soğumasın. Tavayı kâğıt havluyla sil.",
+    "Pastırmayı çevir: Aynı tavada {tereyagi} tereyağını orta ateşte erit. Köpürünce {pastirma} pastırmayı tek sıra yay, her yüzünü 20–30 saniye tut. Kenarları kıvrılıp rengi koyulaşınca hemen humusun üstüne al; uzun kalırsa sertleşir ve tuzu öne çıkar.",
+    "Biberli yağı dök: Ocağı kapat, {pul-biber} pul biberi tavadaki sıcak yağa at, 10 saniye karıştır. Yağ kızarıp kokusu çıkınca kaşıkla humusun çukuruna gezdir. Bekletmeden, her kaşıkta pastırma ve yağ gelecek biçimde ye."
+  ],
+  "puf": [
+    "Pul biber ocak yanarken girerse birkaç saniyede kararır ve acılaşır. Tavanın kalan ısısı rengini çıkarmaya yeter.",
+    "Humus soğudukça katılaşır. Tavada sana biraz akıcı gelen kıvam tabakta tam yerini bulur.",
+    "Pastırmanın çemeni kalınsa bıçağın sırtıyla bir bölümünü sıyır. Kalın çemen tavada etten önce yanar.",
+    "Saklama: Pastırmasız humus kapaklı kapta dolapta 3 gün durur. Kısık ateşte 1–2 kaşık suyla ısıt, pastırmayı yiyeceğin zaman taze çevir."
   ]
 }

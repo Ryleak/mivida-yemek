@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer lorlu yumurtalı biber",
   "ozet": "Etsiz protein.",
-  "sure": 20,
+  "sure": 23,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Biberleri boyuna ikiye böl, çekirdeğini ve beyaz damarını al.",
-    "Loru çatalla ez, yumurtaları ve kekiği ekle, bir tutam tuzla karıştır.",
-    "Harcı biber yarımlarına doldur, rendelenmiş kaşarı serp.",
-    "Airfryer'ı 180 derecede ısıt, biberleri tek sıra diz.",
-    "13 dakika pişir. İç dokununca sallanmıyor ve tamamen katılaşmışsa hazır."
+    "Biberi hazırla: Airfryer'ı boş olarak 180 derecede 3 dakika çalıştır. {kapya-biber} kapya biberi yıka, kurula, sapını koparmadan boyuna ikiye böl. Çekirdeklerini ve acı olan beyaz damarlarını çıkar. Sap durursa uç kapalı kalır, harç oradan akmaz.",
+    "Biberi önden yumuşat: Yarımları sepete kesik yüzü üstte, tek sıra diz ve {tuz:0.5} tuz serp. 180 derecede 4 dakika boş olarak pişir. Biber harçtan geç yumuşar; bu ön süre olmazsa iç katılaşır, kabuk diri kalır.",
+    "Harcı karıştır: Biber pişerken {lor} loru süz, geniş kapta çatalla ez. {yumurta} yumurtayı, {kekik} kekiği, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle, yumurta akı görünmeyene kadar çırp. {kasar} kaşarı rendele, ayrı tut.",
+    "Doldur: Sepeti çek, biberleri maşayla düz bir tabağa al. İçlerinde su biriktiyse dök. Harcı kaşıkla, kenardan yarım santim aşağıda kalacak kadar doldur; pişerken kabarır, ağzına kadar dolarsa taşar. Artan harcı ısıya dayanıklı küçük bir kaba koy.",
+    "Pişir: Biberleri sallamadan sepete diz, birbirlerine yaslansınlar ki devrilmesinler. 180 derecede 9 dakika pişir. Harcın kenarı matlaşıp kabarır, ortası hâlâ yumuşaktır. Harç kabı sığıyorsa yanlarına koy, sığmıyorsa biberlerden sonra pişir.",
+    "Kaşarı ekle: Rendelenmiş kaşarı biberlerin üstüne dağıt, parmağının tersiyle harca bastır; gevşek kalan rende fanda uçar. 3–4 dakika daha pişir. Baştan koyarsan kaşar yanar, harç daha pişmemiş olur.",
+    "Kontrol et, dinlendir: Kaşar benek benek kızarmalı, biberi hafifçe itince ortası sallanmamalı. Bıçak ucu harçtan temiz çıkmalı (71 °C); ıslak çıkarsa 2–3 dakika daha tut. Tabakta 2 dakika beklet, iç toparlanır ve dilimlenir."
+  ],
+  "puf": [
+    "Biberin altı yuvarlaksa devrilir. Alt yüzünden kâğıt inceliğinde bir dilim al, düz otursun; delmemeye dikkat et.",
+    "Harcın kenarından sarı su çıkıyorsa lor sulu kalmıştır. Yemek bozulmaz, suyu dök; bir dahaki sefere loru 5 dakika süzdür.",
+    "Lorun tuzu markadan markaya değişir. Yumurtayı katmadan önce tadına bak, tuzluysa eklediğin tuzu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. 170 derecede 5 dakika, ortası dumanı tütene kadar ısıt; soğuk da yenir."
   ]
 }

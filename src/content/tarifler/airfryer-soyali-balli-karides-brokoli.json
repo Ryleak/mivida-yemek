@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Brokoliyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Karidesi ve brokoliyi sepete tek sıra yay; üst üste gelirse kızarmaz. 8 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Brokoliyi ayır: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {brokoli} brokoliyi yıka, 3–4 cm'lik çiçeklere ayır. Kalın sapın dış kabuğunu soy, içini yarım santimlik dilimle; o da yenir. Çiçekler su tutar, kâğıt havluya baş aşağı bastırıp kurula.",
+    "Sosu hazırla: {zencefil} zencefili soy, rendele. {soya-sosu} soya sosu ve {bal} balla karıştır. Sosun yarısını temiz bir kâseye ayır; o yarı pişmeyecek, sonda üstüne dökülecek. Soya sosu tuzludur, sosa tuz koyma.",
+    "Karidesi hazırla: {karides} ayıklanmış karidesi donuksa bir gece önceden dolapta çözdür ya da kapalı poşette soğuk suda 20 dakika tut. Süz, kâğıt havluyla iki yüzünü kurula. Çiğ karidesin değdiği yeri sıcak, köpüklü suyla yıka.",
+    "Brokoliyi önce ver: Brokoliyi {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla elinle ovarak karıştır, yağ çiçeklerin arasına girsin. Sepete tek sıra yay, 200 derecede 3 dakika pişir. Rengi koyu yeşile döner.",
+    "Karidesi sosla, ekle: Karidesi {zeytinyagi:4} zeytinyağı ve sosun birinci yarısıyla karıştır, bekletmeden brokolinin arasına tek kat yay. Kabın dibinde kalan sulu sosu sepete dökme; altta yanıp duman çıkarır.",
+    "Pişir ve çevir: 200 derecede 3 dakika pişir, karidesleri ve brokoliyi maşayla çevir, 3 dakika daha pişir. Karides pembe ve mat olmalı, C harfi gibi kıvrılmalı. En irisini kes; içi camsıysa 1 dakika daha tut.",
+    "Sosla bitir: Hepsini geniş bir kâseye al, ayırdığın temiz sosu dök ve bir iki kez çevir. {susam} susamı serp. Brokolinin çiçekleri sosu sünger gibi çeker, bekletmeden ye."
+  ],
+  "puf": [
+    "Sosun yarısını sona ayırmanın nedeni baldır. Hepsi sepete girse karides pişmeden şekeri kararır. Ballı yemek bir yaşından küçük bebeğe verilmez.",
+    "Brokolinin uçları erken kararıyorsa çiçekler çok küçüktür. Isıyı 190 dereceye indir, karidesi 1 dakika uzun tut.",
+    "Karides halka gibi kapandıysa fazla pişmiştir, geri dönüşü yok. Sosla karıştırıp hemen ye; beklerse daha da sertleşir.",
+    "Zencefili kabuğundan bir kaşığın kenarıyla kazıyarak soy. Bıçakla soyunca etinin çoğu kabukla gider."
   ]
 }

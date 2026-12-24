@@ -1,9 +1,10 @@
 {
   "ad": "Ton balıklı makarna",
   "ozet": "Kilerden çıkan.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "ton-baligi",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; bir çay bardağı suyunu ayır, süz.",
-    "Sarımsağı ince doğra, domatesi rendele, zeytini halka doğra. Ton balığını süz.",
-    "Tavada yağı orta ateşte ısıt, sarımsağı 30 saniye çevir.",
-    "Domatesi ve tuzu ekle, 5 dakika koyulaşana kadar pişir.",
-    "Ton balığını ufalayarak ve zeytini ekle, 1 dakika ısıt.",
-    "Makarnayı ve 2 kaşık haşlama suyunu ekle, karıştır. Pul biber ve maydanozla ye."
+    "Suyu kaynat: {su:1600} suyu ısıtıcıda kaynatıp büyük tencereye al, kapağını kapatıp yüksek ateşte fokurdamaya bırak. Sosun bütün malzemesini bu sırada hazırlarsan makarnayla sos aynı anda biter.",
+    "Sosu hazırla: {sarimsak} sarımsağı soyup ince kıy. {domates} domatesi yıka, ikiye kesip kesik yüzünden rendele, elinde kalan kabuğu at. {zeytin} zeytinin çekirdeğini çıkar, her birini üç dört parçaya böl. {ton-baligi} ton balığını süzgeçte kaşıkla bastırarak süz; ağırlık süzülmüş balık içindir. Kalan sıvı sosu sulandırır.",
+    "Makarnayı haşla: Fokurdayan suya {tuz:14} tuzu ve {makarna} makarnayı at, ilk dakika karıştır. Zeytin ve ton balığı tuzlu olduğu için suyun tuzu her zamankinden az. Paketteki süreden 1 dakika erken al, süzmeden önce yarım su bardağı haşlama suyunu ayır.",
+    "Sarımsağı çevir: Makarna suya girince 28 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını ve sarımsağı koy. 30 saniye karıştır. Kokusu çıkar çıkmaz domatese geç; sararıp kahverengiye dönen sarımsak acıdır.",
+    "Domatesi koyulaştır: Rendeyi dök, {karabiber:1} karabiber at, orta ateşte 5–6 dakika açıkta pişir. İlk başta sulu ve pembedir. Rengi koyulaşıp kaşığı dipte gezdirince açılan yol birkaç saniye açık kalınca hazırdır.",
+    "Balığı ve zeytini ekle: Ateşi kısığa al. Ton balığını çatalla iri parçalara ayırıp zeytinle birlikte sosa kat, 1 dakika yalnız ısıt. Balık zaten pişmiştir; uzun kaynarsa kurur, ince liflere dağılır.",
+    "Makarnayla birleştir: Süzülen makarnayı ve ayırdığın sudan 3–4 kaşığı ekle, orta ateşte 1 dakika çevir. Sos makarnayı ince bir katla sarmalı; kuruysa 2 kaşık daha su kat. Tadına bak, tuzu eksikse bir tutam ekle. Ocağı kapat, dipteki balık parçalarını üste alarak iki tabağa böl."
+  ],
+  "puf": [
+    "Kışın domates soluk ve ekşiyse sosu 3 dakika fazla pişir; suyu uçtukça tadı toplanır.",
+    "Zeytin çok tuzluysa çekirdeğini çıkardıktan sonra 5 dakika suda beklet, süz. Tuzu yemeğe girmeden azaltmak kolaydır, girdikten sonra geri alınmaz.",
+    "Açılan ton balığını kutusunda saklama. Kalırsa kapaklı cam kaba al, dolapta tut, ertesi gün bitir.",
+    "Saklama: Pişmiş makarna dolapta kapaklı kapta 1–2 gün durur. Tavada 3 kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

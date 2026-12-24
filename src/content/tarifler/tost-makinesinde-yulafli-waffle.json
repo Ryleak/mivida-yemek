@@ -1,9 +1,10 @@
 {
   "ad": "Tost makinesinde yulaflı waffle",
   "ozet": "Waffle makinesi istemez.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Yulafı rondoda toz haline getir. Kabartma tozu ve vanilyayla karıştır.",
-    "Yumurta, yoğurt ve sütü ekleyip çırp. 4 dakika beklet, kaşıktan ağır akan bir hamur olsun.",
-    "Tost makinesinin iki yüzünü ısıt, yağı peçeteyle sür. Hamuru ortaya dök, kenarda pay bırak.",
-    "Kapağı bastırmadan kapat, 4-5 dakika pişir. Buhar kesilince açılır; erken zorlarsan ikiye ayrılır.",
-    "Üstüne dilimlenmiş çilek ve bal koy."
+    "Yulafı toz yap: {yulaf} yulafı rondoda (mutfak robotunda) 40–50 saniye, ince toz olana kadar çek. {kabartma-tozu} kabartma tozunu ve {vanilya} vanilyayı ekleyip bir kez daha bas; böylece eşit dağılır ve waffle her yerinden kabarır.",
+    "Hamuru çırp: Derin bir kapta {yumurta} yumurtayı, {yogurt} yoğurdu ve {sut} sütü 30 saniye çırp. Yulaf tozunu ekle, topak kalmayana kadar karıştır. Kuru toz görünmeyince dur, fazla çırpmak kabarmayı azaltır.",
+    "Hamuru dinlendir: Kabı tezgâhta 4 dakika beklet. Yulaf sıvıyı çeker, hamur kaşıktan ağır ağır düşen bir koyuluğa gelir. Hâlâ su gibi akıyorsa 2 dakika daha tut; sulu hamur plakanın kenarından taşar.",
+    "Makineyi ısıt: Hamur beklerken tost makinesini kapağı kapalı, en yüksek ayarda 4 dakika ısıt. {zeytinyagi} zeytinyağını fırçayla ya da maşayla tuttuğun katlanmış kâğıt havluyla iki plakaya sür. Dişlerin arası da yağlansın, waffle oradan yapışır.",
+    "Hamuru dök: Hamurun yarısını plakanın bir yanına, yarısını öbür yanına 12–13 cm'lik iki küme hâlinde dök. Aralarında ve kenarlarda 3 cm boşluk bırak; kapak inince yayılacak. Makinen küçükse iki seferde pişir, süreye 6 dakika ekle.",
+    "Kapalı pişir: Kapağı bastırmadan indir, 5–6 dakika pişir. İlk 4 dakika hiç açma; içi tutmamış waffle ikiye ayrılır. Yandan çıkan buhar azalınca kapağı yavaşça kaldır. Direniyorsa 1 dakika daha bekle.",
+    "Çileği hazırla: Waffle pişerken {cilek} çileği yıka, kurula, saplarını çıkarıp yarım santim kalınlığında dilimle.",
+    "Kontrol et ve sun: İki yüzü koyu altın rengi, ortası bastırınca yaylanan waffle pişmiştir; içinde akan hamur kalmamalı (71 °C). Tahta spatulayla kaldır, tel ızgarada 1 dakika beklet ki altı terlemesin. Tabağa al, çileği diz, {bal} balı üstüne gezdir."
+  ],
+  "puf": [
+    "Metal bıçakla kazıma, plakanın kaplaması çizilir. Yapışan yeri tahta spatulanın ucuyla kaldır.",
+    "Tost plakasının dişleri waffle makinesinden sığdır, bu yüzden dışı çıtır ama ince olur. Daha gevrek istersen piştikten sonra kapak açıkken plakada 1 dakika tut.",
+    "Çilek ve bal servis anında konur. Erken konursa suyu waffle'ı yumuşatır.",
+    "Saklama: Üstüne bir şey koymadan, soğuyunca kapaklı kapta dolapta 2 gün durur. Tost makinesinde 2 dakikada yeniden gevrekleşir."
   ]
 }

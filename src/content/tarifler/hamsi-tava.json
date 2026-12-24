@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "hamsi",
@@ -23,11 +24,20 @@
     }
   ],
   "adimlar": [
-    "Hamsilerin başını kopar, karnını parmağınla açıp kılçığını çek, iç organları al, soğuk suda yıka, süz.",
-    "Tuzla, mısır ununa bula, fazlasını silkele.",
-    "Geniş tavada yağı orta-yüksek ateşte ısıt; bir tutam un atınca cızırdamalı.",
-    "Hamsileri kuyrukları ortada, daire şeklinde tek sıra diz.",
-    "Altı kızarınca, 3-4 dakika, tavayı bir tabağa kapatıp ters çevir, öbür yüzünü 3 dakika kızart.",
-    "Et opak ve kılçıktan kolay ayrılıyorsa hazır. Kâğıt havluya al, limonla ye."
+    "Hamsiyi hazırla: Balıkçıdan başı ve içi temizlenmiş, kılçığı duran {hamsi} hamsi iste; süre buna göredir. Evde ayıklayacaksan 12 dakika ekle: başını solungaçlarının altından tutup karnına doğru çek, iç organların çoğu başla birlikte gelir, kalanı parmağınla sıyır. Kılçığını bırak; balığı tavada bir arada tutar, pişince tek parça çıkar. Pişireceğin ana kadar dolapta tut.",
+    "Durula, kurula, tuzla: Geniş bir kabı soğuk suyla doldur, hamsileri içinde bir kez çalkala ki karnındaki kan çıksın; akan suyun altına tutma, su çevreye sıçrar. Süz, kâğıt havluyla içini dışını iyice kurula. Islak hamsi unu topak yapar ve tavaya yapışır. İki yüzüne {tuz:5} tuzu serp. Elini, kabı, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Una bula: {misir-unu} mısır ununu geniş bir tabağa yay. Hamsileri beşer altışar koy, iki yüzünü çevir, kuyruğundan tutup silkele. İnce, eşit bir tabaka yeter; kalın un yağı içer ve hamur gibi kalır. Yalnız birinci tavaya girecek yarıyı unla.",
+    "Tavayı kızdır: Unlarken 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {aycicek-yagi:20} ayçiçek yağını koy, 1 dakika daha bekle. İçine bir tutam mısır unu at; hemen köpürerek cızırdıyorsa hazırdır. Un kararıyorsa yağ fazla ısınmıştır, tavayı yarım dakika ateşten çek.",
+    "Hamsiyi diz, altını kızart: Unlu balıkları kuyrukları ortada, sırtları dışarıda, güneş gibi tek sıra diz; aralarında boşluk bırakma, birbirine tutunup tek parça olsunlar. Ateşi orta-yüksek yap, 4 dakika hiç oynatma. Kenarları altın rengi olup tavayı sallayınca hepsi birden kayıyorsa altı kızarmıştır.",
+    "Tek parça çevir: Tavayı ateşten al, akan yağı ısıya dayanıklı bir kaba süz; kızgın yağ eline dökülmesin. Üstüne tavadan geniş düz bir kapak ya da tabak kapat, fırın eldiveniyle bastırıp ters çevir. Süzdüğün yağı tavaya koy, balığı kaydırarak geri al, 3 dakika daha kızart.",
+    "Pişmesini kontrol et: En iri hamsiyi ortadan ayır. Eti mat beyaz olmalı, kılçıktan kolayca ve yaprak yaprak ayrılmalı (63 °C). Kılçığın yanı camsı ya da pembeyse 1 dakika daha tut. Kâğıt havlu serili tabağa kaydır, 1 dakika beklet, fazla yağı alınsın.",
+    "İkinci tavayı pişir: Dipte kalan un yanığını kâğıt havluyla sil, {aycicek-yagi:20} ayçiçek yağını koy, orta ateşte 1 dakika ısıt. Kalan hamsiyi şimdi unla, aynı biçimde diz, 4 dakika bir yüzünü, 3 dakika öbür yüzünü kızart. İlk pişen balığı bu arada üstü açık beklet, örtersen buharla yumuşar.",
+    "Limonla sofraya al: {limon} limonu dilimle. Hamsiyi dilim keser gibi üçe böl, tabaklara koy, limonu yerken sık; önceden sıkılan limon kabuğu yumuşatır. Kılçığı kuyruktan tutup yukarı çek, bütün hâlinde gelir."
+  ],
+  "puf": [
+    "Çevirmek gözünü korkutuyorsa hamsileri spatulayla dörder beşer çevir. Halka bozulur ama tadı ve çıtırlığı aynı kalır.",
+    "Hamsi tavaya yapıştıysa ya balık ıslaktı ya yağ soğuktu. Kazıma, 1 dakika daha bekle; kabuk tutunca kendiliğinden bırakır.",
+    "Taze hamsinin gözü parlak, karnı diridir; karnı patlamış, ağır kokan balığı alma. Ayıklanan hamsiyi aynı gün pişir.",
+    "Sıcak yenir. Kalanı 2 saat içinde kapaklı kapta dolaba koy, ertesi gün kuru tavada orta ateşte dumanı tütene kadar ısıt."
   ]
 }

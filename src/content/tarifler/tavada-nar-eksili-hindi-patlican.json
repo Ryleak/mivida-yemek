@@ -1,7 +1,7 @@
 {
   "ad": "Tavada nar ekşili hindi, patlıcan",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 27,
+  "sure": 26,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patlıcanı alacalı soy, 2 cm'lik küpler doğra, tuzlayıp 10 dakika beklet. Yıkayıp sıkarak kurula; acısı gider.",
-    "Nar ekşisi, pul biber, sarımsak tozu ve tuzu karıştır. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Patlıcanı ve 2 kaşık suyu ekle, kapağı kapat, orta ateşte 11 dakika, arada çevirerek yumuşat.",
-    "Hindiyi geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye."
+    "Patlıcanı doğra: {patlican} patlıcanı yıka, sapını kes. Kabuğunu boyuna bir şerit soy, bir şerit bırak; kalan kabuk parçaları dağılmaktan korur. 2 cm'lik küp doğra. Tuzlu suda bekletmek gerekmez, hemen pişecek; bekleyen patlıcan kararır.",
+    "Patlıcanı kızart: 28 cm'lik kapaklı yapışmaz tavayı orta ateşte 2 dakika ısıt. Patlıcanı bir kapta {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla hızlıca karıştır, tavaya tek kat yay. Ateşi orta-yükseğe çıkar, 4 dakika pişir, bir kez çevir. Kesik yüzleri kahverengi benek almalı.",
+    "Kapak altında yumuşat: {su:60} suyu dök, kapağı hemen kapat, ateşi ortaya indir. 7 dakika pişecek; kapağı açma, buhar kaçarsa patlıcan sert kalır. Hindiyi ve sosu bu sürede hazırla.",
+    "Hindiyi doğra: {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm'lik küp doğra, {tuz:1.5} tuzla bula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu karıştır: Küçük bir kapta {nar-eksisi} nar ekşisini, {pul-biber} pul biberi, {sarimsak-tozu} sarımsak tozunu ve {su:30} suyu çırp. Nar ekşisi şekerlidir, kızgın tavada birkaç saniyede yapışır; su ona zaman kazandırır.",
+    "Patlıcanı al, hindiyi kızart: Patlıcana çatal batır; direnmeden ezilmeli, içi saydam görünmeli. Sertse 2 kaşık suyla 2 dakika daha ver, sonra tabağa al. Tavayı kâğıt havluyla sil, orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi:3} zeytinyağını koy. Küpleri aralıklı diz, 3 dakika oynatma. Altı altın rengi olunca çevir, 3 dakika daha pişir. En iri küpü kes; içi beyaz, suyu berrak olmalı (74 °C).",
+    "Sosla bitir: Ateşi ortaya indir, patlıcanı geri koy, sosu dök. 1–2 dakika yavaşça çevir; sos kabarcıklanıp koyulaşmalı, her parça parlamalı. Patlıcanı ezmemek için kaşığı alttan sok, kaldırarak karıştır. Ocaktan al, sosu soğuyunca yapışkanlaşır, bekletmeden tabağa al."
+  ],
+  "puf": [
+    "Patlıcan yağı sünger gibi çeker. Yağı tavaya değil parçalara bulaştırırsan bu miktar yeter; tava kuruyunca yağ değil su ekle.",
+    "Az pişmiş patlıcan ağızda sünger gibi kalır ve buruk tat verir. Yumuşadığından emin olmadan hindiye geçme.",
+    "Sos dibe yapışıp siyahlaşmaya başlarsa tavayı ateşten çek, 2 kaşık su döküp kazı. Yanan yer acıdır, onu karıştırma.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. 1–2 kaşık suyla kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

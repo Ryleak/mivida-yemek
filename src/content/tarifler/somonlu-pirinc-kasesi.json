@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "somon",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci su berraklaşana kadar yıka. 1,5 katı suyla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir, 5 dakika demlendir.",
-    "Somonu kâğıt havluyla kurula, tuzla.",
-    "Tavayı orta ateşte ısıt, somonu derisi altta koy, 4 dakika, çevir, 3-4 dakika daha pişir. Çatalla ayrılıp mat olmalı.",
-    "Derisini ayır, çatalla iri didikle.",
-    "Salatalığı ve avokadoyu dilimle.",
-    "Kaseye pirinci, üstüne somon, salatalık ve avokadoyu diz, soya sosunu gezdir."
+    "Pirinci ocağa koy: {pirinc} pirinci süzgeçte, akan su berraklaşana kadar 1–2 dakika yıka. Islatman gerekmez; kâsede tanelerin birbirine hafifçe tutunması iyidir. Küçük, kapaklı bir tencerede {su:260} sıcak su ve {tuz:1} tuzla yüksek ateşte kaynat. Fokurdayınca bir kez karıştır, kapağı kapat, en kısık ateşte 12 dakika pişir.",
+    "Demlemeye bırak: Kapağı aç, su çekilmiş ve yüzeyde küçük delikler açılmış olmalı. Dipte su görüyorsan 2 dakika daha tut. Ocağı kapat, kapağı kapalı 10 dakika beklet; buhar üstteki taneleri de yumuşatır. Balığı ve sebzeyi bu arada bitireceksin.",
+    "Somonu hazırla: Pirinç pişerken {somon} somonu dolaptan çıkar, yıkama, iki dilime böl. Derisini de etini de kâğıt havluyla kurula. Parmağını kalın yerinde gezdir, batan kılçığı cımbızla yattığı yöne çek. {tuz:2} tuz ve {karabiber:0.5} karabiber serp. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Salatalığı doğra: {salatalik} salatalığı yıka, 3 milim kalınlığında yarım ay kes. Kâğıt havlunun üstüne yay ki suyu pirince akmasın.",
+    "Deriyi kızart: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Yağ koyma, somon kendi yağını bırakır. Dilimleri derisi alta gelecek biçimde koy, ilk 20 saniye spatulayla bastır, sonra 5 dakika oynatma. Pembe et alttan yukarı matlaşır; renk yarıyı geçince çevirme zamanıdır.",
+    "Çevir ve bitir: Dilimleri çevir, 2–3 dakika daha pişir. En kalın yere çatal batır; yaprak yaprak ayrılıyor, ortası saydam değil mat pembe görünüyorsa hazırdır (63 °C). Tabağa al, 2 dakika beklet. Derisini sıyır, etini 3 cm'lik parçalara ayır.",
+    "Avokadoyu en son kes: {avokado} avokadoyu boyuna ikiye böl, çekirdeğini kaşıkla çıkar. Etini kabuğundan kaşıkla bütün ayır, yarım santim kalınlığında dilimle. Önceden kesersen kararır.",
+    "Kâseyi kur: Pirinci çatalla havalandırıp iki kâseye böl. Üstüne somonu, salatalığı ve avokadoyu yan yana diz. {soya-sosu} soya sosunu en çok pirincin üstüne gelecek biçimde gezdir. Soya tuzludur, ayrıca tuz ekleme. Pirinç ve balık ılıkken ye."
+  ],
+  "puf": [
+    "Pirinç pişerken kapağı açma. Kaçan buhar suyu eksiltir, üstteki taneler sert kalır.",
+    "Somonun üstünde beyaz, köpüğe benzer bir tortu çıkarsa korkma, balığın proteinidir; ateşin biraz yüksek olduğunu söyler. Bir kademe kıs.",
+    "Avokado sapının yanından bastırınca hafifçe esniyorsa olmuştur. Sertse bir iki gün mutfakta beklet; sert avokado acı ve tatsız olur.",
+    "Saklama: Pirinci ve somonu 2 saat içinde ayrı kaplarda dolaba koy, ertesi gün bitir. İkisini de dumanı tütene kadar ısıt, sebzeyi sonradan ekle."
   ]
 }

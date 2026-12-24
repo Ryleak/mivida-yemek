@@ -1,7 +1,7 @@
 {
   "ad": "Tavada baharatlı biftek dürüm",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Eti pişirmeden 20 dakika önce dolaptan çıkar, kurula, liflerine dik yönde ince şeritler kes. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Eti bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Eti tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 5 dakikaya tamamla. Şeritlerin dışı kahverengi, içi pişmiş olunca hemen al; beklerse sertleşir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Eti geri koy, birlikte 1 dakika ısıt.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Eti şeritle: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar, yıkama. Dürümde kolay ısırılsın diye liflerine dik yönde, yarım santim kalınlığında ve en çok 5 cm boyunda şeritler kes. Kâğıt havluyla kurula. Vaktin yoksa bekletmeden devam et. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, uçlarını kes, soymadan 1 cm kalınlığında, 5 cm boyunda çubuklar yap. {kapya-biber} kapya biberin çekirdeğini çıkar, aynı boyda şeritle. Çubuk sebze dürümde düzgün durur, lavaşı delmez.",
+    "Eti baharatla: Bir kâsede {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu, {tuz:2} tuzu ve {zeytinyagi:5} zeytinyağını karıştır. Eti koy, her şeridi kaplanana kadar çevir. Bekletme gerekmez; bu sırada tavayı ısıtmaya başla.",
+    "Tavayı kızdır, eti pişir: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. Şeritleri tek sıra yay, 2 dakika oynatma, çevirip 1–2 dakika daha pişir. Baharat koyu kırmızı kalsın; kararıyorsa ateşi ortaya indir. En kalın şeritte çiğ kırmızılık kalmayınca (63 °C) tabağa al.",
+    "Sebzeyi çevir: Aynı tavaya {zeytinyagi:3} zeytinyağını, kabağı ve kapya biberi koy, orta-yüksek ateşte 5–6 dakika çevir. Kabağın yüzü kızarsın, içi diri kalsın. {su:15} suyu dök, dibe yapışan baharatı kazı; su yarım dakikada uçar ve tat sebzeye geçer.",
+    "Birleştir: Eti tabaktaki suyuyla geri koy, {tuz:0.5} tuz serp, 1 dakika çevir. Tavada su kaldıysa yarım dakika daha tut; ıslak iç lavaşı yırtar. İçi bir tabağa al, lavaş ısınırken orada dinlensin. Tavayı kâğıt havluyla sil.",
+    "Lavaşı ısıt, sar: {lavas} lavaşı aynı tavada orta ateşte her yüzü 15–20 saniye tut; yumuşasın, kurumasın. Tabağa yay, içi alt kenardan üç parmak yukarıya uzunlamasına diz. Önce alt kenarı, sonra yanları içe katla, sıkıca yuvarla. Birleşme yeri alta gelsin, ortadan ikiye kes."
+  ],
+  "puf": [
+    "Lavaş soğukken katlanırsa kırılır. Fazla kuruduysa üstüne birkaç damla su serpip 10 saniye daha ısıt, yumuşar.",
+    "Kabağı tavaya koyar koymaz tuzlama. Tuz suyunu çıkarır, kabak kızarmak yerine erir.",
+    "Toz biber şekerlidir ve kolay yanar. Tavadan keskin, acı bir koku geliyorsa ateş yüksektir; hemen indir.",
+    "Saklama: İçi lavaşsız olarak kapaklı kapta dolapta 3 gün durur. Tavada dumanı tütene kadar ısıt, dürümü yiyeceğin zaman sar."
   ]
 }

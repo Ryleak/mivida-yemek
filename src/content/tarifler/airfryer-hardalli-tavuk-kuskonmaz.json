@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 4 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Kuşkonmazı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 8 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 195 derecede 3 dakika çalıştır, bu arada tavuğu hazırla.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula; ıslak ete hardal tutunmaz, sepete akar. Liflerine dik yönde 3 cm'lik küpler doğra. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hardala bula: {hardal} hardalı, {bal} balı, {zeytinyagi:5} zeytinyağını, {karabiber} karabiberi ve {tuz:1} tuzu pürüzsüz olana kadar çırp. Tavuğu at, küpleri tek tek kaplayacak kadar çevir. Hemen pişir; göğüs eti ince parçadır, bekletmek kazandırmaz.",
+    "Önce tavuk: Küpleri sepete tek sıra, aralıklı diz. 195 derecede 5 dakika pişir. Hardal bu sürede kurur, sonradan kuşkonmaza bulaşıp onu ıslatmaz.",
+    "Kuşkonmazı hazırla: Tavuk pişerken {kuskonmaz} kuşkonmazı yıka. Her sapı iki ucundan tutup bük; odunsu dip, kırılması gereken yerden kendiliğinden kopar, onu at. Kalanını ortadan ikiye böl, kâğıt havluyla kurula. {zeytinyagi:4} zeytinyağıyla ov, uçlarına da değsin.",
+    "Birlikte pişir: Sepeti çek, tavukları çevir, kuşkonmazı aralarına tek sıra yay. 195 derecede 3 dakika pişir, sepeti salla, 3–4 dakika daha pişir. Kuşkonmaz canlı yeşil, uçları hafif çıtır olmalı; çatalla sapı delinmeli ama eğilip sarkmamalı.",
+    "Kontrol et, sun: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kuşkonmazı al, tavuğu 2 dakika daha tut. Kuşkonmaza {tuz:0.5} tuz serp. Kuşkonmazı tabağa yan yana diz, tavuğu üstüne koy, 2 dakika beklet; tavuğun hardallı suyu sapların üstüne süzülür."
+  ],
+  "puf": [
+    "Kuşkonmazın kalınlığı süreyi değiştirir: kalem inceliğinde olan 5 dakikada, parmak kalınlığında olan 8 dakikada pişer. Kalınsa tavuktan 2 dakika sonra koy.",
+    "Tavuk piştiği hâlde kuşkonmaz sertse tavuğu al, kuşkonmazı tek başına 2 dakika tut. Tersi de olur; ikisi aynı anda bitmek zorunda değil.",
+    "Rengi haki yeşile döndüyse fazla pişmiştir. Yenir ama lifli ve gevşek olur. Bir dahaki sefere tavuğa 7 dakika ver, kuşkonmazı son 5 dakikada koy.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kuşkonmaz ısıtılınca iyice yumuşar, tavuğu ısıt, kuşkonmazı soğuk ye."
   ]
 }

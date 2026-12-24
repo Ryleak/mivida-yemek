@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı ton balığı.",
-  "sure": 11,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "ocaksiz",
@@ -45,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; ton balığını en üste koy. Elinle katlayıp ye."
+    "Marulu yıka: {marul} marulu yaprak yaprak ayır. Göbeğe yakın, çanak gibi duran 4–5 yaprağı bütün bırak; taconun kabuğu bunlar olacak. Soğuk suda yıka, dip kısmındaki toprağı parmağınla sıyır. Kâğıt havluyla iki yüzünü de kurula; ıslak yaprakta sos tutunmaz, aşağı akar.",
+    "Lahanayı ov: {kirmizi-lahana} kırmızı lahananın kalın beyaz damarını çıkar, kalanını 2 milimetre inceliğinde şerit kıy. Bir kapta {limon-suyu:6} limon suyu ve {tuz:0.5} tuzla 1 dakika, avucunda sıkarak ov. Rengi mordan parlak pembeye döner, sertliği kırılır. Tezgâhta dursun; öbür işler bitene kadar yumuşamayı sürdürür.",
+    "Mısırı süz: {misir-konserve} konserve mısırı küçük süzgece dök, soğuk suyun altında 10 saniye durula. Süzgeci birkaç kez silkele, altını kâğıt havluya bastır. Sulu mısır yaprağın dibinde birikinti yapar.",
+    "Ton balığını ayır: {ton-baligi} ton balığını süzgece al, kaşığın tersiyle bastırıp suyunu ya da yağını akıt. Kutudan çıktığı gibi yenir, pişirmen gerekmez. Bir kapta çatalla iri lokmalara ayır; ezersen macuna döner. {limon-suyu:6} limon suyu, {zeytinyagi} zeytinyağı ve {karabiber} karabiberi gezdir, alttan üste iki üç kez çevir. Tuz koyma, balık zaten tuzludur.",
+    "Avokado sosunu yap: {avokado} avokadoyu, yani orta boy bir tanenin dörtte birini, kaşıkla kabuğundan al. Çatalla ez; {yogurt} yoğurt, {limon-suyu:6} limon suyu ve {tuz:0.5} tuz ekleyip 30 saniye çırp. Küçük pütürler kalabilir. Sos kaşıktan ağır ağır akmalı; koyuysa bir tatlı kaşığı su kat.",
+    "Yaprakları doldur: Marul yapraklarını çanak yüzü üste gelecek biçimde tabağa diz. Önce sosu damar boyunca sür, lahanayı hafifçe sıkıp üstüne koy, mısırı serp, ton balığını en üste pay et. Yaprak başına iki dolu kaşığı geçme, yoksa katlanmaz. Hemen yaprağı uzunlamasına katla, elinle ye."
+  ],
+  "puf": [
+    "Avokadonun olgunu, parmakla bastırınca hafifçe esner. Taş gibiyse ezilmez ve acımsı olur; iki gün tezgâhta beklet, sonra kullan.",
+    "Yaprak katlarken yırtılırsa damarı kalındır. Sırtındaki kabarık damarı bıçakla sıyır ya da iki ince yaprağı üst üste koy.",
+    "Artan avokadoyu çekirdeği üstündeyken bırak, kesik yüzüne limon suyu sür, sıkıca sar. Dolapta 1 gün durur; kararan yüzü sıyır, altı yeşildir.",
+    "İşe götüreceksen sosu, lahanayı, balığı ve yaprakları ayrı kaplara koy, soğuk tut, aynı gün ye. Doldurulmuş marul 10 dakikada sulanır."
   ]
 }

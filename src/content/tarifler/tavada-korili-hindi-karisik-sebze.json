@@ -1,7 +1,7 @@
 {
   "ad": "Tavada körili hindi, karışık sebze",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 23,
+  "sure": 24,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Donmuş sebzeyi çözdürme, paketten doğrudan kullan; çözülünce hamurlaşır.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Hindiyi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Donmuş sebzeyi at, yüksek ateşte 7 dakika, suyu uçana kadar çevir.",
-    "Hindiyi geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Donuk sebzeyi pişirmeye başla: 28 cm'lik kapaklı yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koy. {karisik-sebze} donuk karışık sebzeyi çözdürmeden dök, {tuz:1} tuz at. Ateşi orta-yükseğe çıkar, kapağı kapat, 4 dakika pişir. Çözdürülen sebze suyunu bırakır, hamurlaşır; donukken doğrudan tavaya girer.",
+    "Hindiyi küp doğra: Sebze kapak altındayken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik küp doğra, sebzeyle aynı lokmaya sığsın. {tuz:1.5} tuzla bula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzenin suyunu uçur: Kapağı aç, 3–4 dakika karıştırarak pişir. Dipteki su tamamen gitmeli, sebzenin kenarları hafif renk almalı. En iri parçaya çatal kolay girince tabağa al.",
+    "Hindiyi kızart: Tavayı kâğıt havluyla kurula, orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. Küpleri aralıklı diz, 3 dakika oynatma. Altı altın rengi olunca çevir, 3 dakika daha pişir.",
+    "Baharatı yağda aç: Ateşi kısığa indir. {kori} köriyi ve {zerdecal} zerdeçalı hindinin üstüne serp, 30 saniye karıştır. Kokusu yükselip et sarıya boyanınca hemen {su:60} suyu dök; su hem baharatı yanmaktan korur hem sosu kurar.",
+    "Sebzeyle birleştir: Sebzeyi geri koy, ateşi ortaya çıkar, 2 dakika karıştır. Sos koyulaşıp sebzeye tutunmalı, dipte gezen su kalmamalı. En iri hindi küpünü kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha pişir.",
+    "Limonla bitir: Ocağı kapat, {limon-suyu} limon suyunu gezdir, bir kez karıştır. Limon ateşte kalırsa tazeliğini yitirir, hafif acılaşır. Tadına bak, tavada 1 dakika beklet, sosuyla derin tabağa al."
+  ],
+  "puf": [
+    "Köriyi çiğ ete bulayıp yüksek ateşe koyma. Baharat, et kızarmadan yanar ve bütün yemeği acı yapar.",
+    "Baharat eklenince tava kuru görünüp koyulaşıyorsa ateşten çek, 2 kaşık su dök. Birkaç saniyede kurtulur.",
+    "Zerdeçal tahta kaşığı, bezi ve tezgâhı boyar. Döküleni hemen sil, kaşığı bekletmeden yıka.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

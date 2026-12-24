@@ -1,9 +1,10 @@
 {
   "ad": "Paça çorbası",
   "ozet": "Uzun kaynar, jöle gibi olur.",
-  "sure": 200,
+  "sure": 230,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "paca",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Temizlenmiş paçaları yıka, soğuk suyla kaynat, 5 dakika sonra suyunu dök, paçaları durula.",
-    "2,5 litre temiz su koy, kısık ateşte 3 saat, et kemikten düşene kadar pişir. Düdüklüde 70 dakika yeter.",
-    "Etleri ayır, kemikleri tek tek kontrol edip at. Suyu süz, tencereye geri al.",
-    "Unu soğuk suyla aç, limon suyuyla birlikte çorbaya çırparak kat, etleri ve tuzu ekle, 8 dakika kaynat.",
-    "Tereyağında pul biberi kızdırıp gezdir. Ezilmiş sarımsaklı sirkeyle ye."
+    "İlk suyunu at: {paca} kuzu paçasını kasaptan tüyü ütülenmiş, temizlenmiş al; pişirene kadar dolapta tut. Dana paçası çok daha iridir, bu tencereye ve süreye uymaz. Kalan tüy varsa bıçakla kazı. 5 litrelik tencereye koy, {su:2000} soğuk suyu dök, yüksek ateşte kaynat ve 5 dakika fokurdat. Köpüklü suyu dök, paçaları ve tencereyi sıcak suyla durula.",
+    "Üç saat ağır ağır pişir: Paçaları tencereye geri koy, {su:3000} sıcak suyu ekle. Kaynayınca köpüğünü al, ateşi en kısığa indir, kapağı aralık bırak ve 3 saat pişir. Yarım saatte bir bak; su paçaların üstünü örtmeli, eksilirse sıcak su ekle. İki buçuk saatten sonra dene; et kemikten kendiliğinden ayrılıyorsa hazırdır.",
+    "Kemikleri ayıkla: Paçaları kevgirle geniş bir tepsiye al, elle tutulacak kadar, 5 dakika ılınsın. Eti ve yumuşak deriyi kemikten sıyır, lokmalık doğra. Küçük eklem kemiklerini tek tek parmağınla ara ve at; çorbada kalırsa diş kırar.",
+    "Suyunu süz: Pişme suyunu ince süzgeçten başka bir kaba geçir, yüzeydeki yağın çoğunu kaşıkla al. {su:1400} su kalmış olmalı; eksikse sıcak suyla tamamla, fazlaysa kaynatıp azalt. Suyu ve etleri tencereye koy, orta ateşte kaynamaya bırak.",
+    "Unlu terbiyeyi aç: Derin bir kâsede {un} unu {su:100} soğuk suyla çırparak topaksız hâle getir, {limon-suyu} limon suyunu kat. Tencereden iki kepçe sıcak suyu ince ince dökerken çırp. Unu doğrudan kaynar suya atarsan içi kuru topaklar oluşur.",
+    "Çorbayı bağla: Ateşi kıs, terbiyeyi ince ince dökerken tencereyi karıştır. {tuz:8} tuzu ekle. Karıştırarak kaynat, sonra 8 dakika hafifçe fokurdat. Çorba parlak ve dudağa hafifçe yapışan kıvamda olur; bunu un kadar paçanın kendi jölesi sağlar.",
+    "Sarımsaklı sirkeyi yap: Çorba pişerken {sarimsak} sarımsağı {tuz:1} tuzla ezip macun yap, {sirke} sirkeyle karıştır. Küçük tavada {tereyagi} tereyağını orta ateşte erit, köpüğü sönünce ocaktan al, {pul-biber} pul biberi atıp 10 saniye çevir.",
+    "Sun: Eti dipten alarak dört kâseye paylaştır, biberli yağı gezdir. Sarımsaklı sirkeyi sofrada, önce bir tatlı kaşığı koyup tadarak ekle. Çok sıcak ye; paça çorbası soğudukça koyulaşır ve dudakta yapış yapış olur."
+  ],
+  "puf": [
+    "Yüksek ateşte fokurdatma. Su bulanır, çabuk eksilir, deri dağılırken eklem yeri sert kalır; üç saatlik kısık ateş ikisini birden yumuşatır.",
+    "Düdüklüde 60–90 dakika yeter. Suyu 2 litreye indir ve tencerenin yarısını geçme; paçanın köpüğü buhar deliğini tıkayabilir.",
+    "Ertesi gün dolapta titreyen bir kalıba dönerse bozulmamıştır, jölesi donmuştur. Üstündeki sert yağı kaşıkla kaldırıp at, kalanı ısıtınca yeniden çorba olur.",
+    "Haşlayıp ayıklamayı bir gün önceden yap; et ve süzülmüş su kapaklı kapta dolapta bekler. Bitmiş çorba 3 gün durur, dumanı tütene kadar ısıtılır."
   ]
 }

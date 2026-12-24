@@ -1,9 +1,10 @@
 {
   "ad": "Et sote",
   "ozet": "Yumuşak kuşbaşı.",
-  "sure": 50,
+  "sure": 80,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt havluyla kurula. Soğanı yarım ay, biberi şerit doğra, domatesi rendele.",
-    "Tencereyi yüksek ateşte iyice ısıt, yağı koy. Eti ekle, karıştırma; önce suyunu salar.",
-    "Suyunu çekip hafif kızarana kadar 10 dakika kavur. Tuzu şimdi at.",
-    "1 su bardağı sıcak su ekle, kapağı kapat, kısık ateşte 35 dakika pişir. Su biterse azar azar ekle.",
-    "Et parmakla ezilecek kadar yumuşayınca soğan ve biberi ekle, 5 dakika çevir.",
-    "Domatesi ekle, 5 dakika daha pişir. Pilav ya da bulgurla ye."
+    "Eti hazırla: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama; tezgâhta bekletmek gerekmez. Kâğıt havluyla her yanını kurula; ıslak et kızarmaz, su salar. 2 cm'lik eş parçalar olsun, iri olanları böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tencereyi kızdır: Geniş, kalın tabanlı bir tencereyi boşken yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. {zeytinyagi} zeytinyağını koy; dalgalanınca eti tek sıra diz. Yağı soğuk tencereye koyarsan et yapışır.",
+    "Eti mühürle: 3 dakika hiç dokunma, altı kabuk tutsun. Çevir, 7–8 dakika daha, salınan su tamamen uçup her yüz kızarana kadar kavur. Kabuk eti sulu tutmaz ama sotenin rengini ve tadını verir; acele edip suyu erken ekleme.",
+    "Kısık ateşte pişir: {su:250} sıcak suyu dök, dipteki tortuyu kazı. Kaynayınca kapağı kapat, kısık ateşte 45 dakika pişir. 20. ve 35. dakikada bak; dip kuruyorsa yarım çay bardağı sıcak su ekle. Soğuk su eklersen pişme durur, süre uzar.",
+    "Sebzeyi doğra: Et pişerken {sogan} soğanı yarım santim kalınlığında yarım ay kes. {biber} yeşil biberi çekirdeğinden ayırıp uzun şerit yap. {domates} domatesi rendele, kabuğunu at. Bu kadar geç doğramanın sakıncası yok, sebze son 12 dakikada girecek.",
+    "Etin yumuşaklığını dene: Bir parçayı kaşığın kenarıyla bastır; ikiye ayrılıyorsa hazırdır. Direniyorsa 10 dakika daha pişir. Sebzeyi sert ete ekleme, et yumuşayana kadar biber lapa olur. Kapağı açıp kalan suyu 2–3 kaşığa inene kadar uçur.",
+    "Soğanı ve biberi sotele: Ateşi ortaya al, soğanı ve biberi ekle. 5–6 dakika çevir; soğan şeffaflaşmalı, biber eğilmeli ama ısırınca diri gelmeli. {tuz:5} tuzu ve {karabiber:1} karabiberi şimdi at.",
+    "Domatesle bağla: Rendelenmiş domatesi kat, kapaksız 5 dakika pişir. Sosun rengi koyulaşmalı, kaşık dipte iz bırakmalı. Ocağı kapat, kapağı kapalı 3 dakika dinlendir. Derin tabağa al, sosunu üstüne gezdir."
+  ],
+  "puf": [
+    "Et hâlâ sertse yapılacak tek şey zamandır. Ateşi yükseltmek lifleri büzer; yarım çay bardağı sıcak suyla kısık ateşte 10–15 dakika daha tut.",
+    "Yumuşak sote için kasaptan but ya da kürek iste. Yağsız, kuru sokum uzun pişmede lif lif kurur.",
+    "Düdüklüde kızartmayı aynı yap, suyu ekleyince 20 dakika pişir; basınç inince sebze adımlarına açık tencerede geç.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

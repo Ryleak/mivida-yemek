@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer hindi köftesi",
   "ozet": "Yoğurtlu sosla, hafif.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,17 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, kimyon, maydanoz ve tuzu kısa süre karıştır.",
-    "Islak elle 10 küçük yassı köfte yap, yağ sür.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. 6 dakika pişir, çevir, 5 dakika daha pişir.",
-    "Birini kes, içi pembe olmasın. Tuzlu yoğurtla ye."
+    "Soğanı rendele: {sogan} soğanı rendenin ince gözünde rendele, avucunda sıkıp suyunu at. Su kalırsa hindi kıyması cıvıklaşır, köfte sepette yayılır. {maydanoz} maydanozun kalın sapını ayır, yaprakları ince kıy.",
+    "Harcı karıştır: {hindi-kiyma} hindi kıymayı dolaptan şimdi çıkar. Soğan, maydanoz, {galeta-unu} galeta unu, {kimyon} kimyon, {tuz:3} tuz ve {karabiber:1} karabiberle geniş bir kapta elinle 1 dakika karıştır. Her şey dağılınca dur; hindi kıyması uzun yoğrulunca lastik gibi olur. Bekletmen gerekmez.",
+    "Şekil ver: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. Elini suyla ıslat, harcı 8 parçaya böl. Her birini önce yuvarla, sonra 2 cm kalınlığa bastır; kenarında çatlak kalmasın, suyu oradan kaçar. {zeytinyagi} zeytinyağını parmağınla iki yüzüne sür. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Köfteleri sepete birbirine değmeden diz. 190 derecede 6 dakika pişir. Üstü beyazlaşır, kenarı sertleşir; bundan önce çevirirsen yapışır, dağılır.",
+    "Sosu yap, çevir: Bu arada {yogurt} yoğurdu {tuz:0.5} tuzla pürüzsüz olana kadar çırp, tezgâhta bıraksan da olur, soğukluğu kırılır. Köfteleri maşayla çevir, 5–6 dakika daha pişir. Hindi dana gibi koyu kızarmaz; açık altın rengi yeterlidir.",
+    "Kontrol et, tabağa al: En kalın köfteyi ortadan böl; içi baştan başa beyaz, suyu berrak olmalı (74 °C). Pembe yer varsa 2 dakika daha pişir. Köfteleri tabakta 2 dakika beklet, suyu içine dönsün. Yoğurdu tabağın bir yanına yay, köfteleri kenarına diz."
+  ],
+  "puf": [
+    "Harç ele çok yapışıyorsa kuru malzeme ekleme, köfte sertleşir. Elini yeniden ıslat ya da harcı dolapta 10 dakika daha tut.",
+    "Yağı sürmeyi atlama. Hindi kıymasının kendi yağı azdır; kuru yüz sepete yapışır ve kabuk tutmaz.",
+    "Köfteyi 2 cm'den kalın yapma. Ortası 74 dereceye gelene kadar dışı kurur.",
+    "Saklama: Pişmişi dolapta 3 gün durur. Çiğ köfteyi araya kâğıt koyup dondurabilirsin; donuk hâliyle 190 derecede 15–16 dakikada pişer."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Fasulyeli çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde fasulye, mozzarella ve roka.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Fasulyeyi lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Fasulyeyi kurula: {fasulye-konserve} konserve fasulyeyi süzgeçte köpüğü bitene kadar soğuk suyla durula. Kâğıt havluya yay, üstüne ikinci bir havlu bastırıp suyunu al. Bu işi atlama; lavaşı yumuşatan şey çoğu zaman fasulyenin suyudur.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. Bir damla su cızırdayınca {zeytinyagi} zeytinyağını koyup yay.",
+    "Fasulyeyi kızart: Fasulyeyi tek sıra yay, 2 dakika dokunma. Spatulayla alttan alıp 2 dakika daha çevir; kabukları yer yer kızarıp çatlasın. {kimyon} kimyonu at, 30 saniye çevir, ocağı kapat.",
+    "Domatesi ve üstünü hazırla: Fasulye kızarırken {domates} domatesi rendele, süzgeçte kaşıkla bastırıp suyunu akıt, {kekik} kekikle karıştır. {mozzarella} mozzarellayı ince dilimleyip kâğıt havluyla kurula. {roka} rokayı yıka, havluda silkeleyip kurut.",
+    "Fasulyenin yarısını ez: Fasulyeyi kâseye al, {limon-suyu} limon suyunu dök, yarısını çatalla ez, kalanını bütün bırak. Tadına bak, yavansa {tuz:0.5} tuz ekle. Bütün taneler lavaştan yuvarlanır; ezilen kısım onları yerinde tutar. Tavayı kâğıt havluyla sil.",
+    "Lavaşı sertleştir: Tavayı kısık-orta ateşe al. {tam-bugday-lavas} tam buğday lavaşı yağsız koy, 1,5–2 dakika bekle. Altı beneklenip kenarı kalkınca spatulayla çevir. Üste gelen sert yüz, malzemenin nemine karşı kalkan olur.",
+    "Diz ve erit: Ateşi kısığa indir. Domatesi ince sür, kenarda bir parmak boşluk bırak. Fasulyeyi yay, mozzarellayı en üste koy; eriyince fasulyeyi tutar. Kapağı kapat, 2–3 dakika bekle. Peynir eriyip yayılınca kapağı aç, 1 dakika daha tut, taban kurusun.",
+    "Kes ve ye: Pizzayı tahtaya kaydır, 1 dakika beklet; peynir biraz toparlanır, keserken fasulyeyi sürüklemez. Rokayı üstüne dağıt, büyük bıçakla bastırarak dörde kes. Ağır olduğu için dilimi altından elinle destekleyerek ye."
+  ],
+  "puf": [
+    "Fasulyeyi kalın yığma. Lavaş ince bir tabandır; ortada tepe olursa orası hem yumuşar hem kırılır. Artan fasulyeyi rokayla yanında ye.",
+    "Peynir erimeden lavaşın altı kararıyorsa ateş yüksektir. Tavayı ocaktan al, kapağı kapalı 2 dakika beklet; kalan ısı peyniri eritir.",
+    "Mozzarella suda satılan yumuşak topsa dilimledikten sonra 5 dakika havlunun arasında tut. Yoksa tabanın ortasında göl yapar.",
+    "Kurulmuş pizza bekletilmez. Limonlu fasulyeyi önceden yapıp kapaklı kapta dolapta 3 gün saklayabilir, lavaşı o an kızartırsın."
   ]
 }

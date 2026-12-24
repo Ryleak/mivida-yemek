@@ -1,7 +1,7 @@
 {
   "ad": "Tavada ıspanaklı beyaz omlet",
   "ozet": "Yağı düşük, proteini yüksek.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -29,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı iki su yıka, süz, iri doğra.",
-    "Tavada yağın yarısıyla 1 dakika çevir, sönünce suyunu süz; su kalırsa omlet sulanır.",
-    "Yumurta beyazını ve bir bütün yumurtayı tuzla çırp.",
-    "Kalan yağı gezdir, yumurtayı ıspanağın üstüne dök.",
-    "Kapağı kapat, kısık ateşte 4 dakika pişir; üstü de tamamen katılaşmalı.",
-    "Karabiberi serp, ikiye katla."
+    "Ispanağı yıka: {ispanak} ıspanağın kalın saplarını kopar. Yaprakları derin bir kapta bol soğuk suya bas, çalkala, avuçla kaldırıp al; kum dipte kalır. Suyu değiştirip bir kez daha yap. Süzgeçte silkele, temiz bezle kurula, 2 cm eninde doğra.",
+    "Yumurtayı çırp: {yumurta-beyazi} yumurta beyazını ve {yumurta} yumurtayı bir kâseye koy, {tuz:1} tuz ekle. Çatalla 30 saniye çırp, üstünde ince köpük olsun. Tek bütün yumurta renk ve yumuşaklık verir; yalnız beyazla yapılan omlet kurur.",
+    "Ispanağı söndür: 24 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 1,5 dakika ısıt. {zeytinyagi:2} zeytinyağını koy, yayılınca ıspanağı ekle. Maşayla çevirerek 1–2 dakika tut. Yaprak koyu yeşil olup hacmi beşte bire inince yeter.",
+    "Suyunu sık: Ispanağı süzgece al, kaşığın sırtıyla bastırıp suyunu çıkar. Tavayı ocaktan al, içini katlanmış kâğıt havluyla kurula. Bu adımı geçme; sıkılmayan ıspanak omletin altında su biriktirir ve omlet katlanmaz.",
+    "Omleti dök: Tavayı orta-kısık ateşe geri koy, {zeytinyagi:2} zeytinyağını kâğıt havluyla tabana ve kenara yay. Yumurtayı dök, 20 saniye bekle, kenarları üç dört yerden ortaya çek. Ispanağı üstüne aralıklı dağıt; tek yere yığarsan orası pişmez.",
+    "Kapakla pişir: Ateşi kısığa indir, kapağı kapat, 4 dakika tut. Beyaz, bütün yumurtaya göre daha çabuk sertleşir; ateşi yükseltme. Üst yüz mat ve sıkı olmalı, ıspanağın çevresinde saydam yer kalmamalı. Varsa 1 dakika daha kapalı beklet.",
+    "Katla ve sun: {karabiber} karabiberi üstüne serp. Spatulayla kenarı çepeçevre gevşet, omleti ikiye katla, tavayı eğip tabağa kaydır. Kesince içinden yeşil su akmamalı; akarsa tabağa eğip boşalt. Sıcakken ye."
+  ],
+  "puf": [
+    "Yumurta beyazı tavaya bütün yumurtadan daha çok yapışır. Yağ az olduğu için çizilmemiş yapışmaz tava şarttır; yağı dökmek yerine kâğıt havluyla yay.",
+    "Omlet lastik gibi olduysa ateş yüksek kalmıştır. Bir dahaki sefere kısık ateşte kapak kapalı pişir, çevirmeye çalışma.",
+    "Ispanağı bir gün önce söndürüp sıkabilir, kapaklı kapta dolapta tutabilirsin. Sabah doğrudan yumurtanın üstüne dağıt.",
+    "Beyazı kendin ayırıyorsan her yumurtayı önce küçük bir kâseye ayır; dağılan bir sarı bütün beyaza karışmasın. Sarıları kapaklı kapta dolaba koy, ertesi gün pişir."
   ]
 }

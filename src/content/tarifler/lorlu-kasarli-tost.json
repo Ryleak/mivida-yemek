@@ -1,9 +1,10 @@
 {
   "ad": "Lorlu kaşarlı tost",
   "ozet": "Az kaşar, çok lor: proteini yüksek tost.",
-  "sure": 9,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -32,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Biberi minik doğra. Lor, salça ve kekikle karıştırıp sürülebilir bir iç yap.",
-    "Kaşarı ince dilimle, yarısını ekmeğin alt dilimine koy. Üstüne loru yay, kalan kaşarı kapat. Kaşar iki yanda tutkal olur.",
-    "Tost makinesinde ya da kapaklı tavada orta ısıda 4-5 dakika pişir. Tavada yarısında çevir.",
-    "Ekmek kızarıp kaşar eriyince al. Bir dakika bekletip kes, iç hemen akmasın."
+    "Biberi doğra: {biber} yeşil biberi yıka, iyice kurula, çekirdeğini çıkar ve yarım santimden küçük kareler doğra. Tostun içinde yalnız birkaç dakika kalacak; iri parça çiğ ve sert gelir, dilimleri de ayırır.",
+    "İçini karıştır: {lor} loru bir kâsede çatalla ez. {domates-salcasi} salçayı, {kekik} kekiği ve biberi kat, rengi eşit pembe olana kadar karıştır. Tuz koyma; salça ve kaşar yeter. Karışım sulu değil, kaşıkta duran bir macun gibi olmalı.",
+    "Tavayı ısıt: 24 cm'lik kapaklı yapışmaz tavayı boşken orta-kısık ateşte 2 dakika ısıt. Yağ koyma, kaşarın yağı yeter. Tost makinesi kullanacaksan onu şimdi orta ısıda çalıştır, ışığı sönene kadar beklet.",
+    "Tostu kur: {kasar} kaşarı 2 mm'lik dilimlere kes, ikiye ayır. {tam-bugday-ekmegi} ekmeğin bir dilimine kaşarın yarısını yay, üstüne lorlu içi kenardan 1 cm içeride kalacak biçimde sür. Kalan kaşarı üstüne diz, öteki dilimi kapat. Kaşar iki yanda eriyip dilimleri birbirine tutturur.",
+    "İlk yüzü kızart: Tostu tavaya koy, spatulayla 5 saniye bastır, kapağı kapat. Orta-kısık ateşte 3–4 dakika tut. Kapak içeride ısıyı toplar, lor da ısınır. Altı altın kahverengi ve sert olunca çevirebilirsin; soluksa 1 dakika daha bekle.",
+    "Öteki yüzü kızart: Spatulayı alta sok, üstten parmağınla destekle, tek harekette çevir. Kapağı açık bırak, 2,5–3 dakika kızart; açık kapak kabuğu çıtır tutar. Kaşar kenardan sızıp uzamalı. Tost makinesinde çevirmeden toplam 4–5 dakika yeter.",
+    "Dinlendir ve kes: Tostu tahtaya al, 1 dakika beklet. İçteki lor çok sıcaktır ve hemen kesilince yandan taşar; beklerken kaşar tutunur. Tırtıklı bıçakla ortadan çapraz kes. Ortası ılıksa parçaları tavaya geri koyup kapak altında 1 dakika tut."
+  ],
+  "puf": [
+    "Ateşi açıp hızlandırma. Lor soğuk ve kalındır; ekmek iki dakikada yanar, içi buz gibi kalır.",
+    "Lorun suyunu süzmeden kullanırsan ekmek içten ıslanır. Kabında su varsa süzgeçte iki dakika tut, kaşıkla bastır.",
+    "İçi kenara kadar sürme. Isınan lor yayılır; payı kalmazsa tavaya akar ve yanar.",
+    "Akşamdan yalnız lorlu içi hazırla, kapaklı kapta dolaba koy, 2 gün durur. Ekmeği sabah kur; doldurulup bekleyen tost hamurlaşır."
   ]
 }

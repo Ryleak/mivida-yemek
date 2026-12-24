@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Eti liflerine dik şerit kes, kimyon, toz biber, tuz ve yağın yarısıyla karıştır. Biber ve soğanı şerit doğra.",
-    "Tavayı yüksek ateşte ısıt, kalan yağda biber ve soğanı 5 dakika, kenarları kararana kadar çevir, tabağa al.",
-    "Aynı tavada eti tek sıra yay, 3 dakikada kızart. Sebzeyi geri koy, limonu sık.",
-    "Tortillayı boş tavada 20 saniye ısıt. Eti ve sebzeyi koy, üstüne yoğurt gezdirip sar."
+    "Sebzeyi doğra: {kapya-biber} kapya biberin sapını ve çekirdeğini çıkar, parmak eninde uzun şeritler kes. {sogan} soğanı kökünden tepesine doğru, 1 cm eninde dilimle; böyle kesilen soğan tavada dağılmaz. İkisini de kâğıt havluyla kurula.",
+    "Tortillayı ısıt: Doğrama biterken 28 cm'lik geniş tavayı boşken orta ateşte 2 dakika ısıt. {tortilla} tortillayı teker teker kuru tavaya koy, her yüzünü 15–20 saniye tut; üstünde kahverengi benekler çıkınca al. Temiz bir beze sar, sofraya kadar yumuşak kalır.",
+    "Sebzeyi kızart: Ateşi yükselt, {zeytinyagi:4} zeytinyağını koy, biberi ve soğanı yay. 2 dakika dokunma, çevir, sonra 3 dakika arada bir karıştır. Kenarları kararmış, ortası hâlâ diri olmalı. Tabağa al.",
+    "Eti doğra, baharatla: Sebze tavadayken {biftek} bifteği dolaptan çıkar, yıkama, kurula. Liflerine dik yönde 1 cm eninde şerit kes. {kimyon} kimyon, {kirmizi-toz-biber} toz biber, {tuz:3} tuz ve {zeytinyagi:4} zeytinyağıyla karıştır. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıkayıp tavaya öyle dön.",
+    "Eti kızart: Tava yüksek ateşte boşalınca etin yarısını tek sıra yay. 1,5 dakika dokunma, çevir, yarım dakika daha tut ve sebzenin yanına al. Kalan yarıyı da böyle pişir. Dışı koyu kahverengi, içi hafif pembe ve sulu olmalı (63 °C).",
+    "Limonla topla: Ocağı kapat. Eti, sebzeyi ve biriken suyu sıcak tavaya geri koy. {limon-suyu} limon suyunu dök, dipteki baharatlı tortuyu kazıyarak yarım dakika çevir. Tadına bak; bu karışım tortillanın içinde sadeleşir, tuzu belirgin olmalı.",
+    "Doldur, sar: Tortillaları tabaklara aç. {yogurt} yoğurdu ortalarına bir şerit hâlinde sür, eti ve sebzeyi üstüne uzunlamasına paylaştır. Alt kenarı 3 cm içe katla, iki yanı üst üste kapat. Üstü açık kalır, elinde tutarak ye."
+  ],
+  "puf": [
+    "Baharatlı eti bekletme, tavaya hemen girsin. Tuz et suyunu çıkarırsa şerit kızarmaz, haşlanır.",
+    "Tavada toz biber kararıp duman çıkarıyorsa iki parti arasında tavayı kâğıt havluyla sil.",
+    "Limonu ateş üstünde kaynatma. Taze ekşiliği uçar, geriye acılık kalır.",
+    "Saklama: Et ve sebze kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla, dumanı tütene kadar ısıtıp yeni tortillaya sar."
   ]
 }

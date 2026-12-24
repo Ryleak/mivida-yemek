@@ -1,9 +1,10 @@
 {
   "ad": "Tek tencerede kremalı makarna",
   "ozet": "Süzmek yok.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Sarımsağı ince doğra, domatesi rendele.",
-    "Geniş tencerede yağı orta ateşte ısıt, sarımsağı 30 saniye çevir.",
-    "Domatesi ve tuzu ekle, 2 dakika pişir.",
-    "Makarnayı ve 450 ml sıcak suyu ekle. Kaynayınca kısık-orta ateşte, dibe yapışmasın diye 2 dakikada bir karıştırarak 11 dakika pişir.",
-    "Su çekilip makarna yumuşayınca kremayı ekle, 1 dakika karıştır, ocağı kapat.",
-    "Rendelenmiş parmesanı serp, karabiberle ye."
+    "Malzemeyi hazırla: Isıtıcıda su kaynat. {domates} domatesi ortadan kes, rendenin iri yüzünde kabuğuna kadar rendele, kabuğunu at. {sarimsak} sarımsağı ince kıy. {parmesan} parmesanı rendenin ince yüzünde rendele, ayrı kapta dursun.",
+    "Sarımsağı çevir: 26 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve sarımsağı koy, 30 saniye karıştır. Kokusu çıkıp kenarı hafif sararınca domatese geç; kahverengileşirse acılık bütün sosa yayılır.",
+    "Domatesi pişir: Domatesi suyuyla dök, {tuz:4} tuzu ekle, 2 dakika kaynat. Su süzülmeyeceği için koyduğun tuzun hepsi tabağa gelir; makarna suyuna attığın kadar atma.",
+    "Makarnayı ve suyu ekle: {makarna} makarnayı tencereye koy, {su:450} kaynar suyu dök. Makarna suyun altında kalmalı; uzun makarna kullanıyorsan ikiye kır. Dibini kazıyarak karıştır, yüksek ateşte fokurdat.",
+    "Karıştırarak pişir: Ateşi kısık-ortaya indir, kapağı açık bırak, 10–11 dakika pişir. 2 dakikada bir tahta kaşığı dipten geçir. Az suda pişen makarna nişastasını tencerede bırakır; karıştırmazsan dibe yapışır, karıştırırsan sosu o koyulaştırır.",
+    "Suyunu ve makarnayı dene: Bir tane ısır; ortası hafif diri olmalı, tencerede kaşığa gelen kırmızı, koyu bir su kalmalı. Makarna sertken su bittiyse yarım çay bardağı kaynar su ekle, 2 dakika daha pişir. Çok suluysa ateşi 1 dakika yükselt.",
+    "Kremayı kat: Ateşi en kısığa al, {krema} kremayı ekle, 1 dakika karıştır. Sos pembeleşip makarnayı sarar. Krema kaynarsa ayrışabilir, fokurdamadan ocağı kapat.",
+    "Peynirle bitir: {karabiber:0.5} karabiberi ve parmesanın yarısını at, eriyene kadar karıştır, 1 dakika beklet; sos koyulaşır. Tuzuna bak. Derin tabaklara böl, kalan parmesanı serp, sıcakken ye."
+  ],
+  "puf": [
+    "Pişme süresi pakette 8–10 dakika yazan kısa makarna seç. Çok kalın makarna su bitene kadar yumuşamaz, çok ince olanı hamur olur.",
+    "Dip tuttuysa kazıma. Üstteki makarnayı başka tencereye al, 3 kaşık sıcak suyla orada bitir; yanık tadı sosa geçmez.",
+    "Kremayı baştan koyma. Uzun kaynayınca domatesin ekşisiyle pütürlenir ve dibi daha çabuk tutar.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur, sosunu çeker. 4 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

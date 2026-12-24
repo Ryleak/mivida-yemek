@@ -29,9 +29,17 @@
     }
   ],
   "adimlar": [
-    "Ton balığının yağını ya da suyunu iyice süz.",
-    "Domatesi ve salatalığı küçük küp doğra.",
-    "Loru kaseye al, ton balığını çatalla ufalayarak ekle.",
-    "Sebzeyi, yağı, tuz ve karabiberi ekle, karıştır. İstersen limon ve maydanoz ekle."
+    "Balığı süz: Konserve ton balığının kapağını aç, süzgece dök, çatalın tersiyle hafifçe bastır. Süzülmüş {ton-baligi} ton balığı gerekiyor. Öteki işler bitene kadar süzgeçte kalsın; içinde kalan yağ ya da su loru cıvıtır.",
+    "Sebzeyi doğra: {domates} domatesi ve {salatalik} salatalığı yıka, kurula. Domatesi ikiye böl, çekirdekli suyunu kaşıkla al. İkisini de 1 cm'lik küp doğra; her kaşığa sebze de balık da gelsin. Salatalığı soyman gerekmez, kabuğu kıtır kalır.",
+    "Loru havalandır: {lor} loru dolaptan çıkar, kâseye al, çatalla 20 saniye karıştırarak kabart. {zeytinyagi:3} zeytinyağını kat ve çevir. Yağ, kuru loru yumuşatır ve boğaza takılmasını önler.",
+    "Tatlandır: Lora {tuz:0.5} tuz ve {karabiber:0.3} karabiber at, bir kez daha karıştır. Ton balığı konservede tuzlanmıştır; lorun da tuzluysa tuzu hiç koyma.",
+    "Balığı ve sebzeyi kat: Ton balığını çatalla iri parçalara ayırıp kâseye ekle. Sebzenin tamamını koy, kaşığı dipten geçirerek üç dört kez çevir. Çok karıştırırsan balık tel tel dağılır, kâse gri bir ezmeye döner.",
+    "Tat, ye: {zeytinyagi:2} zeytinyağını üstüne gezdir. Bir lokma tat, tuzu eksikse şimdi ekle. Bekleyen domates su bırakır, kâseyi hazırlar hazırlamaz ye."
+  ],
+  "puf": [
+    "Kâse sulandıysa domatesin çekirdeği kalmıştır. Kâseyi eğip suyunu dök, tuzuna yeniden bak; bir dahaki sefere domatesi kâğıt havluya bastır.",
+    "Yağda konserve ton daha yumuşak, suda olanı daha kurudur. Suda olanı kullanıyorsan zeytinyağının tamamını lora kat.",
+    "Yanında götüreceksen loru, balığı ve sebzeyi üç ayrı bölmeye koy, soğuk çantada taşı, yerken karıştır.",
+    "Açılmış konserveyi kutusunda saklama. Artan balığı kapaklı cam kaba al, dolapta 2 gün içinde bitir."
   ]
 }

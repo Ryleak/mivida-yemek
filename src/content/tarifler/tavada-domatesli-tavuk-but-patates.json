@@ -1,7 +1,7 @@
 {
   "ad": "Tavada domatesli tavuk but, patates",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 35,
+  "sure": 30,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Butları orta ateşte tek sıra yay, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 13 dakikaya tamamla. En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Patatesi ve yarım çay bardağı suyu ekle, kapağı kapat, orta ateşte 14 dakika pişir. Son 3 dakika kapağı aç, suyu uçsun, kızarsın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Patatesi doğra: {patates} patatesi soy, 1,5 cm'lik küpler kes; irisi geç pişer. Süzgeçte soğuk sudan geçir, yüzeyindeki nişasta gitsin, yoksa tavaya yapışır. Suyunu silkele.",
+    "Patatesi buğuda yumuşat: 26 cm'lik kapaklı, yapışmaz tavaya patatesi, {su:100} suyu ve {tuz:1} tuzu koy. Orta ateşte, kapağı kapalı 7 dakika pişir. Bıçağın ucu küpe direnerek girmeli; tam yumuşarsa kızarırken ezilir.",
+    "Budu hazırla: Patates pişerken {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. İri yağ parçalarını kes, 3 cm'lik parçalara böl. {tuz:1} tuz ve {karabiber} karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Patatesi kızart: Kapağı aç, suyu uçana kadar 1–2 dakika bekle. {zeytinyagi:5} zeytinyağını gezdir, ateşi orta-yükseğe al. 4 dakikada iki üç kez çevir; en az iki yüzü altın rengi olmalı. Tabağa al.",
+    "Budu kızart: Sıcak tavaya {zeytinyagi:3} zeytinyağını koy, ateşi ortaya indir. Butları aralıklı yay, 3 dakika oynatma; altı kızarınca kendiliğinden kalkar. Çevir, 5 dakika daha pişir.",
+    "Domates sosunu kur: Butları kenara it, boşalan yere {domates-salcasi} domates salçasını koy, 1 dakika ezerek çevir; rengi koyulaşır, çiğ kokusu gider. {su:90} sıcak suyu ve {kekik} kekiği ekle, karıştır. Kapağı kapat, kısık-orta ateşte 3 dakika pişir.",
+    "Kontrol et, birleştir: En kalın but parçasını kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2 dakika daha tut. Patatesi geri koy, 1 dakika çevir; sos küpleri kaplayınca ocağı kapat. Patates kızarık yüzünü yitirmeden tabağa al."
+  ],
+  "puf": [
+    "Patates önce buğuda, sonra yağda pişer. Çiğ küpü doğrudan kızartırsan dışı yanar, içi sert kalır.",
+    "Salçayı tek başına çevirmenin nedeni çiğ, ekşi tadını almaktır. Rengi kahverengiye dönmeden suyu ekle.",
+    "Sos fazla koyulaştıysa birkaç kaşık sıcak su ekle; suluysa patatesi koymadan kapağı açıp 1 dakika kaynat.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada iki kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

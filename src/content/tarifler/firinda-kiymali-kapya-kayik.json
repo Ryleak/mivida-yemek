@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Biberleri boyuna ikiye böl, çekirdeğini al, kesik yüzü üstte tepsiye diz, 10 dakika önden pişir.",
-    "O sırada tavada yağla kıymayı 5 dakika kızart. Doğranmış soğanı ekle, 2 dakika çevir.",
-    "Salçayı, küçük doğranmış domatesi, kekiği ve tuzu kat, 3 dakika suyunu çektir.",
-    "Harcı biberlere doldur, rendelenmiş kaşarı serp. 9-10 dakika, peynir kızarana kadar pişir."
+    "Biberleri fırına koy: Önce fırını alt-üst ayarda 220 dereceye aç (fanlıda 200); sen biberi keserken ısınmaya başlasın. {kapya-biber} kapya biberi yıka, sapıyla birlikte boyuna ikiye böl; sap durursa kayık dağılmaz. Çekirdekleri ve beyaz damarları al. Kesik yüzü üste gelecek biçimde kenarlı tepsiye diz, içlerine {tuz:1} tuz serp. Tepsinin dibine {su:30} su dök, üstünü folyoyla kapat, orta rafa sür. 15 dakika kalsın; buhar biberi çabuk yumuşatır.",
+    "Sebzeleri doğra: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp yap. {domates} domatesi soy, aynı küçüklükte doğra, suyunu da kapta tut.",
+    "Kıymayı kızart: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yay, 2 dakika oynatma. Sonra soğanı kat, kaşıkla ufalayarak 4 dakika daha, etin pembeliği gidip soğan yumuşayana kadar çevir.",
+    "Harcı koyulaştır: {domates-salcasi} domates salçasını kat, 1 dakika kavur; çiğ kokusu gider. Domatesi suyuyla, {kekik} kekiği, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle. Ateşi ortaya indir, 3 dakika açıkta pişir. Kaşığı tavanın dibinden geçirince yolu açık kalmalı; sulu harç biberi lapa yapar.",
+    "Kayıkları doldur: Tepsiyi çıkar, folyoyu senden uzak kenarından kaldır; buhar yakar. Biberler bükülünce esnemeli, içlerinde su birikmişse kaşıkla al. Harcı paylaştır, kaşığın tersiyle hafifçe bastır. {kasar} kaşarı rendele, üstlerine serp.",
+    "Üstünü kızart: Tepsiyi yine orta rafa ver, 220 derecede 9–10 dakika pişir. Kaşar eriyip altın rengi lekeler almalı, biberin kenarları kırışmalı.",
+    "Kontrol et, sun: Harç tavada zaten pişti (71 °C); ortasını kaşıkla araladığında dumanı tütmeli. Biber hâlâ sertse 3 dakika daha tut. 2 dakika beklet, geniş bir spatulayla altından tutarak tabağa al."
+  ],
+  "puf": [
+    "Biber kalın etlidir, harç ve kaşar ise 10 dakikada olur. Biberi çiğ doldurursan kaşar yanana kadar biber sert kalır.",
+    "Kayıklar yan yatıyorsa altlarından ince bir dilim kesip düzlet ya da biberleri tepside birbirine yasla.",
+    "Harcı bir gün önceden pişirip kapaklı kapta dolapta tutabilirsin. Soğuk harçla doldurursan fırın süresine 5 dakika ekle.",
+    "Saklama: Dolapta 3 gün durur. 180 derece fırında 8–10 dakikada ısıt; mikrodalgada biber suyunu salar."
   ]
 }

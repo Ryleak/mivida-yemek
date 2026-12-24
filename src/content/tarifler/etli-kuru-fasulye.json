@@ -1,9 +1,10 @@
 {
   "ad": "Etli kuru fasulye",
-  "ozet": "Geceden ıslatılan.",
-  "sure": 90,
+  "ozet": "Fasulye geceden ıslanır, etle ağır ağır pişer.",
+  "sure": 110,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuru-fasulye",
@@ -27,11 +28,20 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi akşamdan bol suda ıslat; 12 saat beklesin. Sabah suyunu dök, yıka.",
-    "Tencerede yağı ısıt, eti ekle, suyunu salıp çekene kadar 8 dakika kavur.",
-    "İnce doğranmış soğanı ekle, 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Fasulyeyi ve üstünü 3 parmak geçecek kadar sıcak su ekle. Kaynayınca köpüğünü al.",
-    "Kapağı aralık, kısık ateşte en az 1 saat pişir. Su azalırsa sıcak su ekle; soğuk su fasulyeyi sertleştirir.",
-    "Fasulye parmakla kolay eziliyorsa tuzla, 10 dakika daha pişir. Pilav ve turşuyla ye."
+    "Fasulyeyi akşamdan ıslat: {kuru-fasulye} kuru fasulyeyi ayıkla, taş ve kırık taneleri ayır. Üstünü dört parmak geçecek soğuk suda 8–12 saat beklet; mutfak sıcaksa dolaba koy, yoksa ekşir. Taneler iki katına şişer. Pişireceğin zaman suyunu dök, durula, süz.",
+    "Eti ve soğanı hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama; tezgâhta bekletmek gerekmez. 3 cm'den iri parçaları ikiye böl, kâğıt havluyla kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Isıtıcıda su kaynat.",
+    "Eti kızart: Derin, kalın tabanlı büyük tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti tek sıra yay, 3 dakika oynatma, çevirerek 5–6 dakika daha kızart. Suyu uçup dipte kahverengi iz oluşmalı; fasulyenin suyuna rengini bu iz verir.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı ekle, 4–5 dakika yumuşat. {domates-salcasi} domates salçasını kat, 1–2 dakika ez. Yağ kırmızıya dönüp salçanın çiğ kokusu gidince suyu hazır et, uzarsa dibi yanar.",
+    "Fasulyeyle kaynat: Süzülen fasulyeyi ekle, bir kez çevir. {su:1300} kaynar suyu dök; tanelerin üç parmak üstüne çıkmalı. Yüksek ateşte kaynat ve 10 dakika fokurdat. Bu ilk sert kaynama şarttır; az pişmiş kuru fasulye mideyi bozar. Üstte biriken köpüğü kaşıkla al.",
+    "Kısık ateşte pişir: Ateşi kısığa al, kapağı aralık bırak, 60 dakika pişir. Su yalnız kıpırdamalı; fokurdarsa kabuklar soyulur. 20 dakikada bir tencereyi salla ya da dibinden yavaşça karıştır. Fasulye suyun üstünde kalırsa bir çay bardağı sıcak su ekle, soğuk su pişmeyi durdurur.",
+    "Yumuşaklığını dene: Üç ayrı taneyi parmaklarının arasında ez. Üçü de pürüzsüz eziliyor, içinde unlu sert nokta kalmıyorsa tamamdır. Et de çatalla bölünmeli. Biri bile sertse 10–15 dakika daha pişir; eski fasulye daha uzun ister.",
+    "Tuzla, koyulaştır: {tuz:9} tuzu ve {karabiber:1} karabiberi at, kapaksız 10 dakika daha pişir. Tuz sona kalır, çünkü su azaldıkça baştan atılan tuz fazla gelir. Suyu bol kaldıysa bir kepçe fasulyeyi kenarda ezip karıştır; koyulaştıysa sıcak su kat.",
+    "Dinlendir: Ocağı kapat, kapağı kapalı 5 dakika beklet. Fasulye suyunu çeker, sos taneye tutunur ve yemek kaşıkta toplanır. Çukur tabağa koy, her tabağa et düşmesine bak, suyunu üstüne gezdir."
+  ],
+  "puf": [
+    "Islatmayı unuttuysan fasulyeyi bol suda 5 dakika kaynat, ocağı kapat, kapağı kapalı 1 saat beklet, suyunu dök. Gece ıslatmasının yerini büyük ölçüde tutar.",
+    "Fasulye bir türlü yumuşamıyorsa sebep çoğu kez eski üründür ya da kireçli sudur. İçme suyu kullanmak fark eder.",
+    "Düdüklüde ilk kaynatmadan sonra kapağı kapat, basınç oturunca 30 dakika pişir. Basınç kendiliğinden insin, hemen açarsan kabuklar patlar.",
+    "Saklama: Ertesi gün daha lezzetlidir. Dolapta 3 gün, buzlukta 2 ay durur; birkaç kaşık sıcak suyla dumanı tütene kadar ısıt."
   ]
 }

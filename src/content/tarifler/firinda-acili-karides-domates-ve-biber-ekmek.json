@@ -41,13 +41,19 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 7 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Karidesi ekle, üst üste gelmesin. 9 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. 10 dakikada ısınır; sebzeyi ve karidesi bu arada hazırlarsın. Küçük, kenarlı bir tepsiye pişirme kâğıdı ser.",
+    "Sebzeyi hazırla: {domates} domatesi yıka, 2 cm kalınlığında dilimle. {biber} biberin sapını ve çekirdeğini çıkar, boyuna ikiye böl. Kâğıt havluyla kurula. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuz ile karıştır, tek kat yay.",
+    "Sebzeyi önden pişir: Orta rafta 10 dakika pişir. Domatesin kenarı buruşur, suyu kâğıda çıkar; biber yumuşamaya başlar. Karides sebzeden çok önce piştiği için sonra girecek.",
+    "Karidesi hazırla: {karides} ayıklanmış karidesi dolaptan şimdi çıkar; donmuşsa bir gece önce dolaba indirmiş ol. Sırtında siyah çizgi varsa bıçak ucuyla çekip at. Kâğıt havlu arasında bastırarak kurula; ıslaksa sos tutunmaz, akar.",
+    "Acılı sosa bula: Bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:6} zeytinyağını, {su:15} suyu, {pul-biber} pul biberi, {kimyon} kimyonu ve {tuz:1} tuzu ez. Karidesi ekle, her yanı kızıl olana kadar karıştır. Bekletmen gerekmez. Vaktin varsa üstü kapalı, dolapta en çok 15 dakika tut.",
+    "Karidesi pişir: Tepsiyi çıkar, karidesleri sebzenin arasına, kâğıda değecek biçimde tek kat koy. Kapta kalan sosu domatese sür. 3 dakika sonra karidesleri çevir, 3–4 dakika daha tut.",
+    "Ekmeği ısıt: Karidesin son 2 dakikasında {tam-bugday-ekmegi} tam buğday ekmeğini tepsinin boş kenarına ya da fırının teline koy. Dışı çıtırlaşsın ama içi yumuşak kalsın, sosu o emecek.",
+    "Kontrol et, tabağa al: Karides pembe ve mat, C harfi gibi kıvrık olmalı. İçinde gri, saydam yer kaldıysa 1 dakika daha tut; halka gibi kapandıysa fazla pişmiştir, hemen al. Sebzeyle birlikte tabağa koy, kâğıtta biriken sosu üstüne dök, ekmeği bu sosa ban."
+  ],
+  "puf": [
+    "Karides fırından çıkınca sıcak tepside pişmeyi sürdürür. Olur olmaz tabağa al, tepside bekletme.",
+    "Salça kurursa yanar ve acılaşır. İçindeki bir kaşık su bunu önler; sosu susuz sürme.",
+    "Domates çok suluysa karidesi koymadan önce kâğıttaki suyun yarısını kaşıkla al. Yoksa karides haşlanır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Tavada kısık ateşte 2 dakika, dumanı tütene kadar ısıt; uzarsa lastik gibi olur."
   ]
 }

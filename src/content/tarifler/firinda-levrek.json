@@ -1,9 +1,11 @@
 {
   "ad": "Fırında levrek",
   "ozet": "Bütün balık.",
-  "sure": 30,
+  "sure": 32,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "levrek",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Levrek temizlenmiş değilse balıkçıya temizlet. Soğuk suda yıka, içini ve dışını kâğıt havluyla kurula.",
-    "Sırtına iki yandan 3'er çizik at; ısı eşit girer. İçini ve dışını tuzla.",
-    "Limonun yarısını dilimle, defneyle balığın içine koy.",
-    "Soğanı halka doğra, tepsiye yay, balığı üstüne koy, yağı her yerine sür.",
-    "22-25 dakika pişir. Sırttaki çizikten bak: et kılçıktan kolay ayrılıyor ve mat beyazsa hazır. Kalan limonu sık."
+    "Balığı temizlenmiş al: {levrek} levrek iki küçük balık demektir. Balıkçıya pullarını kazıt, içini ve solungacını aldır, başı kalsın. Eve gelince dolaba koy, pişireceğin ana kadar orada dursun; aynı gün pişir.",
+    "Fırını yak: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya tak. 12 dakikaya yakın sürer, balık bu arada hazırlanır. Tepsiye pişirme kâğıdı ser.",
+    "Soğanı ve limonu kes: {sogan} soğanı 2 milimlik ince halkalar doğra. {limon:30} limonu ince yuvarlak dilimle, çekirdeklerini çıkar; dilimler balığın içine girecek. Soğan halkalarını tepsinin ortasına balık boyunda yay; hem deri tepsiye yapışmaz hem de balığın suyu soğana iner.",
+    "Balığı kurula ve çiz: Balığı yıkama. Karnının içinde kan kaldıysa nemli kâğıt havluyla sil, sonra içini dışını kuru havluyla kurula. Her iki yanına, etin en kalın yerine, kılçığa değene kadar 3 eğik çizik at. Isı ortaya buradan girer ve deri büzülüp balığı kıvırmaz.",
+    "Tuzla, doldur, yağla: {tuz:4} tuzu ve {karabiber:1} karabiberi balığın içine, dışına ve çiziklere dağıt. Limon dilimlerini ve {defne} defne yaprağını iki balığın karnına paylaştır. Soğanın üstüne aralıklı yatır, {zeytinyagi} zeytinyağını derisinin her yanına elinle sür. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Fırınla: Isınmış fırının orta rafında 18–20 dakika pişir, çevirme. Bu süre 300 gramlık balık içindir; tek ve büyük balık aldıysan 26–30 dakika tut. Deri gerilip altın lekeler alır, göz bembeyaz olur.",
+    "Pişmeyi kontrol et: Sırttaki en derin çiziği bıçak ucuyla arala. Et kılçıktan kolayca sıyrılıyor, mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Kılçığın dibi pembe ve camsıysa 3 dakika daha pişir.",
+    "Kılçığını ayır, ye: Tepside 2 dakika beklet. Sırt boyunca bıçakla bir çizgi çek, üst filetoyu kaşıkla iki yana kaldır. Kılçığı kuyruktan tutup başa doğru çek, tek parça çıkar. Alt filetoyu al, defneyi at, {limon:30} limonu sık, tepsideki soğanla ye."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Taze balığın gözü parlak ve dışa bombeli, solungacı kırmızı olur, deniz kokar. Gözü çökmüş, keskin kokan balığı alma.",
+    "Deri yumuşak kaldıysa balık iyi kurulanmamıştır. Son 2 dakika üst ızgarayı aç, derinin kabarmasını başında izle.",
+    "Karnına çok malzeme tıkma. Dolu karın ısıyı keser, sırt pişerken karın tarafı çiğ kalır.",
+    "Saklama: Artan eti kılçığından ayır, kapaklı kapta dolapta 1–2 gün tut. Dumanı tütene kadar kapaklı tavada ısıt."
+  ]
 }

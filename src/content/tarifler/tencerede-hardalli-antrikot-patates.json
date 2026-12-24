@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dana-antrikot",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi soy, 1 santim küp doğra. Antrikotun kalın yağını ayır, eti liflere dik, yarım santim şeritlere kes. Tahtayı köpüklü sıcak suyla yıka.",
-    "Tencerede yağı yüksek ateşte ısıt, eti iki seferde toplam 4 dakika kızart, tabağa al.",
-    "Patatesi ve biberiyeyi aynı tencerede 3 dakika çevir. 200 ml sıcak su ve tuz ekle, dipteki kızarığı kazı.",
-    "Kapaklı 11 dakika, patates yumuşayana kadar pişir. Kapağı aç, suyu azalana kadar 2 dakika kaynat.",
-    "Hardalı ve worcestershire sosunu karıştır, eti suyuyla geri koy, 1-2 dakika ısıt; içi kırmızı kalmasın. Taze soğanı doğrayıp serp."
+    "Patatesi doğra: Isıtıcıda su kaynat. {patates} patatesi soy, 1 cm'lik küp doğra. Küpler eş boyda olsun; iri kalanı sert kalır, küçüğü ezilir. Soğuk suda bir kez durula, süz ve kâğıt havluyla kurula. Yüzeyindeki nişasta gidince tencereye yapışmaz.",
+    "Antrikotu kes: {dana-antrikot} antrikotu dolaptan şimdi çıkar; ince kesileceği için önceden bekletmek gerekmez. Kâğıt havluyla kurula, kenardaki kalın yağı ayır. Etin çizgilerine dik yönde yarım santim kalınlığında şeritler yap. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti kızart: 26–28 cm'lik yapışmaz tabanlı geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup dibe yay. Etin yarısını tek sıra diz, yüzünü 1'er dakika kızart, tabağa al. Kalanı da öyle kızart. Bütün et bir arada girerse su salar, gri kalır.",
+    "Patatesi çevir: Patatesi ve {biberiye} biberiyeyi etin bıraktığı yağa koy. Orta-yüksek ateşte 3 dakika, köşeleri sararana kadar iki üç kez çevir. Biberiyeyi parmağında ovarak at; kuru yaprak böyle kokusunu verir.",
+    "Kapakla pişir: {su:200} sıcak suyu ve {tuz:4} tuzu ekle, dipteki kahverengi tortuyu tahta kaşıkla kazı. Kapağı kapat, orta ateşte 10–11 dakika pişir. Bir küpü çatalla bastır; kolayca ezilmeli.",
+    "Sosu hazırla: Patates pişerken {taze-sogan} taze soğanın kökünü kes, dış zarını sıyır, yeşiliyle birlikte ince halka doğra. Küçük kâsede {hardal} hardalı ve {worcestershire} worcestershire sosu karıştır. Bu ikisi tuzludur, yemeğe başka tuz atma.",
+    "Suyunu azalt: Kapağı aç, 2 dakika kaynat. Dipte 3–4 kaşık koyu su kalınca dur. Tencere kuruduysa 3 kaşık sıcak su ekle; hardalın açılacağı bir sıvı gerekir.",
+    "Eti sosla buluştur: Ateşi kısığa al. Hardallı karışımı ve eti tabaktaki suyuyla ekle, 1–2 dakika, sos her parçayı kaplayana kadar çevir. İçinde kırmızılık kalmasın. Ocağı kapat, {karabiber:1} karabiberi ve taze soğanı serp, hemen tabağa al."
+  ],
+  "puf": [
+    "Hardalı sona bırakmanın nedeni şudur: uzun kaynayan hardal acılaşır, kokusunu yitirir.",
+    "Patates 11 dakikada yumuşamadıysa eti geri koyma, tabakta beklesin. Yarım çay bardağı sıcak su ekle, kapağı kapalı 3–4 dakika daha pişir.",
+    "Et sert çıktıysa ya lif boyunca kesilmiştir ya da ateşte uzun kalmıştır. Çizgileri kısa kesen dik kesim bunu önler.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. 2 kaşık suyla, dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

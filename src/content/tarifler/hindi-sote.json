@@ -1,9 +1,11 @@
 {
   "ad": "Hindi sote",
   "ozet": "Hafif et yemeği.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Hindiyi 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Soğanı yarım ay, biberi şerit doğra, domatesi rendele.",
-    "Tavayı yüksek ateşte ısıt, yağı koy. Hindiyi tek sıra yay, 3 dakika oynatma, çevir, 3 dakika daha kızart.",
-    "Soğan ve biberi ekle, 4 dakika çevir.",
-    "Domatesi, tuz ve karabiberi ekle, 8 dakika suyu çekilene kadar pişir.",
-    "Bir hindi parçasını kes: içi bembeyaz olmalı. Pilav ya da bulgurla ye."
+    "Sebzeyi hazırla: {sogan} soğanı soy, yarım santim kalınlığında yarım ay doğra. {kapya-biber} kapya biberin çekirdeğini çıkar, 1 cm eninde şerit kes. {domates} domatesi ortadan ikiye böl, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, onu at. Rendelenen domates parça bırakmaz, eti saran bir sos olur.",
+    "Hindiyi kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Üstündeki beyaz zarı ve sinir varsa bıçakla sıyır, pişince büzülür. Life dik yönde 3 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Kapağı olan 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:6} zeytinyağını koy, 20–30 saniye dalgalanmasını bekle.",
+    "Hindiyi kızart: Küpleri tek sıra, birbirine değmeden yay. 3 dakika oynatma, altı altın rengi olunca çevir, 3 dakika daha kızart. Temiz bir tabağa al. Hindi göğsünde yağ yoktur; ortası tavada değil sosun içinde pişerse kurumaz.",
+    "Soğanı ve biberi yumuşat: Ateşi ortaya indir, tavaya {zeytinyagi:4} zeytinyağını, soğanı ve biberi birlikte koy. 5 dakika, soğan şeffaflaşıp biberin kenarı bükülene kadar çevir. Dip kararıyorsa 1–2 kaşık sıcak su döküp tortuyu kazı.",
+    "Sosu pişir: Rendelenmiş domatesi, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. Kapak açık, orta ateşte 4 dakika kaynat; rengi koyulaşsın, kaşıkla çizdiğin yol yavaş kapansın.",
+    "Hindiyi sosta tamamla: Hindiyi biriken suyuyla geri koy, sosa bula. Kapağı kapat, kısık ateşte 5 dakika pişir, yarısında bir kez çevir. Sos hafif fokurdamalı; hızlı kaynarsa et sertleşir.",
+    "Kontrol et, dinlendir: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Ocağı kapat, kapağı kapalı 3 dakika beklet; et suyunu geri çeker. Tabağa önce sebzeyi, üstüne hindiyi al, kalan sosu gezdir."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Hindi göğsü tavuktan sıkı liflidir. Kesmeden önce çizgilerin yönüne bak; life paralel kesilen küp çiğnedikçe iplik iplik olur.",
+    "Et kuruduysa sosu 3–4 kaşık sıcak suyla aç, küpleri ikiye bölüp sosta 1 dakika beklet; tam düzelmez ama yumuşar.",
+    "Domates kışın soluk ve suluysa sosu 3 dakika daha kaynat, hindiyi ondan sonra ekle.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Kısık ateşte 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer tavuk fajita",
   "ozet": "Tek sepet, sar ye.",
-  "sure": 18,
+  "sure": 21,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu, biberi ve soğanı parmak kalınlığında şerit kes. Tavuğu kurula, hepsini kimyon, paprika, yağ ve tuzla karıştır.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Tek sıraya yakın yay.",
-    "6 dakika pişir, salla, 5-6 dakika daha pişir. En kalın tavuk şeridinin içi beyaz olmalı.",
-    "Tortillaları son 1 dakikada üstüne koyup ısıt. Misket limonunu sık, sar."
+    "Sebzeyi doğra: {kapya-biber} kapya biberi yıka, çekirdeğini çıkar, uzunlamasına 1 cm eninde şerit yap. {sogan} soğanı soy, kökünü bırakarak 1 cm kalınlığında dilimle; kök, dilimleri bir arada tutar. Biberi kâğıt havluyla kurula.",
+    "Tavuğu şerit kes: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında, 6 cm boyunda şeritler kes. Biberle aynı boyda olsun ki birlikte pişsin. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla: Geniş bir kapta {zeytinyagi} zeytinyağını, {kimyon} kimyonu, {tatli-paprika} tatlı paprikayı, {tuz:4} tuzu ve {karabiber:1} karabiberi karıştır. Önce tavuğu bula, sonra sebzeyi ekleyip çevir. Bekletmen gerekmez. Misket limonunu şimdi sıkma; asit sebzeyi sulandırır.",
+    "Pişir: Karışımı sepete tek kata yakın yay, tavuklar birbirinin üstüne binmesin. 200 derecede 6 dakika pişir. Sepeti çek, şeritleri maşayla ayırıp çevir, 4–5 dakika daha pişir. Biberin kabuğu kabarıp yer yer kararmalı, tavuğun kenarı kızarmalı; fajitanın tadı bu kararan kenarlardadır.",
+    "Kontrol et: En kalın tavuk şeridini ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Hepsini tabağa boşalt, 2 dakika beklet; et suyunu toplar, tortilla ıslanmaz.",
+    "Tortillayı ısıt: Et dinlenirken airfryer'ı kapat. {tortilla} tortillayı ikiye katlayıp boş ve sıcak sepete koy, 1 dakika beklet. Cihaz çalışırken koyma; hafiftir, fan kaldırıp ısıtıcıya yapıştırır. Katlayınca çatlamıyorsa hazırdır.",
+    "Sık ve sar: {misket-limonu} misket limonunu tezgâhta avucunla bastırarak yuvarla, ortadan kes, suyunu tavuğun ve sebzenin üstüne sık, karıştır. Tortillaların ortasına paylaştır, alt ucu içe katla, iki yanını üst üste kapat ve sıcakken ye."
+  ],
+  "puf": [
+    "Biber kararmadan yumuşadıysa sepet doluydu. Tavuğu al, sebzeyi 200 derecede 2–3 dakika daha tut.",
+    "Tortilla sertleştiyse fazla ısınmıştır. Temiz, nemli bir beze sar, 1 dakika bekle, yeniden yumuşar.",
+    "Paprika şekerlidir, 200 derecede 15 dakikayı geçerse acılaşır. İkinci partide süreyi değil, şeritlerin arasını aç.",
+    "Saklama: Tavuğu ve sebzeyi kapaklı kapta dolapta 3 gün tut. Yağsız, kızgın tavada 2–3 dakikada, dumanı tütene kadar ısıt."
   ]
 }

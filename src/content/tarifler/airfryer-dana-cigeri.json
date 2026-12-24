@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer ciğer şiş",
   "ozet": "Küp ciğer, kısa süre.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerin zarını çek, 2 santim küp kes, kurula. Yağ, kimyon ve pul biberle karıştır. Biber ve soğanla kısa şişlere diz.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt.",
-    "Şişleri koy, 4 dakika pişir, çevir, 3-4 dakika daha pişir.",
-    "Tuzla. Bir parçayı kes: kan akmamalı, ama kuru da olmamalı."
+    "Zarı çek: Tahta şiş kullanacaksan şimdi suya yatır, 10 dakika ıslansın; metal şişe gerekmez. {dana-cigeri} dana ciğerini dolaptan şimdi çıkar, yıkama. Kenarından bıçak ucuyla ince saydam zarı kaldır, parmağınla tutup soy; zar kalırsa ciğer pişerken büzülür ve çiğnenmez. İçindeki kalın beyaz damarları da kes.",
+    "Küp doğra ve kurula: Ciğeri 2 cm'lik küpler kes, kâğıt havluya yay, üstüne de havlu bastır. Ciğer çok sulu olduğu için havluyu bir kez değiştir; ıslak ciğer kızarmaz, gri kalır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {biber} yeşil biberi yıka, çekirdeğini çıkar, kurula, 2 cm'lik parçalara böl. {kirmizi-sogan} kırmızı soğanı sekize böl, katlarını ayır.",
+    "Baharatla: Bir kapta {zeytinyagi} zeytinyağını, {kimyon} kimyonu ve {pul-biber} pul biberi karıştır, ciğeri ve sebzeyi ekleyip çevir. Tuz atma; tuz ciğerin suyunu çıkarır, yüzü sertleşir.",
+    "Şişlere diz: Sepete sığan kısa şişlere ciğer, biber, soğan sırasıyla geçir, aralarında incecik boşluk bırak. Şişin yoksa hepsini doğrudan sepete tek kat yay, çevirmek yerine salla. Elini sıcak, köpüklü suyla yıka.",
+    "Pişir ve çevir: Şişleri sepete tek kat koy. 200 derecede 4 dakika pişir, ucundan maşayla tutup çevir, 3–4 dakika daha pişir. Ciğerin yüzü kuru ve koyu kahverengi, soğanın kenarı kızarmış olmalı.",
+    "Kontrol et, tuzla: En iri küpü kes; içi kahverengi ve nemli olmalı, kırmızı yer ve kanlı su kalmamalı (71 °C). Kalmışsa 1 dakika daha tut, sonra yine bak. Tabağa al, {tuz:3} tuzu şimdi serp ve 1 dakika beklet; soğuyunca sertleştiği için hemen ye."
+  ],
+  "puf": [
+    "Ciğer 1–2 dakikada kurur. İçi kum gibi dağılıyorsa fazla pişmiştir; süreyi uzatmak yerine sık sık keserek bak.",
+    "Kasap zarını çekerse 3 dakika kazanırsın. Ciğeri aldığın gün, en geç ertesi gün pişir. Kokusu keskinse ya da yüzü yapış yapışsa kullanma.",
+    "Ciğer A vitamini yönünden çok zengindir; haftada bir öğünü geçme. Hamileysen ciğer yeme.",
+    "Artanı kapaklı kapta dolaba koy, ertesi gün bitir. Yeniden ısıtınca sertleşir, ince dilimleyip soğuk ye."
   ]
 }

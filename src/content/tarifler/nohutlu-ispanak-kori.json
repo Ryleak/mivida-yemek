@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu ıspanak köri",
   "ozet": "Vejetaryen köri.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Soğanı ince doğra, domatesi rendele, ıspanağı yıkayıp iri doğra.",
-    "Tencerede yağda soğanı orta ateşte 5 dakika çevir.",
-    "Köriyi ekle, 30 saniye kokusu çıkana kadar karıştır; yakma.",
-    "Domatesi, nohudu ve tuzu ekle, kısık ateşte 10 dakika pişir.",
-    "Ispanağı ekle, karıştır, 2 dakikada söner."
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini ve kalın saplarını kes. Yaprakları derin bir kap dolusu soğuk suya bas, çalkala, suyu dökmeden elinle yukarı al; toprak dipte kalır. Suyu değiştirip iki kez daha yap. Süzgeçte bırak, sonra 3 cm genişliğinde doğra.",
+    "Soğanı yumuşat: {sogan} soğanı yarım santimden küçük küp doğra. 26 cm'lik geniş tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. 5 dakika, ara sıra karıştırarak şeffaflaşana ve kenarları sararana kadar çevir.",
+    "Domatesi ve nohudu hazırla: Soğan pişerken {domates} domatesi ortadan kesip rendele, kabuğunu at. {haslanmis-nohut} haşlanmış nohudu süz, köpüğü gidene kadar durula. Domatesin suyu elinin altında dursun; köri tencereye girince beklemeye gelmez.",
+    "Köriyi yağda aç: {kori} köriyi soğanın üstüne serp, 30 saniye durmadan karıştır. Kokusu birden yükselir, soğan sararır. Baharatın tadı yağda çözülür; ama 1 dakikayı geçerse yanıp acılaşır.",
+    "Sosu koyulaştır: Domatesi hemen dök, dibini kazı. {tuz:3} tuzu ekle, orta ateşte 4 dakika, kapağı açık kaynat. Domates koyulaşıp kaşığın açtığı yol ağır ağır kapanınca hazırdır.",
+    "Nohudu pişir: Nohudu ve {su:100} sıcak suyu ekle. Kaynayınca ateşi kısığa al, kapağı kapat, 8 dakika pişir. Bu sırada 2 kaşık nohudu kenarda ezip karıştır; ezilen nohut sosu koyulaştırır, taneler yavan kalmaz.",
+    "Ispanağı söndür: Ateşi ortaya al. Ispanağı üç seferde, avuç avuç ekle; biri sönünce ötekini koy. Toplam 2–3 dakika karıştır, yapraklar yumuşasın ama koyu yeşil kalsın. Kapağı kapatma, buharda rengi solar.",
+    "Tadına bak: Sos nohuda yapışmalı, dipte göl olmamalı. Ispanak çok su saldıysa 1–2 dakika daha açıkta kaynat. Tuzunu tat, eksikse şimdi tamamla; köri karışımlarının bir kısmı tuzludur, baştan fazlasını koyma. Derin tabağa al, sıcakken ye."
+  ],
+  "puf": [
+    "Ispanağın toprağı tek suda çıkmaz. Kabın dibini parmağınla yokla; kum geliyorsa bir su daha yap, dişe gelen kum yemeğin tamamını bozar.",
+    "Köri yandıysa kurtarılmaz; acı kokuyorsa tencereyi sil, soğanı yeniden çevir. Emin değilsen baharatı ateş kısıkken at.",
+    "Donuk ıspanak kullanırsan çözüp avucunda sık. Sıkılmadan girerse sos çorbaya döner.",
+    "Saklama: Dolapta kapaklı kapta 2–3 gün durur. Dumanı tütene kadar bir kez ısıt, ıspanaklı yemeği tekrar tekrar ısıtma."
   ]
 }

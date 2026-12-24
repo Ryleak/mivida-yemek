@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer pide arası baharatlı kıyma",
   "ozet": "Kıyma pidenin içinde pişer.",
-  "sure": 15,
+  "sure": 18,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 185 derecede ısıtmaya başla. Soğanı rendele, suyunu sık. Maydanozu kıy.",
-    "Kıymayı soğan, maydanoz, yenibahar, kimyon ve tuzla 1 dakika yoğur.",
-    "Pideyi yatay ikiye aç, kıymayı yarım santim kalınlıkta kenara kadar yay, kapat, bastır, 6 parçaya kes. Dışına yağ sür. Elini, tahtayı ve kabı köpüklü sıcak suyla yıka.",
-    "Parçaları tek kat diz, 9 dakika pişir, 5. dakikada çevir.",
-    "Ortadaki parçayı arala; kıyma pembe olmamalı, gerekirse 1 dakika daha tut. Yoğurtla ye."
+    "Soğanı rendele: {sogan} soğanı rendenin ince yüzünde rendele, avucunda sıkıp suyunu dök. Suyu kalırsa pideye geçer, içi hamurlaşır. {maydanoz} maydanozu yıka, kurula, saplarıyla ince kıy.",
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Bir kapta soğan, maydanoz, {yenibahar} yenibahar, {kimyon} kimyon, {tuz:3} tuz ve {karabiber:0.5} karabiberle 1–2 dakika yoğur; elinde yapış yapış olunca dur. Bekletmen gerekmez.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Pideyi bu sırada dolduracaksın.",
+    "Pideyi doldur: {pide} pideyi yandan bıçakla yatay ikiye aç. Kıymayı alt parçaya, kenarlara kadar, yarım santimi biraz geçen eşit bir tabaka olarak yay. Ortası kalın kalırsa pide kızarırken kıyma çiğ kalır. Üst parçayı kapat, avucunla bastır ki kıyma hamura yapışsın.",
+    "Kes ve yağla: Pideyi avuç içi büyüklüğünde üçgen ya da kare parçalara böl. {zeytinyagi} zeytinyağını parçaların alt ve üst yüzüne elinle ya da fırçayla ince sür; kuru kalan yer kararır. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Pişir ve çevir: Parçaları sepete tek kat, birbirine yaslanmadan diz. 190 derecede 5 dakika pişir. Maşayla çevir, 4 dakika daha pişir. Pide altın rengi ve çıtır, kesik yanlardan görünen kıyma kahverengi olmalı.",
+    "Kontrol et, tabağa al: Ortadan aldığın bir parçayı arala; kıymanın içinde pembelik kalmamalı (71 °C). Pembeyse 2 dakika daha tut. {yogurt} yoğurdu küçük bir kaba koy, çıtır pideyi yerken buna batır; üstüne dökersen kabuğu yumuşar."
+  ],
+  "puf": [
+    "Pide sepete tek kat sığmıyorsa iki seferde pişir, süreye 9 dakika ekle. Üst üste binen parçaların arası buğulanır, hem kabuk yumuşar hem kıyma geç pişer.",
+    "Pidenin üstü 5 dakikadan önce koyulaşıyorsa ısıyı 175 dereceye indir, toplam süreyi 2 dakika uzat.",
+    "Kıyma pişince büzülür, bu yüzden kenara kadar yayılır. Ortada bırakırsan kenarlar boş ve kuru kalır.",
+    "Saklama: Pişmiş parçaları soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. 180 derecede 4 dakikada yeniden çıtırlaşır; ortası sıcak olmalı."
   ]
 }

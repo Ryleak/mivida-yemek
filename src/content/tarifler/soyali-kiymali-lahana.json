@@ -1,7 +1,7 @@
 {
   "ad": "Soyalı kıymalı lahana",
   "ozet": "Rulo böreğin içi, hamuru yok.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince kıy, havucu kalın rendele. Zencefili ve sarımsağı ez, taze soğanı doğra.",
-    "Geniş tavayı yüksek ateşte ısıt, kıymayı yağsız 5 dakika kızart.",
-    "Zencefil ve sarımsağı ekle, 30 saniye çevir. Lahanayı ve havucu koy, 4 dakika sürekli karıştır; diri kalsın.",
-    "Soya sosunu gezdir, 1 dakika daha çevir. Soya tuzludur, tatmadan tuz atma. Susam ve taze soğanla bitir."
+    "Lahanayı kıy: {lahana} lahananın kökünü ve sert damarlarını kes, kalanını yarım santimden ince şeritlere böl. Soğuk suda yıka, süz, temiz bir bezle sıkıca kurula; ıslak lahana tavada haşlanır.",
+    "Susamı kavur: 28 cm'lik derin, yapışmaz tavayı orta ateşe koy. {susam} susamı kuru tavada 2 dakika karıştır, rengi samana dönüp kokusu çıkınca hemen bir kâseye al; tavada kalırsa yanar. Tava bu sırada ısındı, ara vermeden kıymaya geç.",
+    "Kıymayı kızart: Ateşi orta-yükseğe al. {yagsiz-kiyma} kıymayı dolaptan çıkarıp yağsız tavaya yay. 2 dakika dokunma, sonra ufalayarak 3–4 dakika kavur. Suyu uçmalı, taneler kahverengi olmalı, pembelik kalmamalı (71 °C).",
+    "Yanında kalanı hazırla: Kıyma kızarırken {havuc} havucu soyup rendenin iri yüzüyle rendele. {zencefil} zencefili ve {sarimsak} sarımsağı soy, ince rendele. {taze-sogan} taze soğanı ince halka doğra. Kıymayı dakikada bir çevirmeyi unutma.",
+    "Kokuyu çıkar: Zencefili ve sarımsağı kıymaya at, 30 saniye karıştır. Kokusu yükselince hemen lahanaya geç; sarımsak kararırsa bütün yemek acılaşır.",
+    "Lahanayı çevir: Ateşi yükseğe al. Lahanayı ve havucu ekle, iki kaşıkla alttan üste kaldırarak 4 dakika çevir. Lahana önce tavadan taşacak gibi görünür, bir dakikada yarıya iner. Şeritler parlayıp bükülünce, ama ısırınca hâlâ çıtırdarken dur.",
+    "Soyayla bitir: {soya-sosu} soya sosunu tavanın kenarından gezdir, 1 dakika daha çevir; dipte su kalmasın. Tadına bak, soya sosu tuzludur, çoğu zaman tuz istemez. Ocağı kapat, taze soğanı karıştır. Tabağa al, susamı üstüne serp."
+  ],
+  "puf": [
+    "Lahana su saldıysa ateş düşüktür. Yüksek ateşte, kapaksız ve sürekli çevirerek pişir; kapak kapatırsan yumuşar ve kokar.",
+    "Tavan küçükse lahanayı iki seferde koy. İlk yarı sönünce ikinciye yer açılır.",
+    "Tuz lazımsa soyadan sonra, tadarak at. Baştan atılan tuz lahananın suyunu tavaya boşaltır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ama lahana yumuşar. Yüksek ateşte 3 dakika, dumanı tütene kadar çevirerek ısıt."
   ]
 }

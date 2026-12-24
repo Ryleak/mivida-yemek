@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Tatlı patatesi soy, 1 santim küp doğra. Soğan, yağ ve tuzla tepside karıştır.",
-    "Tek kat yay, 12 dakika pişir.",
-    "Kıymayı paprika, kimyon ve tuzla karıştır, küçük parçalar halinde patateslerin arasına dağıt.",
-    "12-13 dakika daha pişir, yarısında karıştır. Patates yumuşak, kıyma pembesiz olmalı. Süzme yoğurt ve taze soğanla ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye getir (fanlıda 210), 10 dakika ısınsın. Rafı ortaya tak, en geniş tepsini içinde bırak; kızgın tepsi patatesin altını hemen kızartır.",
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi yıka, soy, 1 cm'lik küpler doğra. Bu boy önemlidir, 2 cm olursa süre iki katına çıkar. {kirmizi-sogan} kırmızı soğanı parmak kalınlığında dilimle. Bir kapta {zeytinyagi} zeytinyağı ve {tuz:1.5} tuzla karıştır.",
+    "Önce patatesi pişir: Kızgın tepsiyi eldivenle çıkar, patatesi ve soğanı tek sıra yay; cızırdamalı. 10 dakika pişir. Altları renk alır, içleri hâlâ biraz serttir.",
+    "Kıymayı baharatla: Patates pişerken {yagsiz-kiyma} yağsız kıymayı dolaptan çıkar. {fume-paprika} füme paprika, {kimyon} kimyon, {tuz:2.5} tuz ve {karabiber:0.5} karabiberle 1 dakika karıştır. 2 cm'lik parçalara böl, tabağa diz. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Tepsiyi çıkar, patatesleri spatulayla altından kazıyarak çevir. Kıyma parçalarını aralarına, tepsiye değecek biçimde bırak. 5 dakika pişir, bir kez karıştır, 5 dakika daha pişir.",
+    "Yoğurdu hazırla: Tepsi fırındayken {suzme-yogurt} süzme yoğurdu {su:15} suyla kaşıktan akacak kadar aç. {taze-sogan} taze soğanı yıka, ince halka doğra.",
+    "Kontrol et, sun: Bir patatesi çatalla ez; hiç direnmeden dağılmalı. En iri kıyma parçasını böl; içi pembe olmamalı (71 °C). Biri olmadıysa 3 dakika daha tut. Patatesin köşeleri koyu kahverengi olabilir, siyahlaşanı ayır. Tepsidekileri tabağa al, yoğurdu kaşık kaşık üstüne bırak, taze soğanı serp. Soğuk yoğurt patatesin tatlısını dengeler."
+  ],
+  "puf": [
+    "Tatlı patates bildiğin patates gibi çıtır olmaz; dışı karamelleşir, içi yumuşacık kalır. Çıtırlaşsın diye süreyi uzatırsan yanar.",
+    "Küpler üst üste binerse kendi buğusunda lapa olur. Tepsin küçükse iki tepsi kullan, karıştırırken raflarını değiştir.",
+    "Füme paprikayı patatese değil kıymaya koymanın nedeni ısıdır: 230 derecede 20 dakika kalan paprika acılaşır.",
+    "Saklama: Yoğurtsuz hâli kapaklı kapta dolapta 3 gün durur. Tavada orta ateşte, dumanı tütene kadar çevirerek ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fırında falafel",
-  "ozet": "Kızartmasız.",
-  "sure": 70,
+  "ozet": "Kızartmasız. Nohut akşamdan ıslanır.",
+  "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "nohut",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Nohudu akşamdan bol suda ıslat. Sabah süz, taze suda kaynat, kısık ateşte 1 saat yumuşayana kadar pişir, süz, kurula.",
-    "Fırını 200 dereceye ısıt.",
-    "Nohut, soğan, maydanoz, sarımsak, kimyon, un ve tuzu robotta kum kıvamına gelene kadar çek; püre olmasın.",
-    "Islak elle lokma büyüklüğünde yuvarla, hafif yassılt.",
-    "Pişirme kâğıdı serili tepsiye diz, yağı fırçayla sür.",
-    "25 dakika pişir, yarısında çevir. İki yüzü kızarınca hazır."
+    "Akşamdan ıslat: {nohut} kuru nohudu yıka, taşını ayıkla, büyük bir kaba koy. Üstünü dört parmak geçecek kadar soğuk suyla doldur, dolapta 12–18 saat beklet; iki katına çıkar. Nohudu haşlama: ıslanmış çiğ nohut fırında kendi kendine bağlanır, haşlanmış nohut püre olur ve köfte dağılır.",
+    "Nohudu kurut: Tırnağını nohuda bastır; ikiye ayrılıyor ve içinde sert beyaz nokta yoksa hazırdır. Süz, durula, temiz bir beze yayıp ovalayarak kurula. Islak nohut harcı cıvıtır, un da bunu kapatmaz.",
+    "Harcı çek: {sogan} soğanı dörde böl, {sarimsak} sarımsağı soy, {maydanoz} maydanozu yıkayıp kurula. Hepsini nohut, {kimyon} kimyon, {tuz:5} tuz ve {karabiber:1} karabiberle robota koy. Kısa kısa bas, arada kenarları sıyır. İri kum gibi, yeşil benekli bir harç olsun; püreye dönerse içi hamurlaşır.",
+    "Unla bağla, dinlendir: Harcı kâseye al, {un} unu serpip kaşıkla karıştır. Üstünü kapat, dolapta 15 dakika beklet; un nemi çeker, harç şekil tutar. Bu bekleme gerekli, atlarsan köfte elinde ufalanır.",
+    "Fırını ısıt: Harç dinlenirken fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), teli orta rafa tak. Tepsiye pişirme kâğıdı ser, {zeytinyagi:5} zeytinyağını fırçayla yay. Köftenin alt yüzü bu yağda kızarır.",
+    "Yuvarla ve bastır: Elini suyla ıslat. Harçtan dolu bir yemek kaşığı al, avucunda sıkarak yuvarla, 4–5 cm çapında ve 1,5 cm kalınlığında yassılt; 18 kadar çıkar. Tepsiye aralıklı diz, üstlerine {zeytinyagi:10} zeytinyağını sür. Kalın bırakırsan çiğ nohudun içi pişmez.",
+    "Pişir ve çevir: Orta rafta 13 dakika pişir, altları kızarınca spatulayla çevir, 12 dakika daha pişir. İki yüzü de koyu altın rengi, kenarı sert olmalı. Birini böl; içi sıcak, nemli ve ufalanan yapıda olmalı, çiğ nohut tadı gelmemeli. Geliyorsa 4 dakika daha tut.",
+    "Beklet, tabağa al: Falafelleri tepside 3 dakika beklet; kabuk sertleşir, kaldırırken kırılmaz. Kişi başı altı tane koy. Sıcakken dışı kıtır, içi yumuşak olur."
+  ],
+  "puf": [
+    "Konserve ya da haşlanmış nohut burada işe yaramaz, fazla su taşır. Islatmayı unuttuysan bu tarifi ertesi güne bırak.",
+    "Harç dağılıyorsa bir avucunu robota geri at, macun olana kadar çek ve kalanla karıştır. İnce çekilen kısım ötekileri tutar.",
+    "Fırında falafel kızartma kadar kabuk bağlamaz. Farkı yağ kapatır; üst yüzü sürmeyi atlama.",
+    "Çiğ köfteleri tepside dondurup torbaya koyabilirsin, 2 ay durur. Donmuş hâlde fırına ver, süreyi 5 dakika uzat. Pişmişi dolapta 3 gün durur."
   ]
 }

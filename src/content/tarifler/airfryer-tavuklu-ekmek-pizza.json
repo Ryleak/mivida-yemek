@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk kıymayı domates sosu, kekik ve tuzla karıştır, çok ince, yarım santimden az, ekmeklere kenara kadar yay.",
-    "Airfryer'ı 180 derecede 2 dakika ısıt, ekmekleri koy, 8 dakika pişir.",
-    "İnce doğranmış biber ve mozzarellayı ekle, 3 dakika daha pişir.",
-    "Harcın ortasını kontrol et: beyaz ve pişmiş olmalı, pembeyse 2 dakika ekle."
+    "Ekmeği kurut: {tam-bugday-ekmegi} tam buğday ekmeğini boş sepete yan yana koy, airfryer'ı 180 derecede 3 dakika çalıştır. Cihaz ısınırken ekmeğin yüzü de kurur; kuru yüz harcın suyuyla hamurlaşmaz. Rengi dönmeden al.",
+    "Üst malzemeyi hazırla: O sırada {biber} yeşil biberin çekirdeğini ayır, biberi olabildiğince ince halka kes. {mozzarella} mozzarellayı rendele ya da küçük parçalara kopar. Suda satılan top mozzarellaysa kâğıt havlunun arasında sık; suyu ekmeğe akmasın.",
+    "Harcı karıştır: {tavuk-kiyma} tavuk kıymayı dolaptan şimdi çıkar. Bir kapta {domates-sosu:16} domates sosu, {kekik:0.5} kekik, {tuz:1} tuz ve {karabiber:0.5} karabiberle, çatalla yarım dakika karıştır. Uzun ezersen macun gibi olur ve yayılmaz.",
+    "İncecik yay: Harcı iki dilime paylaştır. Islattığın kaşığın sırtıyla kenarlara kadar, yarım santimden ince yay. Boş kalan kenar yanar, kalın kalan orta çiğ kalır. Kabı, kaşığı ve elini sıcak, köpüklü suyla yıka.",
+    "Kıymayı pişir: Ekmekleri harçlı yüzü üstte sepete koy, 180 derecede 7 dakika pişir. Harç beyazlaşır ve kenardan hafifçe büzülür; üstünde pembe yer kalmamalı.",
+    "Peyniri erit: Sepeti çek, {domates-sosu:24} domates sosunu pişmiş harcın üstüne sür. Biberi dağıt, mozzarellayı sosa bastırarak koy; bastırmazsan fan uçurur. {kekik:0.5} kekiği serp, 3 dakika daha pişir. Peynir erimiş, yer yer altın benekli olmalı.",
+    "Kontrol et, kes: Harcın ortasını bıçakla arala; içi beyaz olmalı, pembelik görünmemeli (74 °C). Pembeyse 2 dakika daha tut. Tabağa al, 1 dakika bekle ki peynir toplansın, sonra her dilimi ikiye kes ve ekmeğin altı çıtırken ye."
+  ],
+  "puf": [
+    "Peyniri baştan koyma. Tavuk pişene kadar kurur, kararır; üstünü örttüğü için kıymanın pişip pişmediğini de göremezsin.",
+    "Bir iki günlük ekmek daha iyi olur. Taze ekmek kullanıyorsan kurutmayı 2 dakika uzat, yoksa altı yumuşak kalır.",
+    "Ekmeğin altı kararmaya başladı ama harç hâlâ pembeyse ısıyı 160 dereceye indir, 3 dakika daha pişir.",
+    "Saklama: Dolapta 1 gün durur ama ekmek yumuşar. 180 derecede 4 dakikada, ortası dumanı tütene kadar ısıt."
   ]
 }

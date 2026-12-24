@@ -1,9 +1,10 @@
 {
   "ad": "Tavuk kıymalı makarna",
   "ozet": "Domatesli, bolonezin hafifi.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kiyma",
@@ -43,9 +44,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ve havucu çok ince kıy, domatesi rendele, sarımsağı ez.",
-    "Geniş tavada yağı ısıt, tavuk kıymayı yüksek ateşte 5 dakika ezerek pişir. Soğan ve havucu ekle, 4 dakika çevir.",
-    "Salça ve sarımsağı 1 dakika kavur, domatesi, fesleğeni ve tuzu koy. Kısık ateşte 10 dakika koyulaştır.",
-    "O sırada makarnayı tuzlu suda haşla, 3 kaşık suyunu ayır. Süz, sosa kat, ayırdığın suyla 1 dakika çevir."
+    "Suyu koy, sebzeyi kıy: Büyük tencerede {su:2400} suyu kapağı kapalı, yüksek ateşte kaynamaya bırak. {sogan} soğanı ve {havuc} havucu yarım santimden küçük küp doğra; iri havuç 10 dakikada yumuşamaz.",
+    "Kıymayı kavur: 28 cm'lik geniş, derin tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {tavuk-kiyma} tavuk kıymayı dolaptan o anda çıkar, tavaya yay, 2 dakika dokunma. Sonra kaşığın sırtıyla ufalayarak 4 dakika daha kavur; suyu uçsun, pembe yer kalmasın, yer yer kızarsın.",
+    "Domatesi hazırla: Önce kıymanın değdiği kabı ve ellerini sıcak, köpüklü suyla yıka. Kıyma kızarırken {domates} domatesi ikiye kes, rendele, kabuğunu at. {sarimsak} sarımsağı ez.",
+    "Soğanı ve havucu yumuşat: Ateşi ortaya indir, soğanı ve havucu kıymaya kat. 4 dakika, soğanın kenarları şeffaflaşana kadar çevir.",
+    "Salçayı kavur: Malzemeyi kenara it, ortaya {domates-salcasi} domates salçasını ve sarımsağı koy. 1 dakika ez; salçanın rengi koyulaşınca hepsini karıştır.",
+    "Sosu pişir: Domatesi, {kuru-feslegen} kuru fesleğeni, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. Kaynayınca kısık-orta ateşe al, kapaksız 10 dakika pişir, arada karıştır. Kaşığın açtığı yol hemen kapanmıyorsa sos hazırdır. Tavuk kıymasının içinde pembelik kalmamalı (74 °C).",
+    "Makarnayı haşla: Sosun domatesi girince kaynayan suya {tuz:24} tuz at, {makarna} makarnayı koy, ilk dakika karıştır. Paketteki süreden 1 dakika erken bir tane ısır; ortası hafif diri olmalı. Yarım su bardağı haşlama suyunu ayır, makarnayı süz, durulama.",
+    "Sosla buluştur: Makarnayı sosa kat, 3 kaşık haşlama suyu ekle, orta ateşte 1 dakika karıştır. Sos makarnayı parlak biçimde sarınca ocağı kapat. Kuru duruyorsa bir iki kaşık daha haşlama suyu kat. Tabaklara böl, dipte kalan kıymalı sosu üstüne paylaştır."
+  ],
+  "puf": [
+    "Tavuk kıyması dana kıymasından suludur ve yapışır. Tavaya koyduğun gibi karıştırma; önce altı tutsun, sonra ufala, yoksa beyaz topaklar kalır.",
+    "Domates suluysa sos 10 dakikada koyulmaz. Ateşi ortaya aç, makarnayı süzmeden önce 2–3 dakika daha kaynat.",
+    "Haşlama suyunu dökmeden ayır. İçindeki nişasta sosu makarnaya bağlar, düz su bunu yapmaz.",
+    "Saklama: Sosu ayrı kapta dolapta 3 gün, makarnayla karışmışsa 1–2 gün tut. Biraz suyla, dumanı tütene kadar ısıt."
   ]
 }

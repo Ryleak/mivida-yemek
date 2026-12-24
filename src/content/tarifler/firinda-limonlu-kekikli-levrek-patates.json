@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Levreği bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 16 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Levreği ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla ayrılıyor ve eti mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Levrek dolapta kalsın, patates yarım saat isterken balık 12 dakikada pişer.",
+    "Patatesi dilimle: {patates} patatesi soy, yarım santim kalınlığında yuvarlak dilimler kes. Kalınlığı bozma; ince dilim yanar, kalını sert kalır. Soğuk suda bir kez çalkala, süz, temiz bir bezin arasında iki yüzünü de kurula.",
+    "Patatesi önden pişir: Dilimleri tepside {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla elinle bula, her dilim yağa değsin. Üst üste bindirmeden yay. Isınmış fırının orta rafında 17–18 dakika pişir. Altları sararmaya, kenarları kıvrılmaya başlar.",
+    "Limonlu sosu çırp: Küçük bir kâsede {zeytinyagi:5} zeytinyağını, {limon-suyu:5} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi çatalla çırp. Sarımsağın tozu topaklanırsa kaşığın sırtıyla ez.",
+    "Levreği hazırla: Patatesin bitmesine 4 dakika kala {levrek} levrek filetoyu dolaptan çıkar. Yıkama, iki yüzünü kâğıt havluyla kurula. Batan kılçığı cımbızla çek. Derisine keskin bıçakla, ete girmeden iki kısa çizik at; deri büzülünce fileto kıvrılmaz. Sosu etli yüzüne sür. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Balığı ekle: Tepsiyi çıkar, patatesleri spatulayla çevir ve ortada yer aç. Filetoyu derisi altta, düz biçimde koy. Orta rafta 10–12 dakika daha pişir, balığı çevirme. Kekikli yüzü hafif sararır, patateslerin kenarı kızarır.",
+    "Kontrol et, tabağa al: Filetonun en kalın yerini çatalla arala. Mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C), saydam kaldıysa 2 dakika daha tut. Patatesi kenara diz, balığı geniş spatulayla yanına al. {limon-suyu:5} limon suyunu en son gezdir; başta konan limonun kokusu fırında uçar."
+  ],
+  "puf": [
+    "Balık hazır, patates değilse balığı tabağa alıp üstünü folyoyla ört, patatesi 4–5 dakika daha pişir. İkisini birlikte bekletme, levrek kurur.",
+    "Patates tepsiye yapıştıysa zorlama. 2 dakika daha pişir; altı kızarınca kendiliğinden kalkar.",
+    "Fileto çok inceyse patatesin süresini 20 dakikaya çıkar, balığı 8 dakika pişir.",
+    "Saklama: Balığı ve patatesi kapaklı kapta dolapta 1–2 gün tut. Fırında 180 derecede dumanı tütene kadar ısıt."
   ]
 }

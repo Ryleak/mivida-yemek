@@ -1,9 +1,10 @@
 {
   "ad": "Sebzeli noodle usulü makarna",
-  "ozet": "Wok tadında.",
+  "ozet": "Soya soslu, susamlı, sebzesi diri.",
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; bir çay bardağı suyunu ayır, süz.",
-    "Havucu ince çubuk, biberi ince şerit, lahanayı incecik doğra.",
-    "Geniş tavayı yüksek ateşte iyice ısıt, yağı koy. Sebzeyi ekle, sürekli çevirerek 3-4 dakika pişir; diri kalsın.",
-    "Makarnayı, soya sosunu ve 2 kaşık haşlama suyunu ekle, 1 dakika çevir.",
-    "Susamı serp, sıcak ye."
+    "Suyu kaynat: {su:1600} suyu ısıtıcıda kaynat, büyük tencereye dök, yüksek ateşe koy. {tuz:10} tuzu at. Soya sosu çok tuzludur, onun için makarna suyuna her zamankinden az tuz giriyor.",
+    "Sebzeyi ince kes: {havuc} havucu soy, 5 cm'lik boylara böl, yarım santimden ince çubuklar yap. {kapya-biber} kapya biberin çekirdeğini ayır, aynı incelikte şerit kes. {kirmizi-lahana} kırmızı lahananın kalın damarını çıkar, incecik kıy. Hepsini kurula; ıslak sebze tavada haşlanır.",
+    "Makarnayı haşla: {makarna} makarnayı kaynayan suya at, ilk dakika karıştır; bu yemeğe en çok ince uzun makarna yakışır. Paketteki süreden 1 dakika erken al. Süzmeden önce yarım çay bardağı haşlama suyunu ayır.",
+    "Susamı kavur: Makarna haşlanırken 28 cm'lik geniş, yapışmaz tavayı orta ateşte 1 dakika ısıt. {susam} susamı kuru tavaya serp, 1 dakika sallayarak çevir. Rengi altına dönüp çıtırdamaya başlayınca küçük bir tabağa al; tavada kalırsa yanar.",
+    "Havucu çevir: Aynı tavaya {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe al. Yağ dalgalanınca havucu yay, 2 dakika karıştırarak çevir. En sert sebze odur, bu yüzden ilk o girer. Yağ duman çıkarırsa tavayı ateşten çek.",
+    "Biberi ve lahanayı ekle: Biberi ve lahanayı at, 2–3 dakika durmadan çevir. Kenarları yer yer esmerleşsin, hacmi biraz düşsün ama ısırınca çıtırdasın. Kapağı kapatma, buhar sebzeyi yumuşatır.",
+    "Soya sosunu ekle: Makarnayı süz, tavaya al. {soya-sosu} soya sosunu tavanın kenarından gezdir, 2 yemek kaşığı haşlama suyu ve {karabiber:0.5} karabiber ekle. 1–2 dakika, iki spatulayla kaldırarak çevir. Sos dipte durmamalı, makarnayı kahverengiye boyayıp parlatmalı.",
+    "Susamla bitir: Ocağı kapat, tadına bak. Tuz ekleme; yavan geliyorsa sorun çoğu zaman suyun fazlasıdır, yarım dakika daha ateş ver. Tabağa maşayla yığ, sebzeyi üste çıkar, susamı serp, sıcakken ye."
+  ],
+  "puf": [
+    "Bütün işi ateş başlamadan bitir. Tavadaki kısım 6–7 dakika sürer ve doğrama için duracak vakit yoktur.",
+    "Kırmızı lahana makarnayı hafif mora boyar, bozulduğundan değildir. Rengi ayrı kalsın istersen lahanayı makarnadan sonra kat.",
+    "Süzülen makarna beklerken yapıştıysa üstüne 2 kaşık sıcak haşlama suyu dök, çatalla aç.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Kızgın tavada 1 kaşık suyla, dumanı tütene kadar çevir; susamı yerken ekle."
   ]
 }

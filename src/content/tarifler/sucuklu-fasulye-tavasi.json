@@ -1,7 +1,7 @@
 {
   "ad": "Sucuklu fasulye tavası",
   "ozet": "Konserve fasulyeyle hızlı güveç.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi süz, durula. Sucuğu dilimle, soğanı ve biberi doğra, domatesi rendele.",
-    "Sucuğu yağsız tavada 2 dakika kızart. Çıkan yağda soğanı ve biberi 4 dakika çevir.",
-    "Salçayı 1 dakika kavur, domatesi ve fasulyeyi ekle, 5 dakika pişir. Sucuk tuzludur, tuzu sonda tat.",
-    "Kaşarı serp, kapağı kapat, 1 dakika erit."
+    "Sucuğu ve sebzeyi doğra: {sucuk} sucuğun zarını soy, yarım santim kalınlığında halkalar kes. {sogan} soğanı yarım santimden küçük küp doğra. {biber} yeşil biberin çekirdeğini çıkar, 1 cm'lik parçalara böl. Bibere başlarken 28 cm'lik kapaklı, yapışmaz tavayı orta ateşe koy; sen kesene kadar 1 dakikada ısınır.",
+    "Sucuğu kızart: Sucuğu ısınan tavaya yağsız ve tek sıra yay, ateş orta kalsın. Her yüzünü 1 dakika çevir. Kenarı kızarıp yağı çıkınca bir tabağa al; tavada kalırsa kurur. Yağın 1 yemek kaşığı kalsın, fazlasını kaşıkla al.",
+    "Soğanı ve biberi çevir: Soğanı ve biberi sucuk yağına koy, orta ateşte 3–4 dakika, soğanın kenarı şeffaflaşana kadar ara ara karıştır. Bu sırada {domates} domatesi ikiye böl, kesik yüzünü rendeye sürt; kabuğu elinde kalır, onu at.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını tavanın ortasına koy, 1 dakika karıştır. Rengi koyulaşıp çiğ kokusu gidince hazırdır. Bu arada {fasulye-konserve} konserve fasulyeyi süz, köpüğü bitene kadar durula.",
+    "Domates ve fasulyeyle pişir: Domatesi ekle, ateşi orta-yükseğe al, 2 dakika kaynat. Fasulyeyi kat, 3 dakika daha açıkta pişir. Karıştırırken kaşığı alttan geçir ki taneler ezilmesin. Tuz koyma; sucuk, salça ve kaşar yemeğe yeter. O sırada {kasar} kaşarı rendele.",
+    "Kaşarı erit: Sucuğu geri koy, bir kez karıştır, üstünü düzle. Kaşarı serp, kapağı kapat, kısık ateşte 1 dakika bekle. Peynir eriyip fasulyeye yapışınca ocağı kapat.",
+    "Kontrol et, paylaştır: Kaşıkla dibe in; sos taneleri sarmalı, tabanda su gölü olmamalı. Suluysa kapağı açıp 1 dakika daha tut. İki tabağa, peynirli üstünü bozmadan kepçeyle al ve kaşar uzarken ye."
+  ],
+  "puf": [
+    "Sucuk yağ ister sanılır, istemez. Kendi yağı bütün tavaya yeter; üstüne yağ eklersen yemek ağırlaşır.",
+    "Sucuğu ayırıp sona saklamak en önemli iştir. Domatesin içinde kaynayan sucuk hem sertleşir hem bütün tuzunu sosa verir.",
+    "Kış domatesi soluk ve suluysa fasulyeyi eklemeden önce 1–2 dakika daha kaynat, tadı toplanır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2 kaşık suyla, ortası da dumanı tütene kadar ısıt."
   ]
 }

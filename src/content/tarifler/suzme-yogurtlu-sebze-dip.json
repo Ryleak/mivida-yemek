@@ -1,9 +1,10 @@
 {
   "ad": "Süzme yoğurtlu sebze dip",
   "ozet": "Film atıştırması.",
-  "sure": 8,
+  "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "suzme-yogurt",
@@ -23,9 +24,17 @@
     }
   ],
   "adimlar": [
-    "Süzme yoğurdu ince kıyılmış dereotu ve tuzla çırp. İstersen ezilmiş sarımsak ve birkaç damla zeytinyağı ekle.",
-    "Havucu soy, salatalığı yıka; ikisini de parmak boyunda çubuklar kes.",
-    "Sebzeleri bardağa dik koy, yoğurdu kaseye al.",
-    "Batırarak ye. Hazırlayıp dolapta tutarsan 2 gün iyi kalır."
+    "Dereotunu kıy: {dereotu} dereotunu yıka, kâğıt havlunun arasında bastırarak kurula. Kalın saplarını ayır, ince dallarını tahtada toplayıp yarım santimden kısa kıy. Islak dereotu bıçağın altında ezilir, yoğurdu da sulandırır.",
+    "Yoğurdu çırp: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, üstünde sarı su varsa dök. Bir kâsede dereotu, {tuz:1} tuz ve {karabiber:0.5} karabiberle 1 dakika çırp. Yoğurt parlasın, kaşığı kaldırınca tepe yapıp dursun. Sebzeleri keserken dolaba koy; dereotu kokusunu bu sürede verir.",
+    "Havucu çubuk kes: {havuc} havucu yıka, soy, iki ucunu at. 7–8 cm'lik parçalara böl. Her parçanın bir yanından ince bir dilim al, düz yüzü tahtaya otursun, bıçak kaymasın. Sonra 1 cm kalınlığında çubuklara kes.",
+    "Salatalığı çubuk kes: {salatalik} salatalığı yıka, kurula, uçlarını kes. Kabuğuyla aynı boyda böl, her parçayı boyuna dörde ya da altıya ayır. Ortası çok suluysa çekirdekli şeridi sıyır; su dibi sulandırır.",
+    "Bardağa diz: Çubukları iki ayrı bardağa dik koy, uçları dışarıda kalsın. Dik duran sebzeyi karanlıkta, film izlerken bile kolayca alırsın. Yoğurdu geniş ağızlı bir kâseye geçir, üstünü kaşıkla düzle.",
+    "Tadına bak, batır: Önce bir havuç çubuğuyla tat; havuç tatlıdır, yoğurt biraz tuzlu gelmeli. Eksikse bir tutam tuz ekleyip karıştır. Çubuğun yalnız ucunu batır ve soğukken ye. Sofrada 2 saatten uzun kalmasın."
+  ],
+  "puf": [
+    "Yoğurt sulandıysa tuz suyunu çektirmiştir. Üstte biriken suyu dök, kaşıkla yeniden çırp; koyuluğu geri gelir.",
+    "Pörsüyen havuç çubuklarını 10 dakika soğuk suda beklet, sonra kurula. Suyu çeker, yeniden kıtır olur.",
+    "Çok kalın çubuk ısırılırken kırılır, çok ince olan yoğurdu taşımaz. 1 cm kalınlık ikisinin ortasıdır.",
+    "Saklama: Yoğurt ve sebzeler ayrı kapaklı kaplarda dolapta 2 gün durur. Sebze kabının dibine kâğıt havlu koy, nemi alır."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer tatlı patates",
   "ozet": "Baharatlı çubuk.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "tatli-patates",
@@ -19,10 +20,17 @@
     }
   ],
   "adimlar": [
-    "Tatlı patatesi soy, serçe parmağı kalınlığında çubuklar kes; eşit kesersen hepsi birlikte pişer.",
-    "Yağ, toz biber ve bir tutam tuzla harmanla.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt, çubukları tek sıra yay.",
-    "15 dakika pişir, yarısında salla.",
-    "Kenarları kızarıp içi çatalla kolay deliniyorsa hazır. 2 dakika dinlenince çıtırlaşır."
+    "Tatlı patatesi kes: {tatli-patates} tatlı patatesi yıka, soy. Uçlarını düz kes, tahtada dik dursun; sert olduğu için kaymasın diye bıçağı ağır ağır bastır. 1 cm kalınlığında dilimle, dilimleri 1 cm'lik çubuklara böl. İncecik kalan uçları ayır, onlar öbürlerinden önce yanar.",
+    "Airfryer'ı ısıt: 190 dereceye ayarla, boş olarak 3 dakika çalıştır. 200 dereceye çıkma; tatlı patatesin şekeri çoktur, yüksek ısıda içi yumuşamadan kenarı kararır.",
+    "Kurula ve yağla: Çubukları kâğıt havluyla bastırarak kurula. Kâseye al, {zeytinyagi} zeytinyağını gezdir, {kirmizi-toz-biber} kırmızı toz biberi serp. Her çubuk ince bir kırmızı kat alana kadar elinle karıştır. Önce yağ girer ki biber yüze yapışsın.",
+    "Sepete yay: Çubukları sıcak sepete tek kat, aralarında birer parmak boşlukla diz. Sıkışık dizilen tatlı patates buharda haşlanır ve elinde kırılır. Sepetin küçükse iki parti yap, ikinci parti için süreye 15 dakika ekle.",
+    "Airfryer'da pişir: 190 derecede 8 dakika pişir. Sepeti hafifçe salla ya da çubukları maşayla çevir; içi yumuşadığı için sert sallarsan kırılır. 7 dakika daha pişir. Kenarları kahverengileşmiş, çatal ortasına dirençsiz giriyor olmalı. Direniyorsa 2 dakika daha tut.",
+    "Dinlendir ve tuzla: Çubukları geniş bir tabağa ya da tel ızgaraya tek kat al, {tuz:2} tuz serp. 2 dakika açıkta beklet; yüzündeki buhar uçar, dışı biraz sertleşir. Tadına bak, sonra kâseye geçir."
+  ],
+  "puf": [
+    "Tatlı patates bildiğin patates kadar sertleşmez, nişastası azdır. Dışı hafif kabuklu, içi yumuşacık olur; bunu çiğlik sanıp uzun pişirme.",
+    "Tuzu baştan atma. Tuz suyunu dışarı çeker, ıslanan çubuk sepette yumuşar.",
+    "Kenarlar kararıyor, içi sert kalıyorsa ısıyı 170 dereceye indir ve 4 dakika daha pişir. Bir dahakine daha ince kes.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. 190 derecede 3–4 dakika ısıt, tek kat yaymayı unutma."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer kıymalı kapya",
   "ozet": "Yarım biber dolması.",
-  "sure": 25,
+  "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Biberleri boyuna ikiye böl, çekirdeğini al. Kıymayı rendelenmiş soğan, salça, kekik ve tuzla karıştır.",
-    "Harcı biberlere en çok 1,5 santim kalınlıkta yay.",
-    "Airfryer'ı 180 derecede 3 dakika ısıt, biberleri koy, 14 dakika pişir.",
-    "Kaşarı serp, 3 dakika daha pişir. Harcın ortası pembe olmamalı."
+    "Biberleri böl: {kapya-biber} kapya biberleri yıka, sapını bırakıp boyuna ikiye kes; sap ucu biberin ağzını tutar, harç akmaz. Çekirdeğini ve beyaz damarlarını sıyır, içini kâğıt havluyla kurula. Yalpalayan yarımın sırtından ince bir dilim al, düz otursun.",
+    "Soğanı rendele: {sogan} soğanı rendenin ince gözünde rendele, avucunda sıkıp suyunu at. Sulu harç biberin içinde göllenir, kıyma kızarmak yerine haşlanır. {kasar} kaşarı rendele, ayrı bir kapta dolapta beklet.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Soğan, {domates-salcasi} domates salçası, {kekik} kekik, {tuz:3} tuz ve {karabiber:1} karabiberle elinle 1 dakika karıştır. Salça her yere dağılınca bırak; uzun yoğrulan harç biberin içinde sertleşir.",
+    "Biberleri doldur: Harcı yarımlara paylaştır, kaşığın sırtıyla uçlarına kadar bastır. Kalınlığı 1,5 cm'yi geçmesin; tepeleme doldurursan biber yumuşadığında ortası hâlâ çiğdir. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Biberleri doldururken airfryer'ı boş olarak 180 derecede 3 dakika çalıştır. Daha sıcakta biberin ince kenarı kıyma pişmeden kararır.",
+    "Kıymayı pişir: Biberleri harçlı yüzü üstte, yan yana diz. 180 derecede 14 dakika pişir, çevirme. Harcın üstü kahverengileşir ve kenardan hafif çekilir, biberin kabuğu buruşur.",
+    "Pişti mi bak: Peyniri koymadan harcın ortasını bıçakla arala; pembelik kalmamalı, çıkan su berrak olmalı (71 °C). Pembeyse 3 dakika daha pişir.",
+    "Kaşarı erit, dinlendir: Kaşarı harcın üstüne serpip parmağınla hafif bastır. 3 dakika daha pişir; peynir erisin, yer yer altın benek alsın. Spatulayla altından destekleyerek tabağa al, 3 dakika beklet. Biberin içindeki su harca döner, keserken dağılmaz."
+  ],
+  "puf": [
+    "Biber sert kaldıysa etli bir biberdir. Bir dahaki sefere boş yarımları önce 180 derecede 3 dakika tek başına pişir.",
+    "Peyniri baştan koyma, 14 dakikada kurur ve kabuk olur; altındaki kıymayı da göremezsin.",
+    "Yarımlar sepete sığmıyorsa üst üste koyma, iki seferde pişir. İlk parti tabakta üstü örtülü sıcak kalır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 6–7 dakikada, ortası dumanı tütene kadar ısıt."
   ]
 }

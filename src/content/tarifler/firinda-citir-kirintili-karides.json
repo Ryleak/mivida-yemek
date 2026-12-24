@@ -1,7 +1,7 @@
 {
   "ad": "Fırında çıtır kırıntılı karides",
   "ozet": "Sarımsaklı tereyağı, limonlu galeta.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi bir gece önce dolapta çözdür, süz ve kağıt havluyla iyice kurula.",
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Tereyağını fırın kabında aynı sürede erit, kabı çıkar.",
-    "Yağın yarısını galeta unu, ezilmiş sarımsak ve kıyılmış maydanozla karıştır. Karidesleri kapta kalan yağa bula, tek kat yay, az tuzla.",
-    "Kırıntıyı üstlerine serp. Orta rafta 6-7 dakika pişir. Karides pembe ve dolgun olmalı, gri ya da saydam yer kalmamalı.",
-    "Limon suyunu sık, yeşillikle birlikte ye."
+    "Karidesi çözdür: {donuk-karides} donuk karidesi bir gece önce kapaklı bir kapta dolaba indir. Pişireceğin zaman süz, sırtında siyah çizgi kaldıysa bıçak ucuyla çek. Kâğıt havlu arasında iki kez bastırarak kurula; çözülen karides çok su bırakır, bu su kırıntıyı hamura çevirir.",
+    "Fırını ısıt: Fırının ızgara ayarını (yalnız üst ısıtıcı) en yükseğe aç, rafı ortaya koy, 5–6 dakika ısıt. Izgara ayarın yoksa alt-üst 230 dereceyi kullan, fırını 12 dakika önceden aç; pişirme 8–9 dakikaya, bütün iş 22 dakikaya çıkar.",
+    "Tereyağını erit: Karidesleri tek kat alacak, yaklaşık 20x25 cm'lik bir fırın kabına {tereyagi} tereyağını koy, ısınan fırında 1–2 dakika erit. Köpürmeye başlayınca eldivenle çıkar; kahverengi olursa acılaşır.",
+    "Kırıntıyı hazırla: {maydanoz} maydanozu yıka, iyi kurula, ince kıy. {sarimsak} sarımsağı ez. Bir kapta {galeta-unu} galeta unu, sarımsak ve maydanozla karıştır. Erimiş tereyağının üçte ikisini dök, parmaklarınla ov; ıslak kum gibi olmalı. Yağsız kalan galeta kızarmaz, yanar.",
+    "Karidesi diz: Karidesleri kapta kalan tereyağına bula, {tuz:2} tuz ve {karabiber:1} karabiber serp. Tek kat yay, üst üste gelmesin. Kırıntıyı üstlerine eşit serp, bastırma; gevşek kalırsa çıtır olur.",
+    "Pişir: Orta rafta 6–7 dakika pişir. Kırıntı altın kahverengi olur, kenarlarda tereyağı cızırdar. Izgara altında galeta bir anda kararır; son 2 dakika fırının başında dur. Erken kızarırsa kabı bir raf aşağı al.",
+    "Kontrol et: En iri karidesi kes; pembe ve mat olmalı, gri ya da saydam yer kalmamalı. Kaldıysa 1 dakika daha tut. Bu arada {yesillik} yeşilliği yıka, kurula, iki tabağa yay.",
+    "Tabağa al: Karidesleri geniş bir kaşıkla, kırıntısı üstte kalacak biçimde yeşilliğin üstüne al. {limon-suyu} limon suyunu en son, yerken sık; önceden sıkarsan çıtır kabuk yumuşar. Kapta kalan sarımsaklı yağı yeşilliğe gezdir."
+  ],
+  "puf": [
+    "Dolapta çözdürmeyi unuttuysan karidesi ağzı kapalı poşette soğuk suya koy, 20–30 dakikada çözülür. Sıcak su kullanma, dışı pişmeye başlar.",
+    "Pembe renkte satılan donuk karides önceden haşlanmıştır. Onu 4 dakikada çıkar, uzun kalırsa lastik gibi olur.",
+    "Altı sulu, üstü çıtır kaldıysa karides kuru değildi. Bir dahakine kuruladıktan sonra 5 dakika kâğıt havlu üstünde, dolapta beklet.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur ama çıtırlığı gider. 200 derece fırında 4 dakika, dumanı tütene kadar ısıt."
   ]
 }

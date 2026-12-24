@@ -1,9 +1,10 @@
 {
   "ad": "Mezgit tava sebzeli",
   "ozet": "Çözdürülmüş balıkla.",
-  "sure": 25,
+  "sure": 23,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "mezgit",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mezgiti dolapta çözdür, kâğıt havluyla iki yüzüne bastırarak kurula, tuzla.",
-    "Kabağı ve havucu ince çubuk doğra.",
-    "Geniş tavada yağın yarısını orta-yüksek ateşte ısıt, sebzeyi 4-5 dakika diri kalacak kadar çevir, tuzla, kenara al.",
-    "Kalan yağı ekle, balığı tek sıra koy, 3 dakika oynatmadan pişir.",
-    "Spatulayla dikkatle çevir, 2-3 dakika daha pişir.",
-    "Çatalla bak: eti yaprak yaprak ayrılıyorsa hazır. Sebzeyle tabağa al, limon sık."
+    "Mezgiti çözdür: {mezgit} mezgit filetosunu bir gece önceden dondurucudan dolaba al. Unuttuysan ağzı kapalı poşette soğuk suya batır, 30 dakikada çözülür; bu bekleme tarifin süresine girmez. Sıcak suda ya da tezgâhta çözdürme, dışı bozulurken içi donuk kalır.",
+    "Balığı kurula: Filetoları yıkama. İki yüzüne kâğıt havlu bastır, havlu ıslanmaz olana kadar yenile; donmuş mezgit çok su bırakır ve ıslakken kızarmaz. Parmağını ortasında gezdir, batan kılçığı cımbızla çek. {tuz:3} tuz ve {karabiber:0.5} karabiber serp, üstünü kapat, tavaya girene kadar dolapta tut. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {havuc} havucu soy, {kabak} kabağı yıka ama soyma; kabuğu dağılmasını önler. İkisini de 5 cm boyunda, yarım santim kalınlığında çubuk kes. Ayrı ayrı tut, çünkü havuç daha geç yumuşar ve tavaya önce girer.",
+    "Sebzeyi çevir: 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt; su damlası cızırdayıp yuvarlansın. {zeytinyagi:5} zeytinyağını ve havucu koy, 3 dakika çevir. Kabağı ekle, 3 dakika daha, kenarları sararana kadar pişir. Isırınca hafif direnmeli. {tuz:1.5} tuzu at, karıştır ve tabağa al.",
+    "Balığı kızart: Tavayı kâğıt havluyla sil, ateşi ortaya al. {zeytinyagi:10} zeytinyağını koy, yarım dakikada dalgalanınca filetoları aralıklı, tek sıra yatır. 3 dakika oynatma. Kenarlar aşağıdan yukarı beyazlaşır, altı açık altın rengi olur. Hepsi sığmıyorsa yağı da ikiye bölüp iki seferde pişir.",
+    "Bir kez çevir: İnce, geniş spatulayı filetonun tamamının altına sok, yavaşça çevir. 2 dakika daha pişir; parmak kalınlığından ince parçaları 1 dakikada al. En kalın yere çatal bastır: et mat beyazsa ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Ortası camsıysa 1 dakika ekle.",
+    "Tabakla: Sebzeyi iki tabağa yay, balığı kızaran yüzü üstte olacak biçimde üstüne koy. {limon} limonu tabakta sık. Limonu tavada sıkma, kızaran yüzey yumuşar. Balık soğudukça sertleştiği için bekletmeden ye."
+  ],
+  "puf": [
+    "Mezgitin eti incedir, her çevirişte biraz daha dağılır. Bir kez çevir; kırıldıysa parçaları tavada birleştirmeye uğraşma, sebzenin üstüne diz.",
+    "Sebzenin tuzunu sona bırakmanın nedeni kabaktır: baştan tuzlanırsa suyunu salar, kızarmak yerine haşlanır.",
+    "Balık tavaya yapıştıysa henüz kızarmamıştır. Zorlamadan yarım dakika daha bekle, sonra spatulayı kenardan sok.",
+    "Saklama: Balığı ve sebzeyi kapaklı kapta dolaba koy, ertesi gün bitir. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -24,14 +25,25 @@
     {
       "urun": "pirinc",
       "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Pirinci üç kez yıka. 1,5 katı su ve tuzla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir, 5 dakika demlendir.",
-    "Yoğurdu oda sıcaklığına gelsin diye önceden çıkar.",
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavada birkaç damla yağla tavuğu yüksek ateşte 7-8 dakika kızart. Ezilmiş sarımsak ve köriyi ekle, 30 saniye çevir. Bir parçayı kes: içi bembeyaz olmalı.",
-    "Ateşi en kısığa al. Yoğurda tavadan bir kaşık sıcak sos ekleyip karıştır, sonra yoğurdu tavaya kat, tuzla.",
-    "Kaynatmadan 1 dakika ısıt; kaynarsa yoğurt kesilir. Pilavla ye."
+    "Yoğurdu çıkar, pirinci yıka: {yogurt} yoğurdu dolaptan alıp tezgâha koy; soğuk yoğurt sıcak sosta kesilir. {pirinc} pirinci bir kâsede soğuk suyla elinle ovala, suyu dök. Su berraklaşana kadar 4–5 kez yinele, süz. Nişastası giden pirinç tane tane olur.",
+    "Pilavı ocağa koy: Küçük, kalın tabanlı bir tencerede {zeytinyagi:4} zeytinyağını orta ateşte 1 dakika ısıt, pirinci 1 dakika çevir. {su:225} sıcak suyu ve {tuz:2} tuzu ekle. Kaynayınca kısık ateşe al, kapağı kapat, 12–14 dakika açmadan pişir. Su çekilince üstünde küçük delikler görünür.",
+    "Tavuğu kes: Pilav pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. {sarimsak} sarımsağı ez.",
+    "Tavuğu kızart: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayınca {zeytinyagi:6} zeytinyağını koy. Küpleri tek sıra yay, 3 dakika oynatma, çevir, 4–5 dakika daha pişir. En iri küpü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Yoğurt girince kaynatmayacağın için tavuk burada tam pişmeli.",
+    "Köriyi aç: Pilavın süresi dolunca tencereyi ateşten al, kapağı kapalı 10 dakika demlensin. Tavada ateşi ortaya indir, sarımsağı ve {kori} köriyi ekle, 30 saniye çevir; yağda ısınan köri kokusunu verir. {su:75} sıcak suyu ve {tuz:3} tuzu koy, dipteki tortuyu kazı, 1 dakika kaynat.",
+    "Yoğurdu ılıştır: Tavayı ocaktan al, 1 dakika beklet. Yoğurdu bir kâsede pürüzsüz olana kadar çırp, tavanın sıcak suyundan 3 kaşığı birer birer ekleyip karıştır. Yoğurt ılıyınca ince ince tavaya dök, bir yandan karıştır.",
+    "Isıt, pilavla ver: Tavayı en kısık ateşe koy, 1–2 dakika hep aynı yöne karıştır. Buhar çıkmalı ama kabarcık olmamalı; kabarcık görürsen hemen çek. Pilavı çatalla havalandır, iki tabağa böl, tavuğu sarı sosuyla yanına al."
+  ],
+  "puf": [
+    "Yoğurt kesilip pütürlendiyse yemek bozulmaz, yalnız görüntüsü değişir. Ocaktan al, 1 kaşık soğuk yoğurt katıp hızla çırp, biraz toparlar.",
+    "Süzülmüş ve tam yağlı yoğurt daha zor kesilir. Yağsız yoğurtta ateşi tümüyle kapat, tavanın kendi ısısı yeter.",
+    "Pilavın kapağını pişerken açma. Buharı kaçarsa üstteki taneler sert kalır; öyle olduysa 2 kaşık sıcak su serpip 3 dakika daha kapalı tut.",
+    "Saklama: Pilavı ve tavuğu ayrı kaplarda dolaba koy, 1–2 gün içinde ye. Sosu kısık ateşte, kaynatmadan, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve nohut.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, nohudu üstüne ekle ve sıcak ye."
+    "Nohudu ve mısırı süz: Yulafa sıcak su gerekecek, su ısıtıcıyı doldurup çalıştır. {haslanmis-nohut} haşlanmış nohudu süzgeçte soğuk suyla durula; ağırlık süzülmüş nohut içindir. Kâğıt havluyla kurula, ayrılan zarları at. {misir-konserve} konserve mısırı da durulayıp süz.",
+    "Ispanağı doğra: {ispanak} ıspanağı bol suda, dibe kum çökmeyene kadar yıka. Kalın saplarını kes, silkele, 1–2 cm eninde doğra. {parmesan} parmesanı ince rendele.",
+    "Nohudu tencerede çevir: 1,5–2 litrelik kalın tabanlı tencerede {zeytinyagi} zeytinyağını orta ateşte 1 dakika ısıt. Nohudu koy, 3–4 dakika, arada bir sallayarak tut; kabuğunda açık altın lekeler belirsin. {kimyon} kimyonu ve {tuz:0.5} tuzu serp, 30 saniye daha çevir.",
+    "Limonla, üçte birini ayır: Tencereyi ocaktan al, {limon-suyu} limon suyunu nohuda gezdir. Nohudun üçte ikisini bir kaba al, üstünü tabakla ört. Tencerede kalan üçte biri tahta kaşığın sırtıyla ez; bu ezme lapayı koyu ve dolgun yapar.",
+    "Yulafı üstüne pişir: Ezilen nohudun üstüne {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika, dibini sıyırarak karıştır. Ezilen nohut yüzünden sade lapadan çabuk koyulaşır; erken katılaşırsa {su:50} sıcak suyu şimdi kat.",
+    "Sebzeyi ve parmesanı ekle: Mısırı ve ıspanağı koy, 1–2 dakika, yapraklar sönene kadar çevir. Ocağı kapat, parmesanı ve {karabiber} karabiberi karıştır. Tadına bak, eksikse {tuz:0.5} tuz at.",
+    "Kâseye al: Lapayı kâseye yay, ayırdığın bütün nohutları üstüne serp, kapta kalan limonlu yağı gezdir. Altta yumuşak lapa, üstte diri nohut kalır. Lapa koyulaşmadan, sıcakken ye."
+  ],
+  "puf": [
+    "Bütün nohudu ezme. Diri kalan taneler olmazsa kâse baştan sona aynı yumuşaklıkta, bebek maması gibi olur.",
+    "Kimyonu yağda 30 saniyeden uzun tutma, acılaşır. Tencerenin dibi kararmaya başladıysa sıcak suyu hemen ekle.",
+    "Evde haşlanmış nohut kullanıyorsan tuzunu ayrıca ayarla; konserve tuzlu gelir, evdeki yavan kalır.",
+    "Artan lapa kapaklı kapta dolapta 1–2 gün durur ve taş gibi katılaşır. Çeyrek bardak suyla ezerek aç, dumanı tütene kadar ısıt."
   ]
 }

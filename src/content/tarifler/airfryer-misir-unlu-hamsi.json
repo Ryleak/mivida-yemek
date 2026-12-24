@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer mısır unlu hamsi",
   "ozet": "Koku az, yağ az.",
-  "sure": 14,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Hamsi filetolarını kağıt havluyla kurula, tuzla.",
-    "Mısır ununu geniş bir tabağa yay, hamsileri iki yüzüne bastırarak bula, fazlasını silkele.",
-    "Sepeti yağla, balıkları derisi altta tek kat diz, kalan yağı üstlerine sür. Kuru un kalmasın, yağsız un beyaz kalır.",
-    "7 dakika, kenarları kızarana kadar pişir; çevirme, dağılır. Balık opak olmalı, lif lif ayrılmalı.",
-    "Soğanı ince dilimle, roka ve limonla balığın yanına koy."
+    "Cihazı ısıt, hamsiyi kurula: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. {hamsi-fileto} hamsi filetosunu dolaptan pişireceğin an çıkar, yıkama. Filetoları kâğıt havluya açık olarak yay, üstlerine de havlu bastır. Islak balıkta mısır unu hamurlaşır, kuru balıkta ince bir kabuk olur.",
+    "Tuzla, una bula: {tuz:3} tuzu filetoların iki yüzüne serp. {misir-unu} mısır ununu geniş bir tabağa yay. Şimdilik hamsinin yarısını unla: önce et yüzünü, sonra derisini una bastır, kuyruğundan tutup silkele. Üstünde kalın un kalırsa kavrulmaz, ağızda çiğ tat bırakır.",
+    "Sepeti yağla, diz: Sıcak sepete fırçayla {zeytinyagi:2} zeytinyağı sür. Filetoları derisi alta gelecek biçimde diz; kenarları değebilir ama üst üste binmesin. Kalan yarı ikinci seferde pişecek. Ayırdığın {zeytinyagi:10} zeytinyağının yarısını fırçayla üstlerine dokundurarak sür, kuru un beyaz kalır.",
+    "İlk partiyi pişir: 200 derecede 7–8 dakika pişir, çevirme; ince fileto çevrilirken kopar. Kenarları kızarıp hafif kalkmalı, unun üstünde beyaz leke kalmamalı. Beyaz kalan yere fırçayla yağ değdirip 1 dakika daha tut.",
+    "Salatayı hazırla: Balık pişerken {kirmizi-sogan} kırmızı soğanı ince yarım ay doğra, {tuz:0.5} tuzla parmaklarının arasında ov; acısı azalır. {roka} rokayı yıka, süz, kurula. {limon} limonu dilimle. Salatayı çiğ balığın değdiği tahtada doğrama; elini de önce sabunla yıka.",
+    "Kontrol et, ikinci partiyi ver: Bir filetoyu ortadan böl; et mat beyaz olmalı, yaprak yaprak ayrılmalı (63 °C). Pişenleri kâğıt havluya tek kat al, üstünü örtme. Kalan hamsiyi havluyla bastırıp kurula, una bula, diz, kalan yağı sür. Sepet kızgın olduğu için bu parti 6–7 dakikada pişer. O arada çiğ balığa ve una değen her şeyi sıcak, köpüklü suyla yıka.",
+    "Tabağa al: Rokayı ve soğanı tabağın bir yanına, hamsiyi öbür yanına koy. Limonu sofrada, yerken sık; önceden sıkarsan kabuk yumuşar."
+  ],
+  "puf": [
+    "Hamsileri üst üste dizersen aradaki yüzler buharda kalır, un bulamaca döner. İki parti, tek yığından daha çabuk ve çıtır pişer.",
+    "Unlama işini her partide, sepete koymadan hemen önce yap. Unlu bekleyen balık nemini una verir, kabuk tutmaz.",
+    "Bütün hamsin varsa kafasını kopar, parmağınla karnını aç, orta kılçığı kuyruğa doğru çekip çıkar. Bu iş 10 dakika ekler.",
+    "Saklama: Artanı kapaklı kapta dolapta 1 gün tut. 190 derecede 3 dakikada ısınır; mikrodalgada kabuğu lastikleşir."
   ]
 }

@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Butları orta ateşte tek sıra yay, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 13 dakikaya tamamla. En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Mantarı ekle, yüksek ateşte 6 dakika, suyunu salıp çekene kadar çevir.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mantarı temizle: {mantar} mantarı nemli kâğıt havluyla sil, sapının topraklı ucunu kes. Suda bekletme, sünger gibi çeker. Küçükleri ikiye, irileri dörde böl; pişince yarıya ineceği için daha küçük kesme.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, sarı yağlarını al, 4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kekikle ov: Butları bir kaba al. {zeytinyagi:4} zeytinyağını, {limon-suyu:5} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi ekleyip 1 dakika ov. Beklemeden pişir; dolapta bekleteceksen üstünü kapat ve 1 saati geçirme, limon etin yüzünü sertleştirir.",
+    "Budu kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Butları tek sıra koy, 4 dakika hiç oynatma. Çevir, 8 dakika daha, iki dakikada bir döndürerek pişir. Kenarları kızarıp kıvrılır, tavada kahverengi bir tortu kalır.",
+    "Kes, bak: En kalın parçayı ortadan ikiye ayır; pembelik kalmamalı, suyu berrak akmalı (74 °C). Olmadıysa kapağı kapatıp 2 dakika daha tut. Pişeni tabağa al, tortuyu temizleme.",
+    "Mantarı kızart: Ateşi yükseğe çıkar, {zeytinyagi:4} zeytinyağını ve mantarı koy, tek kat yay. 2 dakika dokunma. Mantar suyunu salar; 4–5 dakika çevirerek suyun tamamını uçur. Ses fokurdamadan cızırtıya dönünce kızarmaya başlamıştır. {tuz:0.5} tuzu şimdi at.",
+    "Limonla topla: Ateşi ortaya indir, budu suyuyla geri koy. {limon-suyu:5} limon suyunu ve {su:15} suyu dök, dipteki tortuyu 1 dakika kazıyarak çöz. Mantarı ve budu birlikte tabağa al, tavadaki ince sosu üstüne gezdir."
+  ],
+  "puf": [
+    "Mantara tuzu baştan atarsan suyunu bir anda bırakır ve haşlanır. Önce kızart, sonra tuzla.",
+    "Mantar suda yüzüyorsa tava dardır. Budu geri koymadan önce ateşi kısma, su bitene kadar bekle.",
+    "Kekik ateşte kararıyorsa ateşi bir kademe kıs. Yanmış kekik yemeğe acı, isli bir tat verir.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kupada muzlu protein keki",
   "ozet": "Mikrodalgada iki dakikalık tatlı.",
-  "sure": 6,
+  "sure": 8,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -36,9 +37,17 @@
     }
   ],
   "adimlar": [
-    "Muzu geniş bir kupada çatalla ez. Kupanın yarısı boş kalmalı, kek kabarır.",
-    "Yumurta ve sütü ekleyip çırp. Yulaf, protein tozu, kabartma tozu ve tarçını kat, dipte kuru yer bırakma.",
-    "Mikrodalgada yüksek ayarda 90 saniye pişir. Üstü hâlâ ıslaksa 20’şer saniye ekle.",
-    "Yumurta tamamen pişmiş, ortası kuru olmalı. Kupa çok ısınır, bezle tut ve 2 dakika bekle."
+    "Muzu kupada ez: 350–400 ml'lik, mikrodalgaya uygun geniş bir kupa seç; yaldızlı ya da metal süslü olmasın. {muz} olgun muzu kupada çatalla ez, 1 cm'den iri parça kalmasın. Kek pişerken neredeyse iki katına çıkar, hamur kupanın yarısını geçmemeli.",
+    "Yumurtayı çırp: {yumurta} yumurtayı ve {sut} sütü ekle. Çatalla 30 saniye, dibinden kaldırarak çırp. Yumurtanın akı şerit şerit görünmesin; çırpılmayan ak kekte lastik gibi beyaz parça olur.",
+    "Kuru malzemeyi kat: {yulaf} yulafı, {whey} protein tozunu, {kabartma-tozu} kabartma tozunu ve {tarcin} tarçını üstüne serp. 20–30 saniye karıştır. Çatalı kupanın dibinde ve köşesinde gezdir, kuru toz orada kalır. Hamur koyu ama kaşıktan akan kıvamda olmalı.",
+    "Mikrodalgada pişir: Kupayı tablanın ortasına koy, üstünü kapatma. En yüksek ayarda 90 saniye çalıştır (800 watt için). Kek önce kupanın ağzına doğru yükselir, durunca biraz iner; bu olağandır. Taşacak gibi olursa mikrodalganın kapağını açıp 5 saniye bekle, sonra sürdür.",
+    "Ortasını kontrol et: Kürdanı kekin tam ortasına dibe kadar batır. Islak hamur bulaşıyorsa ya da üstte parlak, akışkan yer varsa 20 saniye daha pişir, yeniden bak. İçinde akan yumurta kalmamalı (71 °C). Toplam 2,5 dakikayı geçme.",
+    "Dinlendir ve ye: Kupa çok ısınır, kulpundan bezle tut. 2 dakika tezgâhta beklet; içindeki buhar dağılır, kek toparlanır. Kaşıkla kupadan ye ya da kenarını bıçakla dönüp tabağa ters çevir."
+  ],
+  "puf": [
+    "Protein tozu fazla pişince kurur ve lastikleşir. Süreyi baştan uzatma, 20 saniyelik eklerle ilerle.",
+    "Mikrodalgaların gücü farklıdır. 1000 wattlık fırında 70 saniyede bak, 700 wattlıkta 110 saniyeyi bulabilir.",
+    "Muz tatlılığın tamamıdır. Kabuğu benekli muz seç; sarı ve sert muz hem az tatlıdır hem zor ezilir.",
+    "Bekletme, sıcakken ye. Soğudukça sertleşir; artarsa dolapta üstü kapalı 1 gün durur, 20 saniye ısıtınca yumuşar."
   ]
 }

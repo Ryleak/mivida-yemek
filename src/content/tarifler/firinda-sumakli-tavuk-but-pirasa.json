@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Pırasayı halka doğra, aralarındaki toprağı bol suda yıka. Havucu ince dilimle.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 4 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 24 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir, fanlıysa 180 dereceye; 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Pırasayı yıka: {pirasa} pırasanın kökünü ve sert, koyu yeşil ucunu kes, en dış yaprağını at. Kalanını 1,5 cm'lik halkalar hâlinde doğra. Halkaları bol soğuk suya at, elinle çalkala, 2 dakika beklet; toprak dibe çöker. Suyu dökerek süzme, halkaları elinle üstten al ve kâğıt havluyla kurula.",
+    "Havucu ince kes: {havuc} havucu soy, 3 mm kalınlığında yuvarlak dilimle; kalın kalırsa pırasa pişerken havuç sert kalır. Pırasayla bir kapta {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır, her halka parlasın.",
+    "Budu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Yağ topaklarını ayır, 4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sumakla ov: Bir kapta {zeytinyagi:5} zeytinyağını, {limon-suyu} limon suyunu, {sumak:1} sumağı, {kuru-nane} kuru naneyi, {tuz:2} tuzu ve {karabiber:0.5} karabiberi karıştır. Tavuğu ekle, her yanına bulaşana kadar ov. Bekletmen gerekmez; vaktin varsa üstü kapalı, dolapta 30 dakika tut.",
+    "Pişir: Sebzeyi tepsiye yay, tavukları üstüne aralıklı koy; etin suyu pırasaya akar, kurumasını önler. Orta rafta 14 dakika pişir. Tavukları çevir, kenarda kararan pırasaları ortaya al, 10 dakika daha pişir. Pırasa yumuşamış, uçları kızarmış olmalı.",
+    "Kontrol et, sumakla bitir: En kalın parçayı kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Havuca çatal kolay girmeli. Olmadıysa 3 dakika daha tut. {sumak:1} sumağı üstüne serp, tepside 2 dakika beklet. Sebzeyi altına, tavuğu üstüne koyup tepsinin suyunu gezdir."
+  ],
+  "puf": [
+    "Pırasanın toprağı halkaların arasında saklanır. Bütün hâlde yıkarsan içinde kalır ve dişine gelir; önce doğra, sonra yıka.",
+    "Sumağın yarısını sona bırakmanın nedeni ekşiliğidir: fırında rengi koyulaşır, tadı söner; sonradan serpilen taze kalır.",
+    "Pırasanın kenarları erken kararıyorsa halkalar dağılıp tepsiye incecik yayılmıştır. Tavukların altına topla, 1 kaşık su serp.",
+    "Saklama: Soğuyunca kapaklı kapta dolapta 3 gün durur. Tavada kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

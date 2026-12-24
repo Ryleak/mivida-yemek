@@ -1,9 +1,10 @@
 {
   "ad": "Tavada patates mücveri",
   "ozet": "Dışı çıtır.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi soy, rendenin iri yüzüyle rendele.",
-    "Temiz bir beze al, sıkıca bük, suyunu iyice sık; mücverin çıtır olmasının sırrı bu.",
-    "Yumurta, rendelenmiş kaşar, un, tuz ve karabiberle karıştır.",
-    "Yapışmaz tavada yağı kısık-orta ateşte ısıt, harcı yay, kaşıkla bastırarak düzle.",
-    "Kapağı kapalı 7 dakika pişir. Altı kızarınca büyük bir tabağa kaydır, tavayı üstüne kapatıp ters çevir.",
-    "Öbür yüzünü 7 dakika pişir. Dilimle."
+    "Patatesi rendele: {patates} patatesi soy, rendenin iri dişiyle rendele. Rendelenen patatesi suya koyma ve yıkama; üstündeki nişasta parçaları birbirine yapıştırır. Bekledikçe kararır ve su salar, bu yüzden sıradaki adıma hemen geç.",
+    "Suyunu sık: Patatesi temiz, ince bir beze topla, uçlarını birleştirip lavabonun üstünde sıkıca bük. Su damlamayı kesene kadar üç dört kez sık. Avucuna aldığında ıslak değil, nemli olmalı. Sulu patates çıtırlaşmaz, tavada haşlanıp dağılır.",
+    "Harcı karıştır: {kasar} kaşarı ince rendele. Geniş bir kâsede {yumurta} yumurtayı çırp, {un} unu, {tuz:2} tuzu ve {karabiber:0.5} karabiberi kat, topaksız olsun. Patatesi ve kaşarı ekle, çatalla her tel bulanana kadar karıştır. Hemen pişir; tuz patatesin suyunu yeniden çıkarır.",
+    "Tavayı ısıt: 26 cm'lik kapaklı yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:10} zeytinyağını koy, tavayı eğip kenarlara kadar yay. Bir patates teli düşür; hemen cızırdamalı. Soğuk yağa giren harç yağı emer ve dibe yapışır.",
+    "Altını kızart: Harcı tavaya dök, kaşığın sırtıyla bastırarak bütün tabana yay; yaklaşık 1 cm kalın olur. Kenarını düzelt. Ateşi orta-kısığa indir, kapağı kapat, 7 dakika pişir. Kenarı altın rengi olacak, tavayı sallayınca mücver tek parça kayacak. Kaymıyorsa 1 dakika daha bekle.",
+    "Ters çevir: Ocağı kapat. Mücveri spatulayla gevşet, tavadan geniş düz bir tabağa kaydır. Tavaya {zeytinyagi:5} zeytinyağını yay. Fırın eldiveni tak, tavayı tabağın üstüne ters kapat, ikisini sıkıca tutup tek harekette çevir. Kızaran yüz üstte kalır.",
+    "Öteki yüzü pişir: Orta-kısık ateşte, bu kez kapağı açık 6–7 dakika pişir; açık kapak nemi atar, kabuk çıtır kalır. Bıçağın ucunu ortaya batır, patatese dirençsiz girmeli ve üstünde çiğ yumurta kalmamalı. Sert geliyorsa kapağı kapatıp 2 dakika daha tut.",
+    "Dinlendir, dilimle: Mücveri kesme tahtasına kaydır, 2 dakika beklet; kaşar toparlanır, dilim dağılmaz. Keskin bıçakla altı üçgene böl. Üst üste koyma, buharı kabuğu yumuşatır. Sıcakken ye."
+  ],
+  "puf": [
+    "Ateşi yükseltme. Mücver kalındır; dışı üç dakikada kararırsa patatesin içi çiğ kalır. Kararma başladıysa ateşi en kısığa al ve kapağı kapat.",
+    "Çevirmekten çekiniyorsan harcı dört küçük mücver olarak dök, her yüzünü 4–5 dakika pişir. İki seferde olur ama kolay çevrilir.",
+    "Çevirirken kırıldıysa parçaları tavada yan yana it, spatulayla bastır. Kaşar eriyince yeniden birleşir.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Yağsız tavada kısık ateşte her yüzü 3 dakika ısıt, kabuğu geri çıtırlaşır."
   ]
 }

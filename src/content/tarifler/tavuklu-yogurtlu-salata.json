@@ -37,9 +37,17 @@
     }
   ],
   "adimlar": [
-    "Göğsü ince aç, kurula, tuzla. Kızgın yağlı tavada her yüzünü 4 dakika pişir; içi beyaz olmalı. 3 dakika dinlendir.",
-    "Semizotunu yıka, iri doğra. Salatalığı küp kes.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, yeşilliklerle karıştır.",
-    "Tavuğu dilimle, üstüne koy, cevizi kırıp serp."
+    "Tavuğu ince aç: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kalın yerinden bıçağı tahtaya paralel tutarak yar, kitap gibi aç. Streç filmin altında bardağın tabanıyla 1 cm kalınlığa kadar bastır. Bu kadar ince et 8 dakikada pişer ve kurumaz.",
+    "Tuzla, tavayı ısıt: Tavuğun iki yüzüne {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. 24–28 cm'lik yapışmaz tavayı ya da çizgili ızgara tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tabana yay; dalgalanınca hazırdır.",
+    "Tavuğu kızart: Tavuğu koy, 4 dakika hiç oynatma. Altı kızarıp kenarları beyazlayınca maşayla çevir, öteki yüzü de 4 dakika pişir. En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ateşi kısıp 1–2 dakika daha tut.",
+    "Semizotunu yıka: Tavuk pişerken {semizotu} semizotunun kalın köklerini kes. Geniş kapta bol soğuk suyla çalkala, sudan kaldırarak al, dipte kum kalmayana kadar 2–3 kez yinele. Süz, temiz bezle kurula. 3–4 cm'lik parçalar kes; ince sapları da atma, diri ve suludur.",
+    "Yoğurdu hazırla: {salatalik} salatalığı yıka, 1 cm'lik küp doğra. {sarimsak} sarımsağı {tuz:0.5} tuzla birlikte bıçağın yanıyla ezip macun yap. {yogurt} yoğurdu kâsede sarımsakla 15 saniye çırp, pürüzsüz olsun. Yoğurdun üstünde su varsa çırpmadan önce dök; semizotu kendi suyunu da bırakacak.",
+    "Tavuğu dinlendir: Tavuğu temiz tahtaya al, 3 dakika beklet. Sıcak tavuk yoğurdu sulandırır, bu bekleme onu da önler. Sonra liflerine dik yönde 1 cm kalınlığında dilimle.",
+    "Karıştır ve bitir: Semizotunu ve salatalığı yoğurda kat, kaşıkla 4–5 kez çevir; ezmeden kaplansın. Tabağa al, tavuk dilimlerini üstüne diz. {ceviz} cevizi elinle iri kırıp serp. Bekletmeden ye, semizotu tuzla buluşunca 10 dakikada sulanır."
+  ],
+  "puf": [
+    "Semizotunu bıçakla ince kıyma. Yaprağı ezilince kayganlaşır, yoğurt sümüksü bir kıvam alır.",
+    "Yoğurt dolaptan soğuk çıkmalı, tavuk ılık olmalı. İkisi de ılıksa salata ağır gelir.",
+    "Ertesi güne kalacaksa tavuğu ve yoğurtlu sosu ayrı kaplarda dolaba koy, 2 gün içinde ye. Semizotunu yiyeceğin zaman karıştır."
   ]
 }

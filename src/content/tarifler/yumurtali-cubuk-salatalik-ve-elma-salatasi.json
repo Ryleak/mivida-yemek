@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı çubuk salatalık ve elma salatası",
   "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve yumurta.",
-  "sure": 25,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yağlanmış küçük fırın kabına dök, 160 °C’de 10-12 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, yumurta şeritlerini yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 160 derecede 3 dakika çalıştır. Daha yüksek ısıda yumurtanın üstü kabarıp kararır, ortası akışkan kalır.",
+    "Yumurtayı çırp: {yumurta} yumurtayı kâseye kır. {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle, çatalla 30 saniye çırp. Beyaz iplikler kaybolunca dur; fazla köpürürse pişerken kabarır, çıkınca çöker.",
+    "Kabı yağla ve doldur: 15–16 cm'lik, sepete rahat giren, ısıya dayanıklı bir kap seç. {zeytinyagi} zeytinyağını tabanına ve kenarlarına kâğıt havluyla sür; yağsız kalan yere yumurta yapışır. Karışımı dök, kabı tezgâha bir kez vur, büyük kabarcıklar çıksın.",
+    "Yumurtayı pişir: Kabı sepete koy, 160 derecede 10–12 dakika pişir. 8. dakikada bak: kenarı katı, ortası titrek olmalı. Kabı sallayınca ortası dalgalanmıyor, batırdığın bıçak kuru çıkıyorsa pişmiştir (71 °C). Dalgalanıyorsa 2 dakika daha ver.",
+    "Çubukları kes: Yumurta pişerken {salatalik} salatalığı yıka, 6 cm uzunluğunda, 1 cm kalınlığında çubuklar kes. {elma} elmanın çekirdek evini çıkar, kabuğuyla aynı boyda kes ve hemen {limon-suyu} limon suyuyla karıştır. Kararmasını limonun asidi önler.",
+    "Dereotlu yoğurdu yap: {dereotu} dereotunu yıkayıp kurula, ince kıy. {yogurt} yoğurdu dereotu ve {tuz:0.5} tuzla çırp. Kaşıktan yavaşça akmalı; koyuysa bir tatlı kaşığı su kat.",
+    "Yumurtayı dinlendir, bademi kavur: Kabı eldivenle çıkar, 2 dakika beklet; yumurta büzülüp kenardan ayrılır. Bu arada {badem} bademi bütün olarak sıcak sepete at, 160 derecede 3 dakika kavur. Kokusu çıkınca al, bıçakla iri kır. Sepet deliği iriyse bademi küçük bir kapta kavur.",
+    "Kes ve tabağa kur: Kabın kenarından bıçak geçir, yumurtayı tahtaya ters çevir, parmak kalınlığında şeritler kes. Çubukları tabağa yığ, şeritleri aralarına yerleştir, yoğurdu gezdir, bademi serp. Yumurta ılıkken ye."
+  ],
+  "puf": [
+    "Kalın cam ya da porselen kap geç ısınır, süreye 2–3 dakika ekler. İnce metal kapta 9. dakikada bakmaya başla.",
+    "Yumurtanın altından su çıkıyorsa fazla pişmiştir. Şeritleri kâğıt havluya alıp kurula; tadı bozulmaz, yalnız dokusu sıkılaşır.",
+    "Sıcak yumurtayı hemen kesersen parçalanır. İki dakikalık bekleme düzgün şerit demektir.",
+    "Pişmiş yumurta kapaklı kapta dolapta 1–2 gün durur ve soğuk da yenir. Çubukları ve yoğurdu o gün hazırla."
   ]
 }

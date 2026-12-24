@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "cipura",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Çipura temizlenmiş değilse balıkçıya temizlet. Yıka, içini ve dışını kâğıt havluyla kurula.",
-    "Sırtına iki yandan 3'er çizik at, içini ve dışını tuzla, yağı her yerine sür.",
-    "Izgarayı ya da döküm tavayı yüksek ateşte 5 dakika iyice ısıt; soğuk ızgaraya balık yapışır.",
-    "Balığı koy, 6-8 dakika oynatmadan pişir. Kendiliğinden kalkınca çevir, 6-8 dakika daha pişir.",
-    "Çizikten bak: et kılçıktan kolay ayrılıyor ve mat beyazsa hazır.",
-    "Roka ve limonla ye."
+    "Balığı hazırla: {cipura} çipura, kişi başı bir bütün balık demektir; pulunu, içini ve solungacını balıkçıya temizlet. Pişireceğin ana kadar dolapta tut. Karın boşluğunda kan ya da zar kaldıysa soğuk suyla bir kez durula. İçini ve dışını kâğıt havluyla, havlu kuru kalana dek sil; ıslak deri ızgaraya yapışıp yırtılır.",
+    "Çizik at, tuzla: Keskin bıçakla her balığın iki yüzüne, sırttan karna doğru eğik üçer çizik at. Yarım santim derin olsun, kılçığa dayanmasın. Çizikler kalın sırtın ince karınla aynı anda pişmesini sağlar, derinin büzülüp balığı kıvırmasını da önler. {tuz:4} tuzu ve {karabiber:0.5} karabiberi içine, dışına ve çiziklere sür. Tuzlu balığı bekletme, su salar.",
+    "Tavayı kızdır: 30 cm'lik döküm ızgara tavayı boşken orta-yüksek ateşte 5 dakika ısıt, aspiratörü aç. Damlattığın su anında cızırdayıp uçuyorsa hazırdır. Yağı tavaya değil balığa ver: {zeytinyagi:6} zeytinyağını derilerin her yanına elinle yay. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Balıkları birinin başı ötekinin kuyruğuna gelecek biçimde, aralıklı koy. 6–7 dakika hiç oynatma. Altta koyu ızgara çizgileri oluşur, çiziklerin içindeki et aşağıdan yukarı beyazlaşır. Kuyruğundan hafifçe kaldır; deri direniyorsa 1 dakika daha bekle, hazır olunca kendiliğinden bırakır.",
+    "Çevir: Geniş spatulayı balığın altına boylu boyunca sok, üstünü çatalın sırtıyla destekleyip tek harekette çevir. Ateşi ortaya indir, 6–7 dakika daha pişir. Deri kararıyor ama içi hâlâ camsıysa ateşi kısığa al, üstünü kapakla ört ve 2 dakika ver.",
+    "Rokayı hazırla: İkinci yüz pişerken {roka} rokayı iki su yıka, kurula, kalın saplarını kopar. {limon} limonu sık, suyunu {zeytinyagi:4} zeytinyağıyla küçük bir kapta çırp. Yarısını rokaya karıştır, kalanını balık için ayır.",
+    "Piştiğini anla: Başın hemen arkasındaki çizik en kalın yerdir, oraya bak. Çatalı batırıp hafifçe çevir; et mat beyazsa ve orta kılçıktan yaprak yaprak ayrılıyorsa pişmiştir (63 °C). Kılçığın dibi pembe ve saydamsa 2 dakika daha tut.",
+    "Dinlendir, tabakla: Balıkları tabağa al, 2 dakika beklet; suyu etin içine dağılır. Ayırdığın limonlu yağı çiziklere gezdir, rokayı yanına koy. Yerken sırtını boydan boya yar, üstteki filetoyu yana kaydır, orta kılçığı kuyruğundan tutup bütün hâlinde kaldır."
+  ],
+  "puf": [
+    "En sık yapılan hata erken çevirmektir. Deri koptuysa kazıma, balığı öyle bitir ve sağlam yüzü üste gelecek biçimde tabağa koy.",
+    "Döküm yerine yapışmaz ızgara tava kullanıyorsan boşken en çok 2 dakika ısıt; fazlası kaplamaya zarar verir.",
+    "Balığın sırtı 4 cm'den kalınsa ateşi baştan orta tut ve her yüze 2 dakika ekle. Yüksek ateş deriyi yakar, kılçığın dibi çiğ kalır.",
+    "Saklama: Artan balığı kılçığından ayıkla, kapaklı kapta dolaba koy, ertesi gün ye. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

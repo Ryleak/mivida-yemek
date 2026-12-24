@@ -4,6 +4,7 @@
   "sure": 32,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,11 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği suyu berraklaşana kadar yıka.",
-    "Havucu küçük doğra, tavuğu 2 cm'lik küpler kes. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Tencerede yağı ısıt, tavuğu 4 dakika çevir; salça ve kimyonu ekle, 1 dakika kavur.",
-    "Mercimek, havuç, 350 ml sıcak su ve tuzu koy. Kaynayınca altını kıs.",
-    "Kapağı aralık 18 dakika, ara sıra karıştırarak pişir. Mercimek dağılmalı, tavuğun içi beyaz olmalı.",
-    "Koyuysa sıcak suyla aç."
+    "Mercimeği yıka: Isıtıcıda su kaynat. {kirmizi-mercimek} kırmızı mercimeği süzgeçte, suyu berraklaşana kadar yıka, süz. Islatmak gerekmez; kabuğu olmadığı için çabuk dağılır.",
+    "Havucu doğra: {havuc} havucu soy, yarım santimlik küçük küp kes. İri kalırsa mercimek dağıldığında havuç hâlâ sert olur.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, 2 cm'lik küp doğra. Ayrı tahtada kes; tahtayı, bıçağı ve ellerini hemen sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 18–20 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 2 dakika oynatma, çevirip 2 dakika daha kızart. Dışı renk alsın yeter, içi sonra pişecek. Bir tabağa al.",
+    "Salçayı kavur: Ateşi ortaya indir. Aynı tencereye {domates-salcasi} domates salçasını koy, 1 dakika, rengi koyulaşana kadar kaşıkla ez. {kimyon} kimyonu at, 30 saniye çevir; uzun kalırsa acılaşır.",
+    "Mercimeği pişir: Mercimeği, havucu ve {su:350} sıcak suyu ekle, dipteki tortuyu kazı. Kaynayınca üstteki köpüğü kaşıkla al, ateşi kısığa indir, kapağı aralık bırak. 12 dakika pişir, 3–4 dakikada bir dibinden karıştır; mercimek dibe çöker ve tutar.",
+    "Tavuğu geri koy: Tavuğu biriken suyuyla ekle, {tuz:2.5} tuz ve {karabiber:0.5} karabiber at. Kapak aralık 5 dakika daha pişir. Mercimek dağılmış, havuç kaşıkla ezilecek kadar yumuşamış olmalı. En iri tavuk parçasını kes; içi beyaz, suyu berrak olsun (74 °C).",
+    "Kıvamına bak: Kaşığı dipte gezdir. Koyuysa 3–4 kaşık sıcak su kat, suluysa kapağı açıp 2 dakika kaynat. Ocağı kapat, 2 dakika beklet, derin kâseye al, kaşıkla ye."
+  ],
+  "puf": [
+    "Tavuk göğsü baştan sona kaynarsa kurur ve lif lif olur. Kızartıp ayırmak ve son 5 dakikada geri koymak bunu önler.",
+    "Eski mercimek geç dağılır. 12 dakika sonunda hâlâ taneliyse yarım çay bardağı sıcak su ekle, 5 dakika uzat; tavuğu ancak ondan sonra koy.",
+    "Saklama: Soğuyunca kapaklı kapta dolapta 3 gün durur ve koyulaşır. Isıtırken yarım çay bardağı su kat, dumanı tütene kadar karıştır."
   ]
 }

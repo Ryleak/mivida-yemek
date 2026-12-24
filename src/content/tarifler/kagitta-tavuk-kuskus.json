@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kabağı yarım santimlik yarım ay, limonu ince dilim kes.",
-    "Tavuğu 1 santim kalınlıkta dilimle; yağın yarısı, paprika ve tuzla ov. Bıçağı ve tahtayı sıcak köpüklü suyla yıka.",
-    "İki büyük pişirme kağıdının kenarını yukarı kıvır. Her birine kuskusun yarısını, bir tutam tuzu, kalan yağı ve 70 ml kaynar suyu koy.",
-    "Üstüne kabağı, tavuğu, naneyi ve limonu diz. Kağıdın ağzını sıkıca kıvırıp kapat, tepsiye al, 16-17 dakika pişir.",
-    "Paketi 2 dakika kapalı beklet, buharına dikkat ederek aç. Kalın bir dilimi böl: pembeyse kapatıp 3 dakika daha pişir."
+    "Fırını ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ısınır, paketler o arada hazırlanır. Sıcak tepsi kuskusun suyunu hemen kaynatır. Kâğıdın paketinde en az 220 derece yazmalı.",
+    "Sebzeyi kes: {kabak} kabağı yıka, uçlarını at, boyuna ikiye böl, yarım santim kalınlığında yarım ay doğra. {limon} limonu yıka, 3 mm kalınlığında dilimle, çekirdeklerini çıkar; çekirdek ve kalın kabuk buharda acı verir. Kabağı {tuz:1} tuzla karıştır.",
+    "Tavuğu dilimle: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1 cm kalınlığında dilimle; kalın dilim kuskusla aynı anda pişmez. {zeytinyagi:6} zeytinyağı, {tatli-paprika} tatlı paprika, {tuz:3} tuz ve {karabiber:0.5} karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kuskusu ıslat: 40 cm uzunluğunda iki pişirme kâğıdı kes. Her birini derin bir kâseye oturt, kâğıt çanak gibi dursun, su kaçmasın. {kuskus} ince taneli kuskusu, {zeytinyagi:6} zeytinyağını ve {tuz:1} tuzu ikiye bölüp koy, karıştır. {su:120} kaynar suyu eşit paylaştır (paket başına 4 yemek kaşığı).",
+    "Paketi kapat: Kuskusun üstüne önce kabağı, sonra tavuğu tek kat diz; tavuk üstte kalınca suyu aşağı, kuskusa damlar. {kuru-nane} kuru naneyi serp, limonu koy. Kâğıdın iki uzun kenarını üstte birleştir, üç kez sıkıca katla. Açık kalan yan uçları iki tur bur, altına kıvır.",
+    "Pişir: Paketleri kâselerden kaldırıp kızgın tepsiye koy, 16 dakika pişir. Kâğıt şişip kenarları kahverengileşir, bu buharın içeride kaldığını gösterir. Pişerken açma; buhar kaçarsa kuskus kuru kalır.",
+    "Beklet, dikkatle aç: Paketleri fırından al, kapalı olarak 2 dakika beklet; kuskus kalan suyu çeker. Ağzını yüzünden uzağa doğru aç, buharı yakar. En kalın tavuk dilimini böl; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kapatıp 3 dakika daha pişir. Kuskusu çatalla kabart, paketiyle tabağa koy."
+  ],
+  "puf": [
+    "Kaynar suyla şişen ince kuskus kullan. İri, yuvarlak kuskus makarnası bu suyla pişmez; onu önce tencerede 10 dakika haşla, süz, pakete susuz koy.",
+    "Kuskus kuru kaldıysa 2 kaşık kaynar su serp, paketi kapat, 3 dakika tezgâhta beklet. Sulu kaldıysa ağzı açık 2 dakika fırına ver.",
+    "Alüminyum folyo da olur ama limon folyoya değmesin; ekşi, folyoyu aşındırır. En güvenlisi içte kâğıt, dışta folyo.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. 1 kaşık suyla, kapağı kapalı tavada dumanı tütene kadar ısıt; limon dilimlerini önce çıkar."
   ]
 }

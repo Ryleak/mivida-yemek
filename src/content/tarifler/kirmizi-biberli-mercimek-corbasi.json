@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kirmizi-mercimek",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği su berraklaşana kadar yıka.",
-    "Soğanı ve kapya biberi küçük doğra. Tencerede yağda orta ateşte 6 dakika yumuşayana kadar çevir.",
-    "Kimyonu ekle, 30 saniye karıştır.",
-    "Mercimek ve 1,2 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte 20 dakika, mercimek dağılana kadar pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek. Tuzla.",
-    "Limon sıkıp ye."
+    "Biberi kes: {kapya-biber} kapya biberi yıka, kurula, sapını ve çekirdeğini çıkar. 3 cm'lik düz kareler kes; düz parça tencerenin dibine oturur ve kızarır. Su ısıtıcıda 1,4 litre su kaynamaya başlasın.",
+    "Biberi közler gibi kızart: 3–4 litrelik kalın tabanlı tencereyi orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Biberleri kabuklu yüzü alta gelecek biçimde yay. 5 dakikada yalnız iki kez karıştır; kabukta koyu kahverengi lekeler çıkmalı. Çorbaya köz tadını bu lekeler verir.",
+    "Soğanı ve mercimeği hazırla: Biber kızarırken {sogan} soğanı küçük doğra. {kirmizi-mercimek} kırmızı mercimeği süzgeçte, akan su berraklaşana kadar yıka ve süzülmeye bırak. Islatman gerekmez.",
+    "Soğanı çevir: Ateşi ortaya indir, soğanı biberin yanına at, 3 dakika, saydamlaşana kadar karıştır. {kimyon} kimyonu serp, 30 saniye çevir. Dipte kahverengi iz kaldıysa endişelenme, su ekleyince çözülür.",
+    "Suyu ekle: Mercimeği koy, {su:1200} kaynar suyu dök. Tahta kaşıkla dibi kazıyarak karıştır. Ateşi yükselt, 2 dakikada kaynar; yüzeye çıkan köpüğü kaşıkla al.",
+    "Kısık ateşte pişir: Ateşi kıs, kapağı aralık bırak, 15 dakika hafif hafif kaynat. Arada iki kez dibini karıştır. Mercimek tanesi görünmeyip çorba sarı turuncu bir bulamaca döndüyse, biber de kaşıkla eziliyorsa olmuştur.",
+    "Çek ve tuzla: Tencereyi ocaktan al. El blenderını dibe değdirip çalıştır, 1–2 dakika çek; biber kabuğu inatçıdır, mercimekten uzun sürer. {tuz:8} tuzu ekle. Koyuysa {su:100} kaynar suyla aç, tadına bak ve dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Biberin lekesi koyu kahverengi olmalı, kömür gibi siyah değil. Kapkara olan parçayı çıkar; blenderdan geçince bütün çorbayı acılaştırır.",
+    "Kaşıkta kabuk parçaları kalıyorsa çorbayı ince süzgeçten geçir. Kaşığın sırtıyla bastır, yalnız kabuk kalsın.",
+    "Biberler tencereye sığmayıp üst üste geliyorsa kızarmaz, buharda yumuşar. Geniş tencere kullan ya da iki seferde kızart.",
+    "Kapaklı kapta dolapta 3 gün durur. Koyulaşır; sıcak suyla açıp karıştırarak kaynama noktasına kadar ısıt."
   ]
 }

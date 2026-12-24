@@ -1,9 +1,10 @@
 {
   "ad": "Levrekli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve levrek.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, levreği üstüne ekle ve sıcak ye."
+    "Levreği hazırla: {levrek} levrek filetosunu dolaptan şimdi çıkar, yıkama. Etli yüzünde parmağını gezdir, takılan kılçığı cımbızla yattığı yöne çek. Derisini kâğıt havluyla, havluda ıslaklık kalmayana kadar kurula. Bıçakla deriye, ete inmeden 2–3 kısa çizik at; pişerken kıvrılmaz. Üstü örtülü dolaba koy.",
+    "Sebzeyi doğra: Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka. Yulaf için su ısıtıcıyı doldurup çalıştır. {ispanak} ıspanağı kumu gidene kadar yıkayıp silkele, incecik doğra; ince balığın yanında iri yaprak ağır kalır. {misir-konserve} konserve mısırı süz, durula.",
+    "Yulafı pişir: Küçük tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika, dibini sıyırarak karıştır; lapa kaşıktan ağır ağır akmalı. Mısırı ve ıspanağı ekle, 1–2 dakika, yapraklar sönene kadar çevir.",
+    "Parmesanı kat, beklet: Tencereyi ocaktan al, rendelenmiş {parmesan} parmesanı ve {karabiber:1} karabiberi karıştır. Kapağını kapat; balık pişerken sıcak kalır.",
+    "Deriyi kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Filetoya {tuz:1.5} tuz ve {karabiber:1} karabiber serp, derisi alta gelecek biçimde yatır. İlk 20 saniye spatulayla bastır, sonra 3–4 dakika oynatma. Etin kenarı alttan yukarı beyazlar.",
+    "Çevir, kontrol et: Geniş spatulayla bir kez çevir, 1–2 dakika daha pişir. En kalın yerine çatal batır; et mat olmalı ve yaprak yaprak ayrılmalı (63 °C). Saydamsa 1 dakika daha tut. Ocaktan alınca {limon-suyu} limon suyunu etin üstüne gezdir.",
+    "Kâseye al: Lapayı karıştır; katılaştıysa {su:50} sıcak suyla gevşet. Kâseye yay, levreği derisi üste bakacak biçimde koy. Deri lapaya değerse hemen yumuşar. Tavadaki limonlu yağı lapanın kenarına akıt ve bekletmeden ye."
+  ],
+  "puf": [
+    "Kıtır derinin sırrı kuruluktur. Tuzu tavadan hemen önce serp; erken atarsan deri yeniden terler ve yapışır.",
+    "Levreği bir kezden fazla çevirme, incedir ve ortadan kırılır. Kırılırsa parçaları lapanın üstüne diz, tadı aynıdır.",
+    "Lapayı balıktan önce bitirmenin nedeni sıradır: lapa 5 dakika bekler, sıcak suyla açılır; levrek beklerse kurur.",
+    "Artanlar ayrı kapaklı kaplarda dolapta 1 gün durur. Balığı kapağı kapalı tavada 1 kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 75,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-baget",
@@ -31,9 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Bagetleri 1,2 litre tuzlu suda 25 dakika haşla, suyunu sakla.",
-    "Pirinci yıka, süz. Tereyağında soğanı 4 dakika yumuşat, pirinci ekle, 2 dakika çevir.",
-    "Pirinci derin fırın kabına yay, karabiber ve 550 mililitre sıcak tavuk suyunu dök, tuzunu tat. Bagetleri üstüne diz, salçayı biraz suyla açıp ete sür.",
-    "30-35 dakika, pirinç suyunu çekip tavuk kızarana kadar pişir. Kemik dibi pembe olmamalı. 10 dakika dinlendir."
+    "Bagetleri haşla: {su:1200} suyu geniş bir tencerede kaynat; su ısıtıcısı işi hızlandırır. {tavuk-baget} tavuk bageti dolaptan şimdi çıkar, yıkama, {tuz:8} tuzla birlikte suya koy. Yeniden kaynayınca çıkan gri köpüğü kaşıkla al. Ateşi kısık-ortaya indir, kapağı aralık 22 dakika pişir; su hafifçe kıpırdasın, fokurdarsa et dağılır.",
+    "Pirinci ıslat: Tavuk haşlanırken {pirinc} pirinci bir kâseye koy, üstünü iki parmak geçecek kadar ılık suyla ört, 20 dakika beklet. Sonra süzgeçte, akan su berraklaşana kadar soğuk suda yıka, suyunu akıt. Islanan pirinç fırında içi sert kalmadan pişer.",
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 200 dereceye getir (fanlıda 180); 10–12 dakikada ısınır. 25x35 cm kadar, kenarı en az 5 cm yüksek bir fırın kabı çıkar. Pirinç kapta 2 cm'den kalın durmasın, üstü ve altı birlikte pişsin.",
+    "Soğanı ve pirinci kavur: {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küpler yap. 28 cm'lik tavada {tereyagi:20} tereyağını orta ateşte erit, soğanı 4 dakika, kenarları şeffaflaşana kadar çevir. Süzülmüş pirinci ve {karabiber:1} karabiberi ekle, taneler parlayana kadar 2 dakika kavur. Kaba düz yay.",
+    "Tavuk suyunu dök: Bagetleri tabağa al. Haşlama suyunun tadına bak; ağızda hafif tuzlu gelmeli, gelmiyorsa {tuz:1} tuz ekle. {su:550} sıcak tavuk suyunu süzgeçten geçirip pirincin üstüne dök. Kalan suyu atma, kenarda sıcak tut.",
+    "Bagetleri yerleştir: Bagetleri kâğıt havluyla kurula, pirincin üstüne aralıklı diz. {domates-salcasi} domates salçasını, erimiş {tereyagi:5} tereyağını, {karabiber:1} karabiberi ve 1 kaşık tavuk suyunu karıştır, yalnız etlerin üstüne fırçayla sür. Kuru deri ve tereyağı fırında kızarmasını sağlar.",
+    "Kapalı, sonra açık pişir: Kabı folyoyla sıkıca kapat, orta rafta 15 dakika pişir; pirinç buharda şişer. Folyoyu kendinden uzağa doğru aç, 15 dakika daha pişir. Bagetlerin derisi kızarmış, pirincin üstünde küçük delikler açılmış, suyu çekilmiş olmalı.",
+    "Kontrol et, demle: Bir bageti kemiğe kadar kes; pembelik kalmamalı, suyu berrak akmalı (en az 74 °C). Pirinci ortadan tat; diriyse 3 kaşık sıcak tavuk suyu gezdir, folyoyla kapatıp 5 dakika daha pişir. Fırından al, üstünü temiz bezle ört, 10 dakika demle. Pilavı çatalla kabart, tabağa yay, bageti üstüne koy."
+  ],
+  "puf": [
+    "Tavuk suyunu sıcak dök. Soğuk su kabı ve pirinci soğutur, taneler nişastasını salıp birbirine yapışır.",
+    "Folyoyu hiç açmazsan deri solgun kalır, hiç kapatmazsan üstteki pirinç kuruyup sertleşir. İki yarım süre bu yüzden var.",
+    "Artan tavuk suyunu süz, soğuyunca kapaklı kapta dolaba koy; 3 gün durur. Çorbada ya da bir sonraki pilavda su yerine kullan.",
+    "Saklama: Pilav oda sıcaklığında beklemez; en geç 1 saat içinde dolaba koy, ertesi gün bitir. 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kahveli labne kasesi",
   "ozet": "Tiramisu havasında.",
-  "sure": 10,
+  "sure": 13,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "labne",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Kahveyi yarım fincan sıcak suda erit, ılımaya bırak.",
-    "Labneyi balla bir kasede pürüzsüz olana kadar çırp.",
-    "Etimekleri ikiye kır, kahveye birer saniye batır; uzun tutarsan dağılır.",
-    "İki bardağa önce etimek, sonra labne, sonra yine etimek ve labne koy.",
-    "Üstüne kakaoyu süzgeçten ele. Dolapta 1 saat beklerse kıvamı oturur."
+    "Kahveyi demle: {kahve} filtre kahveyi bir fincana koy, üstüne {su:90} sıcak suyu dök, bir kez karıştır ve 4 dakika beklet. Su yeni kaynadıysa 1 dakika dursun, kaynar su kahveyi acılaştırır. Filtre kahve suda erimez, telvesi dibe çöker; süzmek bu yüzden gerekir.",
+    "Süz ve soğut: Kahveyi kâğıt filtreden ya da çok ince süzgeçten geniş, sığ bir kâseye süz. Kâseyi buzdolabına koy, 4–5 dakika ılınsın. Sıcak kahve etimeği bir anda dağıtır, labneyi de akıtır.",
+    "Labneyi çırp: {labne} labneyi dolaptan şimdi çıkar, bir kâsede {bal} balla kaşıkla 30–40 saniye karıştır. Pürüzsüz ve parlak olunca dur. Hızlı ve uzun çırparsan labne incelir, bardakta kat tutmaz.",
+    "Etimeği kır: {etimek} etimeği ikişer parçaya kır, yaklaşık sekiz parça olur. Geniş ağızlı iki bardak ya da küçük kâse seç, parçalar içine yatık sığsın. Sığmayanı bir kez daha böl.",
+    "Batır ve diz: Parçaları tek tek kahveye batır, içinden bire kadar sayıp çıkar; iki yüzü ıslansın, ortası kuru kalsın. Her bardağın dibine iki parça koy. Üstüne labnenin dörtte birini yay.",
+    "İkinci katı kur: Kalan parçaları da batırıp aynı biçimde diz, labnenin kalanını iki bardağa paylaştır. Kaşığın sırtıyla üstünü düzle. Kâsede kahve kaldıysa bardağa dökme, tabanda su birikir.",
+    "Kakaoyu ele: {kakao} kakaoyu küçük süzgece koy, bardakların üstünde hafifçe vurarak ince bir kat ele. Hemen yersen etimek ısırınca diri gelir. Üstünü kapatıp dolapta 1 saat bekletirsen kek gibi yumuşar; bu bekletme isteğe bağlı, kakaoyu o zaman yerken ele."
+  ],
+  "puf": [
+    "Etimek dağıldıysa kahve sıcaktı ya da parça fazla kaldı. Dağılanı kaşıkla dibe bastır, üstünü labneyle ört; tadı aynı olur.",
+    "Kakao boğaza kaçıyorsa kat kalındır. Süzgeçten elenmiş ince kat labnenin nemini alır ve toz kalmaz.",
+    "Labnenin üstünde biriken suyu karıştırma, süz. O su tatlıyı cıvıtır.",
+    "Saklama: Kakaosuz, üstü kapalı olarak dolapta 1 gün durur. İkinci gün etimek hamurlaşır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "eriste",
@@ -28,14 +29,24 @@
     {
       "urun": "tereyagi",
       "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
     }
   ],
   "adimlar": [
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında beklesin.",
-    "Bol tuzlu suda erişteyi paketteki süreye göre haşla, süz.",
-    "Bu arada tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Salçayı ve tuzu ekle, 2 dakika çevir.",
-    "Erişteyi tabağa al, üstüne yoğurdu, sonra kıymayı koy.",
-    "Tereyağını küçük tavada erit, istersen pul biber ekle, köpürünce gezdir."
+    "Suyu kaynat: {su:1600} suyun yarısını ısıtıcıda, yarısını büyük tencerede yüksek ateşte ısıt, sonra tencerede birleştir; 5–6 dakikada kaynar. {tuz:16} tuzu at, kapağı kapalı, kısık ateşte sıcak tut. Erişte bol su ister; dar suda nişastası koyulaşır, taneler birbirine yapışır.",
+    "Yoğurdu ılıt: Su ısınırken {yogurt} yoğurdu dolaptan çıkar. {sarimsak} sarımsağı ezip {tuz:1} tuzla birlikte yoğurda kat, pürüzsüz olana kadar çırp. Tezgâhta dursun; yemek bitene kadar oda sıcaklığına gelir. Buz gibi yoğurt erişteyi tabakta soğutur.",
+    "Kıymayı kavur: 24–26 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan o anda alıp yağsız koy, kendi yağı yeter. Kaşığın sırtıyla ezerek 6–7 dakika çevir; tane tane ayrılsın, suyu uçsun, pembelik kalmasın (71 °C). Mantı içi gibi ince olması yemeğin tadını yayar.",
+    "Erişteyi haşla: Kıyma kavrulurken suyu yeniden fokurdat, {eriste} erişteyi serp, ilk dakika karıştır. Paketteki süreye uy, genelde 7–9 dakikadır. Süreden 1 dakika önce bir tane ısır; ortası hafif diri ama unsu değilse hazırdır. Bir fincan haşlama suyu ayır, erişteyi süz, durulama. Süzgeci iki kez salla ki yoğurt sulanmasın.",
+    "Kıymayı salçala: Erişte pişerken kıymanın ateşini ortaya indir. {domates-salcasi} domates salçasını, {tuz:1} tuzu ve {karabiber:1} karabiberi ekle, 1–2 dakika çevir. Erişte tenceresinden 3 kaşık su alıp kat; kıyma kuru değil, kaşıkta parlak durmalı. Ocağı kapat, kapağını ört.",
+    "Tabağı kur: Erişteyi hemen iki tabağa böl. Üstüne sarımsaklı yoğurdu yay, kıymayı ortasına koy. Bu sırayı bozma; yoğurt sıcak erişteyle kıymanın arasında ılınır.",
+    "Biberli yağı gezdir: {tereyagi} tereyağını küçük tavada orta ateşte 1 dakika erit. Köpürünce ocaktan çek, {pul-biber} pul biberi at, 10 saniye çevir; yağ kızarınca hemen tabaklara dök. Ocakta kalan biber kararır ve acılaşır."
+  ],
+  "puf": [
+    "Yoğurdu tencerede erişteyle karıştırma. Kaynar erişte yoğurdu keser, pütür pütür olur; tabakta buluşsunlar.",
+    "Erişte kıymadan önce bittiyse süzgeçte bekletme. Tencereye geri alıp 1 kaşık haşlama suyuyla çevir, yapışmaz.",
+    "Saklama: Üç parçayı ayrı kaplarda dolapta sakla, 1–2 gün içinde ye. Erişteyle kıymayı 2 kaşık suyla dumanı tütene kadar ısıt, yoğurdu soğuk ekle."
   ]
 }

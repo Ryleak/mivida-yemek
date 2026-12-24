@@ -1,7 +1,7 @@
 {
   "ad": "Tavada soyalı ballı hindi, brokoli",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 21,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Brokoliyi ve 2 kaşık suyu ekle, kapağı kapat, 5 dakika buharda yumuşat. Diri kalsın.",
-    "Hindiyi geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Susamı kavur: 28 cm'lik kapaklı tavayı orta ateşe koy, {susam} susamı kuru tavaya serp. 2 dakika sallayarak kavur. Rengi altına dönüp kokusu çıkınca hemen küçük bir tabağa al; tavada bırakırsan kendi sıcağıyla yanar.",
+    "Brokoliyi doğra: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır. Kalın sapın sert dış kabuğunu soy, içini yarım santim kalınlığında dilimle; sap da çiçek kadar lezzetlidir. {zencefil} zencefili kaşığın kenarıyla kazıyıp soy, ince rendele.",
+    "Hindiyi dilimle: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde yarım santimden biraz kalın, yassı dilimler kes. Bu incelikte et 4 dakikada pişer, kurumaya vakit bulamaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu karıştır: Küçük bir kapta {soya-sosu} soya sosunu, {bal} balı, zencefili ve {su:30} suyu bal eriyene kadar çırp. Ayrıca tuz ekleme; soya sosu etin de sebzenin de tuzunu verir.",
+    "Brokoliyi buharda yumuşat: Tavaya brokoliyi ve {su:75} suyu koy, kapağı kapat, orta-yüksek ateşte 4 dakika pişir. Rengi parlak yeşil olmalı, sapına bıçak ucu girmeli ama hafif direnmeli. Kapağı açıp kalan suyu 1 dakikada uçur, brokoliyi tabağa al.",
+    "Hindiyi kızart: Tavayı kâğıt havluyla kurula, orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca dilimleri tek sıra yay, 2 dakika dokunma. Altı kızarınca çevir, 2 dakika daha pişir. En kalın dilimi kes; içi beyaz, suyu berrak olmalı (74 °C).",
+    "Sosla parlat: Ateşi ortaya indir, brokoliyi geri koy, sosu dök. 1–2 dakika karıştır; sos küçük kabarcıklarla kaynayıp koyulaşmalı, ete parlak bir kat gibi yapışmalı. Çok koyulaşırsa 1 kaşık su kat. Tabağa al, susamı üstüne serp."
+  ],
+  "puf": [
+    "Bal ve soya sosu et kızarmadan girerse yanar, hindi solgun kalır. Önce kızart, sosu en son dök.",
+    "Brokoliyi 5 dakikadan uzun kapak altında tutma. Rengi donuk yeşile döner, çiçekleri sosta dağılır.",
+    "Tuzlu geldiyse sosu sulandırıp kaynatma, daha da yoğunlaşır. Ocağı kapat, 2 kaşık sıcak su ekleyip karıştır.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

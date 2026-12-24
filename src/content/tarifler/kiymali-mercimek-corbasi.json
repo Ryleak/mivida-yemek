@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -35,9 +36,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği yıka, 1,5 litre suda 20 dakika haşla.",
-    "Küçük tavada kıymayı yağsız 5 dakika kızart, soğanı ekle, 3 dakika çevir, salçayı 1 dakika kavur.",
-    "Kıymayı mercimeğe kat, tuzla, erişteyi at, 10 dakika pişir. Koyulaşırsa sıcak su ekle.",
-    "Tereyağını naneyle 20 saniye kızdırıp gezdir."
+    "Mercimeği yıka: Su ısıtıcıda 1,7 litre su kaynat. {yesil-mercimek} yeşil mercimeği beyaz bir tabağa yayıp taş var mı bak, sonra süzgeçte soğuk suyla yıka. Islatmak gerekmez, yeşil mercimek kabuğuyla 30 dakikada yumuşar.",
+    "Haşlamaya başla: Mercimeği 4 litrelik tencereye al, {su:1500} kaynar suyu dök. Yüksek ateşte 1–2 dakikada kaynar; köpüğünü kaşıkla al. Ateşi kıs, kapağı bir parmak aralık bırak ve 20 dakika hafif hafif kaynat. Tuz atma, tuzlu suda kabuk geç yumuşar.",
+    "Kıymayı kızart: Bu sırada {sogan} soğanı yarım santimden küçük doğra. 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yağsız yay, 2 dakika dokunma. Altı kahverengi olunca spatulayla mercimek tanesi kadar ufala; 3 dakika daha kavur. Pembe yer kalmasın (71 °C).",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı kıymaya kat, 3–4 dakika, saydamlaşana kadar çevir. {domates-salcasi} domates salçasını koy, 1 dakika karıştır; rengi koyulaşıp çiğ kokusu gidince olmuştur. Kıyma yağsız olduğu için dip tutarsa 1 kepçe mercimek suyu ekle.",
+    "Tencerede buluştur: Kıymalı harcı mercimeğe aktar. Tavaya tencereden 1 kepçe su koy, dibindeki kahverengi tortuyu kaşıkla kazı ve onu da tencereye dök; etin asıl tadı oradadır. Ateşi yükseltip yeniden kaynat.",
+    "Erişteyi pişir: {eriste} erişteyi ve {tuz:8} tuzu ekle, hemen karıştır ki erişteler birbirine yapışmasın. Orta-kısık ateşte, kapak açık 8–10 dakika pişir. Erişte yumuşak olmalı, mercimek iki parmak arasında direnmeden ezilmeli. Çorba yemek gibi koyulaştıysa {su:150} kaynar suyla aç.",
+    "Naneli yağı dök: Boşalan tavada {tereyagi} tereyağını orta ateşte erit. Köpüğü sönmeye başlayınca {kuru-nane} kuru naneyi at, 10 saniye çevir ve ocaktan al. Çorbanın üstüne gezdir. Kapağı kapat, 2 dakika beklet, tadına bakıp dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Kuru nane kızgın yağda 20 saniyede kararır, çorbayı acılaştırır. Rengi yeşilken tavayı ocaktan çek; yağın sıcağı kalanını yapar.",
+    "Eski mercimek geç yumuşar. Erişteyi atmadan önce bir tane ısır; ortası sertse 5–10 dakika daha kaynat, erişteyi sonra koy.",
+    "Çorbanın suyu koyu, yeşile çalan kahverengi olur; bu mercimeğin kabuğundandır, bozukluk değildir.",
+    "Kapaklı kapta dolapta 3 gün durur. Erişte suyu çeker, ertesi gün koyulaşır; sıcak suyla açıp dumanı tütene kadar ısıt."
   ]
 }

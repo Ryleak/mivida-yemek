@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırının ızgarasını en yüksek ayarda ısıt. Yoğurdun yarısını zahter, ezilmiş sarımsak, limon suyu, yağ ve tuzla karıştır.",
-    "Tavuk parçaları 2 santimi geçmesin, büyükleri böl. Kurulayıp yoğurda bula, 5 dakika beklet.",
-    "Tel ızgaraya aralıklı diz, altına kağıt serili tepsi koy. Çiğ etin değdiği her şeyi sıcak köpüklü suyla yıka.",
-    "Üstten ikinci rafta 7 dakika pişir, çevir, 5-6 dakika daha tut. Kenarı koyulaşmalı, içinde pembelik kalmamalı.",
-    "Salatalık ve domatesi doğra, tuzla. Bazlamayı 1 dakika ısıtıp ikiye böl. Tavuğu kalan yoğurt ve salatayla üstüne koy."
+    "Yoğurdu ikiye ayır: {sarimsak} sarımsağı soy, ez. Bir kapta {suzme-yogurt:60} süzme yoğurdu, {zahter} zahteri, sarımsağı, {limon-suyu} limon suyunu, {zeytinyagi:8} zeytinyağını, {tuz:2} tuzu ve {karabiber:0.5} karabiberi karıştır. Sofrada yiyeceğin {suzme-yogurt:60} süzme yoğurdu temiz bir kâsede dolaba koy; çiğ tavuğa değen kaşık ona girmesin.",
+    "Tavuğu bula: {tavuk-kusbasi} tavuk kuşbaşını dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'den iri parçaları böl; ızgara altında kalın parçanın içi çiğ kalır. Zahterli yoğurda at, her yanını kapla. Izgara ısınana kadar üstü kapalı, dolapta 5–10 dakika beklet.",
+    "Izgarayı ısıt: Tel rafa {zeytinyagi:2} zeytinyağını kâğıt havluyla sür, yoğurt tele yapışmasın. Rafı üstten ikinci sıraya, altına folyo serili bir tepsi tak. Izgara (üst ısıtıcı) ayarını en yükseğe getir, 8–10 dakika ısıt. Izgara ayarı yoksa alt-üst ayarda 240 dereceyi 15 dakika ısıt, her yüzü 2 dakika uzat; yemek 35–40 dakikada hazır olur.",
+    "Rafa diz: Rafı eldivenle çek. Parçaları fazla yoğurdunu sıyırarak, 2 cm arayla tele koy; küçükler tel arasından düşecekse iki tele birden yatır. Kabı, tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "İki yüzünü pişir: 7 dakika pişir; yoğurdun üstünde koyu kahverengi benekler çıkmalı. Maşayla çevir, 5–6 dakika daha pişir. Fırının başında kal, benek siyaha dönüyorsa rafı bir sıra indir.",
+    "Salatayı doğra: Tavuk pişerken {salatalik} salatalığı ve {domates} domatesi yıka, 1 cm'lik küpler doğra. {tuz:1} tuzu sofraya oturmadan hemen önce at; erken tuzlanan sebze suyunu salar, bazlamayı ıslatır.",
+    "Kontrol et, bazlamayı ısıt: En iri parçayı kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2 dakika daha tut. Izgarayı kapat, {bazlama} bazlamayı rafta 1 dakika ısıt. Yatay yarıp iki ince daire yap. Her birine temiz yoğurdun yarısını sür, salatayı ve tavuğu üstüne koy, tavuğun suyunu gezdir."
+  ],
+  "puf": [
+    "Süzme yoğurt yerine sulu yoğurt bu tarifte olmaz; telden akar, kızarmaz. Elindeki gevşekse 10 dakika kâğıt havlu serili süzgeçte beklet.",
+    "Zahter çoğu zaman tuzlu bir karışım olarak satılır. Paketinde tuz yazıyorsa yoğurda koyduğun tuzu yarıya indir.",
+    "Alttaki tepsiye pişirme kâğıdı serme; kızgın ızgaranın altında tutuşabilir. Folyo hem güvenlidir hem temizliği azaltır.",
+    "Saklama: Tavuk tek başına, kapaklı kapta dolapta 3 gün durur. Tavada kapağı kapalı, dumanı tütene kadar ısıt; salatayı o gün bitir."
   ]
 }

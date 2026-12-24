@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra, sumakla ov. Domatesi dilimle, yeşilliği yıkayıp kurula.",
-    "Köfteyi orta-yüksek ateşte yağsız tavada her yüzü 4 dakika pişir. Birini böl: pembelik kalmasın.",
-    "Lavaşı tavanın üstünde 20 saniye ısıt.",
-    "Yoğurdu sür, yeşilliği, köfteyi, domatesi ve soğanı dizip sıkıca sar."
+    "Tavayı ısıt: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Yağ koyma, hazır köftenin kendi yağı yeter. {kofte-hazir} hazır köfteyi tava ısınana kadar dolapta tut, paketi o an aç. Köfte donuksa bir gece önceden dolapta çöz; donuk köftenin dışı yanar, içi çiğ kalır.",
+    "Köfteyi pişir: Köfteleri aralıklı diz, 4 dakika dokunma. Altı kahverengi olunca çevir, 4–5 dakika daha pişir. 2 cm'den kalınsa kapağı kapat, kısık ateşte 2 dakika daha tut. Çiğ köftenin değdiği elini sıcak, köpüklü suyla yıka.",
+    "Soğanı ov: Köfte pişerken {kirmizi-sogan} kırmızı soğanı kâğıt inceliğinde yarım ay kes. {sumak} sumak ve {tuz:0.5} tuzla yarım dakika ov; keskinliği gider, kendi suyuyla pembeleşir.",
+    "Sebzeyi hazırla: {yesillik} yeşilliği soğuk suda yıka, silkele, kâğıt havluyla kurula. {domates} domatesi yarım santim kalınlığında yarım ay dilimle, çekirdekli sulu kısmını kaşıkla al. Suyu kalan domates lavaşı alttan yırtar.",
+    "Pişti mi bak: Bir köfteyi ortadan böl. İçinde pembelik kalmamalı, suyu berrak olmalı (71 °C). Hazırsa tabağa al, yuvarlaksa boyuna ikiye kes; düz parça dürümde kaymaz.",
+    "Lavaşı ısıt: Tavadaki yağın fazlasını kâğıt havluya çektir. {lavas} lavaşı tavaya ser, her yüzünü 10–15 saniye bastır. Köftenin yağını hafifçe alır, yumuşar ve kırılmadan sarılır.",
+    "Sar: {yogurt} yoğurdu lavaşın ortasına, kenarlardan 3 cm uzak kalacak biçimde sür. Sırayla yeşilliği, köfteyi, domatesi ve soğanı uzunlamasına diz. Alt kenarı içe katla, bir yanı üstüne kapat, sıkarak yuvarla. Kapanış yeri alta gelsin, ikiye kes ve beklemeden ye."
+  ],
+  "puf": [
+    "Hazır köfte tuzlu gelir. Yoğurda ve domatese ayrıca tuz atma, önce tadına bak.",
+    "Yoğurt sulu ise üstündeki suyu dök, sonra sür. Sulu yoğurt lavaşı bir dakikada hamurlaştırır.",
+    "Yeşilliği yoğurdun üstüne koymak lavaşı korur; et suyu yaprakta kalır, dibe inmez.",
+    "Saklama: Dürüm sarılı saklanmaz. Artan pişmiş köfte kapaklı kapta dolapta 3 gün durur; tavada dumanı tütene kadar ısıtıp yeni lavaşa sar."
   ]
 }

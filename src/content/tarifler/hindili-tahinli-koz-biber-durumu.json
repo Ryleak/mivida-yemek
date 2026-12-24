@@ -1,7 +1,7 @@
 {
   "ad": "Hindili tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde hindi.",
-  "sure": 23,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve hindiyi ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula; sapını koparma, çevirirken tutacak yerin olur. Gazlı ocağı orta-yüksek alevle yak, biberi ızgaranın üstüne, doğrudan aleve koy. Maşayla 2 dakikada bir çevir; 8 dakikada her yanı kararıp kabarır. Yanan yalnız kabuktur. Elektrikli ocakta biberi boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, spatulayla bastırarak 8–10 dakika karart.",
+    "Hindiyi doğra, bula: Biber ocaktayken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm'lik küpler doğra; hindi göğsü tavuktan sıkıdır, iri küp lavaşın içinde zor çiğnenir. {zeytinyagi:3} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla bir kapta ov. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Biberi terlet: Kararan biberi bir kâseye al, üstünü tabakla kapat, 5 dakika beklet. İçeride kalan buhar kabuğu etten ayırır. Sen bu sırada hindiyi pişirmeye başla.",
+    "Hindiyi kızart: 26 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlanmalı. {zeytinyagi:3} zeytinyağını koy, dalgalanınca hindileri tek sıra, aralıklı diz. 3 dakika hiç oynatma, altı altın rengi olsun. Ateşi ortaya indir, çevirerek 4–5 dakika daha pişir; toz biber yüksek ateşte yanıp acılaşır. En iri küpü kes: içi bembeyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Sosu çırp: Hindiye dokunmadığın 3 dakikada {sarimsak} sarımsağı ez. Bir kâsede {tahin} tahin, {limon-suyu} limon suyu, {tuz:0.5} tuz ve sarımsağı karıştır; önce katılaşıp topaklanır, bu olağandır. {su:10} ılık suyu iki seferde ekleyip çırp; sosun rengi açılır, kaşıktan şerit gibi akar.",
+    "Biberi soy, marulu doğra: Biber elini yakmayacak kadar ılıyınca kabuğunu parmağınla ya da bıçağın sırtıyla sıyır, sapını ve çekirdeğini at. Suyun altına tutma, köz kokusu gider. 1 cm'lik şeritler kes, kâğıt havluya koy. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Lavaşı ısıt, sar: Tavayı kâğıt havluyla sil, {tam-bugday-lavas} lavaşı orta ateşte her yüzü 20 saniye ısıt; ılık lavaş çatlamadan katlanır. Sosu ortasına sür, kenarlarda 3 cm boş bırak. Marulu, biberi ve hindiyi ortaya bir çizgi hâlinde diz. Alt kenarı içe katla, bir yanı üstüne kapat, sıkıca yuvarla. Eğik keserek ikiye böl ve bekletmeden ye; bekleyen lavaş sosu emip yumuşar."
+  ],
+  "puf": [
+    "Hazır közlenmiş kapyan varsa ilk adımı ve terletmeyi atla. Kavanozdan çıkanı süz, kâğıt havluyla kurula; suyu lavaşı deler. Yemek o zaman 15 dakikada biter.",
+    "Hindi göğsü yağsızdır, 2 dakika fazla kalınca kurur. Küpleri eş boyda kes ve en irisi pişer pişmez tavadan al, sıcak tavada bekletme.",
+    "Sos koyu kaldıysa bir çay kaşığı daha ılık su kat. Fazla sulandıysa beş dakika bırak; tahin suyu çeker, kendiliğinden koyulaşır.",
+    "Saklama: Sarılmış dürüm bekletilmez. Hindi ile biberi ayrı kapaklı kaplarda dolapta 3 gün tut, yiyeceğin gün hindiyi dumanı tütene kadar ısıtıp sar."
   ]
 }

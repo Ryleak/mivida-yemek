@@ -1,7 +1,7 @@
 {
   "ad": "Rokalı kontrfile",
   "ozet": "İnce dilim et, roka, parmesan.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tuzla. Domatesleri ikiye böl, rokayı yıkayıp kurula.",
-    "Tavayı en yüksek ateşte 3 dakika ısıt, etin üstüne birkaç damla yağ sür. Her yüzünü 3 dakika kızart.",
-    "Eti tahtada 4 dakika dinlendir. O sırada aynı tavada domatesleri 1 dakika çevir.",
-    "Eti liflerine dik ince dilimle, rokanın üstüne diz. Domates, balzamik ve kalan yağı gezdir, parmesanı üstüne rendele."
+    "Eti hazırla: {dana-kontrfile} kontrfileyi pişirmeden yarım saat önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet. Vaktin yoksa hemen başla, her yüzü yarım dakika fazla tut. Yıkama; kâğıt havluyla bastırarak iki yüzünü ve kenarını kurula, iki yüzüne {zeytinyagi:3} zeytinyağını sür. Sayılar 2 cm kalınlığında tek dilime göredir. Elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24 cm'lik döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlanıp kaçmalı. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. Etin iki yüzüne {tuz:2} tuzu tavaya girmeden hemen önce serp.",
+    "Salatayı hazırla: Tava ısınırken {roka} rokayı soğuk suda yıka, süz, temiz bir bezle kurula; ıslak yaprakta sos tutunmaz. Kalın saplarını kopar, yaprakları geniş bir tabağa yay. {cherry-domates} çeri domatesleri ikiye böl. Domatesi çiğ etin değmediği bir tahtada kes.",
+    "Yağlı kenarı erit: Eti maşayla dik tut, yağlı kenarını 45 saniye tavaya bastır. Yağ kızarıp erir, etin altına da yağ olur. Kenarı böyle pişmezse ağızda lastik gibi kalır.",
+    "Eti kızart: Eti yatır, 3 dakika hiç oynatma. Altı koyu kahverengi olunca çevir, 3–4 dakika daha pişir. En kalın yeri 63 °C olunca ortası pembedir; bastırınca yumuşak ama yaylanır. Yüzü kararıp içi geride kalıyorsa ateşi ortaya indir.",
+    "Eti dinlendir, domatesi çevir: Eti temiz bir tahtaya al, 4 dakika dokunma; hemen kesersen suyu tahtaya akar. Aynı tavada orta ateşte domatesleri kesik yüzü altta 1 dakika tut, bir kez çevir, 30 saniye sonra ocağı kapat. Kabuğu buruşsun ama dağılmasın.",
+    "Dilimle, topla: Eti liflerine dik yönde yarım santim kalınlığında dilimle, rokanın üstüne diz. Domatesleri çevresine koy. {zeytinyagi:5} zeytinyağını ve {balzamik} balzamik sirkeyi gezdir, {karabiber:0.5} karabiber serp. {parmesan} parmesanı ince rendele ya da soyacakla yaprak yaprak üstüne aç. Roka sönmeden ye."
+  ],
+  "puf": [
+    "Lifin yönünü çiğken gör: etteki uzun çizgilere dik kes. Çizgiye koşut kesilen kontrfile iyi pişse de zor çiğnenir.",
+    "Balzamiği tavaya dökme. Kızgın tavada şekeri yanar, keskin bir buhar çıkarır; tabakta gezdirmek yeter.",
+    "Parmesan tuzludur, rokaya ayrıca tuz atma. Etin tahtaya bıraktığı suyu salatanın üstüne dök, sosun parçası olur."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Tavada körili mezgit, karışık sebze",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 23,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Donmuş sebzeyi çözdürme, paketten doğrudan kullan; çözülünce hamurlaşır.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Balığı bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Balığı koy, 4 dakika oynatma. Geniş spatulayla bir kez çevirip 8 dakikaya tamamla. Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Donmuş sebzeyi at, yüksek ateşte 7 dakika, suyu uçana kadar çevir.",
-    "Balığı geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti kurula: {mezgit} mezgit filetosunu bir gece önceden dondurucudan dolaba al. Unuttuysan kapalı poşetle soğuk suda 30 dakikada çözülür; bu süre tarife dahil değildir. Yıkama. Kâğıt havluyu iki yüzüne bastır, havlu kuru kalana kadar yenile; ıslak balığa baharat tutunmaz. Kılçığını yokla, çek.",
+    "Baharatı sür: {kori} köriyi, {zerdecal} zerdeçalı, {zeytinyagi:5} zeytinyağını ve {tuz:1.5} tuzu tabakta karıştır. Mezgiti içine yatırıp iki yüzüne ince bir kat sür. Bekletmen gerekmez; sebze pişene kadar üstü kapalı dolapta dursun. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, tavayı eğerek yay. {karisik-sebze} karışık sebzeyi dondurucudan şimdi çıkar; çözülürse suyunu tavaya salar ve hamurlaşır.",
+    "Sebzeyi kavur: Donuk sebzeyi tavaya tek kat yay, kapak kapatma. 7–8 dakika, dakikada bir çevirerek kavur. Önce buğulanır, sonra su biter ve cızırtı kuruyup kenarlar kızarır. En iri parçayı ısır; ortası sıcak ve yumuşak olmalı. {tuz:1} tuz at, tabağa al.",
+    "Balığı pişir: Tavayı kâğıt havluyla sil, ateşi ortaya indir; köri yüksek ateşte yanar. Mezgiti koy, yağı üstünde olduğu için yağ ekleme. 3 dakika oynatma. Altında koyu sarı bir kabuk oluşur, kenarları beyazlaşır.",
+    "Çevir ve kontrol et: Geniş spatulayla bir kez çevir, 2 dakika daha pişir. En kalın yere çatal bastır; içi mat beyaz ve yaprak yaprak ayrılıyorsa pişmiştir (63 °C). Zerdeçal dışı sarartır, bu yüzden renge değil etin içine bak. Camsı yer varsa 1 dakika daha tut.",
+    "Limonla bitir: Ocağı kapat, sebzeyi balığın çevresine koy, {limon-suyu} limon suyunu üstlerine gezdir. Sebzeyi hafifçe karıştırıp tavanın dibindeki baharatı al. Sebzeyi tabağa yay, mezgiti kırmadan üstüne yerleştir ve sıcak ye."
+  ],
+  "puf": [
+    "Donuk sebzeyi soğuk tavaya koyma ve üst üste yığma. Kendi suyunda haşlanır, kızarmaz; tava küçükse iki seferde kavur.",
+    "Köri kabuğu kararmaya başladıysa ateşi kıs, balığı hemen çevir. İçi pişmediyse kapağı kapatıp kısık ateşte tamamla.",
+    "Körinin bazısı tuzlu ve acıdır. Paketi yeni açtıysan bir parmak ucu tat, tuzlu ise balığın tuzunu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

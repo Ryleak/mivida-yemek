@@ -25,11 +25,18 @@
     }
   ],
   "adimlar": [
-    "Füme hindiyi şerit, domatesi küçük küp doğra.",
-    "Yumurtaları bir çimdik tuzla 30 saniye, köpürene kadar çırp.",
-    "Yapışmaz tavayı orta ateşte yağla, yumurtayı dök, tavayı eğerek yay.",
-    "Altı tutunca, üstü hâlâ ıslakken hindiyi ve domatesi yarısına koy.",
-    "İkiye katla, kapağı kapat, 2 dakika kısık ateşte tut. İçi akışkan kalmamalı.",
-    "Tabağa kaydır."
+    "Domatesi ve fümeyi doğra: {domates} domatesi ikiye böl, çekirdekli sulu kısmını kaşıkla çıkarıp at. Etini 1 cm'lik küp doğra, kâğıt havluya koy. Sulu domates omletin ortasını ıslatır ve katlayınca akar. {hindi-fume} hindi fümeyi 1 cm eninde şerit kes.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kaba kır, {tuz:1} tuz ve {karabiber:0.5} karabiber at. Çatalla 30 saniye çırp; akın saydam iplikleri kalmasın, üstünde küçük kabarcıklar çıksın.",
+    "Fümeyi ısıt: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi} zeytinyağını yay. Fümeyi 30 saniye çevir, kenarları hafif renk alınca domatesin yanına, bir tabağa çıkar. Soğuk girerse omletin ortası pişmez.",
+    "Yumurtayı yay: Yumurtayı tavaya bir kerede dök. 20 saniye bekle, sonra tutan kenarları spatulayla ortaya çek, tavayı eğip akan yumurtayı açılan yere gönder. Bunu dört beş kez, 1 dakika boyunca yap.",
+    "İçini koy: Ateşi kısığa indir. Üstü hâlâ parlak ama artık akmıyorsa fümeyi ve domatesi bir yarısına yay. Kenardan 1 cm boş bırak, yoksa katlarken dökülür.",
+    "Katla, kapakta tamamla: Spatulayı boş yarının altına sok, dolu yarının üstüne kapat. Kapağı ört, kısık ateşte 2 dakika tut. Kat yerini aralayıp bak; içinde akışkan yumurta kalmamalı. Varsa 1 dakika daha beklet.",
+    "Tabağa al: Tavayı tabağa doğru eğ, omleti spatulayla iterek kaydır. 1 dakika beklet, içindeki buhar dağılıp yumurta toparlanır. Bir çatal ucuyla tadına bak, sonra bütün ye; ortası en sıcak yeridir."
+  ],
+  "puf": [
+    "Omletin altı kahverengi ve kuru oluyorsa ateş yüksektir. Bu omlet açık sarı kalır; ateşi bir kademe kıs, kapakta yarım dakika uzat.",
+    "Katlarken yırtılırsa sorun değil. Yırtığı alta getir; kapakta geçen iki dakikada yumurta sertleşip yarığı kapatır.",
+    "Füme zaten pişmiştir, uzun kızartma. Kurur ve tuzu keskinleşir.",
+    "Omlet bekleyince su salar, taze ye. Kalırsa dolapta 1 gün durur, kapaklı tavada kısık ateşte dumanı tütene kadar ısıtılır."
   ]
 }

@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, hindiyi ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Sebzeyi önce doğra: {marul} marulu yıka, kâğıt havluyla kurula, elinle lokmalık parçalara kopar. {domates} domatesi ve {salatalik} salatalığı yıkayıp 1,5 cm'lik küp kes. Hepsini servis kâsesine koy. Sebze hindiden önce doğranır ki tahta çiğ ete değmeden işi bitsin.",
+    "Sumaklı yoğurdu hazırla: {yogurt} yoğurdu {sumak} sumak ve {tuz:0.5} tuzla küçük bir kapta, akıcı olana kadar çırp. Dolaba kaldır.",
+    "Hindiyi doğra: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla her yanını kurula. Liflerin gidişine dik yönde 2,5 cm'lik küpler kes; boyuna kesilen hindi ağızda tel tel kalır. Bir kapta {zeytinyagi} zeytinyağı ve {tuz:1.5} tuzla karıştır; bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı üçgen dilimlere böl, tavaya yağsız ve tek sıra diz. Her yüzünü 1–2 dakika, benek benek kızarana kadar tut. Tabağa aralıklı yay, soğurken sertleşir.",
+    "Hindiyi kızart: Tavadaki kırıntıları kuru bir havluyla sil, ateşi orta-yükseğe al ve tavayı 1 dakika daha ısıt. Hindiyi birbirine değmeden diz; yağı üstünde olduğu için tavaya ayrıca yağ koyma. 3 dakika oynatma, altı altın rengi olunca çevir. 4–5 dakika daha, her yanı renk alana kadar pişir.",
+    "Baharatı ekle, kontrol et: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Ateşi kıs, {kirmizi-toz-biber} kırmızı toz biberi ve {kekik} kekiği serp, 30 saniye çevir. Tavayı ocaktan al, hindiyi 2 dakika beklet; suyu etin içinde kalır.",
+    "Kâseyi kur: Hindiyi sebzenin üstüne al, tavada kalan kırmızı yağı da üzerine akıt. Yoğurdu kaşıkla yanına bırak. Lavaşları kenara diz, kaşık yerine kullan; hemen ye ki kıtırlığı gitmesin."
+  ],
+  "puf": [
+    "Hindi göğsü neredeyse yağsızdır, 1–2 dakika fazlası bile kurutur. İlk kontrolü 7. dakikada yap, pişenleri tavadan al, irileri bırak.",
+    "Toz biber sona kalır, çünkü orta-yüksek ateşte birkaç dakikada kararıp acılaşır. Sonradan serpilince yağda açılır, rengi kırmızı kalır.",
+    "Hindi su salıp fokurduyorsa tava soğuktur ya da doludur. Ateşi yükselt, suyu uçana kadar dokunma; sonra kızarmaya başlar.",
+    "Artan hindi kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla, kapağı kapalı ve dumanı tütene kadar ısıt; lavaşı yerken kızart."
   ]
 }

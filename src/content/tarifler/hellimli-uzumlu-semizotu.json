@@ -1,7 +1,7 @@
 {
   "ad": "Tavada hellim, sıcak üzüm ve semizotu",
   "ozet": "Üzüm tavada çatlar, suyu sos olur.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "salata",
   "alet": "tava",
@@ -37,10 +37,17 @@
     }
   ],
   "adimlar": [
-    "Hellimi yarım santim dilimle, soğuk suda çalkala, kurula; fazla tuzu gider.",
-    "Semizotunu ve naneyi bol suda yıka, kurula, tabaklara böl. Üzümü yıka, ikiye kes, çekirdeği varsa çıkar.",
-    "Yapışmaz tavayı orta ateşte yağsız ısıt. Hellimi diz, her yüzünü 2 dakika, altın rengi olana kadar kızart, al.",
-    "Üzümü ve bademi aynı tavada 2 dakika çevir; üzüm yumuşayıp suyunu salsın. Limon suyunu kat, ateşi kapat.",
-    "Hellimi semizotunun üstüne koy, üzümü suyuyla dök, zeytinyağı gezdir. Hellim tuzludur, salataya tuz atma."
+    "Hellimi hazırla: {hellim} hellimi yarım santim kalınlığında dilimle. Dilimleri soğuk suda 20 saniye çalkala, fazla tuzu gitsin. Kâğıt havlunun üstüne diz, üstüne de havlu bastırıp kurula. Islak hellim tavada su salar, altın rengi kabuk tutmaz. Daha ince kesersen çevirirken kırılır.",
+    "Yeşilliği yıka: {semizotu} semizotunun kalın köklerini kes. Geniş kapta bol soğuk suyla çalkala, sudan kaldırarak al; dipte kum kalmayana kadar 2–3 kez yinele. {nane} nanenin yapraklarını ayır, yıka. İkisini temiz bezle kurula, semizotunu 4 cm'lik parçalara böl, iki tabağa yay.",
+    "Üzümü ayıkla: {uzum} üzümü yıka, saplarından ayır, kurula. Taneleri boydan ikiye kes, çekirdekliyse bıçağın ucuyla çıkar. Kesik yüz tavaya değince hem kızarır hem suyunu bırakır; bütün taneler patlayıp sıcak su sıçratır.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, bir damla su cızırdayıp yuvarlansın. Yağ koyma. Hellimin kendi yağı vardır, kuru tavada daha düzgün kızarır.",
+    "Hellimi kızart: Dilimleri aralarında boşluk bırakarak diz, sığmazsa iki seferde yap. 2 dakika oynatma; önce biraz su salar, su uçunca kızarır. Altı altın rengi olunca spatulayla çevir, öteki yüzünü 1–2 dakika tut. Hellim erimez, dışı kıtır içi yumuşak kalır. Bir tabağa al.",
+    "Bademi ve üzümü çevir: Aynı tavaya {badem} bademi at, 1 dakika karıştır; kokusu çıksın. Üzümü kesik yüzü alta gelecek biçimde ekle, 2 dakika pişir. Kabuğu buruşup suyunu bırakınca {limon-suyu} limon suyunu dök, dipteki tortuyu kazı ve ocağı kapat. Suyu uçup yapışırsa {su:15} su ekle.",
+    "Birleştir: Hellimi semizotunun üstüne diz. Üzümü, bademi ve tavadaki suyu üstüne dök, {zeytinyagi} zeytinyağını gezdir, naneyi elinle koparıp serp. Hellim tuzludur, tuz atma; {karabiber:0.5} karabiber yeter. Hellim sıcakken ye."
+  ],
+  "puf": [
+    "Hellim soğuyunca lastik gibi sertleşir. Yeşillik ve üzüm hazır olmadan hellimi tavaya koyma.",
+    "Hellim hâlâ çok tuzluysa dilimleri bir dahaki sefere 10 dakika soğuk suda beklet, sonra kurula.",
+    "Soğuyup sertleşen hellimi kuru tavada kısık ateşte her yüzü 1 dakika ısıt, yeniden yumuşar. Artanı dolapta 2 gün durur, semizotunu ise saklama."
   ]
 }

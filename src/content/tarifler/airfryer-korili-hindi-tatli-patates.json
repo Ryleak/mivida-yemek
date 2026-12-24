@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer körili hindi, tatlı patates",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 25,
+  "sure": 24,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra; daha küçük doğrarsan yanar.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tatlı patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 3 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Hindiyi ekle, üst üste gelmesin. 12 dakika daha pişir. Yarısında sepeti bir kez salla.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Tatlı patatesi doğra: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tatli-patates} tatlı patatesi yıka, soy, 2 cm'lik küpler kes. Sert olduğu için önce boyuna ikiye böl, düz yüzünü tahtaya oturt; bıçak kaymaz.",
+    "Yağla, sepete al: Küpleri kâğıt havluyla kurula, {zeytinyagi:6} zeytinyağı ve {tuz:1} tuzla karıştır. Sepete tek sıra yay, 190 derecede 5 dakika pişir. Hindiden geç yumuşadığı için önden girer. Kendi tatlısı 200 derecede yanar, içi pişmeden dışı kararır, ısıyı yükseltme.",
+    "Hindiyi kes: Patates pişerken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Köriyle kapla: {kori} köriyi, {zerdecal} zerdeçalı, {zeytinyagi:5} zeytinyağını, {limon-suyu} limon suyunu ve {tuz:1.5} tuzu karıştır. Köri yağda açılır, kuru serpilirse acı ve tozlu kalır. Hindiyi bula, beklemeden pişir. Zerdeçal tahtayı ve bezi boyar, kaşıkla karıştır.",
+    "Hindiyi ekle: Sepeti çek, patatesi salla, şeritleri aralara tek sıra yerleştir. 6 dakika pişir. Hindinin üstü matlaşır ve parlak sarıya döner.",
+    "Çevir, bitir: Hindiyi maşayla çevir, patatesi yeniden salla. 5 dakika daha pişir. Patatesin köşeleri karamel rengi, hindinin kenarı hafif kahverengi olmalı.",
+    "Kontrol et, beklet: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Köri eti sarıya boyar, renge değil akan suya bak. Patatese bıçak batır, ortasına hiç direnmeden girmeli; sertse hindiyi al, patatesi 3 dakika daha tut. Tabakta 2 dakika beklet, etin suyunu patatesin üstüne gezdir."
+  ],
+  "puf": [
+    "Tatlı patates bildiğin patates gibi çıtır olmaz, dışı karamelleşir, içi yumuşacık kalır. Çıtırlaşsın diye uzatırsan yanar.",
+    "Küpler 2 cm'den ufaksa köşeleri kömürleşir. Küçük doğradıysan patatesi hindiyle aynı anda koy.",
+    "Köri acı geldiyse yanmıştır. Bir dahaki sefere limon suyunu yarım kaşık artır; nem baharatı korur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 180 derecede 5 dakikada, ortası dumanı tütene kadar ısıt."
   ]
 }

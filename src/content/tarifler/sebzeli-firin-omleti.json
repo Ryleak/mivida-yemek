@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, fırın kabını yağla.",
-    "Biberi küçük doğra. Domatesi küp doğra, çekirdeğini ayır; omleti sulandırmasın.",
-    "Yumurta, süt ve bir tutam tuzu çırp.",
-    "Sebzeyi ve ufalanmış peyniri ekle, kaba dök.",
-    "22-25 dakika pişir. Ortası sallanmıyor ve bıçak temiz çıkıyorsa hazır.",
-    "5 dakika dinlendir, dilimle."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya koy. {zeytinyagi} zeytinyağını 20x20 cm'lik fırın kabının dibine ve kenarlarına fırçayla sür. Kap daha küçükse omlet kalınlaşır, ortası bu sürede pişmez.",
+    "Biberi önden yumuşat: {biber} yeşil biberin sapını ve çekirdeğini çıkar, yarım santimlik küp doğra. Yağlı kaba yay ve kabı ısınmakta olan fırına koy, 6 dakika kalsın. Çiğ biber yumurtanın içinde sert kalır; bu sürede hem biber yumuşar hem kap ısınır.",
+    "Domatesin suyunu al: {domates} domatesi yıka, dörde böl, sulu çekirdekli kısmını kaşıkla sıyır. Etini 1 cm'lik küp doğra, kâğıt havluya yayıp üstünden hafifçe bastır. Domatesin suyu omletin altında birikir ve dibini ıslatır.",
+    "Yumurtayı çırp: Bir kapta {yumurta} yumurtayı, {sut} sütü, {tuz:0.5} tuzu ve {karabiber:0.5} karabiberi çatalla 30 saniye çırp. Ak ile sarı birleşsin, köpürmesin. {beyaz-peynir} beyaz peyniri 1 cm'lik parçalara ufalayıp kat. Tuz azdır, gerisini peynir tamamlar.",
+    "Kapta birleştir: Kabı tutacakla çıkar. Domatesi biberin üstüne eşit dağıt, yumurtayı yavaşça dök. Peynir bir köşeye toplandıysa çatalla yay. Kap sıcak olduğu için kenardaki yumurta hemen tutmaya başlar, bu iyidir.",
+    "Pişir: Orta rafta 190 derecede 18–20 dakika pişir. İlk 15 dakika kapağı açma. Üstü kabarık ve açık altın rengi olmalı, kenarı kaptan ayrılmalı. Kabı oynat, ortası sallanmamalı; ortaya batırdığın bıçak akışkan yumurta olmadan çıkmalı (71 °C). Islaksa 3 dakika daha tut.",
+    "Dinlendir, dilimle: Kabı tezgâhta 3 dakika beklet. Kabaran omlet biraz iner ve sıkılaşır; hemen kesersen dilimin suyu akar. Kenarını bıçakla gevşet, dört kareye böl, spatulayla dipten kaldırıp kişi başı iki kare koy."
+  ],
+  "puf": [
+    "Dilimin altında su birikiyorsa domates iyi kurulanmamıştır ya da omlet fazla pişmiştir. Dilimi 1 dakika kâğıt havlunun üstünde tut, sonra tabağa al.",
+    "Üstü erken kızardı ama ortası sallanıyorsa folyoyu gevşekçe ört. Isıyı yükseltme; yumurta kenardan sertleşir, ortası yine geç kalır.",
+    "Beyaz peynirin çok tuzluysa dilimleyip 10 dakika suda beklet, kurulayıp ufala. O zaman tuzu sonda, tadına bakarak ayarla.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 2 gün içinde ye. 170 derece fırında 8 dakikada, ortası da dumanı tütene kadar ısıt."
   ]
 }

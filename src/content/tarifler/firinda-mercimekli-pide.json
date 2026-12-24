@@ -4,6 +4,7 @@
   "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "haslanmis-mercimek",
@@ -47,10 +48,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Mercimeği süz, durula, kurula, yarısını çatalla ez.",
-    "Kapya biberi ve soğanı çok ince kıy, sularını sık. Mercimek, salça, isot, zeytinyağı ve tuzla karıştır.",
-    "Pideyi yatay ikiye aç, kesik yüzleri üste gelsin. Harcı ince ve kenara kadar yay ki pidenin ucu yanmasın.",
-    "12-13 dakika, harcın üstü kuruyup pidenin kenarı çıtırlaşana kadar pişir.",
-    "Maydanozu limon suyuyla karıştırıp serp. Dilimle, yanında soğuk yoğurtla ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak, üstüne düz tepsiyi boş koy. Sıcak tepsiye oturan pidenin altı kıtırlaşır, harcın nemini taşır.",
+    "Mercimeği hazırla: {haslanmis-mercimek} haşlanmış mercimeği süz, soğuk suyla durula, kâğıt havluya yayıp kurula. Yarısını kâsede çatalla ez, yarısı bütün kalsın. Ezilen kısım harcı pideye yapıştırır, bütün taneler ağza gelir.",
+    "Sebzeyi kıy ve sık: {kapya-biber} kapya biberi çekirdeğinden ayır, {sogan} soğanı soy. İkisini 2–3 mm olana kadar bıçakla kıy ya da robotta üç dört kez bas. Avucunda sık, suyunu at. Harç fırında yalnız 12 dakika kalır; iri soğan çiğ kalır, sulu biber pideyi ıslatır.",
+    "Harcı yoğur: Sebzeyi mercimeğe ekle. {domates-salcasi} domates salçasını, {isot} isotu, {zeytinyagi} zeytinyağını, {tuz:3} tuzu ve {karabiber:1} karabiberi kat. Elinle 1 dakika yoğur; salça her yere dağılmalı, harç kaşıkla sürülecek kadar yumuşak olmalı. Kuruysa bir kaşık su ekle.",
+    "Pideyi kapla: {pide} pideyi yatay ikiye aç, kesik yüzleri üste getir. Harcı kaşığın tersiyle yarım santim kalınlığında, kenara kadar yay. Açık kalan kenar yanar, harcın kalın durduğu yer ıslak kalır.",
+    "Pişir: Pideleri sıcak tepsiye al, orta rafta 12–13 dakika pişir. Harcın üstü matlaşıp kurumalı, kenarları çıtırdamalı. Pidenin altını spatulayla kaldırıp bak, kahverengi benekler görmelisin. Kenar erken kararırsa üstüne gevşekçe folyo ört.",
+    "Maydanozla bitir: Bu arada {maydanoz} maydanozu yaprak yaprak ayır, iri kıy, çıkarmadan hemen önce {limon-suyu} limon suyuyla karıştır. Pideleri tahtada 1 dakika dinlendir, dilimle, maydanozu üstüne dağıt. {yogurt} yoğurdu soğuk soğuk yanına koy, isotun acısını alır."
+  ],
+  "puf": [
+    "Mercimeği kurulamak en önemli adımdır. Islak mercimek harcı sulandırır, pidenin ortası hamurlaşır.",
+    "Pide yumuşak kaldıysa tepsiden alıp doğrudan telin üstüne koy, 2 dakika daha tut; altı hava alınca kurur.",
+    "İsot koyu renklidir ve acısı geç gelir. Acı sevmiyorsan yarısını koy, rengi salça tamamlar.",
+    "Artan pideyi yoğurtsuz ve maydanozsuz sakla, dolapta 2 gün durur. 200 derecelik fırında 5 dakika ısıt."
   ]
 }

@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı galeta unu, sarımsak tozu, baharat ve tuzla yoğur, 8 küçük top yap.",
-    "Brokoliyi küçük çiçeklere ayır, yağ ve 1 kaşık suyla karıştır; su ucunun yanmasını önler.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Köfteleri 5 dakika pişir.",
-    "Brokoliyi ekle, salla, 6 dakika daha pişir. Köfte ortası pembe olmasın, limon sık."
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Bir kapta {galeta-unu} galeta unu, {su:15} su, {sarimsak-tozu} sarımsak tozu, {kofte-baharati} köfte baharatı ve {tuz:1.5} tuzla 2 dakika yoğur. Köfte baharatının paketinde tuz yazıyorsa ayrıca tuz atma.",
+    "Minik toplar yap: Elini ıslat, harçtan küçük parçalar koparıp 3,5 cm'lik toplar yuvarla. Küçük top hem çabuk pişer hem yassıltman gerekmez. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Brokoliyi ayır: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Bu sırada {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır. Sapının sert kabuğunu soy, içini yarım santim kalınlığında dilimle.",
+    "Brokoliyi yağla: Brokoliyi {zeytinyagi} zeytinyağı, {su:10} su ve {tuz:1} tuzla çiçeklerin arası parlayana kadar elinle karıştır. Yağ kızartır, su da ince uçların köfteden önce yanmasını önler.",
+    "Köfteyi başlat: Köfteleri sepete aralıklı koy, 190 derecede 3 dakika tek başına pişir. Dışı bozarıp sertleşir, brokoliyle karıştırınca dağılmaz.",
+    "Birlikte pişir: Brokoliyi köftelerin çevresine tek kat yay, 4 dakika pişir. Sepeti salla, köfteler yuvarlansın, 4 dakika daha pişir. Brokolinin uçları kahverengileşmeli, sapına bıçak hafif dirençle girmeli.",
+    "Kontrol et, limonla: En iri köfteyi ikiye böl; ortası pembe kalmamalı (71 °C). Kalmışsa brokoliyi al, köfteyi 2 dakika daha tut. Hepsini tabağa al, {limon} limonu üstüne sık. Limonu sepetteyken sıkma; brokolinin yeşili matlaşır."
+  ],
+  "puf": [
+    "Köfteler brokoliden önce girer, çünkü 190 derecede köfte 11, brokoli 8 dakika ister. Aynı anda koyarsan brokolinin uçları yanar.",
+    "Topların dışında çatlak kalırsa pişerken yarılır. Çatlağı ıslak parmağınla sıvazla, kapanır.",
+    "Brokoli kuru ve sert kaldıysa sepete bir kaşık su serpip 2 dakika daha çalıştır; buhar sapları yumuşatır.",
+    "Saklama: Köfte kapaklı kapta dolapta 3 gün durur. Brokoli bekleyince yumuşar, onu ertesi gün bitir."
   ]
 }

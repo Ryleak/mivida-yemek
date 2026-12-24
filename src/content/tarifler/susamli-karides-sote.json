@@ -1,7 +1,7 @@
 {
   "ad": "Susamlı karides sote",
-  "ozet": "On dört dakikada susamlı karides.",
-  "sure": 14,
+  "ozet": "Karides diri kalır, susam en son girer.",
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı ince dilimle, mantarı dörde böl. Çözülmüş temiz karidesi ayrı kapta kurula.",
-    "Yağlı tavada mantarı sotele. Suyunu çektiğinde kabağı 2–3 dakika ekle. Temiz tabağa çıkar.",
-    "Karidesleri tek sıra diz. İlk yüzünü 1–2 dakika sonra çevir.",
-    "Kalın kısmı sedef beyazı, opak ve sıkı olana kadar devam et.",
-    "Sebzeyi geri al, susamı ekleyip 30 saniye çevir. Hemen servis et."
+    "Karidesi kurula: {karides} ayıklanmış karidesi bir gece önceden dolapta çözdür; unuttuysan kapalı poşetle soğuk suda 20 dakikada çözülür, bu süre tarife dahil değildir. Yıkama. Sırtında siyah çizgi varsa bıçak ucuyla çek. Kâğıt havluya yayıp üstünden de bastır, pişene kadar dolapta tut. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {mantar} mantarı nemli havluyla sil, suya sokma, dörde böl. {kabak} kabağı yıka, boyuna ikiye kes, yarım santim kalınlığında yarım ay dilimle. Daha ince kesersen kabak tavada ezilir.",
+    "Susamı kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı yağsız tavaya at. 1–2 dakika, tavayı sallayarak, açık altın rengi olup kokusu çıkana kadar kavur. Hemen bir kaba boşalt; sıcak tavada kalırsa saniyeler içinde acılaşır. Tava da böylece ısınmış olur.",
+    "Mantarı kızart: Ateşi orta-yükseğe çıkar, {zeytinyagi:3} zeytinyağını ve mantarı koy. İlk 2 dakika dokunma, sonra 1–2 dakika çevir. Saldığı su bitip kesik yüzleri kızarınca tamamdır.",
+    "Kabağı ekle: Kabağı mantarın yanına at, 2 dakika çevir; kenarı sararsın ama ortası diri kalsın. {tuz:1} tuzu serp, bir kez karıştır, sebzeyi tabağa al. Tavada fazla durursa kabak sulanır ve karides haşlanır.",
+    "Karidesi pişir: Tava aynı ateşteyken {zeytinyagi:2} zeytinyağını koy, karidesleri tek sıra, aralıklı diz. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. 1,5–2 dakika oynatma; altı pembeleşip kenarı matlaşınca tek tek çevir, 1–1,5 dakika daha tut. Mat pembe ve C harfi gibi kıvrıksa pişmiştir; ortasında gri, saydam yer varsa 30 saniye bekle.",
+    "Birleştir: Sebzeyi tavaya döndür, susamı serp, 30 saniye çevir; susam kabağın nemine yapışır. Ocağı kapatıp hemen tabağa al. Karides sıcak tavada pişmeyi sürdürür, orada bırakırsan sertleşir."
+  ],
+  "puf": [
+    "Karides halka gibi tam kapandıysa fazla pişmiştir, geri dönüşü yoktur. Bir dahaki sefere ikinci yüzü yarım dakika kısa tut.",
+    "Bu ölçü tek kişiliktir. İki kişilik yaparken sebzeyi de karidesi de iki seferde pişir; kalabalık tava soğur, her şey suyunu salar.",
+    "Mantar kararmadan kızarsın istiyorsan tuzunu kabakla birlikte at. Erken tuz mantarın suyunu bir anda boşaltır.",
+    "Saklama: Kapaklı kapta dolapta en çok 1 gün durur. Kapaklı tavada, dumanı tütene kadar kısaca ısıt; uzun ısıtılan karides lastikleşir."
   ]
 }

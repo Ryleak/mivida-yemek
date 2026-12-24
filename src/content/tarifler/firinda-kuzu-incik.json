@@ -4,6 +4,7 @@
   "sure": 170,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kuzu-incik",
@@ -39,9 +40,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 160 dereceye ısıt. İncikleri kurula, tuzla. Fırına girebilen tencerede yağla her yanını 8 dakika kızart, kenara al.",
-    "Soğanları ve iri doğranmış havucu 4 dakika çevir. Salçayı ve sarımsağı 1 dakika kavur.",
-    "İncikleri geri koy, biberiye, defne ve 2 su bardağı sıcak suyu ekle. Kapağı ya da folyoyu sıkıca kapat.",
-    "140 dakika pişir, yarısında çevir. Et kemikten çatalla ayrılmıyorsa 20 dakika daha tut. Suyunu üstüne gezdir."
+    "Fırını ısıt, inciği hazırla: Fırını alt-üst ayarda 160 dereceye getir (fanlıda 140), rafı tencere sığacak kadar alta indir. {kuzu-incik} kuzu inciği dolaptan çıkar, yıkama, kâğıt havluyla kurula. {tuz:7} tuzu her yanına serp.",
+    "Sebzeyi hazırla: {arpacik-sogan} arpacık soğanı kaynar suda 1 dakika tut, soğuk sudan geçir; kabuğu parmağınla sıyrılır. Kök ucunu dipten kesme, dağılmasın. {havuc} havucu soy, 3 cm'lik parçalara böl; ufak kesersen iki saatte erir. {sarimsak} sarımsağı soy, ez.",
+    "İncikleri kızart: Kapaklı, fırına girebilen kalın tabanlı bir tencereyi (yaklaşık 28 cm, sapı plastik olmayan) orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca incikleri diz. Maşayla çevirerek 8–10 dakika, her yanı kahverengi olana kadar kızart. Sığmıyorsa ikişer ikişer yap. Tabağa al.",
+    "Sebzeyi çevir: Ateşi ortaya indir. Soğanı ve havucu aynı yağda 4 dakika, kenarları renk alana kadar çevir. Sarımsağı ve {domates-salcasi} domates salçasını ekle, 1 dakika karıştır; salça koyulaşır, çiğ kokusu gider.",
+    "Suyunu koy: {su:400} sıcak suyu dök, tencerenin dibindeki kahverengi tortuyu tahta kaşıkla kazı. {biberiye} biberiye, {defne} defne, {tuz:2} tuz ve {karabiber:1} karabiberi ekle. İncikleri biriken suyuyla geri koy; su etin yarısına gelmeli, üstünü örtmemeli. Kaynamaya bırak.",
+    "Fırında kapalı pişir: Kapağı kapat; kapağı gevşekse tencereyle kapak arasına folyo sıkıştır. Alt rafta 140 dakika pişir. 70. dakikada incikleri çevir, su yarıdan aza indiyse {su:100} sıcak su ekle. Et kemikten çekilir, kemiğin ucu görünür.",
+    "Yumuşaklığı dene: Çatalı ete batırıp çevir; et lif lif ayrılıp kemikten kopmalı. Direniyorsa kapağı kapat, 20 dakika daha tut. İncik kasları çok çalışan, sert bir parçadır; olmadan çıkarırsan sakız gibi çiğnenir.",
+    "Sosu toparla: İncikleri tabağa al. Tencereyi 2 dakika kıpırdatma, yüzeye çıkan yağı kaşıkla topla. Sos suluysa ocakta orta ateşte 3–4 dakika, kaşığın sırtını kaplayana kadar kaynat. Tadına bak, tuzunu şimdi tamamla. Defneyi çıkar.",
+    "Tabağa al: Havucu ve soğanı dört tabağa paylaştır, inciği üstüne koy. Sosu etin üstünden gezdir; kuru kalan yüzü yumuşatır."
+  ],
+  "puf": [
+    "Kızartmayı atlama. Kapalı tencerede et artık renk almaz; sosun koyu rengi ve tadı ilk 10 dakikadan gelir.",
+    "Fırına giren tenceren yoksa kızartmayı tavada yap, hepsini derin tepsiye aktar ve iki kat folyoyla sıkıca ört.",
+    "Bir gün önce pişirirsen daha lezzetli olur. Dolapta yağ üstte donar, kaşıkla kolayca alınır.",
+    "Saklama: Suyuyla birlikte kapaklı kapta dolapta 3 gün durur. Tencerede kısık ateşte, kapağı kapalı 15 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

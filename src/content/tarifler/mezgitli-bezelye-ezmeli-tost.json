@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte mezgit.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, mezgidi üstüne diz. Açık ya da kapalı servis et."
+    "Mezgidi kurula: {mezgit} mezgit filetosunu pişireceğin zaman dolaptan çıkar, yıkama. Donuksa geceden dolapta, süzgeçli bir kabın içinde çözdür; bıraktığı suyu dök. Mezgit çok su tutar: iki kat kâğıt havlunun arasına koy, avucunla hafifçe bastır, havlu ıslanınca yenile. Kılçık kaldıysa parmağınla bulup çek.",
+    "Bezelyeyi ez: {bezelye-konserve} konserve bezelyeyi süz, durula, kurula. {yogurt} yoğurdu, {kuru-nane} kuru naneyi, {limon-suyu:5} limon suyunu ve {tuz:0.5} tuzu ekleyip kâsede çatalla ez. Mezgidin kendi tadı hafiftir; ezmenin ekşisi ve nanesi onu öne çıkarır.",
+    "Ekmeği kızart: 28 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt, {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya yatır. Bir yüzü 2 dakikada, öbürü 1–2 dakikada altın rengi olur. Izgara teline ya da bardağa dayayıp beklet.",
+    "Balığı baharatla: Tava boşalınca mezgidin iki yüzüne {tuz:1.5} tuzu ve {karabiber} karabiberi serp. Bunu tavaya koymadan hemen önce yap; tuzlu bekleyen mezgit yeniden sulanır.",
+    "Tavada pişir: Ateşi orta-yükseğe al, {zeytinyagi} zeytinyağını koy, dalgalanınca filetoları aralıklı yatır. 3 dakika dokunma. Kenarı beyazlaşıp altı açık altın rengi olunca geniş spatulayı bütün boyuyla altına sok, tek harekette çevir.",
+    "Kontrol et: Ateşi ortaya indir, 1–2 dakika daha pişir. En kalın yerini çatalla arala; et bembeyaz ve mat olmalı, yaprak yaprak ayrılmalı (63 °C). Tavada su biriktiyse balığı kenara al, suyu kâğıt havluyla çektir. Ocağı kapat, {limon-suyu:10} limon suyunu üstüne gezdir.",
+    "Tostu kur: Ezmeyi ekmeklere sür. Mezgidi iri parçalara ayırıp ezmenin üstüne yatır, çatalın sırtıyla hafifçe bastır. Kapatırsan balık ezilir; açık bırak ve sıcakken ye."
+  ],
+  "puf": [
+    "Mezgit incedir ve kolay kırılır. Kırılırsa telaşlanma, zaten ekmeğe parça parça giriyor; yalnız küçük parçaları önce al.",
+    "Balık kızarmak yerine beyaz bir suyun içinde haşlanıyorsa iyi kurulanmamıştır. Suyu havluyla al, ateşi yükselt, 1 dakika daha tut.",
+    "Birden çok çevirme. Her çevirişte bir parça tavada kalır; tek çeviriş yeter.",
+    "Artan mezgit kapaklı kapta dolapta 1 gün durur. Ertesi gün soğuk olarak ezmeyle karıştırıp taze kızarmış ekmeğe sür."
   ]
 }

@@ -41,13 +41,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 4 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 16 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), raf ortada olsun. Kenarı en az 3 cm yüksek, küçük bir fırın kabı ya da tepsi seç; domatesin suyu içinde kalacak, ekmeği ona banacaksın.",
+    "Sebzeyi kes: {domates} domatesi yıka, sapının dibini çıkar, 2 cm kalınlığında dilimlere böl; ince dilim eriyip yok olur. {biber} yeşil biberi boyuna ikiye aç, çekirdeğini al. {zeytinyagi:4} zeytinyağı ve {tuz:1} tuzla karıştır, kabın kenarlarına yay.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka; ekmeği bu tahtada kesme.",
+    "Limonla, kekikle bula: Bir kâsede {zeytinyagi:7} zeytinyağı, {limon-suyu} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberi çırp. Tavuğu at, 30 saniye çevir. Beklemesi gerekmez. Tavuğu ve kâsede kalan sosu kabın ortasına, tek sıra dök.",
+    "Pişir: Isınan fırında 10 dakika pişir, tavukları çevir, biberin kabuklu yüzünü üste getir. 7–8 dakika daha pişir. Domatesin kenarı buruşup suyunu salmalı, biberin kabuğu kabarıp yer yer kararmalı.",
+    "Ekmeği ısıt: Son 3 dakikada {tam-bugday-ekmegi} tam buğday ekmeğini fırın telinin boş yerine koy. Dışı hafif çıtır, içi yumuşak kalsın; daha uzun durursa kurur, suyu çekmez.",
+    "Kontrol et, sofraya al: En iri küpü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. 2 dakika beklet, suyu koyulaşsın. Tavuğu ve sebzeyi tabağa al, kabın dibindeki limonlu suyu üstüne dök, ekmeği banarak ye."
+  ],
+  "puf": [
+    "Büyük tepside domatesin suyu yayılıp yanar, banacak sos kalmaz. Küçük kap burada özellikle iyidir.",
+    "Kabın dibi çok sulu kaldıysa tavuğu tabağa al, kabı fırında 3–4 dakika daha tut; su uçar, sos koyulaşır.",
+    "Kışın domates tatsız ve sert olur. Dilimleri tavuktan 5 dakika önce tek başına fırına ver, tadı yoğunlaşır.",
+    "Saklama: Tavuk ve sebze kapalı kapta dolapta 3 gün durur, dumanı tütene kadar ısıt. Ekmeği ayrı tut, içine koyarsan hamurlaşır."
   ]
 }

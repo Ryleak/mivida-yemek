@@ -1,7 +1,7 @@
 {
   "ad": "Ev usulü tavuk döner",
-  "ozet": "Rulo yap, dondur, ince kes.",
-  "sure": 25,
+  "ozet": "Rulo yap, 3–4 saat dondur, ince kes.",
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Yoğurt, salça, soğan suyu, baharatlar ve tuzu karıştır, ince açılmış but etine sür.",
-    "Etleri üst üste koyup streçle sıkı rulo yap, 3 saat dondur. Bu bekleme süreye dahil değil.",
-    "Ruloyu bıçakla kâğıt gibi dilimle. Çiğ etin değdiği tahtayı köpüklü sıcak suyla yıka.",
-    "Tavada yağı yüksek ateşte ısıt, dilimleri iki seferde, her seferinde 5-6 dakika, kenarları çıtırlaşana kadar kızart. Pembe yer kalmasın."
+    "Zamanı planla, sosu karıştır: Rulo dondurucuda en az 3 saat kalacak; sabahtan ya da bir gece önceden hazırla. {sogan} soğanı ince gözle rendele, avucunda sıkıp yalnız suyunu geniş bir kaba al, posayı at; tavada ilk yanan odur. {yogurt} yoğurdu, {domates-salcasi} domates salçasını, {kekik} kekiği, {kimyon} kimyonu, {kirmizi-toz-biber} kırmızı toz biberi ve {tuz:5} tuzu kat, pürüzsüz olana kadar çırp.",
+    "Eti aç: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kalın yerlerini bıçakla yandan yarıp kitap gibi aç, her parça 1 cm inceliğinde olsun. Sert beyaz sinirleri ve iri yağları kes. Açılan etleri sosa bula, her kıvrımına girsin.",
+    "Ruloyu sar: Tezgâha iki kat streç ser. Etleri uçları birbirinin üstüne binecek biçimde yan yana, düz bir tabaka hâlinde yay. Streçten tutarak sıkıca sar, 6–7 cm kalınlığında bir silindir yap. Streçin iki ucunu burup düğümle. İçinde boşluk kalırsa dilimler dağılır. Tezgâhı ve elini sıcak, köpüklü suyla yıka.",
+    "Dondur: Ruloyu düz bir tabakta dondurucuya koy, 3–4 saat beklet. Dışı sert olmalı ama parmağınla kuvvetli bastırınca hafifçe çökmeli; bıçak o zaman girer. Gece boyu kaldıysa taş gibidir; dilimlemeden önce buzdolabında 1–1,5 saat tut, tezgâhta çözdürme.",
+    "İnce dilimle: Streci soy, ruloyu tahtaya yatır. Uzun ve keskin bir bıçakla 2–3 milimlik dilimler kes, bıçağı bastırmadan ileri geri çek. Dilimler kıvrılır, bazısı parçalanır; dönerin görüntüsü zaten budur. Yarısını hemen dolaba koy, erirse yapışır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İlk yarıyı kızart: 28–30 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını yay, ateşi orta-yükseğe çıkar. İlk yarıyı ince bir tabaka hâlinde ser, 2 dakika dokunma. Sonra karıştırarak 3–4 dakika daha pişir. Et önce su bırakır; su uçup kenarlar kahverengi ve çıtır olunca tabağa al.",
+    "İkinci yarıyı kızart: Tavaya {zeytinyagi:4} zeytinyağını koy, dolaptaki dilimleri aynı biçimde 5–6 dakika kızart. En kalın dilimi ortadan ayır; içi beyaz, suyu berrak olmalı, pembe yer kalmamalı (74 °C).",
+    "Birleştir, tabağa al: İlk yarıyı tavaya geri koy, 30 saniye çevirip ısıt ve ocağı kapat. Tavanın dibindeki kızarık kırıntıları kaşıkla topla, etin üstüne serp. Döner ince olduğu için çabuk soğur; ısıtılmış tabaklara yayıp hemen ye."
+  ],
+  "puf": [
+    "Tavaya hepsini birden atarsan et suyunda haşlanır, kenarı çıtırlaşmaz. Su birikirse ateşi yükselt ve su bitene kadar karıştırma.",
+    "Daha önce dondurulup çözülmüş tavukla rulo yapma. Çiğ tavuk ikinci kez dondurulmaz; paketin üstünde yazar, taze olanı al.",
+    "Rulo dilimlenirken dağılıyorsa yeterli sertlikte değildir. Yarım saat daha dondur, sonra kesmeye devam et.",
+    "Saklama: Çiğ rulo dondurucuda 1 ay durur, bir kısmını kesip kalanı hemen geri koyabilirsin. Pişen döner dolapta 3 gün dayanır; kuru tavada dumanı tütene kadar ısıt."
   ]
 }

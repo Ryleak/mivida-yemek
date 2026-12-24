@@ -4,6 +4,8 @@
   "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Karabuğdayı yıka. İki katı su ve bir tutam tuzla kaynat, kapağı kapalı kısık ateşte 15 dakika pişir.",
-    "Tavuğu streç arasında 1,5 cm kalınlığa döv. Ezilmiş sarımsak, limon suyu, kekik, karabiber ve tuzla ov. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
-    "Yapışmaz tavayı orta ateşte ısıt, tavuğu yağsız koy, iki yüzünü 6-7'şer dakika pişir.",
-    "En kalın yerini kes: içi bembeyaz olmalı. 3 dakika dinlendir.",
-    "Dilimleyip pilavın üstüne koy."
+    "Karabuğdayı ocağa koy: {karabugday} karabuğdayı süzgeçte soğuk suyla yıka, süz. Kapaklı en küçük tencereye al, {su:140} sıcak su ve {tuz:0.5} tuz ekle. Orta ateşte kaynayınca kapağı kapat, en kısık ateşte 13–15 dakika pişir. Islatmak gerekmez, tane hızlı su çeker.",
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Streç arasına koy, küçük bir tencerenin tabanıyla 1,5 cm kalınlığa kadar döv. İki yüzünü {kekik} kekik, {karabiber} karabiber ve {tuz:1.5} tuzla ov. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Limonlu suyu hazırla: {sarimsak} sarımsağı ez. {limon} limonu bir fincana sık, çekirdeğini al, sarımsağı ve {su:30} suyu ekle. Sarımsağı tavuğa sürme; yağsız tavada ilk o yanar ve eti acılaştırır.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Yağ koymayacaksın, bu yüzden tavanın kaplaması sağlam olmalı; çelik ya da döküm tavada göğüs yapışır.",
+    "Tavuğu pişir: Göğsü tavaya yatır, orta ateşte 5–6 dakika oynatma. Altı altın rengi olup kenarı yarıya kadar beyazlayınca çevir, öteki yüzü de 5 dakika pişir. En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut.",
+    "Karabuğdayı demle: Tencereye bak; su çekilmiş, tanelerin ucu açılmış olmalı. Ocağı kapat, kapağı kapalı 5 dakika beklet. Dipte su kaldıysa kapağı aç, kısık ateşte 1–2 dakika uçur. Diri kaldıysa 2 kaşık sıcak su ekle, 3 dakika daha pişir.",
+    "Tavada sos yap: Ateşi kısığa indir, limonlu suyu tavuğun çevresine dök. 30–40 saniye kaynat, tavuğu bir kez çevir; tavadaki kızarık iz çözülür, sarımsağın çiğliği gider. Ocağı kapat, tavuğu 3 dakika dinlendir.",
+    "Tabağı kur: Karabuğdayı çatalla havalandırıp tabağa yay. Tavuğu liflerine dik yönde 1 cm dilimle, üstüne diz. Tavadaki limonlu suyu ikisinin de üstüne gezdir; yağsız pilavın nemi bundan gelir."
   ],
-  "alet": "tava",
-  "bulasik": 2
+  "puf": [
+    "Karabuğdayı pişerken karıştırma. Dış nişastası çözülür, tane tane pilav yerine lapa olur.",
+    "Tencere büyükse su tabana yayılıp çabuk uçar. Bir kişilik pilavda küçük tencere, sıkı kapak önemlidir.",
+    "Yağsız tavada yüksek ateş göğsü dışından kurutur. Tavuk renk almıyorsa ateşi yükseltme, bir dakika daha bekle.",
+    "Saklama: Pilavı ve tavuğu ayrı kaplarda dolaba koy; pilav 2 gün, tavuk 3 gün durur. Üstüne 1–2 kaşık su serp, dumanı tütene kadar ısıt."
+  ]
 }

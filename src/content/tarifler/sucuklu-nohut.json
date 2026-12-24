@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Sucuğun zarını soy, ince halka doğra. Soğanı ince doğra. Nohudu süz.",
-    "Tavayı orta ateşte ısıt, sucuğu yağsız koy, 3 dakika kendi yağını salana kadar çevir.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Nohudu ve yarım su bardağı sıcak suyu ekle.",
-    "Kapağı kapalı, kısık ateşte 10 dakika pişir. Sucuk tuzlu olduğu için tuzu tadarak ekle."
+    "Malzemeyi hazırla: {sucuk} sucuğun zarını soy, yarım santim kalınlığında halkalar kes, her halkayı ikiye böl. {sogan} soğanı yarım santimden küçük küp doğra. {haslanmis-nohut} haşlanmış nohudu süz, köpüğü bitene kadar soğuk suda durula, süzgeçte bırak.",
+    "Sucuğun yağını çıkar: 26 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1 dakika ısıt, sucuğu yağsız yay. 2–3 dakika çevirerek kızart; kenarları hafif kıvrılıp turuncu yağı tabana yayılınca dur. Parçalar bu yemekte tavada kalır, nohuda tat verir.",
+    "Soğanı yumuşat: Soğanı sucuğun yanına ekle, ateşi orta-kısığa indir. 4 dakika, soğan şeffaflaşana kadar karıştır. Sucuk kararmaya başlarsa 1 yemek kaşığı su damlat, tava bir anda serinler.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını ekle, 1 dakika karıştır. Çiğ kokusu gidip yağ kırmızıya dönünce sıradaki adıma geç. Salça dibe yapışırsa acı tat verir, elin tavadan ayrılmasın.",
+    "Nohudu ekle: Nohudu ve {su:150} sıcak suyu koy, {karabiber:0.5} karabiberi serp. Su nohudun yarısına gelir, üstünü örtmez. Dipteki tortuyu tahta kaşıkla kazı, ateşi yükselt ve kaynamasını bekle.",
+    "Kısık ateşte pişir: Kapağı kapat, kısık ateşte 10 dakika pişir. Beşinci dakikada bir kez karıştır, birkaç nohudu kaşığın sırtıyla ezip suya kat. Nohut sucuğun tadını bu sürede çeker, ezilen taneler sosu koyulaştırır.",
+    "Kıvamına bak: Kapağı aç; sos nohudu parlak bir tabaka gibi sarmalı. Suluysa açıkta 1–2 dakika kaynat, kuruysa 2 kaşık sıcak su ekle. Tuzuna şimdi bak, sucuk ve salça çoğu zaman yeter. Ocağı kapat, 2 dakika bekletip sosuyla iki tabağa al."
+  ],
+  "puf": [
+    "Sucuğu yüksek ateşte kızartırsan dışı kararır, yağı içinde kalır. Orta ateş yağı ağır ağır çıkarır, soğan da o yağda pişer.",
+    "Nohut evde haşlandıysa kutu nohuttan daha az tuzludur. O zaman bir tutam tuz gerekebilir; önce tadına bak.",
+    "Yemek bekledikçe nohut suyu çeker. Sonradan yiyeceksen ocaktan biraz sulu al.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ertesi gün tadı oturur. 3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

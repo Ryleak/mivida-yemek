@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 5,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "hurma",
@@ -19,10 +20,18 @@
     }
   ],
   "adimlar": [
-    "Hurmaların çekirdeğini çıkar. Kuruysa 10 dakika sıcak suda beklet, süz.",
-    "Bademi robotta iri kum kıvamına gelene kadar çek.",
-    "Hurmayı ve kakaoyu ekle, yapışkan bir hamur olana kadar çek.",
-    "Islak elle lokma büyüklüğünde toplar yuvarla.",
-    "Dolapta 30 dakika sertleştir; kapalı kapta 1 hafta durur."
+    "Hurmayı ayıkla: {hurma} hurmayı boyuna yar, çekirdeğini ve ucundaki sert sapı çıkar. Her birinin içine bak; koyu toz ya da küf varsa o hurmayı at. Atlanan tek bir çekirdek rondonun bıçağını bozar, bu yüzden sayarak ayıkla.",
+    "Yumuşaklığına bak: Hurmayı parmağınla bastır. Kolayca eziliyorsa ıslatma. Sert ve kuruysa bir kâsede, üstünü örtecek {su:200} sıcak suda 5 dakika beklet. Süz, avucunda sıkıp kâğıt havluyla kurula; kalan su topları cıvık yapar.",
+    "Bademi çek: Hurma beklerken {badem} bademi rondoda (mutfak robotunda) 8–10 kısa basışla iri kum gibi yap. En iri parça 3–4 milimetre olsun, ısırınca çıtırdasın. Sürekli çalıştırırsan badem yağını salar, ezmeye döner.",
+    "Kakaoyu karıştır: {kakao} kakaoyu bademin üstüne serp, kapağı kapatıp iki kez bas. Kakao kuru bademe dağılırsa hamurda topaklanmaz, her top aynı renkte olur.",
+    "Hamuru topla: Hurmayı tek yığın değil, dört beş yere dağıtarak ekle. 1–2 dakika çek, bir kez durdurup kenarları sıyır. Önce koyu kırıntı olur, sonra bıçağın çevresinde top gibi toplanır. Bir parçasını iki parmağınla sık; dağılmıyorsa hazırdır.",
+    "Yuvarla: Hamuru tahtada on eş parçaya böl. Elini soğuk suyla ıslat, parçayı avucunda iki kez sık, sonra yuvarla; 3 cm çapında toplar olur. İki topta bir elini yeniden ıslat, hurma yapışkandır.",
+    "Ye ya da soğut: Toplar hemen yenir, bu hâlde yumuşaktır. Daha sıkı istersen kapaklı kaba birbirine değmeden diz, dolapta 30 dakika tut. Bir porsiyon iki toptur."
+  ],
+  "puf": [
+    "Hamur kırıntı hâlinde kalıyorsa hurma kurudur. 1 tatlı kaşığı ılık su gezdir, 10 saniye çek; olmazsa bir kez daha yinele.",
+    "Rondo zorlanıp ısınıyorsa durdur. Hamuru çatalla parçala, 2 dakika beklet, yarısını çıkarıp iki seferde çek.",
+    "Hamur cıvık olduysa hurma sulu kalmıştır. Dolapta 20 dakika tut, sonra yuvarla; soğuyunca hurmanın şekeri sertleşir.",
+    "Saklama: Kapaklı kapta dolapta 1 hafta, dondurucuda 2 ay durur. Donuk hâlde de yenir; taşlaşmaz, çiğnenir kıvamda kalır."
   ]
 }

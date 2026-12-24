@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Ton balığını brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Brokoliyi küçük böl: {brokoli} brokoliyi yıka, 2 cm'lik küçük çiçeklere ayır, sapını soyup ince dilimle. Çiçek küçük olursa birkaç dakikada pişer; iri kalırsa dışı yumuşar, sapı sert kalır.",
+    "Bademi kavur: 26–28 cm'lik kapaklı tavayı orta ateşte ısıt, {badem} bademi yağsız koy. 2–3 dakika sallayarak kavur, kokusu çıkınca tahtaya al.",
+    "Brokoliyi buharla: Aynı tavaya brokoliyi, {su:50} sıcak suyu ve {tuz:1} tuzu koy. Kapağı kapat, orta-yüksek ateşte 3–4 dakika pişir. Rengi canlı yeşil olmalı, sapına bıçak ucu hafif dirençle girmeli.",
+    "Balığı hazırla: Brokoli pişerken {ton-baligi} ton balığını süzgeçte kaşıkla bastırıp süz. Bir kâsede iri lokmalara ayır; {limon-suyu:10} limon suyu ve {karabiber} karabiberle iki kez çevir. {sarimsak} sarımsağı ince kıy, bademi iri kır.",
+    "Sarımsağı çevir: Kapağı aç, kalan suyu 1 dakikada uçur. Ateşi ortaya al, {zeytinyagi} zeytinyağını, sarımsağı ve {pul-biber} pul biberi ekle. 1 dakika, sarımsak sararana kadar çevir.",
+    "Balığı ısıt: Ocağı kapat. Ton balığını brokolinin üstüne yay, bir kez alttan üste çevir ve kapağı kapatıp 1 dakika beklet. Tavanın kalan ısısı yeter; konserve balık zaten pişmiştir, ateşte kalırsa kurur ve ufalanır.",
+    "Bitir: {limon-suyu:8} limon suyunu gezdir, tadına bak. Ton balığı tuzlu olduğu için çoğu zaman tuz istemez. Tabağa al, bademi üstüne serp, tavanın dibindeki limonlu yağı kaşıkla üstüne dök."
+  ],
+  "puf": [
+    "Ton balığı toz gibi dağıldıysa çok karıştırılmıştır. Son çevirmeyi spatulayla, tek hareketle yap; iri parça hem doyurur hem kurumaz.",
+    "Yağdaki konserveyi kullanıyorsan bir kaşık yağını ayır, sarımsağı zeytinyağı yerine onunla çevir.",
+    "Brokoli yumuşayıp koyu yeşile döndüyse fazla pişmiştir. Kapağı hemen aç, tabağa yay; buharı kaçınca pişmesi durur.",
+    "Soğuk da yenir: kapaklı kapta dolapta 1–2 gün durur, işe götürmeye uygundur. Bademi ayrı bir kapta taşı."
   ]
 }

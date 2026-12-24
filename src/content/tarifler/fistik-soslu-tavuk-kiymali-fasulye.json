@@ -1,7 +1,7 @@
 {
   "ad": "Fıstık soslu tavuk kıyma ve taze fasulye",
   "ozet": "Fasulye önce buharda yumuşar, sonra kızarır.",
-  "sure": 25,
+  "sure": 26,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyenin uçlarını al, 3 santim boyunda verev kes. Biberi şerit doğra, sarımsağı ez.",
-    "Fıstık ezmesini, soya sosunu, limon suyunu ve 60 ml sıcak suyu kapta pürüzsüz olana kadar çırp.",
-    "Fasulyeyi 80 ml suyla tavaya koy, kapağı kapalı 7 dakika pişir. Kapağı aç, suyu uçunca tabağa al.",
-    "Yağı ısıt, tavuk kıymayı ezerek 7 dakika kavur; hiç pembe parça kalmasın. Biberi ve sarımsağı ekle, 1 dakika çevir.",
-    "Fasulyeyi ve sosu kat, 1 dakika, sos koyulana kadar karıştır. Soya sosu tuzludur, tuz ekleme."
+    "Fasulyeyi ayıkla: {taze-fasulye} taze fasulyeyi yıka. Demet hâlinde hizala, iki ucunu birden kes; yanında ip geliyorsa çekip çıkar. 3 cm'lik parçalara eğik kes. Eğik kesilen yüz geniştir, sosu tutar.",
+    "Fasulyeyi buharla: Fasulyeyi 28 cm'lik kapaklı tavaya koy, {su:80} suyu ve {tuz:1} tuzu ekle. Orta ateşte ısıt; su kaynayınca kapağı kapat, 8 dakika pişir. Taze fasulye çiğ yenmez, bu buhar onu yumuşatır. Çatal batmalı ama fasulye ezilmemeli.",
+    "Biberi ve sosu hazırla: Fasulye pişerken {kapya-biber} kapya biberin çekirdeğini ayır, yarım santimlik şeritler kes, {sarimsak} sarımsağı ez. Bir kâsede {fistik-ezmesi} fıstık ezmesini, {soya-sosu} soya sosunu, {limon-suyu} limon suyunu ve {su:60} sıcak suyu çırp. Karışım önce kesilmiş gibi durur; çırpmayı sürdür, 1 dakikada pürüzsüzleşir.",
+    "Fasulyeyi kızart: Kapağı aç, ateşi orta-yükseğe çıkar. Kalan su uçunca 2 dakika daha çevir; kabukta kahverengi benekler çıksın. Tabağa al. Bir tanesini tat, sertse {su:30} su ekleyip kapağı kapalı 2 dakika daha tut.",
+    "Kıymayı kavur: Aynı tavaya {zeytinyagi} zeytinyağını koy, 20 saniye ısıt. {tavuk-kiyma} tavuk kıymasını dolaptan o anda çıkar, tavaya yay, 2 dakika dokunma. Sonra kaşıkla ufalayarak 5 dakika kavur. Suyu uçmalı, hiç pembe parça kalmamalı (74 °C). Kıymaya değen kaşığı ve elini yıka.",
+    "Biberi ve sarımsağı ekle: Ateşi ortaya indir. Biberi at, 1–2 dakika çevir; parlasın ama diri kalsın. Sarımsağı ekle, 30 saniye kokusu çıkana kadar karıştır.",
+    "Sosla birleştir: Fasulyeyi geri koy, sosu dök. 1 dakika, sürekli karıştırarak ısıt; sos koyulaşıp parçaları sarınca ocağı kapat. Fıstık ezmesi hızlı koyulur; macun gibi olursa 2 kaşık sıcak su kat. Soya sosu tuzlu olduğu için tuz ekleme, iki derin tabağa böl."
+  ],
+  "puf": [
+    "Sosu kaynatma. Fıstık ezmesi yüksek ateşte yağını salar, sos pütürlenir; ocaktan alıp 1–2 kaşık sıcak suyla çırparsan toparlanır.",
+    "Fasulyenin buharda yumuşaması şart, kızarması tat içindir. Yaşlı ve kalın fasulyede buhar süresini 10–12 dakikaya çıkar.",
+    "Fıstık ezmesinin katkısız ve tuzsuz olanını seç. Tatlı olanla sos ağırlaşır; o zaman limon suyunu biraz daha artır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Sos dolapta donuk görünür; 3 kaşık suyla, kısık ateşte, dumanı tütene kadar ısıtınca açılır."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde kıyma.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, kıymayı üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. {ince-bulgur} ince bulguru yıkamadan kâseye koy, {tuz:1} tuz ekle. {su:60} kaynar suyu gezdirerek dök, karıştırıp üstünü tabakla kapat. 10–12 dakika açma. Bulgur suyu çekerken kıyma kavrulacak.",
+    "Sebzeleri doğra: {havuc} havucu soy, ince rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, kalın saplarını atıp ince kıy. Üçünü ayrı ayrı beklet; kâseye farklı zamanda girecekler.",
+    "Tavayı ısıt: 28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt, su damlası yuvarlanınca {zeytinyagi} zeytinyağını koyup yay. Ateşi orta-yükseğe al. Soğuk tavaya giren kıyma suyunu bırakır, gri kalır.",
+    "Kıymayı kızart: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya ince bir kat yay. 2 dakika dokunma, altı kahverengi olsun. Tahta kaşıkla küçük tanelere ayır, 4–5 dakika çevirerek kavur. Suyu bitip cızırtı başlamalı, içinde pembe tane kalmamalı (71 °C).",
+    "Baharatı kat: Ateşi ortaya indir. {kimyon} kimyonu, {karabiber} karabiberi ve {tuz:1} tuzu serp, 30 saniye çevir; koku açılınca kıymayı tavanın bir yanına topla.",
+    "Salçayı kavur: Boşalan yere {domates-salcasi} domates salçasını koy, 1 dakika kaşığın arkasıyla ezerek kavur; kıymanın yağıyla parlar, rengi koyulaşır. {su:15} sıcak suyu salçanın üstüne dök. Kıymanın üçte birini salçaya karıştır, kalanını kuru hâliyle tabağa al.",
+    "Kısırı karıştır: Bulguru çatalla kabart. Salçalı kıymayı ve {nar-eksisi} nar ekşisini ekle, beyaz tane kalmayana kadar 1–2 dakika karıştır. Havucu kat. Ilıyınca salatalığı ve maydanozu ekle. Bulgur dişe sert geliyorsa bir kaşık sıcak suyla 3 dakika daha kapalı beklet.",
+    "Tabağa kur: Tadına bak, tuzu düzelt. Kısırı tabağa yay, ayırdığın kıymayı üstüne serp. Ilıkken ye; soğuyunca kıymanın yağı donuklaşır, tadı azalır."
+  ],
+  "puf": [
+    "Kıymanın bir kısmı kısıra karışınca bulgur et suyunu içer, üstte kalan ise kavrulmuş ve kuru durur. İkisi aynı tabakta iki ayrı doku verir.",
+    "Kıyma su salıp haşlanıyorsa ateşi yükselt, kapağı açık tut, su uçana kadar karıştırma. Kızarma ancak su bitince başlar.",
+    "Bu kısırda ekşiyi yalnız nar ekşisi verir. Bulgur sıcakken eklersen içine işler, soğukken eklersen yüzeyde kalır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kıymalı olduğu için soğuk değil, tavada dumanı tütene kadar ısıtıp ye; salatalığı sonradan ekle."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 14,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-mercimek",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Konserve yeşil mercimeği süz, durula, suyu tamamen aksın. Körpe ıspanağı birkaç su yıka, iyice kurula.",
-    "Portakalın kabuğunu beyazıyla birlikte bıçakla al, kalın yarım halkalar kes. Tahtaya akan suyu kaseye topla.",
-    "Portakal suyuna hardal, zeytinyağı, sumak ve tuz ekleyip çırp.",
-    "Kırmızı soğanı çok ince dilimle. Mercimekle birlikte sosa kat, 3 dakika beklet.",
-    "Ispanağı ve portakalı ekleyip bir kez altüst et. Fındığı kırıp üstüne serp."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece boşalt (yazan miktar süzülmüş hâlidir), suyu berrak akana kadar soğuk suda durula. Avucunla bastırma, taneler ezilir. Süzgeci bir kâsenin üstüne koy, sen öbür işleri yaparken süzülsün.",
+    "Ispanağı yıka: {ispanak} ıspanağı bol soğuk suda çalkala, elinle sudan çıkar, suyu değiştir; dipte kum kalmayana kadar 2–3 kez yinele. Kalın saplarını kopar. Çiğ yeneceği için körpe, küçük yapraklı olanı seç. Temiz bir bezin arasında kurula.",
+    "Portakalı soy: {portakal} portakalın iki ucunu kes, dik oturt. Bıçağı yukarıdan aşağı indirerek kabuğu beyazıyla birlikte al; beyaz kısım acıdır. Etini 1 cm kalınlığında yarım halkalar kes, çekirdeğini ayıkla. Tahtaya akan suyu dökme, sosa girecek.",
+    "Sosu çırp: Geniş salata kabına portakalın biriken suyunu, {hardal} hardalı, {sumak} sumağı, {tuz:2} tuzu ve {karabiber:0.5} karabiberi koy. {zeytinyagi} zeytinyağını dökerken çatalla çırp. Hardal yağı suya bağlar, sos hafif koyulaşır.",
+    "Soğanı ve mercimeği beklet: {kirmizi-sogan} kırmızı soğanı kâğıt gibi ince yarım ay dilimle, mercimekle birlikte sosa kat. 3 dakika beklet. Soğanın keskinliği azalır, mercimek de tadı içine çeker; yaprakla aynı anda girerse tatsız kalır.",
+    "Fındığı kır: Beklerken {findik} fındığı tahtaya yay, geniş bıçağın yanıyla bastırıp iri iri kır. Toz olursa sosu çeker, çıtırtısı kalmaz.",
+    "Birleştir: Ispanağı ve portakalı kaba ekle, iki elinle alttan üste 3–4 kez çevir; çok karıştırırsan portakal dağılır. İki tabağa paylaştır, mercimek dipte kaldıysa kaşıkla üstüne al. Fındığı serp ve hemen ye."
+  ],
+  "puf": [
+    "Tahtada portakal suyu birikmediyse ayırdığın kabukta kalan eti avucunda sık; sosa 1–2 kaşık su gerekir.",
+    "Ispanak sosla 10 dakikada söner. Misafir bekliyorsan mercimeği sosla, yaprağı ve portakalı sofraya otururken kat.",
+    "Mercimek ezik ve bulanıksa az durulanmıştır. Bir kez daha soğuk sudan geçir, süzgeçte 5 dakika tut.",
+    "Saklama: Soslu mercimek ve soğan yapraksız hâliyle kapaklı kapta dolapta 2 gün durur. Kalanını o gün ekle."
   ]
 }

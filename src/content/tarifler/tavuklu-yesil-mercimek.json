@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu yeşil mercimek",
   "ozet": "Protein ve lif bir arada.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kusbasi",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Mercimeği yıka, 10 dakika haşla, suyunu dök; rengi ve tadı açılır.",
-    "Tencerede yağla kurulanmış tavuğu 5 dakika kızart. Soğan ve havucu ekle, 4 dakika çevir.",
-    "Salça ve kimyonu 1 dakika kavur. Mercimeği, 3 su bardağı sıcak suyu ve tuzu koy.",
-    "Kapağı kapat, kısık ateşte 20 dakika, mercimek yumuşayana kadar pişir. Limonla ye."
+    "Mercimeği ön haşla: Isıtıcıda su kaynat. {yesil-mercimek} yeşil mercimeği taşına bakıp yıka. Orta boy tencerede {su:900} sıcak suyla kaynat, orta ateşte 10 dakika haşla, süz. Bu ilk su koyu ve buruktur; dökünce yemeğin rengi ve tadı açılır. Önceden ıslatmak gerekmez.",
+    "Sebzeyi doğra: Mercimek haşlanırken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {havuc} havucu soy, 1 cm'lik küp yap. {limon} limonu dilimle, sofraya ayır.",
+    "Tavuğu kurula: {tavuk-kusbasi} tavuk kuşbaşını dolaptan pişireceğin anda çıkar, yıkama. Kâğıt havluyla kurula, 3 cm'den iri parçaları ikiye böl. Çiğ tavuğun değdiği yeri ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma, çevirip 3 dakika daha kızart. Tabağa al; mercimek yumuşamaya yakın geri girecek.",
+    "Soğanı ve havucu çevir: Ateşi ortaya indir, soğanı ve havucu ekle. 4 dakika, soğan şeffaflaşana kadar karıştır, dipteki tortuyu kazı. {domates-salcasi} domates salçasını koy, 1 dakika ez. {kimyon} kimyonu at, 30 saniye çevir.",
+    "Mercimekle pişir: Süzülmüş mercimeği ve {su:600} sıcak suyu ekle. Kaynayınca ateşi kısığa al, kapağı kapat, 14 dakika pişir. Mercimek dağılmasın diye en çok iki kez karıştır.",
+    "Tavuğu geri koy: Tavuğu biriken suyuyla ekle, {tuz:6} tuzu ve {karabiber:1} karabiberi at. Kapak kapalı 7 dakika daha pişir. Bir mercimeği iki parmağın arasında ez; kolay ezilmeli ama kabuğu dağılmamalı. En iri tavuğu kes, içi beyaz, suyu berrak olsun (74 °C).",
+    "Kıvamına bak: Suyu, malzemenin yarısına kadar gelmeli. Çoksa kapağı açıp 2–3 dakika kaynat, azsa yarım çay bardağı sıcak su kat. Ocağı kapat, 3 dakika beklet. Çukur tabağa al, limonu yerken üstüne sık."
+  ],
+  "puf": [
+    "Tuzu sona bırakmanın nedeni mercimeğin kabuğudur. Baştan tuzlanan mercimek geç yumuşar.",
+    "Eski mercimek 10 dakika daha isteyebilir. Mercimek sertken tavuğu koyma; önce mercimek yumuşasın, sonra tavuğu ekle.",
+    "Limonu tencereye değil tabağa sık. Kaynayan limon acılaşır, tabakta ferah kalır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, bekledikçe koyulaşır. Biraz suyla, dumanı tütene kadar ısıt."
   ]
 }

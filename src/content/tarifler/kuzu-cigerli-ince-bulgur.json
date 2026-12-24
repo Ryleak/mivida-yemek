@@ -1,7 +1,7 @@
 {
   "ad": "Kuzu ciğerli üzümlü bulgur",
   "ozet": "İç pilav tadı, tek tavada.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerin zarını al, 1 santimlik küpler doğra, kurula. Taze soğanı ve dereotunu ince kıy.",
-    "Tavada zeytinyağını iyice ısıt. Ciğeri yüksek ateşte 4 dakika çevir; kesince pembelik kalmasın. Tabağa al, tuzla.",
-    "Aynı tavada tereyağıyla taze soğanı 2 dakika, salçayı 1 dakika kavur. Bulguru, üzümü ve yenibaharı ekle, karıştır.",
-    "220 ml sıcak su ve tuzu ekle. Kaynayınca ateşi kapat, kapağı ört, 8 dakika bekle; bulgur suyu çeker.",
-    "Ciğeri suyuyla birlikte bulgura kat, kısık ateşte 1 dakika ısıt. Dereotu serp."
+    "Ciğeri küp doğra: {kuzu-cigeri} kuzu ciğerini dolaptan pişirmeden hemen önce çıkar, yıkama. Saydam zarını bıçak ucuyla kaldırıp çek, damarları ayır. 1 cm'lik küpler doğra; iç pilavda olduğu gibi her kaşığa gelsin. Kâğıt havluyla kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı ve suyu hazırla: {taze-sogan} taze soğanı yıka, ince halkalar doğra, beyazını ve yeşilini ayır. {kuru-uzum} kuru üzümü sıcak suda çalkala, süz. {su:180} suyu kaynat ve sıcak tut. {ince-bulgur} ince bulguru yıkama, ıslanırsa kavrulmaz.",
+    "Ciğeri kızart: 28 cm'lik, kapağı olan tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca ciğeri tek sıra yay, 2 dakika oynatma, çevirip 1–2 dakika daha pişir. En iri küpü kes; kanlı su akmamalı (71 °C). Tabağa al, {tuz:2} tuzu serp, üstünü ört.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, {tereyagi} tereyağını erit. Taze soğanın beyazını koy, 2 dakika, yumuşayana kadar çevir. {domates-salcasi} domates salçasını ekle, 1 dakika karıştır; rengi koyulaşınca çiğ kokusu gider.",
+    "Bulguru kavur: İnce bulguru, üzümü, {yenibahar} yenibaharı ve {karabiber:0.5} karabiberi koy, 1 dakika karıştır. Her tane yağla kaplansın; böyle kavrulan bulgur lapa olmaz, tane tane kalır.",
+    "Suyu ver, demle: Kaynar suyu ve {tuz:2} tuzu ekle, bir kez karıştır, yüzeyi düzelt. Su bulgurun hizasına gelir. Yeniden fokurdayınca ocağı kapat, kapağı ört, 12 dakika hiç açmadan beklet; bu sırada {dereotu} dereotunu kıy. İnce bulgur pişmez, sıcak suyu çekerek yumuşar; ateşte kalırsa dibi tutar.",
+    "Ciğerle birleştir: Bulguru çatalla havalandır. Bir tane ısır; sertse 2 kaşık kaynar su serp, 3 dakika daha kapalı tut. Ciğeri tabaktaki suyuyla kat, kısık ateşte 1–2 dakika, ezmeden alttan üste çevirerek ısıt. Ocağı kapat, taze soğanın yeşilini ve dereotunu karıştır, iki tabağa paylaştır."
+  ],
+  "puf": [
+    "Pilavlık bulgur kullanırsan aynı yöntem yetmez. O iki kat su ve kısık ateşte 12–15 dakika pişirme ister.",
+    "Ciğeri bulgurla birlikte demleme. On iki dakika sıcak buharda kalan ciğer kurur ve bulguru karartır.",
+    "Bulgur ıslak kaldıysa kapağı aç, kısık ateşte 1–2 dakika karıştırmadan tut, sonra havalandır.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, ertesi gün ye. Tavada 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

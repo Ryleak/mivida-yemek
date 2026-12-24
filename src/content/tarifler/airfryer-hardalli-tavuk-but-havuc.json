@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Havucu soy, yarım parmak kalınlığında çubuklar kes; ince çubuk çabuk pişer.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 195 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Havucu kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Tavuğu ve havucu sepete tek sıra yay; üst üste gelirse kızarmaz. 16 dakika pişir. Yarısında sepeti bir kez salla.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Havucu çubuk kes: {havuc} havucu yıka, soy, uçlarını kes. 6 cm'lik parçalara böl, her parçayı boyuna keserek 1 cm kalınlığında çubuklar yap. Ucu incelen parçaları biraz kalın bırak, önce onlar kararır. Kâğıt havluyla kurula, {zeytinyagi:4} zeytinyağı ve {tuz:1} tuzla karıştır.",
+    "Airfryer'ı ısıt: Havucu keserken airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Isıyı daha yükseltme; sosta bal var, 200 derecede kararır.",
+    "Önce havuç: Çubukları sepete tek sıra yay, 190 derecede 5 dakika pişir. Havuç sepette en geç yumuşayan sebzelerdendir, budun önüne geçmesi gerekir.",
+    "Budu hazırla: Havuç pişerken {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Yağ topaklarını al, eti 4 cm'lik parçalara böl. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hardala bula: {hardal} hardalı, {bal} balı, {zeytinyagi:5} zeytinyağını, {karabiber} karabiberi ve {tuz:1} tuzu yağ görünmeyene kadar çırp. Budu ekle, her yanı sarı ve parlak olana kadar çevir. Bekletmen gerekmez; vaktin varsa havuca başlamadan önce bulayıp üstü kapalı, dolapta 1 saate kadar tut, hardal eti yumuşatır.",
+    "Birlikte pişir: Sepeti çek, havucu salla ve kenarlara topla. Butları ortaya, birbirine değmeden diz. 190 derecede 7 dakika pişir, butları çevir, havucu karıştır, 6–7 dakika daha pişir. Hardal kuruyup koyu altın rengi bir kabuk olur, havucun kenarları büzüşür.",
+    "Kontrol et, beklet: En kalın parçayı kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Havuca çatal batır, ucu girip ortada hafifçe direnmeli. Pişmeyeni 2–3 dakika daha tut, hazır olanı tabağa al. 2 dakika beklet, sepetin altındaki hardallı suyu havucun üstüne gezdir ve ye."
+  ],
+  "puf": [
+    "Hardalın keskinliği pişince azalır, ekşiliği kalır. Çiğken sert geldi diye balı artırma, o zaman kabuk yanar.",
+    "Kabuk erken koyulaştıysa ısıyı 175 dereceye indirip süreye 3 dakika ekle. But bu ek süreyi kurumadan kaldırır.",
+    "Havuçlar buruşuk ama sertse çubuklar kalındır. Tabakta kapağı kapalı 3 dakika tut, kendi buharıyla yumuşar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 5 dakikada, dumanı tütene kadar ısıt."
   ]
 }

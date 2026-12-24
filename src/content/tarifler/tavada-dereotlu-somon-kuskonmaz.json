@@ -1,7 +1,7 @@
 {
   "ad": "Tavada dereotlu somon, kuşkonmaz",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Somonu bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Somonu derili yüzü alta gelecek biçimde koy, 5 dakika oynatma. Çevirip 8 dakikaya tamamla. Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kuşkonmazı ekle, 6 dakika, rengi parlak yeşile dönene kadar çevir.",
-    "Somonu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Dereotlu sosu kur: {sarimsak} sarımsağı ez, küçük bir kâsede {limon-suyu} limon suyuyla karıştır. Balık pişene kadar limonun içinde beklemesi sarımsağın keskinliğini alır. {dereotu} dereotunun yapraklarını ince kıy; {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla birlikte kâseye kat, çatalla çırp.",
+    "Kuşkonmazı ayıkla: {kuskonmaz} kuşkonmazı yıka, kurula. Her dalı bük, kırıldığı yerden aşağısı odunsudur, at. Dalları bütün bırak; parmağından kalın olanları boyuna ikiye yar ki balıkla aynı anda yumuşasın.",
+    "Somonu hazırla: {somon} somonu dolaptan şimdi çıkar, yıkama. Önce derisini, sonra etini kâğıt havluyla kurula; ıslak deri tavaya yapışır. Parmağını kalın yerinde gezdir, batan kılçığı cımbızla yattığı yöne çek. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Kuşkonmaza başla: Balığı kurularken 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını ve kuşkonmazı koy, {tuz:0.5} tuz serp, 2 dakika çevir. Renk parlak yeşile dönünce dalları tavanın iki kenarına it, ortayı boşalt.",
+    "Somonu ortaya koy: Somonu derisi alta gelecek biçimde yatır, ilk 20 saniye spatulayla hafifçe bastır, sonra 5 dakika oynatma. Kuşkonmazı bu sırada maşayla iki kez çevir; somonun bıraktığı yağda yer yer kızarır. Balığın yanından bak: mat renk alttan yarıya kadar çıkınca çevirme zamanıdır.",
+    "Çevir ve bitir: Somonu geniş spatulayla çevir, 2–3 dakika daha pişir. En kalın yere çatal batırıp hafifçe döndür; yaprak yaprak ayrılıyor, ortası saydam değil mat pembe görünüyorsa hazırdır (63 °C). Kuşkonmazın dibine bıçak ucu kolayca girmeli. Biri önce bittiyse onu tabağa al, öteki 1–2 dakika daha kalsın.",
+    "Tabakla: Kuşkonmazı tabağa yan yana diz, somonu derisi üstte olacak biçimde üstüne koy, 1 dakika beklet. Sosu bir kez daha çırp, derinin üstüne değil kuşkonmaza ve balığın yanlarına dök; deri çıtır kalır."
+  ],
+  "puf": [
+    "Sosu balığa baştan sürme. Limon eti dışından ağartır, dereotu ve sarımsak kızgın tavada yanar.",
+    "Somon 3 cm'den kalınsa çevirdikten sonra ateşi kısığa al, kapağı 2 dakika ört. Ateşi yükseltmek yalnız dışını kurutur.",
+    "Tava 28 cm'den küçükse kuşkonmazı önce tek başına 6 dakikada pişirip tabağa al. Sıkışan sebze buhar çıkarır, balığın derisi yumuşar.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

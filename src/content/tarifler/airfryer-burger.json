@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı tuz ve karabiberle, yoğurmadan, ekmekten 1 santim geniş ve 1,5 santim kalın yap. Ortasını parmağınla çukurlaştır; kabarmaz.",
-    "Airfryer'ı 190 derecede 2 dakika ısıt. Köfteyi 5 dakika pişir, çevir, 4 dakika daha pişir.",
-    "Cheddarı koy, ekmeği yanına yerleştir, 1 dakika daha tut. Köftenin ortası pembe kalmasın.",
-    "Ekmeğe hardal sür, marul, köfte, domates ve turşuyla kapat."
+    "Köfteyi şekillendir: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3 dakikada ısınır. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, yoğurmadan avucunda topla. Ekmekten 1 cm geniş, 1,5 cm kalın bir daire yap; pişerken küçülüp ekmeğe denk gelir. Ortasını parmağınla çukurlaştır ki kabarmasın.",
+    "Dışını tuzla: Köftenin iki yüzüne {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi serp. Tuzu kıymanın içine katma; içine giren tuz eti sıkılaştırır, burger yumuşak değil sucuk gibi olur. Elini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Köfteyi sıcak sepetin ortasına koy, 190 derecede 5 dakika pişir. Kenarı grileşip sertleşir, üstünde damla damla su belirir. Bastırma, suyu akar.",
+    "Sebzeyi hazırla: Bu arada {marul} marulu yıka, kâğıt havluyla iyice kurula. {domates} domatesten yarım santim kalınlığında dilimler kes, kâğıt havluya yatırıp suyunu al. {tursu} turşuyu ince dilimle, onu da kurula. {hamburger-ekmegi} hamburger ekmeğini ikiye ayır.",
+    "Çevir, içine bak: Köfteyi maşayla çevir, 4 dakika daha pişir. Kenarından ortasına doğru küçük bir kesik aç; pembelik kalmamalı, suyu berrak olmalı (71 °C). Pembeyse 2 dakika daha tut. Peynir gelince içini göremezsin, kontrolü şimdi yap.",
+    "Peyniri erit: {cheddar} cheddarı köftenin üstüne koy, köşelerini aşağı bastır; gevşek duran dilimi fan uçurur. Ekmeği kesik yüzü üste gelecek biçimde yanına yerleştir. 1 dakika tut; peynir köfteye yapışmalı, ekmeğin yüzü kurumalı.",
+    "Burgeri kur: Alt ekmeğe {hardal} hardalı sür, marulu ser, peynirli köfteyi koy. Üstüne domatesi ve turşuyu diz, kapağı kapat. Marul köftenin altında kalınca akan suyu tutar, ekmek dağılmaz. 1 dakika beklet, sonra ye; et suyunu toplar, ilk ısırıkta akmaz."
+  ],
+  "puf": [
+    "Yağsız kıyma fazla pişince hemen kurur. Süreyi uzatmak yerine 9. dakikada içine bak, piştiyse al.",
+    "Köfte kubbe gibi kabardıysa çukur sığ kalmıştır. Çevirdikten sonra spatulayla bir kez hafifçe düzelt, sık sık bastırma.",
+    "Ekmek sepete sığmıyorsa köfteyi al, tabakta beklet, ekmeği tek başına 1 dakika ısıt.",
+    "Çiğ köfteyi önceden yapabilirsin: üstü kapalı, dolapta 1 gün durur. Tuzunu pişireceğin an serp."
   ]
 }

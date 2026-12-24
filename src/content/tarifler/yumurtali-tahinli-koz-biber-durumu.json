@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde yumurta.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve yumurta şeritlerini ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula, gazlı ocağın orta-yüksek alevine koy. Maşayla 2 dakikada bir çevir, 8 dakikada kabuğu bütünüyle kararsın. Kâseye al, tabakla kapat, 5 dakika terlesin. Gazlı ocağın yoksa boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Sosu çırp: Biber közlenirken {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu} limon suyu ve {tuz:0.5} tuzla karıştır. Tahin limonla buluşunca sertleşir; {su:10} ılık suyu azar azar kat, pürüzsüz ve akıcı olana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Yumurtayı çırp: Biberi terlemeye bırakınca {yumurta} yumurtayı derin bir kâseye kır, {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30 saniye, sarı ile beyaz ayrı ayrı görünmeyene kadar çırp. Fazla köpürtme; köpük pişerken söner, omlet delik deşik olur.",
+    "Tavayı ısıt: 24 cm'lik, kapağı olan yapışmaz tavayı boşken orta ateşte 1,5 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı eğip tabana ve kenarın dibine yay. Yumurtadan bir damla bırak; hemen beyazlaşıyorsa tava hazırdır.",
+    "Omleti pişir: Yumurtayı bir kerede dök. 1 dakika boyunca, tutan kenarları spatulayla ortaya çek, tavayı eğip sıvı kısmı açılan yere akıt. Ateşi kısığa indir, kapağı kapat, 3 dakika pişir. Üstü mat olmalı, tavayı sallayınca akışkan yer oynamamalı (71 °C). Ortası hâlâ parlak ve sıvıysa kapağı kapatıp 1 dakika daha bekle.",
+    "Şerit kes: Omleti tahtaya kaydır, 2 dakika beklet; sıcakken kesilirse yırtılır ve buharı lavaşı ıslatır. Rulo yap, 2 cm eninde şeritler kes. O arada biberin kabuğunu sıyır, sapını ve çekirdeğini at, 1 cm'lik şeritlere böl.",
+    "Lavaşı sar: Boşalan tavada {tam-bugday-lavas} lavaşı her yüzü 15 saniye ısıt. Sosu ortasına sür, kenarda 3 cm boş bırak. Marulu, omlet şeritlerini ve biberi uzunlamasına diz. Alt kenarı içe katla, yandan sıkıca yuvarla. Eğik kesip ikiye böl, omlet ılıkken ye."
+  ],
+  "puf": [
+    "Yumurta beyazı bol olduğu için bu omlet yüksek ateşte lastik gibi olur. Altı koyu kahverengiye dönüyorsa tavayı hemen ocaktan çek, kapağı kapalı kendi sıcaklığında bitir.",
+    "Yumurta beyazı hazır kutudan geliyorsa kutuyu önce çalkala, açtıktan sonra 3 gün içinde bitir.",
+    "Omletten su sızıyorsa fazla pişmiştir. Şeritleri kâğıt havluya koy, sonra sar.",
+    "Saklama: Omlet şeritleri kapaklı kapta dolapta 1 gün, sos 3 gün durur. Yumurtayı soğuk sarabilirsin; ısıtacaksan dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı susamlı lahana kavurması",
   "ozet": "Soya soslu, zencefilli çıtır lahana ve ton balığı.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
-    "Ton balığını tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+    "Susamı kavur: 28 cm'lik geniş tavaya {susam} susamı yağsız koy, orta ateşte 2 dakika kavur; yarım dakikada bir salla, arada lahanayı yıkayıp kurula. Altın rengi olunca bir kaba al, ocağı kapat. Tava ılık kalır, sonra daha çabuk kızar.",
+    "Sebzeyi doğra: Kuruladığın {lahana} beyaz lahananın koçanını ayır, 3–4 milimetrelik şeritler kes. {havuc} havucu soy, kibrit çöpü inceliğinde çubuklara böl; kalın kalırsa bu kısa sürede yumuşamaz. {zencefil} taze zencefili kaşık kenarıyla soyup rendele, {soya-sosu} soya sosuna karıştır.",
+    "Ton balığını süz: {ton-baligi} ton balığını süzgeçte kaşıkla bastır, suyunu ya da yağını akıt. Çatalla iri lokmalara ayır, {limon-suyu} limon suyu ve {karabiber} karabiberle bir kez çevir. Kutudaki balık pişmiştir, tavada yalnız ısınacak.",
+    "Tavayı kızdır: Tavayı orta-yüksek ateşte 1,5 dakika ısıt; bir damla su cızırdayıp yuvarlanmalı. {zeytinyagi} zeytinyağını koy, dibe yay. Havucu at, 1 dakika çevir.",
+    "Lahanayı kavur: Lahanayı ekle, {su:30} suyu üstüne serp. Kapaksız, orta-yüksek ateşte 4–5 dakika, alttan üste çevirerek kavur. Su uçup şeritler parlaklaşmalı, birkaç kenar kahverengi benek almalı. Isır; kütürtüsü duruyorsa tamamdır.",
+    "Sosla ve balığı kat: Zencefilli soya sosunu tavanın kenarından dök, yarım dakika çevir. Ton balığını limonlu suyuyla lahananın üstüne yay, bir kez alttan üste katla, 30 saniye ısıt. Çok karıştırırsan balık ufalanır, lahananın içinde kaybolur.",
+    "Bitir: Ocağı kapat. Tadına bak; balık ve soya sosu tuzlu olduğu için tuz koyma. Dipte sıvı görürsen yarım dakika daha çevirip uçur. Tabağa al, susamı serp ve lahana diriyken ye."
+  ],
+  "puf": [
+    "Yağlı konserve kullanıyorsan süzdüğün yağdan bir tatlı kaşığını zeytinyağı yerine tavaya koyabilirsin; tadı daha belirgin olur.",
+    "Tavada sıvı kaldıysa balığı koymadan önce uçur. Balık o sıvıyı çeker, yumuşak ve yavan kalır.",
+    "Lahanayı önceden kesip kuru hâlde kapaklı kapta dolaba koyarsan 2 gün durur; yemek o zaman 10 dakikada biter.",
+    "Artan kavurma dolapta 1 gün durur. Isıtınca balık kokusu artar; soğuk salata gibi yemek daha iyidir."
   ]
 }

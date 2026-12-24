@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle nohut.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; nohudu ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süzgece al, soğuk suyla köpüğü bitene kadar durula. Kâğıt havluya yayıp ovalayarak kurula; soyulan zarları at, kalanlar kalsın. Nohut pişmiş olduğu için ocağa gerek yok.",
+    "Pancarı ov: Eldiven tak ya da elini poşete sok. {pancar} pancarı soy, rendenin ince tarafıyla rendele, {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla yarım dakika ov. Kâsede beklet; suyu çıkıp nar ekşisiyle karışınca tadı yumuşar.",
+    "Nohudu ezip sosla: Nohudun üçte birini geniş bir kapta çatalla püre gibi ez. {zeytinyagi} zeytinyağını, {limon-suyu:7} limon suyunu, {kimyon} kimyonu ve {tuz:1} tuzu ekleyip macun kıvamına getir. Çok katıysa {su:15} su kat. Ezmediğin nohutları ekle, sosla kaplanana kadar çevir.",
+    "Rokayı kurut: {roka} rokayı su dolu kapta çalkala, yaprakları suyun üstünden al ki kum dipte kalsın. Kâğıt havluda bastırarak kurut, uzun yaprakları ikiye böl.",
+    "Elmayı kes: {elma} elmayı kabuğuyla ince dilimle, sonra kibrit çöpü gibi çubuk kes. {limon-suyu:3} limon suyuyla karıştır, rengi açık kalsın. {ceviz} cevizi elinle iri kır.",
+    "Kâseyi kur: Rokayı ve pancarı kâsenin iki yarısına koy, nohudu ortaya yığ. Elmayı ve cevizi serp. Her çatalda biraz nohut ezmesi al; rokayı ve pancarı birbirine o bağlar. Tuzuna bak, konserve nohut markadan markaya değişir."
+  ],
+  "puf": [
+    "Bütün nohut salatada yuvarlanıp kâsenin dibine iner. Üçte birini ezmek hem taneleri tutar hem de ayrıca sos gerektirmez.",
+    "Nohut sert geldiyse üstüne kaynar su dök, 5 dakika beklet, süz. Yumuşak nohut daha kolay ezilir, kimyonu da daha iyi çeker.",
+    "Kuru nohuttan yapacaksan geceden ıslat, 60–90 dakika haşla. Parmağının arasında zorlanmadan ezilen tane hazırdır.",
+    "Saklama: Soslu nohut kapaklı kapta dolapta 3 gün durur. Roka soslanınca yarım saatte söner; onu yiyeceğin zaman ekle."
   ]
 }

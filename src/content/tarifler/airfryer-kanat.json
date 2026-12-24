@@ -1,9 +1,11 @@
 {
   "ad": "Airfryer kanat",
   "ozet": "Az yağlı kanat.",
-  "sure": 30,
+  "sure": 33,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-kanat",
@@ -23,12 +25,18 @@
     }
   ],
   "adimlar": [
-    "Kanatları eklem yerinden ikiye ayır, kâğıt havluyla iyice kurula; kuru deri çıtır olur.",
-    "Yağ, toz biber, sarımsak tozu, tuz ve karabiberle bir kapta ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Kanatları tek sıra diz, birbirine değmesin.",
-    "12 dakika pişir, çevir, 10-12 dakika daha pişir.",
-    "En kalın kanadı kemiğe kadar kes: akan su berrak, et kemiğe yakın yerde de beyaz olmalı."
+    "Kanatları ayır: {tavuk-kanat} tavuk kanadını pişirmeye başlayacağın an dolaptan çıkar, yıkama. Kanadı iki yana aç, parmağınla eklemin yerini bul ve bıçağı kemiğe değil tam eklemin arasına bastır; zorlamadan ayrılır. En uçtaki ince parçayı da kes, eti yoktur ve sepette yanar.",
+    "Deriyi kurula: Parçaları kâğıt havluya ser, üstlerine de havlu bastır; derinin kıvrımlarını da kurula. Islak deri buğulanır, kuru deri çıtır olur. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Baharatla ov: Geniş bir kapta {zeytinyagi} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {tuz:5} tuzu ve {karabiber:1} karabiberi karıştırıp macun yap. Kanatları at, her parçanın her yanı kızarana kadar elinle 1 dakika ov. Bekletmen gerekmez; vaktin varsa üstü açık olarak dolapta 1 saat tut, deri biraz daha kurur.",
+    "Airfryer'ı ısıt: Sen kanatları ovarken airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Sıcak sepete değen deri yapışmaz, hemen kızarmaya başlar.",
+    "Tek sıra diz: Kanatları sepete, derili ve kalın yanları alta gelecek biçimde, aralarında yarım santim boşlukla diz. Üst üste geliyorsa iki seferde pişir. 190 derecede 12 dakika pişir; bu sürede derinin yağı erir ve sepetin altına akar.",
+    "Çevir ve kızart: Sepeti çek, kanatları maşayla tek tek çevir. Isıyı 200 dereceye çıkar, 10–11 dakika daha pişir. Deri koyu altın rengi olmalı, maşayla dokununca kuru bir ses gelmeli.",
+    "Kontrol et, beklet: En kalın parçayı kemiğe kadar kes; akan su berrak, kemiğin dibindeki et beyaz olmalı (74 °C). Pembeyse 3 dakika daha pişir. Kanatları tabağa tek sıra al ve 2 dakika beklet; suyu etin içine dağılır, derisi de sertleşir. Üst üste yığarsan buğudan yumuşar."
   ],
-  "alet": "airfryer",
-  "bulasik": 1
+  "puf": [
+    "Kısık başlayıp ısıyı sonda yükseltmenin nedeni toz biberdir: baştan 200 derecede kalırsa yağ erimeden biber yanar ve acılaşır.",
+    "Sepetten duman çıkarsa alttaki yağ yanıyordur. Cihazı durdur, hazneyi boşaltıp sil, kaldığın yerden sürdür.",
+    "Deri yumuşak kaldıysa kanatlar sıkışık dizilmiştir. Yarısını çıkar, kalanı 200 derecede 3 dakika tut, sonra ötekileri aynı biçimde kızart.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 180 derecede 5–6 dakikada yeniden çıtırlaşır; mikrodalgada derisi lastik gibi olur."
+  ]
 }

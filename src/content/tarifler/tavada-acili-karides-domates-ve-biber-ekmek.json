@@ -1,7 +1,7 @@
 {
   "ad": "Tavada acılı karides, domates ve biber, ekmek",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Karidesi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Karidesi tek sıra yay, altı pembeleşince çevir, 4 dakikaya tamamla. Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Karidesi geri koy, birlikte 1 dakika ısıt.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Karidesi kurula: {karides} ayıklanmış karidesi bir gece önceden dondurucudan dolaba al. Unuttuysan kapalı poşetle soğuk suya batır, 20 dakikada çözülür; bu süre tarife dahil değildir. Süz, yıkama. Kâğıt havluya yay, üstünden de bastırıp suyunu al. Sırtında siyah çizgi görürsen bıçak ucuyla çek, pişirene kadar dolapta tut. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: 28 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini yağsız tavaya koy, her yüzünü 2 dakika, kenarları sertleşip altın rengi olana kadar kızart. Tabağın kenarına daya. Tava bu sırada karides için de ısınır.",
+    "Sebzeyi doğra: Ekmek kızarırken {domates} domatesi 1 cm'lik küp doğra, soymana gerek yok; suyunu da kapta tut. {biber} yeşil biberin sapını ve çekirdeğini at, 1 cm genişliğinde halka kes. {biber-salcasi} biber salçasını, {pul-biber} pul biberi ve {kimyon} kimyonu ocağın yanına koy.",
+    "Karidesi kızart: Ateşi orta-yükseğe çıkar, {zeytinyagi:3} zeytinyağını koy. Yağ dalgalanınca karidesleri tek sıra diz, {tuz:1} tuz serp. 1,5–2 dakika oynatma; altı pembeleşince tek tek çevir, 1 dakika daha tut ve tabağa al. Ortası hafif saydam kalabilir, sosun içinde tamamlanacak.",
+    "Biberi ve salçayı kavur: Ateşi ortaya indir. {zeytinyagi:5} zeytinyağını ve biberi koy, 3 dakika, kenarları yumuşayıp yer yer kızarana kadar çevir. Salçayı ekle, 1 dakika ezerek kavur; rengi koyulaşır, çiğ kokusu gider. Pul biberi ve kimyonu at, yalnız 15 saniye çevir, yoksa acılaşır.",
+    "Domatesi pişir: Domatesi suyuyla ve {su:30} sıcak suyla ekle, tavanın dibine yapışanı tahta kaşıkla kazı. Kapağı açık, 4–5 dakika, domates ezilip sos kaşıktan ağır ağır akana kadar pişir. Koyulaşıp dibe tutarsa 1–2 kaşık su kat, suluysa 1 dakika daha kaynat.",
+    "Karidesi döndür: Karidesi tabakta biriken suyuyla sosa kat, 1 dakika çevir. Hepsi mat pembe ve C harfi gibi kıvrık olunca ocağı kapat. Sosu tat; salça tuzlu olduğu için çoğu zaman tuz istemez. Tabağa al, kızarmış ekmeği sosa banarak ye."
+  ],
+  "puf": [
+    "Salçayı ve baharatı karidese baştan bulama. Karides kızarana kadar salça tavaya yapışıp yanar, sosun hepsi acılaşır.",
+    "Acısı fazla geldiyse sosa 2–3 kaşık sıcak su katıp 1 dakika kaynat. Bir dahaki sefere pul biberi yarıya indir.",
+    "Kış domatesi az suluysa sos çabuk kurur; suyu kaşık kaşık ekleyip domatesin ezilmesini bekle.",
+    "Saklama: Karidesli sos kapaklı kapta dolapta 1 gün durur. Kısık ateşte 2 kaşık suyla, dumanı tütene kadar ısıt; ekmeği o gün kızart."
   ]
 }

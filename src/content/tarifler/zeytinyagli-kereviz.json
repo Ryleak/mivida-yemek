@@ -1,9 +1,10 @@
 {
   "ad": "Zeytinyağlı kereviz",
   "ozet": "Portakallı.",
-  "sure": 40,
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kereviz",
@@ -23,10 +24,19 @@
     }
   ],
   "adimlar": [
-    "Kerevizi kalın soy, 3 cm'lik küpler doğra, kararmasın diye limonlu ya da portakallı suya at.",
-    "Havucu küp doğra. Portakalın suyunu sık.",
-    "Tencereye kereviz, havuç, yağ, portakal suyu, yarım su bardağı su ve tuz koy.",
-    "Kapağı kapalı, kısık ateşte 30 dakika, kereviz çatalla kolay deliniyor olana kadar pişir.",
-    "Tencerede soğumaya bırak; zeytinyağlı olduğu için soğuk yenir. İstersen dereotu serp."
+    "Portakallı suyu hazırla: {portakal} portakalı yıka, ortadan kes, suyunu sık, çekirdeğini süz. Derin bir kâsede {su:150} suyla karıştır. Kereviz soyulduğu anda kararmaya başlar; bu ekşi su onu ak tutar, sonra da yemeğin pişme suyu olur. Bir damlasını bile dökmeyeceksin.",
+    "Kerevizi doğra: {kereviz} kerevizin üstünü ve altını düz kes, tahtaya oturt, pürüzlü kabuğunu yukarıdan aşağı kalınca soy. Kahverengi oyukları bıçak ucuyla çıkar. Hızla durula, 3 cm'lik küpler doğra ve her parçayı bekletmeden portakallı suya at, ara sıra çevir.",
+    "Havucu kes: {havuc} havucu soy, 1 cm kalınlığında halka doğra; kalın yerlerini ikiye böl. Havuç kerevizden geç yumuşar, bu yüzden daha küçük kesilir ve tencereye önce girer.",
+    "Havucu yağda çevir: 24–26 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi:20} zeytinyağını ve havucu koy, 4 dakika, ara sıra karıştır. Havuç parlayıp yağı turuncuya boyar. Kızartma; zeytinyağlıda renk açık kalır.",
+    "Kerevizi ve suyunu ekle: Kerevizi kâsedeki portakallı suyla birlikte tencereye dök. {tuz:5} tuzu serp, bir kez karıştır, tek kata yakın yay. Su kerevizin yarısına gelmez, doğrusu budur. Ateşi yükseltip kaynat, 2–3 dakika sürer.",
+    "Kısık ateşte pişir: Kapağı sıkıca kapat, kısık ateşte 28–30 dakika pişir. 15. dakikada parçaları geniş kaşıkla bir kez alt üst et; üstte kalan yalnız buharla pişer ve kararabilir. Dibi kuruyorsa yarım çay bardağı sıcak su kat.",
+    "Piştiğini anla: Bir küpe çatal batır; hiç direnmeden girmeli ama parça ikiye ayrılmamalı. Sertse 5 dakika daha tut. Dipte 5–6 kaşık parlak, hafif koyu bir su kalmalı. Çoksa kapağı aç, orta ateşte 2–3 dakika kaynatıp azalt.",
+    "Tencerede ılıt: Ocağı kapat, {zeytinyagi:10} zeytinyağını üstüne gezdir, kapağı kapalı 10 dakika beklet. Kereviz portakallı suyu içine çeker. Tuzuna bak, servis tabağına al, tencerenin suyunu üstüne dök. Ilık yenir; soğuk seversen soğuyunca dolapta 2 saat tut."
+  ],
+  "puf": [
+    "Kerevizi sıkı ve ağır olanından seç. Hafif gelenin ortası süngerleşmiştir; öyle çıkarsa o kısmı kesip at, pişince de yumuşamaz.",
+    "Kereviz yine de karardıysa bozulmamıştır, tadı aynıdır. Bir dahaki sefere parçaların üstünü suya batmış tut, küçük bir tabakla bastır.",
+    "Portakal çok tatlıysa yemek tatlıya kaçar. Kaynadıktan sonra suyunu tat, gerekirse bir tutam tuzla dengele.",
+    "Saklama: Dolapta kapaklı kapta, suyuyla birlikte 3 gün durur. Yemeden 15 dakika önce çıkar; soğukta donan yağ çözülür."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Levrekli çubuk salatalık ve elma salatası",
   "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve levrek.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 8-10 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, levreği yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Levreği hazırla: {levrek} levrek filetosunu dolaptan pişirmeden hemen önce çıkar, yıkama. Et yüzünde parmağını gezdir, batan kılçıkları cımbızla çek. Kâğıt havluyla iki yüzünü, derisini iki kez kurula; deri kuru olursa çıtırlaşır. Derisine bıçakla üç sığ çizik at, büzülüp filetoyu kıvırmasın. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yağla ve tuzla: {zeytinyagi} zeytinyağını balığın iki yüzüne sür. {tuz:1.5} tuz ve {karabiber} karabiberi serp. Limonu şimdi koyma; asit eti pişmeden beyazlatır, deriyi de ıslatır.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Pişirme kâğıdını bu sırada koyma; ağırlık olmayınca fan onu savurur.",
+    "Levreği pişir: Sepete balık boyunda pişirme kâğıdı koy, filetoyu derisi üstte yerleştir. 190 derecede 8–10 dakika pişir, çevirme. İnce filetoya 7. dakikada bak. Deri kabarıp altın rengi olmalı; en kalın yeri çatalla yaprak yaprak ayrılmalı, içi mat olmalı (63 °C).",
+    "Çubukları kes: Balık pişerken {salatalik} salatalığı yıka, parmak boyunda bölüp 1 cm kalınlığında çubuklar kes. Ortadaki sulu çekirdekli kısım çoksa kaşıkla sıyır. {elma} elmanın çekirdek evini çıkar, kabuğuyla aynı kalınlıkta kes. {limon-suyu:5} limon suyunu elmaya döküp karıştır; rengi açık kalır.",
+    "Dereotlu yoğurdu çırp: {dereotu} dereotunu yıkayıp kurula, ince kıy. {yogurt} yoğurdu, {limon-suyu:5} limon suyunu, dereotunu ve {tuz:0.5} tuzu çırp. Çubukların üstünden akacak kıvamda olmalı; çok koyuysa bir kaşık su kat. {badem} bademi iri kır.",
+    "Tabağa kur: Levreği geniş spatulayla tabağa al, {limon-suyu:5} limon suyunu etin yanından gezdir, derisini ıslatma. Çubukları yanına çapraz yığ, yoğurdu yalnız çubukların üstüne dök, bademi serp. Balık sıcak, salata soğukken ye."
+  ],
+  "puf": [
+    "Deri yumuşak kaldıysa balık ıslak girmiştir. Isıyı 200 dereceye çıkar, 1–2 dakika daha tut; daha uzunu eti kurutur.",
+    "Yoğurdu balığın üstüne dökersen çıtır deri bir dakikada yumuşar. Yoğurt salataya, limon balığa.",
+    "Tatlı elma kullanırsan limonu eksiltme; ekşi elmada yoğurda giren limonu yarıya indirebilirsin.",
+    "Artan levrek kapaklı kapta dolapta 1 gün durur, soğuk olarak salataya karışır. Kesilmiş çubuklar su bırakır, saklanmaz."
   ]
 }

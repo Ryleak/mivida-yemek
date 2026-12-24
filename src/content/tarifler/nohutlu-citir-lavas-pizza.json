@@ -1,7 +1,7 @@
 {
   "ad": "Nohutlu çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde nohut, mozzarella ve roka.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Nohudu lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Tavayı ısıt, nohudu süz: 28 cm'lik kapaklı tavayı kısık-orta ateşe koy, 2 dakika ısınsın. Bu arada haşlanmış nohudu süzgece dök, köpüğü gidene kadar soğuk suyla durula. Kâğıt havluya yayıp üstüne ikinci bir havlu bastır; kuru nohut kızarır, ıslak nohut yağı sıçratır.",
+    "Nohudu kızart: Ateşi ortaya al, {zeytinyagi} zeytinyağını koy. Dalgalanınca {haslanmis-nohut:100} haşlanmış nohudu tek sıra yay. 5 dakika, dakikada bir tavayı sallayarak kızart; kabuklar altın rengi olup çatlamaya başlar. Tavanın başında durman gerekmez, bir sonraki adımı bu sırada yap.",
+    "Nohut ezmesini yap: Kalan {haslanmis-nohut:70} nohudu kâseye al. {domates} domatesi üstüne rendele, kabuğunu at. {limon-suyu} limon suyu, {kekik} kekik ve {tuz:1} tuzu ekle, çatalla bastırarak ez. Pürüzlü ama sürülebilir bir ezme olmalı; pizzanın sosu budur ve bütün nohutları lavaşa yapıştırır.",
+    "Rokayı ve peyniri hazırla: {roka} rokayı yıkayıp kâğıt havluyla kurula. {mozzarella} mozzarellayı ince dilimle, ıslaksa havluyla bastır.",
+    "Kimyonu kat: Kızaran nohuda {kimyon} kimyonu serp, 30 saniye çevir; kokusu çıkınca nohudu ezmenin yanına, bir tabağa al. Tavayı kâğıt havluyla sil, ateşi kısık-ortaya indir.",
+    "Lavaşı çıtırlat: {tam-bugday-lavas} tam buğday lavaşını tavaya ser, 2 dakika tut. Altı kahverengi benekli ve sert olunca çevir. Tavadan taşan kenarı içe katla.",
+    "Diz ve erit: Çıtır yüze nohut ezmesini ince ve kenarlara kadar sür. Kızarmış nohutları serpip kaşığın arkasıyla hafifçe ezmeye bastır, mozzarellayı dağıt. Kapağı kapat, kısık ateşte 3 dakika, peynir eriyene kadar tut. Kapağı aç, 1 dakika buğusunu uçur.",
+    "Kes ve ye: Pizzayı tahtaya kaydır, rokayı üstüne yay. Geniş bıçakla bastırarak dörde kes; ileri geri sürtersen nohutlar kayar. Sıcakken ye."
+  ],
+  "puf": [
+    "Bütün nohutlar pizzadan yuvarlanıyorsa ezme azdır ya da kurudur. Nohutların bir kısmını daha ezip bir kaşık suyla yumuşat, altlarına sür.",
+    "Ezme lavaşta kalın durursa altı nemlenir. Sürdüğün kat lavaşın kendisinden kalın olmasın.",
+    "Kızartırken kapak kapatma. Buğu nohudun kabuğunu yumuşatır, çıtırlık gider.",
+    "Kalan konserve nohudu kendi suyundan çıkar, kapaklı kapta dolapta 3 gün içinde bitir."
   ]
 }

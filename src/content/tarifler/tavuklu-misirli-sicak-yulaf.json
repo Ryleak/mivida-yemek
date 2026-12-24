@@ -4,7 +4,8 @@
   "sure": 24,
   "porsiyon": 1,
   "ogun": "ana",
-  "bulasik": 2,
+  "sekil": "tencere",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -44,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, tavuğu üstüne ekle ve sıcak ye."
+    "Sebzeleri hazırla: Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {ispanak} ıspanağı bol soğuk suda iki kez yıka, kalın saplarını ayır, yapraklarını 1 cm genişliğinde şeritlere doğra. {misir-konserve} konserve mısırı süzgeçte durula ve süzülmeye bırak; konserve suyu lapayı fazla tuzlu yapar. {parmesan} parmesanı ince rendele.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla her yanını kurula; ıslak et kızarmaz, haşlanır. Liflerine dik yönde 2 cm'lik küpler kes, bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tencereyi ısıt: 20 cm'lik kalın tabanlı tencereyi boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tencereyi eğerek tabana yay. Yağ dalgalanınca hazırdır; duman çıkarsa tencereyi ateşten çek, biraz bekle.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı diz ve 3 dakika hiç oynatma; altı kızarınca tabandan kendiliğinden ayrılır. Çevir, 4–5 dakika daha ara ara karıştırarak pişir. En iri küpü kes: içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut.",
+    "Baharatı ekle: Ateşi kısığa indir. {kirmizi-toz-biber} kırmızı toz biberi, {kekik} kekiği ve {tuz:1} tuzu tavuğun üstüne serp, 30 saniye çevir. Tavuğu temiz bir tabağa al, üstünü başka bir tabakla kapat. Tencereyi yıkama; dibindeki kızarık tortu lapaya tat verecek.",
+    "Yulafı pişir: Aynı tencereye {su:200} sıcak su dök, tahta kaşıkla dibini kazı. Ateşi ortaya al, su kaynayınca {yulaf} yulaf ezmesini ekle. Kapağı açık, dibini sıyırarak 5 dakika karıştır. Taneler şişmeli, kaşığın geçtiği yerde kısa süre iz kalmalı.",
+    "Ispanağı söndür: Mısırı ve ıspanağı ekle, yapraklar koyulaşıp sönene kadar 1–2 dakika karıştır. Ispanak su bırakır, lapa bir ara gevşer. Sulu kaldıysa 1 dakika daha kaynat; kaşıktan düşmeyecek kadar koyuysa {su:30} sıcak su kat.",
+    "Parmesanla bitir: Ocağı kapat, parmesanı ve {karabiber} karabiberi kat, eriyene kadar karıştır. Tuzuna bak; parmesan ve mısır zaten tuzludur. Lapayı kâseye al, tavuğu tabakta biriken suyuyla birlikte üstüne koy ve lapa katılaşmadan ye."
+  ],
+  "puf": [
+    "Tavuğu erken karıştırma. Altı kızarmamış küp tencereye yapışır ve parçalanır; takılıyorsa 1 dakika daha bekle, kendisi bırakır.",
+    "Toz biber kızgın yağda saniyeler içinde yanıp acılaşır. Bu yüzden baştan değil, tavuk piştikten sonra kısık ateşte giriyor.",
+    "Parmesan kaynayan lapada topaklanıp dibe yapışır; ocak kapalıyken katılırsa eriyip lapayı pürüzsüz yapar.",
+    "Saklama: Tavuğu ve lapayı ayrı kaplarda, en geç 2 saat içinde dolaba koy, 2 gün içinde ye. Lapa katılaşır; birkaç kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

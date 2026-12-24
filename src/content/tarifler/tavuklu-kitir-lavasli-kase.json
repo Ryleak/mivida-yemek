@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve tavuk.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, tavuğu ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Sebzeyi doğra: {marul} marulu yıkayıp kurula, incecik kıy. {domates} domatesi yarım ay, {salatalik} salatalığı kibrit çöpünden kalın çubuklar biçiminde doğra. Kâseye koy. Çiğ tavuğa geçmeden sebzenin işini bitir; tahtayı iki kez kullanman sorun olmaz.",
+    "Yoğurdu çırp: {yogurt} yoğurdu {sumak} sumak ve {tuz:0.5} tuzla küçük bir kapta karıştırıp dolaba koy.",
+    "Tavuğu şerit kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde, 1,5 cm kalınlığında parmak boyu şeritler kes. {zeytinyagi} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla bir kapta ov. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Baharat etin üstünde otursun: Tavuk, lavaş kızarırken baharatlı kapta kalsın; 5 dakika bile rengini tutmasına yeter. Daha uzun bekleteceksen üstünü kapatıp dolaba koy, 2 saate kadar durabilir.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı üçgenlere böl, yağsız tavaya diz ve her yüzünü 1–2 dakika kızart. Kahverengi benekler çıkınca tabağa yay.",
+    "Tavuğu pişir: Ateşi ortada bırak, tavuk şeritlerini tavaya aralıklı diz; yağı üstünde. 3 dakika oynatma, altı kızarıp kendiliğinden kalkınca maşayla tek tek çevir. 3–4 dakika daha pişir. En kalın şeridi kes: içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut.",
+    "Dürüm gibi kâseye diz: Tavuğu tavada, ocak kapalıyken 1 dakika beklet. Marulun üstüne şeritleri, yanına domatesi ve salatalığı topla, yoğurdu ortaya kaşıkla. Lavaşları kenara diz; bir üçgenin üstüne her şeyden azar azar koyup ye."
+  ],
+  "puf": [
+    "Ateş orta kalır, çünkü tavuk baharatla kaplı. Yüksek ateşte toz biber etten önce yanar, siyah ve acı olur.",
+    "Şeritler eş kalınlıkta olmazsa inceler kururken kalınlar çiğ kalır. İnce olanları 1–2 dakika önce tavadan al.",
+    "Tavuğun yanında su birikirse tava dolmuştur. Yarısını tabağa al, iki seferde pişir; suda kalan tavuk kızarmaz.",
+    "Artan tavuk kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

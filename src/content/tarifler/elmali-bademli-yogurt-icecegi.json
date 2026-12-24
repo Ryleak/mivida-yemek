@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,15 @@
     }
   ],
   "adimlar": [
-    "Bademi suyla blenderda bir dakika çek. Akşamdan suda beklettiysen daha pürüzsüz olur.",
-    "Elmanın çekirdeğini çıkarıp doğra, maydanozu yıka.",
-    "Elmayı, maydanozu ve yoğurdu ekle, bir dakika daha çalıştır.",
-    "Koyuluğunu suyla ayarla ve elma kararmadan iç. Tatlısını artırmak için olgun elma seç."
+    "Bademi çek: {badem} bademi ve {su} soğuk suyu blender haznesine koy. Kapağı kapat, 1 dakika yüksek hızda çalıştır. Su bulanık beyaz olmalı, dipte iri badem parçası kalmamalı; kabuktan kalan kahverengi benekler sorun değil. Badem en sert malzeme olduğu için tek başına ve önce girer.",
+    "Elmayı doğra: Bu arada {elma} elmayı yıka, dörde böl, çekirdek yatağını kesip at. Kabuğunu soyma, 2 cm'lik parçalara doğra. İri parça bıçağın üstünde döner durur, küçük parça hemen ezilir.",
+    "Maydanozu ayıkla: {maydanoz} maydanozu soğuk suda çalkala, silkele. Kalın saplarını kopar, yaprağını ve ince sapını bırak. Kalın sap lifli olur, içerken ağza gelir.",
+    "Yoğurtla birleştir: Elmayı, maydanozu ve {yogurt} yoğurdu bademin üstüne ekle. 1 dakika daha çalıştır. Renk açık yeşile dönmeli, maydanoz küçücük benekler hâlinde kalmalı. Elma takılırsa durdur, kenarları kaşıkla sıyır, yeniden çek.",
+    "Kıvamını ayarla: Bir kaşık alıp bak; su gibi akmıyor, kaşıktan ağır ağır düşüyorsa doğrudur. İçilmeyecek kadar koyuysa 1–2 kaşık soğuk su ekle, 5 saniye karıştır. Bardağa dök, elma kararmadan 10 dakika içinde iç."
+  ],
+  "puf": [
+    "Tadı elmadan gelir, içinde başka tatlandırıcı yok. Kırmızı, olgun ve sulu bir elma seç; yeşil ekşi elma içeceği mayhoş yapar.",
+    "Bademi bir gece önceden suda, dolapta bekletirsen kabuğu kolay soyulur ve içecek daha pürüzsüz olur. Şart değil, süreyi değiştirmez.",
+    "Beklerse üstü kahverengileşir ve suyu ayrılır. Bozulmamıştır, çalkala ve iç; ama birkaç saatten çok bekletme."
   ]
 }

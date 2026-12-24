@@ -1,9 +1,10 @@
 {
   "ad": "Ispanak çorbası",
   "ozet": "Yoğurtla.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "ispanak",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıka, iri doğra. Soğanı ince doğra. Pirinci yıka.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
-    "Pirinci ve 1 litre sıcak suyu ekle, kaynayınca kısık ateşte 12 dakika pirinç yumuşayana kadar pişir.",
-    "Ispanağı ekle, 5 dakika pişir. Tuzla.",
-    "Yoğurdu bir kasede çırp, çorbadan 2 kepçe alıp azar azar yoğurda ekleyerek ılıştır.",
-    "Ocağı kıs, ılık yoğurdu çorbaya karıştırarak dök, 1 dakika ısıt; kaynatma, kesilir."
+    "Soğanı yumuşat: Su ısıtıcıda 1 litre su kaynat, {yogurt} yoğurdu dolaptan çıkar. {sogan} soğanı küçük doğra. 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. 4 dakika, saydamlaşana kadar karıştır. Rengi dönmesin, yoğurtlu çorbada kızarmış soğan acımsı durur.",
+    "Pirinci pişir: {pirinc} pirinci süzgeçte bir kez durula, soğana kat, yarım dakika çevir. {su:1000} kaynar suyu ekle. Yeniden kaynayınca ateşi kıs, kapağı aralık bırak, 13 dakika pişir. Tuz koyma, sırası yoğurttan sonra; tuzlu suda yoğurt daha kolay kesilir.",
+    "Ispanağı yıka: Pirinç pişerken {ispanak} ıspanağın köklerini kes, yapraklarını bol suya bastır, çalkala, yukarı kaldırarak al; kum dipte kalır. Suyu değiştirip iki kez daha yap. Süzgece koy, 2–3 cm'lik parçalar doğra.",
+    "Ispanağı ekle: Bir pirinç tanesini parmaklarının arasında ez; ortasında sert, beyaz nokta varsa 2 dakika daha bekle. Ispanağı iki üç seferde tencereye bastır; ilk yarısı saniyeler içinde söner, kalanına yer açılır. Kapağı açık bırak, orta ateşte 4 dakika pişir. Sapları kolay ısırılmalı, yaprakları koyu yeşil kalmalı. {karabiber:1} karabiberi at.",
+    "Yoğurdu ılıştır: Ispanak pişerken yoğurdu derin bir kâsede çırpma teliyle 1 dakika çırp, topak kalmasın. Tencerenin suyundan bir kepçe al, ince ince dökerken çırp. İkinci kepçeyi de aynı yolla kat. Kâse dıştan ılık olmalı; soğuk yoğurt kaynar çorbaya girince pütür pütür kesilir.",
+    "Birleştir: Ateşi en kısığa al, fokurdamanın durmasını bekle. Ilık yoğurdu ince ince dökerken hep aynı yöne karıştır. 1–2 dakika, dumanı tütene kadar ısıt, kabarcık çıkmadan ocağı kapat. Bu çorbada yoğurdu bağlayan başka bir şey yok; kaynarsa kesilir.",
+    "Kıvamına bak, sun: Çorba sulu ama pirinci ve ıspanağı taşıyacak dolgunlukta olmalı. Koyuysa 3–4 kaşık sıcak su kat. {tuz:7} tuzu şimdi ekle, karıştır, tadına bak; yoğurt ekşiyse bir tutam tuz daha dengeler. Kapağı kapatmadan 2 dakika dinlendir, dört kâseye böl."
+  ],
+  "puf": [
+    "Kum en sık yapılan hatadır. Ispanağı süzgece suyuyla birlikte boşaltma; dibe çöken kum yeniden yapraklara bulaşır.",
+    "Yoğurt kesildiyse çorba bozulmaz, görüntüsü pütürlü olur. Ocaktan alıp el blenderıyla birkaç saniye çek; ıspanak da ezilir, düz bir yeşil çorba çıkar.",
+    "Süzme yoğurt kullanıyorsan önce 3 kaşık suyla aç. Koyu yoğurt ılınmadan topaklanır.",
+    "Kapaklı kapta dolapta en çok 2 gün durur. Kısık ateşte karıştırarak, kaynatmadan dumanı tütene kadar ısıt; pirinç suyu çektiği için sıcak su eklemen gerekir."
   ]
 }

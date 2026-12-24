@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Karabiberi bardağın dibiyle iri kır. Bonfileyi 3 santim kalın iki parçaya böl, kurula, tuzla, karabiberi bastır.",
-    "Tavayı yüksek ateşte ısıt, tereyağının yarısını koy. Eti her yüzü 3-4 dakika kızart, tabağa al, dinlensin.",
-    "Kalan tereyağında çok ince doğranmış soğanı 2 dakika çevir. 3 kaşık su dök, tavanın dibini kazı.",
-    "Kremayı ve hardalı ekle, 1 dakika koyulaştır. Etin tabağa bıraktığı suyu da kat, etin üstüne dök."
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 20 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet; ılınan etin içi ve dışı birlikte pişer. Vaktin yoksa beklemeden başla, her yüzü yarım dakika fazla pişir. Yıkama. 2 cm kalınlığında dört yuvarlak parçaya kes, kâğıt havluyla her yanını kurula.",
+    "Karabiberi kır, bastır: {tane-karabiber} tane karabiberi kesme tahtasına yay, küçük bir tencerenin tabanıyla bastırıp her taneyi üç dört parçaya kır. Toz hâline getirme, ince toz tavada yanıp acılaşır. Etin iki yüzüne {tuz:3} tuz serp, kırık biberi avcunla bastırarak yapıştır. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Karabiberi ete bastırırken 28 cm'lik kalın tabanlı tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. {tereyagi:5} tereyağını koy, köpüğü sönmeye başlayınca eti hemen ver; daha fazla beklersen tereyağı kararır.",
+    "Eti kızart: Dört parçayı aralıklı koy, 3 dakika hiç oynatma; altı kahverengi kabuk tutunca kolayca kalkar. Çevir, biber yanmasın diye ateşi ortaya indir, öteki yüzü 3–4 dakika pişir. En kalın yeri 63 °C olunca ortası pembe kalır; termometren yoksa parmağınla bastır, yumuşak ama yaylanan et hazırdır.",
+    "Sosu hazırda tut: Et kızarırken {sogan} soğanı yarım santimden küçük küpler hâlinde kıy. {krema} kremayı ve {hardal} hardalı bir kâsede pürüzsüz olana kadar çırp. Bir bardağa {su:45} sıcak su koy. Sos birkaç dakikada biter; malzemesi elinin altında olsun.",
+    "Eti dinlendir: Eti tabağa al, üstüne folyoyu gevşekçe ört, sos pişene kadar 4–5 dakika beklet. Suyu içine geri dağılır, kesince akıp gitmez. Tavayı yıkama, sos aynı tavada pişecek.",
+    "Sosu pişir: Ateşi orta-kısığa indir. {tereyagi:5} tereyağını ve soğanı tavaya koy, 2 dakika, soğan şeffaflaşana kadar karıştır. Sıcak suyu dök, tavanın dibindeki kahverengi tortuyu tahta kaşıkla kazı, yarım dakika kaynat. Kremalı karışımı ekle, 1–2 dakika karıştırarak pişir; kaşığın sırtını ince bir tabaka gibi kaplayınca tamamdır.",
+    "Sosla birleştir: Etin tabağa bıraktığı suyu sosa kat, bir kez karıştır ve ocağı kapat. Sosun tadına bak; et tuzlu olduğu için çoğu zaman tuz istemez. Koyulaştıysa 1 kaşık sıcak suyla aç. Eti tabaklara koy, sosu üstüne dök, bekletmeden ye."
+  ],
+  "puf": [
+    "Tavada kalan biber parçaları kömür gibi karardıysa sosa başlamadan kâğıt havluyla al. Yanık biber bütün sosu acılaştırır.",
+    "Krema girince ateş kısık kalsın. Fokurdayan krema kesilir, yağı ayrılır; öyle olursa ocaktan alıp 1 kaşık soğuk suyla hızlıca çırp, çoğu zaman toparlanır.",
+    "Daha pişmiş seversen eti tavada kısık-orta ateşte her yüzü 1 dakika daha tut. Ateşi yükseltirsen yalnız kabuk kalınlaşır, iç aynı kalır.",
+    "Saklama: Eti ve sosu kapaklı kapta dolaba koy, 3 gün içinde ye. Kısık ateşte 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

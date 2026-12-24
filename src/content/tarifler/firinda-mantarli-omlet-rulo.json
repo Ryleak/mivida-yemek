@@ -4,6 +4,7 @@
   "sure": 28,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. 25x30 santimlik kenarlı tepsiye pişirme kağıdı ser, yağın yarısını sür.",
-    "Mantarı ince dilimle. Kalan yağla geniş tavada 6 dakika, suyu uçana kadar çevir, tuzla.",
-    "Yumurtaları süt ve bir tutam tuzla çırp, tepsiye ince yay. 8-9 dakika, üstü ıslak kalmayana kadar pişir.",
-    "Mantarı, rendelenmiş kaşarı ve kıyılmış maydanozu omletin üstüne yay. 2 dakika daha tut, peynir erisin.",
-    "Kağıttan destek alarak kısa kenardan sar. 2 dakika beklet, kalın dilimler kes."
+    "Fırını ve tepsiyi hazırla: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. 25x30 cm'lik kenarlı tepsiye pişirme kâğıdı ser, kâğıt kenarlardan 3 cm taşsın. {zeytinyagi:3} zeytinyağını kâğıda fırçayla sür; omlet kâğıttan temiz ayrılsın.",
+    "Mantarı hazırla: {mantar} mantarı yıkama, nemli bezle sil; suya giren mantar tavada haşlanır. Saplarının ucunu kes, 3–4 mm kalınlığında dilimle. {maydanoz} maydanozu yıka, kurula, ince kıy. {kasar} kaşarı rendenin iri yüzüyle rendele.",
+    "Mantarı kavur: 26 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. Mantarı yay, 2 dakika oynatma. Sonra 5 dakika çevirerek kavur; önce suyunu salar, sonra çeker. Tava kuruyup kenarlar kızarınca {tuz:0.5} tuzu serp, ocaktan al. Sulu kalan mantar ruloyu ıslatır.",
+    "Yumurtayı çırp: Mantar kavrulurken {yumurta} yumurtayı, {sut} sütü, {tuz:1} tuzu ve {karabiber:0.5} karabiberi bir kapta çırpma teliyle 30 saniye karıştır. Akın izi kalmasın ama köpürmesin; köpük pişince delik olur ve omlet sararken oradan yırtılır.",
+    "Omleti pişir: Karışımı tepsiye dök, tepsiyi eğerek her köşeye yay. Kalınlık yarım santimi geçmesin. Orta rafta 200 derecede 7–9 dakika pişir. Üstü mat olmalı, parmağınla dokununca ıslaklık gelmemeli. Kahverengileşmesini bekleme; kızaran omlet kurur ve sararken çatlar.",
+    "Dolguyu yay: Tepsiyi çıkar. Mantarı, kaşarı ve maydanozu omletin üstüne eşit dağıt, sarmayı bitireceğin uzak kenarda 3 cm boş bırak. 2 dakika daha fırına ver; kaşar erir ve ruloyu içeriden yapıştırır.",
+    "Sıcakken sar: Yakınındaki kısa kenarda kâğıdı kaldır, omletin ucunu içe kıvır. Kâğıdı ileri iterek omleti sıkıca sar, kâğıdı içeri sokma. Ek yeri alta gelsin. Sarmayı erteleme, soğuyan omlet kıvrılmaz ve kırılır.",
+    "Beklet, dilimle: Ruloyu kâğıdına sarılı olarak 2 dakika beklet, peynir tutsun. Keskin bıçakla, her kesişte bıçağı silerek 3 cm'lik dilimler kes. Kesik yüzleri üstte kalacak biçimde iki tabağa paylaştır."
+  ],
+  "puf": [
+    "Tepsin büyükse kâğıdın kenarını katlayıp 25x30 cm'lik bir havuz yap. Geniş tepside omlet incelir, 5 dakikada kurur.",
+    "Sararken yırtılırsa bırakma, sıkmaya devam et. Eriyen kaşar yırtığı kapatır, dilimleyince görünmez.",
+    "Mantar tavada su içinde kaldıysa ateşi yükselt, karıştırmayı bırak. Su uçmadan yağ ya da tuz ekleme.",
+    "Saklama: Soğuyunca bütün hâlde sarıp dolaba koy, 2 gün içinde ye. Soğukken dilimlemek daha kolaydır; tavada kısık ateşte ısıt."
   ]
 }

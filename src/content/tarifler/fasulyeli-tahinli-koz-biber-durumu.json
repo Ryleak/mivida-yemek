@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde fasulye.",
-  "sure": 11,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve fasulyeyi ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Tavayı ve biberi hazırla: 26 cm'lik kalın tabanlı tavayı orta-yüksek ateşe koy, 2 dakika ısınsın. Bu arada {kapya-biber} kapya biberi yıka, kurula, boyuna ikiye böl, sapını ve çekirdeğini at. Yarımları tahtada avucunla bastırıp yassılt; düz duran biber her yanından kararır.",
+    "Biberi közle: Biberi kabuklu yüzü altta, yağsız tavaya koy. Spatulayla ara ara bastırarak 6–7 dakika tut. Kabuk siyah kabarcıklarla dolmalı, eti bükülecek kadar yumuşamalı. Kaba al, üstünü tabakla kapat, 3 dakika buğulansın.",
+    "Fasulyeyi süz: Biber tavadayken {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, köpük kalmayana kadar soğuk suyla durula. Silkele, kâğıt havluya yayıp üstünü hafifçe kurula. Sulu fasulye tavada kızarmaz, dürümde de lavaşı deler.",
+    "Tahin sosunu çırp: {sarimsak} sarımsağı ez; {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır. Karışım macun gibi sertleşince {su:15} soğuk suyu azar azar kat. Ağır akan, açık renkli bir sos olunca dur; fazla sulu sos dürümün altından damlar.",
+    "Fasulyeyi ısıt ve ez: Biberden boşalan tavaya orta ateşte {zeytinyagi} zeytinyağını koy, fasulyeyi ekle, 2 dakika çevir. {kimyon} kimyonu ve {tuz:0.5} tuzu at, yarım dakika daha tut. Ocağı kapat, {limon-suyu:10} limon suyunu gezdir, üçte birini çatalla kabaca ez. Ezik kısım bütün taneleri birbirine tutturur. Tabağa al.",
+    "Marulu, biberi, lavaşı hazırla: {marul} marulu yıka, kâğıt havluyla kurula, ince şerit doğra. Biberin gevşeyen kabuğunu parmağınla çek, etini şerit kes. Tavayı sil; {tam-bugday-lavas} lavaşı kalan sıcaklıkta iki yüzünden 15'er saniye geçir, yumuşayıp bükülür hâle gelsin.",
+    "Doldur ve sar: Sosu lavaşın ortasına, kenarda 3 cm boş kalacak biçimde sür. Fasulyeyi uzun bir şerit hâlinde yay, biberi ve marulu üstüne diz. Alt ucu içe katla, dolguyu parmaklarınla geri çekerek sıkıca sar. İkiye böl. Sığmayan fasulyeyi yanına koy, lavaşı zorlarsan yırtılır."
+  ],
+  "puf": [
+    "Yapışmaz tavada biber kararmaz, kahverengi benek olur; ateşi yükseltme, süreyi 2 dakika uzat. Kabuk kalsa da yenir.",
+    "Fasulyenin hepsini ezme. Dürüm tek düze, ezme gibi olur; bütün kalan taneler ağızda doku verir.",
+    "Biberi soyarken suyun altına tutma. Kabuk kolay çıkar ama köz kokusu suyla gider; parmağını ara sıra ıslatman yeter.",
+    "Saklama: Fasulyeli harç, köz biber ve sos ayrı kapaklı kaplarda dolapta 3 gün durur. Harcı dumanı tütene kadar ısıt, dürümü yerken sar."
   ]
 }

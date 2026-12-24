@@ -5,7 +5,7 @@ import { eksikler, gunKaydi, gunYaz, secimAnahtari, seciliKalemler } from './gun
 import { tarifAra, type UygulamaTarifi } from './oneri';
 import type { Kalem, Makro, Ogun } from './program';
 import { stokFarki, stoktanDus, type Ihtiyac, type Parti } from './stok';
-import { ALETLER, type Alet, type OgunTuru } from './tarif';
+import type { Alet, OgunTuru, Sekil } from './tarif';
 import { urunler } from './katalog';
 import { proteinKaynagi, type Protein } from './protein';
 
@@ -106,9 +106,10 @@ function hazirla(o: Ogun, y: OgunYemegi, uyuyor: boolean, eslesti: boolean): Pis
   };
 }
 
-/** Yemeğin pişirildiği yer; yazılmamışsa yapılışından anlaşılır. */
+/** Yemeğin pişirildiği yer, tencerede undefined; kendi tarifinde yapılışından anlaşılır. */
 export function pisirmeSekli(t: UygulamaTarifi): Alet | undefined {
   if (t.alet) return t.alet;
+  if (t.sekil) return t.sekil === 'tencere' ? undefined : t.sekil;
   const metin = [t.ad, ...t.adimlar].join(' ').toLocaleLowerCase('tr');
   if (metin.includes('airfryer')) return 'airfryer';
   if (metin.includes('fırın')) return 'firin';
@@ -142,14 +143,7 @@ export function hafifEk(urun: string | null): boolean {
   return DONUK_SEBZE.has(urun);
 }
 
-export const SEKILLER = {
-  airfryer: ALETLER.airfryer,
-  firin: ALETLER.firin,
-  tava: 'Tava',
-  tencere: 'Tencere',
-  ocaksiz: ALETLER.ocaksiz,
-} as const;
-export type Suzgec = keyof typeof SEKILLER;
+export type Suzgec = Sekil;
 export const sekleUyar = (t: UygulamaTarifi, s: Suzgec | null | undefined): boolean =>
   !s || (pisirmeSekli(t) ?? 'tencere') === s;
 

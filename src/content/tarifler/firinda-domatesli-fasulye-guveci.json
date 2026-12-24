@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -43,10 +44,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Fasulyeyi süz, durula. Kereviz sapını ve havucu yarım santimden küçük küp doğra, sarımsağı ez.",
-    "Tavada yağın yarısıyla havucu ve kereviz sapını 5 dakika yumuşat. Sarımsağı ekle, 30 saniye çevir.",
-    "Domates konservesini kat, 3 dakika kaynat. Fasulyeyi ve az tuzu ekle, geniş ve sığ fırın kabına yay.",
-    "Beyaz peyniri ufala, galeta unu ve kalan yağla karıştır, üstüne serp.",
-    "13-14 dakika, kenarları fokurdayıp üstü kızarana kadar pişir. Kıyılmış dereotunu at, 2 dakika beklet."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli ortanın bir üstündeki rafa tak. 20×25 cm kadar sığ bir fırın kabı çıkar. Kap geniş ve sığ olursa üst kabuk büyür, içi de çabuk ısınır.",
+    "Sebzeyi küçük doğra: {havuc} havucu soy, {kereviz-sapi} kerevizi yıkayıp dış yüzündeki kalın lifleri çek. İkisini yarım santimden küçük küp doğra; iri havuç bu sürede yumuşamaz. {sarimsak} sarımsağı ez. {fasulye-konserve} konserve fasulyeyi süz, köpüğü gidene kadar durula, süzgeçte bırak.",
+    "Havucu ve kerevizi yumuşat: 26–28 cm'lik tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi:6} zeytinyağını koy. Havucu ve kerevizi 5 dakika, sık karıştırarak çevir. Kerevizin rengi açılmalı, havuç kaşıkla bastırınca ezilmeye başlamalı. Sarımsağı ekle, 30 saniye daha çevir.",
+    "Sosu kaynat: {domates-konserve} domates konservesini suyuyla dök, {su:50} sıcak suyu, {tuz:2} tuzu ve {karabiber:1} karabiberi ekle. Orta ateşte 3 dakika fokurdat. Fasulyeyi kat, ezmeden iki üç kez alttan çevir, 1 dakika daha tut. Fırına sıcak girerse üstü kızarırken içi de hazır olur.",
+    "Üstünü kur: Fasulye kaynarken {beyaz-peynir} beyaz peyniri ufala. {galeta-unu} galeta unu ve {zeytinyagi:6} zeytinyağıyla parmak uçlarında ovala; kum gibi, nemli kırıntı olsun. Yağ değmeyen galeta unu kızarmaz, kuru toz kalır.",
+    "Fırınla: Fasulyeyi sosuyla kaba yay, kırıntıyı üstüne eşit serp, bastırma. Üst orta rafta 13–14 dakika pişir. Kenarlar fokurdamalı, üstü altın rengi ve kıtır olmalı. Solgun kaldıysa bir üst rafa al, 2 dakika daha tut.",
+    "Dereotuyla bitir: Kabı fırından çıkar, 2–3 dakika beklet; sos bu sürede koyulaşır ve ağzını yakmaz. {dereotu} dereotunu ince kıyıp serp. Kaşığı dibe kadar daldırıp derin tabağa al, kabuk üstte kalsın."
+  ],
+  "puf": [
+    "Konserve fasulye pişmiştir, yalnız ısınır. Tavada uzun tutar ya da sert karıştırırsan ezilir, güveç püreye döner.",
+    "Fırına girmeden önce sosa bak. Fasulyenin yarısına kadar gelmeli; daha azsa birkaç kaşık sıcak su kat, fırında kurur.",
+    "Tuzu az tut. Konserve ve peynir tuz getirir, eksik kalırsa tabakta tamamlarsın.",
+    "Dolapta 3 gün durur, üstü yumuşar. 200 derecelik fırında 10 dakika ısıtınca hem ortası ısınır hem kabuk kıtırlaşır."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli kabak spagetti",
   "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve fasulye.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Fasulyeyi üstüne koyup bekletmeden ye."
+    "Fasulyeyi hazırla: {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, soğuk suyla köpüğü bitene kadar durula. Konservenin tuzu ve nişastalı suyu böyle gider. Kâğıt havluya tek kat yayıp kurumaya bırak.",
+    "Kabağı şerit yap: {kabak} kabağı yıka, uçlarını kes. Soyacakla kabuğuyla birlikte uzun şeritler çıkar, her üç dört çekişte kabağı çevir. Ortada kalan çekirdekli göbeği 1 cm'lik küp doğra, ayrı tut; fasulyeyle birlikte tavaya girecek. Şeritleri kâğıt havluya ser.",
+    "Sosu hazırla: {kabak-cekirdegi} kabak çekirdeğini 28 cm'lik yapışmaz tavada, yağsız ve orta ateşte 2 dakika, kabarıp çıtırdayana kadar kavur. {feslegen} fesleğen yaprağı ve {sarimsak} sarımsakla havanda döv ya da tahtada ince kıy. {yogurt} yoğurt, {limon-suyu:5} limon suyu ve {tuz:1} tuzu ekleyip karıştır.",
+    "Göbeği ve fasulyeyi çevir: Aynı tava orta ateşte sıcakken {zeytinyagi} zeytinyağını koy. Kabak küplerini at, 2 dakika, kenarları sararana kadar çevir. Fasulyeyi ekle, 3 dakika daha pişir; kaşık yerine tavayı salla ki taneler bütün kalsın.",
+    "Kimyonla bitir: Fasulyenin kabuğu yer yer kızarınca {kimyon} kimyonu serp, 30 saniye çevir. Ocağı kapat, {limon-suyu:5} limon suyunu dök, dipte yapışan baharatı kazı. Hepsini tabağa al, üstünü başka bir tabakla ört.",
+    "Şeritleri pişir: Tavayı kâğıt havluyla sil, yüksek ateşte yarım dakika ısıt. Kabak şeritlerini tuzsuz ve yağsız koy, maşayla 2 dakika durmadan çevir. Renkleri parlak yeşile dönüp bükülmeye başlayınca dur; 1 dakika fazlası onları sulandırır.",
+    "Sosla karıştır, tabağa al: Tavayı ocaktan al, biriken suyu dök. 1 dakika bekle, sosu ekle ve şeritlere sar. Fasulye zaten doyurucu ve yumuşak, o yüzden kabak diri kalsın. Kabağı tabağa al, fasulyeyi üstüne yay, hemen ye."
+  ],
+  "puf": [
+    "Fasulye tavada ezilip yapışıyorsa iyi kurumamıştır. Ateşi kıs, 1 dakika dokunma; altı kuruyunca kendiliğinden bırakır.",
+    "Yoğurtlu sosu ısıtma. Kaynar tavada kesilip pütür pütür olur; tava ocaktan inince ısısı sosa yeter.",
+    "Kabak seçerken ince ve sert olanı al. Büyük kabağın göbeği çekirdekli ve suludur, şeridi az çıkar.",
+    "Saklama: Fasulye kapaklı kapta dolapta 3 gün durur ve soğuk da yenir. Soslu kabağı saklama, birkaç saatte sulanır."
   ]
 }

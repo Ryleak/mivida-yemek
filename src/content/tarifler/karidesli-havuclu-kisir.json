@@ -1,7 +1,7 @@
 {
   "ad": "Karidesli havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde karides.",
-  "sure": 19,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, karidesleri üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. {ince-bulgur} ince bulguru kâseye koy, {tuz:1} tuzla karıştır, yıkama. {su:60} kaynar suyu her yerine gelecek biçimde dök, bir kez çevir, üstünü tabakla kapat. 10–12 dakika kendi hâline bırak; bu süre karidese ve sebzeye yeter.",
+    "Sebzeleri doğra: {havuc} havucu yıka, soy, rendenin ince gözüyle rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, ince kıy. {sarimsak} sarımsağı soy, ince kıy. Sebzeyi karidesten önce doğra ki tahta temiz kalsın.",
+    "Karidesi temizle: {karides} ayıklanmış karidesi dolaptan şimdi çıkar. Donuksa geceden dolapta çözdür; unuttuysan işe başlamadan ağzı kapalı poşetle soğuk suda 20 dakika tut. Sırtını bıçak ucuyla çiz, siyah damarı çekip at. Yıkama, kâğıt havluyla iki yandan bastırıp kurula, {tuz:1} tuz serp. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt. Su damlası yuvarlanınca {zeytinyagi:3} zeytinyağını koy, ateşi orta-yükseğe çıkar, yağın dalgalanmasını bekle.",
+    "Karidesi pişir: Karidesleri tek sıra, aralıklı diz. 2 dakika oynatma; alt yüzü pembeleşip kenarı kızarır. Çevir, 1–1,5 dakika daha tut. Her yanı mat pembe ve C harfi gibi kıvrıksa hazırdır. Saydam gri yer varsa yarım dakika daha bekle. Hemen tabağa al; sıcak tavada kalan karides sertleşir.",
+    "Sarımsaklı salçayı yap: Ateşi kısığa indir. {zeytinyagi:2} zeytinyağı ve sarımsağı koy, 20 saniye çevir. {domates-salcasi} domates salçasını ve {pul-biber} pul biberi ekle, 1 dakika ezerek kavur; yağ kızıla döner. {su:15} sıcak suyu dök, tavanın dibini kazıyıp ocağı kapat.",
+    "Kısırı karıştır: Bulguru çatalla kabart, sıcak salçayı ve {nar-eksisi} nar ekşisini ekleyip 1–2 dakika karıştır. Havucu kat, kâseyi 2 dakika kapaksız bırak. Ilıyınca salatalık ve maydanozu ekle. Taneler hâlâ sertse bir kaşık sıcak su serpip 3 dakika kapalı tut.",
+    "Tabağa kur: Kısırın tadına bak, tuzu eksikse düzelt. Tabağa yay, karidesleri üstüne diz, tabaklarında biriken suyu da gezdir. Karides sıcak, kısır ılıkken ye."
+  ],
+  "puf": [
+    "Karidesler tavaya sığmıyorsa iki seferde pişir. Üst üste gelince su salar, pembeleşir ama kızarmaz.",
+    "Pembe satılan donuk karides önceden haşlanmıştır. Yüzünü 30–40 saniye çevirmen yeter; uzarsa lastik gibi olur.",
+    "Sarımsağı karidesle birlikte atma. Orta-yüksek ateşte 2 dakikada yanar ve bütün kısıra acı tat verir.",
+    "Saklama: Kısır dolapta 2 gün, karides 1 gün durur; ayrı kapaklı kaplara koy. Karidesi soğuk ye, yeniden ısıtınca sertleşir."
   ]
 }

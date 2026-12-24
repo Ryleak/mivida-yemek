@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "hindi-kiyma",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Erişteyi derin kaba koy, üstünü kaynar suyla ört, paketteki süre kadar, 5-6 dakika beklet.",
-    "Havucu soyacakla ince şeritlere ayır, sarımsağı ez.",
-    "Tencerede yağı yüksek ateşte ısıt, hindi kıymasını dağıtarak 6 dakika kavur. Hiç pembe yer kalmasın.",
-    "Sarımsağı ve havucu ekle, 2 dakika çevir. Fıstık ezmesini, soya sosunu ve eriştenin suyundan 80 ml kat, sosu 1 dakika koyulaştır.",
-    "Erişteyi süz, tencerede 1 dakika sosla çevir. Soya sosu tuzludur, tatmadan tuz atma. Misket limonunu sık. Çiğ etin değdiği yeri köpüklü sıcak suyla yıka."
+    "Erişteyi ıslat: Isıtıcıda {su:1000} su kaynat. {pirinc-eriste} pirinç eriştesini derin, ısıya dayanıklı kaba koy, kaynar suyu üstüne dök, tamamı suyun altında kalsın. 5–6 dakika beklet, arada çatalla ayır. Isırınca hafif diri olmalı; tencerede biraz daha yumuşayacak.",
+    "Sebzeyi hazırla: {havuc} havucu soy, sonra soyacakla boydan boya ince şeritler çıkar; bu incelik 2 dakikada pişer. {sarimsak} sarımsağı ez. {misket-limonu} misket limonunu ikiye kes.",
+    "Kıymayı kavur: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {aycicek-yagi} ayçiçek yağını koy. {hindi-kiyma} hindi kıymayı dolaptan o anda çıkar, tencereye yay, 2 dakika dokunma. Sonra ufalayarak 4 dakika daha kavur; suyu uçsun, yer yer kızarsın, pembe yer kalmasın (74 °C).",
+    "Erişteyi süz: Kıyma kavrulurken erişte istediğin diriliğe gelince yarım su bardağı suyunu ayır, kalanını süz. Yapışmasın diye üstünden bir kez soğuk su geçir. Çiğ kıymanın değdiği kabı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Havucu çevir: Ateşi ortaya indir. Sarımsağı at, 30 saniye karıştır, kokusu çıkınca havucu ekle. 1–2 dakika çevir; bükülsün ama diri kalsın.",
+    "Sosu aç: {fistik-ezmesi} fıstık ezmesini, {soya-sosu} soya sosunu ve ayırdığın erişte suyundan 5 kaşık koy. 1 dakika karıştır; ezme önce topaklanır, sonra açılıp parlak bir sos olur. Kaşığın sırtını kaplamalı. Çok koyuysa 1–2 kaşık daha su kat.",
+    "Buluştur, tabağa al: Erişteyi ekle, iki kaşıkla alttan üste kaldırarak 1 dakika çevir, her teli sosa bulansın. Ocağı kapat, misket limonunun yarısını sık, tadına bak. Soya sosu tuzludur, tuz ekleme. Tabaklara böl, kalan limonu yanına koy, bekletmeden ye."
+  ],
+  "puf": [
+    "Erişte paketinin üstündeki süreye bak. İnce tel erişte 3–4 dakikada, yassı ve kalın olan 8–10 dakikada yumuşar; fazla bekleyen erişte tencerede kopar.",
+    "Fıstık ezmesi topak kaldıysa ateşi yükseltme. Bir iki kaşık sıcak erişte suyu ekleyip ezmeyi kaşığın sırtıyla tencerenin kenarına bastır.",
+    "Şekersiz fıstık ezmesi kullan. Şekerli olanı hem tadı bozar hem dibe yapışıp yanar.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur, sos katılaşır. 3–4 kaşık suyla, dumanı tütene kadar çevirerek ısıt."
   ]
 }

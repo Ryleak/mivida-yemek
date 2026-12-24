@@ -1,7 +1,7 @@
 {
   "ad": "Tavada hardallı somon, mantar",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt, yağı gezdir. Somonu derili yüzü alta gelecek biçimde koy, 5 dakika oynatma. Çevirip 8 dakikaya tamamla. Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Mantarı ekle, yüksek ateşte 6 dakika, suyunu salıp çekene kadar çevir.",
-    "Somonu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mantarı hazırla: {mantar} mantarı nemli havluyla sil, suya sokma; sünger gibi su çeker ve kızarmaz. Sapının kuru ucunu kes, mantarları dörde böl. Küçükse ikiye bölmen yeter, parçalar 2 cm'yi geçmesin.",
+    "Mantarı kızart: Doğrama biterken 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:4} zeytinyağını ve mantarı koy, tek kat yay. İlk 2 dakika dokunma, sonra 4–5 dakika arada bir çevir. Mantar suyunu salar, su bitince cızırtı değişir ve kenarlar kahverengileşir. {tuz:0.5} tuz at, tabağa al.",
+    "Sosu çırp: Mantar kızarırken {hardal} hardalı, {bal} balı, {karabiber:0.5} karabiberi ve {su:30} suyu küçük bir kâsede pürüzsüz olana kadar karıştır. Kenarda beklet. Bal kızgın tavada bir dakikada yanar, bu yüzden sos en son girecek.",
+    "Somonu kurula: {somon} somonu dolaptan şimdi çıkar, yıkama. Derisini ve etini kâğıt havluyla bastırarak kurula. Parmağını kalın yerinde gezdir, ucu gelen kılçığı cımbızla çek. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Somonun derisini kızart: Ateşi ortaya indir, {zeytinyagi:2} zeytinyağını koy. Somonu derisi alta gelecek biçimde yatır, 20 saniye spatulayla bastır, 5 dakika oynatma. Et alttan yukarı matlaşır; mat renk yarıyı geçince geniş spatulayla çevir.",
+    "Öteki yüzü pişir: 2 dakika daha tut, sonra en kalın yere çatal batır. Yaprak yaprak ayrılıyor ve ortası saydam değilse hazırdır (63 °C). Ortası camsı kaldıysa ateşi kısıp 1–2 dakika daha bekle.",
+    "Sosla parlat: Ateşi kısığa indir, balığı kenara çek, tavada çok yağ biriktiyse kâğıt havluyla al. Sosu ve mantarı boşluğa dök, 30–60 saniye karıştır; kabarcıklanıp mantara parlak bir tabaka gibi sarılınca ocağı kapat. Koyulaşıp topaklanırsa 1 kaşık sıcak suyla aç.",
+    "Tabakla: Somonu derisi altta kalacak biçimde tabağa al, 1 dakika beklet. Hardallı mantarı yanına, sosun kalanını balığın üstüne kaşıkla. Sos ılıyınca katılaşır, sıcakken ye."
+  ],
+  "puf": [
+    "Mantar kızarmadan somona geçme. Tavada su kalırsa balığın derisi haşlanır ve dibe yapışır.",
+    "Hardal tuzludur. Sosu tatmadan balığa ek tuz serpme; tuzlu olduysa bir kaşık su katıp yeniden karıştır.",
+    "Sos yandıysa kurtulmaz, acısı her yere geçer. Tavayı sil, sosu yeni baştan yalnız 30 saniye ısıt.",
+    "Saklama: Balığı ve mantarı kapaklı kapta dolaba koy, ertesi gün ye. Kısık ateşte 1–2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

@@ -29,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt.",
-    "Ton balığını ve mısırı süz, ton balığını çatalla ufala.",
-    "Lavaşları pişirme kâğıdı serili tepsiye koy, domates sosunu ince ince sür.",
-    "Ton balığı ve mısırı yay, rendelenmiş kaşarı serp.",
-    "8 dakika, kenarlar çıtırlaşıp peynir eriyene kadar pişir.",
-    "Dilimle, roka ya da yeşillikle ye."
+    "Fırını yak: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortanın bir altına tak; lavaşın tabanı alttan ısı alınca çıtırlaşır. Tam ısınmasını beklemeyeceksin; üst malzemeyi hazırlayana kadar geçen 7 dakika yeter. Tepsiye pişirme kâğıdı ser.",
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece boşalt, kaşığın sırtıyla bastırıp suyunu ya da yağını iyice akıt. Kâseye al, çatalla iri parçalara ayır. Islak kalırsa lavaşın ortası hamurlaşır, elinde bükülür.",
+    "Mısırı ve peyniri hazırla: {misir-konserve} konserve mısırı süz, soğuk suyla durula, kâğıt havluya yayıp kurula. {kasar} kaşarı rendenin iri tarafıyla rendele; iri rende yanmadan erir. Mısırı ton balığına kat, {karabiber:0.5} karabiber ekle. Tuz atma; balık, sos ve kaşar tuzludur.",
+    "Lavaşı sosla: {lavas} lavaşı tepsiye üst üste gelmeyecek biçimde yatır. Büyükse ortadan ikiye kes ya da iki seferde pişir. {domates-sosu} domates sosunu kaşığın sırtıyla incecik yay, kenarda iki parmak boşluk bırak. Sosun altından lavaş görünmeli; kalın sos tabanı ıslatır.",
+    "Üstünü diz: Ton balığı ve mısırı eşit dağıt, tepe yapma. Kaşarı en üste, kenara taşırmadan serp. Peynir en üstte durunca hem malzemeyi tutar hem balığın kurumasını önler. Soslu lavaşı bekletme, hemen fırına ver.",
+    "Fırınla: Tepsiyi fırına sür, 7–8 dakika pişir; fırın bu sırada ısınmayı tamamlar. Fırının önceden tam ısındıysa 6 dakika yeter. Kaşar eriyip yer yer kabarır, lavaşın kenarı altın rengi olur. Beşinci dakikada bak; ince lavaşın kenarı bir dakikada kararır.",
+    "Kontrol et, dilimle: Lavaşın kenarını spatulayla kaldır; altı kuru ve sert, rengi açık kahverengi olmalı. Hâlâ beyaz ve yumuşaksa tepsiyi en alt rafta 1–2 dakika daha tut. Çıkarınca 1 dakika beklet, peynir toparlansın. Kesme tahtasına kaydır, büyük bıçakla dörde böl, elle ye."
+  ],
+  "puf": [
+    "Lavaş kuruyup kabarıyorsa sosu kenara yakın sürmemişsindir. Kabaran yeri çatalla del, havası insin.",
+    "Kâğıt kadar ince lavaşta tabanı 2 dakika boş pişir, sonra sosla; ıslanmadan önce kabuk bağlar.",
+    "Yağda duran ton balığının yağı bile fazladır, onu da süz. Balık piştiği için fırında yalnız ısınır; süreyi uzatmak onu kurutur.",
+    "Saklama: Artan dilimleri kapaklı kapta dolapta 1 gün tut. Kuru tavada kısık ateşte 3–4 dakika, dumanı tütene kadar ısıt; mikrodalga lavaşı lastikleştirir."
   ]
 }

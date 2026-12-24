@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Havucu soy, yarım parmak kalınlığında çubuklar kes; ince çubuk çabuk pişer.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Havucu kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Tavuğu ve havucu tepsiye tek sıra yay; üst üste gelirse kızarmaz. 28 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye ayarla, rafı ortaya al; fanlı ayarda 180 derece yeter. Tepsiye pişirme kâğıdı ser; zerdeçal çıplak tepside sarı leke bırakır.",
+    "Havucu doğra: {havuc} havucu soy, uçlarını kes. 6 cm'lik boylara böl, her boyu 1 cm kalınlığında çubuklara ayır. Kâğıt havluyla kurula. {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır, tepsinin bir yarısına tek sıra yay.",
+    "Budu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar. Yıkamadan kâğıt havluyla kurula, sarkan yağları kes, 4 cm'lik parçalara böl. But 25 dakikayı kurumadan kaldırır, bu yüzden havuçla aynı anda girebilir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Köriyi yağda aç: Cam ya da çelik bir kapta {kori} köri, {zerdecal} zerdeçal, {zeytinyagi:6} zeytinyağı, {limon-suyu} limon suyu ve {tuz:2} tuzu karıştır. Baharat kokusunu yağda verir, kuru serpilirse tozlu kalır. Tavuğu at, her yanı sarı olana kadar çevir.",
+    "Bekletmeden diz: Etleri tepsinin boş yarısına, aralarında 1 cm boşlukla koy. Vaktin varsa tepsiye dizmeden önce üstü kapalı olarak dolapta 30 dakika tutabilirsin; daha uzunu gerekmez, limon etin yüzünü sertleştirir.",
+    "Pişir ve çevir: 14 dakika pişir. Tepsiyi çıkar, etleri ve havuçları maşayla çevir. 11–12 dakika daha pişir. Etin kenarı altın sarısından kahverengiye dönmeli, havucun uçları kıvrılıp koyulaşmalı.",
+    "Kes ve bak: En kalın eti böl. Köri eti sarıya boyar, renge aldanma; içinde pembe, parlak yer kalmamalı ve suyu berrak olmalı (74 °C). Havuca çatal batmalı. Eksikse 3 dakika daha tut. 2 dakika beklet, havucu etin sarı yağına bulayıp tabağa al."
+  ],
+  "puf": [
+    "Havuç kalın kesildiyse sert kalır. Eti tabağa al, havucun üstüne bir kaşık su serp, 5 dakika daha pişir.",
+    "Köri karışımlarının acısı ve tuzu markaya göre değişir. İlk kez kullandığın köriyi önce parmağının ucuyla tat.",
+    "Tahta kaşık ve plastik kap zerdeçalı içine çeker, leke çıkmaz. Elindeki sarılık sabunla iki yıkamada gider.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur, ertesi gün köri tadı oturur. Tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -35,9 +36,19 @@
     }
   ],
   "adimlar": [
-    "Butu iri parçala, kurula. Tencerede yağla 6 dakika kızart, soğanı ekle, 3 dakika çevir.",
-    "Salçayı 1 dakika kavur, rendelenmiş domates, limon suyu, tuz ve 1,5 su bardağı sıcak suyu koy.",
-    "Kapağı kapat, kısık ateşte 12 dakika pişir. Donuk bamyayı çözdürmeden ekle.",
-    "Karıştırmadan, tencereyi sallayarak 18 dakika daha pişir. Tavuk beyaz, bamya bütün kalmalı."
+    "Sebzeyi hazırla: {sogan} soğanı soy, yarım santimden küçük küp doğra. {domates} domatesi yıka, ikiye kes, kesik yüzünü rendenin iri yüzüne sürterek rendele; kabuğu elinde kalır, onu at. {donuk-bamya} donuk bamyayı dondurucuda bırak. Çözülen bamya yumuşar ve salgısını yemeğe verir.",
+    "Tavuğu doğra: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Sarkan yağını kes, eti 4 cm'lik parçalara böl. Daha küçük doğrarsan yarım saat pişerken lif lif dağılır. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: Geniş, kalın tabanlı, kapaklı bir tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca eti tek kat yay. 3 dakika oynatma, çevir, 3 dakika daha kızart. Dışı altın rengi olsun; içi henüz çiğdir, suda pişecek. Tenceren darsa iki seferde yap.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı etin yanına ekle, 3–4 dakika kenarları şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını koy, 1 dakika karıştır; rengi koyulaşıp kokusu çıksın. Dipteki kahverengi tortuyu tahta kaşıkla kazı.",
+    "Suyunu ver: Domates rendesini, {tuz:7} tuzu, {karabiber:1} karabiberi ve {su:300} kaynar suyu ekle. Su etin üstüne ancak çıkar, bu yeter; bamya da su bırakacak. Kaynayınca kapağı kapat, kısık ateşte 5 dakika pişir.",
+    "Bamyayı ekle: Donuk bamyayı çözdürmeden tencereye yay, {limon-suyu} limon suyunu üstüne gezdir. Ekşi, bamyanın sümüksü salgısını azaltır, onun için şimdi girer. Ateşi ortaya aç, 2–3 dakikada yeniden kaynasın. Sonra kısığa indirip kapağı aralık bırak.",
+    "Karıştırmadan pişir: Kısık ateşte 15–18 dakika pişir. Kaşık sokma; iki kulbundan tutup tencereyi birkaç dakikada bir hafifçe salla. Kaşık bamyayı yarar, salgısı suya geçer. Bamya çatala kolay batmalı ama bütün durmalı. En iri et parçasını kes; içinde pembelik kalmamalı, suyu berrak olmalı (74 °C).",
+    "Dinlendir, tabağa al: Ocağı kapat, kapağı kapalı 3 dakika beklet; su hafifçe koyulaşır. Tadına bak, tuzunu ayarla. Suyu fazlaysa bamyayı ezmeden kapağı açık 3 dakika kaynat, azsa kenardan birkaç kaşık sıcak su ekle. Geniş kepçeyle dipten alıp derin tabaklara, suyuyla birlikte koy."
+  ],
+  "puf": [
+    "Yemek sümüksü olduysa bamya karıştırılmış ya da fazla pişmiştir. Kapağı açıp 3–4 dakika hafif kaynat, birkaç damla limon daha sık; azalır.",
+    "But yerine göğüs kullanırsan eti kızarttıktan sonra tabağa al, bamyayla birlikte geri koy. Göğüs yarım saat kaynarsa kurur.",
+    "Taze bamya bulursan şapkasını koni biçiminde, gövdeyi delmeden soy. Delinen bamya bütün salgısını tencereye bırakır; pişmesi 5–10 dakika uzayabilir.",
+    "Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Isıtırken de karıştırma, tencereyi salla, dumanı tütene kadar ısıt."
   ]
 }

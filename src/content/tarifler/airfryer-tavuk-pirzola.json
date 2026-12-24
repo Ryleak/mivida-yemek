@@ -25,9 +25,18 @@
     }
   ],
   "adimlar": [
-    "Pirzolaları kurula, limon suyu, baharat, yağ ve tuzla ov.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Etleri derisi altta koy, 8 dakika pişir.",
-    "Çevir, deri üstte 8-9 dakika daha pişir.",
-    "En kalın yerini kes: içi bembeyaz, suyu berrak olmalı. Değilse 3 dakika ekle."
+    "Karışımı hazırla: Küçük bir kapta {zeytinyagi:2} zeytinyağını, {limon-suyu} limon suyunu, {tavuk-baharati} tavuk baharatını ve {tuz:3} tuzu karıştır. Baharat paketinin içindekiler bölümünde tuz yazıyorsa tuzu yarıya indir.",
+    "Pirzolaları kurula: {tavuk-pirzola} tavuk pirzolayı dolaptan şimdi çıkar, yıkama. İki yüzünü, en çok da derisini kâğıt havluyla bastırarak kurula; ıslak deri çıtırlaşmaz, lastik gibi kalır. Etin bir yeri belirgin kalınsa oraya yarım santim derinliğinde iki çizik at ki her yeri aynı anda pişsin.",
+    "Etli yüzü baharatla: Karışımı yalnız etli yüze sür, çiziklerin içine de girsin. Derili yüze {zeytinyagi:2} zeytinyağını ve {tuz:1} tuzu sür; limon deriyi ıslatır, baharat da orada yanar. Bekletmen gerekmez. Elini, tahtayı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Eti baharatlarken airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Sıcak sepete değen deri yapışmaz ve yağını hemen bırakmaya başlar.",
+    "Derisi altta başla: Pirzolaları derisi alta gelecek biçimde, birbirine değmeden tek sıra diz. 190 derecede 8 dakika pişir. Etin üstü matlaşır, derinin yağı sepetin altına damlar.",
+    "Çevir, deriyi kızart: Maşayla çevir, derisi üste gelsin. 8–9 dakika daha pişir. Deri altın kahverengi ve gergin olmalı, maşayla vurunca tok ses vermeli. Erken kararıyorsa ısıyı 180 dereceye indir.",
+    "Kontrol et, dinlendir: En kalın parçayı ortasından kes; içi beyaz, akan suyu berrak olmalı (74 °C). Pembelik varsa 3 dakika daha pişir. Derisi üstte tabağa al, üstünü örtmeden 2 dakika beklet; kapatırsan buhar deriyi yumuşatır. Tabakta biriken suyu etin yanına gezdir."
+  ],
+  "puf": [
+    "Deri çıtır olmadıysa ya ıslak kalmıştır ya da parçalar üst üste gelmiştir. Derisi üstte, 200 derecede 2 dakika daha tut.",
+    "But derisi çok yağ bırakır. Cihazdan duman çıkarsa durdur, haznenin dibindeki yağı dök, sepetin altına iki kaşık su koyup devam et.",
+    "İçinde kemik bırakılmış pirzola aldıysan süreyi 4–5 dakika uzat ve kemiğin dibinden kontrol et; en geç orası pişer.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 180 derecede 5 dakikada, ortası dumanı tütene kadar ısıt; mikrodalga deriyi yumuşatır."
   ]
 }

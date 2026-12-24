@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve nohut.",
-  "sure": 22,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Röştiyi tabağa al, nohudu üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süzgeçte soğuk suyla durula, köpük kalmasın. Temiz bir havluya yay, üstünden ikinci havluyla ovala; gevşeyen kabukları at. Kuru nohut tavada çıtır olur, ıslak nohut yağı sıçratır.",
+    "Yoğurdu çırp: {dereotu} dereotunu yıkayıp kurula, ince kıy. {yogurt} yoğurt, {limon-suyu:5} limon suyu ve {tuz:0.5} tuzla küçük bir kâsede karıştır, dolaba koy. Beklerken dereotunun kokusu yoğurda geçer.",
+    "Patatesi rendele ve sık: {patates} patatesi ve {sogan} soğanı soy, rendenin iri gözünde rendele. Mutfak bezine doldur, ağzını burup lavabonun üstünde 1 dakika sık; suyu akmaz olsun. {tuz:1.5} tuzla karıştır, hemen tavaya geç.",
+    "Röştiyi başlat: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:4} zeytinyağını koy, dalgalansın. Patatesi 17–18 cm çapında bir daire hâlinde yay, 1 cm'den ince olana kadar bastır. 7 dakika dokunma. İlk dakikalarda sık sık kaldırıp bakarsan kabuk tutmadan dağılır.",
+    "Ters çevir: Kenar altın rengi olunca röştiyi düz bir tabağa kaydır. Üstüne ikinci tabağı kapat, çevir, tavaya {zeytinyagi:3} zeytinyağını koyup geri kaydır. 5–6 dakika daha pişir. Çatal ortasına takılmadan girince tel ızgaraya al.",
+    "Nohudu kızart: Aynı tavaya {zeytinyagi:3} zeytinyağını ve nohudu koy, orta-yüksek ateşte tek kat yay. 2 dakika oynatma, sonra 2 dakika sallayarak çevir. Dışı altın rengi olup tıkırdamaya başlayınca ateşi kıs, {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye karıştır.",
+    "Bir kısmını ez: Ocağı kapat. Nohudun kabaca üçte birini tavada çatalla ez, {limon-suyu:5} limon suyunu gezdir ve karıştır. Ezilen kısım bütün taneleri tutar, nohut röştinin üstünden yuvarlanmaz.",
+    "Tabağa al: Röştiyi tabağa koy, nohudu ortasına yığ. Kenarı açık kalsın ki çıtırlığını korusun. Yoğurdu yanına al, her lokmada batırarak ye."
+  ],
+  "puf": [
+    "Nohut patlayıp sıçrıyorsa içinde su kalmıştır. Tavanın üstünü kapakla yarım ört, 1 dakika sonra aç.",
+    "Kuru nohuttan yapıyorsan geceden 10–12 saat ıslat, 60–90 dakika haşla. Bu süre tarife dahil değildir.",
+    "Taze patates sulu ve az nişastalıdır, röşti kolay dağılır. Kabuğu kalın, kuru patates seç.",
+    "Saklama: Nohut dolapta 3 gün, röşti 1 gün durur. İkisini de yağsız tavada orta ateşte ısıt; mikrodalgada çıtırlık gider."
   ]
 }

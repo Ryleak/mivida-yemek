@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kayısıları dörde böl, sıcak suda beklet. Nohudu süz, durula, kurula. Soğanı kalın dilimle.",
-    "Kemiksiz, derisiz butu 2,5 santimlik parçalara böl. Yağ, isot, kimyon, tarçın ve tuzla ov.",
-    "Tavuğu, nohudu ve soğanı geniş tepsiye tek kat yay. Elini, tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "12 dakika pişir. Süzülmüş kayısıyı ekleyip karıştır, 6-7 dakika daha tut; baştan konursa yanar.",
-    "En büyük eti kes, pembe yer görürsen 3 dakika daha pişir. Limon suyunu gezdir, maydanozu kıyıp serp."
+    "Kayısıyı ıslat: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), raf ortada olsun. {kuru-kayisi} kuru kayısıyı dörde böl, bir kâseye koy, {su:150} sıcak suda beklet. Islanan kayısı fırında yanmaz, içi yumuşar.",
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süzgece al, köpüğü bitene kadar musluğun altında durula; konservenin suyu tuzludur. Kâğıt havluya yay, üstünden yuvarlayarak kurut; kuru nohudun kabuğu çıtır olur. {kirmizi-sogan} kırmızı soğanı soy, yarım parmak kalınlığında yarım ay dilimle.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2,5 cm'lik parçalara böl; bu boy nohutla aynı sürede pişer. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla karıştır: Büyük bir kapta {isot} isot, {kimyon} kimyon, {tarcin} tarçın, {tuz:3} tuz ve {zeytinyagi} zeytinyağını karıştır. Önce tavuğu at ve ov, sonra nohudu ve soğanı ekleyip çevir; kapta kalan baharat onlara geçsin. Bekletmen gerekmez.",
+    "Tepsiye yay: Geniş tepsiye pişirme kâğıdı ser, karışımı tek kat yay; et parçaları birbirine değmesin. Kabı ve elini sıcak, köpüklü suyla yıka. 11 dakika pişir; soğanın uçları kahverengileşmeye, nohudun kabuğu buruşmaya başlar.",
+    "Kayısıyı ekle: Kayısıyı süz, suyunu dök. Tepsiyi çıkar, eti çevir, kayısıyı serpip karıştır. 6–7 dakika daha pişir. Kayısı şekerlidir; baştan girseydi et pişene kadar kararırdı.",
+    "Kontrol et ve bitir: En iri eti böl; pembelik kalmamalı, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. {maydanoz} maydanozu yıka, kurula, kıy. {limon-suyu} limon suyunu tepsiye gezdir, tahta kaşıkla karıştırıp dibe yapışan baharatı çöz. Tabağa al, maydanozu serp."
+  ],
+  "puf": [
+    "Tarçını artırma. Bu kadarı eti tatlandırır; fazlası yemeğe acımsı bir tat verir ve isotu bastırır.",
+    "Nohut fırında çıtlayıp sıçrayabilir. Kapağı açınca yüzünü hemen yaklaştırma, birkaç saniye bekle.",
+    "Limon suyunu fırından önce koyma; tepsi sulanır, nohut kızarmaz. En sonda ekşi tadı da canlı kalır.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Tavada iki kaşık suyla ısıt, et dumanı tütecek kadar ısınsın."
   ]
 }

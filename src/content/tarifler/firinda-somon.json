@@ -1,9 +1,11 @@
 {
   "ad": "Fırında somon",
   "ozet": "Limonlu dereotlu.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "somon",
@@ -23,13 +25,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Somonu kâğıt havluyla kurula, kılçık varsa cımbızla çek.",
-    "Yağ, limonun yarısının suyu, tuz ve karabiberle ov.",
-    "Pişirme kâğıdı serili tepsiye derisi altta koy.",
-    "12-15 dakika pişir; kalınlığa göre değişir.",
-    "Çatalı batır: katman katman ayrılıyor ve ortası pembe-matsa hazır. Dereotunu kıyıp serp, kalan limonla ye."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır; soğuk fırına giren somon ağır ağır kurur, bu yüzden ısınmasını bekle. Tepsiye pişirme kâğıdı ser.",
+    "Somonu kurula: {somon} somonu dolaptan fırın ısınmak üzereyken çıkar, yıkama. Tek parçaysa iki eşit porsiyona böl. Kâğıt havluyla her yanını, derisini de kurula. Parmağını etin üstünde baştan kuyruğa gezdir; batan kılçığı cımbızla, yattığı yöne doğru çek.",
+    "Yağla ve tuzla: {limon:20} limonu bir kâseye sık, çekirdeğini al. {zeytinyagi} zeytinyağı, {tuz:3} tuz ve {karabiber:0.5} karabiberle karıştır. Karışımı somonun üstüne ve yanlarına elinle sür. Dinlendirmen gerekmez; yağlı balık tadı yüzeyden alır.",
+    "Tepsiye koy: Parçaları derisi altta, aralarında üç parmak boşlukla kâğıdın üstüne yerleştir. İnce karın ucunu altına kıvır ki kalın yerle aynı anda pişsin. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Isınmış fırının orta rafında 12–14 dakika pişir. Bu süre 2,5–3 cm kalınlık içindir; 2 cm'lik parçaya 9–10 dakika yeter. Balığı çevirme, fırının kapağını da sık sık açma. Üst yüzü koyu pembeden açık pembeye döner, kenarında katmanlar belirir.",
+    "Pişmeyi kontrol et: En kalın yere çatal batırıp çeyrek tur çevir. Et yaprak yaprak ayrılıyor, ortası mat ve nemliyse hazırdır (63 °C). Ortası parlak ve saydamsa 2 dakika daha pişir, yeniden bak.",
+    "Dereotunu serp, tabağa al: Somonu tepside 2 dakika dinlendir. Bu arada {dereotu} dereotunu yıka, kurula, kalın sapını atıp ince kıy. Spatulayı deriyle etin arasına sok, eti kaldır; deri kâğıtta kalır. Dereotunu serp, {limon:20} limonu dilimleyip tabağın kenarına koy, yerken sık."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Yan yüzden beyaz pıhtı çok çıktıysa fırın fazla sıcaktır ya da süre uzamıştır. Zararı yoktur, bıçağın sırtıyla sıyır; sonraki sefer 2 dakika erken al.",
+    "Dereotunu fırına sokma. Taze ot 200 derecede kararır ve kokusunu kaybeder, sona kalması bundandır.",
+    "Deriyi de yemek istersen parçayı son 2 dakika üst ızgaranın altına derisi üstte koy; kabarıp çıtırlaşınca al.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Soğuk hâliyle ufalayıp yiyebilirsin; ısıtırsan kapaklı tavada dumanı tütene kadar ısıt."
+  ]
 }

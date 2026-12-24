@@ -1,7 +1,7 @@
 {
   "ad": "Yoğurtlu tavuklu pide",
   "ozet": "Tereyağlı domates soslu.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu ince şerit kes, kurula. Pideyi lokmalık doğra, kuru tavada 3 dakika çıtırlat, tabaklara yay.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra 7 dakikada kızart. İçi beyaz olmalı. Pidelerin üstüne koy.",
-    "Aynı tavada tereyağının yarısında salçayı 1 dakika çevir, rendelenmiş domatesi ve tuzu ekle, 4 dakika koyulaştır, dök.",
-    "Oda sıcaklığındaki yoğurdu yanına koy. Kalan tereyağını pul biberle kızdırıp gezdir."
+    "Yoğurdu ve domatesi hazırla: {yogurt} yoğurdu dolaptan çıkar, {tuz:0.5} tuzla pürüzsüz olana kadar çırp, tezgâhta bırak; buz gibi yoğurt tabağı soğutur. {domates} domatesi yıka, ikiye böl, kesik yüzünden rendele, elinde kalan kabuğu at.",
+    "Pideyi çıtırlat: {pide} pideyi 2 cm'lik kareler kes. 28 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt, pideyi yağsız koy. 3–4 dakika arada çevir; dışı kuru ve hafif kızarık olsun, içi yumuşak kalsın. İki tabağa yay. Kuru pide sosu çeker ama hamurlaşmaz.",
+    "Tavuğu ince kes: Pide tavadayken {tavuk-gogsu} tavuk göğsünü dolaptan al, yıkama, kâğıt havluyla kurula. Bıçağı yatık tutup yarım santim kalınlığında yaprak yaprak dilimle, sonra 2 cm eninde şeritlere böl. {tuz:2.5} tuzla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu ocağa koy: Küçük bir sos tenceresinde {tereyagi:8} tereyağını orta ateşte erit. {domates-salcasi} domates salçasını 1 dakika ezerek kavur, domatesi ve {tuz:1} tuzu ekle. Kapağı açık, orta ateşte 6–7 dakika, arada karıştırarak kaynat. Kaşığın sırtını kaplayan, akan bir sos olmalı.",
+    "Tavuğu kızart: Sos kaynarken boş tavayı orta-yüksek ateşe al, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek kat yay, 3 dakika dokunma, kenarları kızarsın. Çevir, 2–3 dakika daha pişir. En kalın dilimi kes; içi bembeyaz, suyu berrak olmalı (74 °C).",
+    "Tabağı kur: Tavuğu pidelerin üstüne eşit böl. Domates sosunu sıcak sıcak tavuğun ve pidenin üstüne gezdir. Yoğurdu yanına, tabağın boş kenarına koy; sosun üstüne dökersen sulanır.",
+    "Tereyağını kızdır: Boşalan tavayı orta ateşe al, {tereyagi:12} tereyağını erit. Köpüğü inip rengi açık kahveye dönmeye başlayınca, 1 dakika kadar sonra, ocağı kapat ve {pul-biber} pul biberi at. 10 saniye çevir, cızırdarken tabakların üstüne gezdir, hemen ye."
+  ],
+  "puf": [
+    "Pul biberi ocak kapandıktan sonra at. Kızgın yağda, ateşin üstünde birkaç saniyede kararır ve acılaşır.",
+    "Sos ekşi geldiyse 2 dakika daha kaynat, suyu azaldıkça tatlanır. Fazla koyulaştıysa iki kaşık sıcak su ekle.",
+    "Et dilimi ne kadar ince olursa yemek o kadar döner gibi olur. Göğüs yumuşaksa ve kesemiyorsan dilimlemeden önce 10 dakika buzlukta tut.",
+    "Saklama: Tavuğu ve sosu ayrı kaplarda dolapta 3 gün tut, dumanı tütene kadar ısıt. Pideyi, yoğurdu ve kızgın yağı yiyeceğin gün hazırla."
   ]
 }

@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Pırasayı halka doğra, aralarındaki toprağı bol suda yıka. Havucu ince dilimle.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 4 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Hindiyi ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), rafı ortaya al. 12 dakikada ısınır. Daha sıcak yapma, sostaki bal çabuk yanar. Tepsiye pişirme kâğıdı ser.",
+    "Pırasayı yıka, doğra: {pirasa} pırasanın köklü ucunu ve sert koyu yeşil yapraklarını kes. Boyuna ortasına kadar yar, akan suyun altında yaprak aralarını açarak toprağını akıt. 2 cm'lik parçalar kes, kâğıt havluyla kurula. {havuc} havucu soy, 3 milimetre kalınlığında halkalar yap; kalın havuç bu sürede yumuşamaz.",
+    "Sebzeyi önden pişir: Pırasayı ve havucu tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır. Yağ yaprakların arasına da girsin, kuru kalan pırasa ucu yanıp acılaşır. Tek sıra yay, ısınan fırında 8 dakika pişir.",
+    "Hindiyi şerit kes: Sebze fırındayken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Etin çizgilerine dik yönde 1,5 cm kalınlığında, parmak boyunda şeritler kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Ballı hardala bula: Kapta {hardal} hardalı, {bal} balı, {zeytinyagi:4} zeytinyağını, {karabiber} karabiberi ve {tuz:1} tuzu çatalla çırp; sos parlak ve koyu olmalı. Hindiyi at, her yanını kapla. Bekletmen gerekmez; istersen üstü kapalı olarak dolapta 30 dakika tutabilirsin.",
+    "Birlikte pişir: Tepsiyi çıkar, sebzeyi karıştırıp kenarlara çek. Hindiyi ortaya aralıklı diz, kapta kalan sosu etin üstüne sür. 7 dakika pişir, şeritleri çevir, 6 dakika daha pişir. Sos ete yapışmış, kenarları açık kahverengi olmalı.",
+    "Kontrol et, tabağa al: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Pırasa parmakla ezilecek kadar yumuşak olmalı. 2 dakika beklet, pırasayı alta yay, hindiyi üstüne diz, tepsideki sosu kaşıkla sıyırıp gezdir."
+  ],
+  "puf": [
+    "Bal hardalın keskinliğini kırar ve eti kızartır. Sos kâğıtta kararmaya başlarsa ısıyı 180 dereceye indir, hindinin süresini 2 dakika uzat.",
+    "Pırasanın dış yaprağı kuruyup kâğıt gibi oluyorsa çok ince kesilmiştir. Bir dahaki sefere 2 cm'den kısa kesme.",
+    "Hardalın kendisi tuzludur. Tadına bak; çok tuzlu ve keskinse hindinin tuzunu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavaya bir kaşık su koy, kapağı kapalı, kısık ateşte dumanı tütene kadar ısıt; sos yeniden akışkan olur."
   ]
 }

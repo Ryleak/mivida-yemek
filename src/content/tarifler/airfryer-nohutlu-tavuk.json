@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer nohutlu tavuk",
   "ozet": "Çıtır nohutlu.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,11 +33,19 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, kâğıt havluyla kurula; kuru nohut çıtırlaşır.",
-    "Tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavuk, nohut, kimyon, toz biber, yağ ve tuzu bir kapta karıştır.",
-    "Airfryer'ı 195 derecede ısıt, karışımı tek sıra yay, 12 dakika pişir, yarısında salla.",
-    "Doğranmış domatesi ekle, 4 dakika daha pişir.",
-    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+    "Nohudu kurut: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {haslanmis-nohut} haşlanmış nohudu süz; konserveyse akan suda köpüğü gidene kadar durula. Kâğıt havluya yay, üstüne ikinci bir havlu koyup avucunla yuvarla. Soyulan kabukları at. Kuru nohut çıtırlaşır, ıslak nohut sepette patlayıp sıçrar.",
+    "Nohudu baharatla: Nohudu bir kaba al; {zeytinyagi:5} zeytinyağı, {kimyon:1} kimyon, {kirmizi-toz-biber:1} kırmızı toz biber ve {tuz:1} tuzla karıştır. Konserve nohut tuzluysa bu tuzu koyma.",
+    "Önce nohut: Nohudu sıcak sepete yay, 200 derecede 5 dakika pişir. Nohut tavuktan geç kurur, önden başlaması gerekir.",
+    "Domatesi hazırla: Nohut pişerken {domates} domatesi yıka, dörde böl, çekirdekli sulu kısmını kaşıkla al ve at. Etli kısmını 3 cm'lik parçalara kes. Sulu kısım kalırsa nohudun çıtırlığı gider.",
+    "Tavuğu doğra ve bula: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik küpler doğra; {zeytinyagi:5} zeytinyağı, {kimyon:1} kimyon, {kirmizi-toz-biber:1} kırmızı toz biber, {tuz:3} tuz ve {karabiber:1} karabiberle ayrı bir kapta karıştır. Bekletme gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu ekle: Sepeti salla, tavuk küplerini nohudun üstüne birbirine değmeden diz. 7 dakika pişir; tavuğun üst yüzü beyazlaşıp kenarları renk almaya başlar.",
+    "Domatesi ekle: Sepeti çek, tavuğu ve nohudu kaşıkla alt üst et. Domatesi kabuğu alta gelecek biçimde üste koy, 4 dakika daha pişir. Domates buruşup kenarından hafif kararmalı, nohut sallanınca tıkırdamalı.",
+    "Kontrol et, topla: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Nohudu ve tavuğu tabağa al, domatesi en üste koy; 2 dakika beklet ve nohut yumuşamadan ye."
+  ],
+  "puf": [
+    "Sepetin delikleri genişse nohut alta düşer. Delikli pişirme kâğıdı ser ama yalnız üstünde yemek varken; boş ısıtırken fan kâğıdı ısıtıcıya savurur.",
+    "Evde haşladığın nohut fazla yumuşaksa çıtırlaşmaz, dağılır. Kabuğu sağlam, içi yumuşak olanı kullan.",
+    "Sepet doluysa iki kat olan yer buğulanır. Küçük cihazda nohudu önce tek başına bitir, tavukla domatesi sonra pişir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Nohut ertesi gün yumuşar; tavada kuru olarak 3–4 dakika çevirirsen toparlanır."
   ]
 }

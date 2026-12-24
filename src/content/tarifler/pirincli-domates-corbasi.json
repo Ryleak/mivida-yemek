@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "domates",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka. Soğanı ince doğra, domatesi rendele.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Domatesi ekle, 3 dakika pişir.",
-    "1 litre sıcak su ve tuzu ekle. Kaynayınca pirinci ekle.",
-    "Kısık ateşte 15 dakika, pirinç yumuşayana kadar pişir.",
-    "İstersen kaşar ya da kuru naneyle ye."
+    "Soğanı kavurmaya başla: Su ısıtıcıda 1 litreden biraz fazla su kaynat. {sogan} soğanı yarım santimden küçük doğra. 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. 5 dakika, arada karıştırarak uçları sararana kadar çevir.",
+    "Domatesi rendele: Soğan kavrulurken {domates} domatesi yıka, enine ikiye böl, kesik yüzünü rendenin iri gözüne sürt. Elinde kalan kabuğu at. Suyunu dökme; çorbanın tadı ve rengi oradan gelir.",
+    "Salçayı aç: {domates-salcasi} domates salçasını soğanın yanına koy, kaşığın sırtıyla ezerek 1 dakika çevir. Az olması seni şaşırtmasın, işi rengi koyultmak; asıl tat domatesten.",
+    "Domatesi koyult: Rendelenmiş domatesi ekle, orta ateşte, kapağı açık 4 dakika fokurdat. Kaşığı dipte gezdirince iz bir an açık kalmalı. Sulu bırakırsan çorba çiğ domates kokar.",
+    "Pirinci pişir: {pirinc} pirinci süzgeçte bir kez durula. Islatman gerekmez, bol suda kendiliğinden yumuşar. {su:1000} kaynar suyu tencereye dök, {tuz:8} tuzu at, kaynayınca pirinci ekle. Dibe yapışmasın diye hemen karıştır.",
+    "Taneyi yumuşat: Ateşi kıs, kapağı aralık bırak, 15 dakika pişir. 5 dakikada bir dipten karıştır. Bir taneyi parmaklarının arasında ez; ortasında sert, beyaz nokta kalmamalı. Pirinç dağılmadan, bütün ama yumuşakken ocağı kapat.",
+    "Dinlendirip sun: {karabiber:1} karabiberi kat, kapağı kapalı 2 dakika beklet; pirinç son suyunu çeker. Çorba tanesi bol ama akışkan olmalı, koyulaştıysa 4–5 kaşık sıcak suyla aç. Tuzuna bak, dipten alarak dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Pirinci çok yıkama. Tanenin üstünde kalan ince toz çorbaya hafif bir kıvam verir; başka koyultucu gerekmez.",
+    "Domates ekşiyse suyu koymadan önce 3–4 dakika daha fokurdat. Suyu uçtukça ekşiliği azalır, tatlılığı öne çıkar.",
+    "Bekleyen çorbada pirinç suyu çeker ve lapaya döner. Yarın yiyeceğin bölümü pirinci koymadan ayır, ısıtırken pirinciyle yeniden pişir.",
+    "Kapaklı kapta dolapta 2 gün durur. Pirinçli olduğu için tezgâhta 2 saatten uzun bekletme, dumanı tütene kadar ısıt."
   ]
 }

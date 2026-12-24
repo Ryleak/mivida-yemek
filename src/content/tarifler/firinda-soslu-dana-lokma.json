@@ -1,7 +1,7 @@
 {
   "ad": "Teriyaki soslu bonfile lokma",
   "ozet": "Tepside parlayan küçük lokmalar.",
-  "sure": 22,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırını içindeki tepsiyle 230 dereceye ısıt. Brokoliyi küçük çiçeklere ayır, susam yağının yarısıyla karıştır, 6 dakika pişir.",
-    "Bonfileyi 2,5 santim küp doğra, kurula. Kalan yağ ve rendelenmiş zencefille karıştır.",
-    "Eti tepsiye aralıklı koy, 5 dakika pişir.",
-    "Teriyakiyi gezdir, karıştır, 2-3 dakika daha tut. Sos tuzludur, tuz atma. Susamla ye."
+    "Tepsiyi kızdır: Kenarlı metal tepsiyi ortanın bir üstündeki rafa koy, fırını alt-üst ayarda 230 dereceye getir (fanlıda 210). Tepsiyle birlikte 12 dakikada ısınır. Et ve brokoli sıcak metale değince hemen kızarmaya başlar.",
+    "Brokoliyi hazırla: {brokoli} brokoliyi 3 cm'lik çiçeklere ayır. Sapının sert kabuğunu soy, içini 1 cm kalınlığında dilimle; atma, tatlıdır. Yıka, kâğıt havluyla kurula, {susam-yagi:4} susam yağıyla karıştır. Çiçeklerin arasında su kalırsa kızarmaz, buharda pişer.",
+    "Eti doğra: {bonfile} bonfileyi dolaptan şimdi çıkar; küçük küpler çabuk ısındığı için önceden bekletmen gerekmez. Kurula, 2,5 cm'lik eş küpler doğra. {zencefil} zencefili kaşığın kenarıyla kazıyıp rendele. Eti zencefil ve {susam-yagi:4} susam yağıyla karıştır.",
+    "Brokoliyi önden pişir: Kızgın tepsiyi eldivenle çıkar, brokoliyi yay, aynı rafa geri sür. 7 dakika pişir; uçları koyulaşır, sapı hâlâ diridir. Bu arada etin değdiği tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti ekle: Brokoliyi tepsinin bir yanına topla. Küpleri boş kalan yere, aralarında 1 cm boşlukla koy. 5 dakika pişir. Küplerin dışı kahverengiye döner, içi pembedir. Tuz atma; tuzu sos verecek.",
+    "Sosla parlat: {teriyaki} teriyaki sosu etin ve brokolinin üstüne gezdir, spatulayla çevirip her yanını kapla. 2–3 dakika daha fırında tut. Sos kabarcıklanıp ete yapışınca hazırdır; daha uzun kalırsa içindeki şeker yanar.",
+    "Kontrol et, tabağa al: Bir küpü kes; ortası en çok hafif pembe olmalı (63 °C). Kırmızıysa 1 dakika daha tut. Tepsiyi tezgâhta 3 dakika beklet, et suyunu toplar. Tabağa al, tepsideki sosu kazıyıp üstüne dök, {susam} susam serp."
+  ],
+  "puf": [
+    "Sosu baştan dökme. Şekerli sos 230 derecede birkaç dakikada kararır; et de sosun içinde haşlanır.",
+    "Tepsideki sos cıvık kaldıysa eti ve brokoliyi tabağa al, sosu tepside 2 dakika daha fırında koyulaştır.",
+    "Tepsiye pişirme kâğıdı serme; kızgın metalle et arasına girer, kızarmayı azaltır. Yapışan sosu sıcak suda 10 dakika bekletince kolay çıkar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt; sos yeniden akışkan olur."
   ]
 }

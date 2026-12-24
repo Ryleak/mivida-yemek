@@ -1,9 +1,10 @@
 {
   "ad": "Etli nohut",
-  "ozet": "Pilavın yanına.",
-  "sure": 80,
+  "ozet": "Nohut 12 saat ıslanır, etle kısık ateşte pişer.",
+  "sure": 105,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "nohut",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu akşamdan bol suda ıslat; 12 saat beklesin. Sabah suyunu dök, yıka.",
-    "Tencerede yağı ısıt, eti ekle, suyunu salıp çekene kadar 8 dakika kavur.",
-    "İnce doğranmış soğanı ekle, 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Nohudu ve üstünü 3 parmak geçecek kadar sıcak su ekle. Kaynayınca köpüğünü al.",
-    "Kapağı aralık, kısık ateşte 60 dakika pişir. Su azalırsa sıcak su ekle.",
-    "Bir nohudu parmaklarının arasında ez: kolay eziliyorsa tuzla, 5 dakika daha pişir."
+    "Nohudu akşamdan ıslat: {nohut} kuru nohudu ayıkla, kırık taneleri ve taşı at. Büyük bir kapta üstünü 8–10 cm geçecek soğuk suda 12 saat beklet; iki katına şişer, küçük kap taşar. Mutfak sıcaksa kabı dolaba koy, yoksa su ekşir. Bu bekleme pişirme süresinin dışındadır.",
+    "Hazırlığı bitir: Islatma suyunu dök, nohudu süzgeçte akan suyla durula. {sogan} soğanı soyup yemeklik doğra, yani yarım santimden küçük küp kes. Isıtıcıda su kaynatmaya başla.",
+    "Eti kavur: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy, 20 saniye sonra eti yay. Et önce su salar. 8–10 dakika, bu su uçup et yağda cızırdayana ve kenarları kahverengi olana kadar arada karıştır.",
+    "Soğanı ve salçayı ekle: Ateşi ortaya indir. Soğanı kat, 4–5 dakika, kenarları şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını ekle, 1–2 dakika ez; çiğ kokusu gitmeli, rengi koyulaşmalı. Dibe yapışan kahverengi tortuyu kaşıkla kazı.",
+    "Nohutla kaynat: Süzülen nohudu ve {su:1400} sıcak suyu koy. Su nohudun üstünü 3–4 cm geçmeli. Orta-yüksek ateşte kaynat, yüzeye çıkan beyaz köpüğü kaşıkla al. Tuzu henüz koyma.",
+    "Kısık ateşte pişir: Kapağı 1 cm aralık bırak, ateşi suyu ancak kıpırdatacak kadar kıs. 70–75 dakika pişir, 15 dakikada bir bak. Su nohudun hizasına inerse yarım su bardağı kaynar su ekle; soğuk su pişmeyi durdurur.",
+    "Tuzla ve kontrol et: Bir nohudu iki parmağının arasında ez; ortasında sert çekirdek kalmadan püre gibi dağılmalı. Et de çatalla kolayca bölünmeli. İkisi de olduysa {tuz:8} tuz ve {karabiber:1} karabiber at, 5 dakika daha pişir. Olmadıysa tuzlamadan 10 dakika daha tut.",
+    "Kıvamı ayarla, dinlendir: Suyu bol geldiyse bir kepçe nohudu kaşığın sırtıyla ezip tencereye geri kat, 2 dakika kaynat; yemek koyulaşır. Ocağı kapat, kapağı kapalı 5 dakika beklet. Derin tabağa nohudu, eti ve suyunu birlikte al."
+  ],
+  "puf": [
+    "Nohut bir türlü yumuşamıyorsa çoğunlukla ya bayattır ya da su kireçlidir. Yarım saat daha pişir, suyunu eksik etme.",
+    "Düdüklüde eti ve soğanı açıkta kavur, kalanı koyup düdük çıkınca kısık ateşte 30 dakika say. Tencereyi basınç kendi inince aç.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Bekledikçe suyunu çeker; ısıtırken yarım çay bardağı su kat, dumanı tütene kadar kaynat."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Levrekli havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde levrek.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, levreği üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. {domates-salcasi} domates salçasını derin kâsede {su:15} kaynar suyla ez, topak kalmasın. {su:60} kaynar suyu ve {tuz:1} tuzu kat. {ince-bulgur} ince bulguru içine serpip karıştır, üstünü tabakla kapat. 10–12 dakika beklet; salçalı su her taneyi aynı renge boyar.",
+    "Sebzeleri doğra: {havuc} havucu yıka, soy, ince rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıkayıp kurula, ince kıy. Balığa geçmeden bitir; levrek tabağa sıcak gitmeli.",
+    "Levreği kurula: {levrek} levrek filetosunu dolaptan pişirmeden hemen önce çıkar, yıkama. Et yüzünde parmağını gezdirip kılçıkları cımbızla çek. Kâğıt havluyla kurula, deriyi iki kez. {tuz:1} tuz ve {karabiber} karabiberi serp. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kısırı karıştır: Bulguru çatalla kabart; sertse bir kaşık sıcak suyla 3 dakika daha kapat. Sıcakken {limon-suyu:5} limon suyunu, {nar-eksisi} nar ekşisini, {zeytinyagi:2} zeytinyağını ve havucu ekleyip karıştır. Kâseyi açık bırak, balık pişerken ılısın.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, tabana yay. Yağ dalgalanıyorsa hazırdır; duman çıkarsa ocaktan çekip yarım dakika bekle.",
+    "Levreği pişir: Filetoyu derisi altta koy, 20 saniye spatulayla hafifçe bastır, deri düz kalsın. 3–4 dakika oynatma; et kenardan yukarı doğru beyazlaşır. Bir kez çevir, 1–2 dakika daha tut. En kalın yeri çatalla yaprak yaprak ayrılmalı, içi saydam değil mat olmalı (63 °C).",
+    "Balığı limonla: Levreği derisi üstte tabağa al, etin yanına {limon-suyu:5} limon suyunu gezdir, 1 dakika dinlensin. Limonu deriye dökersen çıtırlığı gider.",
+    "Tabağa kur: Ilıyan kısıra salatalığı ve maydanozu kat, tadına bakıp tuzunu düzelt. Tabağa yay, levreği derisi üstte üstüne koy. Deri çıtırken ye."
+  ],
+  "puf": [
+    "Kısırı balıktan önce karıştır. Kısır ılıdıkça güzelleşir, levreğin derisi ise bekledikçe yumuşar.",
+    "Balığı erken çevirirsen deri tavada kalır. Spatula altına kolay girmiyorsa 30 saniye daha bekle.",
+    "Kısır koyu ve kuru durursa ekşiyi değil suyu artır; bir kaşık ılık su taneleri açar, tadı bozmaz.",
+    "Saklama: Kısır dolapta 2 gün, levrek 1 gün durur, ayrı kaplarda. Balığı soğuk olarak ufalayıp kısıra karıştırabilirsin."
   ]
 }

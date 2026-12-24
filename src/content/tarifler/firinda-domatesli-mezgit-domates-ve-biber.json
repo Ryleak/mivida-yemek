@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Balığı ve sebzeyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 16 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti çözdür: {mezgit} mezgit filetosu dondurucudaysa akşamdan dolabın alt rafına, derin bir tabağa al. Pişirmeden önce tam çözülmüş olsun; ortası buzlu fileto tepsiye su salar. Çözüldükten sonra da fırına girene kadar dolapta tut.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser ve sebzeye başla.",
+    "Domatesi ve biberi kes: {domates} domatesi yıka, 1 cm kalınlığında yuvarlak dilimle; daha incesi fırında dağılır. {biber} yeşil biberi boyuna ikiye böl, çekirdeğini al. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla bula. Domatesi tepsinin bir yanına, biberi kesik yüzü altta öteki yanına diz.",
+    "Kekikli salçayı hazırla: Bir kâsede {domates-salcasi} domates salçasını {su:15} suyla ez. {zeytinyagi:6} zeytinyağı, {kekik} kekik, {karabiber} karabiber ve {tuz:1.5} tuz ekleyip karıştır. Kaşıktan ağır ağır akmalı; akmıyorsa 1 tatlı kaşığı su kat.",
+    "Balığı kurula ve sosla: Mezgiti yıkama. Kâğıt havluyla iki yüzüne sıkıca bastır, havlu ıslanırsa yenisini al; ıslak balıkta sos kayar. Sosu fırçayla ya da kaşığın sırtıyla iki yüzüne sür. İnce kuyruk ucunu altına katla. Bekletmen gerekmez. Balığın değdiği kabı sıcak, köpüklü suyla yıka.",
+    "Birlikte fırınla: Balığı tepsinin ortasına, domatese değmeyecek biçimde koy; domatesin suyu balığı haşlamasın. Orta rafta 13–15 dakika pişir, balığı çevirme. Domatesin kenarı büzülmüş, biberin kabuğu yer yer kahverengi olmalı.",
+    "Kontrol et, tabağa al: En kalın yere çatal batırıp çevir. Eti kar beyazı ve matsa, yaprak yaprak ayrılıyorsa hazırdır (63 °C). Ortası camsıysa 2 dakika daha pişir. Domatesi tabağa altlık gibi ser, balığı geniş spatulayla üstüne al, biberi yanına koy."
+  ],
+  "puf": [
+    "Mezgit yağsız bir balıktır, fazla pişince pamuk gibi olur. 1 cm'lik ince filetoda 9. dakikadan sonra bakmaya başla.",
+    "Sebzen tepsiye sığmıyorsa domatesi azaltma, tepsiyi büyüt. Üst üste binen domates kızarmaz, sulanır.",
+    "Biber hâlâ sertse balığı al, tepsiyi üst rafa çıkarıp sebzeyi 3 dakika daha tut.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Kapaklı tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

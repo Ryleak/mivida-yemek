@@ -4,6 +4,7 @@
   "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patates",
@@ -22,16 +23,32 @@
       "miktar": 80
     },
     {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
       "urun": "zeytinyagi",
       "miktar": 20
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Patatesi soy, yarım cm kalınlığında halka doğra; ince olursa eşit pişer.",
-    "Soğanı ve biberi ince doğra, domatesi rendele.",
-    "Tavada yağın yarısında soğanı ve biberi 4 dakika çevir. Domatesi, tuzu ve yarım su bardağı suyu ekle, 3 dakika pişir.",
-    "Patatesi kalan yağ ve tuzla harmanlayıp fırın kabına balık sırtı diz, sosu üstüne dök.",
-    "Folyoyla kapat, 25 dakika pişir. Folyoyu al, 10 dakika daha pişir. Bıçak kolayca giriyorsa hazır."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. Isınması 10 dakika kadar sürer; o arada patatesi hazırlayacaksın. Fırının büyük tepsisine pişirme kâğıdı ser.",
+    "Patatesi dilimle: {patates} patatesi soy, yıka, yarım santim kalınlığında yuvarlak dilimle. Dilimler eş kalınlıkta olsun; yoksa ince olan kururken kalın olan sert kalır. Kâğıt havluyla iki yüzünü de kurula, ıslak dilim kızarmaz.",
+    "Patatesi kızart: Dilimleri tepside {zeytinyagi:12} zeytinyağı ve {tuz:4} tuzla, her yüzü parlayana kadar elinle karıştır. Tek sıra yay. Orta rafta 18–20 dakika pişir, çevirmen gerekmez. Kenarları altın rengi olmalı, çatal ortasına az dirençle girmeli.",
+    "Sosun sebzesini doğra: Patates fırındayken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küpler yap. {biber} yeşil biberin sapını ve çekirdeğini çıkar, ince halka kes. {sarimsak} sarımsağı ince kıy. {domates} domatesi ikiye bölüp rendele, elinde kalan kabuğu at.",
+    "Sosu pişir: 24 cm'lik tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi:8} zeytinyağını koy. Soğanı ve biberi 5 dakika, soğan şeffaflaşana kadar karıştır. Sarımsağı ve {domates-salcasi} salçayı ekle, 1 dakika çevir; salçanın çiğ kokusu gitsin. Domatesi, {su:100} sıcak suyu, {tuz:2} tuzu ve {karabiber:1} karabiberi koy. Kapaksız 4 dakika kaynat. Sos akıcı kalsın, patates onu içecek.",
+    "Kaba diz: 20x25 cm'lik bir fırın kabının dibine sostan 2 kaşık yay. Kızaran dilimleri balık sırtı diz: her dilim bir öncekinin yarısını örtsün. Kalan sosu üstüne gezdir, dilimlerin arasına da girsin.",
+    "Sosuyla pişir: Kabı orta rafa koy, 220 derecede üstü açık 10–12 dakika pişir. Sos kenarlarda fokurdamalı, açıkta kalan patates uçları koyulaşmalı. Bıçağı ortadaki dilimlere batır; dirençsiz giriyorsa hazırdır. Takılıyorsa üstünü folyoyla ört, 5–8 dakika daha tut.",
+    "Dinlendir, tabağa al: Kabı tezgâhta 3 dakika beklet; sos çekilir, dilimler dağılmadan alınır. Bir dilimin tadına bak, tuzu eksikse üstüne serp. Geniş spatulayla dilimleri sıra sıra al, dipte kalan sosu üstlerine dök."
+  ],
+  "puf": [
+    "Dilimleri önce kızartmanın nedeni domatestir. Çiğ patates ekşi sosun içinde çok geç yumuşar, bir saat pişse bile diri kalabilir.",
+    "Dilimler tepsiye tek sıra sığmıyorsa iki tepsi kullan, 10. dakikada raflarını değiştir. Üst üste kalan patates buğulanır, kızarmaz.",
+    "Son pişirmede sos erken kurursa kabın kenarından 3–4 kaşık sıcak su dök. Üstten dökersen kızaran yerler yumuşar.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde üstünü kapatıp dolaba koy, 3 gün içinde ye. 180 derece fırında 10–12 dakikada, ortası da dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 35,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "brokoli",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Brokoliyi çiçeklere ayır, kaynayan tuzlu suda 5 dakika haşla, süz. Yumuşak olsun ama dağılmasın.",
-    "Tencerede tereyağını erit, unu ekle, sürekli karıştırarak 2 dakika kavur; çiğ un kokusu gider.",
-    "Soğuk sütü azar azar ekle, çırpma teliyle topaklanmadan karıştır. Koyulaşıp kaşığın arkasını kaplayınca tuzla, ocaktan al.",
-    "Brokoliyi fırın kabına diz, sosu dök, rendelenmiş kaşarı serp.",
-    "15 dakika, üstü altın rengi olana kadar pişir. 5 dakika dinlendirip kes."
+    "Fırını ve suyu ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), teli ortanın bir üstündeki rafa tak. Orta boy tencerede {su:2000} suyu kapağı kapalı kaynat, {tuz:10} tuzu at. İkisi ısınırken brokoliyi ve kaşarı hazırla.",
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 4 cm'lik çiçeklere ayır. Kalın sapın sert kabuğunu soy, içini 1 cm kalınlığında dilimle. {kasar} kaşarı rendele, kenarda dursun. {sut} sütü dolaptan çıkarıp ölç, elinin altında olsun.",
+    "Kısa haşla: Brokoliyi kaynayan suya at, kapağı açık 3 dakika haşla. Rengi canlı yeşil olmalı, bıçak sapına hafif dirençle girmeli; fırında yumuşamaya devam edecek. Süzgece al, 2 dakika buharı çıksın, sonra silkele. Çiçeklerin içinde kalan su sosu sulandırır.",
+    "Unu kavur: Küçük, kalın tabanlı bir tencerede {tereyagi} tereyağını orta ateşte erit. Köpürünce {un} unu dök, çırpma teliyle 2 dakika sürekli karıştır. Karışım kabarcıklanıp açık saman renginde kalmalı, çiğ un kokusu gitmeli. Kahverengileşiyorsa ateşi hemen kıs.",
+    "Beşameli pişir: Sütü soğuk soğuk, önce yarım çay bardağı kadar dök, pürüzsüz bir macun olana kadar çırp. Kalanını üç seferde ekle. Orta ateşte 4–5 dakika, dibini sıyırarak karıştır. Kaşığın arkasına parmağınla çizgi çek; çizgi kapanmıyorsa sos hazırdır. {tuz:2} tuz ve {karabiber:1} karabiberi kat, ocaktan al.",
+    "Kaba diz: 20×25 cm'lik fırın kabının dibine iki kaşık sos sür, brokoliler kaymasın. Çiçekleri başları yukarıda, sık diz. Sosu her birinin üstüne gelecek biçimde gezdir, kaşarı serp.",
+    "Üstünü kızart: Orta üst rafta 13–15 dakika pişir. Kenarda sos fokurdamalı, kaşarın üstünde altın rengi benekler çıkmalı. Solgunsa bir üst rafa alıp 2 dakika başında bekle.",
+    "Dinlendir, tabağa al: Kabı ocağın üstünde 5 dakika beklet. Sos sıcakken akar, bu sürede koyulaşıp brokoliye tutunur. Geniş kaşıkla alttan alıp üçe paylaştır."
+  ],
+  "puf": [
+    "Sos topaklandıysa ateşten al, tel çırpıcıyla hızla çırp; geçmezse süzgeçten geçir. Topağın nedeni sıcak una bir anda bol süt dökmektir.",
+    "Sos çok koyu olduysa bir iki kaşık süt kat. Çok akışkansa 2 dakika daha kaynat, fırında biraz daha koyulaşacağını da unutma.",
+    "Brokoliyi uzun haşlarsan fırından ezik ve kükürt kokulu çıkar. 3 dakikayı saatle tut.",
+    "Dolapta kapaklı kapta 2 gün durur. 180 derecelik fırında 12 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

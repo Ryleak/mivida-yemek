@@ -1,9 +1,10 @@
 {
   "ad": "Hindi fümeli marul sarma",
   "ozet": "Ekmeksiz dürüm.",
-  "sure": 7,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -28,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Marulun geniş yapraklarını ayır, yıka, kâğıt havluyla iyice kurula.",
-    "Domatesi ve salatalığı ince çubuk doğra.",
-    "Her yaprağa incecik hardal sür.",
-    "Füme hindiyi ve sebzeleri yaprakların ortasına paylaştır.",
-    "Yaprağın alt ucunu ve kenarlarını içe katla, sıkıca sar. Dağılırsa kürdanla tuttur."
+    "Yaprağı ayır: {marul} marulun geniş dış yapraklarını dibinden kopar, yırtma. Soğuk akan suda iki yüzünü de yıka, dip kıvrımında toprak kalır. Avuç içinden küçük yaprağı atma, ikisini üst üste koyup tek yaprak gibi kullan.",
+    "Kurula, damarı incelt: Yaprakları kâğıt havluya ser, üstlerine havlu bastır; ıslak yaprakta hardal tutunmaz, sarma kayar. Ortadaki kalın damarın sırtını bıçakla yatay tıraşla. Damar incelince yaprak kırılmadan kıvrılır.",
+    "Sebzeyi çubuk kes: {salatalik} salatalığı ve {domates} domatesi yıka. Domatesi dörde böl, sulu çekirdeğini kaşıkla al, kalan etini yarım santimlik şerit yap. Salatalığı da aynı kalınlıkta, yaprağın eninden biraz kısa çubuklar hâlinde kes.",
+    "Hardalı sür: {hardal} hardalı yaprakların iç yüzüne, damarın iki yanına kaşığın tersiyle incecik yay. Kenarlarda 2 cm boşluk bırak, sararken dışarı taşmasın. Hindi füme ve hardal tuzlu olduğu için tuz gerekmez.",
+    "Doldur: {hindi-fume} hindi fümeyi dolaptan şimdi çıkar; pişmiş üründür, ısıtmadan yenir. Dilimleri yaprakların ortasına düz ser, sebze çubuklarını üstlerine enine diz. {karabiber:0.3} karabiber serp. Doldurduğun yer yaprağın üçte birini geçmesin.",
+    "Sar: Yaprağın sana yakın, damarlı ucunu dolgunun üstüne kapat. İki yanı içeri katla, parmaklarınla dolguyu geriye çekerek uca doğru sıkıca yuvarla. Birleşme yeri altta kalsın. Açılıyorsa ortasına kürdan batır, yerken çıkarmayı unutma.",
+    "Beklemeden ye: Sarmaları tabağa birleşme yeri altta olarak diz, istersen ortadan verev kes. Marul 15 dakika sonra yumuşamaya ve su bırakmaya başlar, yapar yapmaz ye."
+  ],
+  "puf": [
+    "Yaprak kırılıyorsa çok soğuk ve gergindir. Tezgâhta 3–4 dakika beklet, ya da kırık yeri ikinci bir yaprakla içeriden kapla.",
+    "Domatesin çekirdeğini almanın nedeni sudur. Çekirdekli domates sarmayı dibinden ıslatır ve yaprağı deler.",
+    "Hindi dilimi yaprak ile sebzenin arasında kalmalı. Sebze doğrudan yaprağa değerse kayar, sarma yandan boşalır.",
+    "İşe götüreceksen yaprağı kurulayıp kâğıt havluya sar, dolguyu ayrı kapta soğuk taşı, orada sar."
   ]
 }

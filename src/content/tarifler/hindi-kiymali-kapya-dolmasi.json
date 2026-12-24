@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Biberleri uzunlamasına ikiye böl, çekirdeklerini al, tepsiye diz.",
-    "Kıyma, rendelenmiş soğan, küçük doğranmış domatesin yarısı, galeta unu, kekik ve tuzu karıştır, biberlere doldur.",
-    "Kalan domatesi ve yağı üstüne koy, tepsiye yarım çay bardağı su dök. 28 dakika pişir.",
-    "Kaşarı serp, 6 dakika daha pişir. Harcın ortasını kes, pembe kalmasın."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), rafı ortaya al. 12 dakikada ısınır, dolgu bu sürede hazır olur. Kenarı 4–5 cm yüksek bir tepsi ya da fırın kabı seç.",
+    "Biberleri yar: {kapya-biber} kapya biberi yıka, kurula. Sapını kesmeden boyuna ikiye böl; sap duran biber fırında biçimini korur. Çekirdeğini ve beyaz damarını parmağınla çıkar. Yarımları tepsiye açık yüzü üste gelecek biçimde, yan yana ve sıkışık diz ki devrilmesinler.",
+    "Soğanı ve domatesi hazırla: {sogan} soğanı rendele, avucunda sıkıp suyunu at; sulu soğan dolguyu dağıtır. {domates} domatesi yarım santimlik küpler doğra. Yarısını dolguya, yarısını üstüne ayır. {kasar} kaşarı rendele, dolaba geri koy.",
+    "Dolguyu karıştır: {hindi-kiyma} hindi kıymayı dolaptan o anda çıkar. Soğanı, domatesin yarısını, {galeta-unu} galeta ununu, {kekik} kekiği, {tuz:5} tuzu ve {karabiber:1} karabiberi ekle. Elinle 1–2 dakika, tek parça tutunana kadar karıştır. Galeta unu etin suyunu tutar, dolgu kurumaz.",
+    "Biberleri doldur: Harcı kaşıkla yarımlara paylaştır, kenarlara bastırarak 2 cm kalınlığında yay. Tepeleme doldurma, ortası çiğ kalır. Kalan domatesi üstlerine koy, {zeytinyagi} zeytinyağını gezdir. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "İlk pişirme: Tepsinin kenarından dibe {su:50} sıcak su dök, dolgunun üstüne değmesin. Orta rafta 27 dakika pişir. Su biberi alttan buharla yumuşatır ve yanmasını önler. Dolgu kenarlardan çekilir, üstü mat olur.",
+    "Kaşarı erit: Kaşarı üstlerine serp, 6 dakika daha pişir; eriyip benek benek kızarsın. Kaşar baştan konursa sert ve koyu bir kabuk olur.",
+    "Kontrol et, beklet: En kalın biberin dolgusunu ortadan yar; pembe yer kalmamalı, çıkan su berrak olmalı (74 °C). Pembeyse 4 dakika daha tut. 3 dakika beklet, dolgu toparlanır. Geniş spatulayla alıp üç tabağa böl, tepsinin suyunu yanına gezdir."
+  ],
+  "puf": [
+    "Biberler eğri olup devriliyorsa altına buruşturulmuş folyodan küçük bir yuva yap. Altını kesip düzeltme, suyu akar.",
+    "Biber hâlâ diri geliyorsa tepsiyi folyoyla ört, 5 dakika daha tut. Açıkta uzatırsan kaşar yanar.",
+    "Hindi kıyma yağsız olduğundan pembesi gidince fırından al. Kuruduysa tepsinin suyunu kaşıkla üstüne ver, çeker.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında 12 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

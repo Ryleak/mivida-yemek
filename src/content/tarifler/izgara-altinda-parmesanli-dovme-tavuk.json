@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. O sırada tavuğu enine açıp iki poşet arasında 7 milim kalınlığa kadar döv.",
-    "İki yüzünü yağın üçte ikisi, sarımsak tozu, kekik ve az tuzla ov. Tek kat olarak tepsiye yay. Elini, tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "Üstten ikinci rafta 4 dakika pişir. Çevir, rendelenmiş parmesanı serp, 4 dakika daha tut.",
-    "En kalın yerinden kes: içi pembe kalmayacak, suyu berrak akacak. Pembeyse 2 dakika daha pişir.",
-    "Rokayı limon suyu ve kalan yağla karıştır, tavuğun üstüne koyup hemen ye."
+    "Izgarayı hemen aç: Rafı üstten ikinci sıraya tak; ısıtıcıyla et arasında 10 cm kadar kalsın. Fırının ızgara (üst ısıtıcı) ayarını en yükseğe getir, 7–8 dakika ısıt. Eti bu sürede hazırlayacaksın. Izgara ayarı yoksa alt-üst ayarda 240 dereceyi 15 dakika ısıt, her yüzü 2 dakika uzat; yemek 30 dakikada hazır olur.",
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Avucunu üstüne bastır, bıçağı yandan yatay sokup eti iki ince dilime ayır. Dilimleri iki buzdolabı poşetinin arasına koy, tava tabanıyla ortadan kenara doğru, her yeri 7 mm olana kadar döv.",
+    "Baharatla ov: {zeytinyagi:8} zeytinyağını, {sarimsak-tozu} sarımsak tozunu, {kekik} kekiği, {tuz:2.5} tuzu ve {karabiber:0.5} karabiberi karıştır, dilimlerin iki yüzüne sür. Folyo serili tepsiye tek kat, üst üste binmeden yay. Bekletmen gerekmez. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Tepsiyi üstten ikinci rafa sür, 4 dakika pişir. Etin üstü beyazlamış, kenarları hafif renk almış olmalı. Bu sırada {parmesan} parmesanı ince rendele, {roka} rokayı yıka, kâğıt havluyla kurula.",
+    "Çevir, peyniri serp: Tepsiyi eldivenle çıkar, dilimleri maşayla çevir, 2 dakika pişir. Parmesanı üstlerine eşit serp, 2 dakika daha pişir. Peynir köpürüp altın rengi olunca hazırdır. Izgara altında parmesan yarım dakikada yanar, fırının başından ayrılma.",
+    "Kontrol et: En kalın dilimi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse rafı bir sıra indir, 2 dakika daha pişir; peynir aynı yükseklikte kalırsa yanar.",
+    "Rokayla sun: Rokayı {limon-suyu} limon suyu, {zeytinyagi:4} zeytinyağı ve {tuz:0.5} tuzla son anda karıştır, erken karışırsa söner. Dilimleri tabağa al, rokayı üstüne yığ, tepside kalan suyu gezdir. İnce et çabuk soğur, beklemeden ye."
+  ],
+  "puf": [
+    "Bütün iş kalınlıkta. Bir yeri 7 mm, bir yeri 15 mm kalırsa ince yer kururken kalın yer çiğ kalır; dövdükten sonra parmağınla yokla.",
+    "Tepsiye pişirme kâğıdı değil folyo ser. Kâğıt kızgın ızgaraya bu kadar yakınken tutuşabilir.",
+    "Et ızgara altında renk almadan kuruyorsa ısıtıcı soğuktur ya da raf aşağıdadır. Eti koymadan önce ısıtıcının kızardığını gör.",
+    "Saklama: Rokasız, kapaklı kapta dolapta 3 gün durur. Kapağı kapalı tavada 2 dakikada, dumanı tütene kadar ısıt; fazlası eti sertleştirir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Enginarlı bezelyeli bonfile",
   "ozet": "Dereotlu ve limonlu, donuk enginarla.",
-  "sure": 29,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bonfile",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Arpacık soğanları soy, ikiye böl. Bonfileyi 1 santim kalın, lokmalık şeritlere kes, kurula, tuzla. Tahtayı ve elini köpüklü sıcak suyla yıka.",
-    "Tencerede yağın yarısını kızdır, eti 3 dakika kızart, tabağa al.",
-    "Kalan yağla soğanı 3 dakika çevir. Unu serp, 250 ml sıcak suyu ve limon suyunu karıştırarak dök.",
-    "Enginarı donuk halde dörde bölünmüş olarak ekle, tuzla. Kapaklı 10 dakika pişir, bezelyeyi kat, 5 dakika daha tut.",
-    "Enginara bıçak rahat girince eti suyuyla geri koy, 2 dakika ısıt; ortası kırmızı kalmasın. Dereotunu kıyıp serp."
+    "Küçük işleri bitir: Isıtıcıda su kaynat. {arpacik-sogan} arpacık soğanı soy, boyuna ikiye böl; kökünü ince kes ki yarımlar dağılmasın. {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy. Enginarı ve bezelyeyi çözdürme, sırası gelene kadar buzlukta dursun.",
+    "Eti kes: {bonfile} bonfileyi dolaptan şimdi çıkar, kâğıt havluyla kurula. İnce kesileceği için önceden bekletmek gerekmez. Etin çizgilerine dik yönde 1 cm kalınlığında, 4 cm boyunda şeritler yap. {tuz:2} tuz serp. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Eti kızart: 24–26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:8} zeytinyağını koy. Eti tek sıra yay, 1,5 dakika oynatma, çevirip 1–1,5 dakika daha kızart. Dışı kahverengi, içi pembe kalsın. Hemen tabağa al; tencerede kalırsa enginar pişene kadar kurur.",
+    "Soğanı ve unu çevir: Ateşi ortaya indir, {zeytinyagi:7} zeytinyağını ve soğanları koy, 3 dakika, kesik yüzleri sararana kadar çevir. {un} unu serp, 30 saniye karıştır; çiğ un kokusu gitsin ama renk almasın.",
+    "Suyu bağla: {su:250} sıcak suyu üç seferde dök, her seferinde karıştırıp topakları aç. {limon-suyu} limon suyunu ekle, dipteki tortuyu kazı. Limon hem tat verir hem enginarın kararmasını önler.",
+    "Enginarı pişir: {donuk-enginar} donuk enginarı buzluktan çıkarıp doğrudan suya koy, bütünse 5 dakika sonra maşayla çıkarıp bıçakla dörde böl, geri koy. {tuz:3} tuz at. Kaynayınca kapağı kapat, kısık-orta ateşte 10 dakika pişir, yarıda bir kez çevir.",
+    "Bezelyeyi ekle: {bezelye} bezelyeyi donuk hâlde kat, kapağı kapatıp 5 dakika daha pişir. Bıçağı enginarın en kalın yerine batır; dirençsiz girmeli. Takılıyorsa 2–3 dakika daha tut, suyu azaldıysa 3 kaşık sıcak su ekle.",
+    "Eti geri koy: Bonfileyi biriken suyuyla kat, kapağı kapatıp kısık ateşte 2 dakika ısıt. En kalın şeridi kes; ortası kırmızı değil, açık pembe ya da kahverengi olmalı (63 °C). Ocağı kapat, {karabiber:1} karabiber ve dereotunu serp, 1 dakika beklet, suyuyla tabağa al."
+  ],
+  "puf": [
+    "Bonfile yağsızdır, uzun pişince kuruyup sertleşir. Bu yüzden baştan kızarıp çıkar, en sonda yalnız ısınmak için döner.",
+    "Donuk enginarı önceden çözdürürsen su salıp yumuşar, tencerede dağılır.",
+    "Un topaklandıysa eti koymadan önce sosu bir çatalla hızla çırp; topaklar ezilip dağılır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Kısık ateşte dumanı tütene kadar ısıt, fazla kaynatma."
   ]
 }

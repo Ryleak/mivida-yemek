@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer baharatlı tavuk but, kabak ve biber",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 26,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 195 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 6 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 10 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 195 derecede 3 dakika çalıştır. Budu bu arada doğrayacaksın.",
+    "Budu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kenarındaki kalın yağları kes. Eti 4 cm'lik parçalara böl; kalın yerleri ortadan bıçakla açıp öteki parçalarla eşitle. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Baharata bula: Bir kapta {zeytinyagi:6} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu ve {tuz:1.5} tuzu karıştırıp macun yap. Budu ekle, kuru yer kalmayana kadar çevir. Hemen pişirebilirsin; vaktin varsa airfryer'ı açmadan önce bulayıp üstü kapalı, dolapta 30 dakika tut.",
+    "Önce but: Parçaları sepete tek sıra, aralıklı diz. 195 derecede 6 dakika pişir. Sebze bundan sonra girecek, çünkü kabak butla birlikte baştan girerse erir.",
+    "Sebzeyi doğra: But pişerken {kabak} kabağı yıka, kurula, uçlarını at, soyma. Boyuna ikiye böl, 1,5 cm kalınlığında yarım aylar kes. {kapya-biber} kapya biberin sapını ve çekirdeğini çıkar, 3 cm'lik kareler doğra. İkisini {zeytinyagi:5} zeytinyağıyla karıştır. Tuzu şimdi koyma, kabağın suyunu dışarı çeker.",
+    "Birlikte pişir: Sepeti çek, butları çevir, sebzeyi aralarına yay. 195 derecede 5 dakika pişir, sepeti salla, 4–5 dakika daha pişir. Kabağın kenarı kahverengi, ortası yumuşak ama dağılmamış; biberin kabuğu yer yer kararmış olmalı.",
+    "Kontrol et, tuzla: En kalın but parçasını kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse sebzeyi tabağa al, budu 2–3 dakika daha tut. Sebzenin üstüne {tuz:1} tuz serp, hepsini tabakta 2 dakika beklet. Budun baharatlı suyunu kabağın üstüne dökerek ye."
+  ],
+  "puf": [
+    "Kabağı yarım parmaktan ince kesme. İnce dilim sepetin deliklerine yapışır, kurur ve cips gibi olur.",
+    "Sebze sulandıysa sepet dolu demektir. Budu tabağa al, sebzeyi yayıp 200 derecede 2–3 dakika tek başına tut; suyu uçar.",
+    "Toz biberi mutlaka yağla karıştır. Etin üstünde kuru kalırsa on dakikada kararır ve acılaşır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ama kabak ertesi gün yumuşar. Tavada orta ateşte 4–5 dakika çevirerek ısıt, bıraktığı su uçsun."
   ]
 }

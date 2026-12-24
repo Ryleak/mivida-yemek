@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu brokolili badem tava",
   "ozet": "Sarımsaklı, limonlu brokoli ve kızarmış bademle nohut.",
-  "sure": 20,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Nohudu brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süzgeçte köpüğü bitene kadar durula. İki kat kâğıt havlunun arasında avucunla yuvarlayarak kurula, ayrılan kabukları at. Kuru nohut kızarır, ıslak nohut patlayıp yağ sıçratır.",
+    "Sebzeyi doğra: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır. Sapının lifli kabuğunu soy, içini yarım santim dilimle. {sarimsak} sarımsağı ince kıy.",
+    "Bademi kavur: 28 cm'lik kapaklı tavayı orta ateşe al, {badem} bademi yağsız olarak 3 dakika sallayarak kavur. Kabuğunda koyu benekler çıkınca tahtaya boşalt, soğuyunca iri doğra.",
+    "Nohudu çıtırlat: Kızgın tavaya {zeytinyagi:3} zeytinyağını koy, nohudu yay. 2 dakika dokunma, sonra tavayı sallayarak 3–4 dakika daha kızart. Sallayınca kuru takırtı gelmeli, kabuklar kahverengi beneklenmeli. {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye çevir, tabağa al.",
+    "Brokoliyi buharla: Tavaya brokoliyi, {su:60} sıcak suyu ve {tuz:1} tuzu koy. Kapağı kapat, orta-yüksek ateşte 4 dakika pişir; sapına bıçak hafif dirençle girsin. Kapağı aç, tavanın dibi kuruyana kadar 1–2 dakika bekle.",
+    "Sarımsağı ekle: Ateşi ortaya al. {zeytinyagi:2} zeytinyağını, sarımsağı ve {pul-biber} pul biberi koy, 1 dakika çevir. Sarımsak sarı olsun, kahverengi olmasın.",
+    "Birleştir: Ocağı kapat, nohudu brokoliye kat, {limon-suyu} limon suyunu gezdir, iki kez çevir. Bademi en üste serp. Nohut limonla bekledikçe yumuşar; hazır olur olmaz geniş bir tabakta ye."
+  ],
+  "puf": [
+    "Nohudu brokoliyle aynı anda pişirme. Kapağın altındaki buhar kabuğunu yumuşatır, haşlanmış nohuttan farkı kalmaz.",
+    "Nohut fırlıyorsa tavanın kapağını iki parmak aralık tut. Buhar çıkar, yağ ocağa sıçramaz.",
+    "Kuru gelirse ocağı kapattıktan sonra bir kaşık sıcak su gezdir. Limonla birleşip dipteki baharatı sos yapar.",
+    "Kapaklı kapta dolapta 3 gün durur. Tavada kapaksız 3–4 dakika ısıtırsan nohut biraz çıtırlığını geri kazanır; bademi ayrı sakla."
   ]
 }

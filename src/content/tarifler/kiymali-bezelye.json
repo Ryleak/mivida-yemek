@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı bezelye",
   "ozet": "Donuk bezelyeyle.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bezelye",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince, patatesi küçük küp doğra.",
-    "Tencerede yağı ısıt, kıymayı ekle, kaşıkla ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Bezelye, patates, tuz ve 1 su bardağı sıcak suyu ekle.",
-    "Kaynayınca kapağı kapat, kısık ateşte 20 dakika, patates çatalla deliniyor olana kadar pişir. 10 dakika dinlendir."
+    "Sebzeyi hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {patates} patatesi soy, 1,5 cm'lik küp doğra; bezelyeyle aynı anda pişmesi için küçük olmalı. {bezelye} bezelyeyi buzluktan çıkarma, çözdürmeden tencereye girecek. Isıtıcıda su kaynat.",
+    "Kıymayı kavur: Orta boy, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {kiyma} kıymayı dolaptan o anda alıp ekle, tahta kaşıkla bastırarak ufala. 6–7 dakika çevir. Önce su salar, sonra cızırdar; hiç pembelik kalmayıp yer yer kahverengileşince olmuştur (71 °C).",
+    "Soğanı ve salçayı ekle: Ateşi ortaya indir, soğanı kat, 3–4 dakika şeffaflaşana kadar karıştır. {domates-salcasi} domates salçasını koy, 1 dakika ez. Rengi koyulaşıp çiğ kokusu gidince sıradaki adıma geç; daha uzun kavrulursa acılaşır.",
+    "Patatesi ve bezelyeyi kat: Patatesi ekle, 1 dakika çevir ki salçaya bulansın. Donuk bezelyeyi, {tuz:5} tuzu ve {karabiber:1} karabiberi at. {su:250} kaynar suyu dök; donuk bezelye tencereyi zaten soğutur. Su sebzenin üstünü örtmemeli, bezelye de su bırakacak.",
+    "Kapağı kapat, pişir: Orta ateşte yeniden kaynamasını bekle, 3–4 dakika sürer. Kapağı kapat, kısık ateşte 15–17 dakika pişir. 10. dakikada bir kez dibinden karıştır. Tencerede su kalmadıysa yarım çay bardağı sıcak su ekle.",
+    "Kıvamına bak: Bir patatesi çatalla böl; ortası direnmeden ayrılmalı. Bezelye ezilmeden yumuşak olmalı. Suyu fazlaysa kapağı açıp 2–3 dakika kaynat, tuzunu tat.",
+    "Dinlendir: Ocağı kapat, kapağı kapalı 3 dakika beklet. Patatesin nişastası suyu hafifçe koyulaştırır. Derin tabağa sulu olarak koy."
+  ],
+  "puf": [
+    "Bezelyenin buruşması ve renginin kararması uzun pişmedendir. Patatesi küçük kesersen 15 dakika ikisine de yeter.",
+    "Donuk bezelyeyi çözdürürsen suyuyla tadı da gider, tencerede ezilir. Birbirine yapışan topakları poşetteyken elinle ayır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Koyulaştığı için 2–3 kaşık suyla, dumanı tütene kadar ısıt. Patatesli olduğundan buzluğa uygun değil, patates süngerleşir."
   ]
 }

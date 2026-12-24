@@ -1,9 +1,10 @@
 {
   "ad": "Fırında vişneli muzlu tatlı",
   "ozet": "Unsuz; muz ve yumurtadan puding kıvamı.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 185 °C’ye ısıt. Küçük fırın kabını tereyağıyla yağla. Vişnenin çekirdeğini çıkar; donuksa çözdürüp suyunu süz.",
-    "Muzu iyice ez, yumurta, yoğurt ve vanilyayla çırp.",
-    "Vişneyi kabın dibine yay, karışımı üstüne dök.",
-    "18-20 dakika pişir. Kenarı kabarıp kızarmalı, ortası sallanmamalı.",
-    "10 dakika dinlenince toparlanır. Ilık ya da soğuk ye; artanı buzdolabına kaldır."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya koy. {tereyagi} tereyağını 20x20 cm'lik fırın kabının dibine ve kenarlarına parmağınla sür. Yağsız kalan yere yumurtalı karışım yapışır. Fırın 8–10 dakikada ısınırken sonraki üç adımı bitirirsin.",
+    "Vişneyi ayıkla: {visne} vişneyi yıka, saplarını kopar. Sert bir pipeti sap yerinden bastırarak çekirdeği öbür yandan it; pipet yoksa ikiye ayırıp parmağınla çıkar. Vişneyi kâğıt havluya yay ve kurula; akan suyu tatlının dibini sulandırır. Donuk vişneyi önceden dolapta çözdürüp süz.",
+    "Muzu ez: {muz} muzu soy, derin bir kapta çatalla ez. Topak kalmasın, akıcı bir püre olsun; büyük parça kalırsa pişince ağızda ayrı durur. Bu tatlıda şeker yok, bütün tadı kabuğu benek benek kararmış muz verir.",
+    "Karışımı çırp: Muza {yumurta} yumurtayı, {yogurt} yoğurdu, {vanilya} vanilyayı ve {tuz:0.5} tuzu ekle. Çırpma teliyle 1 dakika, yumurta akının izi kalmayana kadar karıştır. Köpürtme; içine giren hava fırında kabarır, çıkınca çöker ve tatlıyı delikli yapar.",
+    "Kaba dök: Vişneyi kabın dibine tek sıra yay. Karışımı üstüne yavaşça dök, vişnelerin bir kısmı yukarı çıkarsa sorun değil. Kabı tezgâha iki kez hafifçe vur, büyük hava kabarcıkları patlasın.",
+    "Pişir: Orta rafta 190 derecede 16–18 dakika pişir. Kenarı altın rengi olur ve kaptan hafifçe ayrılır. Kabı oynattığında ortası azıcık titremeli, sıvı gibi dalgalanmamalı. Ortaya batırdığın bıçakta akışkan karışım kalıyorsa 2–3 dakika daha tut (71 °C).",
+    "Beklet, böl: Kabı tezgâhta 5 dakika beklet; kabaran yer iner, kıvamı toparlanır. Dörde böl, her tabağa dibindeki vişneyle birlikte kaşıkla al. Ilıkken yumuşaktır; daha sıkı seversen dolapta 1 saat soğut."
+  ],
+  "puf": [
+    "Tatlının üstünde ve kenarında su biriktiyse fazla pişmiştir; yumurta sıkışıp suyunu bırakır. Suyu kâğıt havluyla al, bir dahakine 2 dakika erken çıkar.",
+    "Daha küçük ve derin kap kullanırsan ortası geç pişer. Süreyi 6–8 dakika uzat, üstü kararıyorsa folyoyla ört.",
+    "Muzun sarı ve sertse kabuğuyla 190 derece fırında 8 dakika tut; kabuğu kararır, içi yumuşar ve tatlanır. Ilınınca ez.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde üstü kapalı dolaba koy, 2 gün içinde ye. Dolapta vişne biraz su salar, dökmeden tatlıyla birlikte ye."
   ]
 }

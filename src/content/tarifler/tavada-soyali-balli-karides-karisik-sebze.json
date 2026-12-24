@@ -1,7 +1,7 @@
 {
   "ad": "Tavada soyalı ballı karides, karışık sebze",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,19 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Donmuş sebzeyi çözdürme, paketten doğrudan kullan; çözülünce hamurlaşır.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Karidesi tek sıra yay, altı pembeleşince çevir, 4 dakikaya tamamla. Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Donmuş sebzeyi at, yüksek ateşte 7 dakika, suyu uçana kadar çevir.",
-    "Karidesi geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Karidesi çözdür: {karides} ayıklanmış karidesi bir gece önceden dondurucudan dolaba al. Unuttuysan kapalı poşetle soğuk suda 20 dakikada çözülür; bu süre tarife dahil değildir. Sebze kavrulana kadar dolapta kalsın, tezgâhta bekletme.",
+    "Susamı kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı kuru tavada 1–2 dakika, sallayarak, açık altın rengi olana kadar kavur. Hemen bir kaba boşalt; tavada bırakırsan yanar. Tava bu arada ısınmış olur.",
+    "Sebzeyi kavur: Ateşi orta-yükseğe çıkar, {zeytinyagi:3} zeytinyağını koy. {karisik-sebze} karışık sebzeyi dondurucudan çıkarıp çözdürmeden tek kat yay, kapağı kapatma. 7–8 dakika, dakikada bir çevir. Su uçup cızırtı kuruyunca kenarlar kızarır, en iri parça ısırınca yumuşaktır. Tabağa al.",
+    "Karidesi kurula: Sebze kavrulurken karidesi süz, yıkama. Kâğıt havluların arasında bastırıp kurut; ıslak karides kızarmaz. Sırtında siyah damar varsa bıçak ucuyla çek. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka. Arada sebzeyi çevirmeyi unutma.",
+    "Sosu karıştır: {zencefil} zencefilin kabuğunu kaşık kenarıyla kazı, etini ince rendele. {soya-sosu} soya sosu, {bal} bal ve {su:15} suyla küçük bir kâsede bal eriyene kadar çırp. Soya tuzludur, tarifin hiçbir yerinde ayrıca tuz kullanma.",
+    "Karidesi kızart: Aynı ateşte {zeytinyagi:3} zeytinyağını koy, yağ dalgalanınca karidesleri tek sıra, aralıklı diz. 1,5–2 dakika oynatma; altı pembeleşip kenarı matlaşınca tek tek çevir, 1 dakika daha tut.",
+    "Sosu parlat: Ateşi ortaya indir, sosu karideslerin arasına dök. 45–60 saniye durmadan çevir; önce köpürür, sonra koyulaşıp karidesi parlak bir tabaka gibi kaplar. Karides mat pembe ve C harfi gibi kıvrık olmalı. Sos dibe yapışmaya başlarsa 1 kaşık su kat.",
+    "Birleştir: Sebzeyi tavaya döndür, 20–30 saniye çevirip sosa bula. Ocağı kapat, tabağa al, susamı üstüne serp. Bal soğudukça sertleşip yapışır; tavaya hemen sıcak su koy, yemeği de bekletmeden ye."
+  ],
+  "puf": [
+    "Bal hem parlatır hem çabuk yanar. Sosu karides neredeyse piştikten sonra koymak bu yüzden şarttır.",
+    "Sebze tavada su bırakmışken karidese geçme. Islak tava soğur, karides kızarmadan sertleşir.",
+    "Sos fazla tuzlu geldiyse 2 kaşık su ekleyip sebzeyle karıştır; tadı dengelenir.",
+    "Saklama: Kapaklı kapta dolapta en çok 1 gün tut. Kapaklı tavada 1–2 kaşık suyla, dumanı tütene kadar kısaca ısıt."
   ]
 }

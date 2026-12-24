@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kiyma",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Tavuk kıymasını galeta unu, ezilmiş sarımsağın yarısı ve tuzla karıştır. Islak elle 2,5 santimlik 14 köfte yap.",
-    "Elini, kabı ve tezgahı sıcak köpüklü suyla yıka. Tencerede yağı ısıt, köfteleri 5 dakika çevirerek kızart.",
-    "Kalan sarımsağı, domatesi, kuru fesleğeni ve 400 ml kaynar suyu ekle, kaynat.",
-    "Kısa makarnayı sıvının içine it, kapağı aralık bırak. 11-12 dakika, dibi tutmasın diye arada karıştırarak pişir; koyulaşırsa az sıcak su kat.",
-    "Bir köfteyi böl, içi tamamen beyaz olmalı. 2 dakika dinlendir, parmesanı rendele."
+    "Köfte harcını yoğur: Isıtıcıda su kaynat. {sarimsak} sarımsağı ez. {tavuk-kiyma} tavuk kıymayı dolaptan o anda çıkarıp bir kaba al; {galeta-unu} galeta ununu, {tuz:3} tuzu, {karabiber:0.5} karabiberi ve sarımsağın yarısını ekle. 1 dakika, malzeme birbirini tutana kadar yoğur. Dinlendirmek gerekmez.",
+    "Köfteleri yuvarla: Avucunu suyla ıslat, harcı 14 eşit parçaya böl, 2,5 cm çapında yuvarla. Eş boyda olsunlar ki aynı anda pişsinler. Kabı, tezgâhı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Köfteleri kızart: 26 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca köfteleri aralıklı diz, 2 dakika oynatma. Altı tutunca kaşıkla çevir, 3–4 dakikada her yanını renklendir. İçleri çiğ kalır, sosta pişecek.",
+    "Sosu kur: Kalan sarımsağı köftelerin arasına at, 30 saniye karıştır. {domates-konserve} domates konservesini suyuyla dök. {kuru-feslegen} kuru fesleğeni, {tuz:2} tuzu ve {su:400} kaynar suyu ekle, dipteki tortuyu kazı. Ateşi yükselt, 1–2 dakikada kaynar.",
+    "Makarnayı sosta pişir: {makarna} makarnayı serp, hepsi sıvının altında kalsın. Orta ateşe al, kapağı aralık bırak. 11–12 dakika pişir, 2 dakikada bir dibinden karıştır; süzülmeyen makarnanın nişastası çöker ve tutar. Sos erken koyulursa yarım çay bardağı kaynar su kat.",
+    "Kontrol et: Bir makarna ısır, ortası hafif diri olmalı. Bir köfteyi böl; içi tamamen beyaz, pembesiz olsun (74 °C). Kaşık dipte gezince sos yavaşça kapanmalı; suluysa kapağı açıp 1–2 dakika kaynat.",
+    "Dinlendir, peyniri rendele: Ocağı kapat, 2 dakika beklet; makarna sosun fazlasını çeker, sos parlaklaşır. Tabaklara köfteleri eşit böl, sosu üstüne kaşıkla, {parmesan} parmesanı sıcakken ince rendele."
+  ],
+  "puf": [
+    "Kısa makarna seç; burgu, kalem, düdük gibi. Paket süresi 10–11 dakika olan en iyisidir, uzun makarna bu tencerede yapışır.",
+    "Harç ele yapışıyorsa avucunu yeniden ıslat, galeta ununu artırma. Fazlası köfteyi kuru ve sert yapar.",
+    "Köfte dağılıyorsa erken çevrilmiştir. Altı kabuk bağlamadan dokunma, kaşığı altından kaydır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Biraz suyla, köftenin ortası da dumanı tütene kadar ısıt."
   ]
 }

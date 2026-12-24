@@ -3,6 +3,8 @@
   "ozet": "Beş dakikada serin bir eşlikçi.",
   "sure": 5,
   "porsiyon": 1,
+  "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yogurt",
@@ -11,14 +13,27 @@
     {
       "urun": "salatalik",
       "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 2
+    },
+    {
+      "urun": "kuru-nane",
+      "miktar": 0.5
     }
   ],
   "adimlar": [
-    "Salatalığı yıka, uçlarını kes, rendenin iri yüzüyle rendele.",
-    "Rendeyi avucunla hafifçe sık; fazla suyu cacığı sulandırır.",
-    "Yoğurdu bir kasede çırp, 3-4 kaşık soğuk su ekle; içilecek kıvam istiyorsan biraz daha.",
-    "Salatalığı ekle, tuzla. İstersen kuru nane ve birkaç damla zeytinyağı gezdir.",
-    "Dolapta 10 dakika beklerse daha serin olur."
+    "Yoğurdu çırp: {yogurt} yoğurdu dolaptan soğuk çıkar, derin bir kâseye al. Çatalla ya da çırpma teliyle 30 saniye çırp, içinde pütür kalmasın. Su sonradan girerse pütürler yüzer, bir daha dağılmaz.",
+    "Sarımsağı ez: {sarimsak} sarımsağı soy, {tuz:1.5} tuzla birlikte bıçağın yanıyla macun olana kadar ez. Tuz sarımsağı aşındırır, ince ezilmesini sağlar. Yoğurda kat, karıştır.",
+    "Salatalığı rendele: {salatalik} salatalığı yıka, iki ucunu kes, uçtan bir parça tat; acıysa kabuğunu soy. Rendenin iri gözüyle rendele. Sıkma, suyu cacığa tat ve serinlik verir. Çekirdekleri iriyse önce ortasını kaşıkla al.",
+    "Suyla aç: Rendeyi yoğurda ekle. {su:60} buz gibi suyu azar azar dök, her seferinde karıştır. Kaşıkla içilecek kadar akıcı olmalı, yoğurt suyun dibine çökmemeli. Daha sulu seversen 2–3 kaşık daha ekle.",
+    "Naneyle bitir: Tadına bak, tuz yetmediyse bir tutam at. Kâseye al, {kuru-nane} kuru naneyi iki parmağının arasında ovalayarak üstüne serp; ovulunca kokusu açılır. Soğukken kaşıkla ye."
   ],
-  "ogun": "salata"
+  "puf": [
+    "Koyu, meze gibi cacık istersen rendeyi avucunda sık, suyu hiç ekleme. İçilecek cacıkta ise salatalığın suyu kalmalı.",
+    "Sarımsak bekledikçe keskinleşir. Akşama hazırlıyorsan sarımsağı sofraya yakın kat.",
+    "Yoğurt çok ekşi geldiyse 2–3 kaşık daha soğuk su kat; sulandıkça ekşiliği hafifler.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Üstünde su toplanır, yemeden önce karıştır."
+  ]
 }

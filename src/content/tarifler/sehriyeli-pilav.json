@@ -1,9 +1,10 @@
 {
   "ad": "Şehriyeli pilav",
   "ozet": "Her yemeğin yanına.",
-  "sure": 25,
+  "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "pirinc",
@@ -19,10 +20,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci su berraklaşana kadar yıka, 15 dakika ılık suda beklet, süz.",
-    "Tencerede tereyağını orta ateşte erit, şehriyeyi ekle. Sürekli karıştırarak 2-3 dakika, koyu kahve olana kadar kavur; çabuk yanar, başından ayrılma.",
-    "Pirinci ekle, 2 dakika, taneler parlayana kadar çevir.",
-    "320 ml sıcak su ve tuzu ekle. Kaynayınca kapağı kapat, en kısık ateşte 12 dakika pişir.",
-    "Ocağı kapat, kapağın altına kâğıt havlu koy, 8 dakika demlendir. Yavaşça karıştır."
+    "Pirinci ıslat: {pirinc} pirinci derin kaba koy, {su:500} ılık suyu ve {tuz:3} tuzu ekle, 15 dakika beklet. Pirinç suyu içine çeker, içi ve dışı aynı anda pişer; nişastasını da suya bırakır. Kaynar su koyma, taneler çatlar.",
+    "Pirinci yıka: Pirinci süzgece al, akan su berraklaşana kadar soğuk suyla, elinle yavaşça çevirerek yıka. Süzgeci salla, şehriye kavrulurken süzülsün. Isıtıcıda su kaynat.",
+    "Şehriyeyi kavur: Pirinç süzülürken 20–22 cm'lik kalın tabanlı tencerede {tereyagi} tereyağını orta ateşte erit. Köpürünce {sehriye} şehriyeyi koy, durmadan karıştırarak 2–3 dakika kavur. Önce sararır, sonra birden koyulaşır. Bakır rengini görünce hemen pirince geç; siyahlaşırsa acı olur.",
+    "Pirinci çevir: Süzülmüş pirinci ekle, 2 dakika tahta kaşıkla yavaşça karıştır. Taneler ayrı ayrı dönüp parlamalı, tencereye yapışmamalı. Sert karıştırma, ıslanmış pirinç kırılır ve lapa yapar.",
+    "Suyunu ver: {su:380} kaynar suyu dök, {tuz:5} tuzu at, bir kez karıştır. Suyun tadına bak; çorbadan biraz tuzlu gelmeli, pirinç tuzu çeker. Ateşi yükselt, 1 dakikada fokurdar.",
+    "Kısık ateşte pişir: Fokurdayınca kapağı kapat, ateşi en kısığa al, 12–13 dakika pişir. Kapağı açma, karıştırma. Sonunda yüzü göz göz olmuş, su çekilmiş olmalı. Tencereyi eğince su akıyorsa 2 dakika daha tut.",
+    "Demle: Ocağı kapat, tencereyi sıcak gözden çek. Kapağın altına kâğıt havlu ya da temiz bir havlu ger, 10 dakika beklet. Pilavın son pişmesi burada olur; erken açarsan üstü ıslak, ortası diri kalır.",
+    "Kabart: Çatalı kenardan daldır, alttan üste kaldırarak havalandır. Kaşıkla ezerek karıştırma. Şehriyeler üstte toplanmışsa bu sırada dağılır. Servis tabağına kaşıkla yığ, sıcakken ye."
+  ],
+  "puf": [
+    "Lapa olmasının en sık nedeni çok su ve karıştırmaktır. Olduysa kapağı aç, havlunun altında 5 dakika daha beklet; biraz toparlanır.",
+    "Pirinç diri kaldıysa üstüne 3 kaşık kaynar su serp, kapağı kapat, en kısık ateşte 3 dakika tut.",
+    "Arpa ve tel şehriye aynı biçimde kavrulur; tel olanı 1 dakika erken renk alır, gözünü ayırma.",
+    "Saklama: Artanı geniş kaba yayıp soğut, 1 saat içinde dolaba koy, ertesi gün bitir. 2 kaşık suyla, kapaklı, dumanı tütene kadar ısıt."
   ]
 }

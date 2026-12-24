@@ -1,9 +1,10 @@
 {
   "ad": "Türlü",
   "ozet": "Ne sebze varsa.",
-  "sure": 50,
+  "sure": 60,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "patlican",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Patlıcanı alacalı soy, küp doğra, tuzlu suda 10 dakika beklet, süz.",
-    "Soğanı yarım ay, patatesi ve kabağı küp, biberi iri doğra, domatesi rendele.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
-    "Patatesi ekle, 3 dakika çevir; en geç pişen o.",
-    "Patlıcan, kabak, biber, domates ve tuzu ekle. Yarım su bardağı sıcak su koy.",
-    "Kapağı kapalı, kısık ateşte 30 dakika, patates çatalla deliniyor olana kadar pişir. Ilık ya da soğuk ye."
+    "Patlıcanı beklet: {patlican} patlıcanın sapını kes, kabuğunu boyuna şeritler hâlinde alacalı soy. 3 cm'lik küp doğra. {su:1000} soğuk su ve {tuz:10} tuz karıştırılmış kaba at, üstüne tabak kapat, 10 dakika dursun. Acısı çıkar, rengi kararmaz, tencerede yağı sünger gibi emmez.",
+    "Sert sebzeleri kes: Patlıcan beklerken {patates} patatesi soy, 2 cm'lik küp doğra. {sogan} soğanı yarım santim kalınlığında yarım ay kes. Patates en geç pişen sebzedir; onu ötekilerden küçük kesmek hepsini aynı anda bitirir.",
+    "Yumuşak sebzeleri kes: {kabak} kabağı yıka, soymadan 3 cm'lik parçalara böl. {biber} yeşil biberin çekirdeğini çıkar, 2 cm genişliğinde kes. {domates} domatesi rendele, kabuğunu at. Isıtıcıda su kaynat.",
+    "Soğanı ve patatesi çevir: 26–28 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve soğanı koy, 4 dakika, şeffaflaşana kadar çevir. Patatesi ekle, 3 dakika daha karıştır; yüzü yağla kaplansın.",
+    "Sebzeleri kat kat koy: Patlıcanı süz, avucunda hafifçe sık, kâğıt havluyla kurula. Patatesin üstüne sırayla patlıcanı, biberi ve kabağı yay. Kabak en çabuk yumuşayan olduğu için üstte kalır. Domatesi en üste dök, {tuz:6} tuzu ve {karabiber:1} karabiberi serp.",
+    "Suyu ver: {su:120} sıcak suyu tencerenin kenarından dök. Az görünür ama kabak ve domates çok su salacak; bol suda türlü çorbaya döner. Karıştırmadan, orta ateşte kaynat.",
+    "Kısık ateşte pişir: Kapağı kapat, kısık ateşte 30 dakika pişir. Kaşık sokma; 15. dakikada tencereyi iki kulpundan tutup salla. Dipten bir patates al, çatal direnmeden girmeli; sertse 5 dakika daha tut. Dibi kuruduysa 3–4 kaşık sıcak su kat.",
+    "Tencerede dinlendir: Suyu çoksa kapağı açıp 2–3 dakika kaynat. Ocağı kapat, kapağı kapalı 8–10 dakika beklet; sebzeler suyunu geri çeker, tadı birleşir. Geniş kaşıkla alttan alarak servis tabağına koy. Ilık en lezzetli hâlidir, soğuk da yenir."
+  ],
+  "puf": [
+    "Türlüyü bozan karıştırmaktır. Kabak ve patlıcan bir kez ezildi mi geri gelmez; tencereyi sallamak yeter.",
+    "Sebzeleri aynı boyda kesmek doğru görünür ama patates çiğ, kabak ezik kalır. Yumuşak olanı iri, sert olanı küçük kes.",
+    "Patlıcan kuru değilse yağı ve domatesi içine çekmez, sulu ve tatsız kalır. Kurulamaya bir dakika ayır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Soğuk yiyeceksen 15 dakika önce çıkar; ısıtacaksan karıştırmadan, dumanı tütene kadar ısıt."
   ]
 }

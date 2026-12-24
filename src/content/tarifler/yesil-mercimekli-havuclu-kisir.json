@@ -1,7 +1,7 @@
 {
   "ad": "Yeşil mercimekli havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde yeşil mercimek.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, mercimeği üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Isıtıcıda su kaynat. {ince-bulgur} ince bulguru yıkamadan geniş bir kâseye al, {tuz:1} tuzu karıştır. {su:60} kaynar suyu her yanına gezdir, bir kez çevir ve üstünü tabakla ört. 12 dakika beklet; taneler suyun hepsini çeksin.",
+    "Mercimeği kurut: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece al, soğuk suyla köpüğü gidene kadar durula. Süzgeci iyice silkele, taneleri kâğıt havluya yay ve bekle; ıslak mercimek tavada kızarmaz, ezilir. Mercimeği kendin haşlayacaksan 25–30 dakika önceden başla, taneler diri kalsın.",
+    "Sebzeleri doğra: {havuc} havucu soy, rendenin iri gözünde rendele. {salatalik} salatalığı yıka, kabuğuyla yarım santimlik küp doğra. {maydanoz} maydanozu yıkayıp kurula, kalın saplarını ayır, ince kıy.",
+    "Mercimeği tavada çevir: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca mercimeği tek kat yay. 2 dakika oynatma, sonra 2–3 dakika, tavayı sallayarak çevir. Kabuklar matlaşıp kenarları kızarınca {kimyon} kimyonu at, 30 saniye karıştır.",
+    "Limonla bitir: Mercimeği tabağa al, {limon-suyu} limon suyunu sıcakken üstüne gezdir. Mercimek ekşiyi sıcakken çeker, soğuyunca üstünde kalır.",
+    "Salçayı pişir: Aynı tavayı kısık ateşe koy. {domates-salcasi} domates salçasını ve {su:15} sıcak suyu ekle, kaşığın tersiyle ezerek 1 dakika çevir. Rengi koyulaşıp kokusu tatlılaşınca hazırdır; dipteki kimyonu da toplar.",
+    "Kısırı kar: Bulguru çatalla kabart, salçayı ve {nar-eksisi} nar ekşisini ekle. Beyaz tane kalmayana kadar 1–2 dakika karıştır. Bulgurun ortası sertse 1 kaşık sıcak su serpip 3 dakika kapat. Ilıyınca havucu, salatalığı ve maydanozu kat.",
+    "Tabağa al: Kısırın tadına bak; mercimek tuzsuz haşlandıysa üstüne bir tutam tuz at. Kısırı tabağa yay, mercimeği üstüne dök. Hepsini karıştırıp yiyebilirsin, ama üstte kalan mercimeğin kabuğu daha çıtır olur."
+  ],
+  "puf": [
+    "Mercimek tavada dağılıyorsa fazla haşlanmıştır. Çevirme işini kaşıkla yapma, tavayı sapından salla.",
+    "Kimyonu baştan atma. Tavada 1 dakikadan uzun kalırsa yanar ve acılaşır; kokusu 30 saniyede açılır.",
+    "Kısır kuru geldiyse nar ekşisini artırma, çok ekşir. 1–2 kaşık ılık su serpip çatalla karıştır.",
+    "Saklama: Mercimeği ve kısırı ayrı kapaklı kaplarda dolaba koy. Kısır ertesi gün, mercimek 3 gün içinde yenir; ikisi de soğukken güzeldir."
   ]
 }

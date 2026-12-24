@@ -1,7 +1,7 @@
 {
   "ad": "Tavada kuzu pirzola",
-  "ozet": "Biberiyeli, on dakikalık.",
-  "sure": 14,
+  "ozet": "Biberiyeli, sarımsaklı, limonlu roka ile.",
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Pirzolaları kurula. Ezilmiş sarımsak, biberiye, tuz ve yağla ov.",
-    "Kalın tavayı yüksek ateşte 3 dakika ısıt. Pirzolaları önce yağlı kenarı üstüne dik tut, 1 dakika yağını sal.",
-    "Yatır, her yüzünü 3 dakika kızart. İyi pişmiş istersen her yüze 1 dakika ekle.",
-    "3 dakika dinlendir. Limonlu rokayla ye."
+    "Pirzolayı hazırla: {pirzola} pirzolayı pişirmeden yarım saat önce dolaptan çıkar, üstü kapalı tezgâhta beklet. Vaktin yoksa hemen başla, her yüzü yarım dakika fazla tut. Yıkama; kemik kırığı varsa kâğıt havluyla sil, iki yüzünü kurula. {zeytinyagi:2} zeytinyağını ve {tuz:2} tuzu iki yüzüne sür. Süreler 2 cm kalınlık içindir. Elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 26 cm'lik kalın tabanlı döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlansın. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. Yağ koyma, pirzolanın kendi yağı eriyecek. Tava ısınırken {sarimsak} sarımsağı bıçağın yan yüzüyle bastırıp ez, bütün bırak; {biberiye} biberiyeyi ayır. İkisi ete baştan sürülmez, yüksek ateşte yanıp acılaşırlar.",
+    "Yağlı kenarı erit: Pirzolaları yan yana, yağlı kenarları altta kalacak biçimde maşayla dik tut, 1–2 dakika bekle. Kenar altın rengi ve çıtır olur. Bu yapılmazsa yağ beyaz ve sert kalır, kuzunun ağır kokusu oradan gelir.",
+    "İki yüzünü kızart: Pirzolaları yatır, ateşi orta-yüksek yap, 3 dakika oynatma. Altı kahverengi olunca çevir. Sarımsağı, biberiyeyi ve {zeytinyagi:2} zeytinyağını tavanın boş yanına koy, 3 dakika daha pişir; kokulu yağı iki üç kez kaşıkla etin üstüne gezdir.",
+    "Kontrol et, dinlendir: Termometreyi kemiğe değdirmeden en kalın yere batır; 63 °C'de ortası pembedir. Termometren yoksa bastır, yumuşak ama yaylanan pirzola hazırdır. İyi pişmiş seversen her yüzü 1 dakika daha tut. Tabağa al, üstüne folyoyu gevşekçe ört, 3–4 dakika dinlendir.",
+    "Rokayı hazırla: Et dinlenirken {roka} rokayı yıka, süz, temiz bir bezle kurula, kalın saplarını kopar. {limon-suyu} limon suyu ve {tuz:0.5} tuzla karıştır; daha önce karıştırırsan söner.",
+    "Tabağa al: Rokayı tabağın yanına yay, pirzolaları kemikleri aynı yöne bakacak biçimde diz. {karabiber:0.5} karabiber çek, etin tabakta biriken suyunu üstüne gezdir."
+  ],
+  "puf": [
+    "Kemiğe yakın yer en geç pişer. Orası kanlı kaldıysa pirzolayı kemiği tavaya gelecek biçimde yan yatır, 1 dakika tut.",
+    "İnce pirzolada (1 cm) her yüze 1,5–2 dakika yeter. Süreyi kalınlığa göre kısalt, yoksa kurur.",
+    "Tavada biriken yağ yarım santimi geçerse kaşıkla ısıya dayanıklı bir kaba al. Fazla yağda et kızarmaz, kızartma tadı alır.",
+    "Kuzu yağı soğuyunca donar, sıcak ye. Kalanı kapaklı kapta dolapta 3 gün tut, tavada dumanı tütene kadar ısıt."
   ]
 }

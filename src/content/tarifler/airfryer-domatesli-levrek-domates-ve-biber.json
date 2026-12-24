@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Levreği bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Levreği ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 10 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalla ayrılıyor ve eti mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Sebzeyi doğra: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Bu sırada {domates} domatesi yıka, 2 cm kalınlığında yuvarlak dilimle; ince dilim pişince ezilip akar. {biber} yeşil biberin sapını kes, boyuna ikiye ayırıp çekirdeklerini çıkar.",
+    "Sebzeye ön süre ver: Domatesi ve biberi {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır. Sepetin yarısına üst üste gelmeden diz, öbür yarısını balığa ayır. 190 derecede 4 dakika pişir; biberin kabuğu parlayıp yumuşamaya başlar.",
+    "Levreği hazırla: {levrek} levrek filetosunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyu iki yüzüne bastırarak kurula. Derisine keskin bıçakla, ete işlemeyen iki eğik çizik at; deri pişerken büzülüp filetoyu kıvırmaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Salçalı sosu sür: {domates-salcasi} domates salçasını {zeytinyagi:5} zeytinyağı, {su:10} su, {kekik} kekik, {karabiber} karabiber ve {tuz:1} tuzla, topak kalmayana kadar ez. Sosu balığın yalnız et tarafına ince bir kat sür; derisini {zeytinyagi:1} zeytinyağıyla ov, sepete yapışmasın. Salça tuzludur, tuzu artırma. Bekletme gerekmez.",
+    "Birlikte pişir: Sepetin boş yarısına levreği derisi altta koy; iki filetoysa birbirine değmesin. 190 derecede 8–9 dakika pişir, balığı çevirme. Sosun rengi koyulaşır, kenarları kurur. Çok kararıyorsa ısıyı 175 dereceye indir, süreyi değiştirme.",
+    "Kontrol et: Filetonun en kalın yerini çatalla arala. Et mat beyaz olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası saydamsa 1–2 dakika daha tut. Domatesler çökmüş, biber çatala yumuşak gelmelidir.",
+    "Tabağa al: Önce domatesi ve biberi tabağa yay, levreği geniş spatulayla üstüne koy. Sepetin altında biriken domatesli suyu kaşıkla balığın çevresine gezdir; sosun yerini tutar."
+  ],
+  "puf": [
+    "Salçayı kuru sürersen fanın altında yanar. Yağ ve su onu inceltir, çiğ tadını da pişerken alır.",
+    "Fileto 1 santimden inceyse 6–7 dakika yeter. Levrek yağsız balıktır, fazla pişince lifleri kurur.",
+    "Domates sepete sıkışırsa buhar çıkarır, balığın altı ıslanır. Sebzeyi bir yana, balığı öbür yana koymanın nedeni budur.",
+    "Çiziği derin atarsan fileto pişince oradan ikiye ayrılır. Bıçağın yalnız deriyi kesmesi yeter."
   ]
 }

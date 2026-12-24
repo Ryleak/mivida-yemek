@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Köfteleri ve sebzeyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 20 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), 10 dakika ısınsın. Rafı ortanın bir üstüne tak, tepsiye pişirme kâğıdı ser.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, soyma, boyuna ikiye bölüp 1 cm kalınlığında yarım ay kes. {kapya-biber} kapya biberi yıka, çekirdeklerini al, 3 cm'lik kare doğra. İkisini de kâğıt havluyla kurula. Bu kalınlıkta köfteyle aynı sürede olurlar; ince kesersen köfte pişene kadar dağılırlar.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {kekik:0.5} kekiği avucunda ovarak ekle, kokusu açılır. {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu, {karabiber:0.5} karabiberi ve {su:15} soğuk suyu kat. 2–3 dakika, harç eline yapışana kadar yoğur.",
+    "Köfteleri yap: Elini ıslat, 1,5 cm kalınlığında 5 yassı köfte yap. Ortalarına parmağınla hafif çukur bas ki kabarmasınlar. Üstlerine {zeytinyagi:3} zeytinyağını sür. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Tepsiye yay: Kabağı ve biberi {zeytinyagi:5} zeytinyağıyla harmanla, tepsinin bir yanına tek sıra yay. Köfteleri öteki yana, birbirine değmeden diz. Üst üste gelen sebze kızarmaz, buğulanır.",
+    "Pişir ve çevir: 10 dakika pişir. Köfteleri maşayla, sebzeyi spatulayla çevir, sebzeye {tuz:0.5} tuz serp. 8–9 dakika daha pişir. Köftelerin üstü kahverengi, biberin kenarları koyu, kabak yer yer altın rengi olmalı.",
+    "Limonla bitir: {limon-suyu} limon suyunu, {zeytinyagi:3} zeytinyağını ve {kekik:0.5} kekiği bir fincanda çatalla çırp. Bir köfteyi ortadan kes; içi pembe olmamalı (71 °C). Pembeyse 2 dakika daha pişir. Tepsi fırından çıkar çıkmaz sosun yarısını sıcak köftelere gezdir, 2 dakika beklet; köfte sosu çeker. Tabağa al, kalan sosu sebzeye dök."
+  ],
+  "puf": [
+    "Limon baştan eklenirse fırında ekşiliği uçar, geriye acımsı bir tat kalır. Sıcak köfteye sonda dökmenin nedeni budur.",
+    "Kabak suyunu saldıysa tepsiyi son 3 dakika üst rafa al, kapağı bir kez açıp buharı bırak.",
+    "Köfte kuru geldiyse uzun pişmiştir. Yağsız kıymada 2 dakika bile fark eder; bir dahaki sefere 16. dakikada kes ve bak.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğuk da yenir; ısıtacaksan dumanı tütene kadar ısıt."
   ]
 }

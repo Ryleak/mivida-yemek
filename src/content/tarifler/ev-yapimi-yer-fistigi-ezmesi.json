@@ -1,9 +1,10 @@
 {
   "ad": "Ev yapımı yer fıstığı ezmesi",
   "ozet": "İki malzemeli, tuzsuz fıstık ezmesi.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 10,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -16,9 +17,18 @@
     }
   ],
   "adimlar": [
-    "Tuzsuz, kabuksuz yer fıstığını kuru tavada kısık ateşte 5-6 dakika çevir. Rengi biraz koyulaşınca al, yoksa acılaşır.",
-    "Fıstığı 5 dakika ılıt, rondoya koy. Önce kum gibi, sonra top gibi olur; durdurup kenarları sıyırarak devam et.",
-    "6-8 dakikada kendi yağını salıp akıcılaşır. Sabret, yağ eklemene gerek kalmaz. Rondo ısınırsa bir dakika dinlendir.",
-    "Balı ekleyip kısa karıştır. Kapalı kavanozda buzdolabında bir ay durur. Yer fıstığı alerjisi olana verme."
+    "Fıstığı ayıkla: {yer-fistigi} yer fıstığının kabuksuz ve tuzsuz olduğuna bak. Kararmış, buruşmuş ya da küf kokan taneleri at; bir tanesi bütün kavanozu acılaştırır. Üstünde ince kırmızı zarı varsa bırak, kavrulunca kolay soyulur.",
+    "Kuru tavada kavur: Fıstığı 28 cm'lik geniş tavaya yağsız koy, tek sıra yay. Kısık-orta ateşte ısıt, tahta kaşıkla sık sık çevirerek 5–6 dakika kavur. Kokusu çıkıp rengi bir ton koyulaşınca dur. Fıstığı kavrulmuş aldıysan 2 dakika ısıtman yeter; ılık fıstık yağını daha çabuk bırakır.",
+    "Ilıt: Fıstığı hemen geniş bir tepsiye dök; sıcak tavada kalırsa kavrulmaya devam eder ve yanar. 3 dakika beklet, elinle tutabileceğin kadar ılısın. Kırmızı zarlıysa temiz bir bezin içinde ov, zarları ayıkla. Çok sıcak fıstık rondonun kabını buğulandırır, su da ezmeyi topaklatır.",
+    "Rondoda çek: Fıstığı kapkuru rondoya koy, 1 dakika çalıştır; kum gibi olur. Durdur, kenara sıçrayanı spatulayla dibe it, yeniden çalıştır. 2–3 dakika sonra koyu bir topa dönüp bıçağın çevresinde döner. Bozulmadı, yağı henüz çıkmadı; devam et.",
+    "Akıcı olana kadar sürdür: Dakikada bir durdurup kenarları sıyırarak 3–4 dakika daha çek. Top çözülür, parlak ve kaşıktan yavaşça akan bir ezme olur. Su ya da yağ ekleme. Rondonun gövdesi elini yakacak kadar ısındıysa kapat, 1 dakika dinlendir.",
+    "Balı kat: {bal} balı ekle, yalnız 5–10 saniye çalıştır. Bal girince ezme bir anda koyulaşır, bu olağandır. Uzun çekersen sertleşip taş gibi olur. Tadına bak, sıcakken akıcı görünen ezme dolapta daha da koyulaşır.",
+    "Kavanoza doldur: Kaynar suyla çalkalanıp tamamen kurutulmuş bir kavanoza kaşıkla doldur. Hava boşluğu kalmasın diye kavanozu tezgâha iki kez hafifçe vur. Ezme hâlâ ılıksa kapağı aralık bırak, soğuyunca kapatıp dolaba koy. Bir porsiyon, tepeleme bir yemek kaşığıdır."
+  ],
+  "puf": [
+    "Ezme akmıyorsa neredeyse her zaman erken durulmuştur. Yağ eklemek yerine 2 dakika daha çek; küçük rondoda bu iş 10 dakikayı bulabilir.",
+    "Kavanoza ıslak kaşık sokma. Bir damla su küf yapar; kuru kaşıkla dolapta 1 ay durur.",
+    "Yağ zamanla üste çıkarsa ezme bozulmamıştır. Dipten yukarı karıştır, kavanozu ters çevirip saklarsan daha az ayrılır.",
+    "Yer fıstığı alerjisi olana verme. İçinde bal olduğu için 1 yaşından küçük bebeğe de yedirilmez."
   ]
 }

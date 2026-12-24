@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve fasulye.",
-  "sure": 22,
+  "sure": 27,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Röştiyi tabağa al, fasulyeyi üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Fasulyeyi yıka, kurut: {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, soğuk suyun altında köpük bitene kadar durula. Süzgeci silkele, taneleri kâğıt havluya tek kat yay. Röşti pişene kadar kurusun; yaş fasulye tavada kabuğunu bırakıp ezilir.",
+    "Patatesi rendele ve sık: {patates} patatesi ve {sogan} soğanı soy, rendenin iri gözünde uzun teller hâlinde rendele. Temiz bir mutfak bezine al, ağzını burup lavabonun üstünde 1 dakika sık. Avucuna aldığında ıslaklık bırakmamalı. Bir kâsede {tuz:1.5} tuzla karıştır ve bekletmeden pişir.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:4} zeytinyağını koy, tavayı eğerek tabana yay. İçine bir patates teli at; hemen cızırdıyorsa tava hazırdır.",
+    "Röştiyi bas: Patatesi tavanın ortasına boşalt, 17–18 cm çapında ve 1 cm'den ince bir daire yap. Spatulayla sıkıca bastır, kenarını toparla. Orta ateşte 7 dakika oynatma. Kenarı altın rengi olunca tavayı salla; röşti tek parça kaymalı.",
+    "Öteki yüzü pişir: Röştiyi düz bir tabağa kaydır, üstüne ikinci bir tabak kapat, birlikte çevir. Tavaya {zeytinyagi:3} zeytinyağını koy, röştiyi beyaz yüzü alta gelecek biçimde geri kaydır. 5–6 dakika daha pişir. Bıçağın ucu ortasına dirençsiz girmeli.",
+    "Yoğurdu hazırla: Röşti pişerken {dereotu} dereotunu ince kıy. {yogurt} yoğurdu dolaptan çıkar, dereotu, {limon-suyu:5} limon suyu ve {tuz:0.5} tuzla pürüzsüz olana kadar karıştır.",
+    "Fasulyeyi çevir: Röştiyi tel ızgaraya al; yoksa tabağa çapraz iki çatal koyup üstüne yerleştir, altı terlemesin. Aynı tavaya {zeytinyagi:3} zeytinyağını ve fasulyeyi koy, orta ateşte 3 dakika, tavayı sallayarak ısıt. Kabukları yer yer kızarınca {kimyon} kimyonu at, 30 saniye sonra ocağı kapat ve {limon-suyu:5} limon suyunu gezdir.",
+    "Tabağa al: Röştiyi tabağa koy, sıcak fasulyeyi üstüne yay. Yoğurdu yanına ver. Fasulyenin tuzuna son anda bak; konserve tuzlu olur, çoğu zaman eklemek gerekmez."
+  ],
+  "puf": [
+    "Fasulyeyi kaşıkla karıştırma. Konserve tane çok yumuşaktır, tavayı sallayarak çevirirsen bütün kalır.",
+    "Röşti tavaya yapıştıysa zorlama, 1–2 dakika daha bekle. Kabuk tamam olunca kendiliğinden ayrılır.",
+    "Daha kalın basarsan ortası çiğ kalır. İki kişilik yapıyorsan patatesi büyütme, iki ayrı röşti pişir.",
+    "Saklama: Fasulye 3 gün, röşti 1 gün dolapta ayrı kaplarda durur. Röştiyi yağsız tavada yüzü 3 dakika, fasulyeyi 1 kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

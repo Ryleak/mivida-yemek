@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Kuşkonmazı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Somonu ve kuşkonmazı sepete tek sıra yay; üst üste gelirse kızarmaz. 10 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Kuşkonmazı ayıkla: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. {kuskonmaz} kuşkonmazı yıka. Her dalı iki ucundan tutup bük; sert dip kendiliğinden kırıldığı yerden ayrılır, o parçayı at. Kalanı ikiye böl ve kâğıt havluyla kurula.",
+    "Hardallı sosu çırp: Küçük bir kâsede {hardal} hardalı, {bal} balı, {zeytinyagi:4} zeytinyağını, {karabiber:0.5} karabiberi ve {tuz:0.5} tuzu çatalla çırp. Sos kaşıktan ağır akmalı. Hardal zaten tuzlu ve ekşidir, tuzu artırma.",
+    "Somonu kurula: {somon} somonu dolaptan pişireceğin an çıkar, yıkama. Kâğıt havluyla kurula; ıslak yüzeyde sos tutunmaz, akar. Parmağını üstünde gezdir, kalan kılçıkları cımbızla çek. Sosun yarısını üstüne ve yanlarına sür, bekletmeden pişir. Kullandığın tahtayı sıcak, köpüklü suyla yıka.",
+    "Kuşkonmazı yağla: Kuşkonmazı {zeytinyagi:5} zeytinyağı, {karabiber:0.5} karabiber ve {tuz:1} tuzla elinle ovarak karıştır. Uçları kuru kalmasın, ilk orası yanar.",
+    "Sepete diz ve pişir: Somonu derisi altta sepetin ortasına, kuşkonmazı çevresine tek sıra koy. 190 derecede 5 dakika pişir. Dalların kalemden inceyse kuşkonmazı baştan değil, bu 5 dakikanın sonunda ekle.",
+    "Sosu tazele: Sepeti çek, sosun kalan yarısını somonun üstüne kaşıkla yay, kuşkonmazı maşayla çevir. 4–5 dakika daha pişir. Üstü parlak ve koyu sarı olmalı, kenarlarında kahverengi benekler çıkmalı.",
+    "Kontrol et, tabağa al: Somonun en kalın yerini çatalla arala; yaprak yaprak ayrılmalı, ortası mat pembe olmalı (63 °C). Kuşkonmaza bıçak girmeli ama dal bükülünce diri durmalı. Kuşkonmazı tabağa yay, somonu üstüne koy, 2 dakika beklet ki suyu etin içinde kalsın."
+  ],
+  "puf": [
+    "Sosu iki kez sürmenin nedeni baldır. Hepsi baştan girerse şekeri 10 dakikada yanar, tadı acılaşır. Bal, bir yaşından küçük bebeğe verilmez.",
+    "Üstü erken koyulaştıysa somonun üstüne küçük bir parça alüminyum folyo kapat, köşelerini altına sıkıştır; süre aynı kalır.",
+    "Kuşkonmazın dibini bıçakla rastgele kesme. Bükünce kırılan yer lifli kısmın bittiği yerdir; altını yersen ağızda tel kalır.",
+    "Saklama: Artan somon ve kuşkonmaz kapaklı kapta dolapta 2 gün durur. Kuşkonmaz ısınınca söner, soğuk yemek daha iyidir."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 14,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi süz, akan suda köpüğü bitene kadar durula, süzgeçte beklet.",
-    "Soğanı yarım ay dilimle, bir çimdik tuzla ov, durulayıp sık. Domatesi küp doğra, maydanozu kıy.",
-    "Tahini, sirkeyi, limon suyunu ve ezilmiş sarımsağı çırp. Önce katılaşır; kaşık kaşık soğuk su ekle, akıcı olsun.",
-    "İki kaşık fasulyeyi çatalla ezip sosa kat; sos taneye daha iyi tutunur.",
-    "Fasulyeyi sosla karıştır, tuzunu ayarla. Soğan, domates ve maydanozu üstüne yay."
+    "Fasulyeyi durula: {fasulye-konserve} konserve fasulyeyi süzgece yavaşça boşalt (yazan miktar süzülmüş hâlidir), köpüğü bitene kadar akan suda durula. Elinle karıştırma, süzgeci salla; kabuğu ince olduğu için kolay dağılır. Süzülmeye bırak.",
+    "Soğanı ov: {sogan} soğanı soy, olabildiğince ince yarım ay dilimle. {tuz:1} tuzla yarım dakika ov, 2 dakika beklet. Soğuk sudan geçir, avucunda sık. Yumuşar, acısı gider ama çıtırlığı kalır.",
+    "Domatesi ve maydanozu doğra: {domates} domatesi yıka, 1 cm'lik küp doğra. {maydanoz} maydanozu yıkayıp kurula, kalın sapını at, ince kıy. İkisi de sosa karışmayacak, üstüne konacak; ayrı ayrı beklet.",
+    "Tahini aç: Geniş bir kâseye {tahin} tahini, {sirke} sirkeyi, {limon-suyu} limon suyunu ve {tuz:2} tuzu koy. {sarimsak} sarımsağı soyup ez, ekle. Çatalla karıştır; önce katılaşıp hamur gibi olur, bozulmadı, su bekliyor.",
+    "Suyla akıt: {su:45} soğuk suyu kaşık kaşık ekle, her kaşıktan sonra çırp. Rengi açılır, kaşıktan kesilmeden akan bir sos olur. Hâlâ koyuysa 1 kaşık daha kat; fasulye biraz sonra sosu çekip koyultacak.",
+    "Sosu bağla: Fasulyeden 2 yemek kaşığı alıp sosun içinde çatalla ez, karıştır. Ezilen fasulye sosu taneye yapıştırır, tabağın dibine inmesini önler.",
+    "Karıştır ve üstünü kur: Fasulyeyi sosa kat, geniş kaşıkla alttan üste 4–5 kez, ezmeden çevir. Tuzuna ve ekşisine bak. Geniş bir tabağa yay; soğanı, domatesi ve maydanozu üstüne serp. Oda sıcaklığında ye."
+  ],
+  "puf": [
+    "Suyu birden dökme. Tahin topaklanır ve sos kesilmiş gibi görünür; olduysa durmadan çırp, 1 dakikada düzelir.",
+    "Sos fazla sulu kaldıysa 2 kaşık fasulye daha ez ya da 5 dakika bekle. Fasulye sosu çeker.",
+    "Tahini kavanozun dibinden karıştırarak al. Yalnız üstteki yağdan alırsan sos koyulmaz.",
+    "Saklama: Soslu fasulye kapaklı kapta dolapta 2 gün durur, koyulaşır; 1–2 kaşık suyla aç. Soğan ve domatesi o gün ekle."
   ]
 }

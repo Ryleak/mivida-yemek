@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "bezelye",
@@ -43,10 +44,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Donuk bezelyeyi kaynar suda 3 dakika haşla, soğuk sudan geçir, iyice süz ve kurula.",
-    "Bezelyeyi robotta iri taneli kalacak kadar çek. Yulaf unu, yumurta, ufalanmış beyaz peynir, taze soğan, nane ve az tuzla karıştır.",
-    "Pişirme kağıtlı tepsiye yağın yarısını sür. Islak elle 1 santim kalınlıkta 8 köfte yap, üstlerine kalan yağı gezdir.",
-    "17-18 dakika pişir, 10. dakikada çevir. Köftelerin ortası katı olmalı, ıslak hamur kalmamalı.",
-    "Yoğurdu limon suyuyla çırp, köftelerin yanında ye."
+    "Fırını ısıt, su kaynat: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Tepsiye pişirme kâğıdı ser, kâğıda {zeytinyagi:6} zeytinyağını fırçayla sür. Isıtıcıda {su:1000} suyu kaynat.",
+    "Bezelyeyi çöz: {bezelye} donuk bezelyeyi dondurucudan çıkar, derin kâseye koy, kaynar suyu üstüne dök. 3 dakika beklet, süz, 10 saniye soğuk su tut; yeşili canlı kalır. Kâğıt havluya yayıp üstünden bastır. Islak bezelye harcı cıvıtır, köfte tepside yayılır.",
+    "Yeşilliği kıy: Bezelye beklerken {taze-sogan} taze soğanı ve {nane} nanenin yapraklarını ince kıy; nanenin sapı liflidir, at. {beyaz-peynir} beyaz peyniri çatalla ufala.",
+    "Harcı çek: Bezelyeyi robotta 5–6 kısa basışla çek. Yarısı ezilsin, yarısı iri kalsın; tamamen püre olursa köftenin içi macun gibi olur. Robotun yoksa çatalın tersiyle, parça parça ez.",
+    "Bağla: Bezelyeyi kâseye al. {yumurta} yumurtayı, {yulaf-unu} yulaf ununu, peyniri, soğanı, naneyi, {tuz:2} tuzu ve {karabiber:1} karabiberi ekle, kaşıkla karıştır. 2 dakika beklet; yulaf unu suyu çeker, harç toparlanır. Elinde şekil tutmalı, parmağına hafif yapışabilir.",
+    "Köfteleri yap: Elini suyla ıslat, harcı sekize böl. Her parçayı yuvarlayıp yağlı kâğıdın üstünde 1 cm kalınlığa bastır, aralarında 2 cm boşluk kalsın. Üstlerine {zeytinyagi:6} zeytinyağını sür; yağsız kalan yüz kızarmaz, kurur.",
+    "Pişir ve çevir: Orta rafta 16–18 dakika pişir. 10. dakikada ince spatulayı altına sokup çevir; daha erken çevirirsen dağılır. Kenarlar kahverengi, ortası bastırınca sıkı olmalı. Birini böl; içinde ıslak hamur ya da akan yumurta kalmasın (71 °C).",
+    "Yoğurtla ver: Köfteler pişerken {yogurt} yoğurdu {limon-suyu} limon suyu ve {tuz:0.5} tuzla çırp, dolapta tut. Köfteleri tepside 2 dakika beklet, kabuğu sertleşsin. Dörder dörder tabağa al, yoğurdu yanına koy."
+  ],
+  "puf": [
+    "Harç elinde dağılıyorsa kurudur, bir yemek kaşığı su kat. Çok yapışıyorsa 5 dakika daha beklet; yulaf unu yavaş çeker.",
+    "Köfteyi kalın yapma. 2 cm'lik köftenin dışı kızarır, içi hamur kalır.",
+    "Beyaz peynirin tuzu çok değişir. Tuzu koymadan önce peyniri tat, çok tuzluysa tuzu yarıya indir.",
+    "Pişmişi dolapta 2 gün durur. Kuru tavada orta ateşte her yüzünü 3 dakika ısıt, kabuğu geri gelir."
   ]
 }

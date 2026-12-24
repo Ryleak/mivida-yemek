@@ -33,11 +33,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Yoğurt, salça, yağ, kekik, tuz ve karabiberi karıştır, tavuğu buna bula. Vaktin varsa 20 dakika dolapta beklet; yoğurt eti yumuşatır.",
-    "Biberi iri kareler doğra.",
-    "Hazneye pişirme kâğıdı ser, tavuk ve biberi tek sıra yay.",
-    "200 derecede 15 dakika pişir, yarısında çevir.",
-    "En kalın parçayı kes: içi bembeyaz olmalı. Bulgur ya da lavaşla ye."
+    "Biberi doğra: {kapya-biber} kapya biberin sapını ve çekirdeğini çıkar, 3 cm'lik kareler kes. Küçük kesersen tavuk pişene kadar kavrulur. Biberi önce doğra ki tahta sebzede temizken işi bitsin.",
+    "Sosu karıştır: Geniş bir kapta {yogurt} yoğurdu, {domates-salcasi} domates salçasını, {zeytinyagi} zeytinyağını, {kekik} kekiği, {tuz:4} tuzu ve {karabiber:1} karabiberi salça topağı kalmayana kadar karıştır. Yoğurdun üstünde su birikmişse kaba almadan önce o suyu dök; sulu sos eti kızartmaz, haşlar.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes; parçalar eş boyda olursa aynı anda pişer. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosa bula: Tavuğu sosa at, her yüzü ince bir katla kaplanana kadar çevir. Vaktin varsa üstünü kapatıp dolapta 20 dakika beklet, yoğurt eti yumuşatır; yoksa hemen pişir, yine sulu olur. Biberi en son, kabın dibinde kalan sosta çevir.",
+    "Airfryer'ı ısıt: Sen tavuğu bularken airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Pişirme kâğıdı kullanacaksan şimdi koyma; üstünde yemek olmayan kâğıdı fan uçurur, ısıtıcıya değen kâğıt yanar.",
+    "Tek sıra diz: Sepete delikli pişirme kâğıdını ser, yoksa parçaları doğrudan sepete koy. Tavukları aralarında boşluk kalacak biçimde diz, biberleri aralara yerleştir. 200 derecede 7 dakika pişir; sos önce sulu görünür, sonra kuruyup ete yapışır.",
+    "Çevir, renk ver: Küpleri maşayla tek tek çevir, biberleri de karıştır. 5–6 dakika daha pişir. Tavuğun köşelerinde koyu kızıl lekeler, biberin kenarında kahverengi izler görünmeli; şiş tadını bu lekeler verir.",
+    "Kontrol et, dinlendir: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha pişir. Sepetten alıp tabakta 2 dakika beklet, kesince suyu akıp gitmez. Biberle karışık yay, kâğıtta kalan sosu üstüne sıyır."
+  ],
+  "puf": [
+    "Sos kalın kalırsa kızarmaz, ıslak bir kabuk olur. Tavuğu kaptan alırken fazlasını kabın kenarına sıyır.",
+    "Şişe dizmek istersen sepete sığan kısa metal şiş kullan ve parçaların arasında parmak ucu kadar boşluk bırak; sıkışık et ortada çiğ kalır.",
+    "Tavuğu sosta en çok bir gece beklet. Daha uzun durursa etin dışı lapa gibi olur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada iki kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt; airfryer ikinci kez kurutur."
   ]
 }

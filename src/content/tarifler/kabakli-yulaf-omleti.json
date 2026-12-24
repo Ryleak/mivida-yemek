@@ -1,9 +1,10 @@
 {
   "ad": "Kabaklı yulaf omleti",
   "ozet": "Yulaf tok tutar, kabak yumuşatır.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı rendele ve fazla suyunu sık. Yulafı ince öğüt veya ince ezme seç.",
-    "Yumurtayı ve pastörize akı çırp. Yulafı karıştırıp üç dakika şişir.",
-    "Kabağı az yağda tavada çevir. Karışımı üzerine dökerek yüzeyi düzleştir.",
-    "Kısık ateşte kapaklı pişir. Ortasını ölç. En az 71 °C olsun, sıvı kalmasın.",
-    "Bir dakika dinlendirip ikiye katla. Sıcak servis et."
+    "Yulafı ıslat: Derin bir kapta {yumurta} yumurtayı ve {yumurta-beyazi} yumurta beyazını çatalla 20 saniye çırp. {yulaf} yulafı, {tuz:1} tuzu ve {karabiber:0.5} karabiberi kat, karıştır. İşe bununla başla; yulaf sen kabakla uğraşırken şişip yumuşasın.",
+    "Kabağı rendele: {kabak} kabağı yıka, uçlarını kes, soymadan rendenin iri gözünden geçir. Temiz bir bezin içine topla, lavabonun üstünde bükerek sık. 2–3 yemek kaşığı su çıkar. Sıkılmayan kabak omletin ortasını sulu bırakır.",
+    "Kabağı çevir: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını yay. Kabağı ekle, 3 dakika karıştır. Buharı azalıp telleri şeffaflaşınca tabana eşit yay. Tuz atma, yeniden su bırakır.",
+    "Karışımı dök: Yulaflı yumurtayı bir kez daha karıştır, yulaf dibe çökmüştür. Kabağın üstüne dök, spatulayla düzle. Orta ateşte 1 dakika bekle, kenarı beyazlaşıp tutsun.",
+    "Kapakta pişir: Ateşi kısığa indir, kapağı kapat, 6–7 dakika açma. Bu omlet yalnız yumurtadan kalın olduğu için üstünü kapağın buharı pişirir. Yüzü mat, ortası basınca yaylanan bir hâl alınca hazırdır.",
+    "Ortasını kontrol et: Bıçağın ucunu tam ortaya sok, iki yana arala. Akışkan yumurta görünmemeli; termometre 71 °C ya da üstünü göstermeli. Altı renk aldı ama ortası ıslaksa ocağı kapat, kapağı açmadan 2 dakika beklet.",
+    "Dinlendir, katla: Ocaktan al, 1 dakika bekle; yulaf son suyu çeker ve omlet kırılmadan katlanır. Kenarını spatulayla gevşet, ikiye katla, tabağa kaydır. Kabaklı yüzü dışta kalır, sıcakken ye."
+  ],
+  "puf": [
+    "İnce yulaf ezmesi bu sürede yumuşar. Elindeki iri taneliyse çırpmadan önce avucunda ovarak ufala, yoksa dişe gelir.",
+    "Yumurta beyazı kutuluysa pastörizedir; taze yumurtadan ayırdıysan pişmesini tam bekle. İki durumda da ölçü aynıdır.",
+    "Katlarken ortadan kırılırsa erken davranmışsındır. Kırık hâlde bırak, dört parçaya kesip ye; bir dahaki sefere dinlenmeyi 2 dakikaya çıkar.",
+    "Dilimlenmiş omlet kapaklı kapta dolapta 1 gün durur. Kapaklı tavada kısık ateşte, her yüzünü 2 dakika, dumanı tütene kadar ısıt."
   ]
 }

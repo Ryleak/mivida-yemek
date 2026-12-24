@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Mezgit filetoların kılçığını parmakla yokla, kağıt havluyla kurula.",
-    "Yağı, kimyonu, paprikayı ve az tuzu karıştırıp balığa sür. 1 santim kalınlığındaki filetoları tepsiye tek kat diz.",
-    "Orta rafta 6 dakika, çevirmeden pişir. En kalın yeri çatalla kolayca lif lif ayrılmalı.",
-    "Bu arada marulu ince kıy, turşuyu dilimle. Balığı çıkarınca lavaşları kapalı fırının sıcaklığında 1 dakika ısıt.",
-    "Lavaşa yoğurt sür; marul, turşu ve iri parçalanmış balığı koyup sıkı sar."
+    "Mezgiti çözdür: {mezgit} mezgit filetosu dondurucudaysa akşamdan dolaba al, derin bir tabakta çözülsün. Bu tarif için 1 cm kalınlığında ince fileto seç; kalınsa bıçağı yatırıp ortadan ikiye aç. Pişireceğin ana kadar dolapta tut.",
+    "Izgarayı yak: Fırının üst ızgarasını en yüksek ayarda, yaklaşık 250 derecede yak; 5 dakikada kızar. Rafı üstten ikinci sıraya tak. Fırınında ızgara yoksa alt-üst ayarda 220 derece kullan, 10 dakika önceden ısıt; yemek o zaman 22 dakikayı bulur. Tepsiye kâğıt serme, ızgaranın altında tutuşabilir.",
+    "Balığı baharatla: Kâsede {kimyon} kimyonu, {tatli-paprika} tatlı paprikayı, {zeytinyagi:10} zeytinyağını, {tuz:3} tuzu ve {karabiber:1} karabiberi karıştır. Balığı yıkama, kâğıt havluyla iki yüzünü kurula, batan kılçığı cımbızla çek. Karışımı iki yüzüne sür. Bekletmesi yok.",
+    "Tepsiye diz: Tepsinin ortasını {zeytinyagi:4} zeytinyağıyla sıvazla ki balık yapışmasın. Filetoları üst üste gelmeden yan yana koy. Ellerini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Izgarada pişir: Tepsiyi kızmış ızgaranın altına ver, 6–7 dakika çevirmeden pişir; 220 derecelik alt-üst fırında 9–10 dakika sürer. Baharatın kenarları koyulaşır, balığın altından berrak su çıkar. Beşinci dakikadan sonra başından ayrılma.",
+    "İçini hazırla: Balık pişerken {marul} marulu yıka, sıkıca kurula, ince şeritler kes. {tursu} turşuyu süz, uzunlamasına ince dilimle. {yogurt} yoğurdu bir kâsede kaşıkla pürüzsüz olana kadar çırp; turşu tuzlu olduğu için tuz katma.",
+    "Kontrol et, lavaşı ısıt: Balığın en kalın yerine çatal batır; mat beyazsa ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Tepsiyi al, ızgarayı kapat. {lavas} lavaşı sıcak fırının rafına 30–40 saniye koy; yumuşayıp esnesin, kuruyup kırılmasın.",
+    "Sar: Lavaşın ortasına yoğurdu sür, kenarlardan üç parmak boşluk bırak. Marulu, turşuyu ve iri parçalara ayırdığın balığı uzunlamasına koy. Alt kenarı içe katla, yanlardan sıkıca sar. Eğik kesip bekletmeden ye, yoğurt lavaşı ıslatır."
+  ],
+  "puf": [
+    "Dürüm dağılıyorsa içi fazla ya da ıslaktır. Marulu ve turşuyu kurula, balığın tepside bıraktığı suyu içine dökme.",
+    "Lavaş kuruyup çatladıysa üstüne ıslak elini gezdir, temiz bir beze sar, 1 dakika bekle; yeniden esner.",
+    "Balığı ufalama, iki lokmalık parçalar bırak. Lif lif dağılan mezgit yoğurda karışıp ezme gibi olur.",
+    "Saklama: Balığı ayrı kapta dolapta 1 gün tut, yerken dumanı tütene kadar ısıtıp taze sar. Sarılmış dürüm bekletilmez."
   ]
 }

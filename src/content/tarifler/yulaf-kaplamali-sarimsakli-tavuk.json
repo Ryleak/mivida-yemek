@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 °C’ye ısıt. Sarımsağı ez, yoğurt ve toz biberle karıştır.",
-    "Tavuğu enine ikiye açıp ince filetolar yap, kâğıt havluyla kurula. Yoğurtlu karışımı her yanına sür.",
-    "Yulafı rondoda iri kırıntı olacak kadar çek, parmesanla karıştır. Filetoları buna bastırarak bula.",
-    "Kâğıt serili tepsiye aralıklı diz, yağı üstüne gezdir. 18-20 dakika pişir, yarısında çevir.",
-    "Kabuk kızarmış, en kalın yerin içi 74 °C olmalı. Çiğ tavuğa değen tabağı ve bıçağı hemen yıka."
+    "Fırını ısıt: Rafı ortaya al, fırını alt-üst ayarda 210 dereceye aç (fanlıda 190). 12 dakikada ısınır, kaplamayı bu sürede yaparsın. Geniş tepsiye pişirme kâğıdı ser.",
+    "Yulaflı kaplamayı yap: {yulaf} yulafı rondoda 5–6 kez kısa kısa çalıştırıp iri kırıntı yap; toz hâline gelirse çıtırlaşmaz. Rondo yoksa poşete koy, merdaneyle ez. Geniş bir tabakta {parmesan} rendelenmiş parmesanla karıştır.",
+    "Sarımsaklı yoğurdu karıştır: {sarimsak} sarımsağı soy, ez. Derin bir kapta {yogurt} yoğurt, {kirmizi-toz-biber} kırmızı toz biber ve {tuz:5} tuzla karıştır. Parmesan da tuzludur, daha fazlasını koyma. Karışım koyu olmalı; yoğurdun üstünde su varsa önce o suyu dök.",
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Göğsün üstüne elini düz bastır, bıçağı tahtaya paralel tutup enine ikiye ayır; 1,5 cm kalınlığında filetolar çıkar. Kalın kalan yeri yumruğunla bastırarak düzelt ki hepsi aynı anda pişsin.",
+    "Filetoları kapla: Bir elinle filetoyu yoğurda bula, fazlasını kabın kenarında sıyır. Öteki elinle yulafa yatır, iki yüzüne de bastır. Kaplanan parçayı tepsiye, aralarında 2 cm boşlukla diz. Çiğ tavuğa değen kapları, tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Yağla ve pişir: {zeytinyagi} zeytinyağını çay kaşığıyla filetoların üstüne damla damla gezdir; yağ değmeyen yulaf kuru ve unlu kalır. Orta rafta 10 dakika pişir. Tepsiyi çek, filetoları geniş spatulayla alttan kaldırarak çevir; maşa kaplamayı sıyırır.",
+    "Kızart, kontrol et: 8–9 dakika daha pişir. Kaplama altın rengi ve sert olmalı. En kalın filetoyu ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut.",
+    "Dinlendir: Filetoları tel ızgarada 2 dakika beklet; ızgaran yoksa birbirine yaslayıp dik tut. Düz tabakta altı terler, kaplama yumuşar. Bütün servis et ya da parmak kalınlığında dilimleyip tabağa diz."
+  ],
+  "puf": [
+    "Kaplama dökülüyorsa tavuk ıslaktı ya da yoğurt çok sürüldü. Tavuğu kuru başlat, yoğurt ince bir film gibi kalsın.",
+    "Üstü solgun kaldıysa tepsiyi son 2 dakikada üst rafa al. Başından ayrılma, parmesan kısa sürede kararır.",
+    "Yoğurt hem kaplamayı tutar hem eti yumuşatır. Vaktin varsa tavuğu yoğurtlu hâliyle, üstü kapalı olarak dolapta 2 saat beklet, yulafı pişirmeden hemen önce yap.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 190 derece fırında 8–10 dakika, dumanı tütene kadar ısıt; mikrodalgada kaplama yumuşar."
   ]
 }

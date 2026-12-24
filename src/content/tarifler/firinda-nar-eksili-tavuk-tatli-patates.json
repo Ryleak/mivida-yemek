@@ -1,7 +1,7 @@
 {
   "ad": "Fırında nar ekşili tavuk, tatlı patates",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 37,
+  "sure": 40,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra; daha küçük doğrarsan yanar.",
-    "Nar ekşisi, pul biber, sarımsak tozu ve tuzu karıştır. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tatlı patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 5 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 200 dereceye getir; fanlı ayarda 180 derece. Tepsiye pişirme kâğıdı ser. 10–12 dakikada ısınır, bu arada tatlı patatesi hazırla.",
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi yıka, soyacakla soy, 2 cm'lik küpler kes. Ağır bıçak kullan, sert olduğu için bıçağı iki elinle bastır. Kâğıt havluyla kurula, {zeytinyagi:6} zeytinyağı ve {tuz:1} tuzla karıştır, tepsiye aralıklı yay.",
+    "Önce onu pişir: Tatlı patatesi ısınan fırında 10 dakika tek başına pişir. Kenarları renk almaya başlar, ortası hâlâ serttir; tavukla birlikte tamamlanacak.",
+    "Tavuğu küple: O sırada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes; hepsi bir boyda olsun. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ekşili sosa bula: Bir kapta {nar-eksisi:7} nar ekşisi, {zeytinyagi:5} zeytinyağı, {pul-biber} pul biber, {sarimsak-tozu} sarımsak tozu ve {tuz:1.5} tuzu karıştır. Tavuğu at, her yanı koyulaşana kadar çevir. Hemen pişir; göğüs eti ekşi sosta uzun kalırsa yüzü sertleşir.",
+    "Birlikte pişir: Tepsiyi çıkar, tatlı patatesi çevirip kenarlara çek, tavukları ortaya aralıklı diz. 8 dakika pişir, tavuğu çevir, 7–8 dakika daha pişir. Tavuk koyu kırmızı ve parlak, tatlı patatesin köşeleri koyu turuncudan kahverengiye dönmüş olmalı.",
+    "Kes, bak, ekşisini ver: En iri küpü ortadan böl; içi bembeyaz, suyu berrak olmalı (74 °C). Tatlı patatese çatal dirençsiz batmalı. Eksikse 2 dakika daha tut. {nar-eksisi:5} nar ekşisini üstlerine gezdir, 2 dakika beklet; tatlı patatesi alta, tavuğu üste koyarak tabağa al."
+  ],
+  "puf": [
+    "Hem nar ekşisi hem tatlı patates şekerlidir. Isıyı 200 derecenin üstüne çıkarırsan ikisi de pişmeden kararır.",
+    "Tatlı patatesin tadına, nar ekşisini gezdirdikten sonra bak. Fazla tatlı geldiyse bir tutam tuz dengeler.",
+    "Tavuk hazır, tatlı patates sertse tavuğu tabağa alıp üstünü ört; tepsiyi 4 dakika daha fırında tut.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Kapaklı tavada kısık ateşte, bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

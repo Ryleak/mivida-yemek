@@ -1,9 +1,10 @@
 {
   "ad": "Etli taze fasulye",
   "ozet": "Yaz tenceresi.",
-  "sure": 50,
+  "sure": 90,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "taze-fasulye",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyenin uçlarını ve yan liflerini çek, 3-4 cm boyunda kır, yıka.",
-    "Soğanı ince doğra, domatesi rendele.",
-    "Tencerede yağı ısıt, eti ekle, suyunu salıp çekene kadar 8 dakika kavur. Soğanı ekle, 3 dakika çevir.",
-    "1 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 20 dakika pişir.",
-    "Fasulyeyi, domatesi ve tuzu ekle. Kapağı kapalı, kısık ateşte 25 dakika pişir; fasulye kendi suyunu salar.",
-    "Fasulye yumuşayıp rengi koyulaşınca hazır."
+    "Eti ve soğanı hazırla: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'den büyük parça varsa ikiye böl; hepsi aynı anda yumuşasın. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {sogan} soğanı soy, yarım santimden küçük küp doğra.",
+    "Eti kavur: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca eti yay. Önce suyunu salar, sonra çeker; 8–10 dakika, kenarları kahverengi olana kadar arada çevir.",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı ekle. 4 dakika, kenarları şeffaflaşana kadar karıştır. Soğanın nemiyle dipteki kahverengi tortuyu kazı; yemeğin rengi ve tadı oradan gelir.",
+    "Önce eti yumuşat: {su:300} sıcak suyu dök, kaynat, kapağı kapat. Kısık ateşte 35 dakika pişir. Fasulye etten çok daha çabuk pişer; ikisini birlikte koyarsan fasulye dağılır, et sert kalır.",
+    "Fasulyeyi ayıkla: Et pişerken {taze-fasulye} taze fasulyeyi yıka. İki ucunu kır, kırarken yan taraftan gelen kılçığı ipi çeker gibi sıyır. 4 cm boyunda kır, geniş fasulyeyi ayrıca boyuna ikiye böl. {domates} domatesi ikiye kesip rendele, elinde kalan kabuğu at.",
+    "Fasulyeyi ekle: Fasulyeyi etin üstüne yay, domatesi ve {tuz:6} tuzu üstüne dök, bir kez karıştır. Orta ateşte kaynat, sonra kısığa al. Kapağı kapalı 25–30 dakika pişir. İlk 10 dakikada su az görünür; fasulye suyunu bırakınca tamamlanır. Dibi kuruyorsa yarım çay bardağı sıcak su kat.",
+    "Kontrol et, dinlendir: Fasulye parlak yeşilden donuk, koyu yeşile döner ve çatalla bastırınca direnmeden ezilir. Et de çatalla bölünmeli; sertse 10 dakika daha tut. Suyu çoksa kapağı açıp 3 dakika kaynat. Ocağı kapat, 5 dakika bekletip suyuyla tabağa al."
+  ],
+  "puf": [
+    "Kılçığı kalan fasulye pişse de ağızda ip gibi durur. Birini ortadan kır; yanından lif sarkıyorsa ikinci kez ayıkla.",
+    "Pişerken sık karıştırma, fasulyeler kırılır. Tencereyi kulplarından tutup hafifçe sallamak yeter.",
+    "Kışın domates tatsızsa rendeyi tencereye koymadan önce küçük tavada 5 dakika kaynat; suyu uçar, tadı toplanır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün tadı oturur. Dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Muzu pürüzsüz olana kadar ez. Yumurtaları, loru ve tarçını ekleyip çatalla iyice çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte ısıt, tereyağını peçeteyle ince yay. Ateş yüksek olursa muz hemen kararır.",
-    "Hamurdan birer yemek kaşığı dök, araları açık olsun. Küçük tutarsan dağılmadan çevrilir.",
-    "Kenarı matlaşınca, 2 dakika sonra çevir. Öbür yüzünü bir dakika pişir; ortasına bastırınca yaylanmalı."
+    "Tavayı ısınmaya koy: 28 cm'lik yapışmaz tavayı en kısık ateşe koy, hamuru hazırlarken yavaşça ısınsın. İnce, esnek bir spatulayı da çıkar. Bu pankekler çok yumuşaktır; kalın spatula altlarına girmeden onları iter ve buruşturur.",
+    "Muzu ez: {muz} muzu soy, derin bir kâsede çatalla 1 dakika, sulu bir püre olana kadar ez. Hamuru tutan yalnız muz ve yumurtadır; ezilmemiş parça kalırsa pankek oradan ayrılır. El blenderi varsa 10 saniyede biter.",
+    "Hamuru çırp: {lor} loru muza ekle, çatalla bastırarak pürüzsüzleştir. {yumurta} yumurtayı, {tarcin} tarçını ve {tuz:0.5} tuzu kat, 30 saniye çırp. Hamur sıradan pankekten daha akıcı olur; bekletme, koyulaşmaz.",
+    "Tavayı yağla: Ateşi orta-kısığa aç, 1 dakika bekle. {tereyagi:2} tereyağını koy, eriyince kâğıt havluyla ince bir tabaka hâlinde yay. Tereyağı usulca köpürmeli; hemen kahverengileşiyorsa tavayı 30 saniye ateşten çek.",
+    "Birer kaşık dök: Tavaya birer yemek kaşığı hamurla 5–6 cm'lik yedi sekiz yuvarlak dök, aralarında bir parmak boşluk kalsın. Kapağı kapatma. 2 dakika dokunma; kenarı mat, üstü neredeyse kuru olmalı, ortada küçük bir ıslaklık kalabilir.",
+    "Çevir: Spatulayı pankekin altına yatık sok, bileğini hızlıca döndür. Altı altın kahverengi olmalı. Öteki yüzü 1 dakika pişir. Ortasına bastırınca yaylanmalı; parmağın çukur bırakıyorsa yarım dakika daha tut. Tabağa tek sıra al.",
+    "Kalanı pişir: Tavadaki kırıntıyı kâğıt havluyla sil, kalırsa yanar. {tereyagi:2} tereyağını yay, hamuru bir kez karıştırıp aynı biçimde pişir. Bir pankeki böl, içinde akışkan yumurta olmadığını gör. Ilıkken ye; sıcakken çok yumuşaktır, bir iki dakikada toparlar."
+  ],
+  "puf": [
+    "Çevrilmeden dağılıyorsa bir deneme pankeki yap, yarım dakika daha uzun beklet. Alt yüz renk almadan hiçbiri sağlam kalkmaz.",
+    "Muzun şekeri yüksek ateşte karamel olur, sonra yanar. Koyu renk 1 dakikada geliyorsa ateş yüksektir, içi de çiğ kalır.",
+    "Az benekli, sarı muz hamuru toplar. Kabuğu tamamen kararmış muz çok sulanır; öyleyse pankekleri daha küçük dök.",
+    "Kalanı kapaklı kapta, tek sıra dolaba koy ve ertesi gün ye. Kısık ateşte kuru tavada her yüzünü yarım dakika ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Domatesli sıcak lor",
-  "ozet": "Ekmeğe sürülen, tavada domatesli lor.",
-  "sure": 10,
+  "ozet": "Tavada koyulaşan domatesle ısıtılmış, kekikli lor.",
+  "sure": 12,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendele, biberi minik doğra.",
-    "Yağı tavada orta ateşte ısıt, biberi 2 dakika çevir. Domatesi ekle, suyunu çekip koyulaşana kadar 4 dakika pişir.",
-    "Loru ufalayıp kat. Yalnız ısınana dek 1-2 dakika karıştır; uzun kalırsa sertleşir.",
-    "Kekik ve pul biberi serp, ocağı kapat. Sıcakken kaşıkla ya da sürerek ye."
+    "Domatesi rendele: {domates} domatesi yıka, enine ikiye böl. Kesik yüzünü rendenin iri dişine sürt, kabuğu avucunda kalınca at. Suyunu dökme, onu da pişireceksin; koyulaşınca tadı orada toplanır.",
+    "Biberi ve loru hazırla: {biber} yeşil biberi yıka, kurula, çekirdeğini çıkar, yarım santimden küçük kareler doğra. {lor} loru ayrı bir kâsede çatalla ufala, 1 cm'den iri topak kalmasın. Kabında su birikmişse önce süzgeçte 1 dakika süz.",
+    "Biberi yumuşat: 24 cm'lik tavayı boşken orta ateşte 1,5 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca biberi ekle. Karıştırarak 2 dakika, rengi parlayıp kenarı yumuşayana kadar çevir. Biber kahverengileşmesin; burada kızarması değil, kokusunu yağa vermesi gerekir.",
+    "Domatesi koyulaştır: Domatesi ve {tuz:1} tuzu ekle. Orta ateşte, kapağı açık 5 dakika, ara ara karıştırarak kaynat. Kaşığı tavanın dibinde çekince açılan yol 2–3 saniye açık kalmalı, kenarda yağ parlamalı. Yol hemen kapanıyorsa 1–2 dakika daha beklet.",
+    "Loru kat: Ateşi kısığa indir, loru ekle, alttan üste çevirerek 1–2 dakika karıştır. Amaç yalnız ısıtmaktır; dumanı tütünce dur. Fokurdatırsan lor suyunu bırakır, taneleri sertleşir ve karışım kum gibi olur.",
+    "Baharatla bitir: Ocağı kapat. {kekik} kekiği avucunda ovup serp, {pul-biber} pul biberi ekle, bir kez karıştır. Tavanın sıcağı ikisinin kokusunu açmaya yeter. Tadına bak; tuzsuz lor kullandıysan bir tutam tuz ekle.",
+    "Tabağa yay: Geniş, sığ bir tabağa ya da iki kâseye al, kaşığın sırtıyla ortasında hafif bir çukur aç. Tavada kalan domatesli yağı bu çukura dök. Sıcakken kaşıkla ye; soğuyunca katılaşır ama tadı bozulmaz."
+  ],
+  "puf": [
+    "Domates suluyken lor koyma. Lor o suyu tutmaz, tabakta çevresine pembe su yayılır. Olduysa ateşi açma, suyu kaşıkla al.",
+    "Lor kuruyup tanelendiyse ocağı kapat, bir iki kaşık sıcak su ekleyip karıştır. Yeniden yumuşar, yalnız bir daha ısıtma.",
+    "Kışın domates tatsızsa bir iki dakika fazla kaynat; su uçtukça tadı yoğunlaşır. Ekşiyse tuzu azaltma, tuz ekşiliği dengeler.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Soğuk da yenir; ısıtacaksan kısık ateşte, karıştırarak ve kaynatmadan, dumanı tütene kadar ısıt."
   ]
 }

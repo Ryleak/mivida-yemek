@@ -1,9 +1,10 @@
 {
   "ad": "Yunan usulü salata",
-  "ozet": "İri doğranmış.",
-  "sure": 10,
+  "ozet": "İri sebze, bütün dilim peynir, kekik.",
+  "sure": 12,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "domates",
@@ -28,13 +29,23 @@
     {
       "urun": "zeytinyagi",
       "miktar": 15
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
     }
   ],
   "adimlar": [
-    "Domatesi ve salatalığı iri doğra.",
-    "Kırmızı soğanı ince halka doğra.",
-    "Sebzeleri tabağa al, zeytinleri ekle.",
-    "Beyaz peyniri bütün bir dilim olarak ya da iri ufalayarak üstüne koy.",
-    "Yağı gezdir, kekik ve karabiber serp. Peynir tuzlu olduğu için tuzu tadarak ekle."
+    "Soğanı halkala: {kirmizi-sogan} kırmızı soğanı soy, 2 milimlik ince halkalar kes. Halkaları parmağınla ayır, soğuk su dolu bir kâseye at. Sen ötekileri doğrarken 5 dakika kalsın; keskin kokusu suya geçer, halkalar gevrekleşir.",
+    "Domatesi kes: {domates} domatesi yıka, kurula, sapının sert göbeğini çıkar. Ortadan ikiye böl, her yarıyı üç dört iri dilime ayır. Bu salatada parçalar iridir; küçük doğranan domates suyunu salar, tabak çorbaya döner.",
+    "Salatalığı kes: {salatalik} salatalığı yıka, kabuğunu soyacakla bir şerit soyup bir şerit bırakarak al. Boyuna ikiye böl, 1 cm kalınlığında yarım aylar kes. Şerit kalan kabuk hem diriliği hem rengi korur.",
+    "Sebzeyi tatlandır: Domatesi ve salatalığı geniş, az çukur bir tabağa al. {tuz:1} tuzu yalnız sebzenin üstüne serp, elinle bir kez çevir. Tuz domatesin suyunu hafifçe çıkarır, yağla karışınca salatanın sosu bu olur. Daha fazla tuz koyma, zeytin ve peynir tuzludur.",
+    "Soğanı ve zeytini ekle: Soğanı sudan al, kâğıt havluyla kurula ve sebzenin üstüne dağıt. {zeytin} zeytini araya serpiştir. Çekirdekliyse sofradakilere söyle ya da ezip çekirdeğini çıkar.",
+    "Peyniri koy, bitir: {beyaz-peynir} beyaz peyniri dolaptan çıkar, suyunu süz, ufalamadan kalın dilim hâlinde en üste yatır. {kekik} kekiği avucunda ovarak, {karabiber:0.5} karabiberi üstüne serp. {zeytinyagi} zeytinyağını peynirin üstünden başlayıp bütün tabağa gezdir. Peyniri sofrada çatalla kırarak ye, dibindeki domatesli yağı kaşıkla üstüne al."
+  ],
+  "puf": [
+    "Domates soğuksa tadı kapalı kalır. Dolaptaysa salataya başlamadan yarım saat önce tezgâha çıkar; peyniri ise son ana kadar dolapta tut.",
+    "Peynir çok tuzluysa dilimi 10 dakika soğuk suda beklet, kurula, sonra tabağa koy.",
+    "Saklama: Tuzlanan sebze bir saatte sulanır, ertesi güne kalmaz. Önceden hazırlamak için sebzeyi doğra, tuzu, yağı ve peyniri sofrada ekle."
   ]
 }

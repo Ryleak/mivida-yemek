@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra.",
-    "Tencerede yağı ısıt, kıymayı ekle, ufalayarak 6 dakika, pembelik kalmayana kadar kavur. Soğanı ekle, 3 dakika çevir.",
-    "Salçayı ekle, 1 dakika karıştır. 1,2 litre sıcak su ve tuzu ekle.",
-    "Kaynayınca şehriyeyi ekle, ara ara karıştırarak 8-10 dakika, şehriye yumuşayana kadar pişir.",
-    "Limon sıkıp ye. Beklerse şehriye suyu çeker; ısıtırken su ekle."
+    "Hazırlığını yap: {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küp kes. Kıyma küçük tane olacağı için iri soğan çorbada göze batar. Isıtıcıda su kaynat. Kıymayı tencere ısınana kadar dolapta tut, bekletmek gerekmez.",
+    "Tencereyi ısıt: 3–4 litrelik kalın tabanlı tencereyi orta-yüksek ateşte 1–2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tencereyi eğip dibine yay. Bir damla su cızırdıyorsa hazırdır.",
+    "Kıymayı kavur: {kiyma} kıymayı ekle, dibe yayıp 2 dakika dokunma. Altı kahverengileşince tahta kaşıkla ezerek ufala; iri topak kalmasın, kaşığa sığmaz. 4 dakika daha kavur. Suyunu çekip cızırdamalı, pembe yer kalmamalı (71 °C).",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı at. 3–4 dakika, kenarları şeffaflaşana kadar karıştır. Soğanın suyu dipteki kahverengi tortuyu çözer, kaşıkla kazıyarak çorbaya kat. Kıyma çok yağ saldıysa tencereyi eğip fazlasını kaşıkla al.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını ortaya koy, kaşığın sırtıyla ezerek 1 dakika çevir. Rengi koyulaşıp çiğ kokusu gidince {su:1200} sıcak suyu dök. {tuz:7} tuzu ve {karabiber:1} karabiberi ekle, orta-yüksek ateşte kaynat; 2–3 dakika sürer.",
+    "Şehriyeyi pişir: Kaynayınca {sehriye} şehriyeyi serp, hemen karıştır; ilk dakika dibe yapışır. Ateşi kısık-ortaya al, kapağı aralık, 8–10 dakika pişir. İki dakikada bir dipten karıştır. Bir tane tat, ortası sert olmamalı ama biçimi bozulmamalı.",
+    "Dinlendir ve sun: Ocağı kapat, kapağı kapalı 2 dakika beklet; şehriye biraz daha şişer, çorba toparlanır. Tadına bak. Koyuysa yarım su bardağı sıcak su ekle, tuzunu yeniden dene. Kıyma dibe çöker, kepçeyi dipten daldırıp dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Kıymaya su erken girerse gri ve tatsız kalır. Çorbanın rengi ve et tadı kavurmadan gelir, o 6 dakikayı kısaltma.",
+    "Şehriye ocak kapandıktan sonra da şişer. Sofraya oturmadan 15 dakika önce at, erken pişirip bekletme.",
+    "Üstte toplanan kırmızı yağ salçayla kıymanındır. Fazla gelirse kaşığı yüzeye yatık tutup topla.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Şehriye suyunu çeker; sıcak su ekleyip fokurdayana kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fırın patates kumpir",
   "ozet": "Evde kumpir.",
-  "sure": 60,
+  "sure": 65,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Patatesleri fırçayla yıka, kurula, çatalla birkaç yerinden del; buhar çıkar, patlamaz.",
-    "Fırının teline doğrudan koy, 50 dakika pişir. Bıçak kolayca giriyorsa hazır.",
-    "Bir bezle tutup üstünü boyuna kes, iki uçtan ortaya doğru bastırıp aç.",
-    "İçine tereyağını ve kaşarı koy, çatalla patatesle ezerek karıştır; sıcaklıkta erir.",
-    "Mısırı süz, üstüne koy, bir kaşık yoğurtla ye."
+    "Patatesi seç: Kumpir iri patatesle olur. {patates} patates yerine, toplamı aynı ağırlığa gelen, kişi başına bir iri patates al. Boyları eş olsun ki birlikte pişsinler. Yeşermiş ya da filizlenmiş patatesi kullanma, acı olur.",
+    "Yıka ve del: Kabuğu da yiyeceksin; akan suyun altında fırçayla ya da süngerin sert yüzüyle ov. Kâğıt havluyla kurula, ıslak kabuk çıtırlaşmaz. Çatalı 1 cm batırarak her yanından 8–10 kez del; içeride biriken buhar buradan çıkar, patates çatlamaz.",
+    "Fırına koy: Fırını alt-üst ayarda 220 dereceye ayarla (fanlıda 200). Isınmasını bekleme, uzun pişen patatese soğuk başlamak zarar vermez. Patatesleri orta raftaki telin üstüne, aralarında iki parmak boşlukla koy. Folyoya sarma; kabuk kendi buharında yumuşar.",
+    "Pişir ve yokla: Toplam 55–60 dakika pişir, 30. dakikada maşayla ters çevir. Sonuna doğru en kalın yerine ince bir bıçak batır. Bıçak ortaya kadar takılmadan girmeli, kabuk buruşmuş olmalı. Ortası sert geliyorsa 10 dakika daha tut; az pişen patates ezilmez, topak kalır.",
+    "Üstünü hazırla: Patates pişerken {kasar} kaşarı rendele. {tereyagi} tereyağını dolaptan çıkar, yumuşasın. {misir-konserve} konserve mısırı süzgeçte durula, suyu damlasın. {yogurt} yoğurdu son ana kadar dolapta tut.",
+    "Yarıp aç: Pişen patatesi kalın bir bezle tut. Üstünü boydan boya, dibine inmeden yar. İki ucundan ortaya doğru bastır; ağzı açılır, buharı dışarı çıkar. Yüzünü uzak tut, buhar yakar.",
+    "İçini ez: Tereyağını ve kaşarı patateslere paylaştır, {tuz:2} tuz serp. Çatalı kabuğun içinde çevirerek 1–2 dakika ez. Tereyağı kaybolup kaşar tel tel uzayınca oldu. Kabuğa yaklaşınca yavaşla, delinmesin. Hemen yap; soğuyan patates kaşarı eritmez.",
+    "Süsle: Patatesleri tabağa koy. Mısırı içine paylaştır, soğuk yoğurdu en üste kaşıkla. Çatalla üstten alta doğru ye ki her lokmaya hepsi gelsin."
+  ],
+  "puf": [
+    "Vaktin azsa bir iri yerine iki küçük patates pişir. Avucuna sığacak kadar küçük olanlar 35–40 dakikada yumuşar, içi yine ezilir.",
+    "Kaşar erimediyse patates soğumuştur. Dolu patatesi 3 dakika fırına geri koy, sonra yeniden karıştır; mısırla yoğurdu ondan sonra ekle.",
+    "Taze patates sulu olur, ezilince macunlaşır. Kabuğu kalın, bekletilmiş patates unlu ve kabarık ezilir.",
+    "Fazla patatesi doldurmadan sakla: dolapta 3 gün durur. 200 derecelik fırında 15 dakikada içi yeniden ısınır."
   ]
 }

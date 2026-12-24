@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve edamame.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Üstüne limon suyu, zeytinyağı ve pul biber gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, edamameyi üstüne ekle ve sıcak ye."
+    "Edamameyi haşla: Su ısıtıcıda 1 litre su kaynat. {su:600} kaynar suyu 1,5–2 litrelik küçük tencereye koy, yüksek ateşte fokurdat; kalanı yulafa kullanılacak. {edamame} iç edamameyi dondurucudan çıkar, çözmeden suya at. Su yeniden kaynayınca 4–5 dakika pişir. Bir tane tat; diri ama rahat ısırılır olmalı, ezilip dağılmamalı.",
+    "Sebzeyi hazırla: Edamame kaynarken {ispanak} ıspanağı bol suda iki kez yıka, kumu dibe çöksün. Kalın saplarını at, yaprakları silkeleyip parmak eninde doğra. {misir-konserve} konserve mısırı süz, soğuk suyla durula.",
+    "Edamameyi çeşnilendir: Edamameyi süzgeçte 1 dakika bırak, suyu aksın. Bir kapta {limon-suyu} limon suyu, {zeytinyagi} zeytinyağı, {pul-biber} pul biber ve {tuz:1} tuzla karıştır. Sıcak tane limonu ve biberi hemen çeker. Üstüne bir tabak kapat, sıcak kalsın.",
+    "Yulafı pişir: Aynı tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte, tahta kaşıkla dibini sıyırarak 5 dakika pişir. Önce suluca görünür, 3. dakikadan sonra koyulaşır. Kaşığı çekince iz bir an kalıp kapanıyorsa kıvamı tamamdır.",
+    "Mısırı ve ıspanağı kat: Mısırı ekle, 1 dakika ısıt. Ispanağı koy, yapraklar sönüp koyu yeşil olana kadar 1 dakika karıştır. Ispanak su salar ve lapayı gevşetir; hâlâ koyuysa {su:50} sıcak su ekle.",
+    "Parmesanla bağla: Tencereyi ocaktan al. {parmesan} parmesanı ince rendele, {karabiber} karabiberle birlikte lapaya kat, eriyene kadar karıştır. Tadına bak; parmesan tuzludur, eksik gelirse {tuz:0.5} tuz ekle.",
+    "Kâseye al: Lapayı kâseye yay, ortasını kaşıkla hafifçe çukurlaştır. Edamameyi o çukura koy, kabın dibinde kalan limonlu yağı da üstüne gezdir. Yulaf bekledikçe katılaşır, hemen ye."
+  ],
+  "puf": [
+    "Edamamenin zarlı kabuğu yenmez. Paketi kabuklu aldıysan haşladıktan sonra taneleri parmağınla sıkarak çıkar; listedeki ağırlık iç tane içindir.",
+    "İri yulaf 5 dakikada yumuşamaz. Paketinde iri ya da geleneksel yazıyorsa 8–10 dakika pişir, su çekildikçe sıcak su ekle.",
+    "Parmesan kaynayan lapaya girerse topaklanır, kaşığa ip gibi yapışır. Ocaktan aldıktan sonra kat.",
+    "Artan lapa kapaklı kapta dolapta 1–2 gün durur ve katılaşır. 3–4 kaşık suyla açıp dumanı tütene kadar ısıt; edamameyi ayrı sakla."
   ]
 }

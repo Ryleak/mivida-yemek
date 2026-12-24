@@ -1,9 +1,10 @@
 {
   "ad": "Fırında çıtır nohut",
   "ozet": "Cips yerine.",
-  "sure": 35,
+  "sure": 45,
   "porsiyon": 3,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -19,11 +20,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Nohudu süz, yıka. Temiz bezde ovarak iyice kurula; gevşeyen kabukları at. Kuru nohut çıtır olur.",
-    "Yağ, toz biber ve tuzla harmanla.",
-    "Pişirme kâğıdı serili tepsiye tek sıra yay.",
-    "30 dakika pişir, 10 dakikada bir tepsiyi salla.",
-    "Fırında kapıyı aralık bırakıp 10 dakika soğut; soğudukça sertleşir. Kapalı kavanozda 3 gün durur."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. Büyük fırın tepsisine pişirme kâğıdı ser. Fırın 8–10 dakikada ısınır; nohudu bu sürede kurutacaksın.",
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süzgece dök. Konservenin koyu suyu akıp köpük bitene kadar soğuk suyun altında çevirerek yıka; bu su kalırsa nohut tepside yapışır. Süzgeci birkaç kez silkele.",
+    "Tane tane kurut: Nohudu temiz bir mutfak bezine tek sıra yay, üstüne ikinci bezi ört. Avucunla hafif bastırıp 2 dakika ileri geri yuvarla. Bezde kalan gevşek kabukları at, tepside önce onlar yanar. Fırın ısınana kadar bezin üstünde açıkta dursun. Tanelerin yüzü mat görünmeli; parlak olan hâlâ ıslaktır ve çıtır olmaz.",
+    "Yağla ve yay: Nohudu tepsiye al, {zeytinyagi} zeytinyağını gezdir. Tepside elinle çevir, her tane ince bir yağla parlasın. Birbirine değmeyecek kadar aralıklı, tek sıra yay. Toz biberi şimdi koyma; bu sürede yanar ve acılaşır.",
+    "Pişir: Orta rafta 200 derecede 25–28 dakika pişir. 10. ve 20. dakikada tepsiyi ileri geri salla, taneler dönsün. Nohutlar küçülmeli, koyu altın rengi olmalı ve sallayınca kuru bir tıkırtı gelmeli. Patlama sesi duyarsan korkma, içindeki buhar çıkıyordur.",
+    "Baharatı ekle: Tepsiyi çıkar. Nohut kızgınken {kirmizi-toz-biber} kırmızı toz biberi ve {tuz:1.5} tuzu serp, kaşıkla çevir. Yüzeydeki sıcak yağ baharatı tutar; soğuyunca serpersen tepsinin dibinde kalır.",
+    "Fırında kurut: Fırını kapat, tepsiyi geri koy, kapağın arasına tahta kaşık sıkıştırıp 10 dakika bekle. Kalan ısı ortadaki nemi de alır. Bir taneyi soğutup ısır; içine kadar kuru kırılmalı. Ortası yumuşaksa 5 dakika daha tut. Kâseye al, ılık ya da soğuk ye."
+  ],
+  "puf": [
+    "Çıtır olmayan nohudun nedeni neredeyse hep sudur. Vaktin varsa duruladıktan sonra bezin üstünde yarım saat açıkta kurut.",
+    "Üst üste binen taneler buğuyla yumuşar. Tepsin küçükse iki tepsiye böl, yarıda raflarını değiştir.",
+    "İlk gün en çıtır hâlidir. Tam soğuyunca kavanoza koy, kapağını gevşek bırak, tezgâhta 3 gün içinde bitir.",
+    "Yumuşadıysa 180 derece fırında 5 dakika tut, yine kapağı aralık fırında soğut."
   ]
 }

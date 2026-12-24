@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kinoa",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Kinoayı ince süzgeçte iyice yıka; yıkanmazsa acı olur.",
-    "İki katı tuzlu suyla kaynat, kapağı kapalı kısık ateşte 15 dakika pişir, 5 dakika demlendir.",
-    "Bu arada kabağı ve havucu küçük küp doğra.",
-    "Tavada yağı ısıt, havucu 3 dakika çevir. Kabak ve bezelyeyi ekle, 4 dakika diri kalacak kadar çevir, tuzla.",
-    "Kinoayı çatalla havalandırıp sebzeyle karıştır."
+    "Kinoayı yıka: {kinoa} kinoayı ince telli süzgece koy, akan soğuk suyun altında elinle ovarak 1 dakika yıka. Üstündeki acı tabaka köpürerek akar, su berraklaşınca dur. Süzgeci silkele. Islatmaya gerek yok.",
+    "Kaynamaya bırak: Kinoayı 18–20 cm'lik kapaklı bir tencereye al. {su:300} sıcak suyu ve {tuz:2} tuzu ekle, yüksek ateşte kaynat. Kaynayınca bir kez karıştır, kapağı kapat, ateşi en kısığa indir.",
+    "Kinoayı pişir, demle: 13 dakika kapağı açmadan pişir. Su çekilmiş, tanelerin çevresinde ince beyaz bir halka açılmış olmalı. Dipte su varsa 2 dakika daha tut. Ocağı kapat, kapağı kapalı 5 dakika beklet; taneler kurur ve ayrılır.",
+    "Sebzeleri doğra: Kinoa pişerken {havuc} havucu soyup yarım santimlik, {kabak} kabağı kabuğuyla 1 cm'lik küp doğra. Havuç geç piştiği için daha küçük kesilir. {bezelye} bezelyeyi ölç; donuksa çözdürme, taze taneyse havuçla birlikte tavaya girecek. Konserveyse süz, durula.",
+    "Havucu başlat: Kinoanın son 5 dakikasında 28 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını yay. Havucu ekle, 3 dakika çevir. Kenarı parlayıp hafif yumuşasın, ortası henüz diri kalsın.",
+    "Kabağı ve bezelyeyi ekle: Kabağı, bezelyeyi, {tuz:2} tuzu ve {karabiber:0.5} karabiberi kat, ateşi orta-yükseğe al. 4–5 dakika çevir. Kabak kenardan şeffaflaşıp bezelye parlak yeşil olunca bitti; kabak çatalla dağılıyorsa geç kalmışsın.",
+    "Kinoayla birleştir: Kinoayı çatalla kabart, kaşıkla ezme. Tavaya dök, kısık ateşte 1 dakika alttan üste çevir. Tuzuna bak. Kuru geldiyse 1 yemek kaşığı sıcak su serp, iki tabağa al ve sıcak ya da ılık ye."
+  ],
+  "puf": [
+    "Kinoa acı olduysa iyi yıkanmamıştır. Pişmişken düzelmez; bir dahaki sefere köpük bitene kadar ov. Paketin üstünde yıkanmış yazsa da bir kez sudan geçir.",
+    "Kapağı pişerken açma. Buhar kaçar, üstteki taneler sert kalır, sen de su ekleyip altını lapa yaparsın.",
+    "Suyu elektrikli su ısıtıcısında kaynatıp dökersen tencerenin kaynamasını beklemezsin, 4–5 dakika kazanırsın.",
+    "Saklama: Geniş bir kapta soğut, en geç 2 saatte kapaklı olarak dolaba koy, 2 gün içinde ye. Soğuk da yenir, 1 kaşık suyla ısıtılır."
   ]
 }

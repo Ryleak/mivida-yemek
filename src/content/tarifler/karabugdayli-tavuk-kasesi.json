@@ -1,9 +1,10 @@
 {
   "ad": "Karabuğdaylı tavuk kâsesi",
-  "ozet": "Klasik kâse, fazlası ertesi güne kalır.",
+  "ozet": "Kekikli tavuk, karabuğday ve limonlu yeşillik.",
   "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -36,11 +37,18 @@
     }
   ],
   "adimlar": [
-    "Karabuğdayı tel süzgeçte yıka, kuru tencerede 1 dakika kavur; tane tane olur.",
-    "100 ml sıcak su ve tuz ekle, kapağı kapat, kısık ateşte 12 dakika pişir. Kapağı açmadan 5 dakika dinlendir.",
-    "Bu sırada tavuğu kurula, parmak doğra; yağın yarısı, kekik ve tuzla ov. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Tavayı kızdır, tavuğu tek sıra yay, 3 dakika dokunma. Çevirip 5-6 dakika daha, içi beyazlayana kadar pişir.",
-    "Yeşilliği ve salatalığı doğra, kalan yağ ve limonla harmanla.",
-    "Kâseye karabuğdayı, yeşilliği, en üste tavuğu koy."
+    "Karabuğdayı yıka ve kavur: {karabugday} karabuğdayı tel süzgeçte, akan suyun altında su berraklaşana kadar yıka, süz. En küçük tencerene al, orta ateşte 2 dakika karıştır; ıslaklığı uçsun, kavrulmuş bir koku gelsin. Kavrulan tane pişerken dağılmaz.",
+    "Karabuğdayı pişir: Üstüne {su:120} sıcak su ve {tuz:0.5} tuz koy. Kaynayınca ateşi en kısığa al, kapağı kapat, 12 dakika hiç açmadan pişir. Suyunu çekince ocağı kapat, 5 dakika daha kapalı beklet; buharı taneleri yumuşatır.",
+    "Tavuğu hazırla: Karabuğday pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik, 2 cm kalınlığında parmak parmak kes. Bir kapta {zeytinyagi:4} zeytinyağı, {kekik} kekik, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle ov. Bekletmen gerekmez. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; damlattığın su cızırdayıp yuvarlansın. Yağ tavukta olduğu için tavaya ayrıca koyma. Ateşi orta-yükseğe aç.",
+    "Tavuğu kızart: Parçaları aralıklı, tek sıra diz, 3 dakika oynatma. Altı altın rengi olup kendiliğinden kalkınca çevir, 4–5 dakika daha, öbür yüzleri de renk alana kadar pişir. En kalın parçayı ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tabağa al, 2 dakika beklet ki suyu içinde kalsın.",
+    "Yeşilliği hazırla: {yesillik} yeşilliği soğuk suda yıka, kâğıt havluyla kurula; ıslak yaprak sosu tutmaz. {salatalik} salatalığı yarım santim kalınlığında yarım ay doğra. {limon-suyu} limon suyunu, {zeytinyagi:4} zeytinyağını ve {tuz:0.5} tuzu çırp, ikisiyle harmanla.",
+    "Kâseyi kur: Karabuğdayı çatalla kabart, derin kâsenin bir yanına al. Yeşilliği öbür yanına koy, tavuğu üstüne diz. Kâsenin dibinde kalan limonlu sosu karabuğdayın üstüne gezdir."
+  ],
+  "puf": [
+    "Karabuğday lapa olduysa suyu fazla gelmiş ya da pişerken karıştırılmıştır. Kapağı açıp kısık ateşte 1–2 dakika tut, fazla nemi uçar.",
+    "Süre bittiği hâlde tane sertse 2 kaşık sıcak su serp, kapağı kapatıp en kısık ateşte 3 dakika daha pişir.",
+    "Yeşilliği sosla en son buluştur. Limon ve tuz yaprağı 10 dakikada söndürür.",
+    "Saklama: Karabuğdayı ve tavuğu ayrı kapaklı kaplarda dolapta 2 gün tutabilirsin. Yeşilliği o gün doğra, sosu yerken kat."
   ]
 }

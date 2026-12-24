@@ -1,9 +1,10 @@
 {
   "ad": "Orman kebabı",
   "ozet": "Bezelyeli, patatesli et yemeği.",
-  "sure": 80,
+  "sure": 95,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -43,9 +44,19 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, una bula. Tencerede yağı yüksek ateşte ısıt, eti iki seferde, toplam 8 dakika kızart.",
-    "Arpacık soğanı ekle, 3 dakika çevir. Salçayı 1 dakika kavur, 3 su bardağı sıcak su koy.",
-    "Kapağı kapat, kısık ateşte 40 dakika pişir.",
-    "Patatesi ve havucu iri küp doğra, kekik ve tuzla ekle. 18 dakika sonra bezelyeyi koy, 6 dakika daha pişir. Et parmakla ezilecek kadar yumuşak olmalı."
+    "Soğanları soy: {arpacik-sogan} arpacık soğanı bir kaba al, üstüne kaynar su dök, 1 dakika beklet, süz ve elin yanmasın diye soğuk sudan geçir. Kök ucunu ince kesip kabuğunu parmakla sıyır. Kökü derin kesme; soğanı bir arada tutan yer orasıdır, kesilirse yemekte katman katman dağılır.",
+    "Eti unla: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla iyi kurula. Geniş tabakta {un} un ile karıştır, her parçada ince bir toz kalsın. Unu tencereye girmeden hemen önce kat; beklerse ıslanıp hamurlaşır. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Eti kızart: 24–26 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:10} zeytinyağını koy. Etin yarısını aralıklı yay, 3 dakika oynatma, çevirip 2 dakika daha kızart, tabağa al. {zeytinyagi:5} zeytinyağıyla öbür yarısını da kızart. Dipteki un kararmaya başlarsa ateşi ortaya indir.",
+    "Soğanı ve salçayı çevir: Orta ateşte soğanları tencereye koy, 3 dakika, yer yer sararana kadar yuvarla. {domates-salcasi} domates salçasını ekle, 1 dakika ez; rengi koyulaşıp kokusu değişince dur.",
+    "Eti pişir: Eti suyuyla geri koy, {su:600} sıcak suyu azar azar dök, dibini kazı ki un topak yapmadan açılsın. Kaynayınca kapağı kapat, kısık ateşte 45 dakika pişir. 15 dakikada bir dibinden karıştır; unlu sos dibe oturur.",
+    "Patatesi ve havucu ekle: Et pişerken {patates} patatesi ve {havuc} havucu soy. Patatesi 3 cm'lik küp, havucu 1,5 cm kalınlığında yuvarlak kes. Tencereye {tuz:8} tuz, {kekik} kekik ve {karabiber:1} karabiberle birlikte kat. Kapağı kapat, kısık-orta ateşte 18 dakika pişir.",
+    "Bezelyeyle bitir: {bezelye} bezelyeyi buzluktan çıkar, çözdürmeden serp. Kapağı kapalı 6 dakika daha pişir. Erken koyarsan rengi haki yeşile döner, kabuğu soyulur.",
+    "Kontrol et, dinlendir: Bıçak patatese dirençsiz girmeli, et çatalla ezilince ayrılmalı. Sos kaşığı kaplayacak kıvamda olmalı; koyuysa birkaç kaşık sıcak su kat, suluysa kapaksız 3 dakika kaynat. Ocağı kapat, 3 dakika beklet, sosuyla derin tabağa al."
+  ],
+  "puf": [
+    "Un hem etin çabuk renk almasını sağlar hem sosu koyultur. Fazlasını silkelersen dipte yanan un kalmaz.",
+    "Et hâlâ sertse patatesi koymadan 15 dakika daha pişir. Patates girdikten sonra beklersen o ezilir, et yine sert kalır.",
+    "Patatesi önceden doğradıysan soğuk suda tut, tencereye girmeden süz; açıkta kararır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Patates sosu çeker; ısıtırken yarım çay bardağı su ekle, dumanı tütsün."
   ]
 }

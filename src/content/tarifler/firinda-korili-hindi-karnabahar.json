@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 5 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Hindiyi ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya al. 12–15 dakikada ısınır. Tepsiye pişirme kâğıdı ser; zerdeçal çıplak tepside sarı leke bırakır.",
+    "Karnabaharı ayır: {karnabahar} karnabaharı yıka, 3 cm'lik çiçeklere böl. İri çiçekleri sapından ortaya kes; düz yüzü tepsiye değer ve kızarır. Kâğıt havluya ters koyup suyunu süzdür, kurula. Kapta {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır.",
+    "Önden pişir: Karnabaharı tepsiye düz yüzleri alta gelecek biçimde yay, ısınan fırında 10 dakika pişir. Karnabahar toplam 23 dakika ister, hindi ise 13 dakikada pişer; bu yüzden ayrı zamanda girerler.",
+    "Hindiyi şerit kes: Bu arada {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Etin çizgilerine dik yönde 1,5 cm kalınlığında şeritler kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Köri sosuna bula: Cam ya da çelik kapta {kori} köriyi, {zerdecal} zerdeçalı, {zeytinyagi:5} zeytinyağını, {limon-suyu} limon suyunu ve {tuz:1.5} tuzu karıştır. Kuru baharat topağı kalmasın. Hindiyi at, sarı bir tabakayla kaplanana kadar çevir. Hemen pişir; limonlu sosta 1 saatten uzun beklerse etin dışı pütürlenir.",
+    "Birlikte pişir: Tepsiyi çıkar, karnabaharı çevir ve kenarlara it. Hindiyi ortaya tek tek diz, kapta kalan köri sosunu karnabaharın üstüne gezdir. 7 dakika pişir, şeritleri çevir, 5–6 dakika daha pişir. Karnabaharın uçları kahverengi, hindinin kenarı kuru ve koyu sarı olmalı.",
+    "Kontrol et, tabağa al: En kalın şeridi kes; içi beyaz olmalı, sarı renk yalnız dışta kalır. Suyu berrak akmalı (74 °C). Karnabaharın sapına bıçak batır, hafif dirençle girmeli. 2 dakika beklet; karnabaharı tabağa yay, hindiyi üstüne koy, tepsideki sarı yağı gezdir."
+  ],
+  "puf": [
+    "Karnabahar ıslak girerse kızarmaz, haşlanmış gibi kokar. Vaktin varsa sabahtan yıkayıp dolapta açıkta kurut.",
+    "Köri karışımlarının bazısında tuz ve acı biber vardır. Paketin arkasına bak; tuz yazıyorsa hindiye koyduğunu yarıya indir.",
+    "Karnabahar sert, hindi hazırsa hindiyi tabağa alıp ört. Karnabaharı 4–5 dakika daha tut; uzayan sürede kurumaz.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada bir kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt; köri kokusu ertesi gün koyulaşır."
   ]
 }

@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Salatalığı küçük doğra, yoğurt, ezilmiş sarımsak, nane, tuz ve 3 kaşık suyla karıştır, dolaba koy.",
-    "Tavayı orta-yüksek ateşte 2 dakika ısıt, yağı sür. Şişleri aralıklı diz.",
-    "Dört yüzünü çevirerek 10-11 dakika pişir. Şiş kalınsa kapağı 2 dakika kapat.",
-    "En kalın parçayı böl: içi bembeyaz, suyu berrak olmalı. Cacıkla ye."
+    "Şişleri hazırla: {tavuk-sis} hazır tavuk şişi pişireceğin an dolaptan çıkar, yıkama. Kâğıt havluyla etlerin üstündeki ıslaklığı al; sosu varsa hafifçe bastır, silme. Çubuk tavadan uzunsa ucunu makasla kısalt. Etlerin arasında parmak ucu kadar boşluk bırak ki yanları da pişsin.",
+    "Tuzunu ayarla: Paketinde soslu, baharatlı ya da marine yazıyorsa tuz atma. Sade tavuksa {tuz:3} tuzu ve {karabiber:0.5} karabiberi her yanına serp. Ellerini sıcak, köpüklü suyla yıka; birazdan salatalığa dokunacaksın.",
+    "Tavayı kızdır: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanıyorsa {zeytinyagi} zeytinyağını koy, tavayı eğip yay, ateşi orta-yükseğe çıkar.",
+    "Şişleri pişir: Şişleri birbirine değmeyecek biçimde diz. Her yanını 2,5–3 dakika kızart, maşayla çeyrek tur çevir; dört yanı toplam 10–12 dakika sürer. Sos kararmaya başlarsa ateşi ortaya indir, içi pişmeden dışı yanmasın.",
+    "Cacığı karıştır: Şişler pişerken {salatalik} salatalığı yıka, rendenin iri tarafıyla rendele. Bir kâsede {yogurt} yoğurdu {su:60} soğuk suyla pürüzsüz olana kadar çırp. Salatalığı, ezdiğin {sarimsak} sarımsağı, {kuru-nane} kuru naneyi ve {tuz:1} tuzu kat. Kaşıktan yavaş akan bir kıvamı olmalı; koyuysa 1 kaşık su daha ekle.",
+    "Kontrol et, tabağa al: Şişin ortasındaki en iri parçayı böl; içi bembeyaz, suyu berrak olmalı (74 °C). Pembelik varsa kapağı kapat, orta ateşte 2 dakika daha tut. Şişleri 1 dakika tabakta beklet, cacığı ayrı kâsede ver; üstüne dökersen kızaran yüzü yumuşar."
+  ],
+  "puf": [
+    "Şiş tavaya düz oturmuyorsa etler değmediği yerden çiğ kalır. Etleri çubuktan sıyırıp tavada kuşbaşı gibi çevirebilirsin, 7–8 dakikada pişer.",
+    "Hazır şişin sosunda çoğu zaman şeker vardır ve erken kararır. Renge değil, kestiğin parçanın içine bak.",
+    "Cacığı sonradan yiyeceksen salatalığı tuzsuz beklet, tuzu son anda at; tuzlu salatalık su salar ve cacığı sulandırır.",
+    "Saklama: Pişen eti çubuktan çıkarıp dolapta 3 gün, cacığı ayrı kapta 1 gün tut. Eti dumanı tütene kadar ısıt."
   ]
 }

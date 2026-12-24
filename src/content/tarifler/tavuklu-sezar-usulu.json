@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -22,6 +23,10 @@
       "miktar": 80
     },
     {
+      "urun": "limon",
+      "miktar": 10
+    },
+    {
       "urun": "sarimsak",
       "miktar": 3
     },
@@ -31,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu streç arasında 1,5 cm kalınlığa döv, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavayı orta ateşte ısıt, birkaç damla yağla iki yüzünü 6'şar dakika pişir. Kes: içi bembeyaz olmalı. Dinlendir, dilimle.",
-    "Ekmeği küp kes, aynı tavada kuru kuru 4 dakika çıtırlat.",
-    "Yoğurt, ezilmiş sarımsak, rendelenmiş parmesanın yarısı, tuz ve karabiberi çırp; koyuysa bir kaşık su ekle.",
-    "Marulu yıka, iyice kurula, iri doğra, sosla harmanla.",
-    "Tavuğu, kıtır ekmeği ve kalan parmesanı üstüne koy, hemen ye."
+    "Marulu soğut: {marul} marulu yaprak yaprak ayır, buz gibi suda yıka, süz, temiz bezle kurula. Kuru bezin içinde dolaba koy, sen öteki işleri yaparken dirileşsin. Sezar salatasında kıtır yaprak esastır; ıslak yaprağa yoğurtlu sos tutunmaz.",
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula, iki parçaya böl. Üstüne streç film serip ağır bir tavanın tabanıyla 1,5 cm kalınlığa kadar döv. {tuz:2} tuz ve {karabiber:1} karabiberle iki yüzünü ov; tuzu düşük tut, parmesan tuzludur. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu yağsız pişir: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, bir damla su cızırdasın. Tavuğu koy, 5–6 dakika yerinden oynatma; kızaran yüz kendiliğinden kalkar. Çevir, 5 dakika daha pişir. En kalın yerini kes, içi bembeyaz ve suyu berrak olmalı (74 °C).",
+    "Sosu çırp: Tavuk pişerken {sarimsak} sarımsağı soy, bıçağın yanıyla {tuz:0.5} tuzla birlikte ezip macun yap. {parmesan} parmesanı ince rendele. Yarısını sarımsakla, {yogurt} yoğurtla ve {limon} limonun suyuyla çırp. Sos kaşıktan ağır ağır akmalı; katı kalıyorsa bir kaşık su ekle.",
+    "Ekmeği doğra: {ekmek} ekmeği 2 cm'lik küp kes. Bir günlük ekmek daha iyi kızarır, taze ekmek önce suyunu bırakır. Tavuk pişince temiz tahtaya al, üstü açık dinlensin; tava ocakta kalsın, dibindeki kahverengi iz ekmeğe geçecek.",
+    "Kıtırı çevir: Ekmek küplerini aynı tavaya kuru yay, orta-kısık ateşte 4 dakika sık sık çevir. Köşeleri altın rengi olmalı, sıkınca ezilmemeli. Hâlâ yumuşaksa 1 dakika daha tut. Tabağa yay; üst üste yığılan küpler kendi buharıyla yumuşar.",
+    "Marulu sosla: Marulu dolaptan çıkar, 4–5 cm'lik parçalara kopar, geniş kâseye koy. Sosun önce yarısını dök, iki kaşıkla dipten yukarı çevir, sonra kalanını ekle. Her yaprak ince bir tabaka sosla kaplansın, dipte göllenmesin.",
+    "Tabağı kur: Tavuğu liflerine dik yönde 1 cm'lik uzun dilimler hâlinde kes. Marulu iki tabağa böl, tavuğu yan yana diz, kıtırları ve kalan parmesanı serp. Hemen ye; 10 dakika sonra kıtır ıslanır, marul suyunu bırakır."
+  ],
+  "puf": [
+    "Yoğurdun üstündeki suyu dökmeden çırparsan sos marulun dibine akar. Yoğurt suluysa sosa ayrıca su ekleme.",
+    "Çiğ sarımsak bekledikçe keskinleşir. Sosu bir gün önceden yapacaksan sarımsağı yiyeceğin gün kat.",
+    "Yağ koymadığın için ateş ortayı geçmesin. Tava fazla ısınırsa tavuğun yüzü yanar, içi çiğ kalır.",
+    "Tavuk ve sos ayrı kaplarda dolapta 3 gün durur. Kıtırı kuru bir kapta tezgâhta sakla, dolapta nem çeker."
   ]
 }

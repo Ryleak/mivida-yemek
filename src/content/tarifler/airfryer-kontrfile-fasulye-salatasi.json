@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. 2 santim kalınlıktaki kontrfileyi kurula, yağın üçte biri, biberiye ve tuzla ov.",
-    "Eti sepetin ortasına koy, 4 dakika pişir. Bu arada fasulyeyi süz, durula, servis tabağında limon suyu ve kalan yağla karıştır.",
-    "Eti çevir, domatesleri yanına koy. 4 dakika daha pişirince ortası pembe kalır; iyi pişmiş istersen 2 dakika daha tut.",
-    "Eti temiz tabakta 3 dakika dinlendir, liflerin tersine dilimle.",
-    "Sıcak domatesi ve rokayı fasulyeye kat, eti üstüne diz."
+    "Eti dolaptan çıkar: {dana-kontrfile} kontrfileyi pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet; ortası ılınır, eşit pişer. Vaktin yoksa hemen başla, ilk yüze 1 dakika ekle. Dilimler 2 cm kalınlığında olmalı.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Et bu sürede kurulanıp baharatlanacak; sıcak sepet altını hemen kızartır.",
+    "Eti ov: Kontrfileyi kâğıt havluyla kurula. {biberiye} biberiyeyi avucunda ufala, {zeytinyagi:4} zeytinyağı, {tuz:3} tuz ve {karabiber:0.5} karabiberle karıştırıp ete sür. Ufalanan biberiye batmaz, kokusunu yağa verir. Elini ve tabağı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Eti sepete, dilimler birbirine değmeden koy, bir kenarda domatese yer bırak. 200 derecede 4 dakika pişir; üstü grileşip kenarı kızarmaya başlar.",
+    "Fasulyeyi ılıt: Et pişerken {fasulye-konserve} konserve fasulyeyi süzgece dök (yazan miktar süzülmüş hâlidir), köpüğü bitene kadar musluğun sıcak suyuyla durula, silkele. Konserve suyu tuzlu ve yapışkandır, gitsin. Geniş bir tabakta {limon-suyu} limon suyu, {zeytinyagi:8} zeytinyağı ve {tuz:0.5} tuzla karıştır; sıcak suyla ılınan tane sosu daha iyi çeker.",
+    "Çevir, domatesi ekle: Eti maşayla çevir. {cherry-domates} cherry domatesi yıkayıp kurula, boş kalan kenara koy. 4–5 dakika daha pişir. Domateslerin kabuğu çatlamalı, et bastırınca yaylanmalı; ortası pembe kalır (63 °C). İyi pişmiş için 2 dakika ekle.",
+    "Eti dinlendir: Eti temiz bir tahtaya al, 3 dakika beklet; hemen kesersen suyu tahtada kalır. O sırada {roka} rokayı yıka, kurula, iri doğra. Sıcak domatesi fasulyeye kat, birkaçını çatalla ez, suyu sosa karışsın.",
+    "Birleştir: Rokayı en son ekleyip bir kez çevir, yoksa sıcaktan söner. Eti liflerine dik, yarım santim kalınlığında dilimle, fasulyenin üstüne diz. Tahtadaki et suyunu da dök, ılıkken ye."
+  ],
+  "puf": [
+    "Fasulyeyi sepete koyma. Haşlanmış tane 200 derecede patlar, kabuğu kurur; ılık kalması yeter.",
+    "Et dilimleri 3 cm ise her yüze 2 dakika ekle. 1 cm'lik ince dilimde her yüze 2–3 dakika yeter.",
+    "Salata yavan gelirse tuz değil birkaç damla limon suyu ekle; fasulyenin unlu tadını asıl o canlandırır.",
+    "Saklama: Fasulyeyi rokasız sakla, dolapta 2 gün durur. Eti ayrı kapta tut, ertesi gün ince dilimleyip soğuk ye."
   ]
 }

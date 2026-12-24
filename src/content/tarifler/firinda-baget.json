@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Yoğurt, salça, ezilmiş sarımsak, kekik, kimyon, tuz ve yağın yarısını karıştır.",
-    "Bagetleri kurula, kalın yerine iki kesik at, sosa bula.",
-    "Patatesi elma dilim kes, kalan yağ ve tuzla tepsiye yay. Bagetleri üstüne diz.",
-    "40 dakika pişir, yarısında çevir. Kemiğe kadar kes: su berrak, et beyaz olmalı; pembeyse 5 dakika daha tut."
+    "Fırını hazırla: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), raf ortada olsun; sen hazırlanırken 12 dakikada ısınır. En geniş tepsine pişirme kâğıdı ser. Kâğıt şart; yoğurtlu sos çıplak tepsiye yapışır.",
+    "Patatesi dilimle: {patates} patatesi yıka, soyma. Boyuna ikiye, sonra her yarıyı üç ya da dört elma dilimine böl; en kalın yeri 1,5 cm olsun. Kâğıt havluyla kurula. {zeytinyagi:6} zeytinyağı ve {tuz:3} tuzla karıştır, tepsinin bir yarısına tek sıra, kesik yüzü alta gelecek biçimde diz.",
+    "Sosu karıştır: {sarimsak} sarımsağı ez. Geniş bir kapta {yogurt} yoğurt, {biber-salcasi} biber salçası, sarımsak, {kekik} kekik, {kimyon} kimyon, {zeytinyagi:6} zeytinyağı, {tuz:5} tuz ve {karabiber:1} karabiberi topaksız olana kadar çırp.",
+    "Bageti kes ve bula: {tavuk-baget} tavuk bagetini dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula; sos ıslak deriden kayar. Her birinin en kalın yerine, kemiğe değene kadar iki kesik at. Sosa at, kesiklerin içine de sürerek bula. Vaktin varsa üstü kapalı olarak dolapta 1 saat beklet, yoksa hemen pişir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tepsiye diz: Bagetleri tepsinin boş yarısına, aralarında 2 cm boşlukla koy. Patatesin üstüne koyma; damlayan sos patatesi yumuşatır. Üstünde kalın sos kalan yer varsa sıyır, ince kat daha iyi kızarır.",
+    "Pişir ve çevir: 16 dakika pişir. Tepsiyi çıkar, bagetleri maşayla, patatesleri spatulayla çevir. 14–16 dakika daha pişir; attığın kesikler sayesinde ısı kemiğe çabuk iner. Derinin üstünde yer yer koyu kahverengi noktalar oluşmalı, etin ucu kemikten yukarı çekilmeli.",
+    "Kemiğe kadar bak: En kalın bageti kemiğe kadar kes; et beyaz, akan su berrak olmalı (kemiğe değmeden 74 °C). Pembeyse 5 dakika daha tut. Patatese bıçak batır, kolayca girmeli. Tepside 3 dakika beklet, bagetleri patatesle tabağa al; elle yenir."
+  ],
+  "puf": [
+    "Kemiğin çevresinde koyu kırmızı bir iz kalabilir; bu, kemikten çıkan renktir. Ölçü etin rengi ve akan suyun berraklığıdır.",
+    "Yoğurt eti yumuşatır ama tepside su salar. Tepsi sulandıysa çevirirken kâğıdın bir köşesinden bu suyu dök, yoksa deri kızarmaz.",
+    "Patates yumuşamadan bagetler piştiyse bagetleri tabağa al, patatesi üst rafta 5 dakika daha tut.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. 180 derece fırında 10–12 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

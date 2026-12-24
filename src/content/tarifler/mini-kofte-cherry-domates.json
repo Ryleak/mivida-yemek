@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kıyma, galeta unu, ezilmiş sarımsağın yarısı, tuz ve karabiberi 2 dakika yoğur.",
-    "Islak elle 3 santimlik 16 küçük köfte yap. Elini ve kabı köpüklü sıcak suyla yıka.",
-    "Domatesleri zeytinyağı, kalan sarımsak ve kuru fesleğenle fırın kabında karıştır, köfteleri aralarına diz.",
-    "14 dakika pişir. Mozzarellayı parçalayıp üstüne koy, 3 dakika daha tut. Bir köfteyi kes, içi pembe olmamalı."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 10 dakika ısınsın. Rafı ortanın bir üstüne tak. 25 x 30 cm'lik kenarlı bir fırın kabı hazırla; derin ve dar kapta köfteler kızarmaz.",
+    "Harcı yoğur: {sarimsak:3} sarımsağı ez. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar; sarımsağı, {galeta-unu} galeta ununu, {tuz:3} tuzu, {karabiber:0.5} karabiberi ve {su:30} soğuk suyu ekle. 2–3 dakika, harç yumuşak ve yapışkan olana kadar yoğur. Galeta unu bu suyu içinde tutar, yağsız kıyma kurumaz.",
+    "Mini köfteleri yuvarla: Elini ıslat, harçtan 3,5 cm eninde 16 top yap. Hepsi aynı boyda olsun; küçükler kururken büyükler çiğ kalmasın. Bekletmen gerekmez. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Domatesi hazırla: {cherry-domates} çeri domatesi yıka, kurula. Yarısını ikiye böl, kalanını bütün bırak; bölünenler sosu yapar, bütünler ağızda patlar. Fırın kabında {zeytinyagi} zeytinyağı, dilimlenmiş {sarimsak:3} sarımsak, {kuru-feslegen} kuru fesleğen ve {tuz:1} tuzla karıştır.",
+    "Köfteleri diz ve pişir: Köfteleri domateslerin arasına, kabın dibine değecek biçimde tek sıra yerleştir. 14 dakika pişir; 8. dakikada kabı çekip köfteleri kaşıkla yuvarla. Domateslerin kabuğu çatlamalı, dipte kırmızı bir sos toplanmalı.",
+    "Peyniri erit: {mozzarella} mozzarellayı kâğıt havluyla bastırıp kurula, elinle küçük parçalara kopar. Köftelerin üstüne dağıt, 3 dakika daha pişir. Peynir erisin ama kahverengileşmesin; fazla kalırsa lastik gibi sertleşir.",
+    "Kontrol et, sun: En iri köfteyi ortadan kes; içi pembe olmamalı (71 °C). Pembeyse 2 dakika daha tut. Bütün kalan birkaç domatesi çatalla ez, dipteki sosla karıştır. 2 dakika beklet; domatesin içi çok sıcaktır, ağzı yakar. Köfteleri derin tabağa al, sosu kaşıkla üstüne dök."
+  ],
+  "puf": [
+    "Sos sulu kaldıysa köfteleri tabağa al, kabı fırında 4–5 dakika daha tut; domates suyunu uçurur ve tatlanır.",
+    "Domateslerin hepsini bütün bırakma. Kabukları çatlayana kadar dipte sıvı olmaz, sarımsak yanar.",
+    "Topları dondurabilirsin: tepside sertleşsin, sonra poşete koy, 2 ay durur. Çözmeden pişireceksen süreye 6–7 dakika ekle.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada kısık ateşte sosuyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Yulaflı muzlu kurabiye",
   "ozet": "Üç dakikada karışır.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "muz",
@@ -23,11 +24,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, tepsiye pişirme kâğıdı ser.",
-    "Muzları çatalla püre olana kadar ez; ne kadar olgun, o kadar tatlı.",
-    "Yulaf, kırılmış ceviz ve tarçını ekle, karıştır. 5 dakika beklet; yulaf nemi çeker.",
-    "Kaşıkla tepsiye 12 eşit yığın koy, ıslak kaşıkla yassılt; pişerken yayılmaz.",
-    "15 dakika, kenarları kızarana kadar pişir.",
-    "Tepside 10 dakika soğut; sıcakken kırılır. Kapalı kapta 3 gün durur."
+    "Fırını ısıt: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. Tepsiye pişirme kâğıdı ser; hamurda yağ yok, kâğıtsız tepsiye yapışır. Fırın hamuru karıştırıp dinlendirirken ısınır.",
+    "Muzu ez: {muz} muzu soy, geniş bir kapta çatalla ez. Kaşıktan akan, neredeyse topaksız bir püre olmalı. Kurabiyenin hem tadı hem yapıştırıcısı budur; kabuğu koyu benekli, yumuşak muz kullan.",
+    "Hamuru karıştır: {ceviz} cevizi bıçakla yarım santimlik parçalara böl. Muza {yulaf} yulafı, cevizi, {tarcin} tarçını ve {tuz:0.5} tuzu ekle. Kaşıkla 1 dakika, kuru yulaf kalmayana kadar bastırarak karıştır.",
+    "Dinlendir: Kabı tezgâhta 5 dakika beklet. Yulaf muzun suyunu çeker, ilk başta cıvık duran hamur toplanır. Bir kaşık alıp ters çevir; hamur kaşıkta kalıyorsa kıvamı doğrudur. Akıyorsa 3 dakika daha beklet.",
+    "Şekil ver: Kaşıkla tepsiye 12 eşit yığın koy, aralarında 2 cm yeter. Kaşığın sırtını suya batırıp her yığını 6 cm genişliğinde, 1 cm kalınlığında yassılt. Bu hamur fırında yayılmaz; nasıl bırakırsan öyle pişer. Kenardaki dağınık yulafları içe topla.",
+    "Pişir: Orta rafta 180 derecede 14–15 dakika pişir. Altları ve kenarları altın kahverengi olmalı, üstü kuru görünmeli. Birinin kenarını spatulayla kaldır; kâğıttan ayrılıyorsa hazırdır. Yapışıyorsa 2 dakika daha tut.",
+    "Tepside soğut: Tepsiyi çıkar, kurabiyelere 5 dakika dokunma. Sıcakken kaldırırsan ortasından kırılır, soğudukça toparlanır. Sonra spatulayla tel ızgaraya al. Dışı hafif sert, içi yumuşak ve nemli olur; çıtır kurabiye bekleme."
+  ],
+  "puf": [
+    "Kalın bırakılan kurabiyenin ortası hamur kalır. Süreyi uzatmak yerine baştan 1 cm'ye yassılt.",
+    "Muz sertse kabuğunu soy, dilimle, mikrodalgada 40 saniye tut. Yumuşar ve kolay ezilir, tadı da biraz artar.",
+    "Daha düzgün bir doku istersen yulafın yarısını robotta 10 saniye çevir. İnce yulaf iri olanları birbirine bağlar.",
+    "Saklama: Tam soğuyunca kapalı kaba, aralarına kâğıt koyarak diz. Tezgâhta 1 gün, dolapta 3 gün durur. 170 derece fırında 4 dakikada canlanır."
   ]
 }

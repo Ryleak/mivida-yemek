@@ -1,9 +1,10 @@
 {
   "ad": "Yulaflı meyveli tartlar",
   "ozet": "Kabuğu yulaf ve muzdan, içi yoğurtlu.",
-  "sure": 30,
+  "sure": 40,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -36,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 °C’ye ısıt. Muffin kalıbının 6 gözünü tereyağıyla yağla.",
-    "Muzu ez, yulaf, tarçın ve balın yarısıyla yoğur. 5 dakika beklet, elle şekil alır hale gelsin.",
-    "Hamuru gözlere paylaştır, ıslak parmakla dibe ve kenara bastırıp çanak yap.",
-    "13-15 dakika, kenarı kızarana kadar pişir. Kalıpta tamamen soğut, sıcakken kırılır.",
-    "Yoğurdu kalan balla karıştırıp doldur, yaban mersinini üstüne koy. Yemeden hemen önce doldur, tabanı yumuşamasın."
+    "Fırını ve kalıbı hazırla: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya koy. {tereyagi} tereyağını muffin kalıbının 6 gözüne, dibine ve kenarına parmağınla ince sür. Kabuk muzludur, yağsız kalan yere yapışır ve çıkarken kırılır.",
+    "Hamuru karıştır: {muz} muzu soy, derin bir kapta çatalla püre yap. {yulaf} yulafı, {tarcin} tarçını, {bal:7} balı ve {tuz:0.5} tuzu ekle. Kaşıkla 1 dakika, kuru yulaf kalmayana kadar bastırarak karıştır. 5 dakika tezgâhta beklet; yulaf muzun suyunu çeker, hamur elle şekil alır.",
+    "Çanak yap: Hamuru 6 eşit parçaya böl, her birini bir göze koy. Parmaklarını suya batır, hamuru önce dibe, sonra kenarlara bastır. Dip ve kenar yarım santim kalınlığında, çanak 3 cm yüksekliğinde olsun. Kenarın üstü incelmesin, önce orası yanar.",
+    "Kabuğu pişir: Orta rafta 190 derecede 13–15 dakika pişir. Kenarlar altın kahverengi olmalı, dibine dokununca kuru gelmeli. Ortası kabardıysa daha sıcakken bir kaşığın sırtıyla hafifçe bastır, içine dolgu için yer açılır.",
+    "Kalıpta soğut: Kalıbı tel ızgaraya koy, 8 dakika hiç dokunma. Sıcak kabuk yumuşaktır, soğudukça sertleşir. Sonra bıçağın ucunu kenarında gezdir, çanakları kaldırıp ızgarada 4 dakika daha soğut. Ilık kabuğa konan yoğurt sulanır.",
+    "Dolguyu hazırla: Kabuklar soğurken {yaban-mersini} yaban mersinini yıka, kâğıt havluda kurula; ıslak meyve yoğurdun üstünde mor su bırakır. {suzme-yogurt} süzme yoğurdu {bal:7} bal ile kaşıkla pürüzsüz olana kadar karıştır, dolapta tut.",
+    "Doldur, hemen ye: Her çanağa 2 yemek kaşığı kadar yoğurt koy, ortasını kaşıkla hafif çukurlaştır. Yaban mersinini üstüne paylaştır. Doldurduktan sonra yarım saat içinde ye; kabuk yoğurdun nemini çektikçe yumuşar."
+  ],
+  "puf": [
+    "Hamur parmağına yapışıyorsa daha çok yulaf değil, su gerekir. Parmağını her çanakta yeniden ıslat.",
+    "Çıkarken kırılan kabuk ziyan olmaz. Parçaları kâseye koy, yoğurdu ve meyveyi üstüne ekle.",
+    "Boş kabuk dibi yumuşak kaldıysa çanakları kalıptan çıkar, tepsiye diz ve 180 derecede 4 dakika daha kurut.",
+    "Saklama: Boş kabuklar kapalı kapta tezgâhta 2 gün durur. Yoğurdu ve meyveyi dolapta ayrı tut, yiyeceğin zaman doldur. İçinde bal var, bir yaşından küçük çocuğa verilmez."
   ]
 }

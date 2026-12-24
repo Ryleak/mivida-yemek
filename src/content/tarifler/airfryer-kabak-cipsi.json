@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer kabak cipsi",
   "ozet": "Çıtır dilim.",
-  "sure": 20,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "kabak",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı 5 mm kalınlığında halka doğra. Tuzla, 10 dakika beklet, çıkan suyu kâğıt havluyla bastırarak al; ıslak kabak çıtır olmaz.",
-    "Yumurtayı bir tabakta çırp. Galeta unu ile rendelenmiş parmesanı başka tabakta karıştır.",
-    "Dilimleri önce yumurtaya, sonra kırıntıya batır.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Dilimleri tek sıra diz; sığmazsa iki seferde pişir.",
-    "12 dakika pişir, yarısında çevir. Altın rengi olunca al."
+    "Kabağı dilimle: {kabak} kabağı yıka, kurula, soyma; kabuğu dilimi bir arada tutar. İki ucunu at, yarım santim kalınlığında halka doğra. Daha ince dilim kurur, kalını içinde su tutar. Dilimlerin hepsi aynı kalınlıkta olsun ki birlikte kızarsın.",
+    "Tuzla ve suyunu al: Dilimleri kâğıt havluya tek kat yay, {tuz:2} tuz serp, 5 dakika tezgâhta beklet. Üstünde su damlacıkları belirir. İkinci bir havluyla bastırarak al; kalan su kaplamayı ıslatır, cips yumuşar.",
+    "Kaplamayı hazırla: Dilimler beklerken {yumurta} yumurtayı derin bir tabakta 20 saniye çırp. {parmesan} parmesanı ince rendele, ikinci tabakta {galeta-unu} galeta unu ve {karabiber:1} karabiberle karıştır. Parmesanın yağı kaplamayı kızartır, ayrıca yağ gerekmez.",
+    "Airfryer'ı ısıt: 200 dereceye ayarla, boş olarak 3 dakika çalıştır. Soğuk sepete konan kaplama yapışır, çevirirken sıyrılır.",
+    "Dilimleri kapla: Bir elinle dilimi yumurtaya batır, fazlasını tabağın kenarında akıt. Öbür elinle kırıntıya koy, iki yüzünü bastır. Ellerini böyle ayırırsan parmakların topaklanmaz. İlk partiye yetecek yarısını kapla, kırıntının yarısını ayır.",
+    "İlk partiyi pişir: Dilimleri sıcak sepete tek kat, birbirine değmeden diz. 200 derecede 5 dakika pişir, maşayla çevir, 4 dakika daha pişir. İki yüzü altın rengi, kenarı sert olmalı; solgunsa 2 dakika uzat. O sırada kalan dilimleri kapla.",
+    "İkinci partiyi pişir: Pişenleri tel ızgaraya al, üst üste yığma; altta kalanlar buharla yumuşar. Kalan dilimleri aynı biçimde 9 dakika pişir. İlk partiyi son 1 dakikada üstlerine koyup ısıt, tabağa yayıp bekletmeden ver."
+  ],
+  "puf": [
+    "Hepsini tek seferde sepete yığma. Üst üste binen dilim kızarmaz, kaplaması ıslanıp sıyrılır; iki parti bu yüzden gerekir.",
+    "Kaplama tutmuyorsa kabak ıslaktır. Dilimi yeniden kurula, yumurtaya batır ve kırıntıya daha sert bastır.",
+    "Kaplanmış dilimi bekletme. On dakikada kabak yeniden su salar; ikinci partiyi ilki pişerken kapla.",
+    "Saklamaya uygun değildir, soğuyunca yumuşar. Kalırsa dolapta 1 gün tut, 200 derecede 3 dakikada ısıt."
   ]
 }

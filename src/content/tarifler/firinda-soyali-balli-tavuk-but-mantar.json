@@ -1,7 +1,7 @@
 {
   "ad": "Fırında soyalı ballı tavuk but, mantar",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 40,
+  "sure": 38,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 10 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Mantarı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 18 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir, fanlıysa 180 dereceye; 10–12 dakikada ısınır. Geniş tepsiye pişirme kâğıdı ser. Mantar su salacağı için küçük kap değil, geniş tepsi kullan; su yayılıp uçar.",
+    "Mantarı sil, böl: {mantar} mantarı nemli kâğıt havluyla tek tek sil, suda bekletme; emdiği suyu fırında geri bırakır. Sapının kurumuş ucunu kes. Küçükleri ikiye, irileri dörde böl. {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kenarındaki sarı yağları kes, eti 4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosa bula: Bir kapta {soya-sosu} soya sosunu, {bal} balı, {zeytinyagi:4} zeytinyağını, {karabiber:0.5} karabiberi ve soyup ince rendelediğin {zencefil} zencefili karıştır. Tavuğu at, kıvrımlarına da girene kadar elinle ov; soya sosu tuz yerine geçer. Hemen pişebilir. Vaktin varsa üstü kapalı, dolapta 30 dakika beklet.",
+    "Tepsiyi diz: Tavuk parçalarını tepsinin ortasına, düz yanları alta gelecek biçimde aralıklı koy. Kapta kalan sosu üstlerine paylaştır. Mantarı çevresine tek sıra, kesik yüzü alta gelecek biçimde yay.",
+    "Pişir, çevir: Orta rafta 13 dakika pişir. Mantar bu sırada su salar, tepside sulu görünmesi normaldir. Tavukları çevir, mantarları karıştır, 6 dakika daha pişir. {susam} susamı tavuğun üstüne serp, 5 dakika daha tut. Mantarın suyu uçmuş, sos tavuğa yapışmış, susam sararmış olmalı.",
+    "Kontrol et, dinlendir: En kalın parçayı ortadan kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 3 dakika daha pişir. Tepside 2 dakika beklet, sonra mantarla karıştırıp dipteki koyu sosla birlikte tabağa al."
+  ],
+  "puf": [
+    "But, göğüsten geç pişer ama zor kurur. Kuşkun varsa 3 dakika fazla tutmaktan çekinme.",
+    "Tepsi hâlâ sulu ise tavuğu tabağa al, mantarı 4–5 dakika daha fırında bırak. Su uçunca mantar kızarır, sos da koyulaşır.",
+    "Susamı baştan serpme; 24 dakikada yanar, acılaşır. Son 5 dakika kavrulmasına yeter.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapağı kapalı tavada kısık ateşte, ortası da dumanı tütecek kadar ısıt."
   ]
 }

@@ -1,9 +1,11 @@
 {
   "ad": "Köri soslu tavuk",
-  "ozet": "Kremalı sarı.",
-  "sure": 25,
+  "ozet": "Kremalı, sarı soslu, yumuşak tavuk.",
+  "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Soğanı ince doğra.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 3 dakika daha kızart.",
-    "Ateşi orta yap, soğanı ekle, 3 dakika çevir.",
-    "Köriyi ekle, 30 saniye kokusu çıkana kadar karıştır; yakma, acılaşır.",
-    "Krema ve tuzu ekle, 3 dakika hafif kaynat; sos koyulaşsın.",
-    "Bir tavuk parçasını kes: içi bembeyaz olmalı. Pilavla ye."
+    "Soğanı kıy: {sogan} soğanı soy, yarım santimden küçük küpler hâlinde doğra. Sosta iri parça kalmasın; ince soğan krema içinde erir, sosu o koyulaştırır.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik küpler doğra, {tuz:4} tuzu serpip elinle karıştır. Bekletmek gerekmez, hemen tavaya gidecek. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 28 cm'lik kapaklı tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:6} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma. Altı altın rengi olunca çevir, 2–3 dakika daha kızart ve tabağa al. İçi pembe kalabilir, sosta bitecek.",
+    "Soğanı yumuşat: Ateşi ortaya indir, aynı tavaya {zeytinyagi:4} zeytinyağını ve soğanı koy. 4–5 dakika karıştır; şeffaflaşsın, ucu yeni sararsın. Tavanın dibindeki kızarık tortuyu kaşıkla kazı, sosun tadı orada.",
+    "Köriyi aç: Ateşi kıs, {kori} köriyi soğana serp ve 30 saniye karıştır. Baharat yağda ısınınca kokusu yükselir, çiğ toz tadı gider. Koku keskinleşip rengi kahverengiye dönerse yanıyordur; hemen suyu dök.",
+    "Sosu kur: {su:80} sıcak suyu ekle, dibini kazıyarak 1 dakika kaynat. {krema} kremayı dök, karıştır. Orta-kısık ateşte küçük kabarcıklar çıksın; krema fokurdarsa yağı ayrılır.",
+    "Tavuğu sosta pişir: Tavuğu tabaktaki suyuyla geri koy, kapağı aralık bırak, 5 dakika pişir. Ara sıra çevir. Kaşığın sırtına parmağınla çizgi çek; çizgi açık kalıyorsa sos tamamdır. En iri küpü kes, içi bembeyaz, suyu berrak olmalı (74 °C).",
+    "Dinlendir, tabağa al: Ocağı kapat, 2 dakika beklet; sos biraz daha koyulaşır. Tadına bak, sönükse bir tutam tuz at. Çukur tabaklara böl, sosun hepsini tavadan sıyırıp tavuğun üstüne ver, kaşıkla ye."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Köriler birbirine benzemez, kimi acı kimi tuzludur. Yarısını koyup sosu tat, kalanını sonra ekle.",
+    "Sos kesilip pütürlendiyse ocaktan al, bir kaşık soğuk krema ya da soğuk suyla hızlı çırp. Yeniden kaynatma.",
+    "Tavuğu tabağa almadan soğanı eklersen göğüs 15 dakika ateşte kalır ve kurur. Ayırıp sosta buluşturmak bunun içindir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 3 kaşık suyla, karıştırarak, dumanı tütene kadar ısıt."
+  ]
 }

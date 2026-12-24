@@ -1,7 +1,7 @@
 {
   "ad": "Hazır pidede kıymalı ıspanak",
   "ozet": "Üstüne beyaz peynir ufalanır.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,9 +37,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Ispanağı bol suda yıka, süz, iri doğra. Soğanı ince kıy.",
-    "Tavada yağla kıymayı ve soğanı 6 dakika kızart. Ispanağı ekle, 3 dakika, suyu uçana kadar çevir. Pul biberi ve az tuzu kat.",
-    "Pideyi yatay ikiye aç, kesik yüzleri üste gelsin. Harcı kenara kadar yay.",
-    "Beyaz peyniri ufala. 8-10 dakika, pidenin kenarı çıtırlaşana kadar pişir, dilimleyip sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. Isınması 10–12 dakika sürer; harcı bu arada hazırlarsın. Tepsiyi dışarıda bırak, pideyi onun üstünde dolduracaksın.",
+    "Ispanağı yıka, kurula: {ispanak} ıspanağın kökünü ve kalın saplarını kes. Geniş bir kapta bol suya bas, yaprakları elinle suyun üstünden al; kum dipte kalır. Su temiz çıkana kadar 2–3 kez yinele. Süzgeçte silkele, temiz bir bezle kurula; ıslak ıspanak pideyi hamurlaştırır. 2 cm'lik şeritler doğra.",
+    "Soğanı ve peyniri hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küpler yap. {beyaz-peynir} beyaz peyniri çatalla 1 cm'den küçük parçalara ufala, üstü için ayır.",
+    "Kıymayı kızart: {yagsiz-kiyma} kıymayı dolaptan şimdi çıkar, tezgâhta bekletme. 28 cm'lik geniş tavayı orta ateşte 2 dakika boş ısıt, {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar. Kıymayı yay, 2 dakika oynatma. Altı kahverengileşince spatulayla ezip parçala, 2–3 dakika daha çevir; saldığı su uçmalı ve cızırtı geri gelmeli.",
+    "Soğanı kat: Ateşi ortaya indir, soğanı kıymaya ekle. 3 dakika, soğanın kenarları şeffaflaşana kadar karıştır. Kıymada pembe yer kalmamalı (71 °C).",
+    "Ispanağı söndür: Ateşi yine orta-yükseğe al, ıspanağı iki seferde ekle; ilki sönünce ikincisine yer açılır. Kapağı açık, 2–3 dakika, tavanın dibinde su kalmayana kadar çevir. {tuz:2} tuz ve {pul-biber} pul biberi kat. Üstüne tuzlu peynir geleceği için tuzu artırma.",
+    "Pideyi doldur: {pide} pideyi tırtıklı bıçakla yatay ikiye aç. İki yarımı kesik yüzleri üste gelecek biçimde tepsiye yan yana koy. Harcı kenarlara kadar eşit yay; açıkta kalan iç kısım kurur. Peyniri üstüne serp.",
+    "Fırınla: Tepsiyi orta rafa sür, 8–10 dakika pişir. Pidenin kenarı çıtırlaşıp peynirin uçları altın rengine dönünce hazırdır. Harç zaten pişti; fazla tutarsan pide sertleşir.",
+    "Beklet, dilimle: Tahtaya al, 2 dakika beklet; harç oturur, keserken dökülmez. Her yarımı üç ya da dört dilime böl, iki tabağa paylaştır, sıcakken ye."
+  ],
+  "puf": [
+    "En sık yapılan hata sulu harçtır. Tavanın dibinde su görüyorsan tavayı eğ, suyu kaşıkla al, sonra pideye yay.",
+    "Pide çok inceyse ikiye açma; harcı bütün pidenin üstüne yay ve fırında 7–8 dakika tut.",
+    "Harcı bir gün önceden yapıp kapaklı kapta dolapta tutabilirsin. Pideye yaymadan önce tavada dumanı tütene kadar ısıt; soğuk harç pide kızarana kadar ısınmaz.",
+    "Saklama: Artan dilimleri 2 saat içinde dolaba koy, ertesi gün bitir. 180 derece fırında 6–8 dakikada yeniden çıtırlaşır; mikrodalgada yumuşar."
   ]
 }

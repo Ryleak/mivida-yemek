@@ -1,7 +1,7 @@
 {
   "ad": "Tavada tavuklu menemen",
   "ozet": "Çok protein, tek tava.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 1,5 cm'lik küçük küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Biberi küçük doğra, domatesi rendele.",
-    "Tavada yağı orta-yüksek ateşte ısıt, tavuğu 8 dakika, her yanı beyazlayıp içi pişene kadar çevir. Bir parçayı kes, kontrol et.",
-    "Biberi ekle, 2 dakika çevir. Domatesi ve tuzu ekle, 6 dakika suyunu çekene kadar pişir.",
-    "Yumurtaları kır, kısık ateşte ağır ağır karıştırarak 3 dakika, tamamen katılaşana kadar pişir."
+    "Domatesi ve biberi hazırla: {domates} domatesi yıka, ikiye böl, kesik yüzünden rendele; kabuğu elinde kalır, onu at. {biber} yeşil biberin çekirdeğini ayır, 1 cm'lik parçalar doğra. Sebzeyi tavuktan önce kes ki tahta temiz olsun.",
+    "Tavuğu küçük doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1,5 cm'lik küpler kes; menemende iri parça yumurtadan ayrı düşer. {tuz:2} tuzla karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:6} zeytinyağını yay, ateşi orta-yükseğe al. Tavuğu tek kat koy, 2 dakika dokunma. Çevirerek 3–4 dakika daha pişir. En iri küpü kes; içi beyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Biberi yumuşat: Ateşi ortaya indir, aynı tavaya {zeytinyagi:4} zeytinyağını ve biberi koy. 2–3 dakika çevir; kabuğu buruşmaya, kokusu çıkmaya başlasın.",
+    "Domatesi koyulaştır: Domatesi, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Kapağı açık, orta ateşte 5–6 dakika, arada karıştırarak pişir. Kaşığı dipte çekince açılan yol bir iki saniye açık kalmalı; sulu kalırsa yumurta da sulu olur.",
+    "Yumurtayı kat: Beklerken {yumurta} yumurtayı bir kaseye kır, çatalla 10 kez çırp. Tavuğu tavaya geri koy, ateşi kısığa yakın ortaya indir, yumurtayı her yere dök. 20 saniye bekle, sonra kaşıkla dıştan içe geniş geniş çek. 2–3 dakikada iri, yumuşak topaklar oluşur.",
+    "Ocaktan al: Topakların arasında akışkan, saydam yer kalmayınca ocağı kapat. Yumurta tavanın sıcağıyla biraz daha katılaşır, bu yüzden kupkuru olmasını bekleme. Tavayı sofraya götür ya da hemen iki tabağa böl."
+  ],
+  "puf": [
+    "Tavuk önce pişip çıkar, çünkü domatesin suyunda 6 dakika kalırsa göğüs eti kurur ve lif lif olur.",
+    "Yumurta su saldıysa ateş yüksek kalmıştır. Tavayı ateşten çek, biriken suyu kaşıkla al, karıştırmayı bırak.",
+    "Domates kış domatesi gibi soluk ve suluysa koyulaştırmayı 2 dakika uzat; tadı toplanır.",
+    "Saklama: Yumurtalı yemek bekledikçe sertleşir. Artanı 2 saat içinde dolaba koy, ertesi gün dumanı tütene kadar bir kez ısıtıp bitir."
   ]
 }

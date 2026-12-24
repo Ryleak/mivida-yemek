@@ -1,9 +1,10 @@
 {
   "ad": "Hindi dürüm",
   "ozet": "Pişirmeden öğle.",
-  "sure": 15,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "hindi-fume",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi ince dilimle, marulu yıka, iyice kurula; ıslak marul lavaşı yumuşatır.",
-    "Lavaşı kuru tavada iki yüzü 15'er saniye ısıt; kırılmadan katlanır.",
-    "Lavaşın ortasına labneyi sür, kenarlarda 3 cm boş bırak.",
-    "Marulu, füme hindiyi ve domatesi ortaya şerit halinde diz.",
-    "Alt kenarı içe katla, sonra yanlardan sıkıca sar. Çapraz kesip ye."
+    "Lavaşı yumuşat: {lavas} lavaşı dolaptaysa ilk iş çıkar, paketinden ayırmadan tezgâhta bırak. Sen sebzeyi hazırlarken ılınır; soğuk lavaş katlarken çatlar.",
+    "Marulu yıka ve kurula: {marul} marulun yapraklarını ayırıp akan suda tek tek yıka. Kâğıt havluya yay, üstünden de bastırarak kurula. Islak yaprak lavaşı 5 dakikada hamura çevirir, bu işi atlama. Kalın orta damarını kes; sararken dürümü deler.",
+    "Domatesi dilimle: {domates} domatesi yıka, yarım santimlik ince halkalar kes, sonra ikiye böl. Kâğıt havluya yatır, çekirdekli suyunu 1 dakika bıraksın. {karabiber:0.3} karabiberi serp; füme hindi ve labne tuzlu olduğu için tuz atma.",
+    "Labneyi sür: Lavaşı kuru tahtaya ser. {labne} labneyi kaşığın tersiyle ortasına, kenarlarda 3 cm boş bırakarak ince bir kat yay. Labne hem tat verir hem de lavaşla sebzenin arasında suyu tutan bir kat olur.",
+    "Diz: {hindi-fume} füme hindiyi dolaptan şimdi çıkar; pişmiştir, paketten çıktığı gibi yenir. Önce marulu lavaşın alt yarısına yatay şerit hâlinde koy. Üstüne hindiyi hafif kıvırarak diz, en üste domatesi yerleştir. Şerit 6–7 cm'den geniş olmasın, yoksa kapanmaz.",
+    "Sar: İki yan kenarı 3 cm içe katla. Alt kenarı malzemenin üstüne getir, parmaklarınla geriye doğru sıkıştır ve ileri yuvarla. Birleşme yeri altta kalacak biçimde 1 dakika beklet; labne kenarı yapıştırır.",
+    "Kes: Keskin bıçakla çapraz ikiye böl ve hemen ye. Yanında götüreceksen kesmeden pişirme kâğıdına sıkıca sar, dolapta tut, kesmeyi yerken yap."
+  ],
+  "puf": [
+    "Lavaş yine de çatlıyorsa üstüne nemli kâğıt havlu örtüp 2 dakika beklet. Kuru tavada her yüzünü 15 saniye ısıtmak da işe yarar.",
+    "Dürüm açılıyorsa içi fazladır. Bir yaprak marulu çıkar, daha sıkı sar.",
+    "Domatesi labneye değdirme, hindinin üstünde kalsın; suyu ete geçer, lavaşa geçmez.",
+    "Saklama: Sarılmış dürüm dolapta en çok 1 gün durur. Açılan füme hindi paketini kapaklı kaba al, 3 gün içinde bitir."
   ]
 }

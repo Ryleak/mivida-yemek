@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer nar ekşili tavuk but, taze fasulye",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 34,
+  "sure": 33,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,13 +33,19 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Nar ekşisi, pul biber, sarımsak tozu ve tuzu karıştır. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 195 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 8 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Fasulyeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 8 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Suyu kaynat, fasulyeyi ayıkla: Orta boy tencerede {su:1000} suyu {tuz:5} tuzla yüksek ateşte kaynat. O sırada {taze-fasulye} taze fasulyeyi yıka, iki ucunu kır, yanındaki kılçığı aşağı doğru çekip at. 4–5 cm boyunda böl.",
+    "Fasulyeyi haşla: Fasulyeyi fokurdayan suya at, kapağı açık olarak orta-yüksek ateşte 8 dakika haşla. Rengi canlı yeşil olmalı, ısırınca çıtırdamadan kopmalı. Fasulye çiğ yenmez, sepette de yalnız kızarır; asıl pişmesi buradadır.",
+    "Budu parçala: Fasulye haşlanırken {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Yağ topaklarını kes, 4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu bula: Bir kapta {nar-eksisi:4} nar ekşisini, {zeytinyagi:6} zeytinyağını, {pul-biber} pul biberi, {sarimsak-tozu} sarımsak tozunu ve {tuz:2} tuzu karıştır, tavuğu ekleyip çevir. Bekletmen gerekmez; vaktin varsa üstü kapalı olarak dolapta 30 dakika tut. Nar ekşisinin çoğunu sona ayır, şekeri erken yanar.",
+    "Fasulyeyi kurula: Airfryer'ı boş olarak 195 derecede 3 dakika çalıştır. Bu sırada fasulyeyi süz, soğuk suyun altından geçir, kâğıt havluya yayıp bastırarak kurula. {zeytinyagi:5} zeytinyağıyla karıştır; haşlama suyundan tuzunu aldı, yeniden tuzlama.",
+    "Önce tavuk: Tavuğu sepete tek sıra, aralıklı diz, 195 derecede 6 dakika pişir. Kapta kalan sosu sepete dökme, altta yanar.",
+    "Fasulyeyi ekle: Tavuğu maşayla çevir, fasulyeyi aralara yay, 5 dakika pişir. Sepeti çek, {nar-eksisi:8} nar ekşisini kaşıkla yalnız tavukların üstüne sür, 3 dakika daha pişir. Tavuk koyu, parlak ve yapışkan; fasulyenin uçları buruşmuş ve benekli olmalı.",
+    "Kontrol et, beklet: En kalın but parçasını kes; nar ekşisi dışını koyulttuğu için renge değil içine bak. Pembelik kalmamalı, suyu berrak akmalı (74 °C). Değilse 2 dakika daha tut. Fasulyeyi tabağa yay, tavuğu üstüne koy, 2 dakika beklet ve ye."
+  ],
+  "puf": [
+    "Nar ekşisi yerine nar aromalı şurup aldıysan şekeri daha çoktur. Onu son 3 dakikada değil, tabakta gezdir.",
+    "Yaşlı, tohumu şişmiş fasulye 8 dakikada yumuşamaz. Tadına bak, dişe sert geliyorsa 3–4 dakika daha haşla.",
+    "Fasulye ıslak girerse buruşup kızarmak yerine yumuşar. Süzgeçte bırakmak yetmez, havluyla kurula.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada kapağı kapalı olarak kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

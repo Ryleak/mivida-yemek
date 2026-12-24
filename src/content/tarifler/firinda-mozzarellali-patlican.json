@@ -1,7 +1,7 @@
 {
   "ad": "Mozzarellalı patlıcan dilimleri",
   "ozet": "Kızartma yok, sos ve peynir var.",
-  "sure": 30,
+  "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Patlıcanı yarım santimlik yuvarlak dilimle, iki yüzüne yağ sür, az tuzla.",
-    "Dilimleri hafif yağlı tepsiye üst üste gelmeden diz. 12 dakika pişir, yarısında çevir; ortası yumuşamalı.",
-    "Domates sosunu sarımsak tozuyla karıştır. Mozzarellayı ince dilimle.",
-    "Tepside patlıcanları ikişer kat yap; araya ve üste sos, mozzarella ve rendelenmiş parmesan koy.",
-    "7-8 dakika, peynir kabarıp yer yer kızarana kadar pişir. Fesleğeni koparıp serp."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye getir (fanlıda 210), teli orta rafa tak. Isınması 10 dakika kadar sürer. 30×40 cm'lik tepsinin dibine {zeytinyagi:3} zeytinyağını fırçayla ince yay; dilimler çıplak tepside yapışır.",
+    "Patlıcanı dilimle: {patlican} patlıcanı yıka, kurula, sapını kes, soyma; kabuk dilimi bir arada tutar. 7–8 mm kalınlığında yuvarlak dilimle. Daha incesi fırında kurur, daha kalınının ortası sert kalır. Tuzlayıp bekletmen gerekmez, dilim ince olduğu için suyunu fırında bırakır.",
+    "Yağla ve diz: Dilimlerin iki yüzüne {zeytinyagi:9} zeytinyağını fırçayla sür. Patlıcan yağı sünger gibi çeker; dökersen birkaç dilim hepsini içer, ötekiler kuru kalır. {tuz:2} tuzu ve {karabiber:0.5} karabiberi serp, tepsiye üst üste gelmeden diz.",
+    "Önce patlıcanı pişir: Orta rafta 14–15 dakika pişir, 8. dakikada spatulayla çevir. Dilimler kahverengi benekli olmalı, çatal ortasına direnmeden girmeli. Hâlâ beyaz ve süngerimsiyse 3 dakika daha tut; peynir girdikten sonra artık yumuşamaz.",
+    "Sosu ve peyniri hazırla: Patlıcan pişerken {domates-sosu} domates sosunu {sarimsak-tozu} sarımsak tozuyla karıştır. {mozzarella} mozzarellayı suyundan çıkar, yarım santim kalınlığında dilimle, kâğıt havluyla bastırıp kurula. {parmesan} parmesanı ince rendele.",
+    "Kat kat diz: Tepsiyi çıkar. Dilimlerin yarısının üstüne sosun yarısını ince sür, mozzarellanın yarısını koy. Kalan dilimleri kapak gibi üstlerine yerleştir, kalan sosu ve mozzarellayı paylaştır. Parmesanı en üste serp.",
+    "Peyniri erit: Tepsiyi orta rafa geri ver, 6–7 dakika pişir. Mozzarella akıp kabarmalı, üstünde yer yer kahverengi noktalar çıkmalı, kenarlardan sos fokurdamalı. Renk almazsa tepsiyi bir üst rafa al, 1–2 dakika başında bekle.",
+    "Fesleğenle bitir: Fırından çıkar, 2 dakika bekle; peynir ağzını yakar ve hemen kaldırırsan kayar. {feslegen} fesleğeni elinle koparıp serp, bıçakla kesersen kararır. Kuleleri geniş spatulayla alttan kaldır, tabaklara paylaştır."
+  ],
+  "puf": [
+    "Tabakta su toplanıyorsa mozzarella kurulanmamıştır. Bir dahaki sefere dilimleyip kâğıt havlu üstünde 5 dakika beklet.",
+    "Dilimler tepsiye sığmıyorsa üst üste koyma, ikinci bir tepsi kullan ve yarıda rafları değiştir. Üst üste gelen patlıcan buharda kalır, kızarmaz.",
+    "Sosu fazla kaçırma. Bol sos patlıcanı yeniden ıslatır, katlar kayar.",
+    "Dolapta 2 gün durur. 200 derecelik fırında 8 dakika ısıt; mikrodalgada peynir lastikleşir."
   ]
 }

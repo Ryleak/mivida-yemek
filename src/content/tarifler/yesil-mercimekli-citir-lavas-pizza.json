@@ -1,7 +1,7 @@
 {
   "ad": "Yeşil mercimekli çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde yeşil mercimek, mozzarella ve roka.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Mercimeği lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece al, soğuk suyla durula, süzgeci birkaç kez silkele. Kâğıt havluya yayıp suyunu aldır. Kendin haşladıysan taneler diri kalmış olmalı; ezilmiş mercimek kavrulmaz, püreye döner.",
+    "Tavayı ısıt: 28 cm'lik kapaklı tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Bu arada {domates} domatesi rendele, kabuğunu at; suyunu süzme, harcı bağlayacak.",
+    "Mercimeği kavur: Yağ dalgalanınca mercimeği yay, 3 dakika, arada bir çevirerek kavur. Taneler kuruyup hafifçe çıtırdar. {kimyon} kimyonu ekle, 30 saniye daha karıştır.",
+    "Harcı bağla: Domatesi, {kekik} kekiği ve {tuz:1} tuzu ekle. Kaşığın arkasıyla mercimeğin dörtte birini tavanın kenarında ez, 2 dakika karıştırarak pişir. Harç kaşıktan düşmeden durmalı. Ateşi kapat, {limon-suyu:5} limon suyunu kat, tabağa al.",
+    "Rokayı ve peyniri hazırla: Harç pişerken {roka} rokayı yıkayıp kurula. {mozzarella} mozzarellayı ince dilimle, sulu türdense kâğıt havluyla bastır.",
+    "Lavaşı çıtırlat: Tavayı kâğıt havluyla sil, kısık-orta ateşe al. {tam-bugday-lavas} tam buğday lavaşını ser, 2 dakika tut. Altı beneklenip katılaşınca çevir.",
+    "Diz ve erit: Mercimekli harcı çıtır yüze lahmacun gibi ince ve düz yay, kaşıkla hafifçe bastır. Mozzarellayı dağıt, kapağı kapat, kısık ateşte 3 dakika tut. Peynir eriyince kapağı kaldır, 1 dakika daha beklet; harç nemlidir, buğusu gitmeli.",
+    "Rokayla bitir: Pizzayı tahtaya kaydır. Rokayı {limon-suyu:5} limon suyuyla karıştırıp üstüne yay, dörde kes. Dilimi elinle, ortasından hafif katlayarak tut; taneler dökülmez."
+  ],
+  "puf": [
+    "Mercimeğin bir kısmını ezmek harcı yapışkan yapar. Ezmezsen ilk ısırıkta taneler tabağa dökülür.",
+    "Harç tavanın dibine yapışıyorsa kurumuştur; bir kaşık su ekleyip dibini kazı. Suluysa kapaksız 1 dakika daha tut.",
+    "Limonu ocağı kapatınca kat. Kaynarsa ekşisi donuklaşır, mercimeğin topraksı tadı öne çıkar.",
+    "Harç kapaklı kapta dolapta 3 gün durur. Tavada dumanı tütene kadar ısıt, lavaşı o an çıtırlatıp sür."
   ]
 }

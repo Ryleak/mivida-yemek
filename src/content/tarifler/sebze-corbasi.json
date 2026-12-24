@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "karisik-sebze",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi küçük küp doğra.",
-    "Tencerede yağı ısıt, salçayı 1 dakika kokusu çıkana kadar çevir.",
-    "Karışık sebze, patates, tuz ve 1,2 litre sıcak suyu ekle.",
-    "Kaynayınca kısık ateşte 15 dakika pişir.",
-    "Şehriyeyi ekle, 8 dakika daha, şehriye yumuşayana kadar pişir.",
-    "Limon sıkıp ye."
+    "Patatesi doğra: Su ısıtıcıda 1,2 litreden biraz fazla su kaynat. {patates} patatesi soy, yıka, 1 cm'lik küp doğra; daha irisi küçük sebze parçalarından geç pişer. Mutfak havlusunda kurula. Karışık sebze dondurucuda kalsın.",
+    "Patatesi çevir: 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Patatesi ekle, 3 dakika karıştır; kenarları saydamlaşır, yüzeyi hafifçe mühürlenir ve çorbada dağılmadan kalır.",
+    "Salçayı kavur: Patatesi kenara çek, açılan yere {domates-salcasi} domates salçasını koy. Kaşığın sırtıyla ezerek 1 dakika çevir, sonra patatesle karıştır. Yağ kırmızıya dönmeli, ekşi çiğ koku gitmeli.",
+    "Donuk sebzeyi ekle: {su:1200} kaynar suyu dök, dibini kazı. {karisik-sebze} karışık sebzeyi çözdürmeden, buzuyla ekle. Ateşi yükselt; donuk sebze suyu soğutur, yeniden kaynaması 4 dakika sürer.",
+    "Sebzeyi pişir: Kaynayınca ateşi kıs, {tuz:8} tuzu ekle, kapağı aralık bırak ve 8 dakika pişir. Bu sırada patates yarı yumuşar; bıçağın ucu girer ama ortada direnir. Kalanını şehriyeyle birlikte tamamlayacak.",
+    "Şehriyeyi at: {sehriye} şehriyeyi serpip hemen karıştır, yoksa dipte topaklanır. Orta-kısık ateşte 7–8 dakika pişir, iki üç kez karıştır. Şehriye yumuşak, patates kaşıkla ezilir, öbür sebzeler hafif diri olmalı.",
+    "Son ayarı yap: {karabiber:1} karabiberi kat, tadına bak. Bu çorba sulu olur, kaşıkta hem sebze hem su bulunmalı. Fazla koyuysa bir çay bardağı sıcak su ekle. Ocağı kapat, 2 dakika dinlendir, dört kâseye dipten alarak böl."
+  ],
+  "puf": [
+    "Donuk sebzeyi önceden çözdürme. Çözülürken suyunu bırakır, pişince lapalaşır; bütün diriliği doğrudan kaynar suya girmesinden gelir.",
+    "Şehriyeyi sebzeyle birlikte atarsan 16 dakikada dağılır ve suyun yarısını içer. Sona bırakmanın nedeni bu.",
+    "Koyu bir çorba istersen birkaç küp patatesi tencerenin kenarında kaşıkla ez, karıştır. Hem kıvam gelir hem taneler durur.",
+    "Kapaklı kapta dolapta 2–3 gün durur. Şehriye şişip suyu çeker; bir bardak sıcak suyla açıp dumanı tütene kadar ısıt."
   ]
 }

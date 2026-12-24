@@ -41,10 +41,17 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, ton balığını üstüne diz. Açık ya da kapalı servis et."
+    "Konserveleri süz: {ton-baligi} ton balığını süzgece al, kaşığın sırtıyla bastırıp suyunu ya da yağını akıt. {bezelye-konserve} konserve bezelyeyi başka bir süzgeçte soğuk suyla durula, kâğıt havluya yayıp kurula. İkisi de sulu kalırsa ekmek 5 dakikada hamurlaşır.",
+    "Ekmeği kızart: 26–28 cm'lik yapışmaz tavayı orta ateşte 1–2 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini yağsız tavaya koy, her yüzünü 2 dakika kızart. Kenarını kaldırıp bak; altın rengi ve sert olmalı. Bir bardağa dayayıp dik beklet, altı terlemesin.",
+    "Ezmeyi yap: Ekmek tavadayken bezelyeyi kâseye al. {yogurt} yoğurdu, {kuru-nane} kuru naneyi ve {limon-suyu:5} limon suyunu ekle, çatalla bastırarak ez. Tuz koyma; ton balığı kendi tuzuyla gelir, tadına en sonda bakacaksın.",
+    "Ton balığını tatlandır: Balığı başka bir kâsede çatalla iri lokmalara ayır, didikleyip toz etme. {zeytinyagi} zeytinyağını, {limon-suyu:10} limon suyunu ve {karabiber} karabiberi gezdir, alttan üste iki kez çevir. Konserve balık pişmiştir, tavaya girmesi gerekmez.",
+    "Tostu kur: Ezmeyi ekmeklere kenarına kadar sür; bu tabaka balığın suyunun ekmeğe geçmesini de önler. Ton balığını üstüne yay, çatalın sırtıyla hafifçe bastır.",
+    "Tadına bak: Bir lokma al. Yavan gelirse {tuz:0.5} tuz serp, çoğu konservede buna gerek kalmaz. Açık tost olarak ye ya da iki dilimi kapat, elinle 10 saniye bastır ve keskin bıçakla ortadan kes. Ekmek ılıkken yemek en iyisidir."
+  ],
+  "puf": [
+    "Sudaki ton balığı daha kurudur, zeytinyağını o yüzden koyuyoruz. Yağdaki konserveyi aldıysan iyice süz, eklediğin yağı yarıya indir.",
+    "Sıcak seviyorsan kapalı tostu aynı tavada, üstüne bir tabak bastırarak orta ateşte her yüzü 1 dakika ısıt.",
+    "Limonlu ton balığını önceden hazırlayıp bekletme; 20 dakikada sulanır. Süzüp öyle kullan.",
+    "Kutuda kalan ton balığını kapaklı cam kaba al, dolapta tut ve 2 gün içinde bitir."
   ]
 }

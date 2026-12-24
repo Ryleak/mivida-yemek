@@ -33,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Somonu bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Somonu derili yüzü alta gelecek biçimde koy, 5 dakika oynatma. Çevirip 8 dakikaya tamamla. Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Brokoliyi ve 2 kaşık suyu ekle, kapağı kapat, 5 dakika buharda yumuşat. Diri kalsın.",
-    "Somonu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 3 cm'lik küçük çiçeklere böl. Sapının sert kabuğunu soy, içini yarım santim kalınlığında dilimle; o da yenir. Parçalar eş boyda olsun, iri çiçeği ortadan ikiye kes.",
+    "Limonlu yağı çırp: {limon-suyu} limon suyunu, {kekik} kekiği, {zeytinyagi:4} zeytinyağını ve {tuz:0.5} tuzu bir fincanda çırp. Kenarda dursun; kekik limonda beklerken yumuşar.",
+    "Brokoliyi buharla: 28 cm'lik, kapaklı yapışmaz tavaya brokoliyi, {su:60} suyu ve {tuz:1} tuzu koy, kapağı kapat. Orta-yüksek ateşte, su kaynadıktan sonra 3 dakika pişir. Renk parlak yeşile döner, bıçak sapa hafif dirençle girer.",
+    "Somonu hazırla: Brokoli buharlanırken {somon} somonu dolaptan çıkar, yıkama. Derisini ve etini kâğıt havluyla kurula, parmağınla kılçık ara, bulduğunu cımbızla çek. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Brokoliyi kızart: Kapağı aç, su uçana kadar 1 dakika bekle. {zeytinyagi:2} zeytinyağını ekle, 2 dakika çevirmeden, sonra 1 dakika çevirerek kızart; kesik yüzlerde kahverengi benekler çıksın. {sarimsak-tozu} sarımsak tozunu at, 10 saniye karıştır, hemen tabağa al.",
+    "Somonun derisini kızart: Tavayı kâğıt havluyla sil, orta ateşte 1 dakika ısıt, {zeytinyagi:2} zeytinyağını koy. Somonu derisi alta gelecek biçimde yatır, 20 saniye bastır, sonra 5 dakika oynatma. Mat renk alttan yarıya çıkınca çevir.",
+    "Bitir ve kontrol et: 2–3 dakika daha pişir. En kalın yere çatal batırıp hafifçe döndür; yaprak yaprak ayrılıyor, ortası mat pembe görünüyorsa hazırdır (63 °C). Saydamsa ateşi kıs, 1–2 dakika daha tut.",
+    "Tabakla: Somonu brokolinin yanına derisi üstte olarak al, 1 dakika dinlendir. Limonlu yağı yeniden çırp, brokoliye ve balığın yanlarına gezdir. Derinin üstüne dökme, çıtır kalsın."
+  ],
+  "puf": [
+    "Brokoliyi baştan yağda kızartırsan dışı yanar, sapı çiğ kalır. Önce buhar yumuşatır, sonra kuru tava kızartır.",
+    "Brokoli haki renge döndüyse fazla buharlanmıştır. Kapağı hemen aç ve kızartma süresini yarıya indir.",
+    "Kapağın yoksa tavayı ters çevrilmiş büyük bir tabakla ya da folyoyla ört; tabağı tutarken bez kullan.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün ye. Kapaklı tavada 1 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Yassı tava köftesi",
   "ozet": "İnce açılır, çabuk pişer.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, kıyılmış maydanoz, kimyon, tuz ve karabiberi 2 dakika yoğur.",
-    "Islak elle 8 yassı köfte yap; 1 santimden kalın olmasın. Elini ve kabı köpüklü sıcak suyla yıka.",
-    "Tavayı orta-yüksek ateşte 2 dakika ısıt, yağı sür. Köfteleri diz, 3 dakika dokunma, çevir, 3 dakika daha pişir.",
-    "Birini ortadan kes: pembelik kalmamalı. Kalan yağda domates dilimlerini 1 dakika çevir, yanına koy."
+    "Soğanı ve maydanozu hazırla: {sogan} soğanı rendenin ince yüzüyle rendele, avcunda sıkıp suyunu at. {maydanoz} maydanozun yapraklarını ince kıy. {domates} domatesi 1 cm kalınlığında yuvarlak dilimle, kâğıt havlunun üstüne diz; kuru dilim tavada kızarır, ıslağı dağılır.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan çıkar. Soğan, maydanoz, {galeta-unu} galeta unu, {kimyon} kimyon, {tuz:3} tuz ve {karabiber:1} karabiberle 2 dakika yoğur. Galeta unu etin suyunu tutar, köfte ince de olsa kurumaz. Harcı bekletmen gerekmez.",
+    "Tavayı ısıt: 28 cm'lik geniş, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Köftelere bu sırada şekil ver ki zaman kaybetmeyesin.",
+    "Köfteleri aç: Elini ıslat, harcı 8 parçaya böl. Her birini iki avcunun arasında 8 cm çapında, 1 cm kalınlığında yassılt. Pişince küçülüp kalınlaşırlar; ince açmaktan çekinme. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "İlk dördünü kızart: {zeytinyagi:3} zeytinyağını tavaya yay, ateşi orta-yükseğe al. Dört köfteyi aralıklı koy, 3 dakika dokunma. Üst yüzünde su damlaları belirip altı kahverengi olunca çevir, 3 dakika daha pişir. Tabağa al, üstünü gevşekçe ört.",
+    "Kalanları kızart: {zeytinyagi:2} zeytinyağını ekle, öbür dört köfteyi aynı biçimde her yüzü 3 dakika pişir. En kalınını ortadan kes: içinde pembelik kalmamalı, suyu berrak olmalı (71 °C). Pembeyse 1 dakika daha tut.",
+    "Domatesi çevir, tabağa al: Köfteler çıkınca domates dilimlerini tavada kalan yağa koy. Her yüzünü yarım dakika tut; kenarı yumuşasın ama dilim bütün kalsın. {tuz:0.5} tuz serp. Köfteleri tabağa diz, domatesi yanına koy, tavadaki suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Sekiz köfteyi aynı tavaya sıkıştırma. Aralarında buhar kalır, köfte kızarmak yerine gri pişer.",
+    "Köfteye spatulayla bastırma. İnce köftenin içindeki az su da akar, kuru kalır.",
+    "Tavan 30 cm'den genişse hepsini bir seferde pişirirsin, 6 dakika kazanırsın.",
+    "Saklama: Pişmiş köfte kapaklı kapta dolapta 3 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer domatesli köfte, kabak ve biber",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 22,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Köfteleri ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 12 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Sebzeyi doğra: {kabak} kabağı yıka, uçlarını al, soymadan boyuna ikiye böl, 1,5 cm kalınlığında yarım aylar kes. {kapya-biber} kapya biberin çekirdeğini ayır, kabakla aynı boyda, 3 cm'lik parçalar doğra. Kesik yüzlerini kâğıt havluya bastır.",
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {domates-salcasi:6} domates salçası, {kekik:0.5} kekik, {karabiber} karabiber ve {tuz:1} tuzla 2 dakika yoğur; salçanın kızıl çizgileri kaybolsun, kıyma tek renk olsun. Salça yağsız kıymaya hem tat hem nem verir.",
+    "Köfteleri yap: Elini ıslat, 5 parçaya böl, 1,5 cm kalınlığında yassılt, ortalarına parmağınla hafif bas. {domates-salcasi:6} domates salçasını {zeytinyagi:5} zeytinyağı, {kekik:0.5} kekik ve {su:10} suyla ez, köftelerin iki yüzüne sür. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Kabağı ve biberi {zeytinyagi:6} zeytinyağıyla karıştır. Tuz koyma; kabak tuzla sulanır, köftenin salçalı kabuğu tutmaz.",
+    "Hepsini diz: Köfteleri sepetin ortasına, sebzeyi çevresine tek sıra yay; kenarda hava daha çok döner, sebze orada daha iyi kızarır. 190 derecede 6 dakika pişir.",
+    "Çevir, bitir: Köfteleri maşayla çevir, sebzeyi karıştır, 5 dakika daha pişir. Köftenin salçası koyulaşıp kurumuş, kabağın yüzü altın benekli, biberin kenarı hafif yanık olmalı.",
+    "Kontrol et, tuzla: Bir köfteyi ortadan kes. İçi salçadan kızıl görünebilir; akan su berraksa ve et sıkıysa pişmiştir (71 °C). Suyu pembeyse 2 dakika daha tut. Sebzeye {tuz:0.5} tuz serp, tabağa yay, köfteleri üstüne koy ve 2 dakika beklet."
+  ],
+  "puf": [
+    "Köftenin yüzü ekşi geldiyse salça kalın sürülmüştür, ortası pişmemiştir. Bir dahaki sefere sosu bir kaşık suyla daha aç, ince sür.",
+    "Kabak suyunu saldıysa sepetin altında birikir, zararı yok. Sebzeyi tabağa alırken o suyu dök, yemeği sulandırma.",
+    "Köfteleri birbirine değdirme. Değen yanlar kızarmaz, orada salça ıslak kalır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada iki kaşık suyla, dumanı tütene kadar ısıt; salça açılıp sos olur."
   ]
 }

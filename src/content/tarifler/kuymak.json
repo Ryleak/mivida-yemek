@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "misir-unu",
@@ -19,11 +20,18 @@
     }
   ],
   "adimlar": [
-    "Kaşarı rendele ya da küçük doğra. 300 ml suyu ısıt.",
-    "Döküm ya da kalın tabanlı tavada tereyağını kısık ateşte erit.",
-    "Mısır ununu ekle, tahta kaşıkla sürekli karıştırarak 3 dakika, kokusu çıkıp hafif renk alana kadar kavur.",
-    "Sıcak suyu azar azar ekle, her seferde topak kalmayana kadar karıştır. Tuzla.",
-    "Koyulaşınca kaşarı ekle, sürekli karıştır.",
-    "Peynir uzayıp yağ kenarlardan ayrılınca hazır. Tavadan sıcak ye."
+    "Hazırlığı bitir: {kasar} taze kaşarı rendenin iri yüzüyle rendele. Eski kaşar uzamaz, yağını bırakıp topak kalır. {su:400} suyu kaynat ve ocağın yanında tut. {misir-unu} mısır ununu bir kâseye tart. Ocağa geçince elin hiç boş kalmayacak, her şey yanında dursun.",
+    "Tereyağını erit: 24 cm'lik döküm ya da kalın tabanlı tavayı kısık-orta ateşte 1 dakika ısıt. {tereyagi} tereyağını koy, 1–2 dakikada eriyip köpürür. Köpük sönmeye başlayınca sıradaki adıma geç. Kararıp acı kokarsa yanmıştır; dök, tavayı sil, yenisiyle başla.",
+    "Mısır ununu kavur: Mısır ununu tereyağına serp, tahta kaşıkla dibi kazıyarak 3–4 dakika hiç durmadan çevir. Önce ıslak kum gibi olur, sonra gevşer. Kavrulmuş mısır kokusu gelip rengi bir ton koyulaşınca yeter. Az kavrulan un çiğ ve kumlu tat bırakır.",
+    "Suyu yedir: Kaynar suyun üçte birini dök; fokurdar ve buhar çıkarır, elini geri çek. Hızla karıştır, topaksız koyu bir hamur olsun. Kalan suyu iki seferde ekle, her seferinde pürüzsüzleşmesini bekle. Suyu bir anda dökersen un topaklanır.",
+    "Koyulaştır: {tuz:1} tuz ekle. Kısık ateşte 3–4 dakika, sık sık karıştırarak pişir. Kaşığı dipten geçirince açılan iz bir saniye durup kapanmalı. Kaşık dik duruyorsa fazla koyulaşmıştır, {su:45} sıcak su ekleyip aç. Peynir girince biraz daha koyulaşacak.",
+    "Kaşarı uzat: Kaşarı iki seferde serp, kısık ateşte hep aynı yöne 2 dakika karıştır. Kaşığı kaldırınca peynir ip gibi uzamalı. Sonra karıştırmayı bırak, 1 dakika bekle; tereyağı kenarlarda toplanıp cızırdayınca pişmiştir.",
+    "Sıcakken ye: Ocağı kapat, tavayı kalın bir altlığın üstünde sofraya al. Kaşıkla dipten alarak iki tabağa paylaştır ya da tavadan ye. 5 dakikada donmaya başlar; sofra hazır olmadan peyniri ekleme. Tava çok sıcaktır, sapını bezle tut."
+  ],
+  "puf": [
+    "Topaklandıysa tavayı ateşten al, çırpma teliyle 1 dakika hızlı çırp. Peynir girmeden önce düzelir, girdikten sonra düzelmez.",
+    "Peynirden sonra ateşi yükseltme ve uzun pişirme. Fazla ısınan kaşar sertleşir, yağını salar ve lastik gibi kopar.",
+    "Kaşar tuzludur. Tuzu suyla birlikte ölçülü koy, eksikse peynir eridikten sonra tadına bakıp tamamla.",
+    "Artanı kapaklı kapta dolapta 1 gün durur. Kısık ateşte 2–3 kaşık sıcak suyla karıştırarak, dumanı tütene kadar ısıt; eskisi kadar uzamaz."
   ]
 }

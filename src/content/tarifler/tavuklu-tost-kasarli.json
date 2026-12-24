@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu kaşarlı tost",
-  "ozet": "Artan tavuğu değerlendirir.",
-  "sure": 14,
+  "ozet": "Pestolu, kaşarlı, tavada çıtır.",
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu yarım santim kalınlıkta kelebek gibi aç, kurula, tuzla. Yağlı kızgın tavada her yüzünü 3 dakika pişir; içi beyaz olmalı.",
-    "Tahtada 1 dakika dinlendir, ince dilimle. Pişmiş artan tavuğun varsa bu adımı atla.",
-    "Ekmeğe pestoyu sür, kaşarın yarısı, tavuk, domates ve kalan kaşarı diz.",
-    "Tavada bastırarak her yüzünü 2 dakika kızart."
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Bıçağı tahtaya paralel tutup kalın yerinden kitap gibi aç; her yeri 1 cm'den ince olsun. {tuz:0.5} tuzu ve {karabiber:0.3} karabiberi serp; kaşar ve pesto da tuzlu. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay, ateşi orta-yükseğe çıkar.",
+    "Tavuğu pişir: Eti tavaya açık hâlde yatır, 3 dakika oynatma. Altı altın rengi olunca çevir, 3 dakika daha pişir. En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Temiz bir tahtaya al, 1 dakika beklet, sonra parmak eninde dilimle.",
+    "İçini hazırla: Tavuk pişerken {domates} domatesi yarım santimlik halkalar kes, kâğıt havluya yatırıp suyunu al; sulu domates ekmeği hamur eder. {kasar} kaşarı ince dilimle ya da rendele.",
+    "Tostu kur: {tam-bugday-ekmegi} tam buğday ekmeğinin iki diliminin iç yüzüne {pesto} pestoyu sür. Birine kaşarın yarısını, üstüne tavuğu, domatesi ve kalan kaşarı koy, öteki dilimi kapat. Kaşar iki ekmeğe de değdiği için eriyince tostu tutar.",
+    "Bastırarak kızart: Tavayı kâğıt havluyla sil, kısık-orta ateşe al. Tostu koy, üstüne küçük bir tencere kapağıyla ya da spatulayla hafifçe bastır. 2–3 dakikada altı kahverengi ve sert olur; çevir, 2 dakika daha kızart. Kaşar kenardan akmaya başlayınca al.",
+    "Dinlendir ve kes: Tahtada 1 dakika beklet, içindeki kaşar biraz toplansın. Çapraz ikiye böl, sıcakken ye."
+  ],
+  "puf": [
+    "Ekmek kararıp kaşar erimediyse ateş yüksektir. Ateşi en kısığa al, kapağı 1 dakika kapatıp içeride sıcak hava tut.",
+    "Dolapta pişmiş tavuğun varsa pişirme adımlarını atla. İnce dilimle ve tostu kısık ateşte biraz uzun tut, tavuğun ortası da dumanı tütecek kadar ısınsın.",
+    "Pestoyu ekmeğin dışına değil içine sür; tavaya değen pesto hemen yanar ve acılaşır.",
+    "Saklama: Tost bekletilmez, yumuşar. Fazladan tavuk pişirdiysen kapaklı kapta dolapta 3 gün durur."
   ]
 }

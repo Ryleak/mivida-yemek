@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Tavuğu küp doğra, kurula, tereyağının üçte biriyle yüksek ateşte 6 dakika kızart, fırın kabına al.",
-    "Aynı tavada dilimlenmiş mantarı 6 dakika, suyu çekilene kadar çevir, tavuğa kat.",
-    "Kalan tereyağında unu 1 dakika kavur. Sütü çırparak ekle, 4 dakika koyulaştır, muskat ve tuz at.",
-    "Sosu tavuğun üstüne dök, kaşarı serp. 18 dakika, üstü kızarana kadar pişir. Tavuk parçası içi bembeyaz olmalı."
+    "Fırını ısıt: Fırını alt-üst 210 dereceye ayarla (fanlıda 190), rafı ortaya koy. 10–12 dakikada ısınır; tavuk ve mantar tavadayken hazır olur. Yaklaşık 20 x 25 cm'lik kenarlı bir fırın kabını tezgâha çıkar. Yağlamana gerek yok, sos yapışmayı önler.",
+    "Tavuğu ve mantarı doğra: {mantar} mantarı nemli bezle sil, yarım santim kalınlığında dilimle. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küp kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {kasar} kaşarı rendele.",
+    "Tavuğu mühürle: 28 cm'lik yapışmaz tavayı orta ateşte boşken 2 dakika ısıt. {tereyagi:6} tereyağını koy, köpüğü sönünce tavuğu tek sıra yay. Ateşi orta-yükseğe al, 3 dakika oynatma, çevir, 2 dakika daha kızart. {tuz:3} tuz ve {karabiber:1} karabiber at, fırın kabına aktar. İçi henüz çiğdir, tadına bakma; fırında pişecek.",
+    "Mantarın suyunu uçur: Aynı tavaya mantarı yağsız koy, orta-yüksek ateşte, kapağı açık 6 dakika çevir. Önce suyunu salar, sonra su biter ve cızırdamaya başlar; kenarları kahverengi olunca {tuz:1} tuz at. Suyu kalan mantar beşameli sulandırır. Tavuğun üstüne yay.",
+    "Unu kavur: Ateşi kısık-ortaya indir. Tavada kalan {tereyagi:14} tereyağını erit, {un} unu serp, tahta kaşıkla 1 dakika karıştır. Islak kum gibi görünür, hafif kavruk kokar. Rengi koyulaşmasın; bu süre çiğ un tadını giderir.",
+    "Beşameli koyulaştır: {sut} sütü dolaptan çıkar, önce dörtte birini dök, topak kalmayana kadar çırp. Kalanını üç seferde ekle. Orta ateşte 4 dakika, durmadan karıştırarak pişir; fokurdar ve kaşığın sırtını kaplar. {muskat} muskatı ve {tuz:1} tuzu at. Koyuysa bir kaşık su kat, suluysa 1 dakika daha kaynat.",
+    "Fırına ver: Sosu tavuğun ve mantarın üstüne dök, kaşıkla köşelere yay; açıkta kalan tavuk kurur. Kaşarı serp. Orta rafta 18 dakika pişir. Kenarlar fokurdamalı, kaşar altın rengi benekler almalı.",
+    "Kontrol et, dinlendir: En iri tavuk parçasını sosun içinden çıkarıp kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 4 dakika daha ver, üstü kızardıysa folyo ört. Kabı tezgâhta 2 dakika beklet; sos koyulaşır, tabakta yayılmaz. Geniş kaşıkla dibinden alıp üç tabağa böl."
+  ],
+  "puf": [
+    "Beşamel topaklandıysa tavayı ateşten al, tel çırpıcıyla hızlı çırp. Yine kalırsa süzgeçten geçir, sos kurtulur.",
+    "Tavuğu tavada sonuna kadar pişirme. Fırında 18 dakika daha kalacak; iki kez pişen göğüs kuru ve lifli olur.",
+    "Mantarı tavuktan önce ya da onunla birlikte koyma. Suyu tavuğu haşlar, ikisi de kızarmaz.",
+    "Saklama: 2 saat içinde dolaba koy, 3 gün içinde ye. 180 derece fırında, üstü folyolu 15 dakika, ortası da dumanı tütene kadar ısıt."
   ]
 }

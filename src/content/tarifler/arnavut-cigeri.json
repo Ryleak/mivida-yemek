@@ -1,7 +1,7 @@
 {
   "ad": "Arnavut ciğeri",
   "ozet": "Dışı çıtır, içi yumuşak.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerin zarını çek, 1 santim küp doğra, süzgeçte yıkayıp çok iyi kurula. Tuz atma, sertleşir.",
-    "Soğanı ince doğra, sumak, maydanoz ve biraz tuzla ov.",
-    "Ciğeri una bula, süzgeçte silkele. Yağı yüksek ateşte ısıt, ciğeri iki seferde, her seferinde 2-3 dakika çevirerek kızart.",
-    "Bir parçayı kes: içi pembe akmasın ama kurumasın. Pul biber ve tuzu şimdi serp, soğanla ye."
+    "Ciğeri küp doğra: {dana-cigeri} dana ciğerini dolaptan pişirmeden hemen önce çıkar; soğuk ciğer dağılmadan kesilir. Yıkama. Üstündeki ince saydam zarı bıçak ucuyla kaldırıp elinle çek, kalın damarları ayır; zar kalırsa ciğer büzülür ve lastikleşir. 1 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soğanı ov: {kirmizi-sogan} kırmızı soğanı çok ince yarım ay kes. Bir kâsede {tuz:1} tuz ve {sumak} sumakla yarım dakika ov; yumuşar, keskinliği gider. {maydanoz} maydanozu kıyıp ekle, karıştır. Ciğer pişene kadar beklesin.",
+    "Kurula, yağı kızdır: Ciğeri kâğıt havluya yay, üstünden de bastırarak kurula; ıslak ciğer unu hamur yapar. 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:15} zeytinyağını koy, tabana yay, yarım dakika bekle.",
+    "Unla: Tava ısınırken {un} unu geniş bir tabağa koy, ciğerin yarısını içinde çevir. Süzgece al, silkele; yalnız ince bir toz tabakası kalsın. Unlanan ciğer beklerse un nemlenip hamur olur, bu yüzden kalan yarıyı ilk parti kızarırken unla. Tuzu henüz atma. Bir küpü yağa değdir; hemen köpürerek cızırdıyorsa yağ hazırdır.",
+    "İki partide kızart: Unlu ciğeri tek sıra yay, 1,5 dakika oynatma. Altı kahverengi ve çıtır olunca spatulayla çevir, 2 dakika daha arada bir sallayarak kızart. Kâğıt havlu serili tabağa al. {zeytinyagi:15} zeytinyağını koy, yarım dakika ısıt, kalan yarıyı da aynı biçimde kızart.",
+    "Pişmesini kontrol et: En iri küpü ortadan kes. İçi açık kahverengi ve nemli olmalı, kanlı su akmamalı; termometre 71 °C göstermeli. Kırmızı yer varsa hepsini tavaya döndür, 1 dakika daha çevir. Rengi tamamen griye dönüp ufalanıyorsa fazla kalmıştır.",
+    "Baharatla, tabağa al: Ciğerin hepsini sıcakken bir kâseye koy, {tuz:3} tuz ve {pul-biber} pul biber serp, iki kez savur; baharat sıcak yağa yapışır. Tabağın bir yanına sumaklı soğanı, yanına ciğeri koy. Üstünü örtme, buhar kabuğu yumuşatır; hemen ye."
+  ],
+  "puf": [
+    "Çiğ ciğere tuz atma. Tuz suyunu çıkarır, un ıslanır, hem kabuk tutmaz hem et sertleşir.",
+    "Yağ ılıkken giren ciğer unu ve yağı çeker, ağır olur. İkinci partiden önce yağın yeniden ısınmasını bekle.",
+    "Ciğeri aldığın gün, en geç ertesi gün pişir. Parlak, koyu kırmızı olmalı; keskin kokuyorsa ya da yüzeyi yapışkansa kullanma.",
+    "Bekleyince çıtırlığı gider, taze yenir. Kalanı 2 saat içinde dolaba koy, ertesi gün kuru tavada orta ateşte dumanı tütene kadar ısıt."
   ]
 }

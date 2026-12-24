@@ -1,7 +1,7 @@
 {
   "ad": "Yeşil mercimekli bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte yeşil mercimek.",
-  "sure": 18,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, mercimeği üstüne diz. Açık ya da kapalı servis et."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği ince delikli süzgece dök, soğuk suyla yavaşça durula. Süzgeci 1 dakika silkele, sonra kâğıt havluya ince yay. Kabuğu incedir, ovarak kurulama; ezilir. {bezelye-konserve} konserve bezelyeyi aynı süzgeçte durula, süzülmeye bırak.",
+    "Tavayı ısıt: 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Damlattığın su cızırdayınca {zeytinyagi} zeytinyağını koy, tavayı eğip yay.",
+    "Mercimeği kurut: Mercimeği tavaya ince bir tabaka hâlinde yay, 1 dakika bekle. Geniş spatulayla alttan alıp ters çevirerek 2–3 dakika daha tut. Karıştırma, kaldırıp çevir. Taneler matlaşıp birbirinden ayrılınca olmuştur.",
+    "Kimyonla bitir: {kimyon} kimyonu ve {tuz:1} tuzu serp, kokusu çıkana kadar 30 saniye çevir. Ocağı kapat, {limon-suyu:7} limon suyunu gezdir. Mercimeği tabağa al, tavayı kâğıt havluyla sil.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} tam buğday ekmeğini aynı tavaya kuru olarak koy. Orta ateşte bir yüzünü 2 dakika, öbürünü 1–2 dakika kızart; ortasına basınca esnemesin.",
+    "Ezmeyi yap: Ekmek kızarırken bezelyeyi kâğıt havluyla kurula, kâseye al. {yogurt} yoğurt, {kuru-nane} kuru nane, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla çatalla ez. Mercimek küçük tanelidir; onu tutsun diye ezmede bütün tane bırakma.",
+    "Tostu kur: Ezmenin yarısını ekmeklere sür, mercimeği yay, kalan ezmeyi kaşık ucuyla aralara koy. Üstünü kaşıkla bastır; iki kat ezme taneleri kilitler, dökülmez. Açık tost olarak çatal bıçakla ye ya da kapatıp ortadan kes."
+  ],
+  "puf": [
+    "Mercimeği kuru aldıysan 1 çay bardağını bol suda 25 dakika haşla. Tane ısırınca yumuşak ama bütün kalmalı; dağılırsa tavada püre olur.",
+    "Tavada lapalaştıysa sorun değil: bezelye ezmesine karıştır, hepsini ekmeğe tek kat sür.",
+    "Mercimeğe tuz atmadan önce bir tane tat. Konserve olanı markasına göre çok tuzlu gelir; öyleyse tavadaki tuzu hiç koyma.",
+    "Artan mercimek kapaklı kapta dolapta 3 gün durur. Tavada bir kaşık suyla ısıt ya da soğuk olarak ezmenin üstüne koy."
   ]
 }

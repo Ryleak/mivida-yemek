@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, soğan, toz biber ve tuzla karıştır, ekmekten biraz geniş, 1,5 santim kalın köfte yap.",
-    "Tavada yağı orta-yüksek ateşte ısıt, köfteyi 5 dakika dokunmadan pişir, çevir, kapağı aralık 5 dakika daha pişir.",
-    "Ortasını kes: hindi kıyması tam beyaz olmalı.",
-    "Ekmeği ısıt, yoğurdu sür, marul, köfte, domates ve avokado dilimleriyle kapat."
+    "Soğanı hazırla: {sogan} soğanı rendenin ince tarafıyla rendele, avucunda sıkıp suyunu lavaboya akıt. Suyu kalırsa köfte tavada dağılır, kızarmak yerine buğulanır.",
+    "Köfteyi yap: {hindi-kiyma} hindi kıymasını dolaptan şimdi çıkar. Bir kapta soğan, {kirmizi-toz-biber} kırmızı toz biber, {tuz:1.5} tuz ve {karabiber:0.3} karabiberle 1 dakika karıştır. Ellerini ıslatıp 1,5 cm kalınlığında, ekmekten 1 cm geniş bir köfte yap; pişerken küçülür. Ortasına parmağınla hafif bir çukur bas ki kubbe gibi şişmesin. Ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: Köfteye şekil verirken 24–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay. Hindi kıyması yağsızdır, yağ olmazsa yapışır.",
+    "Köfteyi pişir: Köfteyi koy, 5 dakika dokunma, spatulayla bastırma; bastırınca suyu kaçar ve kurur. Kenarı yarısına kadar beyazlaşıp altı kahverengileşince çevir. Kapağı aralık kapat, 5 dakika daha pişir.",
+    "İçini hazırla: Köfte pişerken {marul} marulu yıkayıp kâğıt havluyla kurula, {domates} domatesi yarım santimlik halkalar kes. {avokado} avokadoyu ince dilimle ya da çatalla ez. {yogurt} yoğurdu {tuz:0.3} tuzla çırp.",
+    "Kontrol et, dinlendir: Köftenin yanından ortasına kadar kes; içi bembeyaz, akan su berrak olmalı, pembelik kalmamalı (74 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha tut. Tabağa al, 1 dakika beklet.",
+    "Ekmeği kızart ve kur: {hamburger-ekmegi} hamburger ekmeğini ikiye aç, kesik yüzleri alta gelecek biçimde aynı tavada orta ateşte 1 dakika kızart. Alt ekmeğe yoğurdu sür; sırasıyla marulu, köfteyi, domatesi ve avokadoyu koy, kapat. Marul altta olunca köftenin suyu ekmeğe geçmez."
+  ],
+  "puf": [
+    "Dana köftesi gibi ortası pembe yenmez. Hindi kıyması her zaman tam beyaz olana kadar pişer.",
+    "Dışı erken karardıysa ateş yüksektir. Ateşi kısığa al, kapağı kapat, içi kapalı tavanın sıcağında tamamlansın.",
+    "Karışım eline yapışıyorsa elini soğuk suyla ıslat. Kap üstü kapalı 5 dakika dolapta durursa da toparlanır.",
+    "Saklama: Pişen köfteyi kapaklı kapta dolapta 3 gün tut, dumanı tütene kadar ısıt. Avokadoyu yerken kes, bekleyince kararır."
   ]
 }

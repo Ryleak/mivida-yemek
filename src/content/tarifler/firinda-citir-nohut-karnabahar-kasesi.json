@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 225 dereceye, içindeki geniş tepsiyle ısıt. Nohudu süz, durula, kağıt havluyla iyice kurula.",
-    "Karnabaharı 2 santimlik küçük çiçeklere ayır. Nohut, garam masala, zeytinyağı ve tuzla karıştır.",
-    "Kızgın tepsiye tek kat yay. 20 dakika pişir, yarısında karıştır; nohut çıtır, karnabahar yumuşak olmalı.",
-    "Kabak çekirdeğini son 2 dakikada tepsiye serp. Yoğurdu kıyılmış nane ve az tuzla çırp.",
-    "Kaselere yoğurdu yay, üstüne rokayı ve sıcak nohutlu karışımı koy."
+    "Fırını tepsiyle ısıt: Fırını alt-üst ayarda 225 dereceye getir (fanlıda 205), geniş tepsiyi orta rafa boş koy. Tepsi de kızınca nohut değdiği anda kurumaya başlar. 10 dakika kadar sürer, malzemeyi bu arada hazırla.",
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süzgece al, köpüğü gidene kadar soğuk suyla durula. Temiz bir beze ya da kâğıt havluya yay, üstünden ovalayarak kurula. Bu sırada soyulan ince kabukları at, fırında önce onlar yanar. Nohut ne kadar kuruysa o kadar çıtır olur.",
+    "Karnabaharı ayır: {karnabahar} karnabaharı yıka, 2 cm'lik küçük çiçeklere ayır, kalın sapları yarım santim dilimle. Kurula. Nohutla aynı anda pişmesi için küçük olması şart; iri çiçeğin ortası sert kalır.",
+    "Baharatla: Nohudu ve karnabaharı geniş kâsede {zeytinyagi} zeytinyağıyla karıştır. {garam-masala} garam masalayı ve {tuz:2} tuzu ekle, baharat her parçaya bulaşana kadar elinle çevir. Baharat yağa tutunur, kuru yere yapışmaz; bu yüzden önce yağ girer.",
+    "Kızgın tepside pişir: Tepsiyi fırın eldiveniyle çıkar, karışımı dök, tek kat yay; cızırtı duymalısın. Orta rafta 20 dakika pişir, 10. dakikada spatulayla altını üstüne getir. Bazı nohutlar patlayabilir, sorun değil.",
+    "Çekirdeği ekle, kontrol et: 18. dakikada {kabak-cekirdegi} kabak çekirdeğini tepsiye serp; baştan girerse yanar. Süre bitince nohut küçülmüş, ısırınca çıtır olmalı. Karnabaharın uçları kahverengi olmalı, bıçak sapına kolay girmeli. Olmadıysa 3–4 dakika daha tut.",
+    "Naneli yoğurdu yap: Tepsi fırındayken {nane} nanenin yapraklarını ince kıy. {yogurt} yoğurdu nane ve {tuz:0.5} tuzla çırp, dolapta tut. {roka} rokayı yıka, iyice kurula; su kalırsa yoğurdu sulandırır.",
+    "Kâseyi kur: İki geniş kâsenin dibine yoğurdu kaşığın tersiyle yay. Rokayı üstüne koy, sıcak nohudu ve karnabaharı en üste dök. Hemen ye; nohut yoğurtta 10 dakika sonra yumuşamaya başlar."
+  ],
+  "puf": [
+    "Nohut çıtır olmadıysa ya ıslaktır ya da tepsi kalabalıktır. Karnabaharı alıp nohudu tek başına 5 dakika daha tut.",
+    "Garam masala tuz içermez. Konserve nohudun tuzlu gelirse karışıma attığın tuzu yarıya indir.",
+    "Bir öğünü ayıracaksan yoğurdu ve rokayı ayrı kaplara koy. Nohut karışımı dolapta 3 gün durur, 200 derecelik fırında 6 dakikada yeniden kıtırlaşır."
   ]
 }

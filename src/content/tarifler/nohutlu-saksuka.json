@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz. Biberi küçük doğra, sarımsağı ince kıy, domatesi rendele.",
-    "Geniş tavada yağı ısıt, biberi 3 dakika çevir, sarımsağı ekle, 30 saniye çevir.",
-    "Domates, nohut, kimyon ve tuzu ekle, 10 dakika koyulaşana kadar pişir.",
-    "Kaşıkla üç çukur aç, yumurtaları kır.",
-    "Ateşi kıs, kapağı kapat, 6-7 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+    "Nohudu süz: {haslanmis-nohut} haşlanmış nohudu süzgece boşalt, akan suda 10 saniye durula, süzülmeye bırak. Konserve suyu tuzludur ve sosu köpürtür. Evde haşladığın nohut da olur; parmağınla sıkınca ezilecek kadar yumuşak olsun, sosta daha fazla yumuşamaz.",
+    "Sebzeleri doğra: {kapya-biber} kapya biberi yıka, ikiye böl, çekirdeğini çıkar, 1 cm'lik kare doğra. {sarimsak} sarımsağı soyup ince kıy. {domates} domatesi yıka, ikiye böl, kesik yüzünü rendenin iri dişine sürt; kabuğu elinde kalsın, onu at.",
+    "Biberi yumuşat: 26–28 cm'lik kapaklı tavayı boşken orta ateşte 2 dakika ısıt, bir damla su cızırdasın. {zeytinyagi} zeytinyağını koy, dalgalanınca biberi ekle. Karıştırarak 4 dakika, kenarları yumuşayıp kabuğu parlayana kadar çevir.",
+    "Baharatı aç: Sarımsağı ve {kimyon} kimyonu ekle, 30 saniye sürekli karıştır. Kokusu yükselince hemen sonraki adıma geç; kimyon ve sarımsak yağda bir dakikadan fazla kalırsa yanar, acılaşır.",
+    "Sosu koyulaştır: Domatesi, nohudu, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle. Orta ateşte, kapağı açık 8–9 dakika, ara ara karıştırarak pişir. Kaşığı tavanın dibinde çekince açılan yol 2 saniye kapanmamalı. Bir avuç nohudu kaşığın sırtıyla ez; sos toplanır, yumurta batmaz.",
+    "Yumurtaları kır: Sosun tadına bak, tuzunu şimdi ayarla. Ateşi kısığa indir. Kaşığın sırtıyla aralıklı üç çukur aç, dipte ince bir sos tabakası kalsın. {yumurta} yumurtayı tek tek küçük bir kâseye kır, oradan çukurlara bırak; kabuk düşerse görür, sarısını dağıtmazsın.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 6–7 dakika pişir. Beyazı bembeyaz ve sert, sarısı mat olmalı; çatalın ucuyla dokununca akmamalı. Beyazın sosa değen kenarı geride kalıyorsa üstüne bir kaşık sıcak sos gezdir, 1 dakika daha kapat.",
+    "Dinlendir ve böl: Ocağı kapat, kapağı açıp 1 dakika beklet; fokurdayan sos durulur, kaşıkla alırken dağılmaz. Tavayı nihaleye koyup ortaya getir ya da geniş kaşıkla çukurun altından alarak iki tabağa böl."
+  ],
+  "puf": [
+    "Sos suluyken yumurta kırma. Beyaz suya karışıp ip ip dağılır; kaşığın açtığı yol hemen kapanıyorsa 2 dakika daha kaynat.",
+    "Sos fazla koyulaşıp dibe tutmaya başladıysa 2 kaşık sıcak su ekle ve karıştır. Kuru sosta yumurtanın altı yanar.",
+    "Kışın domates suluysa ve ekşiyse açık pişirme süresini 3 dakika uzat; uzun kaynayan domates tatlanır.",
+    "Saklama: Nohutlu sosu yumurtasız olarak kapaklı kapta dolapta 3 gün tutabilirsin. Isıtıp yumurtayı o an kır; yumurtalı kalanı ertesi gün, dumanı tütene kadar ısıtıp ye."
   ]
 }

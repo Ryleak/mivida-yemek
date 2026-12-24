@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı yufka rulo",
   "ozet": "Tek yufkadan çıtır börek.",
-  "sure": 30,
+  "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Kıymayı ve ince doğranmış soğanı tavada yağın yarısıyla 7 dakika, suyu kalmayana kadar kavur. Tuzla, maydanozu kat.",
-    "Yumurtayı, yoğurdu ve kalan yağı çırp. Yufkayı ser, bu karışımın üçte ikisini sür.",
-    "Kıymayı yay, sıkmadan rulo yap, 6 parçaya kes. Parçaları aralıklı diz.",
-    "Kalan karışımı üstlerine sür, çörek otu serp. 16-18 dakika, altı üstü kızarana kadar pişir."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya tak. Tepsiye pişirme kâğıdı ser. Sen harcı hazırlayana kadar ısınır.",
+    "Harcı kavur: 28 cm'lik tavayı orta-yüksek ateşe koy. O 2 dakika ısınırken {sogan} soğanı yarım santimden küçük doğra. Tavaya {zeytinyagi:5} zeytinyağını, dolaptan yeni çıkan {yagsiz-kiyma} yağsız kıymayı ve soğanı koy. Kaşıkla ufalayarak 6–7 dakika, pembelik kalmayıp (71 °C) tavanın dibinde hiç su görünmeyene kadar kavur.",
+    "Harcı soğut: {tuz:3} tuz ve {karabiber:1} karabiber at, ateşi kapat. Harcı geniş bir tabağa ince yay, 3–4 dakika beklet. {maydanoz} maydanozu yıka, kurula, kıy, harca karıştır. Kaynar harç yufkayı ıslatıp yırtar.",
+    "Sosu çırp: Harç soğurken {yumurta} yumurtayı, {yogurt} yoğurdu ve {zeytinyagi:5} zeytinyağını bir kapta pürüzsüz olana kadar çırp. Yufkaya yumuşaklığı ve parlaklığı bu verir.",
+    "Yufkayı doldur: {yufka} yufkayı tezgâha ser, yırtık varsa üstüne kopan parçayı yapıştır. Sosun üçte ikisini fırçayla ya da elinle her yerine sür. Harcı kenarlarda 2 cm boşluk bırakarak ince yay.",
+    "Sar ve kes: Bir kenardan başlayıp gevşek bir rulo yap; çok sıkarsan içi hamur kalır, pişerken de patlar. Keskin bıçakla 6 eşit parçaya böl. Parçaları, sarımın ucu alta gelecek biçimde tepsiye 2 cm arayla diz. Kalan sosu üstlerine ve kesik yanlarına sür, {corek-otu} çörek otu serp.",
+    "Pişir, dinlendir: 15 dakika pişir; üstü koyu altın rengi olmalı. Bir parçayı kaldırıp altına bak, o da kızarmış olmalı. Altı beyazsa tepsiyi bir alt rafa indir, 3 dakika daha tut. 2 dakika beklet, sonra tabağa al; hemen kapağı kapalı kaba koyarsan yumuşar."
+  ],
+  "puf": [
+    "Harcın suyu tavada bitmeli. Yufkanın altının hamur kalmasının ilk nedeni ıslak harçtır.",
+    "Yufka kuruyup kırılıyorsa üstüne nemli bez ört, 5 dakika beklet; yumuşar. Paketi açtıktan sonra kalanını ağzı kapalı poşette dolapta tut.",
+    "Üstü erken kızarırsa folyo ört, süreyi kısaltma; ortadaki katların pişmesi 15 dakikayı bulur.",
+    "Çiğ ruloları tepside dondurup poşetleyebilirsin, 1 ay durur. Çözmeden 200 derecede 25 dakika pişir. Pişmişi dolapta 2 gün durur, fırında ısıt."
   ]
 }

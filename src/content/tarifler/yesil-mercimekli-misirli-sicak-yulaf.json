@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve yeşil mercimek.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, mercimeği üstüne ekle ve sıcak ye."
+    "Mercimeği durula: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece boşalt, köpük bitene kadar soğuk suyla durula. Süzgeci salla ve lavaboda süzülmeye bırak; ıslak mercimek kavrulmaz, ezilir. Kuru mercimekten yapacaksan önceden 25–30 dakika haşla, taneler dağılmadan ocaktan al.",
+    "Sebzeleri doğra: Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {ispanak} ıspanağı iki su yıka, kalın saplarını ayır, yapraklarını parmak genişliğinde doğra. {misir-konserve} konserve mısırı durulayıp süz. {parmesan} parmesanı ince rendele.",
+    "Kimyonu yağda ısıt: 18 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ akışkanlaşınca {kimyon} kimyonu at, kokusu çıkana kadar 30 saniye karıştır. Kararırsa acılaşmıştır; dök, tencereyi silip yeniden başla.",
+    "Mercimeği ısıt: Mercimeği ve {tuz:1} tuzu ekle, 3 dakika çevir. Bastırmadan, alttan üste karıştır ki taneler bütün kalsın. Dumanı tütünce ateşten al, {limon-suyu} limon suyunu gezdir. Bir tabağa boşalt, üstünü kapat.",
+    "Yulafı pişir: Tencereyi yıkamadan {su:200} sıcak su dök, orta ateşte kaynat. {yulaf} yulaf ezmesini ekle, kapağı açık 5 dakika, dibini sıyırarak karıştır. Dipte kalan kimyonlu yağ lapaya geçer. Taneler şişip su koyulaşınca hazırdır.",
+    "Sebzeleri kat: Mısırı ve ıspanağı ekle, yapraklar tamamen sönene kadar 1–2 dakika karıştır. Mercimek de su çekeceği için lapa kaşıktan ağır ağır akacak kadar yumuşak kalsın; koyuysa {su:30} sıcak su ekle.",
+    "Kâseyi kur: Ocağı kapat, parmesanı ve {karabiber} karabiberi karıştırıp erit. Tuzuna bak. Lapayı kâseye al, ılık mercimeği yarısına yay; kaşığını ikisinden birden daldırarak ye."
+  ],
+  "puf": [
+    "Mercimeği soğuk bırakma. Bir kâse lapanın üstüne dolaptan çıkmış bakliyat koyarsan yemek iki dakikada ılır; bu yüzden önce tencerede ısınıyor.",
+    "Limonu ateşten aldıktan sonra ekle. Kaynayan limonun kokusu uçar, geriye yalnız ekşisi kalır.",
+    "Konserve mercimek fazla yumuşaksa karıştırma, tencereyi sallayarak ısıt. Dağılırsa lapaya kat; tadı bozulmaz, yalnız görünüşü değişir.",
+    "Saklama: Mercimek kapaklı kapta dolapta 3 gün, lapa 2 gün durur. İkisini de birkaç kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve yumurta.",
-  "sure": 19,
+  "sure": 16,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, yumurta şeritlerini ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Sebzeyi doğra: {marul} marulu yıkayıp kurula, ince şeritler kes. {domates} domatesi 1,5 cm'lik küp, {salatalik} salatalığı ince yarım ay doğra. Kâseye yay.",
+    "Yoğurdu çırp: {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu küçük bir kapta pürüzsüz olana kadar karıştır. Dolapta dursun.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı 8 üçgene kes, yağsız tavaya tek sıra diz. Her yüzünü 1–2 dakika, kahverengi benekler çıkana kadar tut. Tabağa aralıklı yay; bu sırada yumurtaya geç.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kaba kır, {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30 saniye, sarı ve beyaz çizgi kalmayana kadar çırp. Çiğ yumurtaya değen elini ve çatalı sabunla yıka.",
+    "Tavayı serinlet, dök: Lavaştan sonra tava yumurta için fazla sıcaktır. Ateşi orta-kısığa indir, tavayı 30 saniye ocaktan çek, sonra {zeytinyagi} zeytinyağını koyup dibe ve kenara yay. Yumurtayı dök; kenarı usulca tutmalı, köpürüp cızırdıyorsa ateş hâlâ yüksektir.",
+    "Kapakla pişir: Kenar tutunca spatulayla içeri doğru çek, tavayı eğ, akışkan yumurta boşalan yere aksın. Bunu 1 dakika boyunca çepeçevre yap. Kapağı kapat, 2 dakika daha pişir. Tavayı salla: ortası titremiyor, üstünde ıslak yer kalmıyorsa olmuştur (71 °C). Islaksa 1 dakika daha tut.",
+    "Şerit kes: Omleti spatulayla kaydırarak kesme tahtasına al, gevşekçe rulo yap ve 1 dakika beklet. Ruloyu parmak kalınlığında kes, şeritleri elinle aç. Beklemeden kesersen buharı çıkmaz, şeritler kâseyi sulandırır.",
+    "Kâseyi kur: Şeritleri sebzenin üstüne dağınık koy, yoğurdu ortasına kaşıkla. Lavaşları kenara diz. Yumurta ılıkken, lavaşla alıp ye."
+  ],
+  "puf": [
+    "Yüksek ateşte yumurtanın altı kahverengileşir, dokusu lastikleşir. Orta-kısık ateş ve kapak, üstü çevirmeden pişirir.",
+    "Omlet yırtılırsa sorun değil, zaten şerit kesilecek. Parçaları olduğu gibi kâseye koy.",
+    "Ayırdığın yumurta sarıları kapaklı küçük kapta, üstüne ince su kaplanmış olarak dolapta 2 gün durur.",
+    "Pişmiş şeritler kapaklı kapta dolapta 1–2 gün durur, soğuk da yenir. Lavaşı kâseyi kuracağın zaman kızart."
   ]
 }

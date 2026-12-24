@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Lahanayı ince kıy, havucu rendele; yoğurt, hardal ve tuzla karıştır.",
-    "Tavuğu yıkamadan yatay ikiye aç, 1 santim kalınlığa getir. Füme paprika, yağ ve tuz sür. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
-    "Tavuğu üst üste bindirmeden koy, 6 dakika pişir, çevir.",
-    "Barbekü sosu üstüne sür, 3 dakika daha pişir. Sos başta konursa şekeri yanar.",
-    "En kalın yerini kes; içi pembe olmamalı, suyu berrak akmalı. Lahana salatasıyla ye."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. Bu yemek hızlıdır; tavuk açılıp baharatlanana kadar cihaz hazır olur.",
+    "Tavuğu kelebek aç: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Göğsü tahtaya yatır, avucunla üstten bastır. Bıçağı yan tutup kalın kenardan gir, karşı kenara 1 cm kala dur ve kitap gibi aç. Kalınlık her yerde 1 cm olsun; kalın kalan yere yumruğunla hafifçe vur. Sepete sığmayacaksa açtığın yerden ikiye kes.",
+    "Baharatla: {fume-paprika} füme paprikayı, {zeytinyagi} zeytinyağını ve {tuz:2.5} tuzu karıştır, tavuğun iki yüzüne sür. Bekletmen gerekmez, et incedir. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka; salatayı aynı tahtada doğrayacaksın.",
+    "İlk yüzü pişir: Tavukları sepete üst üste bindirmeden koy, 200 derecede 6 dakika pişir. Kenarları beyazlaşıp hafifçe kızarır, ortası henüz pişmemiştir.",
+    "Salatayı yap: Tavuk pişerken {lahana} lahanayı kıl gibi ince kıy, {havuc} havucu soyup rendenin iri yüzünde rendele. {tuz:1} tuzla yarım dakika ov, lahana yumuşar ve hacmi azalır. {yogurt} yoğurt ve {hardal} hardalla karıştır. Su salarsa dökme, sosu inceltir.",
+    "Sosla bitir: Tavuğu çevir, {barbeku-sos} barbekü sosu üst yüzüne kaşığın sırtıyla yay. 3 dakika daha pişir; sos koyulaşıp parlar, kenarda kabarcık yapar. Sos şekerlidir, baştan sürülürse tavuk pişmeden yanar.",
+    "Kontrol et, dilimle: En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Tahtada 2 dakika dinlendir, sonra liflerine dik yönde parmak kalınlığında dilimle. Salatayı tabağın yarısına koy, tavuğu soslu yüzü üste gelecek biçimde yanına diz."
+  ],
+  "puf": [
+    "Kelebek açmanın nedeni süredir: bütün göğüs 16 dakika ister ve ince ucu kurur, 1 cm'lik et 9 dakikada her yerinde aynı anda pişer.",
+    "Bıçak karşı kenarı geçip eti ikiye ayırdıysa sorun değil. İki ince parça olarak pişir, süre aynıdır.",
+    "Küçük sepette iki göğüs yan yana sığmaz. Birini pişirirken ötekini dolapta tut; yarısına kadar üst üste koymak ikisini de çiğ bırakır.",
+    "Saklama: Tavuk kapaklı kapta dolapta 3 gün, lahana salatası 1 gün durur. Tavuğu soğuk dilimleyip salatanın üstüne koymak yeniden ısıtmaktan iyidir."
   ]
 }

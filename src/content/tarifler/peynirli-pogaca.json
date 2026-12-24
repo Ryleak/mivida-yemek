@@ -1,9 +1,10 @@
 {
   "ad": "Peynirli poğaça",
   "ozet": "Mayasız.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "un",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, tepsiye pişirme kâğıdı ser.",
-    "Yumurtayı kır, sarısını ayır; sarısı üstüne sürülecek.",
-    "Yoğurt, yağ, yumurta akı ve bir tutam tuzu karıştır. Un ve kabartma tozunu azar azar ekleyerek ele yapışmayan yumuşak bir hamur yoğur.",
-    "Hamurdan lokma büyüklüğünde parçalar kopar, avucunda aç, ortasına ufalanmış peynir koy, kapat.",
-    "Ek yeri altta tepsiye diz, aralarında boşluk bırak. Üstlerine yumurta sarısı sür.",
-    "25 dakika, altları ve üstleri kızarana kadar pişir."
+    "Yumurtayı ayır: {yumurta} yumurtayı kır, akını büyük yoğurma kabına, sarısını küçük bir kâseye al. Sarıya {su:5} su ekleyip çatalla çırp; poğaçaların üstüne bu sürülecek. Sarıyı kurumasın diye tabakla ört.",
+    "Hamuru yoğur: Yumurta akına {yogurt} yoğurdu, {aycicek-yagi} ayçiçek yağını ve {tuz:4} tuzu koy, çırpma teliyle karıştır. {un} un ile {kabartma-tozu} kabartma tozunu ayrı kapta harmanla, 3 kaşığını kenarda tut, kalanını iki seferde kat. Elinle 2 dakika yoğur. Hamur yumuşak olmalı, kaba yapışmamalı; yapışıyorsa ayırdığın unu ekle.",
+    "Fırını ısıt: Hamurun üstünü bezle ört, tezgâhta 5 dakika beklesin; un sıvıyı çeker, açarken yırtılmaz. Bu sırada fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. Tepsiye pişirme kâğıdı ser.",
+    "Peyniri ez: {beyaz-peynir} beyaz peyniri çatalla ez, topak kalmasın. Suluysa kâğıt havlunun arasında sık; peynirin suyu poğaçanın içini hamur bırakır. Tuz ekleme, peynir tuzludur.",
+    "Doldur ve kapat: Hamuru 16 eşit parçaya böl, her biri 3,5–4 cm'lik bir top olur. Topu avucunda 7 cm'lik daire yap, kenarı ortasından ince olsun. Ortasına 1 tatlı kaşığı peynir koy, kenarları yukarıda topla ve sıkıca çimdikle. Avucunda bir kez yuvarla.",
+    "Tepsiye diz, sür: Poğaçaları ek yeri altta, 3 cm aralıkla diz; pişince yanlara büyürler. Ek yeri üstte kalırsa fırında açılır ve peynir akar. Yumurta sarısını fırçayla üstlerine ve yanlarına ince sür, tepside birikmesin.",
+    "Pişir: Orta rafta 180 derecede 22–25 dakika pişir. İlk 15 dakika kapağı açma. Üstleri parlak ve koyu altın rengi olmalı. Birini kaldırıp altına bak; altı da kızarmış, hafifçe vurunca sesi boş gelmelidir. Altı solgunsa tepsiyi bir alt rafa indir, 3–4 dakika daha tut.",
+    "Ilıt, tabağa al: Poğaçaları tel ızgarada 3 dakika beklet, altları terlemesin. Yumuşak kabuk seversen üstlerine temiz bez ört. Kişi başı iki tane tabağa koy, ılık ye."
+  ],
+  "puf": [
+    "Mayasız hamur uzun yoğrulmaz. Pürüzsüz olması için uğraşırsan un sertleşir, poğaça ertesi gün taş gibi olur.",
+    "Unu baştan bütünüyle dökme. Yoğurdun suluysa un az gelir, koyuysa fazla; kıvamı eline göre bul.",
+    "Hamuru 5 dakikadan uzun bekletme. Kabartma tozu yoğurtla buluşur buluşmaz çalışır; şekil verdiğin poğaçayı hemen fırına koy.",
+    "Saklama: Soğuyunca kapalı kaba koy, dolapta 2 gün durur. 170 derece fırında 5 dakika ısıtınca ilk günkü yumuşaklığına yaklaşır."
   ]
 }

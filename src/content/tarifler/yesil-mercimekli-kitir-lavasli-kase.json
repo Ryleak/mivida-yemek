@@ -1,7 +1,7 @@
 {
   "ad": "Yeşil mercimekli kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve yeşil mercimek.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, mercimeği ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece al; ağırlık süzülmüş mercimek içindir. Soğuk suyla, akan su berraklaşana kadar durula. Süzgeci bir kabın üstüne oturt, arada bir salla; mercimek küçük ve yumuşaktır, havluyla ovarsan ezilir.",
+    "Sebzeyi doğra: {marul} marulu yıkayıp kurula, ince şeritler kes. {domates} domatesi ve {salatalik} salatalığı 1 cm'den küçük küp doğra; mercimekle aynı kaşığa sığsınlar. Kâseye koy.",
+    "Yoğurdu çırp: {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu küçük bir kapta topaksız karıştır, dolaba koy.",
+    "Lavaşı kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı üçgenlere kes, yağsız tavada her yüzünü 1–2 dakika tut. Benekler kahverengileşince tabağa al, üst üste koyma.",
+    "Mercimeğin suyunu uçur: Aynı tavaya mercimeği yağsız koy, orta ateşte 1–2 dakika salla. Buhar azalıp taneler birbirinden ayrılınca {zeytinyagi} zeytinyağını gezdir. 2–3 dakika daha, kaşığın tersiyle alttan üste çevirerek ısıt. Taneler parlamalı, dağılmamalı.",
+    "Kimyon ve limonu ekle: {kimyon} kimyonu ve {tuz:1} tuzu serp, 30 saniye çevir, kokusu yükselince ocağı kapat. {limon-suyu} limon suyunu dök, karıştır. Tadına bak; mercimek tuzu ve ekşiyi çeker, yavan gelirse bir tutam tuz daha at.",
+    "Kâseyi kur: Mercimeği sebzenin üstüne yay, yoğurdu ortasına kaşıkla. Lavaşları kenara diz ve mercimek sıcakken, lavaşla kepçeleyerek ye."
+  ],
+  "puf": [
+    "Mercimeği evde haşlayacaksan 25–30 dakika sürer; dişe hafif gelirken ocaktan al. Bu süre yukarıdaki süreye girmez, önceden haşla.",
+    "Mercimek tavada lapa olduysa ya fazla haşlanmıştır ya da çok karıştırılmıştır. Yoğurda katıp lavaşa sürerek ye, tadı aynıdır.",
+    "Yağ sudan sonra girer. Islak mercimeğe konan yağ taneye tutunmaz, tavanın dibinde kalır.",
+    "Artan mercimek kapaklı kapta dolapta 3 gün durur. Soğuk da yenir; ısıtacaksan dumanı tütene kadar ısıt."
   ]
 }

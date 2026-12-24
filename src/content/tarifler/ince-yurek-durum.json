@@ -1,7 +1,7 @@
 {
   "ad": "Maydanoz soslu dana yürek dürümü",
   "ozet": "İnce dilim, çok sıcak tava.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Yüreği kasaptan temizlenmiş al. Kalan yağı ve damarı ayır, lifine dik, 3 milimlik ince dilimler kes, kurula.",
-    "Maydanozu ve sarımsağı çok ince kıy. Sirke, pul biber, tuz ve yağın üçte ikisiyle karıştır. Domatesi dilimle.",
-    "Tavayı en yüksek ateşte 2 dakika ısıt. Yüreği kalan yağla iki seferde pişir: her sefer 2-3 dakika, çevirerek. Dilimlerde pembelik kalmasın.",
-    "Ateşi kapat, sosun yarısını tavada etle çevir. Lavaşı sıcak tavaya kapatıp yarım dakika yumuşat.",
-    "Eti ve domatesi lavaşa koy, kalan sosu gezdir, sıkıca sar."
+    "Yüreği ince kes: {yurek-dana} dana yüreğini dolaptan pişirmeden hemen önce çıkar, yıkama; soğuk ve sıkı et ince kesilir. Dıştaki yağ tabakasını, içteki beyaz ipliksi damarları ve parlak zarı sıyır. Liflerine dik yönde 3 milimlik dilimler kes, büyükleri iki parmak enine indir. Kâğıt havluyla kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Maydanoz sosunu yap: {maydanoz} maydanozu yıka, kurula, kalın saplarını at, çok ince kıy. {sarimsak} sarımsağı ezip kıy. İkisini bir kâsede {sirke} sirke, {pul-biber} pul biber, {tuz:3} tuz ve {zeytinyagi:9} zeytinyağıyla karıştır. Yürek pişerken beklesin, sarımsağın keskinliği azalır.",
+    "Domatesi hazırla: {domates} domatesi yarım santim kalınlığında dilimle, sonra şerit yap. Çekirdekli sulu kısmını kaşıkla al; dürümün dibini ıslatan odur. Domatesi çiğ etin değmediği bir tahtada kes.",
+    "Tavayı kızdır: Domatesi doğrarken 28 cm'lik döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlansın. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, tabana yay; hemen dalgalanır.",
+    "İki partide pişir: Yüreğin yarısını tek sıra ser, 1,5 dakika oynatma, çevir, 1 dakika daha tut ve tabağa al. {zeytinyagi:3} zeytinyağını koy, kalan yarıyı aynı biçimde pişir. Kenarlar koyu kahverengi olsun. En kalın dilimi kes; içinde kırmızılık ve kanlı su kalmasın (71 °C).",
+    "Sosla karıştır: Ocağı kapat, yüreğin hepsini tavaya döndür, maydanoz sosunun yarısını dök. Yarım dakika çevir; tavanın kendi ısısı yeter, ateşte kalırsa maydanoz kararır. Tabağa al, lavaş ısınırken dinlensin.",
+    "Lavaşı ısıt, sar: Tavayı kâğıt havluyla sil, orta ateşe koy. {lavas} lavaşı tek tek, her yüzü 15 saniye ısıt; yumuşak kalsın, çıtırlaşmasın. Yüreği ve domatesi lavaşların alt yarısına uzunlamasına paylaştır, kalan sosu gezdir. Alt kenarı, sonra yanları katla, sıkıca yuvarla ve hemen ye."
+  ],
+  "puf": [
+    "İnce kesmek zor geliyorsa eti 20 dakika dondurucuda tut. Yüzeyi sertleşince bıçak kaymaz.",
+    "Yürek yağsızdır; 3 milimlik dilim 3 dakikayı geçince kuruyup kösele gibi olur. İki partiyi birleştirme, tava soğur ve et haşlanır.",
+    "Sosun hepsini tavaya dökme. Çiğ kalan yarısı dürüme canlı, ekşi tadını verir.",
+    "Saklama: Yüreği domatesten ve lavaştan ayrı, kapaklı kapta dolapta 3 gün tut. Tavada dumanı tütene kadar ısıt, dürümü yerken sar."
   ]
 }

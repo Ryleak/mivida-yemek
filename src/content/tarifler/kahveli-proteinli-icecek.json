@@ -1,9 +1,10 @@
 {
   "ad": "Kahveli proteinli içecek",
   "ozet": "Soğuk kahve.",
-  "sure": 5,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "kahve",
@@ -19,9 +20,17 @@
     }
   ],
   "adimlar": [
-    "Kahveyi 100 ml sıcak suyla demle ya da çöz.",
-    "Buzdolabında ya da birkaç buz küpüyle 5 dakika soğut; sıcak kahve protein tozunu topaklar.",
-    "Shakere ya da kapaklı kavanoza süt, kahve ve protein tozunu koy.",
-    "Kapağı kapatıp 20 saniye kuvvetlice çalkala. Buzla iç."
+    "Kahveyi koyu demle: {kahve} filtre kahveyi bir fincana koy, üstüne {su:100} sıcak su dök ve karıştır. 4 dakika beklet. Az suyla koyu demlenir ki süte karışınca kahve tadı kaybolmasın. Süreyi uzatma, acılaşır.",
+    "Süz: Kahveyi kâğıt filtreden ya da çok ince süzgeçten başka bir fincana geçir. Dipteki son yudumu ilk fincanda bırak; en ince telve oradadır, içecekte dişe kum gibi gelir.",
+    "Soğuk suda soğut: Geniş bir kâseye iki parmak soğuk su koy, fincanı içine oturt. Kahveyi kaşıkla karıştırarak 3 dakika beklet. Elini fincana değdirdiğinde sıcaklık duymamalısın. İçeceğini koyacağın bardağı bu sırada dondurucuya koy.",
+    "Protein tozunu sütle aç: Kapaklı kavanoza ya da çalkalama kabına önce {sut} soğuk sütü dök, sonra {whey} protein tozunu üstüne serp. Sıra önemlidir; toz altta kalırsa dibe yapışır. Kapağı sıkıca kapat, 20 saniye kuvvetle çalkala.",
+    "Kahveyi kat: Kapağı aç, topak var mı bak. Soğuyan kahveyi ekle, 10 saniye daha çalkala. Sıcak kahve dökersen protein pişmiş gibi pütürlenir, kapalı kapta basınç da yapar.",
+    "Bardağa al: Kavanozu 30 saniye beklet, köpük üste toplansın. Soğuyan bardağa kenarından yavaşça dök, köpüğü en son kaşıkla üstüne al. Hemen iç; bekledikçe toz dibe çöker."
+  ],
+  "puf": [
+    "Topaklandıysa ince süzgeçten geçir, topakları kaşıkla ez ve yeniden çalkala.",
+    "Protein tozu çoğu zaman tatlıdır, bu yüzden tarifte ayrıca tatlandırıcı yok. Sade toz kullanıyorsan içecek acımsı kahve tadında olur.",
+    "Kahveyi akşamdan demleyip kapaklı kapta dolapta tutabilirsin, 1 gün durur. O zaman iş 2 dakikaya iner.",
+    "Kahve uykuyu kaçırabilir; akşam geç saatte içeceksen kafeinsiz filtre kahve kullan."
   ]
 }

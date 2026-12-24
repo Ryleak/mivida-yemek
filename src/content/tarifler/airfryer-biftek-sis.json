@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer biftek şiş",
-  "ozet": "Küp et ve sebze, 10 dakika.",
-  "sure": 20,
+  "ozet": "Küp et ve sebze, sepette 10 dakika.",
+  "sure": 21,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Eti 3 santim küp kes, kurula. Biberi ve soğanı aynı boy doğra, mantarı bütün bırak.",
-    "Hepsini yağ, kekik, sarımsak tozu ve tuzla karıştır. Kısa şişlere diz; tahta şişi önce 10 dakika suda beklet.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Şişleri tek sıra koy.",
-    "5 dakika pişir, çevir, 4-5 dakika daha pişir. 3 dakika dinlendirip ye."
+    "Şişleri hazırla: Sepetine sığan kısa şişler seç, 18 cm'yi geçmesin. Tahta şiş kullanacaksan derin bir tabakta, üstünü örtecek kadar suya şimdi yatır; sen doğrarken 10 dakika ıslanır ve sepette yanmaz. Metal şişe bu gerekmez.",
+    "Eti doğra: {dana-kontrfile} kontrfileyi dolaptan çıkar, kâğıt havluyla kurula, 3 cm'lik küpler doğra. Bundan küçük küp sebze pişene kadar kurur. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberi çekirdeğinden ayırıp 3 cm'lik kare kes. {kirmizi-sogan} kırmızı soğanı sekize böl, katlarını ikişer ikişer ayır. {mantar} mantarı nemli kâğıt havluyla sil, bütün bırak; ikiye bölünen mantar şişten düşer.",
+    "Baharatla bula: Geniş bir kapta {zeytinyagi} zeytinyağını, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:4} tuzu ve {karabiber:0.5} karabiberi karıştır. Eti ve sebzeyi at, hepsi parlayana kadar elinle çevir. Bekletmeden diz; tuzlu et durdukça su bırakır.",
+    "Şişlere diz: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada şişe sırayla et, biber, soğan, mantar geçir. Parçalar değsin ama sıkışmasın; sıkışık etin yanları gri kalır. Elini sıcak, köpüklü suyla yıka.",
+    "Pişir ve çevir: Şişleri sepete tek kat, yan yana koy. 200 derecede 5 dakika pişir. Şişin ucundan maşayla tutup çevir, 4–5 dakika daha pişir. Etin köşeleri kahverengi, biberin kenarı hafif yanık olmalı.",
+    "Kontrol et, dinlendir: Bir küpü kes; ortası pembe, suyu açık renk olmalı (63 °C). Çok kırmızıysa 2 dakika daha tut. Şişleri tabakta 3 dakika beklet, sonra parçaları çatalla iterek çıkar; metal şiş hâlâ sıcaktır, bezle tut."
+  ],
+  "puf": [
+    "Sebzeyi etten iri kesme. Aynı şişte hepsi aynı sürede pişer; iri soğan çiğ kalır.",
+    "Şiş yoksa eti ve sebzeyi doğrudan sepete yay, 5. dakikada salla. Süre aynıdır.",
+    "Şişler sepete üst üste geliyorsa iki seferde pişir. İlk partiyi derin tabakta üstü gevşek örtülü tut, sıcak kalır.",
+    "Saklama: Şişten çıkardığın eti ve sebzeyi kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 180 derecede 3 dakika yeter; fazlası eti kurutur."
   ]
 }

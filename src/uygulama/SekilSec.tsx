@@ -1,4 +1,5 @@
-import { SEKILLER, type Suzgec } from '../lib/ogunYemek';
+import type { Suzgec } from '../lib/ogunYemek';
+import { SEKILLER } from '../lib/tarif';
 
 /** Pişirme şekli süzgeci. */
 export default function SekilSec({

@@ -1,10 +1,10 @@
 {
   "ad": "Yeşil mercimekli tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde yeşil mercimek.",
-  "sure": 11,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
-  "alet": "ocaksiz",
+  "alet": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -45,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve mercimeği ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıkayıp kurula, gazlı ocağın orta-yüksek alevine koy. Dakikada bir maşayla döndür, 7–8 dakikada kabuğu her yanda kararsın. Elektrikli ocakta boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart. Kavanozda közlenmiş kapyan varsa süzüp kurula, doğrudan sosa geç.",
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği ince delikli süzgece dök, soğuk suyla 20 saniye durula; konserve suyu bulanık ve tuzludur. Süzgeci sallayıp 2 dakika beklet, altına kâğıt havlu bastır. Sulu mercimek lavaşı yumuşatır.",
+    "Mercimeği tatlandır: Mercimeği bir kâsede {limon-suyu:10} limon suyu, {zeytinyagi} zeytinyağı, {kimyon} kimyon ve {tuz:1} tuzla karıştır. Dörtte birini kaşığın tersiyle ez; ezilen kısım taneleri birbirine bağlar, dürümden dökülmezler. Biber hazır olana kadar tezgâhta dursun, limonu çeker.",
+    "Biberi terlet: Kararan biberi başka bir kâseye al, üstünü tabakla kapat, 4 dakika beklet. Kabuk buharla etten ayrılır.",
+    "Sosu çırp: Bu 4 dakikada {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır. {su:10} ılık suyu kaşık kaşık ekle; önce kesilmiş gibi durur, çırptıkça düzelir ve parlar. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Biberi soy, sar: Biberin kabuğunu sıyır, sapını ve çekirdeğini at, 1 cm'lik şeritler kes. {tam-bugday-lavas} lavaşı boş tavada ya da kısık alevin üstünde her yüzü 10–15 saniye ısıt. Sosu ortasına sür, üstüne marulu, sonra mercimeği yay, biberi en üste diz. Alt kenarı içe katla, elinle bastırarak sıkıca yuvarla. İkiye böl, kesik yüzleri yukarı koy ve ye."
+  ],
+  "puf": [
+    "Kuru mercimek kullanacaksan tuzsuz suda, kısık ateşte 25–30 dakika haşla. Tane diri kalsın, dişe hafifçe dirensin; fazla pişen mercimek lavaşta bulamaç olur.",
+    "Kimyonun kokusu az geliyorsa zeytinyağını küçük bir tavada ısıt, kimyonu 20 saniye çevir ve mercimeğe öyle kat.",
+    "Dürüm yavan geldiyse eksik olan çoğunlukla tuz değil ekşidir. Mercimeğe yarım tatlı kaşığı daha limon suyu kat, yeniden tat.",
+    "Saklama: Limonlu mercimek kapaklı kapta dolapta 3 gün durur ve ertesi gün daha lezzetli olur. Lavaşı yiyeceğin an sar."
   ]
 }

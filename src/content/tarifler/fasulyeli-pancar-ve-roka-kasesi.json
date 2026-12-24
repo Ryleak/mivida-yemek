@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle fasulye.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; fasulyeyi ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Fasulyeyi durula: {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, köpük bitene kadar soğuk suyla durula; koyu konserve suyu hem tuzludur hem sosu bulandırır. Süzgeci silkele, taneleri kâğıt havluya yayıp kurula. Konserve fasulye pişmiştir, ocağa girmez.",
+    "Fasulyeyi tatlandır: Bir kapta {zeytinyagi} zeytinyağını, {limon-suyu:7} limon suyunu, {kimyon} kimyonu ve {tuz:0.5} tuzu karıştır. Fasulyeyi ekle, kaşıkla ezmeden alttan üste çevir. Sen öbürlerini hazırlarken tezgâhta 5–10 dakika beklesin, tadı taneye geçsin.",
+    "Pancarı rendele: Eldiven tak ya da elini ince bir poşete sok. {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla yarım dakika ov, beklemeye bırak. Çiğ pancarın sert ve topraksı tadı böyle yumuşar.",
+    "Rokayı kurut: {roka} rokayı soğuk suda çalkala, kalın saplarını kopar. Kâğıt havlunun arasında bastırarak kurut; ıslak yaprağa sos tutunmaz, kâsenin dibinde su birikir.",
+    "Elmayı kes: {elma} elmayı kabuğunu soymadan ince dilimle, dilimleri üst üste koyup kibrit çöpü gibi kes. Kalan {limon-suyu:3} limon suyunu üstüne gezdir, kararmaz. {ceviz} cevizi elinle bezelye iriliğinde kır.",
+    "Kâseyi kur: Bir yana rokayı, öbür yana pancarı suyuyla koy. Fasulyeyi ortaya kaşıkla, kabın dibindeki kimyonlu sosu rokaya gezdir. Elmayı ve cevizi serp. Yemeden önce tadına bak; yavan geldiyse bir tutam tuz at, sonra karıştır."
+  ],
+  "puf": [
+    "Fasulye yumuşak ve unlu bir tanedir; elmanın ve cevizin çıtırı bu yüzden önemlidir. İkisini de en son ekle, sosta beklerse yumuşarlar.",
+    "Kimyon burada pişmeden giriyor. Fasulyeye doğrudan serpme, önce limonlu yağda karıştır; topaklanmaz, toz tadı da kalmaz.",
+    "Kuru fasulyeyi kendin haşlayacaksan geceden ıslat, suyunu dök. Yeni suda önce 10 dakika fokur fokur kaynat, sonra kısık ateşte 60–90 dakika pişir. Diri kalan fasulye mideyi bozar; tane parmakla kolayca ezilmeli.",
+    "Saklama: Soslu fasulye kapaklı kapta dolapta 3 gün durur, ertesi gün tadı daha iyi oturur. Rokayı ayrı ve kuru tut."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Etli bezelye",
   "ozet": "Kışlık tencere.",
-  "sure": 50,
+  "sure": 80,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -35,11 +36,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince, havucu ve patatesi küçük küp doğra.",
-    "Tencerede yağı yüksek ateşte ısıt, eti ekle, suyunu salıp çekene kadar 8 dakika kavur.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika kokusu çıkana kadar karıştır.",
-    "1 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 25 dakika pişir.",
-    "Havuç, patates, bezelye, tuz ve 1 su bardağı sıcak suyu ekle. Kapağı kapalı 20 dakika daha pişir.",
-    "Patates çatalla deliniyorsa hazır. 10 dakika dinlendir, pilavla ye."
+    "Eti ve soğanı hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama; tezgâhta bekletmek gerekmez. 2 cm'lik parçalara böl; bezelyenin yanında küçük et daha iyi dağılır. Kâğıt havluyla her yanını kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti kızart: Orta boy, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti tek sıra yay, 3 dakika oynatma, sonra 5 dakika çevir. Saldığı su uçup dibinde kahverengi iz kalınca kızarmıştır.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir. Soğanı ekle, 3–4 dakika şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını kat, 1 dakika ez; çiğ kokusu gidince suyu dökmenin zamanıdır.",
+    "Eti tek başına pişir: {su:300} sıcak suyu ekle, dibini kazı. Kaynayınca kapağı kapat, kısık ateşte 35 dakika pişir. Bezelye yarım saatten az ister; etle birlikte girerse buruşup kararır. 20. dakikada suya bak, dip görünüyorsa yarım çay bardağı sıcak su kat.",
+    "Sebzeyi hazırla: Et pişerken {havuc} havucu 1 cm'lik, {patates} patatesi 1,5 cm'lik küp doğra, patatesi soğuk suda tut. {bezelye} bezelye buzlukta kalsın; tencereye donuk girecek, çözdürülürse ezilir.",
+    "Sebzeyi ekle: Havucu, süzülmüş patatesi, donuk bezelyeyi, {tuz:6} tuzu ve {karabiber:1} karabiberi koy. Et henüz hafif direnir, sebzeyle birlikte yumuşamayı sürdürecek. {su:200} kaynar suyu dök, bir kez karıştır. Orta ateşte yeniden kaynat; donuk sebze yüzünden 3–4 dakika sürer.",
+    "Kısık ateşte bitir: Kapağı kapat, kısık ateşte 18–20 dakika pişir. Havuç ve patates çatalla kolay delinmeli, bezelye yuvarlak ve yeşil kalmalı, et kaşıkla bölünmeli; et sertse 10 dakika daha tut. Suyu fazlaysa kapağı açıp 2–3 dakika kaynat.",
+    "Dinlendir: Ocağı kapat, kapağı kapalı 3 dakika beklet; patates suyu hafifçe koyulaştırır. Tuzuna bak, derin tabağa her birine et düşecek biçimde böl, suyunu üstüne koy."
+  ],
+  "puf": [
+    "Et sebzeyle aynı anda pişsin diye her şeyi baştan koymak en sık hatadır. Ya et sert kalır ya bezelye lapa olur.",
+    "Taze bezelyeyle yaparsan son pişirmeyi 25–30 dakikaya çıkar ve suyu yarım çay bardağı artır.",
+    "Saklama: Dolapta 3 gün durur. 2–3 kaşık suyla kısık ateşte, etin ortası da dumanı tütene kadar ısıt. Buzluğa koyacaksan patatesi çıkar, donunca süngerleşir."
   ]
 }

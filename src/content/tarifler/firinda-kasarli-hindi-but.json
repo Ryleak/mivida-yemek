@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Kemiksiz hindi butunun sinirlerini ayıkla, eti 1,5 santimlik küp doğra. Tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "Mantarı dörde böl, biberi doğra. Geniş tavada yağı kızdır, hindiyi yüksek ateşte 5 dakika kızart.",
-    "Mantarı, biberi ve sarımsağı ekle, 4 dakika çevir. Domatesi, kekiği ve tuzu kat, kaynayınca fırın kabına aktar.",
-    "Rendelenmiş kaşarı serp, 11-12 dakika pişir. Kabın kenarı fokurdamalı, peynir benek benek kızarmalı.",
-    "En iri hindi parçasını kes. İçi pembeyse 3-4 dakika daha tut."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye aç (fanlıda 210), rafı üstten ikinci sıraya al; peynir üste yakın daha iyi kızarır. Isınması 15 dakika sürer, bu sürede harcı tavada pişireceksin.",
+    "Hindi budunu ayıkla: {hindi-but} kemiksiz hindi budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Beyaz, sert sinirleri bıçağın ucuyla sıyırıp at; ne kadar pişerse pişsin yumuşamazlar. Eti 1,5 cm'lik küpler doğra. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {mantar} mantarı nemli kâğıt havluyla sil, dörde böl. {biber} yeşil biberin çekirdeğini al, 1 cm'lik parçalar kes. {sarimsak} sarımsağı ince kıy. Temiz tahta kullan; çiğ hindinin suyu sebzeye geçmesin.",
+    "Hindiyi kızart: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy, dalgalansın. Hindiyi tek sıra yay, 2 dakika oynatma, sonra çevirerek 3 dakika daha kızart. Dışı kahverengi olur, içi henüz çiğdir; mantarla ve domatesle pişmeyi sürdürecek.",
+    "Mantarı ve biberi ekle: Mantarı ve biberi tavaya at, 4 dakika çevir. Mantarın saldığı su uçup tava yeniden cızırdayana kadar bekle, yoksa fırın kabı sulanır. Sarımsağı ekle, 30 saniye karıştır. Mantar pişerken {kasar} kaşarı rendele.",
+    "Domatesle kaynat: {domates-konserve} doğranmış domates konservesini suyuyla ekle. {kekik} kekiği, {tuz:3} tuzu ve {karabiber:0.5} karabiberi kat; kaşar tuzlu olduğu için fazlasını koyma. Kaynayınca 1 dakika daha tut, hepsini 20x25 cm'lik fırın kabına aktar. Sıcak giren harç fırında zaman kaybetmez.",
+    "Kaşarla fırınla: Kaşarı üstüne eşit serp. 8–9 dakika pişir; harç zaten sıcak ve büyük ölçüde pişmiş girer. Kabın kenarı fokurdamalı, peynir benek benek kızarmalı.",
+    "Kontrol et, beklet: En iri hindi küpünü alıp kes; pembelik kalmamalı, suyu berrak olmalı (74 °C). Pembeyse peynirin üstünü folyoyla ört, 4 dakika daha tut. Kabı ocağın üstünde 3 dakika beklet; sos koyulaşır, peynir kaşıkla temiz kesilir. İki tabağa böl."
+  ],
+  "puf": [
+    "But göğüsten serttir ama yağlıdır. 1,5 cm'den iri doğrarsan yarım saatte yumuşamaz; küçük küp bu yemeğin sırrıdır.",
+    "Tava küçükse hindiyi iki seferde kızart. Üst üste gelen but su salar, rengi gri kalır.",
+    "Sos sulu göründüyse harcı fırın kabına koymadan önce tavada 2 dakika daha kaynat. Fırında su çok yavaş uçar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında, üstü folyoyla örtülü 12 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

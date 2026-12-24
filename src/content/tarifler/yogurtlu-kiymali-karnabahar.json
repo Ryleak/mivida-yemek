@@ -1,9 +1,10 @@
 {
   "ad": "Yoğurtlu kıymalı karnabahar",
   "ozet": "Hafif, doyurucu.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "karnabahar",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, kaynayan tuzlu suda 8 dakika haşla, süz.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp.",
-    "Soğanı ince doğra. Tavada kıymayı ufalayarak 6 dakika, pembelik kalmayana kadar kavur. Soğanı ekle, 3 dakika çevir.",
-    "Karnabaharı ekle, 5 dakika, kenarları hafif kızarana kadar çevir. Tuzla.",
-    "Tabağa al, yoğurdu üstüne dök, toz biber serp."
+    "Suyu koy, karnabaharı ayır: Geniş tencerede {su:2000} suyu {tuz:15} tuzla, kapağı kapalı, yüksek ateşe koy; yarısını ısıtıcıda kaynatırsan 5–6 dakikada hazır olur. Bu sırada {karnabahar} karnabaharı yaprağından ayır, 3 cm'lik çiçeklere böl; kalın sapını soyup ince dilimle, atma. Soğuk suda çalkalayıp süz. Çiçekler eş boyda olsun, yoksa küçüğü dağılırken büyüğü sert kalır.",
+    "Soğanı ve yoğurdu hazırla: Su kaynarken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {yogurt} yoğurdu dolaptan çıkar. {sarimsak} sarımsağı ez, {tuz:1} tuzla yoğurda kat, pürüzsüz çırp. Tezgâhta ılınsın; soğuk yoğurt yemeği tabakta soğutur.",
+    "Haşla ve kurut: Su fokurdayınca karnabaharı at, kapaksız 6 dakika haşla. Bıçak sapına girmeli ama hafif direnmeli; tavada da pişecek. Süz, temiz bir beze ya da kâğıt havluya yay, tavaya girene kadar buharı çıksın. Islak kalırsa kızarmaz.",
+    "Kıymayı kavur: Karnabahar haşlanırken 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan o anda alıp yağsız ekle, ufalayarak 6 dakika çevir. Suyu uçmalı, pembelik kalmamalı (71 °C). Bıraktığı yağı süzme, karnabahar onda kızaracak.",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı ekle, 3 dakika karıştır. Kenarları şeffaflaşınca {karabiber:1} karabiberi, {tuz:2} tuzu ve {kirmizi-toz-biber:1} toz biberi at, 20 saniye çevir. Toz biber yağa renk verir, uzun kalırsa yanar.",
+    "Karnabaharı kızart: Ateşi yeniden orta-yükseğe al. Karnabaharı tavaya yay, 2 dakika dokunma, altı benek benek kızarsın. Spatulayla alttan çevir, 3 dakika daha pişir. Kaşıkla ezerek karıştırma, çiçekler dağılır ve su salar.",
+    "Tabağa al: Ocağı kapat, 2 dakika beklet; kaynar yemeğin üstünde yoğurt kesilir. Karnabaharı ve kıymayı tabağa yay, yoğurdu ortasına dök, {kirmizi-toz-biber:1} toz biberi üstüne serp."
+  ],
+  "puf": [
+    "Yemek sulu olduysa karnabahar ya fazla haşlanmış ya kurutulmamıştır. Yüksek ateşte, kapaksız 2 dakika tutup suyunu uçur.",
+    "Haşlarken kapağı kapatma. Karnabaharın ağır kokusu buharla gider, kapalı kalırsa yemeğe siner.",
+    "Saklama: Yoğurtsuz hâli dolapta kapaklı kapta 2–3 gün durur. Tavada, su eklemeden, dumanı tütene kadar ısıt; yoğurdu sonra dök."
   ]
 }

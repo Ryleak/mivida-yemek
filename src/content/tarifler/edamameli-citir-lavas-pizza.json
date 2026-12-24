@@ -1,7 +1,7 @@
 {
   "ad": "Edamameli çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde edamame, mozzarella ve roka.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Edamameyi lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Edamameyi buharla: {edamame} donmuş iç edamameyi çözdürmeden 28 cm'lik kapaklı, yapışmaz tavaya yay, {su:60} sıcak su ekle. Kapağı kapat, orta-yüksek ateşte 4–5 dakika pişir. Bir taneyi ısır; ortası sıcak ve yumuşak olmalı.",
+    "Domatesi hazırla: Edamame pişerken {domates} domatesi rendele, süzgece koyup kaşıkla bastırarak suyunu akıt. Kalan koyu kısmı {kekik} kekik ve {tuz:0.5} tuzla karıştır. Sulu domates lavaşı iki dakikada yumuşatır.",
+    "Üstünü hazırla: {mozzarella} mozzarellayı yarım santimden ince dilimle, kâğıt havluyla kurula. {roka} rokayı yıka, havluya sarıp silkele, kalın saplarını kopar.",
+    "Edamameyi kızart: Kapağı aç, kalan suyu uçur. {zeytinyagi} zeytinyağını ve {tuz:0.5} tuzu ekle, 2 dakika, benek benek kızarana kadar çevir. Ocağı kapat, {pul-biber} pul biberi ve {limon-suyu:5} limon suyunu karıştır. Kâseye al, tavayı kâğıt havluyla sil.",
+    "Lavaşın ilk yüzünü sertleştir: Tavayı kısık-orta ateşe koy; zaten sıcaktır, yeniden ısıtma. {tam-bugday-lavas} tam buğday lavaşı yağsız yatır, kenarı taşarsa içe kıvır. 1,5–2 dakika bekle. Altında kahverengi benekler çıkmalı, kaldırınca bükülmeden durmalı. Çevir; pişmiş sert yüz üste gelir.",
+    "Diz ve erit: Ateşi kısığa al. Sert yüze domatesi ince sür, kenarda bir parmak boşluk bırak. Mozzarellayı dağıt, edamameyi aralarına serp. Kapağı kapat, 2 dakika tut. Peynir eriyince kapağı aç, 1 dakika daha beklet; kapağın altındaki buhar uçar, taban yeniden sertleşir.",
+    "Rokayla bitir: Pizzayı spatulayla tahtaya kaydır. Rokayı {limon-suyu:5} limon suyuyla ovmadan karıştırıp üstüne yay. Büyük bıçakla bastırarak dörde kes, taban çıtırken elinle ye."
+  ],
+  "puf": [
+    "Lavaş ince olduğu için saniyeler içinde yanar. Ateşi yükseltmek yerine kısıkta bekle, altını iki kez kaldırıp bak.",
+    "Taban yumuşak kaldıysa üstündekiler suludur. Kapağı açıp kısık ateşte 1–2 dakika daha tut, yeniden sertleşir.",
+    "Lavaş hamur gibi şişerse çatalla iki üç yerinden del. Balon yapan yerin altı tavaya değmez ve kızarmaz.",
+    "Kurulmuş pizza saklanmaz, 10 dakikada yumuşar. Kızarmış edamameyi önceden yapıp kapaklı kapta dolapta 3 gün tutabilirsin."
   ]
 }

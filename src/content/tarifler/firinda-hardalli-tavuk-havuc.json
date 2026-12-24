@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Havucu soy, yarım parmak kalınlığında çubuklar kes; ince çubuk çabuk pişer.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Havucu kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ayarla: Fırını alt-üst ayarda 200 dereceye getir (fanlıysa 180), rafı ortaya al. Tepsiye pişirme kâğıdı ser. Isınana kadar 10–12 dakikan var; önce havucu, sonra tavuğu hazırla.",
+    "Havucu çubuk kes: {havuc} havucu soy, uçlarını at. Önce 6 cm'lik boylara böl, sonra her birini boyuna 1 cm kalınlığında çubuklar yap. Kalın kalan parça tavuk piştiğinde hâlâ sert olur. Kurula, {zeytinyagi:4} zeytinyağı ve {tuz:1} tuzla karıştır.",
+    "Havucu fırına ver: Çubukları tepsiye aralıklı, tek sıra yay. Fırın ısınınca 10 dakika tek başına pişir. Havuç, göğüs etinden çok daha geç yumuşar; birlikte girerse ya havuç sert kalır ya et kurur.",
+    "Tavuğu doğra: Havuç pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu çırp, bula: Bir kapta {hardal} hardal, {bal} bal, {zeytinyagi:5} zeytinyağı, {karabiber} karabiber ve {tuz:1} tuzu çırp. Tavuğu at, hardal her küpü ince bir kat sarana kadar çevir. Hemen pişecek, bekletme.",
+    "Birlikte pişir: Tepsiyi çıkar, havuçları çevirip kenarlara it. Tavukları ortaya aralıklı diz. 8 dakika pişir, tavuğu çevir, 7–8 dakika daha pişir. Sos parlak bir kabuk gibi olmalı, havucun uçları kıvrılıp koyulaşmalı.",
+    "Pişmeyi dene: En iri küpü ortadan kes; içi bembeyaz, akan suyu berrak olmalı (74 °C). Havuca çatal batır, hafif bir dirençle girmeli. Eksikse 2 dakika daha tut. 2 dakika dinlendir, havucu tabağa yay, tavuğu üstüne koy."
+  ],
+  "puf": [
+    "Göğüs eti yağsızdır, 74 dereceyi geçince hızla kurur. Süreyi uzatmadan önce mutlaka bir küpü kesip bak.",
+    "Havuç hâlâ sertse tavuğu tabağa al, havucu tek başına 5 dakika daha pişir. Tavuk tabakta kendi sıcağıyla sulu kalır.",
+    "Taneli hardal da olur, düz hardal da. Taneli olan daha az tutunur, dizerken kaşıkla üstüne koy.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Tavada kapağı kapalı, bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

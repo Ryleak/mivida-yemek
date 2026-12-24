@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -36,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Yulafı rondoda ince toz haline getir. Kabartma tozu ve kahveyle karıştır.",
-    "Yumurta, yoğurt ve balı ayrı kapta çırpıp yulafa ekle. Hamuru 3 dakika beklet, yulaf suyu çeksin.",
-    "Tavayı orta-kısık ateşte ısıtıp tereyağını ince sür. Hamuru iki kaşıklık daireler halinde dök.",
-    "Üstünde göz göz delikler açılınca çevir, 1-2 dakika daha pişir. Ortasına batırdığın kürdan kuru çıkmalı."
+    "Yulafı öğüt: {yulaf} yulafı rondoda 30–40 saniye çek, ince toz olsun. {turk-kahvesi} Türk kahvesini ve {kabartma-tozu} kabartma tozunu ekle, 5 saniye daha çevir. Kabartma tozu şimdi dağılırsa pankekin bir yeri kabarıp öbür yeri yassı kalmaz.",
+    "Islakları çırp: Geniş bir kapta {yumurta} yumurtayı, {yogurt} yoğurdu ve {bal} balı çatalla 30 saniye çırp. Yoğurt pütürü kalmasın. Bal dipte toplanır, çatalı kabın tabanında gezdir.",
+    "Birleştir, beklet: Yulaflı karışımı ıslak karışıma dök, kuru yer kalmayana kadar 15–20 kez çevir ve bırak. Hamuru 3 dakika beklet; yulaf suyu çeker, üstünde küçük kabarcıklar belirir. Kaşıktan ağır akmalı, çok koyuysa 1 yemek kaşığı su kat.",
+    "Tavayı ısıt: Hamur beklerken 28 cm'lik yapışmaz tavayı kısık-orta ateşte 2 dakika ısıt. {tereyagi:1.5} tereyağını koy, erir erimez katlanmış kâğıt havluyla tabana yay. Hemen kahverengiye dönüyorsa ateş yüksektir, kıs.",
+    "İlk üçünü dök: Hamurdan ikişer yemek kaşığı alıp 8 cm'lik üç yuvarlak dök. 2–2,5 dakika oynatma. Hamur kahveden zaten koyu renklidir, pişmeyi renkten anlayamazsın; üstte açılan ve kapanmayan deliklere bak.",
+    "Çevir: Spatulayı tümüyle altına sok, bir kerede çevir. Öteki yüzü 1–2 dakika pişir, üstünden bastırma; içindeki hava kaçar. Ortasına batırdığın kürdan kuru çıkmalı.",
+    "Kalanı pişir, sun: Tavaya {tereyagi:1.5} tereyağını sür, kalan hamurla üç pankek daha pişir. Tava artık sıcak olduğu için ilk yüze 2 dakika yeter. Altısını tabağa üst üste diz, içleri ılıkken ye; balı hamurdadır, üstüne bir şey gerekmez."
+  ],
+  "puf": [
+    "Hamuru uzun çırpma ve hazırlayıp bekletme. Kabartma tozu ıslanınca çalışmaya başlar, 10 dakika sonra gücü azalır.",
+    "Türk kahvesi toz gibi ince çekildiği için hamurda erimiş gibi durur. İri çekilmiş filtre kahve koyarsan dişe kum gibi gelir.",
+    "Dışı koyulaşıp içi ıslak kaldıysa pankekleri kapaklı tavada, ocağın en kısığında 2 dakika tut.",
+    "Kahvenin uykunu kaçırıyorsa öğleden sonra yapma. Soğuyanı kapaklı kapta dolapta 2 gün tut, kısık ateşte her yüzünü 1 dakika ısıt."
   ]
 }

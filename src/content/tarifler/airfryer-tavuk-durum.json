@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer tavuk dürüm",
   "ozet": "Dışarıdan söyleme.",
-  "sure": 20,
+  "sure": 21,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,11 +37,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu parmak kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Biberi ve soğanı ince şerit doğra.",
-    "Tavuk, sebze, yağ, toz biber ve tuzu bir kapta karıştır.",
-    "Airfryer'ı 195 derecede ısıt, karışımı yay, 14 dakika pişir, yarısında salla.",
-    "En kalın şeridi kes: içi beyaz olmalı.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Yoğurdu sür, tavuğu diz, altını içe katla, sıkıca sar."
+    "Sebzeyi doğra: {biber} yeşil biberi yıka, çekirdeğini çıkar, 1 cm eninde şerit yap. {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes; daha ince soğan sepette kururken yanar. İkisini kâğıt havluyla kurula.",
+    "Tavuğu şerit kes: Airfryer'ı boş olarak 195 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında, parmak boyunda şeritler kes. Life dik kesilen et dürümden ısırınca kolay kopar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla karıştır: Geniş bir kapta tavuğu, biberi ve soğanı {zeytinyagi} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {tuz:3.5} tuz ve {karabiber:1} karabiberle karıştır. Her şerit kırmızıya boyansın. Bekletmen gerekmez, hemen pişir.",
+    "Sepete yay: Önce tavuğu sepete aralıklı yay, sebzeyi boşluklara ve üste dağıt. Et iki kat oluyorsa iki seferde pişir; üst üste gelen şerit haşlanır.",
+    "Pişir: 195 derecede 6 dakika pişir. Sepeti çek, şeritleri maşayla ayırıp çevir, sebzeyi karıştır, 4–5 dakika daha pişir. Tavuğun kenarı kızarmalı, soğan yumuşayıp uçları kahverengileşmeli.",
+    "Yoğurdu hazırla: Bu sırada {yogurt} yoğurdu {tuz:0.5} tuzla çırp. Dolaptan yeni çıkan yoğurt koyudur, 1 dakika çırpınca sürülür kıvama gelir. Üstünde su birikmişse çırpmadan önce dök; sulu yoğurt lavaşı yırtar.",
+    "Kontrol et, dinlendir: En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tavuğu geniş tabağa yayıp 2 dakika beklet. Bu sırada airfryer'ı kapat, {lavas} lavaşı katlayıp sıcak sepette 1 dakika tut; yumuşar, sararken kırılmaz.",
+    "Sar: Lavaşı ser, ortasına yoğurdu uzunlamasına sür, kenarlarda üç parmak boşluk bırak. Tavuğu ve sebzeyi yoğurdun üstüne diz. Alt ucu içe katla, yanı sıkıca çekip yuvarla. Birleşen yeri alta koy, 1 dakika beklet, ortadan çapraz kes."
+  ],
+  "puf": [
+    "Yoğurdu lavaşın her yerine sürme. Kenara taşan yoğurt dürümün yapışmasını önler, ilk ısırıkta açılır.",
+    "Daha kıtır istersen sardığın dürümü birleşen yeri altta olacak biçimde sepete koy, 180 derecede 2 dakika tut.",
+    "Toz biber yağsız kalırsa fanın önünde kavrulup acılaşır. Karıştırırken kuru toz görünmesin.",
+    "Artan tavuğu yoğurtsuz ve lavaşsız, kapaklı kapta dolapta 3 gün sakla. Tavada orta ateşte 3 dakikada ısıt, o zaman sar."
   ]
 }

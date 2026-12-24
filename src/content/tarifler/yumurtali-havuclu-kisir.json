@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde yumurta.",
-  "sure": 19,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, yumurta şeritlerini üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Isıtıcıda su kaynat. {ince-bulgur} ince bulguru yıkamadan geniş bir kâseye koy, {tuz:1} tuzla karıştır. {su:60} kaynar suyu gezdirerek dök, bir kez çevir, üstünü tabakla kapat. 12 dakika beklet; bu sürede öbür işler biter.",
+    "Sebzeleri doğra: {havuc} havucu soyup rendenin iri gözünde rendele. {salatalik} salatalığı yıka, kabuğuyla yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, kalın saplarını ayırıp ince kıy.",
+    "Yumurtayı çırp: {yumurta} yumurtayı dolaptan çıkarıp bir kâseye kır. {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 1 dakika, beyaz ipler kaybolup üstü köpürene kadar çırp; ayrı kalan beyaz tavada lastik gibi olur.",
+    "Omleti başlat: 24 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 1 dakika ısıt, ateşi orta-kısığa indir. {zeytinyagi} zeytinyağını koyup kâğıt havluyla tabana ve kenara yay. Yumurtayı dök. İlk 1 dakika kenarını spatulayla ortaya it, sıvı kısım boşalan yere aksın.",
+    "Kapakla pişir: Üstünü düzelt, kapağı kapat, orta-kısık ateşte 3–4 dakika pişir. Kapağın buharı üst yüzü de pişirir, ters çevirmen gerekmez. Ortasına parmağınla dokun; akışkan yer kalmamalı, hafifçe yaylanmalı (71 °C). Altı koyulaşmaya başladıysa ateşi kıs.",
+    "Şerit kes: Omleti tahtaya kaydır, 2 dakika beklet. Sıcakken kesersen dağılır, bekleyince toparlanır. Rulo yap, parmak kalınlığında dilimle ve şeritleri aç.",
+    "Salçayı pişir: Boşalan tavayı kısık ateşe al. {domates-salcasi} domates salçasını ve {su:15} sıcak suyu koy, kaşığın tersiyle ezip 1 dakika çevir. Rengi koyulaşınca ocağı kapat; çiğ salça kısırda ekşi ve ağır kalır.",
+    "Kısırı kar, tabağa al: Bulguru çatalla kabart, salçayı ve {nar-eksisi} nar ekşisini ekle, taneler aynı renge gelene kadar karıştır. Sertse 1 kaşık sıcak suyla 3 dakika daha kapat. Ilıyınca havucu, salatalığı ve maydanozu kat. Tabağa yay, yumurta şeritlerini üstüne dağıt."
+  ],
+  "puf": [
+    "Omlet kuru ve delikli olduysa ateş yüksekti. Yumurta kısık ateşte yumuşak kalır, 1 dakika uzasa da bir şey kaybetmez.",
+    "Hazır kutu yumurta beyazı kullanabilirsin. Beyazı kendin ayırdıysan sarıları kapaklı kapta dolaba koy, 2 gün içinde kullan.",
+    "Şeritleri kısırla karıştırıp yoğurma, ezilip kaybolur. En son koy, yerken çatalla al.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur, soğuk yenir. Oda sıcaklığında 2 saatten uzun bekleyen yumurtayı yeme."
   ]
 }

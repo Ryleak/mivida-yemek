@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Patlıcanı alacalı soy, 2 cm'lik küpler doğra, tuzlayıp 10 dakika beklet. Yıkayıp sıkarak kurula; acısı gider.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patlıcanı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Köfteleri ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Patlıcanı tuzla: {patlican} patlıcanı yıka, kabuğunu bir şerit soyup bir şerit bırakarak alacalı soy. 2 cm'lik küpler doğra. Süzgeçte {tuz:3} tuzla karıştır, tezgâhta 10 dakika beklet. Tuz patlıcanın suyunu alır; patlıcan sonra daha iyi kızarır, yağı da sünger gibi emmez.",
+    "Fırını ısıt: Patlıcan beklerken fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {kirmizi-toz-biber:2} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu, {tuz:1.5} tuzu, {karabiber:0.5} karabiberi ve {su:15} soğuk suyu ekle. 2–3 dakika, harç eline yapışana kadar yoğur. Yağsız kıyma çabuk kurur; bu bir kaşık su köftenin içini yumuşak tutar.",
+    "Köfteleri yap: Elini ıslat, harcı 5 eşit parçaya böl ve 1,5 cm kalınlığında yassı köfteler yap. Ortalarına parmağınla hafif çukur bas; pişerken top gibi kabarmazlar. Tabağa diz, sırası gelene kadar dolapta tut. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Patlıcanı fırına ver: Patlıcanı sudan geçir, avuç avuç sık, kâğıt havluyla kurula. {zeytinyagi:7} zeytinyağıyla harmanla, tepsiye tek sıra yay. 10 dakika pişir; kenarları büzüşmeye başlar. Köfteden geç yumuşadığı için önce girer.",
+    "Köfteleri ekle: {zeytinyagi:4} zeytinyağını {kirmizi-toz-biber:1} kırmızı toz biberle karıştır, köftelerin iki yüzüne sür. Tepsiyi çıkar, patlıcanı karıştırıp bir yana topla, köfteleri boş yere aralıklı diz. 8 dakika pişir, köfteleri çevir, 7 dakika daha pişir.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan kes; içinde pembelik kalmamalı (71 °C). Patlıcan çatalla bastırınca ezilmeli, kenarları kahverengi olmalı. Olmayan varsa 3 dakika daha tut. Tepside 2 dakika dinlendir. Patlıcanı tabağa yay, köfteleri üstüne koy, tepsideki biberli yağı gezdir."
+  ],
+  "puf": [
+    "Patlıcan solgun ve sulu kaldıysa tepsi kalabalıktır ya da iyi sıkılmamıştır. Köfteleri al, patlıcanı tek başına 5 dakika daha tut.",
+    "Tuzlanan patlıcanı sudan geçirmeyi unutma; üstünde kalan tuz yemeği yenmez hâle getirir. Bu yüzden sonradan tuz da eklenmez.",
+    "Toz biberi köftenin üstüne kuru serpme; yağla karışmadan fırına giren biber kararır ve acılaşır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında 8 dakikada ya da kapaklı tavada, dumanı tütene kadar ısıt."
   ]
 }

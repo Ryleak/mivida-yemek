@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Ton balığını süz, çatalla ufala.",
-    "Salatalığı minik küp doğra, dereotunu ince kıy.",
-    "Balık, salatalık, dereotu, limon, yağ ve bir tutam tuzu karıştır.",
-    "Karabuğday patlaklarının üstüne yemeden hemen önce paylaştır; beklerse yumuşar."
+    "Balığı süz: Konserve ton balığını süzgece dök, çatalın tersiyle üç dört kez bastır. Süzülmüş {ton-baligi} ton balığı lazım. Patlak nemi anında çeker; iyi süzülmeyen balık onu birkaç dakikada yumuşatır.",
+    "Salatalığı kurut: {salatalik} salatalığı yıka, uzunlamasına dörde böl, sulu çekirdekli ortasını bıçakla sıyır. Kalanını yarım santimlik küp doğra, kâğıt havluya alıp hafifçe sık. Kabuğunu soyma, kıtırlığı oradan gelir.",
+    "Dereotunu kıy: {dereotu} dereotunu yıka, kâğıt havluyla kurula, kalın saplarını at. İnce yapraklarını üst üste toplayıp bıçakla kıy.",
+    "Harcı karıştır: Bir kapta {limon-suyu} limon suyunu, {zeytinyagi} zeytinyağını, {tuz:0.3} tuzu ve {karabiber:0.3} karabiberi çatalla çırp. Ton balığını ekleyip iri iri dağıt, salatalığı ve dereotunu kat, iki kez çevir. Kabın dibinde sıvı biriktiyse süzgeçten geçir.",
+    "Üstüne paylaştır: {karabugday-patlagi} karabuğday patlağını tabağa yan yana diz. Harcı kaşıkla ortalarına koy, 1 cm'lik kenar boş kalsın. Kaşığı bastırma, patlak kolay kırılır.",
+    "Hemen ye: Patlaklar 5 dakika içinde yumuşamaya başlar. Hepsini birden donatmak yerine üçer üçer hazırlarsan sonuncusu da çıtır olur. Elinle tutup alttan destekleyerek ye."
+  ],
+  "puf": [
+    "Patlak paketten çıktığında çıtır değilse nem almıştır. Kuru tavada orta ateşte yüzünü 30 saniye ısıt, soğuyunca sertleşir.",
+    "Limonun hepsi harca girer, patlağın üstüne ayrıca sıkılmaz. Doğrudan değen limon suyu patlağı o noktadan eritir.",
+    "Açtığın paketin ağzını mandalla kapat, kuru dolapta tut. Buzdolabına koyma, orada nem alır.",
+    "Yanında götüreceksen harcı kapaklı kapta soğuk çantada, patlakları kendi paketinde taşı."
   ]
 }

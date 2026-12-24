@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer lorlu yumurtalı pizza",
   "ozet": "Tek kişilik, hızlı.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -25,10 +25,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi ince halkalar halinde dilimle.",
-    "Lavaşı hazneye çanak gibi yerleştir; kenarları yukarı kalksın ki yumurta akmasın.",
-    "Loru tabana yay, ortasında iki çukur aç, yumurtaları bu çukurlara kır.",
-    "Domatesi kenarlara diz, tuz, karabiber ve istersen kekik serp.",
-    "175 derecede 9 dakika pişir. Yumurtanın akı ve sarısı tamamen katılaşmış olmalı; değilse 2 dakika daha tut."
+    "Cihazı ısıt, domatesi kes: Airfryer'ı boş olarak 175 derecede 3 dakika çalıştır. {domates} domatesi yıka, 3–4 mm inceliğinde yuvarlak dilimle. Dilimleri kâğıt havluya ser, üstüne de bastır; domatesin suyu lavaşı hamurlaştırır.",
+    "Lor harcını karıştır: {lor} loru suyu varsa süz, kâsede çatalla ez. {yumurta:1} yumurtayı, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle, sürülecek kadar yumuşayana dek karıştır. İçindeki yumurta pişince loru tutar, dilimi elle kaldırabilirsin.",
+    "Lavaşı doldur: {lavas} lavaşı düz bir tabağa koy; sepetten büyükse kenarlarını içe katla. Lor harcını yarım santim kalınlığında yay, kenarda bir parmak boşluk bırak. Harcı dışa doğru iterek çevrede alçak bir set yap, ortada yumurtanın sığacağı bir çukur aç.",
+    "Domatesi ve yumurtayı koy: Domatesleri setin üstüne diz. Lavaşı tabaktan kaydırarak sıcak sepete al, boş koyma; dolgunun ağırlığı onu fanda tutar. {yumurta:1} yumurtayı önce bir bardağa kır, sonra yavaşça çukura dök. Böylece kabuk düşmez, sarısı dağılmaz.",
+    "Pişir: 175 derecede 9–10 dakika pişir. 6. dakikada bak: lavaşın kenarı koyu kahverengiye dönüyorsa ısıyı 160 dereceye indir. Isıyı baştan yükseltme; lavaş yanar, yumurta çiğ kalır.",
+    "Kontrol et: Yumurtanın akı tümüyle beyaz ve sıkı olmalı, sepeti sallayınca titrememeli. Sarısının üstü mat, içi koyulaşmış olmalı. Ak hâlâ saydamsa 2 dakika daha tut. Lor kenarda hafif sararmış, dokununca sert olmalı.",
+    "Dinlendir, dilimle: Pizzayı geniş spatulayla tabağa al, 1 dakika beklet; lor biraz daha tutar, keserken akmaz. Dörde böl. Tuzuna bak; lor tuzsuzsa üstüne bir tutam tuz ve karabiber serpebilirsin."
+  ],
+  "puf": [
+    "Yumurtanın biri lora karışır, biri ortaya kırılır. İkisini de ince lorun üstüne kırarsan ak kenardan sepete akar.",
+    "Tabanı daha çıtır istersen pişen pizzayı tabağa alma, boş ve kapalı cihazda 1 dakika daha beklet.",
+    "Lor çok suluysa tülbentte 5 dakika süzdür. Sulu lor lavaşın ortasını yumuşatır, dilim elinde bükülür.",
+    "Bekletme, lavaş 10 dakikada yumuşar. Artanı kapaklı kapta dolapta 1 gün tut, 170 derecede 3–4 dakika, dumanı tütene kadar ısıt."
   ]
 }

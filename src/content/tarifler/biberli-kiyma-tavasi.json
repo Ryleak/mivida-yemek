@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince, biberleri şerit, domatesi küçük küp doğra.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt. Yağı ve kıymayı koy, yay, 2 dakika dokunma; altı kızarınca ezerek 3 dakika kavur.",
-    "Soğanı ve biberleri ekle, 4 dakika çevir. Biberler yumuşasın ama dağılmasın.",
-    "Domatesi, tuzu ve pul biberi ekle, 4 dakika, domates suyunu salıp koyulaşana kadar pişir."
+    "Soğanı doğra, tavayı ısıt: {sogan} soğanı soy, yarım santimden küçük küp doğra. Bitirmene yakın 28 cm'lik geniş tavayı orta-yüksek ateşe koy, 2 dakika ısınsın. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını ekle.",
+    "Kıymayı yay: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya koy, bastırıp tek kat yay. 3 dakika hiç dokunma; altı kahverengi bir kabuk tutsun. Sürekli karıştırılan kıyma su salar, haşlanır. Elini sıcak, köpüklü suyla yıka.",
+    "Biberleri kes: Kıyma kızarırken {biber} yeşil biberin ve {kapya-biber} kapya biberin sapını, çekirdeğini ayır. İkisini de yarım santim kalınlığında, 5 cm boyunda şerit kes. İnce şerit, kıyma kurumadan yumuşar.",
+    "Kıymayı ufala: Kabuk tutan kıymayı spatulayla çevir, 1 cm'den ufak parçalara ayır. 2 dakika daha kavur. Pembe yer kalmasın, dipte biriken su uçsun.",
+    "Soğanı ve biberi ekle: Soğanı ve biber şeritlerini kat, ateş orta-yüksekte kalsın. 4 dakika, dakikada bir karıştır. Soğanın kenarları saydamlaşmalı, biber eğilmeli ama hâlâ diri durmalı. Bu arada {domates} domatesi 1 cm'lik küp doğra.",
+    "Domatesle bitir: Domatesi suyuyla, {tuz:4} tuzu ve {pul-biber} pul biberi ekle. 3–4 dakika açıkta pişir, dipteki kahverengi tortuyu kazı. Domatesin köşeleri ezilip sosu kıymayı sarınca hazırdır; kaşıkla açtığın yol hemen suyla dolmamalı.",
+    "Kontrol et, tabağa al: En iri kıyma parçasını ez; içinde pembelik olmamalı (71 °C). Tadına bak, tuzu eksikse şimdi tamamla. Ocağı kapat, 1 dakika beklet; sos biraz daha koyulaşır. Tavanın dibindeki sosla birlikte tabağa al."
+  ],
+  "puf": [
+    "Tuzu domatesle birlikte at. Baştan tuzlanan kıyma ve biber su bırakır, tava kızartmaz, haşlar.",
+    "Domates kışlıksa ve suyu çıkmıyorsa 3 kaşık sıcak su ekle; dipteki tat çözülür, kıyma kuru kalmaz.",
+    "Yemek sulu kaldıysa ateşi yükselt, kapağı kapatma, 1–2 dakika daha kaynat. Karıştırmayı azaltırsan su daha çabuk uçar.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Pesto tadında tavuk",
-  "ozet": "Yeşil soslu.",
+  "ozet": "Cevizli, parmesanlı yeşil sosla.",
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -22,16 +23,27 @@
       "miktar": 20
     },
     {
+      "urun": "sarimsak",
+      "miktar": 3
+    },
+    {
       "urun": "zeytinyagi",
       "miktar": 15
     }
   ],
   "adimlar": [
-    "Yeşilliği yıka, iyice kurula.",
-    "Yeşillik, ceviz, rendelenmiş parmesan, yağın çoğu, bir tutam tuz ve 2 kaşık suyu blenderda koyu sos olana kadar çek.",
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavada kalan yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 3-4 dakika daha pişir. Tuzla.",
-    "Bir parçayı kes: içi bembeyaz olmalı.",
-    "Ocaktan al, sosu ekle, karıştır; sosu ocakta pişirirsen rengi kararır. Makarna ya da salatayla ye."
+    "Yeşilliği hazırla: {yesillik} yeşilliği soğuk suda yıka, bezle sıkıca kurula, kalın saplarını ayır. İnce yapraklı ve kokulu olanı seç, sert yapraklı sosu lifli yapar. Islak yaprak sosu sulandırır, rengini de soldurur.",
+    "Sosu çek: Yeşilliği, {ceviz} cevizi, {sarimsak} sarımsağı ve küçük parçalara böldüğün {parmesan} parmesanı rondoya koy. {zeytinyagi:10} zeytinyağını ve {su:30} soğuk suyu ekle. Kısa kısa basarak 30–40 saniye çek, kenara sıçrayanı kaşıkla indir. Sos kaşıktan ağır ağır akan, hafif pütürlü bir kıvamda olmalı.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik küpler doğra, {tuz:3} tuzu ve {karabiber:0.5} karabiberi serpip karıştır. Parmesan da tuzludur, daha fazlasını koyma. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su değince cızırdayıp kaçsın. {zeytinyagi:5} zeytinyağını koy, tabana yay, dalgalanmasını bekle.",
+    "Tavuğu pişir: Küpleri tek sıra, aralıklı yay, 3 dakika oynatma. Altı altın rengi olunca maşayla çevir, 4–5 dakika daha, her yüzü renk alana kadar pişir. Bu yemekte sos sonradan ısıtılmaz, tavuk tavada tamamen pişmeli.",
+    "Piştiğini anla: En iri küpü ortadan kes; içi bembeyaz, akan suyu berrak olmalı (74 °C). Pembeyse ateşi orta-kısığa indir, kapağı kapat, 2 dakika daha tut.",
+    "Sosu ocağın dışında kat: Tavayı ocaktan al, 1 dakika bekle; cızırtı dinsin. Sosu dök, kaşıkla çevir. Tavanın kalan ısısı onu ılıtır, rengi yeşil kalır. Koyu geldiyse 1–2 kaşık sıcak su kat. İki tabağa böl, tavada kalan sosu sıyırıp üstüne koy, bekletmeden ye."
+  ],
+  "puf": [
+    "Sosu ateşte kaynatırsan yeşili haki renge döner, parmesan topaklanır. Kararan sos yenir ama kokusu gider.",
+    "Rondo uzun çalışırsa ısınır, yeşillik acılaşır. Kısa basışlarla çek, arada dur.",
+    "Rondon yoksa yeşilliği, cevizi ve sarımsağı bıçakla çok ince kıy, rendelenmiş parmesan ve yağla ez. Sos daha pütürlü olur, tadı aynıdır.",
+    "Saklama: Sosu kavanoza koy, üstünü ince bir yağ tabakasıyla kapat, dolapta 3 gün durur. Tavuğu ayrı sakla ve dumanı tütene kadar ısıt; sosu sonra ekle."
   ]
 }

@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Kuşkonmazı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Karidesi ve kuşkonmazı sepete tek sıra yay; üst üste gelirse kızarmaz. 8 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Tabağa al, sıcak ye."
+    "Kuşkonmazı hazırla: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {kuskonmaz} kuşkonmazı yıka, her dalı iki ucundan büküp sert dibini kırıp at. Kalanı 4 cm'lik parçalara kes; karidesle aynı boyda olunca sepette birlikte karışır. Kâğıt havluyla kurula.",
+    "Karidesi kurula: {karides} ayıklanmış karidesi donuksa bir gece önceden dolapta çözdür, unuttuysan kapalı poşette soğuk suda 20 dakika tut. Süz, iki kat kâğıt havlu arasında bastırarak kurula. Sırtında siyah damar varsa bıçak ucuyla çek.",
+    "Kuşkonmazı önce ver: Kuşkonmazı {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır, sepete tek sıra yay. 200 derecede 3 dakika pişir. Rengi parlak yeşile döner. Karides 6 dakikada biter, kuşkonmaz o sürede tek başına yetişmez.",
+    "Karidesi baharatla: Karidesi {zeytinyagi:6} zeytinyağı, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle elinle ov. Limon suyunu şimdi koyma; asit çiğ karidesi daha sepete girmeden sertleştirir. Kuşkonmazın 3 dakikası dolunca hemen pişir.",
+    "Birlikte pişir: Karidesi kuşkonmazın arasına tek kat yay. 200 derecede 3 dakika pişir, sepeti çekip karidesleri maşayla çevir, 2–3 dakika daha pişir.",
+    "Piştiğini anla: Karides dıştan pembe, içten mat beyaz olmalı ve C harfi gibi kıvrılmalı. Halka gibi kapandıysa fazla pişmiştir. Kuşkonmaza çatal girmeli ama parça ısırınca hafif kıtır kalmalı.",
+    "Limonla bitir: Hepsini tabağa al, sıcakken {limon-suyu} limon suyunu üstüne gezdir ve bir kez karıştır. Limon, tabaktaki yağla birleşip ince bir sos olur."
+  ],
+  "puf": [
+    "Kuşkonmazların başparmak kalınlığındaysa ön pişirmeyi 5 dakikaya çıkar; kurşun kalem kadar inceyse karidesle aynı anda koy.",
+    "Tabakta su birikiyorsa karides iyi kurulanmamıştır. Sepeti boşalt, suyu dök, 1 dakika daha 200 derecede çalıştır.",
+    "Kekiği parmaklarının arasında ovarak kat. Yağın içinde kalan kekik yanmaz, üste serpilen kuru kekik savrulur.",
+    "Saklama: Karides ısınınca sertleşir. Artanı kapaklı kapta dolaba koy, ertesi gün soğuk ye."
   ]
 }

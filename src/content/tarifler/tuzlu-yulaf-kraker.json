@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt.",
-    "Yulafı robotta toz kıvamına gelene kadar çek.",
-    "Yulaf ununu yumurta, yağ, susam, çörek otu, tuz ve 2-3 kaşık suyla yoğur; ele yapışmayan bir hamur olsun.",
-    "Hamuru iki pişirme kâğıdı arasına koy, oklavayla 2-3 mm kalınlığında aç; ne kadar ince, o kadar çıtır.",
-    "Üstteki kâğıdı al, bıçakla kareler çiz, alttaki kâğıtla tepsiye kaydır.",
-    "18 dakika, kenarları kızarıp kuruyana kadar pişir. Soğuyunca çizgilerden kır; kapalı kapta 1 hafta durur."
+    "Fırını ısıt: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. Fırın tepsisi boyunda iki parça pişirme kâğıdı kes; hamur bunların arasında açılacak.",
+    "Yulafı toz et: {yulaf} yulafı mutfak robotuna koy, 40–60 saniye çalıştır. Parmağına alınca ince kum gibi olmalı, bütün pul kalmamalı. İri kalan yulaf hamuru tutmaz, kraker açılırken yırtılır.",
+    "Hamuru yoğur: Toz yulafı geniş bir kaba al, {susam} susamı, {corek-otu} çörek otunu ve {tuz:3} tuzu karıştır. {yumurta} yumurtayı, {zeytinyagi} zeytinyağını ve {su:30} suyu ekle. 1 dakika elinle yoğur, top yap. 3 dakika beklet; yulaf suyu çeker, yapışması azalır. Hâlâ dağılıyorsa 1 tatlı kaşığı su daha kat.",
+    "İnce aç: Hamuru iki kâğıdın arasına koy, önce avucunla yassılt. Oklavayla ortadan kenara doğru 2–3 mm kalınlığında, 30x35 cm kadar aç. Kenarları ortadan ince bırakma, önce onlar yanar. Üstteki kâğıdı yavaşça sıyır.",
+    "Çiz ve del: Bıçakla 4 cm'lik kareler çiz, kâğıdı kesmeden hamuru dibine kadar ayır. Her kareye çatalla bir kez bas; delikten buhar çıkar, kraker balon gibi kabarmaz. Kâğıdı kenarından tutup hamurla birlikte tepsiye kaydır.",
+    "Pişir: Orta rafta 180 derecede 16–18 dakika pişir. 10. dakikada tepsiyi önü arkaya gelecek biçimde çevir. Kenarlar altın rengi, ortası kuru ve mat olmalı; parmağınla bastırınca esnemezse pişmiştir. Dıştaki kareler erken kızarırsa onları al, ortadakileri 3 dakika daha tut.",
+    "Soğut, kır: Kâğıdı krakerlerle birlikte tepsiden tel ızgaraya kaydır, 3–4 dakika beklet. Sıcakken hafif yumuşaktır, soğudukça sertleşir. Çizgilerden kır; ortadan gelen bir parça çıt diye kırılıyorsa tamamdır."
+  ],
+  "puf": [
+    "Çıtırlığı kalınlık belirler. Yarım santim açarsan dışı sertleşir, içi hamur kalır; kraker gibi kırılmaz.",
+    "Soğuduğu hâlde yumuşak kaldıysa içinde nem vardır. 150 derece fırında 5 dakika daha kurut, yine tel üstünde soğut.",
+    "Robotun yoksa yulafı blenderde iki seferde çek. Hazne dolu olursa üstteki pullar bıçağa inmez.",
+    "Saklama: Tam soğumadan kaba koyma, buharı krakeri yumuşatır. Kapalı kapta, tezgâhta 1 hafta çıtır kalır."
   ]
 }

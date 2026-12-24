@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -35,11 +36,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu streç arasında 1,5 cm kalınlığa döv, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavayı orta ateşte 2 dakika ısıt, birkaç damla yağ koy. Tavuğu iki yüzü 6'şar dakika pişir, oynatma.",
-    "En kalın yerini kes: içi bembeyaz olmalı. 3 dakika dinlendir, dilimle.",
-    "Hardal, bal, kalan yağ, limon suyu ve tuzu çatalla çırp.",
-    "Yeşilliği yıka, iyice kurula; domatesi doğra.",
-    "Yeşillik ve domatesi sosla harmanla, tavuğu üstüne diz."
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. İki parça olacak biçimde böl. Üstüne streç film ört, küçük bir tencerenin tabanıyla kalın ucundan başlayarak 1,5 cm kalınlığa kadar döv. Eşit kalınlıktaki parça her yerinde aynı anda pişer, ince ucu kurumaz.",
+    "Tuzla ve tahtayı yıka: Tavuğun iki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp, elinle ov. Bekletmen gerekmiyor. Tahtayı, tencerenin tabanını ve ellerini sıcak, köpüklü suyla yıka; aynı tahtada birazdan çiğ yenecek sebze doğrayacaksın.",
+    "Tavayı kızdır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa {zeytinyagi:4} zeytinyağını koy, tavayı eğip tabana yay. 20 saniyede yağ dalgalanır, tavuğu o anda koy.",
+    "Tavuğu pişir: Parçaları aralarında boşluk bırakarak koy, 5–6 dakika oynatma. Altı altın rengi olup kenarları beyazlayınca maşayla çevir, öteki yüzü 5 dakika pişir. En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembelik varsa ateşi kıs, kapağı kapat, 2 dakika daha tut.",
+    "Yeşilliği hazırla: Tavuk pişerken {yesillik} yeşilliği bol soğuk suda iki kez yıka, süz ve temiz bezle kurula. Islak yaprak sosu tutmaz, sos tabağın dibine iner. Yaprakları 4–5 cm'lik parçalara kopar. {domates} domatesi yıka, 2 cm'lik küp doğra.",
+    "Sosu çırp: Salata kâsesinin dibine {hardal} hardalı, {bal} balı, {limon-suyu} limon suyunu ve {tuz:0.5} tuzu koy, çatalla karıştır. {zeytinyagi:6} zeytinyağını ince ince akıtırken 20 saniye çırp. Yağ ayrı durmamalı, sos kaşıktan ağır akmalı. Bal dipte topaklandıysa biraz daha çırp.",
+    "Dinlendir ve dilimle: Tavuğu temiz tahtaya al, üstü açık 3 dakika beklet; suyu içine geri çekilir, kesince akıp gitmez. Liflerine dik yönde 1 cm kalınlığında dilimle. Tahtada biriken suyu sosa kat, tavuğun tadını salataya taşır.",
+    "Harmanla ve tabağa al: Yeşilliği ve domatesi sosun üstüne koy, elinle ya da iki kaşıkla dipten yukarı 5–6 kez çevir. İki tabağa böl, tavuk dilimlerini üstüne diz. Yaprak sosla birlikte 10 dakikada söner, hemen ye."
+  ],
+  "puf": [
+    "Balı tavuğa sürme. Bal tavada 1 dakikada yanar, dışı kararır ama içi çiğ kalır; tatlılık sosta dursun.",
+    "Hardalın markası tuzu ve acılığı değiştirir. Sos keskin geldiyse yeşillikle karıştırıp öyle tat, yaprağın üstünde yumuşar.",
+    "Yarına bırakacaksan tavuğu, yeşilliği ve sosu ayrı kapaklı kaplarda dolapta tut. Tavuk 3 gün durur; soğuk da yenir, dilimlemeyi yiyeceğin zamana bırak."
   ]
 }

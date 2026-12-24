@@ -4,6 +4,7 @@
   "sure": 18,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "avokado",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 170 derecede 3 dakika ısıt. Olgun ama sert avokadoyu ikiye böl, çekirdeğini çıkar.",
-    "Çukurları kaşıkla genişlet, çıkan içi limonla ezip ayır. Alttan ince bir dilim kes ki avokado devrilmesin.",
-    "Yarımları sepete sığan küçük bir fırın kabına yan yana sıkıştır. Yumurtaları tek tek çukurlara kır; taşan ak kapta kalır, o da pişer.",
-    "Tuz ve fesleğen serp, 12 dakika pişir. Akı ve sarısı katılaşmamışsa 2 dakika daha tut.",
-    "Pul biberi serp, ezilmiş avokadoyla ye."
+    "Avokadoyu seç ve böl: {avokado} avokadoyu avucunda hafifçe sık; biraz esnemeli ama parmağın iz bırakmamalı. Yıka, kurula. Bıçağı çekirdeğe değene kadar batırıp çepeçevre döndür, iki yarımı ters yönlere burarak ayır. Çekirdeği kaşıkla altından kaldırıp çıkar; bıçak saplamak elini keser.",
+    "Çukuru genişlet: Airfryer'ı 170 derecede boş olarak 3 dakika ısınmaya bırak. Kaşıkla her çukuru 5 cm genişliğe getir, kenarda 1 cm et kalsın. Çıkan içi küçük kâseye koy. Yarımların altından kâğıt inceliğinde bir dilim al, düz otursun; derin kesersen yumurta alttan akar.",
+    "Kaba yerleştir: Sepete sığan küçük, kenarlı bir fırın kabına pişirme kâğıdı ser. Yarımları çukur yüzü üstte, birbirine dayalı koy. Yan yana sıkışınca devrilmezler. Kâğıt, taşan yumurta akının kaba yapışmasını önler.",
+    "Yumurtayı kır: {yumurta} yumurtayı dolaptan çıkar, her birini önce bardağa kır. Bardaktan önce sarıyı çukura kaydır, sonra alabildiği kadar akını dök. Akın bir bölümü kaba taşar; orada pişer, onu da yersin. Üstlerine {tuz:1} tuzu ve {kuru-feslegen} kuru fesleğeni serp.",
+    "Airfryer'da pişir: Kabı eldivenle sepete koy, 170 derecede 12 dakika pişir. Kabı salladığında ak titrememeli, bembeyaz olmalı; sarısının üstü mat görünmeli. Sarının çevresinde şeffaf ak varsa 2 dakika daha tut. Tam katı sarı için toplam 15 dakikayı bul.",
+    "Avokado ezmesini yap: Yumurta pişerken kâsedeki avokado içini çatalla ez. {limon} limonu üstüne sık, {tuz:0.5} tuz at, karıştır. Limon hem tat verir hem avokadonun kararmasını geciktirir.",
+    "Dinlendir ve ver: Kabı eldivenle çıkar, 1 dakika beklet; avokado sıcağı uzun tutar, hemen ısırırsan ağzını yakar. Yarımları geniş kaşıkla tabağa al, {pul-biber} pul biberi serp, avokado ezmesini yanına koy. Kabuğu tabak gibi kullanıp içini kaşıkla."
+  ],
+  "puf": [
+    "Çok yumuşak avokado pişince çöker ve acılaşır. Elinde yalnız öylesi varsa bu yemekte kullanma, ezip çiğ ye.",
+    "Büyük yumurtada ak hep taşar. Küçük boy yumurta seçersen neredeyse tamamı çukura sığar.",
+    "Sarısı pişti, ak hâlâ akışkansa kabın üstünü folyoyla ört, kenarını sık. İki dakikada ak da tutar, sarı kurumaz.",
+    "Saklamaya uygun değildir; ısınan avokado bekleyince kararır ve acılaşır. Yiyeceğin kadar yap."
   ]
 }

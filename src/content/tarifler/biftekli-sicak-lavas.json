@@ -1,7 +1,7 @@
 {
   "ad": "Biftekli sıcak lavaş",
   "ozet": "Et şeritleri ve çıtır havuç, sıcak lavaşta.",
-  "sure": 21,
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,19 @@
     }
   ],
   "adimlar": [
-    "Marulu kurut, havucu rendele. Lavaşı kısa süre tavada ılıtıp temiz örtüde beklet.",
-    "Yağlanmış bütün bifteği orta yüksek ateşte iki yüzü renk alana kadar çevirerek pişir.",
-    "Merkezi 63 °C olduğunda al ve üç dakika dinlendir. Temiz bıçakla ince şeritler kes.",
-    "Lavaşın yarısına kuru yeşillikleri, havucu ve eti koy.",
-    "Önce altını içe katla, yanlardan sıkıca sar. Kapanış yeri aşağıda hafifçe ısıt."
+    "Eti dolaptan çıkar: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta tut; ılınan etin içi ve dışı birlikte pişer. Vaktin yoksa hemen başla, her yüzüne yarım dakika ekle. Et 2 cm kalınlığında tek parça olsun, yıkama.",
+    "Lavaşı ılıt: 26 cm'lik kalın tabanlı tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı kuru tavada her yüzü 10 saniye tut, temiz bir beze sar. Tam buğday lavaş çabuk kurur, bezin içinde nemini korur.",
+    "Bifteği kızart: Eti kâğıt havluyla kurula, {zeytinyagi} zeytinyağını iki yüzüne sür, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Elini sıcak, köpüklü suyla yıka. Ateşi yükselt, eti koy, 3 dakika oynatma. Kahverengi kabuk tutunca çevir, 3–4 dakika daha pişir. En kalın yeri 63 °C olmalı; bastırınca yaylanan et ortası pembe pişmiştir.",
+    "Sebzeyi hazırla: Et kızarırken {marul} marulu yaprak yaprak yıka, silkele, kâğıt havluyla kurula, 2 cm eninde şerit kes. {havuc} havucu soy, rendenin iri yüzüyle rendele. İkisi de kuru olsun, ıslak sebze lavaşı yırtar.",
+    "Dinlendir: Eti temiz tahtaya al, üstüne folyoyu gevşekçe ört, 4 dakika beklet. Hemen kesersen suyu tahtaya akar, dürüm kuru olur.",
+    "Tava suyunu al: Ateşi kıs, tavaya {su:30} sıcak suyu dök, dipteki kahverengi tortuyu kazı, yarım dakika kaynat ve ocağı kapat. Eti liflerine dik yönde yarım santim eninde şerit kes. Şeritleri ve tahtadaki suyu tavaya koy, bir kez çevir. Dürümün sosu budur, başka bir şey sürmüyorsun.",
+    "Sar: Lavaşı aç, marulu alt yarısına, kenarlardan 3 cm boşluk bırakarak yay. Havucu ve et şeritlerini üstüne diz; marul altta kalınca et suyu lavaşa hemen geçmez. Alt kenarı içe katla, iki yanı kapat, sıkarak yuvarla.",
+    "Kapanışı kızart: Tavayı kâğıt havluyla sil, orta ateşe koy. Dürümü kapanış yeri alta gelecek biçimde yerleştir, 1 dakika bastır, öbür yüzünü yarım dakika çevir. Lavaş çıtırlaşıp kendi kendine kapalı durur. Çapraz kes, havuç diriyken ye."
+  ],
+  "puf": [
+    "Bifteği şerit kesip pişirme. Bütün parça kabuk tutar, içi sulu kalır; ince şerit bu kadar yağla kızarmaz, su salar.",
+    "Et bir yandan kabarıp tavadan kalkıyorsa kenarındaki zarı iki yerden çiz, düz oturur.",
+    "Lavaş sararken kırıldıysa ıslak kâğıt havluya sarıp yarım dakika sıcak tavada beklet, yumuşar.",
+    "Saklama: Pişmiş et kapaklı kapta dolapta 3 gün durur. 1 kaşık suyla dumanı tütene kadar ısıtıp dürümü o an sar."
   ]
 }

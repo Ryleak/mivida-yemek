@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde ton balığı.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "ocaksiz",
@@ -49,10 +49,17 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, ton balığını üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Salçalı suyu hazırla: Isıtıcıda su kaynat. {domates-salcasi} domates salçasını bardağa koy, {su:60} kaynar suyu azar azar ekleyip topak kalmayana kadar ez. Ocak açılmadığı için salçayı kaynar su açar; ılık suyla çiğ kokusu kalır.",
+    "Bulguru demle: {ince-bulgur} ince bulguru yıkamadan geniş bir kâseye koy. Sıcak salçalı suyu her yanına gezdirerek dök, bir kez karıştır, üstünü tabakla kapat. 10 dakika açma. Bulgur suyu çekerken rengini de alır, sonradan yoğurmak gerekmez.",
+    "Sebzeleri doğra: Bulgur beklerken {havuc} havucu soyup rendenin iri gözünde rendele. {salatalik} salatalığı kabuğuyla yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, kalın saplarını atıp ince kıy. Islak maydanoz kısırı sulandırır.",
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece al, kaşığın tersiyle 10 saniye bastırıp sıvısını akıt. Çatalla iki üç yerinden ayır, parçalar lokma büyüklüğünde kalsın. {limon-suyu} limon suyunu ve {karabiber} karabiberi üstüne gezdir. Konserve balık pişmiştir, tuzludur; ısıtma, tuz da atma.",
+    "Kısırı kar: Bulguru çatalla kabart; taneler yumuşak ama ayrı olmalı. Sertse 1 kaşık kaynar su serpip 3 dakika daha kapat. {zeytinyagi} zeytinyağını ve {nar-eksisi} nar ekşisini ekleyip karıştır; yağ taneleri birbirinden ayırır. Bulgur ılıyınca havucu, salatalığı ve maydanozu kat.",
+    "Tadına bak, birleştir: Kısırdan bir kaşık al. Tuz eksik gelirse en çok {tuz:0.5} tuz ekle, balığın tuzunu hesaba kat. Kısırı tabağa yay, ton balığını limonlu suyuyla ortasına koy. Çatalla karıştırıp ezme; iri parçalar kısırın içinde kaybolmasın."
+  ],
+  "puf": [
+    "Balığı iyi süzmezsen kısır hem sulanır hem ağır kokar. Sıvısı akmış balık limonu da daha iyi çeker.",
+    "Suyu bulgura ölçmeden dökme. Fazla su sonradan alınmaz, kısır lapa olur; az su ise 1 kaşık kaynar suyla kolayca düzelir.",
+    "Yanında götüreceksen balığı ayrı kapta taşı, yerken üstüne koy. Havuç ve bulgur öğlene kadar diri kalır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur, soğuk yenir. Açılmış konservede kalan balığı da kutusunda bırakma, kapaklı kaba aktar."
   ]
 }

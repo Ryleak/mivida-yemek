@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer bonfile ve kuşkonmaz",
   "ozet": "Özel akşam, tek sepet.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Bonfileyi kurula, hardal, karabiber ve tuzla sıva. Kuşkonmazın odunsu ucunu kır, yağın yarısıyla karıştır.",
-    "Airfryer'ı 200 derecede 4 dakika ısıt. Ete kalan yağı sür, sepete koy, 5 dakika pişir.",
-    "Eti çevir, kuşkonmazı çevresine diz, 5 dakika daha pişir. 3 santim kalın et böyle orta pişer; iyi pişmiş için 3 dakika ekle.",
-    "Eti 4 dakika dinlendir, dilimle, limon sık."
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet. 3 cm kalın et dolaptan çıkıp hemen girerse dışı pişer, ortası soğuk kalır. Beklemeye vaktin yoksa ilk yüze 1 dakika ekle.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. Öbür işleri bu sürede bitireceksin.",
+    "Kuşkonmazı kır: {kuskonmaz} kuşkonmazı yıka, kurula. Her dalı iki ucundan tutup bük; odunsu dip nerede bitiyorsa orada kendiliğinden kırılır, dibi at. {zeytinyagi:3} zeytinyağı ve {tuz:1} tuzla ov.",
+    "Eti hardalla sıva: Bonfileyi kâğıt havluyla kurula. {hardal} hardalı, {zeytinyagi:3} zeytinyağını, {karabiber} karabiberi ve {tuz:2} tuzu karıştırıp etin her yanına ince bir tabaka sür. Hardal kabuk bağlar, tadı sertliğini yitirip yumuşar. Elini sıcak, köpüklü suyla yıka.",
+    "Eti başlat: Eti sepetin ortasına koy, 200 derecede 5 dakika pişir. Üstündeki hardal kuruyup koyulaşmalı.",
+    "Kuşkonmazı ekle: Eti maşayla çevir, kuşkonmazı çevresine tek kat diz. 5–6 dakika daha pişir. Kuşkonmazın ucu kıvrılıp kahverengileşmeli, sapına bıçak kolay girmeli.",
+    "Pişmesini kontrol et: Etin ortasına bastır; yaylanıyorsa orta pişmiştir (63 °C) ve ortası pembe kalır. Parmağın içe gömülüyorsa 2 dakika daha tut. İyi pişmiş için 3–4 dakika ekle; kuşkonmazı önce çıkar.",
+    "Dinlendir, dilimle: Eti tahtada 3 dakika beklet. Kuşkonmaz diri kaldıysa bu arada kapalı sıcak sepette dursun. Eti liflerine dik 1 cm dilimle, kuşkonmazla tabağa diz, {limon} limonu kuşkonmazın üstüne sık."
+  ],
+  "puf": [
+    "Bonfile yağsızdır, fazla pişince ilk kuruyan ettir. Kararsızsan erken çıkar; geri koyup 1 dakika daha pişirebilirsin.",
+    "Bir ucu ince parçada ince ucu alta kıvırıp kürdanla tuttur; kalınlık eşitlenir, ucu kurumaz.",
+    "Kurşun kalemden ince kuşkonmaz 5 dakikada kurur. İnceyse sepete son 3 dakikada koy.",
+    "Artan eti dilimlemeden dolaba koy, 3 gün durur. Kuşkonmaz ertesi gün yumuşar, aynı gün bitir."
   ]
 }

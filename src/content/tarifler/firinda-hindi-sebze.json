@@ -4,6 +4,8 @@
   "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Hindiyi 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Kabağı ve havucu iri doğra; havuç geç piştiği için daha ince kes. Soğanı dörde böl.",
-    "Hepsini yağ, tuz, karabiber ve istersen kekikle harmanla. Tepsiye tek sıra yay; üst üste gelirse haşlanır.",
-    "35 dakika pişir, yarısında karıştır.",
-    "En kalın hindi parçasını kes: içi bembeyaz, akan su berrak olmalı."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya koy. 12–15 dakika ısınır. Fırının en geniş tepsisine pişirme kâğıdı ser; üç kişilik sebze dar tepside üst üste biner ve haşlanır.",
+    "Havucu ve soğanı doğra: {havuc} havucu yıka, soy, 1 cm kalınlığında halkalar kes. {sogan} soğanı soy, kök ucunu bırakarak sekiz dilime böl; kök dilimleri bir arada tutar. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:1.5} tuzla karıştır, yay.",
+    "Sert sebzeyi önden pişir: Tepsiyi ısınan fırına ver, 12 dakika pişir. Havuç en geç pişendir, bu yüzden önce girer. Soğanın uçları sararmaya başlayınca sıra ötekilere gelmiştir.",
+    "Kabağı kes: Bu arada {kabak} kabağı yıka, soyma, uçlarını at. Boyuna ikiye böl, 2 cm kalınlığında yarım ay kes; ince kabak fırında erir. Kâğıt havluyla kesik yüzlerini kurula, {zeytinyagi:5} zeytinyağı ve {tuz:1.5} tuzla karıştır.",
+    "Hindiyi küp doğra: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. {zeytinyagi:5} zeytinyağı, {tuz:5} tuz ve {karabiber:1} karabiberle ov, bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hepsini birleştir: Tepsiyi çıkar, havucu ve soğanı karıştırıp kenarlara it. Hindiyi ortaya, küpler birbirine değmeden diz. Kabağı boş yerlere kesik yüzü alta gelecek biçimde koy. 9 dakika pişir.",
+    "Çevir, bitir: Tepsiyi çek, hindiyi çevir, sebzeyi karıştır. 7–8 dakika daha pişir. Hindinin kenarı altın rengi, kabağın altı kahverengi olmalı. Tepside su göllenmişse son 3 dakikada tepsiyi üst rafa al.",
+    "Kontrol et, tabağa al: En iri hindi küpünü ortadan kes; içi bembeyaz, akan su berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Havuca çatal batır, kolay girmeli. Tepside 3 dakika beklet, tepsinin suyuyla karıştırıp üç tabağa böl."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Hepsini aynı anda fırına atmak en sık yapılan hatadır: havuç yumuşayana kadar hindi kurur, kabak dağılır.",
+    "Kabağı tuzladıktan sonra bekletme. On dakikada suyunu salar, o su tepside buhar olur.",
+    "Hindi göğsü tavuktan da yağsızdır. Olduğu anda fırından al; kapalı fırında bırakırsan pişmeyi sürdürür.",
+    "Saklama: 2 saat içinde kapaklı kaba al, dolapta 3 gün durur. Tavada 3 kaşık suyla, kapağı kapalı 5–6 dakika, dumanı tütene kadar ısıt."
+  ]
 }

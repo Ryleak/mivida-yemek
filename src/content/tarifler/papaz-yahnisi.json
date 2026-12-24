@@ -1,9 +1,10 @@
 {
   "ad": "Papaz yahnisi",
   "ozet": "Bol arpacık soğanlı, sirkeli.",
-  "sure": 95,
+  "sure": 110,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -43,9 +44,19 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tencerede yağla iki seferde 8 dakika kızart, kenara al.",
-    "Soyulmuş arpacık soğanları aynı yağda 6 dakika, renk alana kadar çevir, tabağa al.",
-    "Salçayı ve sarımsağı 1 dakika kavur. Eti, sirkeyi, tarçını, yenibaharı, defneyi ve 3 su bardağı sıcak suyu koy.",
-    "Kapağı kapat, kısık ateşte 50 dakika pişir. Soğanları ve tuzu ekle, 25 dakika daha pişir. Defneyi çıkarıp ye."
+    "Soğanları soy: {arpacik-sogan} arpacık soğanı geniş bir kaba al, üstüne kaynar su dök, 2 dakika beklet, süz, soğuk sudan geçir. Kök ucunu ince kesip kabuğunu sıyır; ıslanan kabuk kolay çıkar, gözün de az yanar. Soğanlar bütün kalacak. 3 cm'den iri olanı boyuna ikiye böl.",
+    "Eti hazırla: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla her yanını kurula. 4 cm'den büyük parçayı ikiye böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {sarimsak} sarımsağı soy, bıçağın yanıyla bastırıp kır; doğrama, uzun pişmede kendiliğinden erir.",
+    "Eti kızart: 24–26 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Etin yarısını aralıklı yay, 3 dakika oynatma, çevirip 2 dakika daha kızart, tabağa al. Öbür yarısını aynı biçimde kızart.",
+    "Soğanlara renk ver: Ateşi ortaya indir, soğanları tencerede kalan yağa koy. 6 dakika, tencereyi arada sallayarak çevir; yüzleri benek benek kahverengi olsun, içleri çiğ kalsın. Tabağa al. Bunlar en sona kalacak, baştan girerse eriyip yok olur.",
+    "Sosu kur: Tencereye {domates-salcasi} domates salçasını ve sarımsağı koy, 1 dakika ez. {sirke} sirkeyi dök, dipteki kahverengi tortuyu kazı; keskin buharı 30 saniyede uçar. {tarcin} tarçını, {yenibahar} yenibaharı ve {defne} defneyi ekle.",
+    "Eti kısık ateşte pişir: Eti suyuyla geri koy, {su:600} sıcak suyu ekle. Kaynayınca yüzeydeki köpüğü al, kapağı kapat. Kısık ateşte 55 dakika pişir; su yalnız kıpırdamalı. Hızlı kaynatırsan et büzüşüp sertleşir.",
+    "Soğanlarla tamamla: Soğanları, {tuz:7} tuzu ve {karabiber:1} karabiberi ekle, bir kez karıştır. Kapağı 1 cm aralık bırak, kısık ateşte 25 dakika pişir. Bundan sonra kaşık sokma, tencereyi salla; soğanlar bütün kalır.",
+    "Kontrol et, dinlendir: Et çatalla liflerine ayrılmalı, bıçak soğana dirençsiz girmeli. Sos yemeğin dibinde koyu ve parlak durmalı; suluysa kapağı açıp 4 dakika kaynat. Defneyi çıkar, ocağı kapat, 5 dakika dinlendir. Derin tabağa önce eti, üstüne soğanları ve sosu koy."
+  ],
+  "puf": [
+    "Sirkeyi salçadan hemen sonra koymanın nedeni keskinliğini uçurmaktır. Sona eklersen yemek ekşi kokar.",
+    "Et 55 dakikada hâlâ lastik gibiyse soğanları koyma, yarım çay bardağı sıcak su ekleyip 15 dakika daha pişir.",
+    "Tarçını artırma. Bu ölçüde arka planda kalır; fazlası eti tatlı gibi kokutur.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün sosu daha lezzetli olur. Dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

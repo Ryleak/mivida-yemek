@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer parmesanlı çıtır edamame",
   "ozet": "Cips yerine kase dolusu protein.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "edamame",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Kabuksuz donuk edamameyi kaynar suda 4 dakika haşla, süz, kağıt havluyla iyice kurula.",
-    "Airfryer'ı 195 derecede 3 dakika ısıt. Edamameyi yağ, sarımsak tozu ve az tuzla karıştır.",
-    "Sepete tek kat yay, 9 dakika pişir. İki kez salla; taneler renk alıp kabuk bağlamalı.",
-    "İnce rendelenmiş parmesanı serp, 2 dakika daha tut.",
-    "Pul biberi ve limonu ekle. Sıcakken ye, bekledikçe yumuşar."
+    "Edamameyi haşla: Küçük tencerede {su:1000} kaynar suyu yüksek ateşte fokurdat. {edamame} kabuksuz donuk edamameyi buzluktan çıkarıp doğrudan suya at. Su yeniden kaynayınca 4 dakika haşla. Edamame çiğ yenmez; bir tanesini ısır, ortası yumuşak olmalı.",
+    "Kurut: Süz, temiz bir beze yay ve üstünü örtüp 1 dakika ovala. Sıcak taneler buhar çıkararak kendiliğinden de kurur, bezin üstünde 2 dakika açık bırak. Soyulan ince zarları at; sepette yanar. Taneler parlak değil mat görünmeli.",
+    "Airfryer'ı ısıt: Edamame kururken airfryer'ı 195 derecede boş olarak 3 dakika çalıştır. {parmesan} parmesanı rendenin en ince gözünde toz gibi rendele. İri rende tanelere tutunmaz, sepetin altına düşer.",
+    "Yağla ve baharatla: Edamameyi kuru bir kâseye al. {zeytinyagi} zeytinyağını gezdirip her tane parlayana kadar karıştır. {sarimsak-tozu} sarımsak tozunu ve {tuz:1} tuzu sonra serp; toz baharat yağlı yüze yapışır, kuru yüzden dökülür.",
+    "Airfryer'da kurut: Taneleri sepete tek kat yay. 195 derecede 10 dakika pişir, 4. ve 7. dakikada sepeti salla. Taneler büzülür, yer yer kahverengi benek alır, salladıkça takır takır ses çıkarır. Ses gelmiyorsa 2 dakika daha tut.",
+    "Parmesanı ekle: Parmesanı tanelerin üstüne serp, sepeti bir kez salla. 2 dakika daha pişir; peynir eriyip ince kabuk olur. Bu aşamada başından ayrılma, parmesan bir dakikada altın renginden siyaha geçer.",
+    "Baharatla, servis et: Kâseye al, {pul-biber} pul biberi serp, 2 dakika bekle; soğurken kabuk sertleşir. {limon} limonu dilim olarak yanına koy, yerken sık. Baştan sıkarsan limonun suyu kabuğu yumuşatır."
+  ],
+  "puf": [
+    "Çıtırlığı belirleyen ısı değil kuruluktur. Nemli giren edamame 15 dakikada bile yumuşak kalır; süren varsa bezin üstünde 10 dakika tut.",
+    "Dışı sert, içi yumuşak olur; içinin de tamamen kurumasını bekleme.",
+    "Sarımsak tozu koyulaşıyorsa ısıyı 180 dereceye indir, 2 dakika fazla pişir. Yanık sarımsak bütün kâseyi acılaştırır.",
+    "Bekledikçe yumuşar, yapıldığı saatte ye. Kalanı dolapta 2 gün durur, 190 derecede 3 dakikada toparlanır."
   ]
 }

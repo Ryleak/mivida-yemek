@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kabağı rendele, tuzla, 3 dakika bekletip suyunu avucunda iyice sık.",
-    "Tavuk kıymayı kabak, galeta unu, kıyılmış dereotu, ince doğranmış taze soğan ve tuzla 1 dakika karıştır. Harç yumuşak olur.",
-    "Kağıtlı tepsiyi yağla. Islak elle 1,5 santim kalınlıkta 10 yassı köfte koy. Kabı ve ellerini sıcak köpüklü suyla yıka.",
-    "9 dakika pişir, çevir, 7 dakika daha tut. Ortadaki köfteyi kes, içi pembe ya da yapışkan kalmamalı.",
-    "Yoğurdu sarımsak tozuyla karıştır, köfteleri buna batırarak ye."
+    "Fırını hazırla: Fırını alt-üst ayarda 220 dereceye getir, raf ortada olsun; fanlıda 200 derece. Tepsiye pişirme kâğıdı ser, {zeytinyagi} zeytinyağını fırçayla ya da kaşığın tersiyle kâğıdın her yerine sür.",
+    "Kabağın suyunu al: {kabak} kabağı yıka, soymadan rendenin iri tarafıyla rendele. {tuz:2} tuzla karıştır, süzgeçte 3 dakika beklet. Avuç avuç alıp sık; sıkılmış kabak yarıya iner. Suyu kalırsa harç cıvıklaşır, köfte tepside yayılır.",
+    "Harcı yoğur: {dereotu} dereotunu ve {taze-sogan} taze soğanı ince kıy. {tavuk-kiyma} tavuk kıymayı dolaptan şimdi çıkar. Geniş kapta kıyma, kabak, {galeta-unu} galeta unu, dereotu, soğan, {tuz:3} tuz ve {karabiber:1} karabiberi elinle 1 dakika yoğur. Yumuşak ve hafif yapışkan olur; dağılıyorsa üstü kapalı olarak dolapta 5 dakika beklet, galeta suyu çeker.",
+    "Köfteleri yap: Elini suyla ıslat. Harcı ona böl, her birini top yapıp yağlı kâğıda koy, üstünden bastırarak 1,5 cm kalınlığa indir. Aralarında 2 cm boşluk bırak. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka; tavuk kıyması mikrop bakımından en riskli ettir.",
+    "Pişir ve çevir: Isınan fırında 9 dakika pişir. Altı renk alıp kâğıttan kalkıyorsa ince spatulayla çevir; yapışıyorsa zorlama, 1 dakika daha bekle. 7 dakika daha pişir, iki yüzü de açık kahverengi olsun.",
+    "Yoğurdu hazırla: Köfte pişerken {yogurt} yoğurdu, {sarimsak-tozu} sarımsak tozunu ve {tuz:0.5} tuzu bir kâsede çırp. Oda sıcaklığında beklesin; buz gibi yoğurt köfteyi soğutur.",
+    "Ortasına bak: Tepsinin ortasındaki köfteyi böl; içi beyazımsı ve nemli olmalı, pembe ya da yapışkan yer kalmamalı (74 °C). Kaldıysa 3 dakika daha pişir. 2 dakika dinlendir, yoğurdu tabağın dibine yay, köfteleri üstüne diz."
+  ],
+  "puf": [
+    "Kabaktaki yeşil benekler çiğ sanılabilir. Etin rengine ve dokusuna bak; çiğ kıyma parlak ve yapışkandır.",
+    "Köfteler dağılıyorsa kabak iyi sıkılmamıştır. Kalan harca bir kaşık daha galeta unu kat, 5 dakika dolapta beklet.",
+    "Tavada pişireceksen yapışmaz tavada orta ateşte her yüzüne 4–5 dakika ver; harç yumuşak olduğu için bir kez çevir.",
+    "Saklama: Pişmiş köfte dolapta kapalı kapta 3 gün, yoğurt ayrı kapta durur. Köfteyi 180 derece fırında 8 dakika, dumanı tütene kadar ısıt."
   ]
 }

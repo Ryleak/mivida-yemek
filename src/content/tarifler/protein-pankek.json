@@ -1,9 +1,10 @@
 {
   "ad": "Protein pankek",
   "ozet": "Antrenman öncesi.",
-  "sure": 12,
+  "sure": 14,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "whey",
@@ -20,13 +21,25 @@
     {
       "urun": "muz",
       "miktar": 60
+    },
+    {
+      "urun": "aycicek-yagi",
+      "miktar": 2
     }
   ],
   "adimlar": [
-    "Protein tozu, yumurta, yulaf ve muzu blenderda 30 saniye pürüzsüz olana kadar çek.",
-    "5 dakika dinlendir; yulaf şişer. Çok koyuysa bir kaşık su ekle.",
-    "Yapışmaz tavayı kısık ateşte ısıt, birkaç damla yağla sil; protein tozu çabuk yanar, ateşi açma.",
-    "Kaşıkla küçük yuvarlaklar dök.",
-    "Kenarları matlaşınca, 2 dakika, çevir; öbür yüzünü 1-2 dakika pişir."
+    "Sıvıyı çek: {muz} muzu soyup blendera koy, {yumurta} yumurtayı kır. 10 saniye çek. Muz önce ezilirse sonra giren toz dibe yapışıp topak kalmaz. Kabuğu benekli, yumuşak muz seç; tatlılığı ondan gelecek.",
+    "Kuruyu ekle: {yulaf} yulafı ve {whey} protein tozunu ekle, 20–30 saniye çek. Yarısında durup kenara yapışan tozu kaşıkla sıyır. Hamurda yulaf tanesi görünmeyince dur; uzun çekersen protein köpürür, pankek pişince söner.",
+    "Hamuru dinlendir: Hamuru blenderda 4 dakika beklet, yulaf suyu çekip koyulaşsın. Kaşıktan kalın bir şerit hâlinde akmalı. Hiç akmıyorsa 1 yemek kaşığı su kat. Su gibiyse 2 dakika daha beklet, yulaf toparlar.",
+    "Tavayı ısıt: Hamur dinlenirken 28 cm'lik yapışmaz tavayı kısık-orta ateşte 2 dakika ısıt. {aycicek-yagi} ayçiçek yağının yarısını koy, katlanmış kâğıt havluyla tabana sür. Bir damla hamur sessizce pişmeye başlıyorsa ateş doğrudur; hemen kararıyorsa kıs.",
+    "İlk partiyi dök: Hamurdan ikişer yemek kaşığı alıp 8 cm'lik üç yuvarlak dök, aralarında çevirme payı bırak. 2–2,5 dakika dokunma. Kenarı matlaşıp üstünde küçük delikler açılınca altı tutmuştur.",
+    "Çevir ve bitir: Spatulayı tümüyle altına sok, tek hareketle çevir. Öteki yüzü 1–1,5 dakika pişir. Ortasına parmağınla bastır; yaylanıyor ve kenarından hamur çıkmıyorsa hazırdır. Kalan yağı sürüp öbür üç pankeki de aynı biçimde pişir.",
+    "Sıcakken ye: Pişenleri tabakta üst üste koy, birbirini sıcak tutar. Altı pankek bir porsiyondur. İçinde muz olduğu için ayrıca tatlandırmak gerekmez; protein kurudukça sertleşir, bekletme."
+  ],
+  "puf": [
+    "Protein tozu çabuk kararır. Ateşi yükseltirsen dışı yanar, ortası akışkan kalır.",
+    "Pankek çevrilirken dağılıyorsa erken davranmışsındır. Üstü tümüyle matlaşana kadar yarım dakika daha bekle, sonraki partiyi daha küçük dök.",
+    "Kullandığın protein tozu tatlandırılmışsa muz yeter; sadeyse hamur daha az tatlı olur, iyice olgun muz al.",
+    "Saklama: Soğuyan pankek kapaklı kapta dolapta 2 gün durur. Kapaklı tavada kısık ateşte, her yüzünü 1–2 dakika ısıt."
   ]
 }

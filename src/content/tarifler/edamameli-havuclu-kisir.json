@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, edamameyi üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su ısıtıcısında su kaynat. Derin bir kâsede {domates-salcasi} domates salçasını {su:15} kaynar suyla topak kalmayana kadar ez. {su:60} kaynar suyu ve {tuz:1} tuzu ekle, karıştır. {ince-bulgur} ince bulguru içine serp, bir kez çevir, üstünü tabakla kapat, 10–12 dakika beklet. İnce bulgur yıkanmaz ve kaynatılmaz, kendi buğusunda şişer.",
+    "Edamameyi yumuşat: {edamame} iç edamameyi dondurucudan çıkar, çözdürmeden 28 cm'lik kapaklı tavaya koy. {su:60} suyu ekle, kapağı kapat, orta ateşte ısıt. Kaynamaya başlayınca 4 dakika tut. Taneler parlak yeşil olmalı, dişleyince yumuşak ama diri kalmalı.",
+    "Sebzeleri doğra: Edamame pişerken {havuc} havucu yıka, soy, rendenin ince gözüyle rendele; iri rende kısırda sert kalır. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, kalın saplarını atıp ince kıy.",
+    "Edamameyi kızart: Kapağı aç, kalan suyun uçmasını bekle; cızırtı başlayınca {zeytinyagi:2} zeytinyağını koy. Ateşi orta-yükseğe al, 2–3 dakika, yer yer kahverengi benek çıkana kadar çevir. Ocağı kapat, {pul-biber} pul biber ve {tuz:0.5} tuzu serp, tavanın sıcağında 30 saniye karıştır.",
+    "Bulguru kabart: Tabağı kaldır, bulguru çatalla havalandır. Su kalmamış, taneler yumuşamış olmalı. Dişe sert geliyorsa {su:15} sıcak su serpip 3 dakika daha kapat. Henüz sıcakken {limon-suyu} limon suyunu, {nar-eksisi} nar ekşisini ve {zeytinyagi:2} zeytinyağını yedir; sıcak bulgur ekşiyi içine çeker.",
+    "Kısırı karıştır: Havucu ekle, elinle ya da kaşıkla 1 dakika karıştır; bulgurun ısısında yumuşar. Kâse ılıyınca salatalığı ve maydanozu kat. Sıcakken koyarsan salatalık su salar, maydanoz kararır.",
+    "Tabağa kur: Tadına bak, tuzu eksikse bir tutam daha at. Kısırı tabağa yay, ortasını çukurlaştır, edamameyi o çukura koy. Kısır ılık, edamame sıcakken ye; istersen hepsi soğuyunca da yenir."
+  ],
+  "puf": [
+    "Kısır lapa olduysa su fazla gelmiştir. Kâseyi 5 dakika kapaksız beklet, arada çatalla havalandır; fazla nem uçar.",
+    "Kabuklu edamame yenmez. Kabuklu aldıysan suda 5 dakika haşla, taneleri sıkarak çıkar, kızartma adımından sürdür.",
+    "Terazin yoksa kişi başına 5 silme yemek kaşığı ince bulgur ölç. Paketin üstünde köftelik yazan bulgurla aynıdır.",
+    "Saklama: Kısır ve edamame ayrı kaplarda dolapta 2 gün durur. Kısır bekledikçe koyulaşır, yerken bir kaşık ılık su taneleri açar."
   ]
 }

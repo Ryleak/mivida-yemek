@@ -49,9 +49,18 @@
     }
   ],
   "adimlar": [
-    "Yoğurt, garam masala, zerdeçal, rendelenmiş zencefil, sarımsak, limon suyu, salça ve tuzu karıştır. Tavuğu kurulayıp buna bula.",
-    "Tavada yağı yüksek ateşte iyice ısıt. Tavuğu tek sıra, sosunun fazlasını silkeleyerek koy.",
-    "4 dakika dokunma, kenarı kararsın. Çevir, 4-5 dakika daha pişir.",
-    "En iri parçayı böl: içi beyaz olmalı. Dilimlenmiş salatalıkla ye."
+    "Sosu karıştır: {sarimsak} sarımsağı ve kabuğunu sıyırdığın {zencefil} zencefili ince rendele. Geniş bir kapta {yogurt} yoğurt, {garam-masala} garam masala, {zerdecal} zerdeçal, {domates-salcasi} domates salçası, {limon-suyu} limon suyu, {tuz:3} tuz ve {zeytinyagi:3} zeytinyağıyla karıştır; salça topağı kalmasın.",
+    "Tavuğu bula: {tavuk-kusbasi} tavuk kuşbaşını dolaptan şimdi çıkar, yıkama, kâğıt havluyla her yanını kurula; ıslak ete yoğurt tutunmaz. İri parçaları ikiye bölüp hepsini 3 cm yap. Sosa at, her yanı turuncu olana kadar karıştır. Bekletmen gerekmez; vaktin varsa üstü kapalı, dolapta 1 saate kadar tut.",
+    "Tavayı kızdır: Ellerini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Bu sırada 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:5} zeytinyağını koy, yay, ateşi orta-yükseğe çıkar.",
+    "İlk yüzünü yak: Parçaları maşayla tek tek al, sosun fazlasını kabın kenarına silkele, tavaya aralıklı diz. 4 dakika hiç dokunma. Yoğurdun suyu uçunca cızırtı kuru bir sese döner, altta yer yer koyu kahverengi lekeler çıkar; tandır görüntüsünü bu lekeler verir.",
+    "Çevir ve pişir: Her parçayı çevir, 4–5 dakika daha pişir, bu sürede bir iki kez yan yüzlerine de döndür. Sos siyahlaşmaya başlarsa ateşi ortaya indir. Kapta kalan sosa çiğ tavuk değdi; tavaya ya da tabağa ekleme, at.",
+    "Salatalığı doğra: Tavuğun ikinci yüzü pişerken {salatalik} salatalığı yıka, yarım santimlik halkalar kes, {tuz:0.5} tuzu serp. Serinliği baharatın keskinliğini alır.",
+    "Kontrol et, dinlendir: En iri parçayı ortadan böl; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha tut. Tabağa al, 1 dakika beklet, salatalığı yanına diz."
+  ],
+  "puf": [
+    "Tavada kızarma yerine sulu bir sos oluştuysa parçalar sıkışıktır. Yarısını çıkar, suyu uçur, iki seferde pişir.",
+    "Parça tavaya yapıştıysa çekme, 1 dakika daha bekle; yoğurt kabuk bağlayınca kendiliğinden bırakır.",
+    "Tavada pişen sosun koyu lekeleri normaldir ama siyah, acı kokan kabuk yanıktır; o parçaları bıçakla kazı.",
+    "Saklama: Pişen tavuk kapaklı kapta dolapta 3 gün durur. Kısık ateşte 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

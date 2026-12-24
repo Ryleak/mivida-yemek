@@ -1,9 +1,10 @@
 {
   "ad": "Sarmadan lahana dolması",
   "ozet": "Dolma harcı doğranmış lahanayla pişer.",
-  "sure": 30,
+  "sure": 45,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Lahananın kalın damarını çıkar, 1 santim şeritlere kes. Soğanı kıy, pirinci yıka. Isıtıcıda su kaynat.",
-    "Tencerede yağı ısıt, kıymayı 5 dakika kavur. Soğanı ekle, 2 dakika daha çevir, pembelik kalmasın.",
-    "Salçayı, naneyi ve tuzu kat, 1 dakika kavur. Lahanayı ekle, 2 dakika karıştırarak söndür.",
-    "Pirinci araya serp, 300 ml kaynar su dök. Kapaklı, orta kısık ateşte 14 dakika, pirinç yumuşayana kadar pişir.",
-    "Ocağı kapat, 3 dakika dinlendir, yoğurtla ye."
+    "Lahanayı doğra: {lahana} lahananın kalın damarlarını ayır, yaprakları 1 cm enindeki şeritlere kes. Uzun şeritleri ortadan böl, kaşığa sığsın. Yıkayıp süz; yaprakta kalan birkaç damla su söndürürken işe yarar. Isıtıcıda su kaynat.",
+    "Pirinci ve soğanı hazırla: {pirinc} pirinci su berraklaşana kadar yıka, ılık suda bırak; kıyma kavrulurken 10 dakika ıslansın. {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {yogurt} yoğurdu dolaptan çıkar, {tuz:1} tuzla çırp; ılınsın ki tabaktaki yemeği soğutmasın.",
+    "Kıymayı kavur: 26–28 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp ekle, ufalayarak 6 dakika çevir. Suyunu çekip cızırdamalı, pembelik kalmamalı (71 °C).",
+    "Harcı tatlandır: Ateşi ortaya indir, soğanı ekle, 3 dakika çevir. {domates-salcasi} domates salçasını koy, 1 dakika ez. {kuru-nane} kuru naneyi, {tuz:5} tuzu ve {karabiber:1} karabiberi kat, 20 saniye karıştır. Dolma kokusu bu noktada çıkar.",
+    "Lahanayı söndür: Lahanayı iki seferde ekle. Orta ateşte 3–4 dakika alt üst et; hacmi yarıya inmeli, şeritler parlayıp eğilmeli. Diri kalan lahanayla pirinç aynı anda pişmez.",
+    "Pirinçle pişir: Pirinci süz, lahananın arasına serp, bir kez karıştır. {su:220} kaynar suyu dök, taneler suyun altında kalsın; lahana da su bırakacak. Kaynayınca kapağı kapat, kısık ateşte 15 dakika pişir. Karıştırma; karışan pirinç nişastasını salar, yemek bulamaca döner.",
+    "Kontrol et: Kapağı aç, ortadan kaşıkla al. Pirinç ezilecek kadar yumuşak, lahana ağızda dağılır olmalı, dipte bir iki kaşık koyu su kalmalı. Pirinç diriyse 3 kaşık sıcak su serp, 4 dakika daha kapalı tut.",
+    "Demlendir, yoğurtla: Ocağı kapat, kapağı kapalı 5 dakika beklet. Çatalla alttan üste kaldırarak karıştır, tabağa al, yoğurdu yanına ya da üstüne koy."
+  ],
+  "puf": [
+    "Lahana kışlık, sert ve kalınsa şeritleri yarım santime indir. Yoksa pirinç pişer, lahana lastik gibi kalır.",
+    "Yemek dibe tuttuysa kazıma. Üstünü başka tencereye al, kapağı kapalı 5 dakika beklet; yanık tadı dipte kalır.",
+    "Saklama: Yoğurtsuz hâli kapaklı kapta dolapta 2 gün durur. 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

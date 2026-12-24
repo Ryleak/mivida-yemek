@@ -1,9 +1,10 @@
 {
   "ad": "Dana rosto",
   "ozet": "Nuardan, soslu dilimler.",
-  "sure": 110,
+  "sure": 165,
   "porsiyon": 6,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dana-nuar",
@@ -39,10 +40,20 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tuzla. Tencerede yağla her yüzünü 3 dakika kızart, kenara al.",
-    "İri doğranmış soğanı ve havucu 5 dakika çevir. Sarımsağı, salçayı ve biberiyeyi ekle, 1 dakika kavur.",
-    "Eti geri koy, yarısına gelecek kadar sıcak su ekle. Kapağı kapat, kısık ateşte 75 dakika pişir, yarısında çevir.",
-    "Eti çıkar, 15 dakika dinlendir; sıcak kesilirse dağılır. İnce dilimle.",
-    "Suyunu sebzesiyle ez, unu biraz soğuk suyla açıp kat, 3 dakika kaynatıp dilimlere dök."
+    "Eti hazırla: {dana-nuar} dana nuarı pişirmeden 30 dakika önce dolaptan çıkar; iri parça buz gibi girerse dışı kızarana kadar içi soğuk kalır. Yıkama, kâğıt havluyla her yanını kurula. {tuz:12} tuz ve {karabiber:2} karabiberi yüzüne ovarak yedir. Elini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {sogan} soğanı soyup 2 cm'lik parçalara böl. {havuc} havucu soyup 1 cm kalınlığında yuvarlak kes. {sarimsak} sarımsağı soy, bıçağın yanıyla kır. Sebze sonunda ezilip sos olacak, düzgün kesmene gerek yok. Isıtıcıda su kaynat.",
+    "Her yüzünü kızart: Etin sığacağı 24–26 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti koy, her yüzünü 3 dakika oynatmadan kızart; dört yüzü 12 dakika sürer. Uçlarını da maşayla tutup 1'er dakika bastır. Koyu kahverengi olunca tabağa al.",
+    "Sosun tabanını kur: Ateşi ortaya indir, soğanı ve havucu aynı yağda 5 dakika, kenarları sararana kadar çevir. Sarımsağı, {domates-salcasi} domates salçasını ve {biberiye} biberiyeyi ekle, 1 dakika karıştır; salçanın rengi koyulaşsın.",
+    "Kısık ateşte pişir: {su:600} sıcak suyu dök, dibini kazı. Eti suyuyla geri koy; su etin yarısına gelmeli. Kaynayınca kapağı sıkıca kapat, en kısık ateşte 1 saat 50 dakika pişir. Yarım saatte bir çevir ki üstte kalan yüzü kurumasın; su etin üçte birinin altına inerse yarım çay bardağı sıcak su ekle.",
+    "Piştiğini anla: En kalın yerine uzun bir çatal batır; kolayca girip çıkmalı, et çatala yapışıp kalkmamalı. Direniyorsa kapağı kapatıp 15–20 dakika daha pişir. Nuar yağsız ve sıkı liflidir; içi pişmiş olsa da bu süre dolmadan yumuşamaz.",
+    "Eti dinlendir: Eti kesme tahtasına al, üstünü folyoyla gevşekçe ört, 15 dakika beklet. Sıcak kesersen suyu tahtaya akar, dilimler dağılır.",
+    "Sosu bağla: Et dinlenirken tenceredeki sebzeyi çatalla ez ya da süzgeçten kaşıkla bastırarak geçir. {un} unu küçük kapta {su:50} soğuk suyla pürüzsüz olana kadar aç, ince ince sosa dök. Orta ateşte 3–4 dakika karıştırarak kaynat; kaşığın sırtını kaplayınca hazırdır.",
+    "Dilimle, sosla: Etin liflerine dik yönde yarım santim kalınlığında dilimle. Tahtada biriken suyu sosa kat, tuzuna bak. Dilimleri servis tabağına hafif üst üste diz, sıcak sosu üstüne gezdir; kalan sosu ayrı kapta koy."
+  ],
+  "puf": [
+    "Ateşi açıp süreyi kısaltma. Hızlı kaynayan nuar suyunu yitirir, saatlerce pişse de tahta gibi kalır.",
+    "Unu sıcak sosa kuru kuru atarsan topaklanır. Topaklandıysa sosu ince süzgeçten geçir.",
+    "En düzgün dilim soğuk etten çıkar. Bir gün önceden pişir, dolapta soğut, dilimleyip sosun içinde kısık ateşte ısıt.",
+    "Saklama: Dilimleri sosun içinde, dolapta kapaklı kapta 3 gün tut. Dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

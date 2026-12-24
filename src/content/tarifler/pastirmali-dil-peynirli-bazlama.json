@@ -1,7 +1,7 @@
 {
   "ad": "Pastırmalı dil peynirli bazlama",
   "ozet": "Pastırma peynirin altında ısınır, kurumaz.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -29,9 +29,16 @@
     }
   ],
   "adimlar": [
-    "Bazlamayı yatay ikiye aç. Pastırmanın çemenini istersen sıyır. Domatesi ince, biberi halka dilimle.",
-    "Dil peynirini tel tel ayır. Alt parçaya pastırmayı, üstüne biberi ve peyniri yay, bazlamayı kapat.",
-    "Tavayı orta ateşte ısıt, bazlamayı yağsız koy. Üstüne ağır bir tabak bastır, 3 dakika kızart.",
-    "Çevir, ateşi kıs, 3 dakika daha tut; peynir uzasın. Domatesi içine sonradan koy, bazlama ıslanmasın. Pastırma tuzludur, tuz ekleme."
+    "Peyniri ayır: {dil-peyniri} dil peynirini 1 santimden ince teller hâlinde ayır; kalın parça ortada erimeden kalır. Telleri tabağa yay, öteki hazırlık bitene kadar tezgâhta dursun; buz gibi peynir geç erir. Tavayı henüz yakma, önce içi tamamen hazır olsun.",
+    "Sebzeyi ve pastırmayı hazırla: {biber} yeşil biberi yıka, sapını ve çekirdeğini çıkar, 3 milimetrelik halkalar kes. {domates} domatesi yıka, yarım santim kalınlığında dilimle, kâğıt havlunun üstünde beklet. {pastirma} pastırmanın çemeni ağır geliyorsa bıçağın sırtıyla sıyır, bir kısmını bırakırsan tadı daha belirgin olur.",
+    "Bazlamayı doldur: {bazlama} bazlamayı tırtıklı bıçakla yatay olarak ikiye aç. Alt parçaya pastırmayı tek kat yay, üstüne biberi, en üste peyniri koy ve kapat. Peynir pastırmanın üstünde erir, onu örter ve kurumasını önler. Domatesi şimdi koyma, pişerken suyunu salar.",
+    "İlk yüzü kızart: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdasın. Bazlamayı yağsız koy; pastırmanın yağı içeriden yeter. Üstüne ağır bir tabak ya da küçük bir tencere bastır, 3 dakika tut. Altı koyu altın rengi benekler almalı.",
+    "Çevir, peyniri erit: Ağırlığı bezle tutarak kaldır, bazlamayı geniş spatulayla çevir. Ateşi kısığa indir, tavanın kapağını kapat ve 3–4 dakika bekle. Bazlama kalındır; içeride dolaşan buhar olmazsa dışı kızarır, peynir sert kalır. Kenardan bakınca peynir yumuşayıp sarkmış olmalı.",
+    "Domatesi koy: Bazlamayı tahtaya al, üst parçasını kaldır, domatesi peynirin üstüne diz ve kapat. Pastırma ve peynir tuzludur, tuz atma; yalnız {karabiber:0.5} karabiber serpebilirsin. İkiye kes, peynir uzarken ye. Bekleyince dil peyniri 5 dakikada yeniden sertleşir."
+  ],
+  "puf": [
+    "Pastırmayı ayrıca kızartma. Tavaya doğrudan değen pastırma 1 dakikada sertleşir, tuzu öne çıkar ve çemeni yanıp acılaşır.",
+    "Bazlama buzdolabından çıktıysa boş tavada kapağı kapalı 1 dakika ısıt, sonra aç. Soğuk bazlama açılırken kırılır.",
+    "Peynir hâlâ sertse ateşi yükseltme. Tavaya bir çay kaşığı su damlatıp kapağı kapat, buhar 1 dakikada eritir; suyu bazlamanın üstüne değdirme."
   ]
 }

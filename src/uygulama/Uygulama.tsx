@@ -127,11 +127,19 @@ function useSiteTarifleri(): UygulamaTarifi[] | null {
   const [site, setSite] = useState<UygulamaTarifi[] | null>(null);
   useEffect(() => {
     const yukle = async () => {
+      const oku = async (dosya: string) => (await fetch(yol(dosya))).json() as unknown;
+      let l: (Omit<Tarif, 'adimlar' | 'puf'> & { id: string })[] = [];
       try {
-        const l = (await (await fetch(yol('tarifler.json'))).json()) as (Tarif & { id: string })[];
-        setSite(l.map((t) => siteTarifi(t.id, t)));
+        l = (await oku('tarifler.json')) as typeof l;
       } catch {
-        setSite([]);
+        // Liste boş kalır, ekranlar kendi kayıtlarıyla açılır.
+      }
+      setSite(l.map((t) => siteTarifi(t.id, { ...t, adimlar: [] })));
+      try {
+        const metin = (await oku('yapilis.json')) as Record<string, Pick<Tarif, 'adimlar' | 'puf'>>;
+        setSite(l.map((t) => siteTarifi(t.id, { ...t, ...(metin[t.id] ?? { adimlar: [] }) })));
+      } catch {
+        // Tarif sayfası yükleniyor yazar; sayfa yenilenince yeniden denenir.
       }
     };
     void yukle();

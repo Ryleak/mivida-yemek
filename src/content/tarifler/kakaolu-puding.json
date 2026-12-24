@@ -1,9 +1,10 @@
 {
   "ad": "Kakaolu puding",
-  "ozet": "Paketsiz.",
+  "ozet": "Paketsiz; dolapta 2 saat soğur.",
   "sure": 15,
   "porsiyon": 3,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "sut",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Kakao, nişasta ve şekeri tencerede karıştır.",
-    "Soğuk sütü azar azar ekleyip çırpma teliyle topak kalmayana kadar çırp; sıcak sütle topaklanır.",
-    "Orta-kısık ateşte sürekli karıştırarak pişir. Kaynamaya başladıktan sonra 2 dakika daha karıştır.",
-    "Kaşığın arkasını kalın kaplayınca ocaktan al.",
-    "Kaselere dök. Üstüne kabuk bağlamasın diye streçi pudinge değdirerek ört.",
-    "Oda sıcaklığına gelince dolapta 2 saat soğut."
+    "Zamanını ayarla: Ocak başında 15 dakika geçirirsin, puding sonra dolapta 2 saat soğur. Akşam yiyeceksen öğleden sonra yap. Üç küçük kâseyi tezgâha diz; puding pişince bekletmeden dökeceksin.",
+    "Kuru malzemeyi karıştır: {kakao} kakaoyu, {nisasta} nişastayı ve {seker} şekeri orta boy, kalın tabanlı bir tencereye koy. Ocağı açmadan çırpma teliyle karıştır, kakao topaklarını tencerenin kenarına bastırarak ez. Şeker tanecikleri nişastayı ayırır, süt girince topak olmaz.",
+    "Soğuk sütle aç: {sut} sütü dolaptan soğuk çıkar. Önce yarım çay bardağı kadarını dök, koyu ve pürüzsüz bir bulamaç olana kadar çırp. Kalanını azar azar ekle. Süt ılık olursa nişasta değdiği yerde pişip topaklanır.",
+    "Isıtmaya başla: Tencereyi orta ateşe al. 5–6 dakika, çırpma telini dibe ve köşelere değdirerek durmadan karıştır. İlk dakikalarda hiçbir şey olmuyor gibi görünür; yüzeydeki köpük kaybolmaya başlayınca koyulaşma yakındır.",
+    "Kaynat ve koyulaştır: Karışım ağırlaşıp ortasından kalın kabarcıklar patlayınca ateşi kısığa al. 2 dakika daha karıştırarak pişir. Bu 2 dakika nişastanın çiğ tadını giderir. Erken alırsan puding dolapta sulanır.",
+    "Kıvamına bak: Kaşığı daldırıp çıkar, sırtına parmağınla bir çizgi çek. Çizgi kapanmıyorsa olmuştur. Tencerede akışkan görünmesi doğrudur, soğudukça katılaşır. Ocağı kapat, 1 dakika daha karıştırıp buharını çıkar.",
+    "Kâselere dök: Üç kâseye paylaştır. Kabuk istemiyorsan streç filmi ya da pişirme kâğıdını pudingin yüzüne değdirerek ört. Kabuk seviyorsan üstünü açık bırak.",
+    "Soğut ve ye: Tezgâhta 20–30 dakika ılıt, sonra dolapta 2 saat tut. Kâseyi yana eğince yüzeyi oynamıyorsa oturmuştur. Örtüyü bir köşesinden yavaşça soy, dolaptan çıkarır çıkarmaz ye."
+  ],
+  "puf": [
+    "Topaklandıysa ocaktan al, ince süzgeçten kaşığın sırtıyla bastırarak geçir. Dibi tuttuysa kazımadan üstünü süz.",
+    "Puding ertesi gün su saldıysa kaynama kısa kalmıştır. Kabarcıkları gördükten sonra saati tut, 2 dakikayı doldur.",
+    "Beklemek istemezsen 10 dakika ılıtıp kaşıkla ye. Koyu sos gibi akar, tadı aynıdır.",
+    "Saklama: Üstü kapalı kâselerde dolapta 3 gün durur. Oda sıcaklığında 2 saatten uzun bırakma."
   ]
 }

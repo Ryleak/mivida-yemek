@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "1,5 santim kalınlığında ince kuzu pirzola seç. Kurula, kekik, tuz ve karabiberle ov.",
-    "Tavayı yüksek ateşte 2 dakika ısıt. Yağın yarısıyla pirzolaları tek sıra koy, 3 dakika elleme, çevir, 3 dakika daha pişir.",
-    "Yağlı kenarlarını tavaya dik tutup 1 dakika kızart. Ateşi kapat, nar ekşisini ve 1 kaşık suyu dök, pirzolaları içinde çevir.",
-    "Etleri tabakta 3 dakika dinlendir. Rokayı kalan yağ, nar tanesi ve kırılmış cevizle karıştır, yanına koy."
+    "Eti önceden çıkar: {pirzola} pirzolayı pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet. 1,5 cm kalınlığında ince kesim olsun. Buz gibi et tavayı soğutur; dışı kızarırken kemiğin yanı çiğ kalır. Yıkama. Bekletme yukarıdaki süreye girmez; vaktin yoksa hemen pişir, her yüzüne yarım dakika ekle.",
+    "Salatayı hazır et: {roka} rokayı yıka, kalın saplarını kopar, kâğıt havluyla kurula. {nar} nar tanesini ayıkla, aralarındaki acı beyaz zarı at. {ceviz} cevizi elinle iri kır. Üçünü bir kaba koy ama yağlama; yağlanan roka 5 dakikada söner.",
+    "Tavayı kızdır: 28–30 cm'lik kalın tabanlı çelik ya da döküm tavayı yüksek ateşte 2 dakika ısıt. O sırada pirzolayı kâğıt havluyla kurula, iki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp. Tavaya damlattığın su yuvarlanıyorsa {zeytinyagi:5} zeytinyağını koy, dibe yay.",
+    "İlk yüzü kızart: Pirzolaları tek sıra, birbirine değmeden diz, kemikler ortaya gelsin. 3 dakika elleme; altı koyu kahverengi bir kabuk tutar ve tavadan kendiliğinden ayrılır. Sığmıyorsa iki seferde pişir. Elini ve etin tabağını sıcak, köpüklü suyla yıka.",
+    "Çevir, yağını erit: Maşayla çevir, 2–3 dakika daha pişir. Sonra pirzolaları maşayla bir araya tutup yağlı kenarları tavaya dik bastır, 1 dakika kızart; beyaz kenar eriyip altın rengine döner. Parmağınla bastır: et yaylanıyorsa ortası pembedir (63 °C). Daha pişmiş istersen yüz başına 1 dakika ekle.",
+    "Sosu tavada yap: Ocağı kapat, tavadaki fazla yağı maşayla tuttuğun kâğıt havluya emdir. {kekik} kekiği, {nar-eksisi} nar ekşisini ve {su:15} sıcak suyu dök. Tava kendi sıcağıyla fokurdar; 20–30 saniyede şurup gibi koyulaşır. Pirzolaları iki yüzü parlayana kadar sosta çevir.",
+    "Dinlendir ve tabağa al: Pirzolaları tabağa alıp 3 dakika beklet; et bu sürede pişmeyi bitirir, suyunu içinde tutar. Salatayı {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla şimdi karıştır. Rokayı pirzolanın yanına koy, tavada kalan sosu ikisinin de üstüne gezdir."
+  ],
+  "puf": [
+    "Nar ekşisi şekerlidir, yanan ocakta birkaç saniyede yanıp acılaşır. Sosu hep ocak kapalıyken yap; çok koyulaşırsa 1 kaşık sıcak suyla aç.",
+    "Kekik de bu yüzden sosa girer: baştan ete sürülürse yüksek ateşte kararır, kokusu yerine yanık tadı kalır.",
+    "Yalnız yapışmaz tavan varsa boşken orta ateşte 2 dakika ısıt, yağı koyduktan sonra ateşi orta-yükseğe al. Kaplama boşken yüksek ateşe dayanmaz.",
+    "Artan pirzola kapaklı kapta dolapta 3 gün durur. Kapağı kapalı tavada 1 kaşık suyla dumanı tütene kadar ısıt; salatayı taze karıştır."
   ]
 }

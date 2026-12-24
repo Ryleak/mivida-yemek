@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kusbasi",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu kurula, tencerede yağla yüksek ateşte 5 dakika kızart. Doğranmış soğanı ekle, 3 dakika çevir.",
-    "Salçayı 1 dakika kavur. Küp doğranmış patates ve havucu, 2 su bardağı sıcak su ve tuzla ekle.",
-    "Kapağı kapat, kısık ateşte 15 dakika pişir. Bezelyeyi koy, 10 dakika daha pişir.",
-    "Patates çatalla ezilmeli, tavuk beyaz olmalı. Dereotu serp."
+    "Sebzeyi doğra: {sogan} soğanı soy, yarım santimden küçük küp doğra. {havuc} havucu soy, yarım santim kalınlığında halka kes. {patates} patatesi soy, 2 cm'lik küp doğra ve kararmasın diye soğuk suda beklet. {bezelye} donuk bezelyeyi dondurucuda bırak, çözdürmek gerekmez.",
+    "Tavuğu kurula: {tavuk-kusbasi} tavuk kuşbaşıyı dolaptan şimdi çıkar, yıkama. Kâğıt havluyla her yanını bastırarak kurula; ıslak et tencerede kızarmaz, su salar. 4 cm'den iri parça varsa ikiye böl. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: Geniş, kalın tabanlı, kapaklı tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:8} zeytinyağını koy, dalgalanınca eti tek kat yay. 3 dakika oynatma, çevir, 2 dakika daha tut. Dışı altın rengi olunca bir tabağa al. İçi henüz çiğdir; sona doğru tencereye dönecek, böylece kurumayacak.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, {zeytinyagi:4} zeytinyağını ve soğanı koy. 4 dakika, kenarları şeffaflaşana kadar çevir, dipteki tortuyu kazı. {domates-salcasi} domates salçasını ekle, 1–2 dakika ezerek karıştır; rengi koyulaşınca çiğ tadı gider.",
+    "Patatesi ve havucu pişir: Patatesi süz, havuçla birlikte tencereye at, 1 dakika çevir. {su:400} kaynar suyu, {tuz:7} tuzu ve {karabiber:1} karabiberi ekle; su sebzenin hizasına gelsin. Kaynayınca kapağı kapat, kısık ateşte 8 dakika pişir. Çatal patatese girmeli ama ortasında hâlâ direnç olmalı.",
+    "Bezelyeyi ve tavuğu ekle: Donuk bezelyeyi ve tavuğu tabakta biriken suyuyla tencereye koy, bir kez karıştır. Ateşi ortaya aç, 2–3 dakikada yeniden kaynasın. Kapağı kapat, kısık ateşte 8–10 dakika pişir. Bezelyeyi başta koyarsan rengi sararır, kabuğu buruşur.",
+    "Pişmesini kontrol et: En iri tavuk parçasını ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Patates çatalla ezilmeli, bezelye dişe hafif diri gelmeli. Biri geri kaldıysa kapağı kapatıp 3 dakika daha tut. Suyu çoksa birkaç patates küpünü tencerenin kenarında ez; koyulaşır.",
+    "Dereotuyla bitir: Ocağı kapat. {dereotu} dereotunu yıka, kurula, kalın saplarını atıp ince kıy. Yarısını yemeğe karıştır, kapağı kapalı 3 dakika beklet. Derin tabaklara suyuyla paylaştır, kalan dereotunu serp. Kaynarken eklenen dereotu kararır ve kokusu uçar."
+  ],
+  "puf": [
+    "Patatesleri aynı boyda kes. Küçükler dağılıp yemeği bulandırırken iriler çiğ kalır.",
+    "Yemek koyulaşıp dibe tutmaya başladıysa kaşıkla kazıma. Üstünü başka tencereye aktar, sıcak su ekle; yanık tadı dipte kalır.",
+    "Taze bezelye kullanırsan patatesle birlikte koy, 20–25 dakika ister. Donuk bezelye ön haşlanmıştır, bu yüzden sona kalır.",
+    "Kapaklı kapta dolapta 3 gün durur, ertesi gün suyunu çeker. Birkaç kaşık sıcak suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 14,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "hellim",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 195 derecede 3 dakika ısıt. Hellimi 1 santim dilimle, kağıt havluyla kurula.",
-    "Şeftaliyi 8 dilime ayır. Hellim ve şeftaliye yağın yarısını sür, sepete tek kat diz.",
-    "8 dakika pişir, yarısında çevir. Hellim altın rengi alsın, şeftali dağılmasın.",
-    "Rokayı balzamik ve kalan yağla karıştır, kırılmış cevizi serp.",
-    "Hellimi sıcakken üstüne koy; soğursa sertleşir. Hellim tuzludur, salataya tuz ekleme."
+    "Airfryer'ı ısıt: 195 dereceye ayarla, boş olarak 3 dakika çalıştır. Şeftalinin suyu çoktur; sepet sıcak değilse kızarmadan sulanır ve dağılır.",
+    "Hellimi ve şeftaliyi kes: {hellim} hellimi dolaptan çıkar, 1 cm kalınlığında dilimle, kâğıt havluyla kurula. {seftali} şeftaliyi yıka, kurula, çekirdeğine kadar çepeçevre kes, burarak ayır. Kabuğunu soyma, dilimi bir arada tutar. 2 cm kalınlığında dilimler hâlinde böl.",
+    "Yağla: {zeytinyagi:4} zeytinyağını fırçayla hellimin ve şeftalinin iki yüzüne ince sür. Şeftalinin kesik yüzünü önce havluyla bastır; ıslak yüz yağı tutmaz.",
+    "Airfryer'da pişir: Hepsini sıcak sepete tek kat, aralıklı diz. 195 derecede 4 dakika pişir. Hellimi maşayla, şeftaliyi ince spatulayla çevir, 4 dakika daha pişir. Hellim altın rengi benekler almalı, şeftalinin kenarı koyulaşmalı ama dilim biçimini korumalı.",
+    "Yeşilliği hazırla: Onlar pişerken {roka} rokanın kalın saplarını kes, soğuk suda yıka, beze sarıp kurula. Islak yaprak sosu tutmaz. {ceviz} cevizi elinle yarım santimlik parçalara kır.",
+    "Sosu karıştır: Geniş kâsede {balzamik} balzamik, {zeytinyagi:4} zeytinyağı ve {karabiber:0.5} karabiberi çatalla 15 saniye çırp. Rokayı ancak hellim sepetten çıkarken ekle, iki kez altüst et. Erken karışan roka balzamiğin ekşisiyle söner.",
+    "Tabağı kur: Rokayı iki tabağa yay. Şeftaliyi, sonra sıcak hellimi üstüne diz, cevizi serp. Kâsenin dibinde kalan sosu hellimin üstüne gezdir. Tuz atma, hellimin tuzu salataya yeter. Hemen ver; hellim 10 dakikada sertleşir."
+  ],
+  "puf": [
+    "Olgun ama sert şeftali seç. Parmağın iz bırakıyorsa çok yumuşaktır; onu pişirme, çiğ dilimleyip salataya koy.",
+    "Şeftali kararmadan al. Şekeri kenardan yanmaya başlarsa sepetten önce onu çıkar, hellim 1–2 dakika daha kalsın.",
+    "Salata akşama kalacaksa rokayı, sosu ve pişenleri ayrı kaplarda dolapta tut. Hellimi yerken 190 derecede 2 dakika ısıt.",
+    "Hellim erimez, içi yumuşar. Akmasını bekleyip uzun tutarsan kurur ve dişe takılır."
   ]
 }

@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Karidesleri brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Karidesi hazırla: {karides} ayıklanmış karidesi dolaptan çıkar. Donuksa geceden dolapta çözdür; unuttuysan ağzı kapalı poşetle soğuk suda 20 dakika tut. Sırtını bıçak ucuyla çizip siyah damarı çek. Kâğıt havluyla iki yüzünü de kurula, tabağıyla dolaba geri koy; brokoli bitene kadar orada beklesin.",
+    "Sebzeyi hazırla: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır, sapını soyup yarım santim kalınlığında dilimle. {sarimsak} sarımsağı incecik kıy ve iki eşit parçaya ayır; yarısı brokoliye, yarısı karidese gidecek.",
+    "Bademi kavur: {badem} bademi 28 cm'lik kapaklı tavada, yağsız, orta ateşte 3 dakika sallayarak kavur. Kokusu çıkınca tahtaya al, bıçakla iri kır.",
+    "Brokoliyi pişir: Aynı tavaya brokoliyi, {su:60} sıcak suyu ve {tuz:1} tuzu koy. Kapağı kapatıp orta-yüksek ateşte 4 dakika pişir. Kapağı aç, su bitince {zeytinyagi:2} zeytinyağını, sarımsağın yarısını ve {pul-biber:1} pul biberi ekle, 1 dakika çevir. Brokoliyi geniş bir tabağa yay; üst üste yığarsan kendi buharında pişmeyi sürdürür.",
+    "Tavayı kızdır: Tavayı kâğıt havluyla sil, orta-yüksek ateşte 1 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, dalgalanmasını bekle. Soğuk tavada karides su salar, kızarmaz.",
+    "Karidesi pişir: Karidesleri tek sıra diz, {tuz:1} tuzu serp, 1,5–2 dakika dokunma. Pembe renk kenardan yarıya çıkınca çevir. Kalan sarımsağı ve {pul-biber:1} pul biberi araya at, 1–1,5 dakika daha pişir. Karides mat ve pembe olmalı, C harfi gibi kıvrılmalı; ortası griyse 30 saniye daha tut.",
+    "Birleştir: Brokoliyi tavaya geri koy, 30 saniye çevir, ocağı kapat. {limon-suyu} limon suyunu gezdir, dipteki kahverengi tortuyu spatulayla kazıyıp karıştır. Tabağa al, bademi üstüne serp, karides sıcakken ye."
+  ],
+  "puf": [
+    "Karidesi brokoliyle birlikte buharda pişirme. Dört dakika kapak altında kalırsa lastik gibi olur; o yüzden en son ve tek başına giriyor.",
+    "Karides pembe satıldıysa önceden haşlanmıştır. Tavada yalnız 1 dakika, ısınana kadar çevir.",
+    "Tavada su birikirse karides iyi kurulanmamıştır. Karidesi kenara al, suyu ateşte uçur, sonra kızartmayı sürdür.",
+    "Artanı 2 saat içinde dolaba koy, ertesi gün soğuk olarak ye. Karides yeniden ısıtınca sertleşir, limonla soğuk salata gibi daha iyidir."
   ]
 }

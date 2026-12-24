@@ -1,7 +1,7 @@
 {
   "ad": "Lavaş tabanlı pırasalı kiş",
   "ozet": "Hamur açılmaz, taban lavaştan.",
-  "sure": 30,
+  "sure": 33,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Pırasayı boyuna yar, katlarının arasını yıka, ince doğra. Tavada yağla 5 dakika yumuşat, tuzla.",
-    "22 santimlik fırın kabını hafif yağla, lavaşı kenarları yukarı çıkacak biçimde içine yerleştir.",
-    "Yumurtaları süt, lor ve muskatla çırp. Pırasayı kat, lavaşın içine dök.",
-    "Rendelenmiş kaşarı serp. 16-17 dakika, ortası sallanmayana ve lavaşın kenarı kızarana kadar pişir.",
-    "2 dakika dinlendir, dilimle. Kenar erken koyulaşırsa üstünü pişirme kağıdıyla kapat."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortanın bir altına tak; lavaş alttan ısı alırsa ıslak kalmaz. 10–12 dakikada ısınır. 22 cm çapında, kenarı en az 4 cm yüksek bir fırın kabı çıkar.",
+    "Pırasayı temizle: {pirasa} pırasanın kökünü ve sert koyu yeşil ucunu kes. Boyuna yar, katlarını aralayıp akan suda yıka; toprak katların arasında saklanır, dişe gelir. Kâğıt havluyla kurula, yarım santim kalınlığında doğra.",
+    "Pırasayı yumuşat: 24–26 cm'lik tavayı boşken orta ateşte 1 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. Pırasayı ve {tuz:1} tuzu ekle, kapaksız 5–6 dakika arada karıştır. Yumuşayıp parlasın, kahverengileşmesin; suyu tavada kalmasın. Ocaktan al, genişçe yay ki ılısın.",
+    "Yumurtalı harcı çırp: Pırasa kavrulurken {yumurta} yumurtayı geniş bir kâseye kır, çatalla 30 saniye çırp. {lor} loru ufalayarak, {sut} sütü, {muskat} muskatı, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi ekle, karıştır. Lorun küçük taneleri görünebilir, pürüzsüz olması gerekmez.",
+    "Lavaşı kaba yerleştir: Kabın dibini ve kenarını {zeytinyagi:3} zeytinyağıyla sıvazla. {lavas} lavaşı ortalayarak içine oturt, dibe ve köşeye elinle bastır, kenarı yukarı çıksın. Kaptan çok taşan yeri içe katla. Kuruyup çatlıyorsa ıslak elini üstünde gezdir; delik kalırsa harç alta sızar.",
+    "Doldur: Pırasayı harca kat, karıştır, hemen lavaşın içine dök. Bekletme, harç lavaşı ıslatır. {kasar} kaşarı rendele, üstüne eşit serp. Harç lavaşın kenarından en az 1 cm aşağıda kalmalı; pişerken kabarır.",
+    "Fırınla: Kabı ısınmış fırına ver, 17–19 dakika pişir. Üstü altın rengi alır, kenarı kabarır. Kabı hafifçe salla: ortası sıvı gibi dalgalanmamalı, tek parça kıpırdamalı. Lavaşın ucu 10. dakikada koyulaştıysa üstünü folyoyla gevşekçe ört.",
+    "Kontrol et, dinlendir: Ortaya bıçak batır; ıslak yumurta bulaşmadan, temiz çıkmalı (71 °C). Akışkan yer varsa 3 dakika daha pişir. Tezgâhta 3 dakika dinlendir; iç toparlanır, dilim dağılmaz. Dörde böl, ince bir spatulayla dibinden kaldırıp tabağa al."
+  ],
+  "puf": [
+    "Pırasanın suyu tavada kaldıysa ateşi yükseltip 1 dakika daha çevir. Sulu pırasa kişin ortasını pişirmez, dibini de ıslatır.",
+    "Sıcak pırasayı yumurtaya bir anda boşaltma, değdiği yer pıhtılaşır. Tavada 2 dakika ılıması yeter.",
+    "Kabın 22 cm'den büyükse harç ince yayılır, 13. dakikada bakmaya başla. Daha küçük ve derin kapta 5 dakika ekle.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. 170 derecelik fırında 8–10 dakika, ortası dumanı tütene kadar ısıt; mikrodalgada lavaş yumuşar."
   ]
 }

@@ -1,9 +1,11 @@
 {
   "ad": "Sebzeli kıyma sote",
   "ozet": "Dolapta ne varsa.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -31,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı yarım ay, biberleri şerit doğra, domatesi küp doğra.",
-    "Tavayı orta-yüksek ateşte ısıt, kıymayı yağsız koy, ufalayarak 6 dakika, suyunu çekip pembelik kalmayana kadar kavur.",
-    "Soğanı ve biberleri ekle, 5 dakika çevir.",
-    "Domates, kimyon ve tuzu ekle, 6 dakika daha pişir.",
-    "Bulgur, pilav ya da lavaşla ye."
+    "Soğanı ve biberi doğra: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {kapya-biber} kapya biberin ve {biber} yeşil biberin sapını, çekirdeğini çıkar, yarım parmak kalınlığında şerit yap. Eş kalınlıkta olsunlar ki biri dağılırken öteki çiğ kalmasın.",
+    "Domatesi doğra: {domates} domatesi soy, 1 cm'lik küp doğra. Akan suyunu atma, kâsede domatesle birlikte tut; yemeğin sosu bu sudur.",
+    "Tavayı ısıt: 28 cm'lik geniş, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Yağ koyma, kıyma sebzeye yetecek kadarını bırakır.",
+    "Kıymayı kavur: {yagsiz-kiyma} kıymayı dolaptan çıkarıp tavaya yay, ateşi orta-yükseğe al. 2 dakika dokunma, sonra tahta kaşıkla ufalayarak 4–5 dakika kavur. Kıyma önce su salar; su çekilip cızırtı başlayınca ve taneler kahverengiye dönünce sıra sebzededir.",
+    "Sebzeyi ekle: Soğanı ve biberleri kıymaya kat, ateşi ortaya indir. 5 dakika, dakikada bir çevir. Soğanın kenarları şeffaflaşmalı, biber bükülecek kadar yumuşamalı ama rengi canlı kalmalı.",
+    "Domatesle pişir: Domatesi suyuyla dök, {kimyon} kimyon, {tuz:4} tuz ve {karabiber:1} karabiber at. Tavanın dibine yapışan kahverengi tortuyu domatesin suyuyla kazı. Kapaksız, orta ateşte 5 dakika, domates ezilip sosu koyulaşana kadar pişir.",
+    "Kıvama bak: Kaşığı tavanın dibinde çek; iz bir an açık kalıyorsa tamamdır. Suluysa 2 dakika daha kaynat, kuruduysa 2 kaşık sıcak su kat. Kıymada pembelik kalmamış olmalı (71 °C). Ocağı kapat, 2 dakika beklet, çukur tabağa suyuyla birlikte al."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Soğanı kıymayla aynı anda koyma. Soğan su salar, kıyma kızarmak yerine haşlanıp gri kalır.",
+    "Kimyonu domatesle birlikte ver. Kuru tavada uzun kalan kimyon yanar, acılaşır.",
+    "Domates ekşiyse pişirmeyi 3 dakika uzat; suyu uçtukça ekşiliği azalır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

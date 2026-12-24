@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli susamlı lahana kavurması",
   "ozet": "Soya soslu, zencefilli çıtır lahana ve fasulye.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
-    "Fasulyeyi tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+    "Fasulyeyi süz: {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, köpük bitene kadar soğuk suyla durula. Kâğıt havluya tek kat yay, üstüne ikinci bir havlu koyup elinle hafifçe gezdir. Sen sebzeyi doğrarken kurusun; ıslak fasulye tavaya yapışır ve dağılır.",
+    "Sebzeyi doğra: {lahana} beyaz lahananın koçanını çıkar, yıka, kurula, yarım santimden dar şeritler kes. {havuc} havucu soyup kibrit çöpü gibi çubuklara böl. {zencefil} taze zencefili kaşık kenarıyla soy, rendele. {soya-sosu} soya sosu ve zencefili bir fincanda karıştır.",
+    "Susamı kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı kuru tavaya dök. 2 dakika sallayarak kavur; kokusu çıkıp açık altın rengi olunca bir kaba boşalt.",
+    "Fasulyeyi kızart: Tava hâlâ sıcakken ateşi orta-yükseğe al, 30 saniye sonra {zeytinyagi:3} zeytinyağını koy. Fasulyeyi tek kat yay, 2 dakika dokunma; altı kabuk bağlasın. Tavayı sallayarak çevir, kaşık sokma. 2 dakika daha tut, {kimyon} kimyonu serp, 20 saniye sonra tabağa al.",
+    "Lahanayı kavur: Boşalan tavaya {zeytinyagi:2} zeytinyağını koy, havucu 1 dakika çevir. Lahanayı ve {su:30} suyu ekle; su buhar olup sert şeritleri yumuşatır. Kapak kapatmadan, orta-yüksek ateşte, sık sık çevirerek 4–5 dakika kavur. Su uçmalı, lahana parlak ve diri kalmalı.",
+    "Sosu ver: Zencefilli soya sosunu lahananın üstüne gezdir, 1 dakika çevir. Tavada sıvı kalmasın; kalırsa yarım dakika daha tut.",
+    "Birleştir: Ocağı kapat. Fasulyeyi ve {limon-suyu} limon suyunu ekle, spatulayı alttan sokup iki kez çevir. Tat; fasulye yavan geldiyse {tuz:0.5} tuz at. Tabağa al, susamı en üste serp. Bekledikçe sulanır, sıcakken ye."
+  ],
+  "puf": [
+    "Fasulye tavada ezildiyse çok karıştırılmıştır. Ezilenleri ayıklama, lahanayla karıştır; sosu tutar, yemek daha doyurucu olur.",
+    "Limon suyunu ateş kapandıktan sonra koy. Kaynayan limon acılaşır, lahananın rengi de donuklaşır.",
+    "Sebzeyle fasulyeyi birlikte kızartmaya çalışma. Lahana su salar, fasulyenin kabuğu yumuşar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaksız tavada, dumanı tütene kadar çevirerek ısıt; susamı yeniden serpme, kalan yeter."
   ]
 }

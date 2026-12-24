@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Bonfileyi pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; dilimlenmiş bonfileyi ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Bonfileyi dolaptan çıkar: {bonfile} bonfileyi pişirmeden 30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet; bu süre tarife girmez. Bonfile kalın bir parçadır, soğuk girerse dışı kurur, ortası çiğ kalır. Yıkama. Üstünde gümüş renkli zar varsa bıçağın ucuyla sıyır; pişince yumuşamaz. Bıçağı ve elini sıcak, köpüklü suyla yıka. Vaktin yoksa eti hemen pişir, her yüzüne 1 dakika ekle.",
+    "Pancarı ekşiyle ov: Eldivenle {pancar} pancarı soy, ince rendele. {nar-eksisi} nar ekşisini ve {tuz:0.5} tuzu ekle, avucunda sıkarak yarım dakika ov. Kâsede, tezgâhta beklet; etin pişmesi ve dinlenmesi ona yeter.",
+    "Rokayı yıka: {roka} rokayı su dolu kapta çalkala, kumu dibe çöksün, yaprakları elinle üstten al. Kâğıt havluya sarıp hafifçe sallayarak kurut. Kalın sapları kopar.",
+    "Tavayı kızdır: 20–24 cm'lik kalın tabanlı çelik ya da döküm tavayı orta-yüksek ateşte 3 dakika boş ısıt. Bu arada bonfileyi kâğıt havluyla kurula, her yanına {tuz:1.5} tuz serp, elini yıka. {zeytinyagi} zeytinyağını tavaya koy; 20 saniyede dalgalanır.",
+    "Yüzlerini kızart: Eti tavaya koy, 4 dakika dokunma. Altında koyu kahverengi bir kabuk oluşunca çevir, 4 dakika daha pişir. Tava çok duman çıkarırsa ateşi ortaya indir; bu kalınlıkta et hızlı değil, dengeli ısı ister.",
+    "Kenarlarını çevir: Bonfileyi maşayla dik tut, yan yüzlerini tavaya değdirerek toplam 1–2 dakika gezdir. 3 cm kalınlıkta orta pişmiş olur. Termometreyi yandan tam ortasına sok, 63 °C görünce al. Daha düşükse ateşi ortaya indirip 1–2 dakika daha tut.",
+    "Dinlendir, elmayı kes: Eti tahtaya al, {karabiber} karabiberi serp, üstüne folyoyu gevşekçe ört ve 5 dakika beklet. Bu arada {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {ceviz} cevizi iri kır.",
+    "Dilimle, kâseyi kur: Bonfileyi liflerine dik, 1 cm kalınlığında dilimle; bu et yumuşaktır, incecik kesmene gerek yok. Kâsenin bir yarısına rokayı, öbürüne pancarı suyuyla koy. Dilimleri ortaya, kızaran kenarları görünecek biçimde diz. Elmayı ve cevizi serp."
+  ],
+  "puf": [
+    "Bonfilenin yağı yoktur, fazla pişmeyi bağışlamaz. Termometren yoksa 4 dakikanın sonunda bastır: çiğ et gibi çöküyorsa daha var, sertse geç kalmışsındır.",
+    "Pahalı eti sık çevirme ve çatalla delme; delinen yerden suyu akar. Maşa ya da iki kaşık kullan.",
+    "Pancar sularını giysiye ve tahta kaşığa bırakır. Rendeyi ve kâseyi bekletmeden soğuk suya tut, leke o zaman çıkar.",
+    "Pancar yiyince idrar ertesi güne kadar pembeleşebilir. Bu pancarın boyasıdır, zararsızdır."
   ]
 }

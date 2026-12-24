@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. İnce kuşkonmaz seç, dipteki sert kısmı kırıp at.",
-    "Dil peynirini ince uzun tellere ayır. Üç dört kuşkonmazı biraz peynirle birlikte hindi füme dilimlerine sıkıca sar.",
-    "Sarmaları birleşme yeri alta gelecek biçimde tepsiye diz. Zeytinyağı sür, karabiber serp. Hindi füme tuzludur, tuz ekleme.",
-    "Üstten ikinci rafta 4 dakika pişir, çevir, 3-4 dakika daha tut. Kuşkonmaza bıçak kolayca batmalı.",
-    "Ekmeği son 1 dakikada tepsinin kenarında ısıt, sarmaların yanında ye."
+    "Izgarayı aç: Fırının rafını üstten ikinci sıraya al, üst ızgarayı en yüksek ayarda çalıştır; 5–6 dakikada kızarır. Izgara ayarın yoksa fırını alt-üst ayarda 230 dereceye 15 dakika önceden aç; o zaman yemek 25–30 dakikada hazır olur. Tepsiye alüminyum folyo ser; pişirme kâğıdı ızgaranın altında tutuşabilir.",
+    "Kuşkonmazı ayıkla: {kuskonmaz} kuşkonmazı yıka, kâğıt havluyla kurula. Sapı iki elinle tutup bük; sert dip kendiliğinden kırılır, onu at. 1 cm'den kalın olanları boyuna ikiye böl. Kalın sap bu kısa sürede yumuşamaz.",
+    "Peyniri tel tel ayır: {dil-peyniri} dil peynirini ve {hindi-fume} hindi fümeyi dolaptan çıkar. Peyniri elinle uzunlamasına ince teller hâlinde ayır. Kuşkonmazı, peyniri ve füme dilimlerini sayıp 8 eş paya böl; paylar eşit olursa hepsi aynı anda pişer.",
+    "Sarmaları yap: Füme payını tahtaya yay, dilimlerin kenarı birbirinin üstüne 1 cm binsin. Ortasına kuşkonmazları koy, peynir tellerini sapların arasına yerleştir. Sıkıca sar; uçlar dışarıda kalsın. Peynir dışarı taşarsa folyoya akıp yanar, içeride kaldığından emin ol.",
+    "Yağla, diz: Sarmaları birleşme yeri alta gelecek biçimde tepsiye, aralarında 2 cm boşlukla diz. {zeytinyagi} zeytinyağını fırçayla ya da parmağınla üstlerine ve açıkta kalan kuşkonmaz uçlarına sür. {karabiber} karabiber serp. Hindi füme tuzludur, tuz koyma.",
+    "Izgarada pişir: Tepsiyi kızgın ızgaranın altına ver, 4 dakika pişir. Fümenin kenarları kıvrılıp kızarınca maşayla çevir, 3–4 dakika daha tut. Fırının başından ayrılma; ızgarada kızarmayla yanma arası 1 dakikadır. 230 derecelik fırında bu süre toplam 9–10 dakikadır.",
+    "Ekmeği ısıt, tabağa al: {ekmek} ekmeği son 1 dakikada tepsinin boş kenarına koy. Bıçağın ucunu kuşkonmazın sapına batır; hafif dirençle girmeli, içi diri kalabilir. Adam başı dört sarmayı ekmeğin yanına koy, folyodaki yağı ekmeğe gezdir. Peynir uzarken ye."
+  ],
+  "puf": [
+    "Hindi füme zaten pişmiştir; burada yalnız ısınır ve kenarı kızarır. Uzun tutarsan kurur ve tuzu öne çıkar.",
+    "Sarma açılıyorsa birleşme yeri üstte kalmıştır. O yüzü önce pişir ya da kürdanla tuttur, yerken çıkar.",
+    "Kuşkonmaz sert kaldıysa ızgarayı kapat, tepsiyi sıcak fırında kapak kapalı 3 dakika beklet. Üstü yanmadan içi yumuşar.",
+    "Sarmaları sabahtan yapıp üstü kapalı olarak dolapta tutabilirsin. Pişmişi 1 gün içinde ye; bekleyen dil peyniri sertleşir."
   ]
 }

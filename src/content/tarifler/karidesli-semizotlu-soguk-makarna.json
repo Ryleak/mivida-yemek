@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Karidesleri üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Karidesi hazırla: {karides} ayıklanmış karides donuksa bir gece önceden dolaba al. Unuttuysan ağzı kapalı poşette soğuk suya bastır, 20 dakikada çözülür; sıcak suda çözme. Sırtında siyah çizgi kaldıysa bıçağın ucuyla çiz, çekip çıkar. Kâğıt havluyla iki yüzünü de kurula, tavaya gireceği ana kadar dolapta tut. Elini ve karidesin değdiği yeri sıcak, köpüklü suyla yıka.",
+    "Makarnayı haşla: {su:600} suyu ısıtıcıda kaynatıp tencereye al, yüksek ateşte yeniden fokurdayınca {tuz:6} tuz at. {tam-bugday-makarna} tam buğday makarnayı ekleyip 1 dakika karıştır. Kapaksız, orta-yüksek ateşte paketteki süre kadar, çoğu zaman 9–10 dakika pişir; soğuk yenecek, dişe sert gelmesin.",
+    "Yeşilliği yıka: Bu arada {semizotu} semizotunun yapraklı uçlarını kopar, geniş bir kap dolusu soğuk suda çalkala, kaldırıp al. Suda kum görmeyene kadar yinele, kurula. {domates} domatesi 1 cm'lik küp kes. {sarimsak} sarımsağı soy, incecik doğra.",
+    "Soğut ve süz: Makarna olunca süzgece dök, soğuk suyun altında yarım dakika elinle karıştır. Serinleyince süzgeci silkele, tencerenin üstünde damlamaya bırak.",
+    "Tavayı kızdır: 26–28 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt; su damlası yuvarlanmalı. {zeytinyagi} zeytinyağını koy, 20 saniyede dalgalanır. Duman çıkarsa tavayı ateşten çek.",
+    "Karidesi pişir: Karidesleri tek sıra diz, {tuz:1} tuz serp, 1,5–2 dakika dokunma. Kenarları pembeleşince tek tek çevir, 1 dakika daha tut. Sarımsağı ve {pul-biber} pul biberi boşluklara at, 30 saniye karıştır; daha uzun kalırsa sarımsak yanar. Hepsi pembe, mat ve C harfi gibi kıvrıkken tabağa al.",
+    "Yoğurtla birleştir: Karides 2 dakika ılırken geniş kapta {yogurt} yoğurdu, kopardığın {feslegen} fesleğeni ve {tuz:0.5} tuzu çırp. Önce makarnayı bula, sonra domatesi ve semizotunu ekleyip iki kez çevir. Tabağa al, karidesi sarımsaklı yağıyla üstüne dök."
+  ],
+  "puf": [
+    "Karides O harfi gibi kapandıysa fazla pişmiştir ve lastik gibidir. İrili ufaklı karışıksa küçükleri önce al.",
+    "Islak karides tavada kızarmaz, suyunda haşlanır. Tava su dolduysa karidesi al, suyu dök, tavayı yeniden ısıtıp sürdür.",
+    "Hazır pişmiş (pembe) karides aldıysan yalnız sarımsaklı yağda 1 dakika ısıt; ikinci kez pişerse sertleşir.",
+    "Pişmiş karides dolapta kapaklı kapta 1 gün durur. Yeniden ısıtma, soğuk hâliyle makarnaya kat."
   ]
 }

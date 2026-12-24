@@ -1,7 +1,7 @@
 {
   "ad": "Teriyaki tavuk ve edamame tepsisi",
   "ozet": "Tatlı tuzlu sos tepside koyulaşır.",
-  "sure": 27,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye, içinde boş tepsiyle ısıt. Biberi 2 santimlik kare doğra. Edamameyi donuksa 2 dakika sıcak suda beklet, süz.",
-    "2 santimden iri tavuk parçalarını böl, kurula. Susam yağı ve rendelenmiş zencefille ov. Teriyaki tuzludur, tuz atma.",
-    "Tavuğu ve biberi kızgın tepsiye tek kat yay, 9 dakika pişir. Tahtayı ve elini sıcak köpüklü suyla yıka.",
-    "Edamameyi ve teriyaki sosunu ekle, hepsini karıştır. 6-7 dakika daha, sos parlayıp yapışana kadar tut.",
-    "En iri tavuğu kes; pembeyse 2 dakika daha ver. Susamı serp."
+    "Fırını tepsiyle ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ikisi de ısınır. Kızgın tepside tavuk hemen kızarmaya başlar, soğuk tepside suyunu salıp haşlanır.",
+    "Sebzeyi hazırla: {kapya-biber} kapya biberi yıka, çekirdeklerini ayır, 2 cm'lik kareler doğra, kâğıt havluyla kurula. {edamame} donuk, ayıklanmış edamameyi bir kâseye koy, üstünü geçecek kadar sıcak suda 3 dakika beklet. Süz, kurula; buzu tepside erirse sos sulanır.",
+    "Tavuğu ov: {tavuk-kusbasi} tavuk kuşbaşını dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'den iri parçaları böl. {zencefil} zencefili soy, ince rendele. Tavuğu zencefil, {susam-yagi} susam yağı ve {karabiber:0.5} karabiberle karıştır. Teriyaki çok tuzludur, tuz koyma. Bekletmeden pişir.",
+    "Kâğıda yay: Tezgâhta bir pişirme kâğıdına tavuğu ve biberi aralıklı, tek sıra yay. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka. Kızgın tepsiyi eldivenle çıkar, kâğıdı kenarlarından tutup üstüne kaydır. Kâğıt olmazsa sosun şekeri tepsiye yapışıp yanar.",
+    "Sossuz pişir: Orta rafta 9 dakika pişir. Tavuğun dışı beyazlamış, kenarları renk almaya başlamış olmalı. Tepside su biriktiyse kaşıkla al; sos kuru yüzeye yapışır, suyun içinde incelir.",
+    "Sosu ekle: Edamameyi ve {teriyaki} teriyaki sosunu tepsiye koy, her parça parlayana kadar spatulayla karıştır, yeniden tek sıra yay. 6–7 dakika daha pişir. Sos kabarcıklanıp koyulaşmalı, tavuğa sır gibi yapışmalı.",
+    "Kontrol et, susamla: En iri parçayı kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2 dakika daha pişir. {susam} susamı serp, kâğıttaki sosla son kez karıştır. Sos soğudukça koyulaşır; tepside bekletme, hemen tabağa al."
+  ],
+  "puf": [
+    "Teriyakiyi baştan koyma. İçindeki tatlı kısım 220 derecede 10 dakikayı geçince yanar, acı tat verir.",
+    "Sos hâlâ sıvıysa tavuğu kenara topla, sosu ortada açıkta bırak, 2 dakika daha pişir. Şeritler hâlinde koyulaşınca karıştır.",
+    "Edamame kabuklu geldiyse kabuğunu yeme; önce 4 dakika kaynat, tanelerini sıkarak çıkar, ölçüyü ayıklanmış taneyle tut.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 1–2 kaşık suyla ısıt; sos çözülür, dumanı tütünce al."
   ]
 }

@@ -29,10 +29,17 @@
     }
   ],
   "adimlar": [
-    "Ton balığını süzgeçte iyice süz.",
-    "Avokadoyu ikiye böl, çekirdeğini çıkar, kaşıkla al; limon suyu ve tuzla ez. Limon kararmasını önler.",
-    "Domatesi küçük doğra, avokadoya kat.",
-    "Yeşilliği yıka, kurula, tabağa yay.",
-    "Avokadoyu ve ton balığını üstüne koy, karabiber çek."
+    "Yeşilliği yıka: {yesillik} yeşilliği bol soğuk suda çalkala, suyunu değiştirip bir kez daha yıka. Kâğıt havlunun arasında bastırarak kurula. Islak yaprağın üstünde ezme kayar, tabağın dibi su dolar.",
+    "Balığı süz: Konserve ton balığını süzgece al, çatalın tersiyle bastır. Süzülmüş {ton-baligi} ton balığını süzgeçte beklet; sen ezmeyi hazırlarken son damlalar da aksın.",
+    "Domatesi doğra: {domates} domatesi yıka, ikiye böl, çekirdekli suyunu kaşıkla ayır. Etini 1 cm'den küçük küp doğra. Çekirdek kalırsa avokado ezmesi sulanır ve tabakta yayılır.",
+    "Avokadoyu aç: {avokado} avokadoyu uzunlamasına, bıçak çekirdeğe değene kadar çepeçevre kes. İki yarıyı ters yöne çevirip ayır. Çekirdeği kaşıkla kaldır, eti kabuktan kaşıkla sıyır. Avokadoyu elinde tutarken bıçağı çekirdeğe saplama.",
+    "Hemen ez: Avokadoyu kapta {limon-suyu} limon suyu, {tuz:0.5} tuz ve {karabiber:0.3} karabiberle çatalla ez. Küçük parçalar kalsın, 20–30 saniye yeter. Limon hem kararmayı geciktirir hem yağlı tadı hafifletir. Domatesi kat, bir kez çevir.",
+    "Tabağı kur, ye: Yeşilliği tabağa yay, ortasına avokadoyu 2 cm kalınlığında koy. Ton balığını ezmeden, iri yapraklar hâlinde üstüne diz. Kapta kalan limonlu suyu yeşilliğe gezdir. Avokado kararmadan, yaprak diriyken ye."
+  ],
+  "puf": [
+    "Sap dibine bastırınca hafifçe çöken avokado olgundur. Sertse çatalla ezilmez; bu tabağı olgunlaşana kadar ertele.",
+    "Ezmenin üstü karardıysa bozulmamıştır, havayla temas etmiştir. Kararan ince tabakayı kaşıkla sıyırman yeter.",
+    "Yağda konserve ton kullanırsan iyi süz. Avokado zaten yağlıdır, ikisi birlikte tabağı ağırlaştırır.",
+    "Artan avokadoyu çekirdeğiyle birlikte kapaklı kaba koy, dolapta 1 gün tut. Karışmış tabak ise beklemez."
   ]
 }

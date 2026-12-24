@@ -1,7 +1,7 @@
 {
   "ad": "Ton balığı tabanlı pizza",
   "ozet": "Hamur yok: taban ton balığı ve yumurta.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 °C’ye ısıt. Ton balığını süzgeçte sıkıca bastır; taban ne kadar kuruysa o kadar tutar.",
-    "Balığı ince ufala, yumurta, yulaf ve kekikle yoğur. Kâğıt serili tepside yarım parmak kalınlığında daire yap.",
-    "Boş tabanı 12-14 dakika, kenarı kızarana kadar pişir.",
-    "Salçayı bir kaşık suyla açıp sür. İnce doğranmış mantarı, biberi ve mozzarellayı üstüne yay.",
-    "7-8 dakika daha pişir. Peynir eriyince al, 2 dakika bekletip kes; sıcakken kırılgandır."
+    "Fırını yak: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser; bu taban kâğıtsız tepsiye yapışır.",
+    "Ton balığını kurut: {ton-baligi} ton balığını süzgece al, kaşığın sırtıyla bastır. Sonra kâğıt havluya sar, avcunda sık. Havlu ıslanıyorsa yenisiyle yinele. Tabanı ayakta tutan budur; sulu balıkla yapılan taban kesilirken dağılır.",
+    "Tabanı karıştır: Balığı kâsede çatalla, iri parça kalmayana kadar ufala. {yulaf} yulafı avcunda ovup ufalayarak ekle. {yumurta} yumurtayı kır, {kekik:0.5} kekiği at, 1 dakika karıştır. Avcunda sıkınca bir arada duran, ele hafif yapışan bir karışım olur. Balık tuzlu olduğu için tuz koyma.",
+    "Tabanı yay: Karışımı kâğıdın ortasına koy. Islak elle ya da kaşıkla bastırarak 20 cm çapında, 7–8 milim kalınlığında bir daire yap. Kenarı ortadan ince olmasın, önce orası yanar. Çatlayan yeri parmağınla bastırıp kapat.",
+    "Tabanı önden pişir: Tepsiyi ısınmış fırının orta rafına ver, 12–13 dakika pişir. Bu arada {mantar} mantarı silip 3 milim ince dilimle, {biber} yeşil biberi ince halka kes. Altıncı dakikada ikisini tabanın yanına, kâğıdın boş yerine yay; suları burada uçar, pizzanın üstünü ıslatmaz.",
+    "Sosu sür, üstünü diz: Bir kâsede {domates-salcasi} domates salçasını {su:15} su ve {kekik:0.5} kekikle ez. Tabanın kenarı kızarmış, ortası dokununca sert olmalı; yumuşaksa 3 dakika daha pişir. Tepsiyi çıkar, sosu ince sür, mantarı ve biberi dağıt. {mozzarella} mozzarellayı kurulayıp küçük parçalarla üstüne koy.",
+    "Yeniden fırınla: Orta rafta 6–7 dakika daha pişir. Mozzarella eriyip kabarcıklanır, tabanın kenarı koyu altın rengi olur. İçinde yumurta var; tabanın ortası sert ve kuru, termometreyle en az 71 °C olmalı.",
+    "Beklet, dilimle: Tepside 2 dakika beklet. Sıcakken kırılgandır, soğudukça sıkılaşır. Kâğıdıyla birlikte kesme tahtasına kaydır, büyük bıçağı bastırarak dörde böl; çekerek kesersen peynir tabanı sürükler. Spatulayla tabağa al, tadına bak, tuz gerekirse o zaman at."
+  ],
+  "puf": [
+    "Tabanın altı ıslak kaldıysa ilk pişirmeden sonra üstüne temiz bir kâğıt koy, tepsiyle birlikte ters çevir, 3 dakika daha pişir, sonra sosla.",
+    "Çıtır bir hamur bekleme. Bu taban sıkı ve yumuşaktır; çatalla yemek elle tutmaktan kolaydır.",
+    "Taban dağıldıysa atma. Parçaları kaşıkla kâsede topla, üstündeki peynirle birlikte çatalla ye; tadı aynıdır.",
+    "Saklama: Dilimleri kapaklı kapta dolapta 1–2 gün tut. Kuru tavada kapaklı, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

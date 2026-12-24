@@ -1,7 +1,7 @@
 {
   "ad": "Soğanlı kuzu ciğeri",
   "ozet": "Una bulamadan, tereyağlı.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerin zarını çek, parmak kalınlığında şerit kes, yıkayıp kurula. Soğanı yarım ay doğra.",
-    "Tavada tereyağının yarısıyla soğanı orta ateşte 6 dakika yumuşat, tabağa al.",
-    "Ateşi yükselt, kalan tereyağını koy. Ciğeri tek sıra yay, 2 dakika dokunma, 2 dakika çevir.",
-    "Soğanı geri koy, kimyon, pul biber ve tuzu ekle, 1 dakika çevir. İçinde kanlı yer kalmasın, maydanozla ye."
+    "Soğanı doğra: {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes, halkaları elinle ayır. {maydanoz} maydanozu yıka, kurula, kıy. Ciğeri soğan ocağa girdikten sonra keseceksin; dolapta kalsın.",
+    "Soğanı kızart: Doğrama biterken 28 cm'lik geniş tavayı orta-yüksek ateşte 1 dakika ısıt, {tereyagi:6} tereyağını erit. Soğanı koy, 6–7 dakika, dakikada bir karıştır. Önce şeffaflaşır, sonra uçları altın rengine döner. Dibi tutuyorsa ateşi kıs, 1 kaşık su ekle. Tabağa al.",
+    "Ciğeri şeritle: Soğan pişerken {kuzu-cigeri} kuzu ciğerini dolaptan çıkar, yıkama. İnce zarını parmağınla çekip soy, görünen damarları kes. 1 cm kalınlığında, parmak boyunda şeritler yap. Kâğıt havluyla iki kez kurula; unlanmayan ciğerde kabuğu yalnız kuru yüzey tutar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Tavada kalan soğanı sıyır, orta-yüksek ateşte 1 dakika ısıt. Bir damla su cızırdayıp yuvarlansın. {tereyagi:6} tereyağını koy, köpüğü sönmeye başlar başlamaz ciğeri ver.",
+    "Ciğeri kızart: Şeritleri tek sıra, aralıklı yay, 2 dakika oynatma. Altı kahverengi olunca çevir, 1–2 dakika daha pişir. Tavaya sığmıyorsa yağı da bölerek iki seferde yap. Su birikirse ateşi yükselt; suda kalan ciğer grileşir.",
+    "Kontrol et: En kalın şeridi ortadan kes. İçi açık kahverengi ve nemli olmalı, kanlı su akmamalı (71 °C). Kırmızıysa 1 dakika daha çevir. Dokununca hafif yaylanan ciğer kıvamındadır, taş gibi sertleşen fazla kalmıştır.",
+    "Baharatla, birleştir: Ateşi ortaya indir, soğanı geri koy. {kimyon} kimyonu, {pul-biber} pul biberi ve {tuz:4} tuzu serp, yarım dakika çevir; baharat ısınınca kokusu açılır. Ocağı kapat, tabağa al, tavadaki tereyağını gezdir, maydanozu serp."
+  ],
+  "puf": [
+    "Kuzu ciğeri dana ciğerinden incedir ve daha çabuk pişer. Soğanla birlikte 7 dakika tavada kalırsa ufalanır, bu yüzden ayrı pişer.",
+    "Tuzu ve kimyonu sona bırak. Tuz çiğ ciğerin suyunu çıkarır, kimyon da kızgın tavada yanıp acılaşır.",
+    "Ciğeri aldığın gün, en geç ertesi gün pişir. Taze kuzu ciğeri parlak ve kırmızı-kahvedir, ekşi kokmaz.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün ye. Orta ateşte 1 kaşık suyla, yalnız dumanı tütene kadar ısıt."
   ]
 }

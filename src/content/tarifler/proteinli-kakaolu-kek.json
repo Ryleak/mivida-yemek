@@ -1,9 +1,10 @@
 {
   "ad": "Proteinli kakaolu kek",
   "ozet": "Küçük kapta, az yağlı kakaolu kek.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 175 °C’ye ısıt, küçük bir kek kabına pişirme kâğıdı ser. Yulafı rondoda toz haline getir.",
-    "Yulaf, protein tozu, kakao ve kabartma tozunu karıştır; kuru karışırsa topak olmaz.",
-    "Yumurta, yumurta beyazı, yoğurt, süt ve balı çırpıp ekle. Kuru yer kalmayınca dur, fazla çırpma.",
-    "16-18 dakika pişir. Kürdan hafif nemli çıkmalı; fazla kalırsa protein tozu keki kurutur.",
-    "Kapta 10 dakika soğut, dörde böl. Buzdolabında 3 gün durur."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 175 dereceye getir (fanlıda 155), rafı ortaya koy. 18x18 cm'lik ya da ona yakın küçük bir fırın kabına pişirme kâğıdı ser, kâğıt kenarlardan taşsın. Hamur azdır; büyük kapta incecik yayılır ve kurur.",
+    "Yulafı toz et: {yulaf} yulafı mutfak robotunda ya da blenderde 40 saniye çalıştır. Parmağına alınca kum gibi ince olmalı. Bütün kalan pullar kekin içinde ağza sert gelir.",
+    "Kuruları harmanla: Toz yulafa {whey} protein tozunu, {kakao} kakaoyu, {kabartma-tozu} kabartma tozunu ve {tuz:0.5} tuzu ekle. Çırpma teliyle 30 saniye, rengi tek ton olana kadar karıştır. Protein tozu sıvıya tek başına girerse topaklanır; kuruyken dağıtmak bunu önler.",
+    "Sıvıları çırp: Başka bir kapta {yumurta} yumurtayı, {yumurta-beyazi} yumurta beyazını, {yogurt} yoğurdu, {sut} sütü ve {bal} balı çırp. Balın dipte kalmadığına bak; 1 dakika yeter. Köpürtme, yalnız pürüzsüz olsun.",
+    "Birleştir: Sıvıyı kuru karışıma dök, spatulayla 20 kez kadar çevir. Kuru yer kalmayınca dur. Hamur kaşıktan akmalı ama su gibi olmamalı; protein tozun çok sıvı çekip hamuru katılaştırdıysa 1 yemek kaşığı su ekle. Kaba dök, üstünü düzelt.",
+    "Pişir: Orta rafta 175 derecede 15–17 dakika pişir. 14. dakikada bakmaya başla. Kenarı kaptan ayrılmalı, ortası parmakla basınca geri gelmeli. Ortaya batırdığın kürdan hafif nemli çıkmalı ama üstünde akan hamur olmamalı (71 °C). Akıyorsa 2 dakika daha tut.",
+    "Ilıt, böl: Kabı fırından hemen çıkar, 5 dakika beklet; sıcak kapta pişme biraz daha sürer. Kâğıdın uçlarından tutup keki kaldır, keskin bıçakla dörde böl. Ilıkken en yumuşak hâlidir."
+  ],
+  "puf": [
+    "Bu keki bozan tek şey fazla pişmesidir. Protein tozu kuruyunca kek süngere döner; kürdan tertemiz çıkana kadar bekleme.",
+    "Kek kuruduysa atma. Dilimi ufala, üstüne 2 kaşık ılık süt dök, 5 dakika beklet; kaşıkla yenir.",
+    "Protein tozun şekerliyse balı yarıya indir. Aromasızsa kakaonun acılığı öne çıkar, balı olduğu gibi bırak.",
+    "Saklama: Soğuyunca dilimleri kapaklı kapta dolaba koy, 3 gün durur. Yemeden önce mikrodalgada 10–15 saniye tut, yeniden yumuşar."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli susamlı lahana kavurması",
   "ozet": "Soya soslu, zencefilli çıtır lahana ve edamame.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Zeytinyağı ve pul biberla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
-    "Edamameyi tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+    "Lahanayı kıy: {lahana} beyaz lahananın dış yaprağını ve sert koçanını ayır, kalanını yıka, kurula. Bıçakla 3–4 milimetre genişliğinde şeritler kes. Çok ince kıyarsan tavada pörsür, kalın kalırsa ortası çiğ kalır.",
+    "Susamı kavur: 28 cm'lik geniş tavaya, yağsızken, {susam} susamı koy. Orta ateşte 2 dakika, tavayı sallayarak ısıt. Taneler sararıp zıplamaya başlayınca hemen küçük bir kaba al; tavada bırakırsan sıcaklıkla yanmayı sürdürür.",
+    "Edamameyi buğula: Aynı tavaya {edamame} iç edamameyi donuk hâliyle, tek kat yay, {su:60} suyu dök. Kapağı kapat, orta-yüksek ateşte 4 dakika pişir. Kapağı aç, su uçana kadar 1–2 dakika daha tut. Bir tane tat; ortası sıcak ve yumuşaksa tabağa al.",
+    "Havucu ve zencefili hazırla: Edamame kapak altındayken {havuc} havucu soy, 5 cm uzunluğunda, kibrit çöpü inceliğinde çubuklar kes. {zencefil} taze zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. {soya-sosu} soya sosunu {limon-suyu} limon suyu ve zencefille küçük bir kapta karıştır.",
+    "Tavayı yeniden ısıt: Tavanın içi kuru olmalı; ıslaksa kâğıt havluyla sil. Orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy, tavayı eğerek dibe yay. Yağ dalgalanınca hazırdır.",
+    "Sebzeyi kavur: Havucu at, 1 dakika çevir. Lahanayı ekle, 4–5 dakika, yarım dakikada bir alttan üste çevirerek kavur. Şeritler parlaklaşıp hacmi üçte bir inmeli, bazı kenarlar kahverengileşmeli, ısırınca hâlâ kütür demeli. Kararıyorsa bir kaşık su serp.",
+    "Soslayıp bitir: Edamameyi tavaya geri koy, {pul-biber} pul biberi serp, soslu karışımı tavanın kenarından gezdir. 1 dakika, sos şeritleri kaplayıp dipte birikinti kalmayana kadar çevir. Tadına bak; soya tuzlu olduğundan çoğu zaman tuz istemez. Ocaktan al, susamı serp, hemen ye."
+  ],
+  "puf": [
+    "Lahana su saldıysa tava yeterli ısınmamış ya da kapak kapatılmıştır. Sebzeyi kenara it, ateşi yükselt, su uçunca yeniden karıştır.",
+    "Edamameyi çözdürme. Çözülen tane suyunu bırakır, unlu ve ezik olur; donukken buğulanan diri kalır.",
+    "Zencefili sosun içinde vermenin nedeni yanmasıdır: rendelenmiş zencefil kızgın yağda saniyeler içinde kararır.",
+    "Artanı kapaklı kapta dolapta 2 gün durur ama lahana yumuşar. Kapaksız tavada, orta-yüksek ateşte 3 dakika, dumanı tütene kadar ısıt."
   ]
 }

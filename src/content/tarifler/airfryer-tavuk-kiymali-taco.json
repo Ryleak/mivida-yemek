@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Tortillayı ikiye kes.",
-    "Tavuk kıymayı paprika, sarımsak tozu ve tuzla paketinde karıştır. Yarım santimi geçmeyen ince bir kat halinde tortillalara, kenara kadar bastır, üstüne yağ sür. Elini köpüklü sıcak suyla yıka.",
-    "Kıymalı yüz üstte, tek kat koy; etin ağırlığı tortillayı tutar. 8 dakika pişir.",
-    "Kıymanın ortasını çatalla arala; pembelik kalmamalı, suyu berrak olmalı. Değilse 2 dakika daha tut.",
-    "Marul, domates ve turşuyu doğra, üstüne koy. Yoğurdu gezdir, katlayıp ye."
+    "Kıymayı baharatla: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır; sıcak sepet tortillanın altını kıtırlaştırır. {tavuk-kiyma} tavuk kıymayı dolaptan şimdi çıkar. Kendi paketinde ya da küçük bir kapta {tatli-paprika} tatlı paprika, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle 30 saniye karıştır. Renk her yere dağılınca dur. Bekletmen gerekmez.",
+    "Tortillaya yapıştır: {tortilla} tortillayı ortadan ikiye kes. Kıymayı ikiye böl, elini ıslat, her yarımın üstüne yarım santimi geçmeyen düz bir kat hâlinde bastır. Tam kenara kadar ulaşsın; et pişerken çekilir ve kenar boş kalır. Boşluk bırakmadan bastırırsan ayrılmaz.",
+    "Yağla: Kıymanın üstüne {zeytinyagi} zeytinyağını parmağınla incecik sür. Tavuk kıymanın yağı düşüktür, yağsız yüz kızarmadan kurur. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Pişir: Parçaları kıymalı yüz üstte, yan yana koy; etin ağırlığı tortillayı tutar, fan kaldırmaz. İkisi sığmıyorsa üst üste koyma, sırayla pişir. 200 derecede 7–8 dakika pişir, çevirme. Etin üstü kahverengi, tortillanın kenarı altın rengi olmalı.",
+    "Üstünü hazırla: Bu sırada temiz tahtada {marul} marulu yıkayıp kurula, ince şerit kes. {domates} domatesin çekirdekli suyunu ayır, 1 cm'lik küp doğra. {tursu} turşuyu süz, ince dilimle. {yogurt} yoğurdu kaşıkla çırpıp akıcı yap.",
+    "Kontrol et: Kıymanın en kalın yerini çatalla arala; pembelik kalmamalı, çıkan su berrak olmalı (74 °C). Değilse 2 dakika daha tut. Tortilla kararmaya başladıysa ısıyı 180 dereceye indir.",
+    "Doldur ve katla: Parçaları tabağa al, 1 dakika beklet. Sıcakken yoğurdu etin üstüne gezdir, marulu, domatesi ve turşuyu ortaya koy, ikiye katla. Soğursa tortilla sertleşir ve katlarken kırılır; hemen ye."
+  ],
+  "puf": [
+    "Et tortilladan ayrılıyorsa kat kalın kalmıştır. Pişmeden önce avucunla bir kez daha bastır, kenarını parmağınla ez.",
+    "Kıymayı uzun yoğurma. Yoğurulan tavuk sıkılaşır, pişince tortillanın üstünde tek parça hâlinde kayar.",
+    "Yoğurdu ve sebzeyi pişirmeden önce koyma; suyu tortillayı hamurlaştırır.",
+    "Saklama: Etli tortilla sebzesiz, kapaklı kapta dolapta 2 gün durur. Airfryer'da 180 derecede 3 dakikada yeniden kıtırlaşır."
   ]
 }

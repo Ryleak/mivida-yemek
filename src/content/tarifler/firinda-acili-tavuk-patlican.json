@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patlıcanı alacalı soy, 2 cm'lik küpler doğra, tuzlayıp 10 dakika beklet. Yıkayıp sıkarak kurula; acısı gider.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patlıcanı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Patlıcanı tuzla: {patlican} patlıcanı yıka, sapını kes, kabuğunu bir şerit soyup bir şerit bırakarak alacalı soy. 2 cm'lik küpler doğra, süzgeçte {tuz:1} tuzla karıştır, 10 dakika beklet. Yüzünde su damlacıkları çıkar; o su giderse patlıcan fırında haşlanmaz, kızarır.",
+    "Fırını ısıt: Patlıcan beklerken fırını alt-üst ayarda 200 dereceye ayarla (fanlıda 180), raf ortada olsun. Tepsiye pişirme kâğıdı ser.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkamadan kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes; hepsi bir boyda olsun ki küçükler kururken iriler çiğ kalmasın. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu ez: Bir kapta {biber-salcasi} biber salçası, {zeytinyagi:4} zeytinyağı, {pul-biber} pul biber, {kimyon} kimyon, {tuz:1} tuz ve {su:15} suyu kaşığın tersiyle ez. Tavuğu ekleyip bula, patlıcan pişerken üstü kapalı olarak dolapta dursun.",
+    "Patlıcanı öne al: Patlıcanı yıkamadan, kâğıt havluyla bastırarak kurula; tuzu ölçülü olduğu için üstünde kalabilir. {zeytinyagi:7} zeytinyağıyla elinle hızlıca karıştır. Tepsiye tek sıra yay, ısınan fırında 10 dakika pişir. Patlıcan tavuktan geç yumuşar, bu yüzden önce girer.",
+    "Tavuğu ekle: Tepsiyi çıkar, patlıcanı çevirip kenarlara çek. Tavukları ortaya, birbirine değmeden diz. 15–17 dakika daha pişir, 8. dakikada tavukları çevir. Sos koyulaşıp parlamalı, patlıcanın köşeleri kahverengi olmalı.",
+    "Pişmeyi kontrol et: En iri tavuk küpünü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Bir patlıcanı çatalla ez, direnmeden dağılmalı. Eksik olan varsa 2–3 dakika daha tut. 2 dakika beklet, patlıcanı alta, tavuğu üste koyarak tabağa al."
+  ],
+  "puf": [
+    "Patlıcan yağı sünger gibi çeker. Yağı tek noktaya dökme, bir elinle gezdirirken öteki elinle karıştır ki bütün küplere yayılsın.",
+    "Patlıcan hâlâ sert ve kuruysa üstüne bir kaşık su serp, 4 dakika daha pişir; çiğ patlıcan ağızda sünger gibi kalır.",
+    "Göğüs eti fazla pişince kurur. Patlıcana ek süre gerekirse önce pişen tavuğu tabağa al, patlıcanı tek başına tut.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Tavada bir kaşık suyla, dumanı tütene kadar ısıt; patlıcan ezilip sosa karışır."
   ]
 }

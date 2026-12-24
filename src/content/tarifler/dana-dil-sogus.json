@@ -1,9 +1,10 @@
 {
   "ad": "Dana dil söğüş",
-  "ozet": "Soğuk dilim, sandviçe de girer.",
-  "sure": 170,
+  "ozet": "Soğuk yenir; piştikten sonra 2,5 saat soğur.",
+  "sure": 185,
   "porsiyon": 6,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dana-dil",
@@ -35,9 +36,19 @@
     }
   ],
   "adimlar": [
-    "Dili fırçayla yıka. Soğan, havuç, defne ve tane karabiberle tencereye koy, üstünü geçecek kadar su ekle.",
-    "Kaynayınca köpüğünü al, kısık ateşte 2,5 saat pişir. Uca batırdığın bıçak dirençsiz girmeli. Tuzu son yarım saatte koy.",
-    "Çıkarıp 1 dakika soğuk suya tut, kalın derisini sıcakken soy; soğursa çıkmaz.",
-    "Suyunda soğut, dolapta 2 saat beklet, ince dilimle. Hardal ve turşuyla ye. Dolapta 3 gün durur."
+    "Dili ön haşla: Bu yemek soğuk dilimlenir; piştikten sonra 2,5 saat soğuyacak, saatini buna göre seç. {dana-dil} dana dilini dolaptan çıkar, musluk altında yıkama. Büyük tencereye koy, {su:2500} soğuk su ekle, yüksek ateşte kaynat. Kaynayınca 5 dakika tut; kir ve kan köpük olup yüzeye çıkar.",
+    "Suyu değiştir: Bu sırada ısıtıcıda, iki seferde, temiz su kaynat. Dilin ilk suyunu lavaboya dök, dili ılık suyla durula, tencerenin kenarına yapışan köpüğü sil. {sogan} soğanı soyup ikiye böl, {havuc} havucu soyup üç parçaya kes.",
+    "Kokulu suyu kur: Dili tencereye geri koy, {su:3000} kaynar suyu ekle; dilin üstünü 3 cm geçsin. Soğanı, havucu, {defne} defneyi ve {tane-karabiber} tane karabiberi at. Kaynayınca ateşi kısığa al, kapağı 1 cm aralık bırak.",
+    "Kısık ateşte pişir: 2,5 saat pişir, su yalnız kıpırdasın. Yarım saatte bir bak; dilin üstü açıkta kaldıysa sıcak su ekle, açıkta kalan yer kurur ve soyulmaz. 1 saatin sonunda dili ters çevir. Son 30 dakikada {tuz:15} tuzu at.",
+    "Piştiğini anla: İnce bıçağı dilin kalın kök tarafına batır; hiç dirençle karşılaşmadan girip çıkmalı. Uçtaki deri kabarıp kendiliğinden ayrılıyorsa bu da işarettir. Bıçak takılıyorsa 20 dakika daha pişir ve yeniden dene.",
+    "Derisini sıcakken soy: Dili maşa ve kepçeyle iki yandan tutup çıkar, 1 dakika soğuk suya tut, yalnız dışı elini yakmasın. Kök tarafından bıçak ucuyla bir kesik at, kalın beyaz deriyi uca doğru çek; tek parça gelir. Çıkmayan yeri bıçakla sıyır. Alttaki yağlı ve damarlı parçayı kes at.",
+    "Soğut: Dili kapaklı kaba koy, üstüne iki kepçe haşlama suyu gezdir ki yüzeyi kurumasın. Mutfakta kapağı aralık 30 dakika ılıt, sonra kapağı kapatıp dolapta 2 saat beklet. Sıcakken dilimlersen dağılır, soğuyunca sıkılaşır ve ince kesilir.",
+    "Dilimle, sun: Dili sudan alıp kurula. Keskin bıçakla kökten başlayarak, eğik ve 3–4 milim kalınlığında dilimle. {tursu} turşuyu süzüp iri doğra. Dilimleri tabağa hafif üst üste diz, turşuyu yanına, {hardal} hardalı küçük kâsede ortasına koy."
+  ],
+  "puf": [
+    "Deri soyulmuyorsa ya dil az pişmiştir ya da soğumuştur. Haşlama suyunda 10 dakika daha kaynatıp hemen yeniden dene.",
+    "Düdüklüde ön haşlamadan sonra düdük çıkınca kısık ateşte 50–60 dakika yeter. Tuzu kapağı açınca atıp 5 dakika kaynat.",
+    "Dilimlemeyi yiyeceğin zamana bırak. Bütün dil suyuyla nemli kalır, dilim yarım günde kenarından kurur.",
+    "Saklama: Dolapta, kendi suyunda ve kapalı kapta 3 gün durur. Haşlama suyunu süzüp çorba suyu olarak 3 gün içinde kullan."
   ]
 }

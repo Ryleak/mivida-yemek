@@ -4,6 +4,7 @@
   "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu soğanla suda, kısık ateşte 20 dakika haşla. İçi bembeyaz olunca çıkar, didikle, suyunu sakla.",
-    "Ekmeği tavuk suyuyla ıslat, sık. Ceviz ve sarımsakla robotta çek.",
-    "Azar azar tavuk suyu ekleyip akıcı bir ezme kıvamına getir, tuzla.",
-    "Sosun yarısını tavukla karıştır, tabağa yay, kalanını üstüne sür.",
-    "Yağı toz biberle 20 saniye ısıt, süzüp gezdir. Dolapta 1 saat dinlenirse tadı oturur."
+    "Tavuğu suya koy: {sogan} soğanı soyup ikiye böl. Orta boy tencerede {su:1000} suyu, soğanı ve {tuz:4} tuzu kaynat. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama; 3 cm'den kalın yeri varsa yatay ikiye aç. Kaynayan suya bırak, et suyun altında kalsın.",
+    "Kısık ateşte haşla: Su yeniden kıpırdayınca üstündeki gri köpüğü kaşıkla al, ateşi kıs. Kapağı aralık bırak, 15–18 dakika pişir. Yüzeyde yalnız tek tük kabarcık çıkmalı; fokur fokur kaynayan göğüs sertleşir. En kalın yerini kes, içi bembeyaz ve suyu berrak olmalı (74 °C).",
+    "Cevizi çek: Tavuk pişerken {ceviz} cevizi ayıkla, acı ve kararmış parçaları at. {sarimsak} sarımsağı soy. İkisini kuru rondoda kısa kısa basarak, ince kum gibi olana kadar çek. Aralıksız çalıştırırsan ceviz yağını salar, macunlaşıp bıçağa yapışır.",
+    "Ekmeği ıslat: {ekmek} ekmeğin sert kabuğunu ayıkla, içini bir kâseye ufala. Tencereden aldığın {su:100} sıcak tavuk suyunu üstüne dök, 5 dakika beklet; bütün parçalar yumuşasın. Sosu bağlayan budur. Bir iki günlük ekmek suyu daha iyi çeker.",
+    "Tavuğu didikle: Tavuğu tabağa al, 5 dakika ılıt, tencerenin suyunu dökme. Eti lifleri boyunca iki çatalla ince ince ayır, teller yarım santimden kalın olmasın. Kalın parça sosu çekmez, ağza kuru gelir. Kurumasın diye üstüne iki kaşık haşlama suyu gezdir.",
+    "Sosu kur: Islanan ekmeği rondodaki cevize ekle, 20 saniye çek. {su:150} ılık tavuk suyunu üç dört seferde, her seferinde kısa çalıştırarak yedir. {tuz:2} tuz ve {karabiber:0.5} karabiber at. Sos pürüzsüz olmalı, kaşıktan ağır ağır dökülmeli. Dolapta koyulaşacağı için şimdi biraz akıcı bırak.",
+    "Tavukla karıştır: Sosun yarısından biraz fazlasını didiklenmiş tavuğa kat, kaşıkla her tel kaplanana kadar karıştır. Tadına bak, tuzunu ayarla. Sığ bir servis tabağına al, kaşığın sırtıyla 3 cm kalınlığında düzle. Kalan sosu üstüne eşit yay, tavuk görünmesin.",
+    "Biberli yağı gezdir: Küçük bir tavada {zeytinyagi} zeytinyağını kısık ateşte 1 dakika ısıt, ocağı kapat. {kirmizi-toz-biber} kırmızı toz biberi ekle, 15–20 saniye karıştır; yağ kızarınca hemen kaşıkla üstüne gezdir. Ocak açıkken konan biber birkaç saniyede yanar. Hemen ılık ye ya da üstünü kapatıp dolapta 1 saat beklet, soğuk ye."
+  ],
+  "puf": [
+    "Sos pütürlü ya da çok koyuysa birer kaşık tavuk suyu ekleyip yeniden çek. Fazla sulandıysa 10 dakika beklet, ekmek ve ceviz suyu çeker.",
+    "Eski ceviz bütün yemeği acılaştırır. Kullanmadan önce birini tat; boğazında yakıcı bir tat bırakıyorsa yenisini al.",
+    "Kalan haşlama suyunu süzüp dolaba koy, 3 gün içinde başka bir yemeğin suyu olarak kullan.",
+    "Kapaklı kapta dolapta 3 gün durur, ertesi gün tadı daha oturmuştur. Isıtma, ceviz yağını bırakır; 15 dakika önce dolaptan çıkar."
   ]
 }

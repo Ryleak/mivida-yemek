@@ -1,7 +1,7 @@
 {
   "ad": "Tavada yağsız kıymalı yumurta",
   "ozet": "Uzun süre tok tutar.",
-  "sure": 16,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -29,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi küçük doğra.",
-    "Tavayı yağsız ısıt, kıymayı ufalayarak 5-6 dakika kavur; pembelik kalmasın.",
-    "Kimyon, pul biber ve tuzu ekle, 30 saniye çevir.",
-    "Domatesi kat, 3 dakikada suyunu çeksin.",
-    "İki çukur aç, yumurtaları kır, kapağı kapat.",
-    "Kısık ateşte 4 dakika, akı ve sarısı tamamen katılaşana kadar pişir."
+    "Domatesi doğra: {domates} domatesi yarım santimlik küp kes, suyunu da tahtadan sıyırıp bir kâseye al. Bu yemekte yağ yok, kıymayı nemli tutan bu sudur. {yagsiz-kiyma} yağsız kıymayı pişireceğin ana kadar dolapta tut.",
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanmalı. Yapışmaz tava şart; çelik ya da döküm tavada yağsız et tabana yapışıp kopar.",
+    "Kıymayı kavur: Kıymayı koy, spatulayla ufalayarak orta ateşte 4–5 dakika çevir. Yağsız kıyma az su bırakır ve çabuk kurur. Pembelik kalmadığı anda dur (71 °C), kahverengi kabuk tutmasını bekleme.",
+    "Baharatı aç: {kimyon} kimyonu, {pul-biber} pul biberi ve {tuz:1} tuzu ekle, 30 saniye karıştır. Koku yükselince bir sonraki adıma geç. Yağ olmadığı için baharat tavada hemen yanar.",
+    "Domatesi ekle: Domatesi suyuyla dök, 2–3 dakika pişir. Kaşıkla ez, dipteki tortuyu kazı. Kıyma nemli ve kırmızı olsun, tabanda bir iki kaşık koyu sos kalsın. Tümüyle kuruduysa 2 yemek kaşığı su kat.",
+    "Yumurtaları kır: Harçta iki çukur aç, {yumurta} yumurtayı birer birer kır. Çukur derin olursa ak dağılmaz, sarı ortada durur.",
+    "Kapakta tamamla: Ateşi kısığa indir, kapağı kapat, 4 dakika pişir. Ak beyaz ve mat, sarı katı olmalı; çatal ucuyla ortasını yokla, sıvı çıkarsa 1 dakika daha tut. Ocağı kapat, geniş spatulayla dağıtmadan tabağa kaydır ve sarısını kıymaya karıştırarak ye."
+  ],
+  "puf": [
+    "Yağsız etin düşmanı fazla pişmedir. Kıyma kuruyup taneleri sertleştiyse domatesi eklerken 2–3 kaşık sıcak su da ver, 1 dakika kapağı kapat.",
+    "Domates kıymadan önce girerse et kavrulmaz, suda haşlanır ve tadı yavan kalır.",
+    "Kışın domates soluksa daha küçük doğra ve 1 dakika uzun pişir; ekşiliği azalır.",
+    "Kıymalı harcı bir gece önce pişirip kapaklı kapta dolaba koyarsan sabah yalnız ısıtmak ve yumurtayı kırmak kalır, iş 7 dakikaya iner."
   ]
 }

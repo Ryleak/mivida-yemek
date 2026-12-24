@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer sumaklı köfte dürüm",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -41,13 +41,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Köfteleri sepete tek sıra yay, 3 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 9 dakika daha pişir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {sumak:1} sumak, {kuru-nane} kuru nane, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle 2–3 dakika, harç toparlanıp yapışkan olana kadar yoğur. Nane kıymanın içinde kalınca fan onu savurup yakmaz.",
+    "Parmak köfte yap: Elini ıslat, kişi başı dört köfte çıkacak biçimde böl. 8 cm uzunluğunda, 2 cm kalınlığında çubuklar yap; dürüme uzunlamasına sığar. Üstlerine {zeytinyagi:3} zeytinyağını sür. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Biberi hazırla: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. {biber} yeşil biberi yıka, boyuna ikiye böl, çekirdeğini çıkar, kurula. {zeytinyagi:3} zeytinyağıyla ov.",
+    "Köfteyi ve biberi pişir: Köfteleri sepete tek sıra diz, biberleri kesik yüzleri alta gelecek biçimde yanlarına koy. 190 derecede 5 dakika pişir, köfteleri ve biberleri maşayla çevir, 4–5 dakika daha pişir. Köfte her yanından kahverengi, biber yumuşak ve yer yer kararmış olmalı.",
+    "Domatesi soslandır: Bunlar pişerken {domates} domatesi ikiye kes, sulu çekirdeklerini kaşıkla al, kalanını 1 cm'lik küp doğra. {sumak:1} sumak, {limon-suyu} limon suyu, {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla karıştır. Çekirdeği kalırsa suyu dürümü deler.",
+    "Kontrol et, lavaşı yumuşat: Bir köfteyi ortadan kes; içinde pembelik olmamalı (71 °C), varsa 2 dakika daha pişir. Köfteyi ve biberi tabağa al, cihazı kapat. {lavas} lavaşı dörde katlayıp sıcak sepette, cihaz çalışmadan 1 dakika tut; ısınan lavaş kırılmadan bükülür.",
+    "Sar: Lavaşı aç, köfteleri alt yarısına boyuna diz, üstüne biberi ve domatesin süzülmüş yarısını koy. Alt kenarı 3 cm içe katla, yanlardan çekerek sıkıca sar. Ek yeri alta gelecek biçimde tabağa koy, kalan domatesi yanında ye."
+  ],
+  "puf": [
+    "Lavaş sararken çatlıyorsa kurumuştur. Üstüne ıslak elinle dokun, 1 dakika daha sıcak sepette beklet.",
+    "Bütün domatesi dürüme doldurma; suyu lavaşı hamur eder ve dürüm ortasından yırtılır.",
+    "Sumak uzun pişince ekşisini yitirir. Yarısını çiğ domatese ayırmanın nedeni budur.",
+    "Yanında götüreceksen köfteyi ve domatesi ayrı kaplarda taşı, yiyeceğin zaman sar. Pişmiş köfte dolapta 3 gün durur."
   ]
 }

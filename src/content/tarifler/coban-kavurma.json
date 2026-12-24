@@ -1,9 +1,10 @@
 {
   "ad": "Çoban kavurma",
   "ozet": "Domatesli biberli kuşbaşı.",
-  "sure": 45,
+  "sure": 75,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -35,9 +36,19 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt havluyla kurula. Kalın tabanlı tavayı ya da tencereyi yüksek ateşte ısıt, yağı ve eti koy.",
-    "Et önce suyunu salar. Karıştırarak 10 dakika, suyunu çekip kızarana kadar kavur.",
-    "Soğanı ekle, 3 dakika çevir. 1 çay bardağı sıcak su koy, kapağı kapat, kısık ateşte 20 dakika pişir.",
-    "Biberi, sarımsağı ve kekiği ekle, 4 dakika çevir. Domatesi ve tuzu koy, 5 dakika açık pişir. Et çatalla kolayca bölünmeli."
+    "Eti ve soğanı hazırla: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama; tezgâhta bekletmek gerekmez. Parçaları 2 cm'ye getir; çoban kavurmanın eti küçük olur, çabuk yumuşar. Kâğıt havluyla her yanını kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti kavur: 28 cm'lik kalın tabanlı tencereyi yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy, hemen eti yay. 3 dakika oynatma, sonra çevirerek 7–9 dakika kavur. Et önce kendi suyunda kaynar gibi görünür; ateşi kısma, su uçunca cızırtı başlar ve her yanı kahverengi olur.",
+    "Soğanı ekle: Ateşi ortaya indir, soğanı kat, 4 dakika, yumuşayıp etin yağıyla parlayana kadar çevir. Soğan dipteki kahverengi izi çözer; kazıyarak karıştır. Tuzu daha sonra atacaksın, şimdi atılan tuz eti sulandırır.",
+    "Kısık ateşte yumuşat: {su:200} sıcak suyu dök, kaynat, kapağı kapat. Kısık ateşte 40 dakika pişir, 15 dakikada bir bak. Dipte hep ince bir su tabakası kalsın; azaldıysa yarım çay bardağı sıcak su ekle. Et çatalla kolayca bölününce sıradaki adıma geç, bölünmüyorsa 10 dakika daha tut.",
+    "Sebzeyi doğra: Et pişerken {biber} yeşil biberin çekirdeğini ayır, 2 cm'lik parçalara böl. {sarimsak} sarımsağı ince kıy. {domates} domatesi soyup 2 cm'lik küp doğra, ayrı bir kapta tut; biberden sonra girecek.",
+    "Biberi kavur: Kapağı aç, ateşi orta-yükseğe al, kalan suyu 1–2 dakikada uçur. Biberi, sarımsağı ve {kekik} kekiği ekle, 4 dakika çevir. Biberin kabuğu yer yer buruşmalı, ama rengi yeşil kalmalı.",
+    "Domatesle bitir: Domatesi, {tuz:5} tuzu ve {karabiber:1} karabiberi kat. Kapaksız, orta ateşte 4–5 dakika pişir, iki üç kez karıştır. Domates kenarından erimeli, küp hâli tamamen kaybolmamalı. Bu yemek sulu değildir; dipte yalnız koyu, parlak bir sos kalır.",
+    "Dinlendir ve servis et: Ocağı kapat, 3 dakika beklet; et dışarı verdiği suyu geri toplar. Tuzuna bak. Ortaya tencereyle ya da ısıtılmış tabakla getir, dipteki sosu etin üstüne kaşıkla."
+  ],
+  "puf": [
+    "Tencere küçükse eti iki seferde kavur. Üst üste duran et kendi suyunda haşlanır, gri ve sert kalır.",
+    "Bonfile ya da kontrfileden kesilmiş et kullanırsan suyla pişirme adımını atla; 8–10 dakika kavurmak yeter, uzun pişerse kurur.",
+    "Domatesi erken ekleme. Asidi etin yumuşamasını geciktirir, biberin rengini de soldurur.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Tavada 2 kaşık suyla, orta ateşte dumanı tütene kadar ısıt."
   ]
 }

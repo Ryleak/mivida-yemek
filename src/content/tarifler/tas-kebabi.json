@@ -1,9 +1,10 @@
 {
   "ad": "Tas kebabı",
   "ozet": "Patatesli et.",
-  "sure": 70,
+  "sure": 95,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt havluyla kurula. Soğanı ince doğra.",
-    "Tencereyi yüksek ateşte ısıt, yağı koy, eti ekle. Önce suyunu salar; suyunu çekip hafif kızarana kadar 10 dakika kavur.",
-    "Soğanı ekle, 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "2 su bardağı sıcak su ekle, kapağı kapat, kısık ateşte 40 dakika pişir; su azalırsa ekle.",
-    "Patatesi ve havucu iri küp doğra, tuzla birlikte ekle. 20 dakika daha, et parmakla ezilecek kadar yumuşayana kadar pişir.",
-    "Pilavla ye."
+    "Hazırlığı yap: {sogan} soğanı soyup yarım santimden küçük küp doğra. {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Parçalar 2–3 cm olsun, irisini böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti kavur: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti ekle. Birkaç dakikada dibi suyla dolar, telaşlanma; bu su 6–7 dakikada uçar. Ses fokurtudan cızırtıya dönünce 3 dakika daha çevir, kenarları kahverengi olsun.",
+    "Soğanı ve salçayı ekle: Ateşi ortaya indir. Soğanı kat, 4 dakika, şeffaflaşana kadar karıştır. {domates-salcasi} domates salçasını ekle, 1–2 dakika ez; yağ kızarıp salçanın çiğ kokusu gidince hazırdır.",
+    "Eti yumuşat: {su:500} sıcak suyu dök, dipteki tortuyu kazı. Su etin üstünü ancak örtmeli. Kaynayınca köpüğünü al, kapağı kapat, kısık ateşte 50 dakika pişir. 20 dakikada bir bak; etin yarısı suyun dışında kaldıysa yarım çay bardağı sıcak su ekle.",
+    "Patatesi ve havucu doğra: Etin son 10 dakikasında {patates} patatesi soy, 3 cm'lik küp kes. {havuc} havucu soyup 1,5 cm'lik küp kes; havuç patatesten geç pişer, bu yüzden daha küçük olmalı.",
+    "Sebzeyle pişir: Bir parça eti çatalla dene, bölünmeye başladıysa patatesi, havucu, {tuz:8} tuzu ve {karabiber:1} karabiberi kat. Kapağı kapat, kısık-orta ateşte 20 dakika pişir. Yarısında dibinden bir kez, sebzeyi ezmeden karıştır.",
+    "Kontrol et, dinlendir: Et parmakla bastırınca dağılmalı, bıçak patatesten kayarak çıkmalı. Suyu fazlaysa 2–3 küp patatesi kenarda ez, sosa karıştırıp 2 dakika kaynat; koyulaşır. Ocağı kapat, kapağı kapalı 5 dakika beklet. Eti ortaya, sebzeyi çevresine koy, suyunu üstüne gezdir."
+  ],
+  "puf": [
+    "Tuzu en başta atarsan et suyunu daha çok bırakır, kavrulması uzar. Sebzeyle birlikte atmak yeterlidir.",
+    "Düdüklüde eti kavurup suyu 350 mililitreye indir, düdük çıkınca 25 dakika say. Sebzeyi kapağı açtıktan sonra normal tencere gibi pişir.",
+    "Kasaptan kol ya da gerdan kuşbaşı iste. Yağsız but bu sürede yumuşasa da kuru kalır.",
+    "Saklama: Dolapta 3 gün durur. Buzluğa koyacaksan patatessiz koy; donan patates sünger gibi olur."
   ]
 }

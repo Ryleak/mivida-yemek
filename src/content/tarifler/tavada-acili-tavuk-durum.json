@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Sebzeyi doğra: {domates} domatesi yıka, sap yerini çıkar, 1 cm'lik küpler doğra. {biber} yeşil biberi boyuna ikiye böl, çekirdeğini al, parmak genişliğinde şeritler kes. İkisini ayrı kaplara koy; biber tavaya domatesten önce girecek.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan bu aşamada çıkar, yıkamadan kâğıt havluyla kurula. 2 cm'lik küpler doğra; dürümde iri parça lavaşı yırtar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla karıştır: Bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:5} zeytinyağını, {pul-biber} pul biberi, {kimyon} kimyonu, {tuz:1.5} tuzu ve {su:10} suyu pürüzsüz olana kadar ez. Tavuğu at, sosla kapla.",
+    "Lavaşı yumuşat: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {lavas} lavaşı kuru tavaya koy, her yüzünü 15 saniye ısıt, temiz bir mutfak beziyle sar. Bezin içinde yumuşak kalır, sararken kırılmaz.",
+    "Tavuğu pişir: Aynı tavaya tavuğu tek sıra yay, orta ateşte 3 dakika oynatma. Sonra çevirerek 4–5 dakika daha pişir. En iri parçayı kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tabağa al, tavayı yıkama.",
+    "Domatesi koyulaştır: Tavaya {zeytinyagi:3} zeytinyağını ve biberi koy, 2 dakika çevir. Domatesi ekle, orta-yüksek ateşte 4–5 dakika, kapağı açık pişir. Kaşığı dipte çekince açılan yol hemen kapanmıyorsa olmuştur. Tavuğu geri at, 1 dakika karıştır; harç nemli olsun ama akmasın.",
+    "Sar ve ye: Lavaşı tezgâha aç. Harcı ortasına, kenarlardan 4 cm boşluk bırakıp uzunlamasına diz. Alt kenarı harcın üstüne katla, sonra bir yandan başlayıp sıkıca yuvarla. Ortadan çapraz kes, hemen ye; beklerse lavaş suyu çeker."
+  ],
+  "puf": [
+    "Dürümün dibinden su akmasının nedeni çiğ kalan domatestir. Suyu gitmeden tavuğu geri koyma.",
+    "Lavaş çatladıysa kuru kalmıştır. Üstüne birkaç damla su serp, tavada 10 saniye daha ısıt, sonra sar.",
+    "Salça tavuğun üstünde koyulaşıp kararıyorsa ateş yüksektir. Ortanın altına indir, bir kaşık su at.",
+    "Saklama: Harcı lavaşsız, kapaklı kapta dolapta 3 gün tut. Dumanı tütene kadar ısıt, yemeden hemen önce sar."
   ]
 }

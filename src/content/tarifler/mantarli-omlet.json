@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -23,10 +24,19 @@
     }
   ],
   "adimlar": [
-    "Mantarı dilimle, soğanı ince doğra.",
-    "Tavada yağı orta ateşte ısıt, soğanı 2 dakika çevir. Mantarı ekle, suyunu salıp çekene kadar 5 dakika kavur. Tuzla.",
-    "Yumurtaları bir tutam tuzla çırp, mantarın üstüne dök.",
-    "Ateşi kıs, kapağı kapat, 4-5 dakika pişir.",
-    "Üstü tamamen katılaşınca ikiye katla, tabağa al."
+    "Mantarı ve soğanı doğra: {mantar} mantarı nemli kâğıt havluyla sil; suya sokma, su çeken mantar kızarmaz. Sap ucunu kes, yarım santim kalınlığında dilimle. {sogan} soğanı soyup yarım santimden küçük küpler doğra. İkisini ayrı tut.",
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {zeytinyagi} zeytinyağını koy, tavayı eğip tabana yay. Bu yağ hem mantara hem yumurtaya yetecek.",
+    "Mantarı kavur: Mantarı tek kat yay, 2 dakika oynatma. Sonra karıştırarak 2–3 dakika daha çevir. Önce suyunu salıp küçülecek, su uçunca cızırtı artacak ve kenarları kızaracak. Tavanın dibinde su görünüyorsa henüz bitmemiştir, bekle.",
+    "Soğanı ekle: Soğanı mantarın arasına kat, orta ateşte 2–3 dakika, kenarları şeffaflaşana kadar çevir. {tuz:0.5} tuzu şimdi at. Soğanı baştan koymadık; mantarın suyunda haşlanır, tatlanmaz.",
+    "Yumurtayı çırp: Soğan yumuşarken {yumurta} yumurtayı bir kâseye kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle. Çatalla 30 saniye, üstünde küçük köpükler görünene kadar çırp.",
+    "Yumurtayı dök: Mantarı tavaya eşit yay, ateşi kısığa indir, yumurtayı her yere gelecek biçimde dök. 30 saniye bekle. Kenarı beyazlaşınca spatulayla üç dört yerinden ortaya çek, tavayı eğip akışkan yumurtayı açılan yere yolla.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 3–4 dakika tut. Üstü mat olmalı, tavayı sallayınca ortası çalkalanmamalı. Mantar araları en geç pişen yerdir; bıçağın ucuyla bir mantarın yanını arala, akışkan yumurta varsa 1 dakika daha kapat.",
+    "Katla: Spatulayla kenarını çepeçevre gevşet, yarısını öteki yarının üstüne kapat. Tavayı tabağa doğru eğip kaydır. 1 dakika bekle, içindeki buhar dağılsın, sonra kesip ye."
+  ],
+  "puf": [
+    "Mantarın suyunu çekmesini beklemek bu omletin bütün işidir. Erken dökülen yumurta mantar suyuyla karışır, altı gri ve ıslak olur.",
+    "Mantara tuzu baştan atma. Tuz suyunu bir anda dışarı çeker, dilimler kızarmadan pörsür.",
+    "Katlarken kırılırsa omleti düz bırak, açık yüzlü olarak tabağa kaydır; tadı aynıdır.",
+    "Kavrulmuş mantar ve soğan kapaklı kapta dolapta 2 gün durur. Akşamdan yaparsan sabah iş 6 dakikaya iner; yumurtadan önce tavada ısıt."
   ]
 }

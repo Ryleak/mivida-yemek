@@ -45,9 +45,19 @@
     }
   ],
   "adimlar": [
-    "Butu 3 santim küp doğra, yoğurt, garam masalanın yarısı ve tuzla karıştır.",
-    "Tavada tereyağının yarısını yüksek ateşte erit, tavuğu tek sıra 7 dakika kızart, tabağa al.",
-    "Kalan tereyağında soğanı 5 dakika yumuşat. Sarımsak, zencefil ve kalan baharatı 1 dakika çevir, domatesi ekle, 6 dakika pişir.",
-    "Krema ve tavuğu koy, kısık ateşte 7 dakika pişir. Tavuğun içi beyaz olmalı."
+    "Tavuğu bula: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik parçalar kes. Bir kapta {yogurt} yoğurt, {garam-masala:2.5} garam masala ve {tuz:4} tuzla, her yanı kaplanana kadar karıştır. Bekletmen gerekmez; vaktin varsa üstünü kapatıp dolapta 30 dakika tut, et yumuşar.",
+    "Tavayı ısıt: Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. Kapağı olan 28–30 cm'lik geniş tavayı orta ateşte 2 dakika boş ısıt; daha kızgın tavada tereyağı yanar. {tereyagi:10} tereyağını koy, eriyip köpürünce hemen tavuğa geç.",
+    "Tavuğu kızart: Parçaları, üstlerindeki yoğurdun fazlasını silkeleyerek tek sıra diz, ateşi orta-yükseğe çıkar. 4 dakika oynatma; yoğurt önce su salar, su uçunca altı koyu altın rengi olur. Çevir, 3 dakika daha kızart. Temiz bir tabağa al, içi sosta pişecek.",
+    "Sosun sebzesini doğra: Tavuk kızarırken {sogan} soğanı yarım santimden küçük küp doğra. {sarimsak} sarımsağı ez, {zencefil} zencefilin kabuğunu kaşık kenarıyla sıyırıp ince rendele.",
+    "Soğanı yumuşat: Ateşi ortaya indir, aynı tavaya {tereyagi:10} tereyağını ve soğanı koy. 4 dakika, soğan şeffaflaşana kadar çevir, dipteki tortuyu kazı. Sarımsağı, zencefili ve {garam-masala:2.5} garam masalayı ekle, 30–40 saniye karıştır, kokusu çıkınca dur.",
+    "Domatesi koyulaştır: {domates-konserve} doğranmış domates konservesini suyuyla dök, {tuz:1} tuzu at. Kapak açık, orta ateşte 6 dakika pişir, kaşığın tersiyle parçaları ez. Kaşıkla dipte çizdiğin yol hemen kapanmıyorsa sos hazırdır.",
+    "Kremayla tamamla: Ateşi kısığa al, {krema} kremayı dökerek karıştır; sos turuncuya döner. Tavuğu biriken suyuyla ekle, kapağı kapat, 6 dakika hafif fokurdayarak pişir, yarısında bir kez karıştır. Hızlı kaynatma, krema ayrılır.",
+    "Kontrol et, tabağa al: En iri parçayı ortadan kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2–3 dakika daha tut. Sos çok koyuysa 2–3 kaşık sıcak su kat. Ocağı kapat, 2 dakika beklet, derin tabağa bol sosuyla al."
+  ],
+  "puf": [
+    "Tereyağı tek başına yüksek ateşte yanar. Tavada siyah tanecikler gördüysen soğana geçmeden kâğıt havluyla sil, yoksa sos acılaşır.",
+    "Sos ekşi geldiyse kremadan önce domatesi 3 dakika daha pişir; ekşiliği çiğ domatesten gelir.",
+    "Daha düz bir sos istersen kremayı eklemeden önce domatesli karışımı el blenderıyla çek, sıçramasın diye tavayı ocaktan al.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ertesi gün baharatı daha belirgin olur. Kısık ateşte 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

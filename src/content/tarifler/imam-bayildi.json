@@ -1,9 +1,10 @@
 {
   "ad": "İmam bayıldı",
   "ozet": "Etsiz karnıyarık.",
-  "sure": 55,
+  "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patlican",
@@ -27,12 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Patlıcanları alacalı soy, tuzlu suda 15 dakika beklet, kurula; acısı gider.",
-    "Yağın üçte birini sür, tepside 20 dakika, yumuşayana kadar pişir. Fırını 180 dereceye indir.",
-    "Bu arada soğanı yarım ay, sarımsağı ince doğra. Kalan yağda orta ateşte 8 dakika soğan yumuşayana kadar çevir.",
-    "Rendelenmiş domatesin çoğunu ve tuzu ekle, 5 dakika pişir.",
-    "Patlıcanları ortadan boyuna yar, kaşıkla aç, harcı doldur. Kalan domatesi üstüne koy, dibe yarım su bardağı su ekle.",
-    "180 derecede 20 dakika pişir. Ilıyınca ye; zeytinyağlı olduğu için soğuk daha lezzetli."
+    "Fırını ısıt, patlıcanı soy: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. {patlican} patlıcanı ince uzun seç, kişi başına bir tane düşsün. Yıka, sapını bırak, kabuğunu boyuna bir şerit soy bir şerit bırak. Kalan kabuk patlıcanı dağılmadan tutar, soyulan yer çabuk pişer.",
+    "Patlıcanı fırınla: Patlıcanları kurula, çatalla üç dört yerinden del, {zeytinyagi:12} zeytinyağını ve {tuz:2} tuzu her yanına sür. Fırın kabına koy, orta rafta 25 dakika pişir, yarısında çevir. Parmağınla bastırınca çökmeli. Sertse 5 dakika daha tut; harç girdikten sonra zor yumuşar.",
+    "Soğanı ve sarımsağı doğra: Patlıcan fırındayken {sogan} soğanı yarım santimden ince yarım ay kes. {sarimsak} sarımsağı ince dilimle. {domates:190} domatesi ikiye bölüp rendele, kabuğunu at. {domates:60} domatesi ince yuvarlak dilimle, üstüne konacak.",
+    "Soğanı ağır ağır yumuşat: 24–26 cm'lik tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi:23} zeytinyağını ve soğanı koy. Orta-kısık ateşte 8–9 dakika, sık karıştırarak çevir. Soğan saydam ve tatlı olmalı, kahverengileşmemeli. Yemeğin asıl lezzeti burada kurulur, acele etme.",
+    "Domatesle pişir: Sarımsağı ekle, 30 saniye çevir. Rendelenmiş domatesi, {tuz:3} tuzu ve {karabiber:1} karabiberi kat. Orta ateşte 6–7 dakika, suyu çekilip yağı kenarda parlayana kadar açıkta pişir. Sulu harç patlıcanın içinden taşar.",
+    "Yar ve doldur: Kabı fırından çıkar, dereceyi 180'e indir (fanlıda 160). Patlıcanların üstünü boyuna yar, iki uçta 2 cm kapalı kalsın, dibi delinmesin. Kaşığın tersiyle içini iki yana bastırıp yuva aç. Harcı doldur, domates dilimlerini üstüne koy.",
+    "Suyla fırınla: Kabın dibine, patlıcanın üstüne değil kenarına {su:100} sıcak su dök; dip yanmaz, yemeğin suyu olur. Orta rafta 20 dakika pişir. Domatesin kenarı kızarmalı, çatal patlıcana kayar gibi girmeli, dipte az ve yağlı bir su kalmalı.",
+    "Ilıt, tabağa al: Kabı tezgâhta 3 dakika beklet; patlıcan harcın suyunu çeker. Geniş spatulayla alttan bütün kaldır, kabın suyunu üstüne gezdir. Sıcak da yenir, ama zeytinyağlı olduğu için ılıkken ya da soğukken tadı daha oturmuş olur."
+  ],
+  "puf": [
+    "Taze patlıcan acı olmaz, tuzlu suya koyman gerekmez. Kesince çekirdeği iri ve koyuysa 15 dakika tuzlu suda beklet, sonra çok iyi kurula.",
+    "Patlıcan yarılınca içi hâlâ beyaz ve sıkıysa doldurma. Fırına geri ver, 5–6 dakika sonra yeniden bak.",
+    "Soğan kararmaya başlarsa tavaya iki kaşık su at, ateşi kıs. Yanık soğan bütün harcı acılaştırır.",
+    "Kapaklı kapta dolapta 3 gün durur. Yemeden 20 dakika önce çıkar; soğukta donan zeytinyağı yeniden akışkan olur."
   ]
 }

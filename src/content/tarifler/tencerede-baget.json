@@ -1,9 +1,10 @@
 {
   "ad": "Domatesli baget yahnisi",
-  "ozet": "Suyuna ekmek bandırılır.",
-  "sure": 45,
+  "ozet": "Patatesli, domatesli, suyu bol.",
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-baget",
@@ -43,9 +44,19 @@
     }
   ],
   "adimlar": [
-    "Bagetleri kurula. Tencerede yağı orta-yüksek ateşte ısıt, bagetleri çevirerek 7 dakika kızart, tabağa al.",
-    "Doğranmış soğanı ve biberi aynı yağda 4 dakika çevir, sarımsak ve salçayı 1 dakika kavur.",
-    "Rendelenmiş domates, iri doğranmış patates, kekik, tuz ve 1,5 su bardağı sıcak suyu ekle, bagetleri geri koy.",
-    "Kapağı kapat, kısık ateşte 28 dakika pişir. Et kemikten kolay ayrılmalı, içinde pembe kalmamalı."
+    "Sebzeyi doğra: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {biber} yeşil biberin çekirdeğini ayır, 2 cm'lik parçalara böl. {patates} patatesi soy, 3 cm'lik iri küp doğra, kararmasın diye soğuk suda beklet. Küçük doğranan patates yarım saatte dağılır.",
+    "Bageti kurula: {tavuk-baget} tavuk bageti dolaptan çıkar, yıkama. Derisini kâğıt havluyla iyice kurula, {tuz:4} tuz ve {karabiber:1} karabiberle ov. Islak deri tencereye yapışıp yırtılır, yağı da sıçratır. Değdiği yeri ve ellerini sıcak, köpüklü suyla yıka.",
+    "Bageti kızart: 26–28 cm'lik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca bagetleri yan yana diz, 3 dakika oynatma. Derisi altın rengi olunca çevir, toplam 8 dakikada her yanını kızart. Tabağa al; içi hâlâ çiğdir.",
+    "Domatesi hazırla: Baget kızarırken {domates} domatesi ikiye kesip rendele, kabuğunu at. {sarimsak} sarımsağı ez.",
+    "Soğanı ve biberi yumuşat: Ateşi ortaya indir. Tencerede çok yağ biriktiyse 1 kaşık kalacak kadarını al. Soğanı ve biberi koy, 4 dakika, soğan şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını ve sarımsağı ekle, 1 dakika ez.",
+    "Sosu kur: Domatesi, {kekik} kekiği, {tuz:3} tuzu ve {su:300} sıcak suyu ekle, dipteki tortuyu tahta kaşıkla kazı. Patatesi süz, sosa kat. Bagetleri biriken suyuyla üstüne yerleştir; yarısına kadar sosa gömülsünler.",
+    "Kısık ateşte pişir: Kaynayınca ateşi kısığa al, kapağı kapat, 28–30 dakika pişir. Yarıda bagetleri çevir. Patatese bıçak dirençsiz girmeli, et kemiğin ucundan yukarı çekilmiş olmalı. En kalın yeri kemiğe kadar kes; suyu berrak, kemik dibi pembesiz olsun (74 °C).",
+    "Dinlendir: Ocağı kapat, 3 dakika kapaklı beklet; patates sosu çeker. Sos suluysa bagetleri çıkarıp kapaksız 3 dakika kaynat. Her tabağa ikişer baget ve patates koy, sosu derinin üstüne değil yanına dök, kızarmış yüz yumuşamasın."
+  ],
+  "puf": [
+    "Bagetin derisi tencereye yapıştıysa zorlama. Bir dakika daha bekle, kızarınca kendi kalkar.",
+    "Kemiğe yakın et pişse de pembemsi kalabilir. Ölçü renk değil, akan suyun berraklığı ve termometredir.",
+    "Domatesin asidi patatesi geç yumuşatır. Patates sertse bagetleri çıkar, patatesi 5–8 dakika daha pişir.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Kısık ateşte yarım çay bardağı suyla, etin ortası dumanı tütene kadar ısıt."
   ]
 }

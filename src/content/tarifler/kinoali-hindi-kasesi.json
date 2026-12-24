@@ -4,6 +4,7 @@
   "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -36,10 +37,17 @@
     }
   ],
   "adimlar": [
-    "Kinoayı ince süzgeçte 1 dakika yıka; acı tadı gider.",
-    "110 ml suyla kapağı kapalı, kısık ateşte 13 dakika pişir, 5 dakika dinlendir, çatalla kabart.",
-    "Hindiyi şerit kes, kimyon ve tuzla ov. Kızgın tavada yağın yarısıyla 7-8 dakika, pembelik kalmayana kadar çevir.",
-    "Biberi küçük doğra, son 2 dakikada tavaya at.",
-    "Hepsini maydanoz, limon ve kalan yağla karıştır."
+    "Kinoayı yıka ve ocağa koy: {kinoa} kinoayı ince telli süzgece al, akan soğuk suyun altında 1 dakika elinle karıştırarak yıka; kabuğundaki acı tat gider. Küçük tencereye {su:130} su ve {tuz:0.5} tuzla koy, yüksek ateşte kaynat. Kaynayınca ateşi en kısığa al, kapağı kapat, 13 dakika açmadan pişir. Öbür işler bu sürede biter.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberin çekirdeğini çıkar, yarım santimlik küp doğra; küçük parça kâsede kinoayla kaşığa birlikte gelir. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, saplarının kalın ucunu atıp ince kıy.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında, 5 cm boyunda şeritler kes; lif kısa kalınca et yumuşak olur. {kimyon} kimyonu ve {tuz:1.5} tuzu serpip elinle bula. Bekletmek gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kinoayı demle: 13 dakika dolunca kapağı aç, tencereyi eğ. Su kalmamış, taneler saydamlaşıp çevrelerinde ince beyaz bir halka açılmış olmalı. Su duruyorsa 1–2 dakika daha pişir. Ocaktan al, kapağı kapalı 5 dakika beklet, sonra çatalla kabart.",
+    "Hindiyi kızart: Kinoa demlenirken 26 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlanmalı. {zeytinyagi:4} zeytinyağını koy, şeritleri aralıklı yay, 3 dakika dokunma. Altı altın rengi olunca çevir, 2 dakika daha pişir.",
+    "Biberi ekle, kontrol et: Kapya biberi tavaya at, 2 dakika çevir; parlasın ama diri kalsın. En kalın şeridi ortadan kes: içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut, sonra hemen ocaktan al.",
+    "Kâsede karıştır: Kinoayı kâseye al, hindiyi ve biberi tavada kalan suyuyla üstüne dök. Maydanozu, {limon-suyu} limon suyunu ve {zeytinyagi:4} zeytinyağını ekle, alttan üste karıştır. Kinoa sıcakken ekşiyi ve yağı içine alır, o yüzden soğumasını bekleme. Tadına bak, ılık ye."
+  ],
+  "puf": [
+    "Kinoa lapa olduysa suyu fazla kalmıştır. Kapağı aç, kısık ateşte 1–2 dakika karıştırmadan kurut, sonra çatalla ayır.",
+    "Kimyon kızgın yağda uzun kalırsa acılaşır. Tavadan duman çıkıyorsa ateşi hemen ortaya indir.",
+    "Ertesi gün için sakla: Kapaklı kapta, 2 saat geçmeden dolaba koy, 2 gün içinde ye. Soğuk yenir; ısıtacaksan 1 kaşık su serp, dumanı tütene kadar ısıt."
   ]
 }

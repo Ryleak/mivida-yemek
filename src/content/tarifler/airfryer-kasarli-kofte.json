@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer kaşarlı burger köfte",
   "ozet": "Ortası peynirli, ekmeksiz.",
-  "sure": 20,
+  "sure": 23,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Kıyma, soğan, galeta unu, baharat ve tuzu 2 dakika yoğur, 4 parçaya böl.",
-    "Her parçanın içine kaşar koy, kapat, yassılt. Kenarda açıklık kalmasın.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. 7 dakika pişir, çevir, 6 dakika daha pişir.",
-    "Kenardan kes: kıyma pembe olmamalı. Domates dilimiyle ye."
+    "Kaşarı kes: {kasar} kaşarı dört eş parçaya böl, her birini yassı ve kenarı köşesiz bir lokma yap. Harç hazır olana kadar buzlukta beklet; soğuk peynir geç erir, köfte kapanmadan akmaz.",
+    "Harcı yoğur: {sogan} soğanı ince rendele, suyunu avucunda sık. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar; soğan, {galeta-unu} galeta unu, {kofte-baharati} köfte baharatı ve {tuz:2.5} tuzla 2 dakika yoğur. Baharatın paketinde tuz yazıyorsa tuzu yarıya indir. Harç yapışkan ve bütün olmalı, yoksa peynir çatlaktan kaçar.",
+    "Peyniri içine kapat: Elini ıslat, harcı 4 parçaya böl. Birini avucunda yarım santim kalınlığa aç, ortasına kaşarı koy, kenarları üstüne topla ve parmağınla bastırarak dikişsiz kapat. 2 cm kalınlığa yassılt, çatlakları ıslak parmakla düzelt. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Son köfteyi kapatırken airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Sıcak sepet köftenin yüzünü hemen kapatır, peynir içeride kalır.",
+    "İlk yüzü pişir: Köfteleri dikiş yeri alta gelecek biçimde, aralıklı diz. 190 derecede 7 dakika pişir. Alt yüz sertleşmeden dokunma; erken çevrilen köfte dikişinden açılır.",
+    "Çevir, bitir: Geniş maşayla ya da spatulayla çevir, 6 dakika daha pişir. İki yüzü de kahverengi olmalı. Kenardan bir damla peynir sızması olağandır.",
+    "Domatesi hazırla: Bu arada {domates} domatesi yarım santim kalınlığında dilimle, tabağa yay, {tuz:0.5} tuz serp. Tuz domatesin suyunu çıkarır, bu su yağsız köftenin yanında sos yerine geçer.",
+    "Kontrol et, dinlendir: Köfteyi ortadan değil kenardan, peynire değmeden kes; kıymada pembelik kalmamalı (71 °C). Termometreyi de etli yere batır, peynir daha sıcak gösterir. Pembeyse 2 dakika daha pişir. 3 dakika beklet, domatesin yanına koy; peynir ilk anda ağzı yakar."
+  ],
+  "puf": [
+    "Peynirin çoğu aktıysa köfte ince kapatılmıştır. Altta ve üstte en az yarım santim et kalsın.",
+    "Köfteleri delip pişip pişmediğine bakma, peynir o delikten boşalır. Kontrolü en sonda, tek köftede yap.",
+    "Hepsini aynı kalınlıkta yap. Biri kalın kaldıysa ötekileri al, onu 2 dakika daha tut.",
+    "Saklama: Pişmişi dolapta 3 gün durur. 180 derecede 5–6 dakika ısıt. Çiğ hâlini dondurmak istersen yemeden bir gece önce dolapta çözdür."
   ]
 }

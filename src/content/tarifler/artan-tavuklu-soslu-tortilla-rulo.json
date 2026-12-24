@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Önceden pişmiş, en çok iki gündür dolapta duran tavuk göğsünü didikle.",
-    "Tavuğu, süzülmüş mısırı, kimyonu, pul biberi ve domates sosunun yarısını tavada 4 dakika, her yerinden buhar çıkana kadar ısıt.",
-    "Harcı tortillalara paylaştır, rulo yap, birleşme yeri altta kalacak biçimde küçük fırın kabına koy.",
-    "Kalan sosu üstlerine sür, rendelenmiş kaşarı serp. Orta rafta 4 dakika, peynir kabarıp benek benek kızarana kadar pişir.",
-    "Kap çok sıcaktır; 1 dakika bekleyip tabağa al."
+    "Fırını hazırla: Fırının yalnız üst ızgarasını aç, 230 dereceye getir, rafı üstten ikinci sıraya koy. Izgara 5 dakikada kızarır, harç hazır olana kadar yetişir. Fırınında ızgara yoksa alt-üst 230 dereceye ayarla; 10–12 dakikada ısınır, son adımda 4 yerine 8 dakika pişirirsin, yemek 20 dakikayı bulur.",
+    "Tavuğu didikle: {tavuk-gogsu} pişmiş tavuk göğsünü dolaptan şimdi çıkar. En çok 2 gün önce pişmiş ve dolapta kapalı durmuş olmalı; kokusu değişmişse kullanma. İki çatalla liflerine ayır, 3 cm'den uzun kalanları kes. İnce lif sosu çeker, kuru göğüs yumuşar. {misir-konserve} mısırı süz, durula.",
+    "Tortillayı yumuşat: 28 cm'lik yapışmaz tavayı orta ateşte boşken 1 dakika ısıt. {tortilla} tortillanın her birini iki yüzünden 10'ar saniye tut, bir bezin arasına al. Soğuk tortilla sarılırken yırtılır.",
+    "Harcı ısıt: Aynı tavaya {domates-sosu:80} domates sosunu, tavuğu, mısırı, {kimyon} kimyonu ve {pul-biber} pul biberi koy. Orta ateşte, kapağı açık, 4 dakika ısıt, dibi tutmasın diye sık sık karıştır; arada {kasar} kaşarı rendele. Her yerinden buhar çıkmalı, tavuk 74 °C'ye ulaşmalı. Sos kabarcıklanır ama akmaz; suluysa 1 dakika daha tut. Hazır sos tuzludur, tuz ekleme.",
+    "Ruloları sar: Harcı ikiye böl, her tortillanın alt üçte birine, kenardan 2 cm boşlukla yay. Alttan başla, harcı sıkıştırarak yuvarla. Birleşme yeri altta kalacak biçimde 20 cm'lik fırın kabına yan yana koy; rulolar birbirine dayanırsa açılmaz.",
+    "Sosla ve peynirle kapla: {domates-sosu:80} domates sosunu ruloların üstüne kaşıkla yay, uçlarını da kapat. Açıkta kalan uç ızgarada yanar. Rendelediğin kaşarı sosun üstüne serp.",
+    "Izgarada kızart: Kabı ızgaranın altına koy, 4 dakika tut. Kapağı kapalı fırının camından izle; kaşar önce erir, sonra benek benek kızarır. Benekler koyulaşınca hemen al, ızgarada 1 dakika çok fark eder. Fırın eldiveniyle tut, 1 dakika beklet, geniş spatulayla her tabağa bir rulo koy."
+  ],
+  "puf": [
+    "Harcı ocakta tam ısıtmak önemlidir. Izgara yalnız üstü kızartır; soğuk giren tavuğun ortası soğuk çıkar.",
+    "Tavuk çok kuruysa harca bir kaşık su kat. Sosun hepsini içine koyarsan tortilla hamurlaşır, üstü kuru kalır.",
+    "Tavuğu tatlı ya da ağır soslu bir yemekten aldıysan sosunu sıyır, yoksa iki sos karışır.",
+    "Bu yemek ikinci kez saklanmaz; tavuk zaten bir kez dolaba girip ısındı. Yiyeceğin kadar yap."
   ]
 }

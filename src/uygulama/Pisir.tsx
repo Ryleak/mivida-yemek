@@ -2,11 +2,9 @@ import { useMemo, useRef, useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
 import { tarifMakro } from '../lib/diyet';
 import { eksikler, gunKaydi, gununOgunleri } from '../lib/gunluk';
-import { miktarYaz } from '../lib/katalog';
 import {
   pisirilecekler,
   pisirmeSekli,
-  SEKILLER,
   yemegiBirak,
   yemegiSec,
   yemekHazirla,
@@ -17,7 +15,7 @@ import { planDetayi } from '../lib/gecmisGun';
 import { haftaninGunu } from '../lib/program';
 import type { Protein } from '../lib/protein';
 import type { UygulamaTarifi } from '../lib/oneri';
-import { ALETLER } from '../lib/tarif';
+import { ALETLER, SEKILLER } from '../lib/tarif';
 import AletSimge from './AletSimge';
 import { tarifBilgisi } from './BunuYap';
 import Kart from './Kart';
@@ -27,7 +25,7 @@ import ProteinSec from './ProteinSec';
 import SureSec from './SureSec';
 import Tabak from './Tabak';
 import { don } from './useAdres';
-import Yapilis from './Yapilis';
+import Yapilis, { Malzemeler } from './Yapilis';
 
 const KAYDIRMA = 60;
 const SAYFA = 10;
@@ -326,22 +324,15 @@ export function Yemek(p: Ozellik & { id: string }) {
         </p>
       )}
       <h2>Malzemeler, 1 kişilik</h2>
-      <ul class="malzeme">
-        {x.malzemeler.map((m, i) => (
-          <li key={i}>
-            <span>
-              {m.ad}
-              {yok.includes(m) ? (
-                <small class="kotu"> Evde yok</small>
-              ) : (
-                <small class="iyi"> Var</small>
-              )}
-            </span>
-            {m.miktar !== null && <b>{miktarYaz(m.miktar, m.birim)}</b>}
-          </li>
-        ))}
-      </ul>
-      <Yapilis t={t} />
+      <Malzemeler
+        t={t}
+        ekran={x.malzemeler}
+        kat={1 / t.porsiyon}
+        durumu={(m) =>
+          yok.includes(m) ? <small class="kotu"> Evde yok</small> : <small class="iyi"> Var</small>
+        }
+      />
+      <Yapilis t={t} ekran={x.malzemeler} kat={1 / t.porsiyon} />
     </section>
   );
 }

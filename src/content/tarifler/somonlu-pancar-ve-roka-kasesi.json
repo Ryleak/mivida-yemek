@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle somon.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; somonu ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı ov: Eldiven tak, {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştırıp kâsede beklet. Somon yağlı bir balıktır; ekşisini çekmiş pancar onun yağını dengeler.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda kurut, kâsenin yarısına yay. {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {limon-suyu:3} limon suyuyla karıştır ki kararmasın. {ceviz} cevizi iri kır.",
+    "Somonu hazırla: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin üstünde ters yönde gezdir, eline batan kılçıkları cımbızla çek. Her yanını, özellikle derisini kâğıt havluyla kurula. {tuz:1.5} tuzu iki yüzüne serp, bekletmen gerekmez. Elini ve balığın değdiği tahtayı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup yay. Bu kadarı yeter; somon ısındıkça kendi yağını bırakır. Bir damla su cızırdıyorsa tava hazırdır.",
+    "Derili yüzü pişir: Somonu derisi alta gelecek biçimde koy, spatulayla 15 saniye bastır. 5–6 dakika oynatma. Yandan bak: turuncu et alttan yukarı doğru açık pembeye döner. Bu renk kalınlığın üçte ikisine çıkınca çevir.",
+    "Öteki yüzü bitir: Geniş spatulayla bir kez çevir, 2–3 dakika daha pişir. En kalın yere çatalı batırıp hafifçe çevir; et mat pembe olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası koyu ve saydamsa ocağı kapat, kapağı ört, 1–2 dakika beklet.",
+    "Kâseyi kur: Somonu tabağa al, derisini yemeyeceksen spatulayla sıyır. Pancarı rokanın yanına koy, somonu iri parçalara ayırıp ortaya diz. Üstüne {limon-suyu:7} limon suyunu ve {karabiber} karabiberi gezdir. Elmayı ve cevizi serp, yerken karıştır."
+  ],
+  "puf": [
+    "Somonun yanlarından beyaz köpük çıkarsa bu pıhtılaşan proteindir, zararı yoktur. Çoğaldıysa ateş yüksektir; bir kademe kıs.",
+    "Süreyi kalınlık belirler. 2,5 cm'lik fileto bu süreyle pişer; kuyruk parçası gibi inceyse derili yüze 3–4, öteki yüze 1 dakika yeter.",
+    "Derisiz somon aldıysan iki yüzünü de 3–4 dakika pişir. Deri eti korumadığı için ateşi ortanın üstüne çıkarma.",
+    "Saklama: Pişmiş somon kapaklı kapta dolapta 2 gün durur. Isıtma, kokusu ağırlaşır; soğuk didikleyip yeni kurduğun salataya kat."
   ]
 }

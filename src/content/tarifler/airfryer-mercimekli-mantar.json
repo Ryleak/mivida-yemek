@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "mantar",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "İri mantarları nemli bezle sil, saplarını çıkar. Sapları ince kıy, mercimeği süz, durula, kurula.",
-    "Airfryer'ı 185 derecede 3 dakika ısıt. Mantarlara yağın yarısını sür, çukur yüzü altta tek kat diz, 5 dakika pişir; suyunu salar.",
-    "Mercimeği hafifçe ez. Mantar sapı, kıyılmış ceviz, taze soğan, ezilmiş sarımsak, kekik ve kalan yağla karıştır. Tulum tuzludur, ayrıca tuz atma.",
-    "Mantarları çevir, içindeki suyu dök. Harcı bastırarak doldur, tulum peynirini üstüne ufalayıp bastır.",
-    "9 dakika daha pişir. Mantar yumuşamış, peynirin üstü renk almış olmalı."
+    "Mantarı temizle: {mantar} iri mantarı nemli bezle ya da kâğıt havluyla tek tek sil. Suda bekletme; mantar suyu çeker, sepette haşlanır. Sapını tutup yana doğru bük, bütün hâlde çıkar. Saplarını ince ince kıy, atma; dolguya girecek.",
+    "Airfryer'ı ısıt: 185 dereceye ayarla, boş olarak 3 dakika çalıştır. O sırada {zeytinyagi:5} zeytinyağını mantarların dış yüzüne parmağınla sür. Yağlanan yüz kurumadan kızarır.",
+    "Mantarı önden pişir: Mantarları çukur yüzü altta, tek kat diz. 185 derecede 5 dakika pişir. Mantarın saldığı su bu sayede çukurda birikmez, sepetin altına damlar. Rengi koyulaşıp hafif büzülmüş olmalı.",
+    "Dolguyu karıştır: Mantar pişerken {haslanmis-mercimek} haşlanmış mercimeği süz, durula, kâğıt havluyla kurula. Kâsede çatalla hafifçe ez; yarısı tane kalsın. {ceviz} cevizi yarım santimlik parçalara kır, {taze-sogan} taze soğanı ince doğra, {sarimsak} sarımsağı ez. Hepsini mantar sapı, {kekik} kekik, {zeytinyagi:5} zeytinyağı ve {karabiber:1} karabiberle karıştır.",
+    "Mantarları doldur: Sepeti çıkar, mantarları maşayla tahtaya al ve çukurlarında kalan suyu dök. Dolguyu kaşıkla koy, tepeleme olsun ama kaşığın sırtıyla bastır; gevşek kalan taneler sepete düşer. {tulum-peyniri} tulum peynirini üstlerine ufala ve parmağınla bastır, yoksa fan savurur.",
+    "Dolguyla pişir: Mantarları çukur yüzü üstte, yan yana diz. 185 derecede 9 dakika pişir. Tulum yer yer kızarmalı, mantara batırdığın bıçak dirençsiz girmeli. Üstü erken kararırsa ısıyı 170 dereceye indir.",
+    "Tadına bak, tabağa al: Mantarları 2 dakika sepette bırak; içi çok sıcaktır, dolgu da bu arada toplanır. Birini böl ve tadına bak. Tulum tuzlu olduğundan dolguya tuz girmedi; eksik gelirse {tuz:0.5} tuz serp. Geniş spatulayla tabağa taşı."
+  ],
+  "puf": [
+    "Mercimek ıslak kalırsa dolgu akar. Kuruladıktan sonra avucunda sık; su çıkıyorsa bir kat havlu daha kullan.",
+    "Mantarlar küçükse dolgu artar. Artanı kenarlı küçük bir kaba koyup mantarların yanında aynı sürede pişir.",
+    "Doldurmadan önceki 5 dakikayı atlama. Çiğ doldurulan mantar suyunu içine salar, dolgu çorbaya döner.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Airfryer'da 170 derecede 5 dakika ısıt; mikrodalgada sulanır."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Sebzeli bulgur pilavı",
   "ozet": "Meyhane pilavı.",
-  "sure": 30,
+  "sure": 35,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bulgur",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince, biberi küçük doğra, domatesi rendele.",
-    "Tencerede yağda soğanı ve biberi orta ateşte 5 dakika çevir.",
-    "Salçayı ekle, 1 dakika karıştır. Domatesi ekle, 3 dakika pişir.",
-    "Bulguru ekle, 2 dakika çevir. 450 ml sıcak su ve tuzu ekle.",
-    "Kaynayınca kapağı kapat, en kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, kapağın altına kâğıt havlu koyup 10 dakika demlendir."
+    "Sebzeyi hazırla: {sogan} soğanı soyup yemeklik doğra, yani yarım santimden küçük küp kes. {kapya-biber} kapya biberin sapını, çekirdeğini ve beyaz damarını al, 1 cm'lik kareler yap. {domates} domatesi ortadan kes, rendenin iri yüzünde kabuğuna kadar rendele; kabuğu elinde kalır, at.",
+    "Soğanı ve biberi çevir: 24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve soğanı koy, 2 dakika karıştır. Biberi ekle, 3–4 dakika daha çevir. Soğan şeffaflaşmalı, biberin kenarı yumuşayıp yağı turuncuya boyamalı.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını ortaya koy, dibe yayarak 1 dakika çevir. Yağda kavrulmayan salça pilava ekşi ve çiğ bir tat verir.",
+    "Domatesi pişir: Rendelenmiş domatesi suyuyla ekle. 2–3 dakika, kapağı açık, kenarlarında yağ kabarcıkları görünene kadar kaynat. Bu sırada su ısıtıcısında suyu kaynatmaya başla.",
+    "Bulguru ekle: {bulgur} pilavlık bulguru yıkamadan dök, 1 dakika çevirip sosa bula. {su:450} kaynar suyu, {tuz:5} tuzu ve {karabiber:1} karabiberi koy, bir kez karıştır. Su her zamankinden az görünür; kalanını domates veriyor.",
+    "Kapalı pişir: Kaynayınca kapağı kapat, en kısık ateşte 12 dakika pişir. Kapağı açma, karıştırma. Süre sonunda suyu çekilmiş, yüzü göz göz olmuş olmalı. Kaşıkla dibine bak; sos hâlâ akıyorsa 2 dakika daha tut.",
+    "Demle ve havalandır: Ocağı kapat, tencereyle kapağın arasına kâğıt havlu koy, 10 dakika beklet. Domatesli pilav nemli olur, havlu fazla buharı alır. Çatalla alttan üste kabart, geniş tabağa al. Dibinde hafif kızarmış bir tabaka varsa kazıyıp üstüne serp, en lezzetli yeridir."
+  ],
+  "puf": [
+    "Domates kışın sulu ve tatsızsa rendeledikten sonra 2 dakika fazla kaynat. Suyu azalır, tadı toplanır.",
+    "Pilav lapa olduysa bir sonrakinde suyu yarım çay bardağı azalt; domatesin suyu mevsime göre değişir. Lapa olanı geniş tepsiye yayıp 5 dakika buharını uçur.",
+    "Biberi soğanla aynı anda atma. Biber su salar, soğan kavrulmak yerine haşlanır.",
+    "Kapaklı kapta dolapta 2 gün durur, soğuk da yenir; tezgâhta 2 saatten uzun bırakma. Isıtırken iki kaşık su serp, kapağı kapalı dumanı tütene kadar tut."
   ]
 }

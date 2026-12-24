@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı tatlı patates",
   "ozet": "Dolgulu.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tatli-patates",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Tatlı patatesleri fırçayla yıka, çatalla birkaç yerinden del.",
-    "Pişirme kâğıdı serili tepside 30 dakika, bıçak kolayca girene kadar pişir.",
-    "Bu arada soğanı ince doğra. Tavada yağı ısıt, kıymayı ufalayarak 6 dakika, pembelik kalmayana kadar kavur.",
-    "Soğan ve kimyonu ekle, 4 dakika çevir, tuzla.",
-    "Patatesleri boyuna kes, çatalla içini hafif ezerek aç.",
-    "Kıymayı doldur, üstüne yoğurt koy."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir, orta rafı boş bırak. Fanlı pişireceksen 190 derece yeter. Isınması 10 dakika kadar sürer; patatesi bu arada hazırla.",
+    "Patatesi ikiye böl: {tatli-patates} tatlı patatesi fırçayla ovarak yıka, kabuğunu soyma, kurula. Boyuna ikiye kes; bütün pişirirsen bu iş 50 dakikayı bulur. Kesik yüzlere bıçağın ucuyla yarım santim derinliğinde birkaç çizik at. {zeytinyagi:2} zeytinyağını ve {tuz:1} tuzu kesik yüzlere sür.",
+    "Fırına ver: Tepsiye pişirme kâğıdı ser, patatesleri kesik yüzü altta, aralıklı diz. Orta rafta 25–28 dakika pişir. Kâğıda değen yüz kendi şekeriyle kızarır, kabuk da içini buğulayıp yumuşatır. En kalın yerine sokulan bıçak hiç direnmeden girince pişmiştir.",
+    "Yoğurdu ve soğanı hazırla: {yogurt} yoğurdu {tuz:0.5} tuzla çırp, tezgâhta dursun ki sıcak kıymanın üstünde buz gibi kalmasın. {sogan} soğanı soy ve yemeklik, yani yarım santimden küçük küpler hâlinde doğra.",
+    "Kıymayı kızart: Patatesin çıkmasına 12 dakika kala 26 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. {zeytinyagi:3} zeytinyağını koy. {kiyma} kıymayı dolaptan şimdi çıkar, tavaya yay, 2 dakika dokunma. Altı kızarınca spatulayla ufala, 3–4 dakika daha, suyu çekilip pembeliği kalmayana kadar kavur.",
+    "Soğanı ekle: Ateşi ortaya indir, soğanı at, 4 dakika, kenarları şeffaflaşana kadar çevir. {kimyon} kimyonu ve {tuz:2.5} tuzu ekle, 30 saniye karıştır. En iri kıyma parçasını ez; içi bütünüyle kahverengi olmalı (71 °C). Kuru duruyorsa {su:30} sıcak su gezdir, dolgu nemli kalsın.",
+    "Aç ve doldur: Patatesleri fırından al, ters çevir, 2 dakika beklet. Çatalla içini kabuğundan çıkarmadan hafifçe ez, ortasında çukur aç. Kıymayı çukurlara bastırarak doldur, üstüne yoğurdu kaşıkla bırak. Kişi başı iki yarım, sıcak servis et; kabuğu da yenir."
+  ],
+  "puf": [
+    "Tatlı patateslerin kalınlığı çok farklıysa ince olanı 5 dakika önce çıkar. İçi sert kalan patates sonradan ezilmez, lif lif kalır.",
+    "Kesik yüz kâğıda yapıştıysa çekiştirme. Tepside 3 dakika soğusun, karamelleşen şeker sertleşip kâğıttan ayrılır.",
+    "Tatlı patates şekerlidir; dolgunun tuzlu ve kimyonlu olması bu yüzden iyi gelir. Kıymanın tadına tek başına değil, bir lokma patatesle bak.",
+    "Saklama: Yoğurtsuz hâliyle kapaklı kapta dolapta 3 gün durur. 180 derece fırında 12 dakika, ortasından duman çıkana kadar ısıt, yoğurdu sonra koy."
   ]
 }

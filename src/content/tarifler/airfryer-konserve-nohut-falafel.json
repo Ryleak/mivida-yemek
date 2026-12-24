@@ -4,6 +4,7 @@
   "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -55,10 +56,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, durula, kağıt havluyla kurula. Islak nohut köfteyi dağıtır.",
-    "Nohut, soğan, maydanoz, sarımsak, kimyon, kişniş, un ve tuzu robotta kısa kısa çek. İri taneli kalsın, püre olmasın.",
-    "Airfryer'ı 195 derecede 3 dakika ısıt. Harçtan 1,5 santim kalınlıkta 10 yassı köfte yap, yağı iki yüzüne sür.",
-    "Köfteleri aralıklı, tek kat diz. 13 dakika pişir, 8. dakikada çevir; dışı sert ve kızarmış olmalı.",
-    "Tahini limon suyu ve 2 kaşık suyla çırp. Domatesi doğra. Köfteleri lavaşa koy, sosu gezdir, sar."
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla köpüğü bitene kadar durula. Kâğıt havluya yay, üstüne bir havlu daha koyup avucunla yuvarlayarak kurula. Islak nohut köfteyi sepette dağıtan ilk nedendir. Gevşeyip ayrılan kabukları at, ötekilerle uğraşma.",
+    "Yeşilliği çek: {sogan} soğanı iki parçaya böl, {sarimsak} sarımsağı soy. {maydanoz} maydanozun kalın saplarını at, yıkadıysan kurula. Üçünü robotta 5 saniye çek. Çok sulandıysa süzgeçte kaşıkla bastırıp suyunu akıt; soğanın suyu harcı cıvıtır.",
+    "Harcı yap: Nohudu, {kimyon} kimyonu, {kisnis} kişnişi, {un} unu, {tuz:3} tuzu ve {karabiber:1} karabiberi robota ekle. Birer saniyelik basışlarla 8–10 kez çek. İri kum gibi olmalı, avucunda sıkınca dağılmadan durmalı. Dağılıyorsa 2 kez daha çek; püreye dönmeden bırak.",
+    "Köfteleri şekillendir: Airfryer'ı 195 derecede boş olarak 3 dakika ısınmaya bırak. Harcı 10 eş parçaya böl, ıslak elle 1,5 cm kalınlığında, 5 cm çapında yassı köfteler yap. Kenarlarını parmağınla düzelt. {zeytinyagi} zeytinyağını fırçayla iki yüzlerine sür; konserve nohut kuru olduğundan yağsız yüz tozlu kalır.",
+    "Airfryer'da pişir: Köfteleri sıcak sepete aralıklı, tek kat diz. 195 derecede 8 dakika pişir ve bu sırada dokunma; kabuk tutmadan çevrilen köfte kırılır. İnce spatulayla çevir, 5 dakika daha pişir. Dışı koyu altın rengi ve sert, içi nemli ama unsuz görünmeli.",
+    "Sosu ve domatesi hazırla: Köfteler pişerken {tahin} tahini, {limon-suyu} limon suyunu, {su:30} soğuk suyu ve {tuz:1} tuzu kâsede çırp. Limon girince tahin önce topaklanır, çırpmayı sürdür; 1 dakikada akıcı ve açık renkli olur. {domates} domatesi yarım santimlik küp doğra, suyunu süz.",
+    "Lavaşı ısıt ve sar: Köfteleri tabağa al. Airfryer'ı kapat, {lavas} lavaşı katlayıp sıcak sepette 1 dakika tut; yumuşar, sararken yırtılmaz. Her lavaşın ortasına 5 köfte diz, çatalla hafifçe bastır. Domatesi koy, sosu gezdir, altını içeri katlayıp sıkıca sar."
+  ],
+  "puf": [
+    "Gerçek falafel ıslatılmış çiğ nohuttan yapılır. Haşlanmışı yumuşaktır; unu bu yüzden girer, unu atlarsan köfte dağılır.",
+    "Vaktin varsa şekil verdiğin köfteleri dolapta 15 dakika beklet. Un suyu çeker, çevirirken daha az kırılır.",
+    "Robotun yoksa nohudu çatalla ez, soğanı rendeleyip suyunu sık, maydanozu ince kıy ve hepsini elle yoğur.",
+    "Saklama: Köfteler dolapta 3 gün durur, lavaşa yerken sar. Airfryer'da 180 derecede 4 dakikada yeniden sertleşir."
   ]
 }

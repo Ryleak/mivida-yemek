@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği süz, durula, kağıt havluyla iyice kurula. Soğanı rendele, suyunu sık.",
-    "Mercimeğin yarısını çatalla ez. Kalan mercimek, soğan, yumurta, galeta unu, kimyon ve tuzla karıştır, 5 dakika beklet; galeta suyu çeker.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Harçtan 2 santim kalınlıkta 2 köfte yap, iki yüzüne yağ sür.",
-    "Sepete tek kat koy, 14 dakika pişir, 8. dakikada geniş spatulayla çevir. Ortası katılaşmış ve sıcak olmalı.",
-    "Hamburger ekmeğini kesik yüzü üstte 1 dakika ısıt. Süzme yoğurt, marul, domates ve köfteyle doldur."
+    "Mercimeği kurut: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece boşalt, soğuk suyla durula, 1 dakika süzdür; yazan miktar süzülmüş hâlidir. Kâğıt havluya yayıp üstüne de havlu bastır. {sogan} soğanı rendele, avucunda sıkıp suyunu at. Köfteyi dağıtan şey fazla sudur, bu iki işi atlama.",
+    "Harcı yoğur: Mercimeğin yarısını geniş bir kapta çatalla püre gibi ez. Kalan mercimeği, soğanı, {yumurta} yumurtayı, {galeta-unu} galeta ununu, {kimyon} kimyonu, {tuz:3} tuzu ve {karabiber:0.5} karabiberi ekle, 1 dakika yoğur. Ezilen yarı yapıştırır, bütün kalan yarı diş altında et gibi durur.",
+    "Beklet, cihazı ısıt: Harcı tezgâhta 5 dakika bırak; galeta suyu çeker, harç toparlanır. Bu sırada airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. {domates} domatesi yarım santim kalınlığında dilimle, {marul} marulu yıkayıp kurula.",
+    "Köfteyi biçimlendir: Elini ıslat, harcı kişi sayısı kadar parçaya böl. Her birini 2 cm kalınlığında, ekmekten bir parmak geniş yuvarlak yap; kenar çatlaklarını parmağınla kapat. Harç ele yapışıp yayılıyorsa 3 dakika daha beklet. {zeytinyagi} zeytinyağını iki yüzüne sür.",
+    "Pişir: Köfteleri sepete tek kat, değmeyecek biçimde koy. 190 derecede 9 dakika hiç dokunmadan pişir; alt yüz kabuk bağlamadan çevrilirse kırılır. Geniş spatulayı tümüyle altına sok, öteki elinle üstünden destekleyip çevir. 5–6 dakika daha pişir.",
+    "Kontrol et: Dışı koyu kahverengi ve kuru olmalı. Ortasına bastırınca sulu sulu çökmemeli, bıçak ucu temiz çıkmalı (71 °C). İçi hamur gibiyse 2–3 dakika daha tut. Pişince 2 dakika tabakta beklet, bekledikçe sertleşir.",
+    "Burgeri kur: {hamburger-ekmegi} hamburger ekmeğini ikiye aç, kesik yüzü üstte sepette 1 dakika ısıt. Alt ve üst yüze {suzme-yogurt} süzme yoğurdu sür. Marulu, köfteyi ve domatesi sırayla diz, kapat. Altta marul olursa ekmek ıslanmaz."
+  ],
+  "puf": [
+    "Mercimeğin hepsini ezersen köfte macun gibi olur, hiç ezmezsen dağılır. Yarı yarıya oranını bozma.",
+    "Köfte çevirirken kırıldıysa parçaları spatulayla sıkıştırıp pişirmeyi sürdür; yumurta ısındıkça yeniden tutar.",
+    "Mercimeği evde haşlayacaksan 25–30 dakika pişir, dağılmadan ocaktan al ve bütünüyle soğut. Sıcak mercimek yumurtayı pıhtılaştırır.",
+    "Saklama: Çiğ köfteyi biçimlenmiş olarak dolapta 1 gün, pişmişini kapaklı kapta 3 gün tut. 180 derecede 5 dakikada ısınır."
   ]
 }

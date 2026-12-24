@@ -1,7 +1,7 @@
 {
   "ad": "Tepside hazır köfte ve hellim",
   "ozet": "Hazır köfteyle en az iş.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kabağı yarım santim halka, hellimi parmak kalınlığında dilimle.",
-    "Kabağı ve domatesleri yağ ve kekikle tepside karıştır. Köfteleri aralarına diz.",
-    "10 dakika pişir. Köfteleri çevir, hellimi ekle.",
-    "8-9 dakika daha, hellim kızarana kadar pişir. Köftenin içi pembe kalmasın. Hellim tuzludur, tatmadan tuz atma."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. 10–12 dakikada ısınır; sebzeyi bu arada hazırla.",
+    "Sebzeyi hazırla: {kabak} kabağı yıka, iki ucunu kes, yarım santim kalınlığında halka doğra. {cherry-domates} çeri domatesleri yıka ve bütün bırak; kesersen suyunu salar, tepsi sulanır. İkisini de kâğıt havluyla kurula.",
+    "Hellimi dilimle: {hellim} hellimi 1 cm kalınlığında dilimle, iki yüzünü kurula. Fırına 10 dakika sonra girecek, o zamana kadar dolapta tut. İnce kesersen kurur, kalın kesersen dışı kızarırken içi soğuk kalır.",
+    "Sebzeyi tepsiye yay: Geniş, kenarlı tepsiye pişirme kâğıdı ser. Kabağı ve domatesi üstüne koy, {zeytinyagi} zeytinyağı ve {kekik} kekikle elinle karıştır, tek kat yay. Tuz atma; hem hazır köfte hem hellim tuzludur.",
+    "Köfteleri diz: {kofte-hazir} hazır köfteyi dolaptan şimdi çıkar; çiğ köfte tezgâhta beklemez. Sebzeyi aralayıp köfteleri doğrudan kâğıda değecek biçimde, aralıklı yerleştir. Sebzenin üstünde duran köftenin altı kızarmaz. Elini sıcak, köpüklü suyla yıka.",
+    "İlk yarıyı pişir: Tepsiyi orta rafa sür, 10 dakika pişir. Köftelerin altı kahverengileşir, üstü çiğ rengini kaybedip bozarır.",
+    "Çevir, hellimi ekle: Tepsiyi çıkar, köfteleri maşayla çevir. Hellim dilimlerini boş yerlere, kâğıda değecek biçimde koy. 8–9 dakika daha pişir; hellimin kenarı altın rengi olur, domatesler çatlar, kabak çatalla kolayca delinir.",
+    "Kontrol et, tabağa al: En kalın köfteyi ortadan kes; içi pembe olmamalı (71 °C). Pembeyse 3 dakika daha tut. Sebzeyi tabağa yay, köfteyi ve hellimi üstüne koy, tepside kalan domates suyunu gezdir. Tadına bak, tuzu ancak şimdi düşün."
+  ],
+  "puf": [
+    "Hellim erimez ama uzun pişince kurur ve gıcırdar. Bu yüzden köfte çevrilirken girer.",
+    "Hellimi sıcakken ye. Soğuyunca sertleşir; tavada her yüzünü 1 dakika ısıtınca yeniden yumuşar.",
+    "Köfte donuksa bir gece önce dolaba indir. Donuk girerse dışı kurur, içi çiğ kalır.",
+    "Saklama: Köfte ve sebze kapaklı kapta dolapta 2–3 gün durur. Yeniden ısıtırken köftenin ortası da dumanı tütmeli."
   ]
 }

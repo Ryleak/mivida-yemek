@@ -1,9 +1,10 @@
 {
   "ad": "Kakaolu ıslak kek",
-  "ozet": "Ocak sütlü.",
+  "ozet": "Sıcakken sütlü kakaolu sosu çeker, nemli kalır.",
   "sure": 45,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "un",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 175 dereceye ısıt. Kalıbı yağla, kakao serpip silkele.",
-    "Yumurta ve şekeri mikserle 4 dakika, köpürüp rengi açılana kadar çırp.",
-    "Sütün 150 ml'sini ve yağı ekle, karıştır.",
-    "Un, kakao ve kabartma tozunu eleyip ekle; spatulayla topak kalmayana kadar karıştır, fazla karıştırma.",
-    "Kalıba dök, 35 dakika pişir. Kürdan temiz ya da birkaç nemli kırıntıyla çıkınca hazır.",
-    "Sıcakken çatalla delikler aç, kalan 100 ml sütü üstüne gezdir; ıslak kek böyle olur. Soğuyunca dilimle."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 175 dereceye getir (fanlıda 155), rafı ortaya koy. 20x20 cm'lik bir fırın kabının dibini ve kenarlarını {aycicek-yagi:5} ayçiçek yağıyla yağla. Kek kapta kalacak, sosu da orada çekecek; kelepçeli kalıp kullanma, sos sızar.",
+    "Kuru malzemeyi ele: {un} unu, {kakao:20} kakaoyu, {kabartma-tozu} kabartma tozunu ve {tuz:1} tuzu bir kaba ele. Kakao topaklıdır; elemezsen kekte kuru, acı noktalar kalır.",
+    "Yumurtayı köpürt: Derin bir kapta {yumurta} yumurtayı ve {seker:110} şekeri mikserin yüksek devrinde 4 dakika çırp. Rengi açık sarıya dönmeli, hacmi iki katına çıkmalı. Keki kabartan asıl şey bu köpüktür. Yumurtayı 30 dakika önce dolaptan çıkarırsan daha iyi köpürür; unuttuysan kabuğuyla 5 dakika ılık suda beklet.",
+    "Sıvıları ekle: Köpüğe {sut:130} sütü ve {aycicek-yagi:65} ayçiçek yağını koy, mikserin en düşük devrinde 20 saniye karıştır. Köpük biraz iner, bu olağandır.",
+    "Kuruyu kat: Eledeğin karışımı iki seferde ekle. Spatulayı dipten yukarı çevirerek yalnız kuru un görünmeyene kadar karıştır. Uzun karıştırırsan un sakızlaşır, kek sert olur. Hamur kaşıktan kalın bir şerit gibi akmalı. Kaba dök, üstünü düzelt.",
+    "Keki pişir: Orta rafta 175 derecede 24–27 dakika pişir. İlk 20 dakika kapağı açma, soğuk hava girerse ortası çöker. Ortasına batırdığın kürdan temiz ya da birkaç nemli kırıntıyla çıkmalı. Üstünde ıslak hamur varsa 3 dakika daha tut.",
+    "Sosu kaynat: Kekin son 10 dakikasında küçük bir tencereye {sut:120} sütü, {seker:40} şekeri, {kakao:10} kakaoyu ve {aycicek-yagi:10} ayçiçek yağını koy. Soğukken çırpma teliyle topaksız olana kadar karıştır. Orta ateşte karıştırarak kaynat, kaynayınca ateşi kıs, 1 dakika daha pişir. Ocaktan al; kaşığın sırtını ince bir tabaka gibi kaplar.",
+    "Kes ve sosu dök: Fırından çıkan keki kabın içinde 8 dilime böl, dilimlere çatalla 4–5 delik aç. Sosu önce kesiklere, sonra üstüne yavaşça gezdir. Tezgâhta 8 dakika beklet; sos yüzeyden çekilir, dibi ıslanır. Dilimleri spatulayla dipten al."
+  ],
+  "puf": [
+    "Sosu kek sıcakken dök. Soğumuş kek sosu içine almaz, sos dibe akar ve üstü kuru kalır.",
+    "Sos az görünür ama bir kez soğuyunca koyulaşır. Kaynatırken fazla koyulaştıysa 1–2 kaşık sıcak suyla aç.",
+    "Kürdan temiz çıktıktan sonra fırında unutma. Kurumuş kek sosu çekse de lifli kalır.",
+    "Saklama: Soğuyunca üstünü kapatıp dolaba koy, 3 gün içinde ye. Ertesi gün daha nemlidir; yemeden 15 dakika önce çıkar, yağı yumuşasın."
   ]
 }

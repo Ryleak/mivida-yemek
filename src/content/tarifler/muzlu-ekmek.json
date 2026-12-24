@@ -1,9 +1,10 @@
 {
   "ad": "Muzlu ekmek",
   "ozet": "Kararmış muz için.",
-  "sure": 55,
+  "sure": 60,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "muz",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 175 dereceye ısıt. Baton kek kalıbını yağla, un serpip silkele.",
-    "Muzları çatalla püre olana kadar ez; ne kadar olgunsa o kadar tatlı olur.",
-    "Yumurta ve yoğurdu ekle, çırp.",
-    "Un, kabartma tozu ve bir tutam tuzu ekle, spatulayla yalnız un görünmeyene kadar karıştır; fazla karıştırırsan sertleşir.",
-    "İri doğranmış cevizi kat, kalıba dök.",
-    "45 dakika pişir. Ortasına batırdığın kürdan temiz çıkınca hazır. Kalıpta 10 dakika soğut, sonra çıkar."
+    "Fırını ve kalıbı hazırla: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. 25x11 cm'lik baton kek kalıbını pişirme kâğıdıyla kapla; kâğıt iki uzun kenardan 3 cm taşsın. Bu hamurda yağ yok, kalıba çıplak koyarsan yapışır. Taşan uçlar keki kaldırırken kulp olur.",
+    "Muzu ez: {muz} muzu soy, geniş bir kapta çatalla ez. 1 cm'den büyük parça kalmasın, karışım akıcı bir püre olsun. Tarifte şeker olmadığı için kabuğu koyu benekli, eline yumuşak gelen muz kullan; sarı ve sert muzla kek tatsız olur.",
+    "Sıvıları ekle: Püreye {yumurta} yumurtayı ve {yogurt} yoğurdu koy. Çırpma teliyle 1 dakika, yumurtanın akı görünmeyene kadar karıştır. Karışım hafif köpüklü ve açık renk olur.",
+    "Kuruları karıştır: Başka bir kapta {un} unu, {kabartma-tozu} kabartma tozunu ve {tuz:2} tuzu çatalla karıştır. {ceviz} cevizi 1 cm'lik parçalara kır, 1 yemek kaşığı kadarını üstü için ayır, kalanını una kat. Una bulanan ceviz hamurun dibine çökmez.",
+    "Birleştir: Unlu karışımı muzlu karışıma tek seferde dök. Spatulayla dipten yukarı 15–20 kez çevir, kuru un görünmez olunca dur. Küçük topaklar kalabilir, fırında kaybolur. Hamuru hemen kalıba al; kabartma tozu yoğurtla buluşunca çalışmaya başlar, bekleyen hamur az kabarır.",
+    "Pişir: Üstünü düzelt, ayırdığın cevizi serp. Orta rafta 180 derecede 42–45 dakika pişir. İlk 30 dakika kapağı açma. 30. dakikada üstü koyulaştıysa folyoyu gevşekçe ört. Ortasına dibine kadar batırdığın kürdan hamursuz çıkmalı; yapışkan çıkarsa 5 dakika daha tut.",
+    "Soğut, dilimle: Kalıbı tel ızgarada 10 dakika beklet. Sonra kâğıdın uçlarından tutup keki kaldır, kâğıdı yanlardan aç ki buharı çıksın. Tırtıklı bıçakla bastırmadan, ileri geri keserek 8 dilim yap. İçi sıcakken biraz nemlidir, tam soğuyunca toparlanır."
+  ],
+  "puf": [
+    "Yağsız hamur fazla karıştırmayı affetmez; kek lastik gibi olur ve içinde uzun tüneller açılır. Topak görsen de dur.",
+    "Kürdanın muz parçasına denk gelmiş olabilir. Islak çıkarsa 2 cm yanına bir daha batır, sonra karar ver.",
+    "İkinci gün dilimleri kuru tavada, orta ateşte yüz başına 1–2 dakika kızart. Kenarı çıtırlaşır, muz kokusu geri gelir.",
+    "Saklama: Üstü kapalı olarak tezgâhta 2 gün, dolapta 4 gün durur. Dilimleri aralarına kâğıt koyup dondurursan 2 ay dayanır."
   ]
 }

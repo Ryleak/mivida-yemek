@@ -1,7 +1,7 @@
 {
   "ad": "Biftekli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle biftek.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Bifteği pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; dilimlenmiş bifteği ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Bifteği dolaptan çıkar: {biftek} bifteği pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet; bu süre tarife sayılmaz. Vaktin yoksa hemen başla, sen salatayı hazırlarken ılınır. Yıkama. Kenarında beyaz sinir şeridi varsa 2 cm arayla çentik at, yoksa et tavada kıvrılır ve ortası tavaya değmez. Bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Pancarı rendele: Tezgâha kâğıt ser, eldiven tak. {pancar} pancarı soyup rendenin ince tarafıyla rendele, {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştır. Et pişip dinlenene kadar beklesin; tuz ve ekşi, çiğ pancarın sertliğini alır.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda tamamen kurut, kâsenin yarısına yay. {elma} elmanın çekirdekli yerini çıkar, kabuğuyla önce ince dilim, sonra kibrit çöpü kalınlığında çubuk kes. {ceviz} cevizi elinle iri parçalara kır.",
+    "Tavayı kızdır: 24 cm'lik kalın tabanlı çelik ya da döküm tavayı boşken yüksek ateşte 2–3 dakika ısıt. Bir damla su cızırdayıp yuvarlanmalı. Aspiratörü aç, et tavaya girince duman çıkar.",
+    "Eti son anda tuzla: Tava ısınırken bifteğin iki yüzünü kâğıt havluyla bastırarak kurula, {tuz:1.5} tuzu serp. Tuzladıktan sonra bekletme; 10 dakika bekleyen tuz suyu yüzeye çeker ve et kızarmaz. Elini yeniden yıka.",
+    "Bifteği pişir: {zeytinyagi} zeytinyağını tavaya koy, dalgalanınca eti yatır ve maşayla 10 saniye bastır. 1,5 cm kalınlıkta her yüzü 2–3 dakika ister; ilk yüz koyu kahverengi olmadan çevirme. Yandan sokulan termometre 63 °C göstermeli, parmakla bastırınca et yaylanmalı.",
+    "Dinlendir: Eti kesme tahtasına al, {karabiber} karabiberi serp, 3 dakika beklet. Sular ortadan dışa doğru yeniden dağılır, et keserken kurumaz. Tahtada biriken et suyunu pancara karıştır; nar ekşisiyle birlikte kâsenin sosu olur.",
+    "İnce dilimle, birleştir: Etin liflerini bul, bıçağı onlara dik tut ve olabildiğince ince, 3–4 milimetrelik dilimler kes. Pancarı kâsenin boş yarısına, eti ortaya koy. Elmayı ve cevizi serp, ilk çatalda karıştırıp ye."
+  ],
+  "puf": [
+    "Biftek yağsız ve sıkı bir ettir. Yumuşaklığı pişirmekten çok kesimden gelir; lif boyunca kesilen dilim sakız gibi olur.",
+    "Et 1 cm'den inceyse her yüzüne 1 dakika yeter. İnce bifteği termometreyle ölçemezsin; yüzeyinde pembe su damlacıkları belirince çevir, bir dakika sonra al.",
+    "Et tavada su saldıysa tava soğuktur. Eti çıkar, suyu dök, tavayı yeniden 2 dakika kızdır ve öyle sürdür.",
+    "Saklama: Kalan eti ayrı kapta dolaba koy, 2 gün içinde soğuk dilimleyip salataya kat. Nar ekşili pancar da ayrı kapta 2 gün durur."
   ]
 }

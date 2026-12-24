@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -23,9 +24,18 @@
     }
   ],
   "adimlar": [
-    "Küçük tencereye yulafı, sütü ve bir tutam tuzu koy.",
-    "Kısık-orta ateşte sürekli karıştırarak 5-6 dakika pişir; süt taşmasın, dibi tutmasın.",
-    "Yulaf şişip kaşığı yavaş yavaş kaplayınca ocaktan al; soğudukça koyulaşır.",
-    "Kaseye al, muzu dilimleyip üstüne koy, tarçın serp."
+    "Muzu dilimle: {muz} muzu soy, yarım santimlik yuvarlaklar doğra ve ikiye ayır. Bir yarısı son dakikada lapaya girip yumuşayacak ve onu tatlandıracak, öteki yarısı üstünde diri kalacak.",
+    "Soğukken karıştır: 16–18 cm'lik kalın tabanlı küçük tencereye {yulaf} yulafı, {sut} soğuk sütü ve {tuz:0.5} tuzu koy, kaşıkla karıştır. Ocağa soğuk başlarsan yulaf sıvıyı yavaş yavaş çeker ve topaklanmaz. Tuzu atlama; onsuz lapa yavan kalır.",
+    "Orta ateşte ısıt: Tencereyi orta ateşe koy, 2–3 dakika arada bir karıştır. Kenarda küçük kabarcıklar ve hafif buhar görünce ısınmıştır. Başından ayrılma; süt bir anda kabarıp taşar. Kabarırsa tencereyi ateşten kaldır, köpük iner.",
+    "Kısık ateşte koyulaştır: Ateşi kısığa al, kapağı açık bırak, 4 dakika pişir. Kaşığı dipte ve kenarlarda durmadan gezdir; süt en önce dipte tutar. Taneler şişip kenarları yuvarlaklaşır, sıvı kaşığın sırtını ince bir kat kaplar.",
+    "Muzu lapaya kat: Ayırdığın dilimlerin ilk yarısını tencereye at, 1 dakika daha karıştırarak pişir. Dilimlerin kenarı erir, tadı süte geçer. Kaşığı dipten geçirdiğinde açılan yol yavaşça kapanıyorsa kıvam tamamdır.",
+    "Dinlendir ve ayarla: Ocağı kapat, tencerede 1 dakika beklet; lapa bu sürede biraz daha koyulaşır. Kaşıktan düşmüyorsa 1–2 yemek kaşığı sıcak su kat. Hâlâ sıvıysa kısık ateşte 1 dakika daha karıştır.",
+    "Kâseye al: Lapayı kâseye boşalt, kalan muz dilimlerini üstüne diz. {tarcin} tarçını parmak uçlarınla yüksekten serp, tek yere yığılmasın. Kenardan başlayarak ye; ortası en sıcak yeridir."
+  ],
+  "puf": [
+    "Bu süre ince yulaf ezmesi içindir. İri ezmeyle kısık ateşte 8–10 dakika, taneler dişe sert gelmeyene kadar pişir ve suyu eksildikçe birkaç kaşık sıcak su ekle.",
+    "Ateşi açıp hızlandırma. Dip iki dakikada tutar, taneler ise çiğ kalır; yanık koku bütün lapaya geçer.",
+    "Tencereyi boşaltır boşaltmaz soğuk suyla doldur. Kuruyan yulaf tutkal gibi yapışır, ıslakken tek silmede çıkar.",
+    "Saklama: Muzsuz lapa kapaklı kapta dolapta 2 gün durur. Birkaç kaşık suyla kısık ateşte, dumanı tütene kadar ısıt; muzu yiyeceğin zaman dilimle."
   ]
 }

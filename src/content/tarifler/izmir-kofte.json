@@ -1,9 +1,10 @@
 {
   "ad": "İzmir köfte",
   "ozet": "Salçalı fırın.",
-  "sure": 50,
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -28,14 +29,29 @@
     {
       "urun": "zeytinyagi",
       "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 6
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 2
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Kıymayı galeta unu, tuz ve karabiberle 2 dakika yoğur. Islak elle parmak şeklinde 12 köfte yap. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Patatesi kalın elma dilim doğra. Köfte ve patatesi tepsiye sırayla diz.",
-    "Domatesin bir kısmını halka doğrayıp aralara koy, kalanını rendele.",
-    "Rendelenmiş domates, salça, yağ, tuz ve 1 su bardağı sıcak suyu karıştır, tepsiye dök.",
-    "Üstünü folyoyla kapat, 25 dakika pişir. Folyoyu al, 15 dakika daha, üstü kızarana kadar pişir. Patates çatalla deliniyor, köfte içi pembeliksiz olmalı."
+    "Patatesi fırına ver: {patates} patatesi soy, yıka, boyuna 2 cm kalınlığında elma dilimi kes. Kâğıt havluyla kurula. 25 x 30 cm'lik kenarlı tepside {zeytinyagi:10} zeytinyağı ve {tuz:2} tuzla karıştır, tek sıra yay. Fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), ısınmasını beklemeden orta rafa sür. 15–18 dakika kalsın; köfteyi bu sırada yapacaksın.",
+    "Harcı yoğur: {sarimsak} sarımsağı ez. {kiyma} kıymayı dolaptan şimdi çıkar; sarımsağı, {kimyon} kimyonu, {galeta-unu} galeta ununu, {tuz:4} tuzu, {karabiber:1} karabiberi ve {su:45} soğuk suyu ekle. 3 dakika, harç yumuşak ve yapışkan olana kadar yoğur. Suyu galeta unu çeker, köfte sosun içinde de yumuşak kalır.",
+    "Parmak köfte yap: Elini ıslat, harcı 12 eşit parçaya böl. Her birini avucunda yuvarla, 7 cm uzunluğunda, 2,5 cm kalınlığında, uçları hafif ince parmak köfte yap. Tabağa diz. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Sosu hazırla: {domates:200} domatesi ortadan böl, rendele, kabuğunu at. {domates-salcasi} domates salçasını, {zeytinyagi:5} zeytinyağını, {tuz:1} tuzu ve {su:200} sıcak suyu ekle, salça eriyene kadar karıştır. Su sıcak olsun; soğuk su tepsiyi soğutur, pişmeyi 10 dakika geciktirir.",
+    "Tepsiye diz: Patatesin kenarları renk almaya başlayınca tepsiyi çıkar, spatulayla kaldır. Bir patates bir köfte olacak biçimde yan yana diz. {domates:100} domatesi yarım santim halka kes, aralara sıkıştır. Sosu kenardan dök; köftelerin üstü sosun dışında kalsın, orası kızaracak.",
+    "Birlikte pişir: Üstü açık, orta rafta 25 dakika pişir. 15. dakikada tepsideki sosu kaşıkla patateslerin üstüne gezdir; sosun dışında kalan patates kurur. Sonunda köftelerin üstü kahverengi, sos fokurdayan ve kaşığı kaplayan kıvamda olmalı.",
+    "Kontrol et, dinlendir: Patatese bıçak batır, direnmeden girmeli. Bir köfteyi ortadan kes; içi pembe olmamalı (71 °C). Biri olmadıysa üstünü folyoyla kapatıp 5 dakika daha pişir. Sos azaldıysa 3–4 kaşık sıcak su gezdir. 5 dakika beklet; sos koyulaşır. Köfteyi, patatesi ve sosu birlikte tabağa al."
+  ],
+  "puf": [
+    "Patates çiğken salçalı suya girerse domatesin ekşisi yumuşamasını geciktirir. Önden pişirmek bu yemeğin en önemli adımıdır.",
+    "Köfteler sosta dağılıyorsa harç kısa yoğrulmuştur. Harç kaptan tek parça ayrılmıyorsa 1–2 dakika daha yoğur, sonra biçim ver.",
+    "Sos çok sulu kaldıysa köfteleri tabağa al, tepsiyi üst rafta 5 dakika daha tut.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ertesi gün sosunu daha çok çeker. Kısık ateşte yarım çay bardağı suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -33,10 +33,17 @@
     }
   ],
   "adimlar": [
-    "Soğuk kavunun kabuğunu ve çekirdeğini ayır, 2 santim kalınlıkta dilimlere kes.",
-    "Dana jambonu ince uzun parçalara böl, kavun dilimlerinin çevresine gevşekçe dola.",
-    "Mozzarellayı süz, elinle lokmalık kopar, kavunların arasına dağıt.",
-    "Fesleğen yapraklarını üstüne koy, zeytinyağını gezdir. Jambon tuzludur, tuz ekleme.",
-    "Ekmekle birlikte hemen ye; kavun bekledikçe sulanır."
+    "Kavunu yıka: Kavunu soğukken kullan; bir gece önceden dolapta duran en iyisidir. Kesmeden önce kabuğunu akan suyun altında fırçala ya da elinle ov, kurula. Kabuktaki toprak ve mikrop, yıkanmazsa bıçakla içine taşınır.",
+    "Dilimle: Kavunu boyuna ikiye böl, çekirdeklerini kaşıkla sıyır. 2 cm kalınlığında ay dilimler kes, bıçağı kabuğa yakın yürütüp kabuğu ayır; yeşil kalan yer sert ve tatsızdır. Tabağa kabuksuz, çekirdeksiz {kavun} kavun gidecek. Dilimleri 2 dakika kâğıt havlunun üstünde tut, suyu jambonu ıslatmasın.",
+    "Mozzarellayı süz: {mozzarella} mozzarellayı suyundan çıkar, kâğıt havlunun arasında hafifçe bastır. Elinle 2 cm'lik lokmalara kopar. Bıçakla kesilen düz yüz yağı tutmaz, kopan pütürlü yüz tutar.",
+    "Jambonu dola: {dana-jambon} dana jambonu dolaptan şimdi çıkar; pişmiş üründür, soğuk yenir. Dilimleri uzunlamasına 3 cm eninde şeritlere böl. Her kavun dilimine bir iki şeridi gevşekçe dola, uçlarını alta getir. Sıkı sararsan kavun ezilir, suyunu salar.",
+    "Tabağa diz: Jambonlu kavunları tabaklara yan yana koy, mozzarellayı aralarına dağıt. {feslegen} taze fesleğenin yapraklarını elinle ikiye koparıp üstüne serp; bıçak değen fesleğen kararır. {zeytinyagi} zeytinyağını ince ince gezdir. Tuz atma, jambonun tuzu kavuna yeter.",
+    "Ekmekle ye: {ekmek} ekmeği dilimle, tabağın kenarına koy; kavunun suyuna değerse hamurlaşır. Çatala bir parça jambonlu kavun ve bir lokma mozzarella al, birlikte ye. Hemen sofraya getir, kavun 15 dakikada sulanmaya başlar."
+  ],
+  "puf": [
+    "Olgun kavunun sap dibi bastırınca hafifçe esner ve kokar. Kokmayan kavun tatlı değildir, jambonun tuzu da onu daha yavan gösterir.",
+    "Tabağın dibinde su biriktiyse tabağı yana eğip dök, zeytinyağından birkaç damla daha gezdir. Tadı yıkayan o sudur.",
+    "Misafire hazırlıyorsan kavunu, mozzarellayı ve jambonu ayrı kaplarda dolapta tut. Birleştirmek 3 dakika sürer, sofraya gelince yap.",
+    "Saklama: Kesilmiş kavunu dışarıda 2 saatten uzun bırakma. Kapaklı kapta dolapta 2 gün durur; kurulmuş tabağı saklama."
   ]
 }

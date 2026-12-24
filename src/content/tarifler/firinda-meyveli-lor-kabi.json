@@ -1,7 +1,7 @@
 {
   "ad": "Orman meyveli sıcak lor kabı",
   "ozet": "Kaşıkla yenen tatlı kahvaltı.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "firin",
@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt. Loru süzme yoğurt, vanilin ve balın yarısıyla çatalla pürüzsüz olana kadar ez.",
-    "Yulafın üçte ikisini kat, küçük bir fırın kabına 2-3 santim kalınlıkta yay.",
-    "Meyveleri çözdürmeden üstüne dağıt, hafifçe bastır. Kalan yulafı ve kıyılmış bademi serp.",
-    "20 dakika, kenarları katılaşıp meyveler kaynayana kadar pişir. Ortası biraz yumuşak kalır.",
-    "3 dakika beklet, kalan balı gezdir. Meyve çok sıcak olur, dikkat et."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 200 dereceye ayarla (fanlıda 180). 10 dakikada ısınır, o arada karışım hazır olur. Meyveyi şimdilik dondurucudan çıkarma.",
+    "Loru ez: Bir kapta {lor} loru ve {suzme-yogurt} süzme yoğurdu çatalla, topak kalmayana kadar 2 dakika ez. {vanilin} vanilini ve {bal:8} balı kat. Lor çok kuruysa el blenderiyle 20 saniye çek; pürüzsüz karışım ağızda kum gibi dağılmaz.",
+    "Yulafı kat: {yulaf:30} yulafı karışıma ekle, kaşıkla çevir. Yulaf pişerken lorun ve meyvenin suyunu çeker, kabın dibinde su birikmez. Bekletmen gerekmez.",
+    "Kaba yay: Karışımı 20 cm'lik fırın kabına 1,5–2 cm kalınlıkta yay, üstünü düzelt. Kabı yağlamak gerekmez, kaşıkla yenecek. Daha küçük ve derin bir kap kullanırsan ortası soğuk kalır, süreye 5 dakika ekle.",
+    "Meyveyi diz: {donuk-orman-meyvesi} donuk orman meyvesini çözdürmeden üstüne dağıt, yarısına kadar gömülecek biçimde bastır. Çözülen meyve suyunu önceden bırakır, lor mora boyanır ve sulanır. {badem} bademi iri kıy, {yulaf:15} yulafla karıştırıp meyvelerin arasına serp.",
+    "Pişir: Orta rafta 18 dakika pişir. Kenarları katılaşıp kaptan hafifçe ayrılmalı, meyvelerin çevresinde koyu renkli su kaynamalı, yulaf ve badem altın rengi olmalı. Donuk meyve tamamen ısınıp kaynamadan alma; kaynamıyorsa 3 dakika daha tut.",
+    "Beklet, ye: Kabı altlığa koy, 3 dakika beklet. Ortası yumuşak kalır, beklerken toparlanır; meyvenin suyu da ağzı yakacak kadar sıcaktır. {bal:7} balı üstüne gezdir, iki kâseye bölüştür ya da kaptan kaşıkla ye."
+  ],
+  "puf": [
+    "Tuzlu lor bu tatlıyı bozar. Paketin üstünde tuzsuz yazan loru al; elindeki tuzluysa süzgeçte soğuk suyla durula, elinle sık.",
+    "Üstü erken kızarıyorsa kabı bir alt rafa al. Yulaf koyu kahverengi olursa acılaşır, meyve ise henüz kaynamamış olur.",
+    "Balın yarısı sona kalır, çünkü fırında kaynayan bal kokusunu yitirir. Üstte kalan bal ekşi meyveyi dengeler. Bir yaşından küçük çocuğa bal verilmez.",
+    "Saklama: Soğuyunca kapaklı kapta dolapta 2 gün durur. Soğuk yenince daha sıkı, tatlı gibi olur; ısıtacaksan 180 derecede 8 dakika tut."
   ]
 }

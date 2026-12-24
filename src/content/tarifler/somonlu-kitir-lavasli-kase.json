@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve somon.",
-  "sure": 24,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, somonu ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Sebzeyi doğra: {marul} marulu yıka, kurula, 2 cm'lik şeritler kes. {domates} domatesi 1,5 cm'lik küp doğra. {salatalik} salatalığı soymadan ince halkalar yap; yağlı somonun yanında serin ve sulu kalsın. Kâseye al.",
+    "Yoğurdu hazırla: {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu küçük bir kapta çırp. Üstünü kapatıp dolaba koy.",
+    "Somonu kurula: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin ortasından geçir, sert uçlu kılçıkları cımbızla çek. Derisini ve etini kâğıt havluyla bastırarak kurula. {tuz:1.5} tuzu ve {karabiber} karabiberi her yanına serp. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı 8 parçaya kes, yağsız tavada her yüzünü 1–2 dakika, benekler çıkana kadar kızart. Bir tabağa aralıklı diz.",
+    "Derili yüzü pişir: Aynı tavaya {zeytinyagi} zeytinyağını koyup fırçayla ya da kâğıt havluyla dibe yay; somon kendi yağını da salacak. Orta ateşte 30 saniye sonra somonu derisi alta koy. 5 dakika oynatma. Yandan bak: açık pembe renk alttan yukarı çıkar, kalınlığın üçte ikisine gelince çevirme zamanıdır.",
+    "Çevir, piştiğini anla: Geniş spatulayla bir kez çevir, 2–3 dakika daha tut. Çatalı en kalın yere batırıp hafifçe döndür; et mat pembe olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası koyu ve parlaksa ateşi kısıp 1–2 dakika daha bekle.",
+    "Dinlendir, kâseyi kur: Somonu tabakta 2 dakika beklet; içindeki yağ yerine oturur, kesince akmaz. Derisini istersen ayır, etini iri lokmalara böl ve sebzenin üstüne koy. {limon-suyu} limon suyunu gezdir. Yoğurdu yanına kaşıkla, lavaşları kenara diz."
+  ],
+  "puf": [
+    "Kenardan beyaz, jöle gibi bir sıvı çıkarsa ateş fazladır. Zararsızdır; ateşi kıs, beyazı kaşıkla sıyır.",
+    "Fileto 3 cm'den kalınsa çevirdikten sonra kapağı kapat, 1–2 dakika daha tut. Ateşi yükseltirsen dışı kurur, ortası çiğ kalır.",
+    "Derisiz filetoda ilk yüz için 4 dakika yeter. Et daha kolay yapışır; altı kızarana kadar yerinden oynatma.",
+    "Artan somon kapaklı kapta dolapta 1–2 gün durur. Kapağı kapalı tavada, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

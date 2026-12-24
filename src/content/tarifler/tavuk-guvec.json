@@ -4,6 +4,7 @@
   "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -26,16 +27,32 @@
       "miktar": 80
     },
     {
+      "urun": "sogan",
+      "miktar": 100
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
       "urun": "zeytinyagi",
       "miktar": 20
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Patlıcanı alacalı soy, küp doğra, tuzlu suda 10 dakika beklet, süz.",
-    "Tavuğu 4 cm'lik parçalar doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Patatesi küçük küp, biberi şerit, domatesi iri doğra; patates geç piştiği için daha küçük kesilir.",
-    "Hepsini güveçte yağ, tuz ve karabiberle karıştır, yarım su bardağı su ekle.",
-    "Kapağını ya da folyoyu kapat, 40 dakika pişir. Açıp 10 dakika daha pişir; üstü kızarsın.",
-    "Patates çatalla deliniyor, tavuk içi bembeyaz olmalı. Pilavla ye."
+    "Fırını ısıt: Rafı ortanın bir altına tak, kap yüksek olacak. Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180); 10–12 dakikada ısınır. Kapaklı, 2,5–3 litrelik bir fırın kabı ya da döküm tencere seç; kapağı yoksa folyo kullanırsın.",
+    "Sert sebzeleri doğra: {patates} patatesi soy, 2 cm'lik küpler doğra; en geç o pişer, iri kalmasın. {patlican} patlıcanı alacalı soy, yani kabuğunu şerit şerit atlayarak al, 3 cm'lik küpler doğra; küçük patlıcan ezilip kaybolur. Tuzlu suda bekletmen gerekmez, suyun içinde pişecek.",
+    "Öbür sebzeleri doğra: {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes. {biber} yeşil biberi çekirdeğinden ayır, 2 cm'lik parçalara böl. {domates} domatesi soy, 2 cm'lik küpler doğra, suyunu da kaba al.",
+    "Sebzeyi önden pişir: Kapta {domates-salcasi} domates salçasını {su:100} sıcak su, {zeytinyagi:14} zeytinyağı ve {tuz:6} tuzla erit. Bütün sebzeyi ekle, her parça kırmızıya boyanana kadar karıştır. Kapağı kapat, 22 dakika pişir. Patates göğüs etinin iki katı sürede piştiği için önce girer.",
+    "Tavuğu hazırla: Son 5 dakikada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 4 cm'lik eş parçalar doğra; küçük parça kurur. {zeytinyagi:6} zeytinyağı, {tuz:4} tuz ve {karabiber:1} karabiberle karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu ekle: Kabı çıkar, kapağı kendinden uzağa doğru aç. Sebzeyi dipten bir kez karıştır, tavukları içine göm; suyun içindeki et kurumaz. Kapağı kapat, 15 dakika pişir. Kabın kenarı fokurduyor olmalı.",
+    "Açık kızart: Kapağı aç, 10 dakika daha pişir. Suyun fazlası uçar, üstte kalan patatesin ve biberin ucu kızarır. Kuru görünüyorsa kenarından 2–3 kaşık sıcak su ekle.",
+    "Kontrol et, dinlendir: Patatese çatal direnmeden girmeli. En iri tavuğu kes; içi bembeyaz, suyu berrak olmalı (74 °C). Biri olmadıysa kapağı kapatıp 5 dakika daha pişir. Tezgâhta kapağı kapalı 2–3 dakika beklet, yemek suyunu toplar. Derin tabağa, dipteki suyundan 1 kepçeyle koy."
+  ],
+  "puf": [
+    "Toprak güveç kullanıyorsan soğuk kabı kızgın fırına koyma, çatlar. Güveci soğuk fırına koy, birlikte ısıt, süreye 10 dakika ekle; çıkınca ıslak tezgâha değil bezin üstüne bırak.",
+    "Patates hâlâ sertse nedeni çoğu zaman domatesin ekşisidir. Kaba 3 kaşık kaynar su ekle, kapağı kapat, 8–10 dakika daha ver; tavuğu istersen önce çıkar.",
+    "Göğüs yerine kemiksiz but kullanırsan onu sebzeyle birlikte baştan koy. But 45 dakikada kurumaz, tersine yumuşar.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde dolaba koy, 3 gün içinde ye. Ertesi gün tadı oturur; kapağı kapalı, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

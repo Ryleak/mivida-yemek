@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Eti yarım santim küçük doğra; yarı donukken kolay kesilir. Kurula. Soğanı kıy, sumak ve maydanozla ov, domatesi doğra.",
-    "Tavayı yüksek ateşte ısıt, yağı ve eti koy, 4 dakika çevirerek kızart.",
-    "3 kaşık su, toz biber, pul biber ve tuz ekle, 2 dakika daha, su çekilene kadar pişir.",
-    "Lavaşı tavaya bastırıp yağını çektir. Et, domates ve soğanı içine koy, sıkıca sar."
+    "Soğanlı salatayı yap: {sogan} soğanı kâğıt inceliğinde yarım ay kes, {maydanoz} maydanozu kıy. {sumak} sumakla birlikte yarım dakika ov, soğan yumuşasın. {domates} domatesi yarım santimlik küp doğra, sulu çekirdeğini kaşıkla al; ayrı kâsede tut.",
+    "Eti küçült: {biftek} bifteği dolaptan çıkar, yıkama, kâğıt havluyla kurula. Önce yarım santim eninde şerit, sonra yarım santimlik küp kes. Tantuninin kısa sürede yumuşak pişmesi bu küçük kesimden gelir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt, bunu et doğranırken başlat. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tabana yay.",
+    "Eti kızart: Ateşi yükselt, eti tek sıra yay. 1,5 dakika dokunma, sonra 2 dakika çevir. Et suyunu salıp geri çeker; cızırtı yeniden başlayıp parçalar kahverengi olunca baharata geç.",
+    "Baharatlı suyu ver: Ateşi ortaya indir. {kirmizi-toz-biber} toz biber, {pul-biber} pul biber ve {tuz:1.5} tuzu ete at, 10 saniye çevir. {su:60} sıcak suyu dök, dipteki tortuyu kazı. 2 dakika kaynat; su azalıp tavada kırmızı, yağlı 1–2 kaşık sos kalsın. Bir parçayı kes, çiğ kırmızılık olmamalı (63 °C).",
+    "Lavaşı yağa bastır: Eti tavanın kenarına topla. {lavas} lavaşı tavadaki sosun üstüne ser, avucunla değil spatulayla bastır, 10 saniye tut, çevir, 10 saniye daha bekle. Lavaş kızarmasın, yalnız kırmızı yağı içip yumuşasın. Tahtaya al.",
+    "Sar: Eti lavaşın alt kenarına yakın, uzun bir şerit hâlinde diz; iki uçtan 2 cm boşluk bırak. Üstüne domatesi ve sumaklı soğanı koy. Alt kenarı etin üstüne kapat, ince ve sıkı yuvarla. İkiye böl, sıcakken ye; beklerse domatesin suyu lavaşı yumuşatır."
+  ],
+  "puf": [
+    "Tokmakla dövülmüş ince biftek ya da kontrfile al. Sinirli et bu sürede yumuşamaz, 40 dakika haşlanması gerekir.",
+    "Bifteği yarım saat dondurucuda tutarsan küçük küp kesmek kolaylaşır. Şart değil, bıçağın keskinse gerekmez.",
+    "Toz biberi yağda uzun tutma. On saniyede rengini verir, yarım dakikada yanar.",
+    "Saklama: Et kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt; lavaşı o an yağla."
   ]
 }

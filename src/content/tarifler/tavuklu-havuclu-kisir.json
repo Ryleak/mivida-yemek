@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde tavuk.",
-  "sure": 24,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, tavuğu üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Isıtıcıda su kaynat. {ince-bulgur} ince bulguru yıkamadan geniş bir kâseye koy, {tuz:1} tuzla karıştır. {su:60} kaynar suyu her yanına gezdirerek dök, kaşıkla bir kez çevir ve üstünü tabakla kapat. 12 dakika hiç açma. Su az görünür ama yeter; kalan nemi salça, nar ekşisi ve havuç verecek.",
+    "Sebzeleri doğra: Tahtaya tavuk değmeden önce sebzeyi bitir. {havuc} havucu soyup rendenin iri gözünde rendele. {salatalik} salatalığı yıka, kabuğuyla yarım santimlik küp doğra. {maydanoz} maydanozu yıkayıp kâğıt havluyla kurula, kalın saplarını ayır, yapraklarını ince kıy.",
+    "Tavuğu baharatla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik küpler doğra; eş boyda olsunlar ki birlikte pişsinler. Bir kâsede {zeytinyagi} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla ov. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Ayrıca yağ koyma, tavuğun üstündeki yağ yeter.",
+    "Tavuğu pişir: Ateşi orta-yükseğe al, küpleri tek sıra ve aralıklı yay, 3 dakika oynatma. Altı kızarınca çevir, ateşi ortaya indir ki toz biber yanmasın. 4–5 dakika daha, arada bir çevirerek pişir. En iri küpü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Salçayı tavada pişir: Tavayı yıkama, ateşi kısığa al. {domates-salcasi} domates salçasını ve {su:15} sıcak suyu koy, kaşığın tersiyle ezerek 1 dakika çevir. Salçanın çiğ kokusu gider, tavuğun dipte bıraktığı baharatlı tortu da kısıra geçer.",
+    "Kısırı kar: Bulguru çatalla kabart, sıcak salçayı ve {nar-eksisi} nar ekşisini dök. Her tane aynı renge gelene kadar 1–2 dakika kaşıkla ezerek karıştır. Bir tane ısır; ortası sertse 1 kaşık sıcak su serpip 3 dakika daha kapalı beklet. Bulgur ılıyınca havucu, salatalığı ve maydanozu kat.",
+    "Tabağa al: Kısırın tadına bak, tuzu eksikse şimdi ekle. Tabağa yay, tavuğu tabakta biriken suyuyla birlikte üstüne koy. Tavuk sıcak, kısır ılıkken en iyi hâlindedir."
+  ],
+  "puf": [
+    "Kısır lapa olduysa su fazla gelmiştir. Kâseyi üstü açık 5 dakika beklet, çatalla kabart; bir dahaki sefere suyu ölçerek koy.",
+    "Salatalık sıcak bulgura girerse suyunu salar ve kısır sulanır. Elini bulgurun üstüne koy, sıcaklık yakmıyorsa sebze zamanıdır.",
+    "Saklama: Tavuğu ve kısırı ayrı kapaklı kaplarda, en geç 2 saat içinde dolaba koy. Kısırı ertesi gün, tavuğu 3 gün içinde ye. Soğuk kısır koyulaşır, 1 kaşık suyla açılır."
   ]
 }

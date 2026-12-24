@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Balığı ekle, üst üste gelmesin. 10 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Patatesi doğra: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. {patates} patatesi yıka, soy, 2 cm'lik küpler doğra. Süzgeçte soğuk sudan geçir, sonra temiz bir beze dökülüp ovulacak kadar kurula. Kuru patates kızarır, ıslak patates buharda pişer.",
+    "Patatesi pişirmeye başla: Küpleri {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır, sepete tek sıra yay. 200 derecede 11 dakika pişir, 6. dakikada sepeti salla. Bu ara sonunda kenarları kabuk bağlamaya başlar, içi diridir.",
+    "Mezgiti kurula: Patates pişerken {mezgit} mezgit filetosunu dolaptan çıkar, yıkama. Donuksa bir gece önceden dolapta çözdürmüş ol. Tabakta biriken suyu dök, filetoyu kâğıt havluyla iki yüzünden kurula. Kılçık kalmış mı diye parmağınla yokla.",
+    "Limonlu kekiği sür: {zeytinyagi:5} zeytinyağı, {limon-suyu} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberi çırp. Balığın iki yüzüne, sepete girmeden 1–2 dakika önce sür. Daha erken sürersen limon mezgiti yumuşatır.",
+    "Balığı ekle: Isıyı 190 dereceye indir. Patatesi iki yana topla, ortadaki boşluğa mezgiti tek kat yatır; patatesin üstüne koyma, altı ıslak kalır. İnce ucu altına katla. 8–9 dakika pişir, balığı çevirme.",
+    "Kontrol et: Mezgitin en kalın yerini çatalla arala. Mat beyaz ve yaprak yaprak ise tamamdır (63 °C); jöle gibi saydamsa 2 dakika daha tut. Patatesin dışı altın rengi, içi çatalla ezilecek kadar yumuşak olmalıdır.",
+    "Tabağa al: Balığı geniş spatulayla kaldır, tabağın ortasına koy. Patatesi sepette bir kez sallayıp yanına dök. Kapta limonlu karışım kaldıysa kullanma, çiğ balığa değdi."
+  ],
+  "puf": [
+    "Patatesler hâlâ solgunsa balığı alıp tabakta bekletirken ısıyı 200 dereceye çıkar, patatesi 3 dakika daha pişir.",
+    "Mezgit yağsızdır; yağı sürmeden koyarsan üstü kâğıt gibi kurur ve sepete yapışır.",
+    "Küpleri 3 cm yaparsan süreye en az 5 dakika eklenir. Ölçüyü tutturamıyorsan küçük kes.",
+    "Saklama: İkisi de kapaklı kapta dolapta 2 gün durur. 180 derecede 4–5 dakika ısıt; mikrodalgada patates yumuşar."
   ]
 }

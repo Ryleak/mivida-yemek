@@ -1,9 +1,10 @@
 {
   "ad": "Kırmızı meyveli smoothie",
   "ozet": "Kefirli.",
-  "sure": 5,
+  "sure": 6,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "donuk-meyve",
@@ -19,9 +20,17 @@
     }
   ],
   "adimlar": [
-    "Donuk meyveyi 5 dakika oda sıcaklığında beklet; blender zorlanmaz.",
-    "Blendere önce kefiri, sonra meyveyi ve balı koy; sıvı altta olunca daha kolay döner.",
-    "30-40 saniye, pürüzsüz olana kadar çek. Çok koyuysa biraz kefir ya da su ekle.",
-    "Bardağa dök, hemen soğuk iç."
+    "Meyveyi çıkar: {donuk-meyve} donuk meyveyi dondurucudan al. Yıkama, üstündeki buz çözülür ve içeceği sulandırır. Topak olduysa paketi kapalıyken tezgâha iki kez vur. Bir kâsede 3 dakika beklet; dışı hafif yumuşasın, içi donuk kalsın, içeceği soğutan odur.",
+    "Kefiri koy: Kefir şişesini çalkala, dibe çöken koyu kısım karışsın. {kefir} kefiri blendera dök. Sıvı altta olunca bıçak hemen döner; meyve altta kalırsa sıkışır, bıçak boşa çalışır.",
+    "Balı erit: {bal} balı kefire ekle, 5 saniye çalıştır. Bal donuk meyveye değerse sertleşip haznenin dibine yapışır. Önce sıvıya karışırsa tadı her yudumda aynı olur.",
+    "Meyveyi çek: Meyveyi ekle, kapağı kapat. Önce beş kısa basışla iri parçaları kır, sonra yüksek devirde 40 saniye çalıştır. Takırtı kesilip ses düzgün bir uğultuya dönünce buzlu parça kalmamıştır.",
+    "Kıvamına bak: Kapağı aç, kaşığı daldır. Karışım tek renk koyu pembe olmalı, kaşıktan kalın bir şerit hâlinde akmalı. Ortada dönmeyen bir yığın varsa kaşıkla bastır, 15 saniye daha çek. Akmayacak kadar koyuysa {su:30} soğuk suyu ekle; akıyorsa koyma.",
+    "Bardağa dök, iç: Geniş bir bardağa boşalt ve hemen iç. 10 dakika beklerse buzu erir, meyve posası üste çıkar, kefir altta kalır. Ayrıldıysa kaşıkla dipten çevirmen yeter."
+  ],
+  "puf": [
+    "Tadını içmeden hemen önce kontrol et. Meyve çok ekşiyse balı artırmak yerine bir dahaki sefere çilek oranı yüksek bir karışım seç.",
+    "Ahududu ve böğürtlenin çekirdeği blenderda ezilmez. Dişine takılıyorsa içeceği tel süzgeçten, kaşığın tersiyle bastırarak geçir.",
+    "Blenderın küçükse ve bıçak dönmüyorsa motoru zorlama. Meyveyi 3 dakika daha beklet, iki seferde ekle.",
+    "Saklama: Kapaklı şişede dolapta birkaç saat durur ama soğukluğunu ve koyuluğunu yitirir. Bal olduğu için 1 yaşından küçük bebeğe verme."
   ]
 }

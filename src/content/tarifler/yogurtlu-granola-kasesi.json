@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yogurt",
@@ -23,9 +24,15 @@
     }
   ],
   "adimlar": [
-    "Yoğurdu kaseye al, kaşıkla 10 saniye çırp.",
-    "Çileği yıka, sapını ayıkla, dörde böl.",
-    "Granolayı ve çileği yoğurdun üstüne koy; granolayı en son koy ki yumuşamasın.",
-    "Balı gezdir, hemen ye."
+    "Çileği yıka: {cilek} çileği sapıyla birlikte süzgeçte, soğuk suda çalkala. Sapını yıkamadan önce koparırsan içine su dolar, tadı sulanır. Kâğıt havluyla kurula.",
+    "Çileği doğra: Yeşil sapını bıçağın ucuyla çıkar, ezik yerini kes. Küçük taneyi ikiye, büyüğünü dörde böl. Kaşığa granolayla birlikte sığacak boyda olmalı.",
+    "Yoğurdu çırp: {yogurt} yoğurdu dolaptan çıkar, derin bir kâseye al. Kaşıkla 15–20 saniye çırp; pütürü gider, üstündeki suyu içine karışır ve yumuşak bir kıvam alır.",
+    "Çileği ve balı koy: Çileğin yarısını yoğurdun üstüne yay. {bal} balı kaşığın ucundan ince ince gezdir. Bal kavanozda katılaşmışsa kavanozu 1 dakika sıcak suda tut, akıcı olur.",
+    "Granolayı en son serp: {granola} granolayı tek yana yığ, kalan çileği yanına diz. Karıştırmadan ye; her kaşıkta altından yoğurt, üstünden granola al. Yoğurda gömülen granola birkaç dakikada yumuşar."
+  ],
+  "puf": [
+    "En sık hata granolayı önce koyup beklemektir. İşe götüreceksen granolayı ayrı, küçük bir kapta taşı.",
+    "Granolanın çoğu zaten şekerlidir. Paketine bak; tatlıysa balın yarısı bile yeter. Bal olduğu için bu kâse 1 yaşından küçük bebeğe verilmez.",
+    "Çileği yemeden hemen önce yıka. Yıkanmış çilek dolapta ertesi güne yumuşar ve küflenir."
   ]
 }

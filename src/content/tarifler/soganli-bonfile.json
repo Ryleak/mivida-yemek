@@ -1,9 +1,11 @@
 {
   "ad": "Soğanlı bonfile sote",
   "ozet": "Özel gün, az iş.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "bonfile",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Bonfileyi pişirmeden 20 dakika önce dolaptan çıkar; soğuk et eşit pişmez.",
-    "Soğanı yarım ay doğra. Tavada tereyağının yarısında orta ateşte 6 dakika yumuşayıp renk alana kadar çevir, kenara al.",
-    "Eti liflerine dik 1 cm şeritler kes, kâğıt havluyla kurula.",
-    "Tavayı en yüksek ateşte iyice ısıt, kalan tereyağını koy. Eti tek sıra yay, 2 dakika oynatma, çevir, toplam 5 dakika mühürle. Kalabalık koyarsan et suyunu salar, haşlanır.",
-    "Soğanı geri koy, tuzla, karabiberi çek, 30 saniye çevir.",
-    "Yeşillikle ye."
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 20 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet. Vaktin yoksa beklemeden başla; şerit kesilen et çabuk ısınır.",
+    "Soğanı kızart: {sogan} soğanı yarım santim kalınlığında yarım ay doğra. Doğrama biterken 28 cm'lik geniş tavayı orta ateşte 1 dakika ısıt, {tereyagi:7} tereyağını erit. Soğanı koy, 7–8 dakika arada bir karıştır; önce şeffaflaşır, sonra kenarları altın rengi olur. Hızlı kararıyorsa ateşi kıs, 1 kaşık su ekle. Tabağa al.",
+    "Yeşilliği hazırla: Soğan kızarırken {yesillik} yeşilliği soğuk suda yıka, süz, temiz bir bezle kurula ve iki tabağa yay. Islak yaprak etin suyunu sulandırır.",
+    "Eti şeritle: Bonfileyi yıkama. Üstündeki parlak zarı bıçak ucuyla sıyır; pişince büzülüp eti sertleştirir. Liflerine dik yönde 1 cm kalınlığında şeritler kes, kâğıt havluyla kurula. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı yeniden kızdır: Tavada kalan soğan parçalarını al, yoksa yanar. Ateşi orta-yüksek yap, tavayı 1 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {tereyagi:8} tereyağını koy, köpüğü sönmeye başlayınca eti hemen ver.",
+    "Eti mühürle: Şeritlerin yarısını tek sıra yay, 2 dakika oynatma. Altı kahverengi olunca çevir, 1–2 dakika daha pişir ve tabağa al. Kalan yarıyı aynı yağda aynı biçimde pişir. En kalın şeridi kes: kenarı kahverengi, ortası pembe olabilir ama soğuk ve çiğ kırmızı olmamalı (63 °C).",
+    "Soğanla birleştir: Ateşi ortaya indir, etin hepsini ve soğanı suyuyla tavaya koy. {tuz:4} tuzu ve {karabiber} karabiberi serp, 30 saniye çevir. Ocağı kapat, 1 dakika beklet; etin suyu soğana karışıp kısa bir sos olur.",
+    "Tabağa al: Eti ve soğanı yeşilliğin üstüne, tam ortaya koy. Tavadaki tereyağlı suyu kaşıkla yaprakların üstüne gezdir. Yeşillik beklerse söner; sofraya oturunca birleştir."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Soğanı ve eti birlikte pişirme. Soğan su bırakır, et bu suda haşlanıp gri kalır.",
+    "Bonfilenin yağı çok azdır, fazla pişince hemen kurur. Şerit başına 4 dakikayı geçme; tabakta ısısı bir süre daha ilerler.",
+    "Tereyağı siyahlaştıysa silip yeniden başla. Kahverengi tereyağı fındık gibi kokar, siyah olanı acıdır.",
+    "Saklama: Eti ve soğanı yeşillikten ayrı, kapaklı kapta dolapta 3 gün tut. Orta ateşte 1 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

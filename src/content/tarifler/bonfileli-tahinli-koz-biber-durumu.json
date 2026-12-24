@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Bonfileyi pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve dilimlenmiş bonfileyi ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Bonfileyi hazırla: {bonfile} bonfileyi pişirmeden 20–30 dakika önce dolaptan çıkar, üstünü ört; bu süreye eklenmez. Üstünde parlak, gümüş renkli zar varsa bıçakla sıyır, pişince büzülür. Parça 3 cm'den kalınsa avucunla bastırıp 2,5 cm'ye yassılt. Böylece dışı yanmadan ortası pişer. Bıçağı, tahtayı ve elini sıcak, köpüklü suyla yıka. Vaktin yoksa beklemeden başla, biber közlenirken ılınır.",
+    "Kapyayı közle: {kapya-biber} kapya biberi yıka, kurula, ikiye yar, çekirdeğini temizle. 26 cm'lik kalın tabanlı tavayı orta-yüksek ateşte 2 dakika kızdır, yağ koyma. Biberin kabuklu yüzünü tavaya bastır; 7–8 dakika, spatulayla ara ara ezerek tut. Kabuğun çoğu kararınca kapaklı bir kaba al.",
+    "Sosu çırp: Biber tavadayken {sarimsak} sarımsağı {tuz:0.5} tuzla havanda ya da bıçağın yanıyla ezip macun yap. {tahin} tahini ve {limon-suyu} limon suyunu ekle, karışım pütürlenince {su:15} suyu damla damla kat. Rengi açılıp kaşıktan şerit gibi akınca tamamdır.",
+    "Marulu kurula: {marul} marulu yıka, kâğıt havlunun arasında bastırarak kurula, 1 cm'lik şeritler kes. Eti de ayrı bir havluyla kurula; yüzü nemliyse kabuk bağlamaz. İki yüzüne {tuz:1.5} tuz serp, elini yıka.",
+    "Bonfileyi kızart: Tavayı kâğıt havluyla sil, orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti yerleştir, 3 dakika dokunma, çevir, 3 dakika daha pişir. Maşayla tutup yanlarını 20'şer saniye tavaya değdir. Koyu kahverengi bir kabuk görmelisin.",
+    "Ortasını denetle: Termometreyi yandan ortaya sok, 63 °C olmalı. Termometre yoksa en kalın yerini ucundan kes; pembe ve sulu olmalı, koyu kırmızı ve jöle gibi olmamalı. Eksikse ateşi kıs, yüz başına 1 dakika daha ver. Tahtada {karabiber} karabiber serpip 4 dakika dinlendir.",
+    "Biberi ve lavaşı bitir: Biberin kabuğunu ucundan tutup çek, etini uzun şerit kes. {tam-bugday-lavas} lavaşı, altı kapalı ama hâlâ sıcak tavada bir yüzü 15 saniye, öteki yüzü 15 saniye tut. Bir bezin altında beklerse yumuşak kalır.",
+    "Dilimle, doldur: Bonfileyi liflerine dik, yarım santim dilimler hâlinde kes. Lavaşa sosu sür, marulu yay, biberi ve eti üstüne sırala; tahtada biriken et suyunu lavaşa koyma, ıslanıp yırtılır. Alt ucu katla, sıkı sar ve ikiye böl."
+  ],
+  "puf": [
+    "Bonfile en yumuşak ama en yağsız parçadır; 70 dereceyi geçince kurur. Bir dakika erken alıp kontrol etmek, geç almaktan iyidir.",
+    "Et ucu ince, ortası kalınsa ince ucu altına kıvırıp kürdanla tuttur. Dilimlemeden önce kürdanı çıkarmayı unutma.",
+    "Kabuk soyulmuyorsa biber tavada az kalmıştır. Kalan ince kabuk zararsızdır, lavaşın içinde pek fark edilmez.",
+    "Sosu bir gün önceden yapabilirsin; dolapta koyulaşır, bir tatlı kaşığı suyla yeniden çırp. Eti yiyeceğin zaman pişir."
   ]
 }

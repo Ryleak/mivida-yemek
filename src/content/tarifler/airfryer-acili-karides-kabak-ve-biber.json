@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 3 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Karidesi ekle, üst üste gelmesin. 7 dakika daha pişir. Yarısında sepeti bir kez salla.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Tabağa al, sıcak ye."
+    "Karidesi hazırla: {karides} karides donmuşsa akşamdan dolaba, süzgeçli bir kaba al. Unuttuysan sıkı kapalı poşette soğuk suya koy, 20 dakikada çözülür; sıcak su dışını pişirir. Süz, sırtındaki siyah ipliği bıçak ucuyla çek. Kâğıt havluya yayıp üstünden bastırarak kurula, sonra dolapta beklet.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, uçlarını kes, boyuna ikiye böl, 1 cm kalınlığında yarım ay doğra. {kapya-biber} kapya biberi çekirdeğinden ayırıp 3 cm'lik kare kes. İkisini de kurula, {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Sebzeyi başlat: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır, sonra sebzeyi sepete tek kat yay. 5 dakika pişir. Kabak karidesten geç yumuşar, bu yüzden önce girer; kenarları kurumaya başlamalı.",
+    "Acılı sosu ez: Sebze pişerken bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:6} zeytinyağını, {su:10} suyu, {pul-biber} pul biberi, {kimyon} kimyonu ve {tuz:0.5} tuzu kaşıkla ez. Su salçayı inceltir; koyu kalırsa karidese topak topak yapışır ve yanar.",
+    "Karidesi bula: Karidesi sosa at, her yanı kızarana kadar çevir. Bekletme; tuzlu sosta duran karides su salar, sos üstünden akar.",
+    "Birlikte pişir: Sepeti salla, karidesi sebzenin üstüne ve arasına tek kat yay. 200 derecede 3 dakika pişir, karidesleri maşayla çevir, 2–3 dakika daha pişir. Elini ve sos kabını sıcak, köpüklü suyla yıka.",
+    "Kontrol et, tabağa al: Karides pembe, eti mat ve C harfi gibi kıvrık olmalı; ortası camsı görünüyorsa 1 dakika daha tut. Sıkı halka olduysa fazla pişmiştir. Kabağa bıçak kolay girmeli. Hepsini tabağa al, sepetin altında biriken kırmızı yağı üstüne gezdir, hemen ye."
+  ],
+  "puf": [
+    "Karides ıslaksa sos tutunmaz, sepetin altına akar. En çok kurulamaya zaman ayır.",
+    "Kabak sulu kaldıysa ya ince doğranmıştır ya da üst üste gelmiştir. Karidesi tabağa al, sebzeyi 2 dakika daha tut.",
+    "Pişmiş, pembe donuk karides aldıysan yalnız son 2–3 dakikada koy; ikinci kez uzun pişerse lastik gibi olur.",
+    "Acısı fazla gelirse pul biberi azalt, salçayı azaltma; renk ve kıvam salçadandır. Artanı dolapta 1 gün durur."
   ]
 }

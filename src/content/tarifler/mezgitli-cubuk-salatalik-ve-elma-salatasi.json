@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli çubuk salatalık ve elma salatası",
   "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve mezgit.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 8-10 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, mezgidi yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Mezgidi hazırla: {mezgit} mezgit filetosunu dolaptan pişirmeden hemen önce çıkar; donuksa geceden dolapta çözdür. Yıkama. Ortasındaki çizgide parmağını gezdirip batan kılçıkları çek. Çok sulu bir balıktır; kâğıt havluyu bastır, ıslanınca yenisiyle bir kez daha kurula. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Balığı ve otu bu sırada hazırlayacaksın.",
+    "Yağla ve katla: {zeytinyagi} zeytinyağını filetonun her yanına sür; derisiz ve yağsız mezgidi kurumaktan bu kat korur. {tuz:1.5} tuz ve {karabiber} karabiberi serp. İnce kuyruk ucunu altına katla; balığın her yeri 2 cm'ye yakın kalınlıkta olursa aynı anda pişer.",
+    "Mezgidi pişir: Sepete pişirme kâğıdı ser, balığı üstüne koy, kâğıdın kenarını balıktan iki parmak geniş bırak ki hava dolaşsın. 190 derecede 8–9 dakika pişir. Çevirme; pişen mezgit çok kırılgandır. Üstü mat beyaz olmalı, çatalın ucunu batırıp çevirince yaprak yaprak ayrılmalı (63 °C). Ortası saydamsa 1–2 dakika daha tut.",
+    "Çubukları kes: Balık pişerken {salatalik} salatalığı yıka, uçlarını at, 6 cm'lik parçaları boyuna 1 cm'lik çubuklara böl. {elma} elmayı yıka, çekirdek evini çıkarıp aynı incelikte kes. Elmaları {limon-suyu:5} limon suyuyla buluştur, salatalığı ekleyip bir kez karıştır.",
+    "Yoğurdu ve bademi hazırla: {dereotu} dereotunu yıkayıp kurula, ince kıy; üçte birini balık için ayır. {yogurt} yoğurdu kalan dereotu, {limon-suyu:3} limon suyu ve {tuz:0.5} tuzla çırp. {badem} bademi kabaca kır.",
+    "Balığı limonla: Mezgidi kâğıdıyla birlikte sepetten çek, spatulayla tabağa kaydır. Sıcakken {limon-suyu:7} limon suyunu gezdir, ayırdığın dereotunu serp. 1 dakika beklet; sıcak balık limonu ve otun kokusunu çeker.",
+    "Tabağa kur: Çubukları balığın yanına yığ, yoğurdu ince bir şerit hâlinde çubukların üstüne dök, bademi serp. Hemen ye; tuzlu yoğurt değen salatalık on dakikada sulanır."
+  ],
+  "puf": [
+    "Mezgit yağsızdır, 2 dakika fazlası eti lif lif ve kuru yapar. Kuruduysa çatalla ufalayıp yoğurtla karıştır, salata gibi ye.",
+    "Pişerken kâğıtta beyaz su birikmesi olağandır. Balığı tabağa alırken bu suyu kâğıtta bırak, salatayı ıslatır.",
+    "Filetolar üst üste gelirse değen yerler çiğ kalır. Sepet küçükse aralarında boşluk kalacak biçimde ikiye böl.",
+    "Artan balığı 2 saat içinde kapaklı kapta dolaba koy, ertesi gün soğuk ye."
   ]
 }

@@ -4,6 +4,8 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu parmak kalınlığında şeritler kes. Tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 3-4 dakika daha pişir.",
-    "En kalın şeridi kes: içi beyaz olmalı.",
-    "Marulu yıka, kurula, ince doğra; domatesi ince dilimle.",
-    "Lavaşı kuru tavada 15 saniye ısıt ki kırılmasın. Yoğurdu sür, marul, domates ve tavuğu ortaya diz.",
-    "Altını içe katla, yanlardan sıkıca sar, ortadan kes."
+    "Sebzeyi hazırla: {marul} marulu yaprak yaprak yıka, kâğıt havluyla kurula, 1 cm'lik şeritler doğra. {domates} domatesi yıka, yarım santim kalınlığında yarım ay dilimle, süzgeçte bırak ki suyu aksın. Islak marul ve sulu domates lavaşı yırtar.",
+    "Yoğurdu karıştır: {yogurt} yoğurdu {tuz:0.5} tuzla küçük bir kasede kaşıkla çırp. Topağı kalmasın, ince sürülsün. Tavuk pişene kadar dolapta dursun.",
+    "Tavuğu şerit kes: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında, parmak boyunda şeritler kes; böyle kesilen et ısırınca kolay kopar. {tuz:3} tuz ve {karabiber:0.5} karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Lavaşı yumuşat: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {lavas} lavaşı tek tek koy, her yüzünü 15 saniye ısıt. Üst üste koyup temiz bir mutfak bezine sar; bezin içinde esnek kalır.",
+    "Tavuğu kızart: Aynı tavaya {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar. Yağ dalgalanınca şeritleri tek sıra yay, 3 dakika hiç oynatma. Altı altın rengi olunca çevir, 3–4 dakika daha pişir.",
+    "Kontrol et: En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Tabağa al, 2 dakika beklet; suyu ete geri çekilir, dürümün dibinden akmaz.",
+    "Sar: Lavaşı aç, yoğurdu ortasına, kenardan 3 cm boşluk bırakarak sür. Marulu, domatesi ve tavuğu uzunlamasına diz. Alt kenarı 4 cm içe katla, yandan başlayıp harcı parmaklarınla sıkıştırarak yuvarla. Ortadan çapraz kes, kapanan yeri alta gelecek biçimde tabağa koy."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Tavuk şeritleri tavaya sığmıyorsa iki seferde pişir. Üst üste gelirse su salar, kızarmadan sertleşir.",
+    "Dürüm açılıyorsa harç fazladır ya da kenarda boşluk kalmamıştır. Bir kısmını çıkar, yeniden ve daha sıkı sar.",
+    "Tavuğu lavaşa tavadan çıktığı gibi koyma; buharı marulu pörsütür, yoğurdu sulandırır.",
+    "Saklama: Tavuğu ayrı, kapaklı kapta dolapta 3 gün tut. Dumanı tütene kadar ısıt, sebzeyi taze doğrayıp yemeden hemen önce sar."
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Antrikotlu pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle antrikot.",
-  "sure": 24,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Antrikotu pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; dilimlenmiş antrikotu ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Eti dolaptan çıkar: {dana-antrikot} antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar, bir tabakta üstü örtülü beklet; bu bekleme tarifin süresine girmez. Buz gibi etin dışı yanarken ortası çiğ kalır. Eti yıkama. Vaktin yoksa doğrudan pişir, her yüzünü yarım dakika uzat.",
+    "Pancarı ov: Eldiven tak, pancar eli boyar. {pancar} pancarı soy, rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla yarım dakika ov, kâsede beklet. Et pişene kadar geçen 10 dakikada sertliği kırılır, toprağımsı tadı yumuşar.",
+    "Rokayı kurut: {roka} rokayı bol soğuk suda çalkala, kalın saplarını kopar. Kâğıt havluya yayıp yapraklarda su kalmayana kadar kurula; ıslak roka nar ekşisini sulandırır.",
+    "Cevizi kavur: 24 cm'lik döküm ya da kalın tabanlı çelik tavayı orta ateşe koy. {ceviz} cevizi yağsız tavada 2 dakika çevir, kokusu çıkınca tabağa al; tavada bırakırsan yanar.",
+    "Tavayı kızdır: Boşalan tavayı yüksek ateşte 2–3 dakika ısıt, aspiratörü aç. Bu sırada antrikotun iki yüzünü kâğıt havluyla kurula, {zeytinyagi} zeytinyağını elinle ete sür, {tuz:1.5} tuzu iki yüzüne serp, elini sabunla yıka. Bir damla su tavada yuvarlanıp uçuyorsa hazırdır.",
+    "Antrikotu mühürle: Eti tavaya koy, 3 dakika hiç oynatma. Altı koyu kahverengi olunca maşayla çevir, 3–4 dakika daha pişir. Yağlı kenarını maşayla tutup 30 saniye tavaya bastır ki yağı erisin. 2 cm kalınlıkta orta pişmiş olur; termometreyi yandan ortasına sok, 63 °C göstermeli.",
+    "Dinlendir, elmayı kes: Eti kesme tahtasına al, {karabiber} karabiberi serp, 4 dakika beklet; hemen kesersen suyu tahtaya akar. Bu arada {elma} elmayı kabuğuyla yarım santimden ince dilimle, dilimleri kibrit çöpü gibi doğra.",
+    "Dilimle, kâseyi kur: Etteki çizgilerin yönünü bul, onlara dik yönde yarım santimlik dilimler kes. Rokayı kâsenin yarısına, pancarı suyuyla öteki yarısına koy. Eti ortaya diz, tahtada biriken suyu gezdir. Elmayı ve elinle kırdığın cevizi serp, yerken karıştır."
+  ],
+  "puf": [
+    "Antrikotun arasındaki yağ damarları tat verir ama erimesi için ısı ister. Az pişmiş antrikotta yağ sakız gibi kalır; bu ette orta pişmişten aşağı inme.",
+    "Yapışmaz tavan varsa yüksek ateşte boş ısıtma. Orta ateşte en çok 2 dakika ısıt, etin her yüzünü 1 dakika uzat.",
+    "Et kesilince ortası çiğ göründüyse dilimleri sıcak tavaya yatır, her yüzünü 20 saniye tut; bütün parçayı yeniden pişirmekten iyidir.",
+    "Kâseyi en son kur. Pancar beklerse rokayı ve elmayı kırmızıya boyar; sıcak et de rokayı söndürür."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "karides",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Karidesi çözdür, kâğıt havluyla kurula. Sarımsağı ince dilimle, maydanozu kıy.",
-    "Bol suyu kaynat, tuzla. Makarnayı paketteki süreden 1 dakika az haşla; bir çay bardağı suyunu ayır, süz.",
-    "Geniş tavada yağı orta ateşte ısıt, sarımsak ve pul biberi 30 saniye çevir; kararmasın.",
-    "Ateşi aç, karidesi tek sıra yay, 2 dakika pişir, çevir, 1-2 dakika daha. Hepsi pembe ve opak olmalı; fazla tutarsan lastikleşir.",
-    "Makarnayı ve 3 kaşık haşlama suyunu ekle, 1 dakika karıştır; sos makarnaya tutunur.",
-    "Maydanozu ve tuzu ekle, limon sıkıp hemen ye."
+    "Karidesi hazırla: {karides} ayıklanmış karides donuksa bir gece önce dolaba indir. Vaktin yoksa kapalı poşette soğuk suda 15 dakikada çözülür; bu süre yemeğe dahil değildir. Sırtında koyu bir damar varsa bıçak ucuyla çek. Kâğıt havluyla iyi kurula, pişireceğin ana kadar dolapta tut.",
+    "Suyu kaynat, doğra: {su:1600} suyu ısıtıcıda kaynatıp büyük tencereye al, yüksek ateşte kaynamaya bırak. Bu sırada {sarimsak} sarımsağı soyup 1–2 milim kalınlığında dilimle. {maydanoz} maydanozun kalın saplarını at, yapraklarını kıy.",
+    "Makarnayı haşla: Fokurdayan suya {tuz:15} tuzu ve {makarna} makarnayı at, ilk dakika karıştır. Paketteki süreden 1 dakika erken al, tavada tamamlanacak. Süzmeden önce yarım su bardağı haşlama suyunu ayır.",
+    "Karidesi kızart: Makarnanın bitmesine 6 dakika kala 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:8} zeytinyağını koy. Karidesi tek sıra yay, {tuz:1} tuz serp, 1,5–2 dakika oynatma. Kenarı pembeleşince çevir, 1–1,5 dakika daha pişir. C harfi gibi kıvrılıp mat olunca tabağa al; sıkı bir halka olduysa fazla pişmiştir.",
+    "Sarımsağı kokulandır: Ateşi kısığa indir, tava bir dakika sakinleşsin. {zeytinyagi:7} zeytinyağını, sarımsağı ve {pul-biber} pul biberi koy. 30–40 saniye, sarımsağın kenarı saman rengine dönene kadar çevir. Kahverengi olan sarımsak acılaşır; hızlı gidiyorsa tavayı ateşten çek.",
+    "Makarnayla bağla: Ayırdığın sudan 5–6 kaşığı tavaya dök, dipteki pembe tortuyu kazı. Süzülen makarnayı ekle, orta ateşte 1 dakika, su yağla birleşip makarnayı parlatana kadar çevir. Kuru görünüyorsa 2 kaşık daha su kat.",
+    "Birleştir, sun: Ocağı kapat. Karidesi biriken suyuyla ve maydanozla ekle, yarım dakika çevir; tavanın sıcağı onu ısıtmaya yeter. Tadına bak, tuzu az geldiyse bir tutam ekle. İki tabağa böl, karidesleri üste çıkar, hemen ye."
+  ],
+  "puf": [
+    "Karidesi tavada bırakmamak işin özüdür. Makarnayı beklerken 2 dakika fazla pişen karides lastik gibi olur.",
+    "Paketteki karides pembeyse önceden haşlanmıştır. Kızartma adımını toplam 1 dakikada bitir, yalnız ısınsın.",
+    "Islak karides tavada cızırdamaz, su salıp haşlanır. Dibi suyla dolduysa karidesi al, suyu uçur, sonra geri koy.",
+    "Saklama: Taze yenir. Kalanı dolapta 1 gün tut, tavada 2 kaşık suyla, dumanı tütene kadar kısa süre ısıt."
   ]
 }

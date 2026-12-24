@@ -1,9 +1,10 @@
 {
   "ad": "Levrekli semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve levrek.",
-  "sure": 25,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Levreği üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Makarnayı ocağa koy: {su:600} suyu ısıtıcıda kaynatıp tencereye al, yüksek ateşte yeniden fokurdayınca {tuz:6} tuzu ekle. {tam-bugday-makarna} tam buğday makarnayı at, 1 dakika karıştır, sonra kapaksız olarak orta-yüksek ateşte paketteki süresi dolana kadar (9–10 dakika) pişir.",
+    "Salatayı hazırla: {semizotu} semizotunu ayıkla; yaprak ve ince sap kalsın. Bol soğuk suda, dipte kum kalmayana kadar birkaç su yıka, kurula. {domates} domatesi 1 cm'lik küp doğra. Geniş kapta {yogurt} yoğurdu, {limon-suyu:5} limon suyunu, kopardığın {feslegen} fesleğeni ve {tuz:0.5} tuzu çırp, dolaba koy.",
+    "Levreği kurula: {levrek} levrek filetosunu dolaptan pişireceğin an çıkar, yıkama. Parmağını etin ortasında gezdir, takılan kılçığı cımbızla başa doğru çek. Derisini de etini de kâğıt havluyla bastırarak kurula. Derisine bıçakla iki sığ çizik at; çiziksiz deri tavada büzülür, fileto kıvrılır. İki yüzüne {tuz:1.5} tuz ve {karabiber} karabiber serp. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Derili yüzü pişir: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Levreği derisi alta gelecek biçimde yatır, spatulayla ilk 30 saniye hafifçe bastır. 4 dakika hiç oynatma; etin rengi alttan üste doğru saydamdan beyaza döner.",
+    "Çevir ve bitir: Beyazlık üst kenara yaklaşınca geniş spatulayla bir kez çevir, 1,5–2 dakika daha tut. En kalın yeri çatalla arala: et mat olmalı, yaprak yaprak ayrılmalı (63 °C). Saydam yer varsa 1 dakika daha beklet. Tabağa derisi üstte al ki yumuşamasın.",
+    "Makarnayı soğut: Makarnanın süresi dolunca süz, soğuk suyun altında yarım dakika çevirerek serinlet, suyunu silkele. Balık bu sırada tavadaysa önce onu çevir, sonra makarnaya dön.",
+    "Tabağı kur: Makarnayı yoğurtlu kaba al, domatesle bula, semizotunu en son ekleyip iki kez çevir. Çukur tabağa koy. Levreği iri parçalara böl, kalan kılçık varsa ayır, üstüne derisi yukarı gelecek biçimde yerleştir. {limon-suyu:5} limon suyunu balığa tam yerken gezdir."
+  ],
+  "puf": [
+    "Balığı limona yatırıp bekletme. Asit eti dıştan beyazlatır ve gevşetir, levrek tavada dağılır.",
+    "Deri tavaya yapıştıysa zorlama. Kızarınca kendiliğinden bırakır; 30 saniye daha bekle, sonra spatulayı altına sür.",
+    "Fileto 1 cm'den inceyse derili yüzü 3 dakika, öteki yüzü 1 dakika yeter. Kuyruk ucu ince kalır, önce o pişer.",
+    "Artan levrek kapaklı kapta dolapta 1 gün durur. Ertesi gün ısıtmadan, didikleyip makarnaya karıştır."
   ]
 }

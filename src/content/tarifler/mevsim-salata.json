@@ -1,9 +1,10 @@
 {
   "ad": "Mevsim salata",
   "ozet": "Renkli ve diri.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "marul",
@@ -27,9 +28,16 @@
     }
   ],
   "adimlar": [
-    "Marulu yıka, iyice kurula, ince doğra; ıslak marul sosu tutmaz.",
-    "Havucu rendele, kırmızı lahanayı incecik doğra.",
-    "Lahanayı bir tutam tuzla avucunla 1 dakika ov; yumuşar.",
-    "Hepsini kaseye al, limon suyu, yağ ve tuzla karıştır. Hemen ye."
+    "Marulu yıka: {marul} marulun yapraklarını tek tek ayır, geniş bir kapta soğuk suya batırıp çıkar; toprak kabın dibinde kalır. Suyu değiştirip bir kez daha yap. Süzgeçte silkele, temiz bir beze sarıp kurula. Islak yaprağa yağ tutunmaz, sos kabın dibine akar.",
+    "Lahanayı ince kıy: {kirmizi-lahana} kırmızı lahananın dıştaki solgun yaprağını at, ortadaki sert beyaz kökü kesip çıkar. Düz yüzünü tahtaya yatır, 2 milimlik ince şeritler kes. Kalın kalırsa çiğnerken diş yorar.",
+    "Lahanayı ov: Lahanayı salata kabına al, {tuz:1} tuzu serp. 1 dakika avucunla sıkıp bırakarak ov; rengi parlar, elinde esnemeye başlar. Sen ötekileri hazırlarken kapta dursun, bu sürede yumuşar.",
+    "Havucu ve marulu hazırla: {havuc} havucu soy, rendenin iri gözüyle rendele. Marul yapraklarını üst üste koy, rulo yap ve 1 cm eninde şeritler kes. Marulu en son kesmek iyidir; kesilen kenar beklerse kararır.",
+    "Sosu çırp: {limon} limonu küçük bir kâseye sık, çekirdeğini al. Orta boy bir limon yüz gram gelir, sana bir dilimi yeter. {zeytinyagi} zeytinyağını ve {tuz:1} tuzu ekle, çatalla 20 saniye çırp; karışım bulanıklaşınca tuz erimiştir.",
+    "Karıştır, tabağa al: Havucu lahananın üstüne koy, sosun yarısını döküp karıştır. Marulu ve kalan sosu ekle, iki kaşıkla alttan üste üç dört kez çevir; bastırırsan marul ezilir. Tadına bak, ekşisi azsa limonun kalanını sık. İki tabağa böl ve bekletmeden ye."
+  ],
+  "puf": [
+    "Kırmızı lahana tahtayı ve havucu boyar. Lahanayı en önce kendi kabında ov, marulu en son kat; renkler ayrı kalır.",
+    "Salata suya döndüyse sos erken girmiştir. Biriken suyu dök, birkaç damla limonla yeniden çevir; bir daha sofraya otururken sosla.",
+    "Saklama: Sossuz sebzeler ayrı kaplarda, üstlerinde kâğıt havluyla dolapta 2 gün diri kalır. Soslanan salata ertesi güne kalmaz."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Fırında soyalı ballı karides, kuşkonmaz",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 24,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -37,12 +37,19 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Kuşkonmazı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Karidesi ve kuşkonmazı tepsiye tek sıra yay; üst üste gelirse kızarmaz. 12 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Karidesi çözdür: {karides} karides kabuksuz ve damarı alınmış olsun. Donuksa bir gece önceden dolaba, süzgeçli bir kâseye koy. Acelen varsa kapalı poşetle soğuk suda 20 dakika tut; sıcak suya koyma, dışı pişer. Çözülünce de fırına kadar dolapta beklesin.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye kenarları biraz yukarı taşan bir pişirme kâğıdı ser; ballı sos kâğıdın dışına akarsa tepsiye yapışır.",
+    "Kuşkonmazı hazırla: {kuskonmaz} kuşkonmazı yıka, kurula. Dalları iki ucundan bük, koptuğu yerden aşağıdaki odunsu dibi at. Kalanını 5 cm'lik parçalara böl. Tepside {zeytinyagi:5} zeytinyağıyla karıştırıp tek sıra yay. Tuz atma, soya sosu ona da yetecek.",
+    "Soyalı sosu karıştır: {zencefil} zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. Bir kâsede {soya-sosu} soya sosu, {bal} bal ve {zeytinyagi:4} zeytinyağıyla bal eriyene kadar karıştır.",
+    "Kuşkonmazı önden pişir: Fırın ısınınca tepsiyi orta rafa ver, 5 dakika pişir. Bu sırada karidesi dolaptan çıkar, yıkama. Kâğıt havlunun arasında bastırarak kurula; ıslak kalırsa sos incelip akar. Sosun içinde çevir, hemen kullan; soyada bekleyen karides sertleşir.",
+    "Karidesi ekle: Tepsiyi çıkar, kuşkonmazı kenarlara it, karidesi ortaya tek sıra diz. Kâsedeki sosu üstlerine kaşıkla paylaştır. Orta rafa geri ver, 3 dakika pişir. Kâseyi sıcak, köpüklü suyla yıka.",
+    "Çevir, susamla: Karidesleri maşayla çevir, {susam} susamı üstlerine serp. 3–4 dakika daha pişir. Susam bu sürede sararıp kokusunu verir, sosun kenarları köpürüp parlak bir hâl alır.",
+    "Kontrol et, tabağa al: Karides pembe ve mat, C harfi gibi kıvrık olmalı; en irisini kes, ortasında gri ve saydam yer kalmasın. Kaldıysa 1 dakika daha tut. Fırından çıkar çıkmaz tabağa al, kâğıtta biriken sosu üstüne dök. Önce tat, tuz çoğu zaman gerekmez."
+  ],
+  "puf": [
+    "Bal kâğıdın kenarında kararırsa o kısmı tabağa sıyırma, acıdır. Ortadaki sos parlak kahverengi kalır.",
+    "Kuşkonmaz kurşun kalemden inceyse önden pişirme, karidesle aynı anda koy; toplam 6–7 dakika ona yeter.",
+    "Sos sulu kaldıysa karides iyi kurulanmamıştır. Karidesi tabağa al, sosu küçük bir tavada 1 dakika kaynatıp koyult.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada kısık ateşte, dumanı tütene kadar ısıt; fazlası karidesi sertleştirir."
   ]
 }

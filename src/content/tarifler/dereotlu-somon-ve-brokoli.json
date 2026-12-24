@@ -1,7 +1,7 @@
 {
   "ad": "Dereotlu somon ve brokoli",
   "ozet": "Balık ve sebze aynı sepette.",
-  "sure": 24,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -25,10 +25,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi küçük eşit çiçeklere ayır. Yağın yarısıyla kapla. Somonu kurula ve kılçıkları ayıkla.",
-    "Brokoliyi 180 °C’de 6 dakika pişirip karıştır. Dağınık kahverengileşme varsa sıcaklığı biraz azalt.",
-    "Balığı ayrı bölümde, kalan yağı ince sürerek yerleştir. Yer kalmadıysa brokoliyi önce tamamlayıp çıkar.",
-    "Filetonun kalınlığına göre 7. dakikadan itibaren ölç, 63 °C’ye getir.",
-    "Brokoli sapı kolay delinince tabağa al. Dereotunu ince kesip somon üzerine dağıt."
+    "Brokoliyi ayır: Airfryer'ı boş olarak 180 derecede 4 dakika çalıştır. {brokoli} brokoliyi yıka, 3 cm'lik eş çiçeklere ayır; sapın kabuğunu soyup içini yarım santim dilimle. Kâğıt havluyla, çiçeklerin içine de bastırarak kurula.",
+    "Somonu hazırla: {somon} somonu dolaptan pişireceğin an çıkar, yıkama, kâğıt havluyla kurula. Kılçığı parmağınla yokla, cımbızla çek. {zeytinyagi:2} zeytinyağını üstüne incecik sür, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi serp. Beklemesine gerek yok. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Somonu koy: Somonu sepetin bir yanına, derisi altta yerleştir. 180 derecede 4 dakika tek başına pişir. Bu ısı öteki airfryer balıklarından düşüktür; üstünde sos olmadığı için somon yavaş pişince sulu kalır.",
+    "Brokoliyi ekle: Bu sırada brokoliyi {zeytinyagi:3} zeytinyağı, {su:5} su ve {tuz:1} tuzla elinle ov. Yağ azdır, su onu çiçeklere yayar ve uçların yanmasını geciktirir. Sepetin boş yanına tek sıra yay, 8 dakika daha pişir; 4. dakikada maşayla çevir.",
+    "Dereotunu kıy: Pişme sürerken {dereotu} dereotunu yıka, kâğıt havluyla kurula. Kalın saplarını at, kalanını keskin bıçakla ince kıy. Islak dereotu bıçağın altında ezilip kararır.",
+    "Kontrol et: Somonun en kalın yerine çatal batırıp çevir. Yaprak yaprak ayrılmalı, ortası mat pembe olmalı (63 °C); 3 santimden kalınsa 2–3 dakika daha isteyebilir. Brokolinin sapına bıçak kolay girmeli, uçları hafif kahverengi olmalı.",
+    "Tabağa al: Brokoliyi tabağa yay, somonu geniş spatulayla üstüne al. Dereotunun hepsini sıcak somonun üstüne serp, 2 dakika bekle. Isı dereotunun kokusunu açar, balığın suyu da brokoliye iner."
+  ],
+  "puf": [
+    "Dereotunu sepete koyma. Kuru sıcak havada 2 dakikada kararır, saman gibi kokar.",
+    "Brokoli önce olduysa onu al, tabakta bekletirken somonu tamamla. İkisini aynı anda bitirmeye çalışırken balığı kurutma.",
+    "Donuk somonu geceden dolapta çözdür. Buzlu koyarsan dışı pişer, ortası soğuk kalır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Dereotunu artan parçaya serpme, ısıttıktan sonra taze koy."
   ]
 }

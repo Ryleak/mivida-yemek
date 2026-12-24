@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Elmayı ince dilimle, kereviz sapını ve soğanı 1 santim doğra. Yağın yarısıyla tepside karıştır, 6 dakika önden pişir.",
-    "Hindiyi 2 santimlik küçük küplere böl, kurula. Hardal, adaçayı, kalan yağ ve tuzla ov.",
-    "Tahta ile bıçağı sıcak köpüklü suyla yıka. Hindiyi elmaların üstüne aralıklı yay.",
-    "12-13 dakika pişir, son 3 dakikada kıyılmış fındığı serp. Hindi yağsızdır, uzatırsan kurur.",
-    "Büyük bir küpü böl: içi beyaz, suyu berrak olmalı. Tepsinin suyunu üstüne gezdir."
+    "Fırını aç: Rafı ortaya koy, fırını alt-üst ayarda 220 dereceye aç (fanlıda 200). Geniş bir tepsiye pişirme kâğıdı ser. Önce elma ve sebze hazırlanacak, onlar fırın ısınırken girebilir.",
+    "Elmayı ve sebzeyi doğra: {yesil-elma} yeşil elmayı yıka, soyma; dörde böl, çekirdek yatağını çıkar, yarım santim kalınlığında dilimle. {kereviz-sapi} kereviz sapını yıka, dış yüzündeki sert ipleri çek, 1 cm'lik parçalar yap. {kirmizi-sogan} kırmızı soğanı yarım santim kalınlığında yarım ay kes.",
+    "Önden pişir: Hepsini tepside {zeytinyagi:7} zeytinyağı ve {tuz:1} tuzla karıştır, ince yay. Fırın tam ısınmamış olsa da ver, 8 dakika tut. Elmanın kenarı yumuşar, kereviz sapı parlak yeşil olur.",
+    "Hindiyi küp doğra: Tepsi fırındayken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik eş küpler doğra. Bir kapta {hardal} hardalı, {adacayi} ufalanmış adaçayını, {zeytinyagi:7} zeytinyağını ve {tuz:3} tuzu karıştırıp hindiyi bula. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hindiyi yerleştir: Tepsiyi çıkar, elmaları karıştır. Hindi küplerini üstlerine, birbirine değmeden dağıt. Elmanın buharı alttan eti nemli tutar, üstü de kızarır. 9 dakika pişir.",
+    "Fındığı kıy, ekle: Bu sırada {findik} fındığı bıçakla iri kıy. 9 dakika dolunca tepsinin üstüne serp, 3–4 dakika daha pişir. Fındık baştan girerse yanar ve acılaşır. Hindinin kenarı altın rengi, elma çatalla ezilecek kadar yumuşak olmalı.",
+    "Kontrol et, tabağa al: En büyük küpü böl; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. 2 dakika beklet, sonra tepsinin dibindeki hardallı suyla elmaları karıştır; ezilen elma bu suyu sosa çevirir. Hindiyi üstte bırakıp iki tabağa böl."
+  ],
+  "puf": [
+    "Yeşil elma ekşidir ve biçimini korur. Dilimi yarım santimden ince kesersen hindi pişene kadar püre olur.",
+    "Dipte hiç su kalmadıysa tepsi çok genişti. Kâğıdın üstüne 2 kaşık sıcak su gezdirip kaşıkla kazı, sos geri gelir.",
+    "Adaçayı güçlü bir ottur, ölçüyü aşarsan ilaç gibi acılaşır. Yaprakları avucunda ufala, iri parça bırakma.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada kısık ateşte, kapağı kapalı, dumanı tütene kadar ısıt; fındık yumuşar ama tadı kalır."
   ]
 }

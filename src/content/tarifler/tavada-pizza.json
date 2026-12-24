@@ -1,9 +1,10 @@
 {
   "ad": "Tavada pizza",
   "ozet": "Hamursuz, fırınsız.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı ince dilimle, zeytini halka doğra.",
-    "Kuru tavada mantarı yüksek ateşte 3 dakika, suyunu çekene kadar çevir, al; sulu mantar lavaşı ıslatır.",
-    "Lavaşı tavaya koy, domates sosunu ince sür.",
-    "Mozzarellayı parçalayıp yay, mantarı ve zeytini diz.",
-    "Kapağı kapalı, kısık ateşte 6 dakika, peynir eriyip altı çıtırlaşana kadar pişir.",
-    "Tahtaya kaydır, dilimle; istersen kekik serp."
+    "Peyniri kurut: {mozzarella} mozzarellayı suyundan çıkar, elinle 2 cm'lik parçalara ayır. Kâğıt havlunun üstüne diz, bir kat da üstüne kapatıp hafifçe bastır. Islak peynir eriyince suyunu salar, lavaşın ortası hamurlaşır. Rendelenmişse kurulama.",
+    "Mantarı ve zeytini doğra: {mantar} mantarı nemli kâğıt havluyla sil, yarım santimden ince dilimle; kalın dilim suyunu bırakmaya devam eder, lavaşı ıslatır. {zeytin} zeytinin çekirdeğini çıkar, etini halka ya da iri parça kes.",
+    "Mantarı kavur: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1 dakika ısıt. Mantarı yağsız yay, ateşi orta-yükseğe al, 3 dakika çevir. Suyu çekilip kenarları renk alınca bir tabağa al. Tavayı kâğıt havluyla sil.",
+    "Lavaşın bir yüzünü kızart: Ateşi kısık-ortaya indir. {lavas} lavaşı boş tavaya ser, 1 dakika tut; altında soluk kahverengi benekler çıksın. Ters çevir. Kızarmış yüz üstte kalır ve sosu çekmez. Lavaş taşıyorsa kenarını içe katla.",
+    "Sosu ve üstünü yay: {domates-sosu} domates sosunu kaşığın sırtıyla ince sür, kenardan 1 cm boş bırak. Önce peyniri, sonra mantarı ve zeytini aralıklı diz. Ortaya yığma; dilimleyince önce orası çöker.",
+    "Kapaklı pişir: Kapağı kapat, kısık ateşte 5 dakika pişir. Dördüncü dakikada spatulayla kenarı kaldırıp altına bak; koyulaşıyorsa ateşi en kısığa al. Peynir tümüyle eriyip kenarda köpürünce tamamdır.",
+    "Çıtırlaştır, dilimle: Kapağı aç, 1 dakika daha tut ki biriken buhar uçsun, taban sertleşsin. Tavayı eğip pizzayı kesme tahtasına kaydır. 1 dakika bekle, peynir tutunsun. Dörde böl ve elinle ye."
+  ],
+  "puf": [
+    "Sosu artırma. Bu ince taban en çok bu kadar sosu taşır, fazlası lavaşı ortadan böler.",
+    "Peynir erimeden taban kararıyorsa ateş yüksektir. Tavayı ocaktan al, kapağı kapalı 2 dakika beklet; kalan ısı peyniri eritir.",
+    "Tuz koyulmaz: sos, zeytin ve peynir tuzunu verir.",
+    "Sonraya kalan dilimi dolapta 1 gün tut, kapaksız tavada kısık ateşte 3–4 dakikada ısıt. Mikrodalgada yumuşar."
   ]
 }

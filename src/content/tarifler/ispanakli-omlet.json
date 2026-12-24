@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -23,11 +24,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıka, iri doğra, kurula.",
-    "Yumurtaları bir tutam tuz ve karabiberle çırp.",
-    "Tavada yağı orta ateşte ısıt, ıspanağı 2 dakika söndür.",
-    "Ispanağı tavaya yay, yumurtayı dök, ateşi kıs.",
-    "Peyniri ufalayıp üstüne serp, kapağı kapat, 4-5 dakika pişir.",
-    "Üstü tamamen katılaşınca ikiye katla, tabağa al."
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini ve kalın saplarını kes. Geniş bir kapta bol soğuk suyla iki kez çalkala, yaprakları her seferinde üstten al; kum dipte kalır. Salata kurutucusunda ya da temiz bir bezde kurula, 2 cm eninde şeritler doğra.",
+    "Yumurtayı çırp: {yumurta} yumurtayı derin bir kaba kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle. Çatalla 30 saniye çırp, ak ile sarı tek renk olsun. {beyaz-peynir} beyaz peyniri ayrı bir tabakta 1 cm'lik parçalara ufala. Peynir tuzludur, tuzu bu yüzden az koyuyoruz.",
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı eğerek tabana ve kenarın alt kısmına yay. Yağ dalgalanınca ıspanağı alabilir.",
+    "Ispanağı söndür: Ispanağın hepsini koy, 2 dakika karıştır. Önce tavayı doldurur, sonra avuç içi kadar kalır. Tabanda su biriktiyse 30–60 saniye daha çevirip uçur; ıslak ıspanak omleti ikiye ayırır. Sonra tabana eşit yay.",
+    "Yumurtayı dök: Ateşi kısık-ortaya indir, yumurtayı ıspanağın üstüne her yere değecek biçimde dök. İlk 1 dakikada tutan kenarları spatulayla içeri çek, tavayı eğip akan yumurtayı boşluğa gönder.",
+    "Peynirle kapakta pişir: Beyaz peyniri üstüne serp, ateşi kısığa al, kapağı kapat. 4–5 dakika tut. Üstü mat görünmeli, tavayı salladığında ortası dalgalanmamalı. Islak yer kaldıysa kapağı kapatıp 1 dakika daha bekle.",
+    "Katla ve al: Spatulayı kenardan çepeçevre dolaştır, omleti gevşet. İkiye katla, tabağa kaydır, 1 dakika beklet. Yeşili bol yanından kes; içinde akışkan yumurta görünmüyorsa sıcakken ye."
+  ],
+  "puf": [
+    "Ispanağı yıkadıktan sonra kurulamak bu omletin yarısıdır. Yaprakta kalan su tavada buhara döner, yumurta kabarmaz ve altı ıslak kalır.",
+    "Omlet yeşil su bıraktıysa ıspanak az çevrilmiştir. Tabağa almadan önce kapağı açıp 1 dakika daha tut.",
+    "Peyniri yumurtaya karıştırmak yerine üstüne serp. Parçalar erimeden yumuşar, lokmada ayrı ayrı duyulur.",
+    "Pişmiş ıspanaklı yumurta uzun beklemez. En geç 2 saatte dolaba koy, ertesi güne kadar bitir ve dumanı tütene kadar ısıt."
   ]
 }

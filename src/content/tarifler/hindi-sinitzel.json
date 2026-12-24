@@ -1,7 +1,7 @@
 {
   "ad": "Peynirli hindi şinitzel",
   "ozet": "Galeta ve parmesan kaplı.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Hindiyi yarım santime kadar döv, kurula, tuzla. Galeta unu ile rendelenmiş parmesanı karıştır.",
-    "Eti çırpılmış yumurtaya, sonra peynirli karışıma bula, hafif bastır.",
-    "Yağı orta-yüksek ateşte ısıt, her yüzünü 3 dakika kızart; peynir çabuk renk alır, ateşi gerekirse kıs.",
-    "En kalın yerini kes, içi beyaz olmalı. Limon ve rokayla ye."
+    "Hindiyi döverek incelt: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 4 dilime ayır, dilimleri iki kat streç filmin arasına koy. Küçük bir tencerenin altıyla ortadan kenara vurup yarım santim kalınlığa getir. {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi iki yüzüne serp; parmesan da tuzludur.",
+    "Kaplamayı hazırla: {parmesan} parmesanı en ince tarafta, toz gibi rendele. Düz bir tabakta {galeta-unu} galeta unuyla karıştır; iri peynir parçası etten düşer ve tavada yanar. {yumurta} yumurtayı ikinci tabakta akı ve sarısı ayırt edilmeyene kadar çırp.",
+    "Eti kapla: Dilimlerin üstünde ıslaklık varsa yeniden kurula; bu tarifte un yok, yumurta ancak kuru ete tutunur. Dilimi yumurtaya batır, fazlasını süzdür, galetalı karışıma yatır, avucunla iki yüzüne de bastır. Dördünü de yan yana diz. Ellerini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. {zeytinyagi:10} zeytinyağını koy, tavayı eğip yay. Bir tutam galeta atınca cızırdıyorsa hazırdır. Peynirli kaplama çabuk koyulaşır, bu yüzden ateşi ortadan yukarı çıkarma.",
+    "İlk ikisini kızart: İki dilimi koy, 2–3 dakika oynatma. Kenarı altın rengine dönünce geniş spatulayla altından tam girip çevir, 2–3 dakika daha kızart. Kâğıt havlu serili tabağa yan yana al.",
+    "Kalanları kızart: Tavadaki kırıntıyı kâğıt havluyla sil; peynir kırıntısı ikinci seferde yanıp acı tat verir. {zeytinyagi:10} zeytinyağını koy, 20 saniye ısıt, öteki iki dilimi aynı biçimde pişir. Bu arada {roka} rokayı yıka, kurula, tabaklara böl.",
+    "Kontrol et, tabağa al: En kalın dilimi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kısık ateşte yüzünü 1 dakika daha tut. Şinitzeli rokanın yanına koy. {limon} limonun yarısını rokaya sık, kalanını dilimleyip etin yanında ver; kaplamaya yerken sık."
+  ],
+  "puf": [
+    "Rengi 1 dakikada koyulaşıyorsa yanan parmesandır. Tavayı ocaktan çek, ateşi kıs, 1 dakika sonra sürdür.",
+    "Kaplama çevirirken soyulduysa ya et ıslaktı ya da erken çevirdin. Altı sertleşip tavada kayana kadar bekle.",
+    "Bu kalınlıkta et 5–6 dakikada tam pişer. Daha uzun tutarsan yağsız hindi kurur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Yağsız tavada kısık-orta ateşte her yüzünü 2–3 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

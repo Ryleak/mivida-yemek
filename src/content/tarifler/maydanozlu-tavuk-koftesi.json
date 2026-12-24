@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendeleyip suyunu sık, maydanozu ince kıy, sarımsağı ez.",
-    "Bütün malzemeyi yağ dışında bir kapta karıştır, iki dakika yoğur. 5 dakika beklet, yulaf toparlasın.",
-    "Elini ıslatıp yassı küçük köfteler yap. Tavuk yapışkandır, elini arada yeniden ıslat.",
-    "Yağı orta ateşte ısıt, köfteleri her yüzü 4-5 dakika pişir. Sığmazsa iki seferde yap.",
-    "İçi bembeyaz, 74 °C olmalı. Çiğ kıymaya değen kabı ayrı yıka."
+    "Soğanı ve maydanozu hazırla: {sogan} soğanı rendele, avucunda sıkıp suyunu at; bu su kalırsa köfte tavada yayılır. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, kalın saplarını kopar ve yaprağını ince kıy. {sarimsak} sarımsağı ez.",
+    "Harcı yoğur: {tavuk-kiyma} tavuk kıymasını dolaptan şimdi çıkar, geniş bir kaba al. Soğanı, maydanozu, sarımsağı, {yumurta} yumurtayı, {yulaf} yulaf ezmesini, {kimyon} kimyonu, {kirmizi-toz-biber} kırmızı toz biberi ve {tuz:4} tuzu ekle. 2 dakika yoğur; malzeme her yere dağılsın, harç kaba yapışarak toplansın.",
+    "Yulafın suyu çekmesini bekle: Kabın üstünü ört, dolapta 5 dakika beklet. Yulaf yumurtanın ve etin suyunu çeker, harç elde durur hâle gelir. Bu bekletmeyi atlama. Sen bu sırada elini sıcak, köpüklü suyla yıka, bir kâseye soğuk su koy ve tavayı çıkar.",
+    "Köfteleri yap: Elini soğuk suya batır. Harcı sekiz eşit parçaya böl, her birini avucunda yuvarlayıp 1,5 cm kalınlığında yassılt ve bir tabağa diz. Tavuk harcı ele yapışır; iki üç köftede bir elini yeniden ıslat. Çatlayan kenarı parmağınla kapat.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı eğip tabanı kapla. Yağ dalgalanınca köfteleri aralarında bir parmak boşluk kalacak biçimde diz.",
+    "Kızart: Orta ateşte 4–5 dakika dokunma. Kenarları beyazlayıp altı kahverengi kabuk tutunca ince bir spatulayla alttan kaldırıp çevir. Öteki yüzü de 4–5 dakika pişir. Erken kaldırırsan kabuk tavada kalır, köfte bölünür.",
+    "İçine bak, dinlendir: En kalın köfteyi ortadan böl; içi beyaz, maydanoz benekli, suyu berrak olmalı (74 °C). Pembeyse ateşi kıs, kapağı kapat, 2 dakika daha tut. Temiz bir tabağa al, 2 dakika beklet; hemen kesilen köfte suyunu tabağa bırakır. İki tabağa dörder köfte koy, sıcakken ye."
+  ],
+  "puf": [
+    "Harç hâlâ akıyorsa dolapta bekletmeyi 10 dakikaya uzat. Yulaf geç şişer ama sonunda toparlar; olmazsa harcı kaşıkla tavaya bırakıp üstünü yassılt.",
+    "İri yulafı avucunda ovalayıp ufala ya da bıçakla geç. Bütün kalan yulaf köftenin yüzünde sertleşir.",
+    "Baharatın tadından emin değilsen küçük bir parçayı önce tavada pişirip tat. Çiğ tavuk harcı tadılmaz.",
+    "Saklama: Pişen köfte kapaklı kapta dolapta 3 gün durur. Çiğ köfteyi pişirme kâğıdıyla ayırıp 1 ay dondur; dolapta çözdürüp aynı biçimde pişir."
   ]
 }

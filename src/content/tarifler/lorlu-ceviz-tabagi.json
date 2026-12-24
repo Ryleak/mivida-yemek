@@ -1,9 +1,10 @@
 {
   "ad": "Lorlu ceviz tabağı",
-  "ozet": "Ara öğüne dört dakikalık protein.",
-  "sure": 4,
+  "ozet": "Ara öğüne beş dakikalık protein.",
+  "sure": 5,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -28,9 +29,15 @@
     }
   ],
   "adimlar": [
-    "Loru tabağa yay, çatalla hafif kabart.",
-    "Cevizi elinle kır, domatesi küçük küp doğra.",
-    "Domatesi ve cevizi lorun üstüne koy, bir tutam tuz serp.",
-    "Yağı gezdir, kekiği parmaklarınla ufalayarak serp."
+    "Domatesi doğra: {domates} domatesi yıka, kurula, sapın bağlandığı göbeği çıkar. Yarım santimlik küpler doğra ve kâğıt havlunun üstüne yay. Sen öbür işleri yaparken orada dursun; suyu havluya geçmezse lora akar.",
+    "Cevizi kır: {ceviz} cevizi elinle ikiye üçe kır, toz etme. İri parça ısırınca çıtırdar, küçük kırıntı lorun içinde kaybolur. Acı ya da boya gibi kokan ceviz bayatlamıştır, kullanma.",
+    "Loru kabart: {lor} loru dolaptan çıkar, düz bir tabağa koy. Çatalın ucuyla topaklarını aç, 1 cm kalınlığında yay. Kaşığın tersiyle ortasında sığ bir çukur yap; yağ orada toplanır, tabağın kenarına kaçmaz.",
+    "Tuzunu ver: Lordan bir lokma tat. Tuzsuzsa {tuz:1} tuzu yüzeyine serp, tuzluysa hiç atma. Tuz yağdan önce konur; yağın üstünde erimez, tane tane ağza gelir.",
+    "Üstünü kur: Domatesi çukurun çevresine, cevizi domatesin üstüne dağıt. {kekik} kekiği avucunda ovarak serp, ovunca kokusu açılır. {zeytinyagi} zeytinyağını en son ince ince gezdir. Hemen ye; ceviz beklerse nem çeker, yumuşar. Her lokmada tabanındaki lordan da al."
+  ],
+  "puf": [
+    "Lor kuru ve boğazda kalan cinstense yaymadan önce 1 yemek kaşığı soğuk suyla ez; yumuşar, sürülür kıvama gelir.",
+    "Tabak sulandıysa domates süzülmemiştir. Tabağı yana eğip suyu dök, tuzuna yeniden bak.",
+    "Saklama: Kurulmuş tabak beklemez. Loru ve doğranmış domatesi ayrı kapaklı kaplarda dolapta 1 gün tut, cevizi dolaba koyma; yiyeceğin an birleştir."
   ]
 }

@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi dilimle, yeşilliği yıkayıp kurula. Yoğurdu sarımsak tozu ve tuzla karıştır.",
-    "Tavada yağı yüksek ateşte ısıt, kıymayı ince yay, 2 dakika dokunma.",
-    "Ezerek 5 dakika daha pişir, kimyon, toz biber ve tuz ekle. Kıymada pembe yer kalmamalı.",
-    "Lavaşı boş tavada 20 saniye ısıt, yoğurdu sür, kıyma ve sebzeyi koyup sar."
+    "Sebzeyi hazırla: {yesillik} yeşilliği yıka, kâğıt havluya yayıp kurula, iri doğra. {domates} domatesi yıka, yarım santim kalınlığında dilimle, çekirdekli sulu kısmını kaşıkla sıyırıp at. Dürümün dibinden akan su çoğunlukla buradan gelir.",
+    "Yoğurdu tatlandır: Küçük bir kasede {yogurt} yoğurdu, {sarimsak-tozu} sarımsak tozunu ve {tuz:0.5} tuzu karıştır. Kıyma pişene kadar beklesin; sarımsak tozu nemi çekip yumuşar.",
+    "Lavaşı ısıt: Sen sebzeyi doğrarken 26 cm'lik yapışmaz tavayı boş olarak orta ateşe koy, 2 dakika ısınsın. {lavas} lavaşı kuru tavada her yüzü 15 saniye ısıt, temiz bir beze sar. Soğuk lavaş sararken katından çatlar.",
+    "Kıymayı kızart: {tavuk-kiyma} tavuk kıymayı dolaptan tam bu anda çıkar. Tavaya {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar, kıymayı tabana ince bir kat olarak bastır. 2 dakika dokunma; altı kızarsın, yoksa su salıp boz renkte haşlanır. Bu arada elini sıcak, köpüklü suyla yıka.",
+    "Ezerek pişir: Kıymayı tahta kaşıkla 1 cm'den küçük parçalara böl. 4 dakika, ezip çevirerek pişir. Pembe yer kalmamalı, tavanın dibindeki su bitmeli, en iri parçanın içi de beyaz olmalı (74 °C).",
+    "Baharatı ekle: Ateşi ortaya indir. {kimyon} kimyonu, {kirmizi-toz-biber} kırmızı toz biberi, {tuz:1.5} tuzu ve {su:15} suyu at, yarım dakika karıştır. Su baharatı kıymaya yapıştırır ve yanmasını önler. Ocağı kapat.",
+    "Sar: Lavaşı aç, yoğurdu ortasına sür. Üstüne yeşilliği, domatesi ve kıymayı uzunlamasına diz, kenarlarda 3–4 cm boşluk bırak. Alt ucu içe katla, yandan sıkıca yuvarla. Ortadan kes, kıyma sıcakken ye."
+  ],
+  "puf": [
+    "Tavuk kıyma yağsız kalınca çabuk kurur. Pembelik bittiği an baharata geç, kıymayı tavada unutma.",
+    "Kıyma topak topak piştiyse ateşi kıs, iki kaşık su at ve çatalın sırtıyla ez; su uçunca yeniden ayrılır.",
+    "Yeşilliği kıymanın altına koy. Sıcak harç doğrudan lavaşa değerse lavaş ıslanıp yırtılır.",
+    "Saklama: Kıymayı kapaklı kapta dolapta 3 gün tut, dumanı tütene kadar ısıt. Dürümü sarılı bekletme, hamurlaşır."
   ]
 }

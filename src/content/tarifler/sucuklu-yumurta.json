@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "sucuk",
@@ -15,9 +16,18 @@
     }
   ],
   "adimlar": [
-    "Sucuğun zarını soy, ince halka doğra.",
-    "Tavayı orta ateşte ısıt, sucuğu yağsız koy, her yüzü 1 dakika, kendi yağını salana kadar pişir.",
-    "Yumurtaları sucukların arasına kır. Sucuk tuzlu olduğu için tuz koyma.",
-    "Ateşi kıs, kapağı kapat, 4-5 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+    "Sucuğu dilimle: {sucuk} sucuğu dolaptan çıkar, soğukken kes, yağı dağılmaz. Zarını bıçakla boydan çiz, soyup at. Yarım santim kalınlığında yuvarlak dilimle. Bundan ince dilim bir dakikada kurur, kalın dilimin içi çiğ kalır.",
+    "Yumurtaları hazırda tut: {yumurta} yumurtayı ayrı iki küçük kâseye kır, sarısı dağılmasın. Sucuğun değdiği tahtayı ve bıçağı sıcak, köpüklü suyla yıka; sucuk çiğ ettir. Elini de sabunla yıka.",
+    "Tavayı ılıt: 20–22 cm'lik kapaklı tavayı boşken orta-kısık ateşte 1 dakika ısıt. Yağ koyma. Sucuk ılık tavada ısındıkça yağını bırakır; kızgın tavada yağ çıkmadan dışı yanar.",
+    "Sucuğu pişir: Dilimleri aralıklı, tek sıra diz. Orta-kısık ateşte 1,5 dakika oynatma; tavada kırmızı yağ birikecek, kenarlar hafifçe kıvrılacak. Çevir, öteki yüzü 1–1,5 dakika daha pişir. Bir dilimi böl: içinde pembe, macun gibi yer kalmamalı.",
+    "Yumurtaları bırak: Ateşi kısığa indir. Dilimleri kenara doğru it, yumurtaları ortaya, sucuğun yağına bırak. Tuz koyma; sucuğun tuzu ve baharatı yağıyla yumurtaya geçer. Beyazın kalın yerini çatalla hafifçe yay, sarıyı bozma.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 4–5 dakika tut. Beyazı sıkı ve bembeyaz, sarının üstü mat olmalı. Sarıya parmağının ucuyla dokun; altında sıvı dalgalanıyorsa kapağı kapat, 1 dakika daha beklet.",
+    "Yağını gezdir, ye: Ocağı kapat, kapağı aç. Tavadaki kırmızı yağdan bir kaşık alıp yumurtanın üstüne gezdir; sevmiyorsan tavayı eğip yağı geride bırak. Spatulayla tabağa kaydır ya da tavada, sıcakken ye."
+  ],
+  "puf": [
+    "Sucuk yanarsa bütün tava acılaşır, sonradan düzelmez. Kenarları kararmaya başladıysa dilimleri hemen tabağa al, yumurta pişince geri koy.",
+    "Tava çok yağlandıysa yumurtadan önce fazlasını kaşıkla al. Yumurta yağda yüzerse kenarı kızarır, ortası çiğ kalır.",
+    "Sucuğun yağı çıkmadıysa dışarıdan yağ ekleme. Dilimleri kısık ateşte yarım dakika daha tut; yağ soğuk tavada geç çıkar.",
+    "Kalan sucuğu kesik ucu kapalı olacak biçimde sar ve dolapta tut. Pişmiş yumurtayı saklama, o an yenecek kadar yap."
   ]
 }

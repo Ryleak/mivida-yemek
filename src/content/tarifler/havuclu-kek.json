@@ -1,9 +1,10 @@
 {
   "ad": "Havuçlu kek",
   "ozet": "Cevizli.",
-  "sure": 50,
+  "sure": 60,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "havuc",
@@ -39,12 +40,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 175 dereceye ısıt. Kek kalıbını yağla, az un serpip silkele.",
-    "Havucu rendenin ince yüzüyle rendele, cevizi iri doğra.",
-    "Yumurta ve şekeri mikserle 4 dakika, rengi açılıp köpürene kadar çırp.",
-    "Yağı ince ince akıtarak çırpmaya devam et.",
-    "Un, kabartma tozu ve tarçını eleyip ekle, spatulayla aşağıdan yukarı karıştır; fazla karıştırırsan kek sertleşir.",
-    "Havucu ve cevizi kat, kalıba dök.",
-    "40 dakika pişir; ilk 25 dakika kapağı açma, kek söner. Ortasına batırdığın kürdan temiz çıkınca hazır. Kalıpta 10 dakika soğut, sonra çıkar."
+    "Fırını ve kalıbı hazırla: Fırını alt-üst ayarda 175 dereceye getir (fanlıda 155), rafı ortanın bir altına koy. 24 cm'lik, ortası delik kek kalıbının her kıvrımını {aycicek-yagi:5} ayçiçek yağıyla yağla. {un:5} un serp, kalıbı çevirerek dağıt, fazlasını ters çevirip silkele. Boş kalan yere kek yapışır.",
+    "Havucu ve cevizi hazırla: {havuc} havucu yıka, soy, rendenin ince yüzüyle rendele. Kalın rende kekte sert kalır. Rendeyi avucunla bir kez hafifçe sık; avucundan su akıyorsa o suyu dök, akmıyorsa dokunma. {ceviz} cevizi yarım santimlik parçalara doğra.",
+    "Kuru malzemeyi ele: Bir kaba {un:195} unu, {kabartma-tozu} kabartma tozunu, {tarcin} tarçını ve {tuz:1} tuzu ele, kaşıkla karıştır. Kabartma tozu bir yerde toplanırsa kek orada delik açar ve acı olur.",
+    "Yumurtayı köpürt: Geniş bir kapta {yumurta} yumurtayı ve {seker} şekeri mikserin yüksek devrinde 4 dakika çırp. Karışım açık sarı olmalı, çırpıcıyı kaldırınca üstüne düşen iz 2–3 saniye kalmalı. Yumurtayı 30 dakika önce dolaptan çıkarırsan daha çok köpürür.",
+    "Yağı akıt: Mikseri düşük devre al, {aycicek-yagi:75} ayçiçek yağını ip gibi ince akıtarak 30 saniyede ekle. Bir anda dökersen dibe çöker ve köpüğü söndürür.",
+    "Kuruyu ve havucu kat: Elediğin karışımı iki seferde ekle, spatulayla dipten yukarı çevir. Kuru un görünmez olunca dur. Havucu ve cevizi koy, 8–10 kez daha çevir. Hamur koyudur ve kaşıktan ağır ağır düşer; havuç fırında su bırakacağı için sulandırma.",
+    "Pişir: Hamuru kalıba eşit paylaştır, üstünü düzelt. 175 derecede 35–38 dakika pişir. İlk 25 dakika kapağı açma, kabaran kek söner. Üstü koyu altın rengi olmalı, parmakla basınca geri gelmeli. En kalın yerine batırdığın kürdan hamursuz çıkmalı; çıkmıyorsa 4 dakika daha tut.",
+    "Kalıptan çıkar: Kalıbı tel ızgaraya koy, 10 dakika beklet. Kek kenardan ayrılır; hemen çevirirsen kırılır, tamamen soğutursan buğudan yapışır. Kenarını ince bıçakla gevşet, ızgaraya ters çevir. Tırtıklı bıçakla 8 dilim kes."
+  ],
+  "puf": [
+    "Üstü kızardı ama içi ıslaksa üstünü folyoyla gevşekçe ört, süreyi uzat. Isıyı yükseltmek dışını yakar, içini pişirmez.",
+    "Un girdikten sonra mikser kullanma. Uzun karışan un sakızlaşır; kek sıkışır ve ortasında tüneller açılır.",
+    "20x20 cm'lik kare kapta da olur; kek daha incedir, 30–32 dakikada pişer.",
+    "Saklama: Havuç keki nemli tutar. Üstü kapalı olarak tezgâhta 2 gün, dolapta 5 gün durur. Dilimleyip dondurursan 2 ay dayanır."
   ]
 }

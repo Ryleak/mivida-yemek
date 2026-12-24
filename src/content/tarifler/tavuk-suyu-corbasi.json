@@ -1,9 +1,10 @@
 {
   "ad": "Tavuk suyu çorbası",
   "ozet": "İyi gelen kâse.",
-  "sure": 40,
+  "sure": 55,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu tencereye koy, 1,5 litre soğuk su ve tuz ekle, kaynat. Köpüğünü kepçeyle al.",
-    "Kapağı aralık, kısık ateşte 30 dakika pişir.",
-    "Tavuğu çıkar. Kemiğe yakın yerini kes: akan su berrak olmalı. Ilıyınca derisini ve kemiğini ayır, didikle.",
-    "Suyu süz, tencereye geri koy. Havucu rendele, şehriyeyle birlikte ekle.",
-    "10 dakika, şehriye yumuşayana kadar kaynat. Tavuğu geri koy, 2 dakika ısıt.",
-    "Limon sıkıp ye; istersen karabiber çek."
+    "Tavuğu tencereye koy: {tavuk-but} kemikli tavuk budunu dolaptan şimdi çıkar, yıkama; yıkamak mikrobu lavaboya sıçratır. Bütün butsa eklem yerinden ikiye ayır, daha çabuk pişer. 4 litrelik tencereye al, {su:1500} soğuk suyu ekle. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Kaynat, köpüğünü al: Orta-yüksek ateşte 10 dakikada kaynar. Kaynarken yüzeye gri köpük çıkar; kaşıkla topla, çorba berrak kalır. Köpük bitince {tuz:8} tuzu at. Soğuk suyla başlamak etin tadını suya geçirir.",
+    "Kısık ateşte pişir: Ateşi kıs, kapağı bir parmak aralık bırak, 30 dakika pişir. Su yalnız hafifçe kıpırdasın; fokurdarsa çorba bulanır, et lif lif sertleşir.",
+    "Havucu rendele: Tavuk pişerken {havuc} havucu soy, rendenin iri yüzünde rendele. İnce rendelersen çorbada erir, yalnız rengi kalır.",
+    "Tavuğu kontrol et: Budu çıkar, en kalın yerini kemiğe kadar kes. Akan su berrak olmalı, kemiğin dibinde çiğ pembe et kalmamalı (74 °C). Pembeyse tencereye geri koy, 5 dakika daha pişir. Olmuşsa tabağa al, elin yanmayacak kadar ılınsın.",
+    "Şehriyeyi pişir: Suyu ince süzgeçten geçirip tencereye geri koy, yüzeydeki yağın fazlasını kaşıkla al. Orta ateşte kaynatıp {sehriye} şehriyeyi ve havucu ekle. 8–10 dakika, iki üç kez dipten karıştırarak pişir; şehriye yumuşasın ama dağılmasın.",
+    "Eti didikle: Şehriye kaynarken budun derisini ve kemiğini ayır, eti iki çatalla ince liflere çek. Kıkırdak ve küçük kemik parçalarını parmağınla ara, at. Eti çorbaya koy, 2 dakika daha kaynasın ki yeniden ısınsın.",
+    "Limonla bitir: Ocağı kapat. {karabiber:1} karabiberi serp, {limon} limonun suyunu çekirdeksiz sık, karıştır. Tadına bak; tuzu eksikse bir tutam at. Koyulaştıysa yarım su bardağı sıcak su ekle. Dört kâseye, eti ve şehriyeyi dipten alarak paylaştır."
+  ],
+  "puf": [
+    "Göğüs kullanırsan suyu bu kadar lezzetli olmaz; tadı kemik ve deri verir. Kemikli budu tercih et.",
+    "Limon kaynarken eklenirse kokusu uçar, tadı keskinleşir. Hepsini tencereye sıkmak istemezsen kâsede sık.",
+    "Tavuk suyunu bir gün önceden yapabilirsin. Dolapta soğuyunca yağı üstte donar, kaşıkla kaldırırsın.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Şehriye suyu çeker; sıcak su ekleyip fokurdayana kadar ısıt."
   ]
 }

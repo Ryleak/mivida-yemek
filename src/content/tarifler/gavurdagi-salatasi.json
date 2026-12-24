@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "domates",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi çekirdeklerini ayırarak çok küçük küp doğra; çekirdek salatayı sulandırır.",
-    "Kırmızı soğanı ince kıy, tuzla ovup 2 dakika beklet, suyunu sık.",
-    "Maydanozu ince kıy, cevizi bıçakla iri doğra.",
-    "Hepsini kaseye al. Nar ekşisi, yağ ve tuzu ekle, karıştır.",
-    "10 dakika beklet; tatlar birbirine geçer."
+    "Domatesi aç: {domates} domatesi yıka, dörde böl. Sulu çekirdekli kısmını kaşıkla bir kâseye al, sert sap yerini kes. Bu salata kaşıkla yenir ve koyu olmalıdır; çekirdek suyu kalırsa nar ekşisi sulanır.",
+    "Çok küçük doğra: Domatesin etini şeritlere, şeritleri yarım santimlik küplere doğra. Keskin bıçak kullan, kör bıçak ezer. Süzgeçte beklet, sen öbür malzemeyi hazırlarken suyunu bıraksın.",
+    "Soğanı yumuşat: {kirmizi-sogan} kırmızı soğanı soy, domatesten de küçük, 3 milimlik parçalara kıy. {tuz:1} tuzla yarım dakika ov, 2 dakika beklet, çıkan suyu avucunda sık. Soğan bol olduğu için bu işi atlarsan salata yalnız soğan kokar.",
+    "Maydanozu ve cevizi hazırla: {maydanoz} maydanozu yıka, kurula, kalın sapını at, ince kıy. {ceviz} cevizi bıçakla yarım santimlik parçalara doğra. Rondoda çekme; toz olan ceviz sosu çeker, salata çamurlaşır.",
+    "Sosu karıştır: Geniş bir kâsede {nar-eksisi} nar ekşisini, {zeytinyagi} zeytinyağını, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi çatalla 15 saniye çırp. Kırmızı kahverengi, parlak ve akışkan bir sos olur.",
+    "Birleştir ve beklet: Domatesi, soğanı ve maydanozu sosa kat, kaşıkla 5–6 kez çevir. Tezgâhta 3 dakika beklet; domates ekşiyi çeker, sos da koyulaşır. Tuzuna bu anda bak.",
+    "Cevizle bitir: Cevizin yarısını içine karıştır, yarısını üstüne serp. Bekleme sırasında ceviz de girseydi yumuşardı. İki tabağa paylaştır, dipteki sosu üstüne gezdir, kaşıkla ye."
+  ],
+  "puf": [
+    "Nar ekşisinin etiketine bak. Nar ekşili sos şekerlidir, salatayı tatlılaştırır; içinde yalnız nar olanı ekşi ve koyudur.",
+    "Fazla ekşi olduysa ayırdığın çekirdekli domates suyundan 1–2 kaşık kat. Yumuşatır, tadı da bozmaz.",
+    "Rondoda domates çekme. Dakikalar kazanırsın ama salata değil sos olur.",
+    "Saklama: Cevizsiz hâliyle kapaklı kapta dolapta ertesi güne kalır; suyunu süz, cevizi yerken ekle."
   ]
 }

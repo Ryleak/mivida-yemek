@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde yumurta, mozzarella ve roka.",
-  "sure": 20,
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Yumurta şeritlerini lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Üst malzemeyi hazırla: {domates} domatesi rendele, kabuğunu at. {kekik} kekikle karıştırıp süzgece koy, suyu damlasın. {roka} rokayı yıka, kâğıt havluyla kurula. {mozzarella} mozzarellayı ince dilimle, ıslaksa havluyla bastır. Yumurta tavaya girince her şey hızlanır; hepsi elinin altında olsun.",
+    "Yumurtayı çırp: {yumurta} yumurtayı kâseye kır, {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30 saniye, sarıyla beyaz ayrı ayrı görünmeyene kadar çırp. Köpürtmene gerek yok; bu kat ince ve düz olacak.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı çevirerek kenarlarına kadar yay. Ateşi kısık-ortaya indir; yüksek ateşte yumurtanın altı yanar, üstü çiğ kalır.",
+    "Yumurtayı dök: Karışımı tavaya dök, eğerek düz bir kat yap. 2 dakika dokunma. Kenarlar katılaşıp tavadan ayrılmalı, üstü hâlâ ıslak ve parlak kalmalı; lavaşı o ıslaklık yapıştıracak.",
+    "Lavaşı yapıştır: {tam-bugday-lavas} tam buğday lavaşını yumurtanın üstüne ser, spatulayla her yerine hafifçe bastır. Tavadan taşan kenarı makasla kes, boş yerlere koy. 1 dakika bekle; lavaş tavayı sallayınca yumurtayla birlikte kaymalı.",
+    "Çevir: Spatulayı kenardan çepeçevre gezdirip altını gevşet. Tavanın üstüne düz bir tabak kapat, tavayı ocaktan al, bir elinle tabağı tutup ters çevir. Tabaktakini lavaş alta gelecek biçimde tavaya geri kaydır.",
+    "Peyniri erit: Süzülen domatesi yumurtanın üstüne ince sür, mozzarellayı dağıt. Kapağı kapat, kısık-orta ateşte 3 dakika tut; peynir erir, yumurtanın içi de pişer (71 °C, akışkan yer kalmaz). Kapağı aç, 1–2 dakika daha bekle. Lavaşın altını kaldırıp bak: kahverengi benekli ve sert olmalı.",
+    "Rokayla bitir: Pizzayı tahtaya kaydır, 1 dakika dinlendir; yumurta toparlanır, düzgün kesilir. Rokayı yay, dörde kes, lavaşı çıtırken ye."
+  ],
+  "puf": [
+    "Yumurtayla kaplı lavaş domatesin suyunu emmez, bu yüzden sosu ayrıca pişirmen gerekmez. Yine de süzmeyi atlama, sulu domates tabağa akar.",
+    "Lavaş yumurtaya tutunmadıysa üst yüz fazla pişmiştir. Zorlama; omleti lavaşın üstüne kaydır, peynir erirken ikisini birbirine bağlar.",
+    "Tabakla çevirmekten çekiniyorsan pizzayı ortadan ikiye kes, iki yarımı geniş spatulayla tek tek çevir.",
+    "Bu pizza bekletilmez. Hazırlığı öne almak istersen çırpılmış yumurtayı kapaklı kapta dolapta 1 gün tut, pişirmeden önce yeniden çırp."
   ]
 }

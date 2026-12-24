@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer fasulyeli kaşarlı tortilla",
   "ozet": "Katla, pişir, dilimle.",
-  "sure": 25,
+  "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi ve mısırı süz, durula, iyice süzdür. Biberi küçük küp doğra, kaşarı rendele.",
-    "Fasulyeyi paprika ve kimyonla çatalla kabaca ez; mısırı ve biberi kat, tadına bakıp az tuzla.",
-    "Airfryer'ı 185 derecede 3 dakika ısıt. Harcı tortillaların yarısına yay, kaşarı serp, diğer yarıyı üstüne katla.",
-    "Açık kenarı 2 kürdanla tuttur; yoksa fan tortillayı açar. Dış yüzlere yağ sür.",
-    "Tek kat koy, 8 dakika pişir, yarısında çevir. İkisi yan yana sığmazsa sırayla pişir; süreye bu dahil. Kürdanları çıkar, 2 dakika bekletip dilimle."
+    "Konserveleri süz: {fasulye-konserve} fasulyeyi ve {misir-konserve} mısırı aynı süzgece boşalt; yazan miktarlar süzülmüş hâlleridir. Konserve suyu gidene kadar soğuk suyla durula. Süzgeci birkaç kez silkele, kâğıt havluyla üstten bastırıp kurula. Harç ıslak kalırsa tortilla alttan hamurlaşır.",
+    "Biberi ve kaşarı hazırla: {kapya-biber} kapya biberin çekirdeklerini çıkar, yarım santimlik küp doğra; iri kalan biber bu sürede çiğ kalır. {kasar} kaşarı rendenin iri gözünde rendele. Airfryer'ı 185 derecede boş olarak 3 dakika ısınmaya bırak.",
+    "Harcı ez: Fasulyeyi kâsede çatalla kabaca ez; yarısı püre, yarısı tane kalsın. Ezilen kısım harcı yapıştırır, katlayınca dökülmez. {tatli-paprika} paprika, {kimyon} kimyon ve {tuz:1} tuz at, karıştır. Mısırı ve biberi ekle, tadına bak; konserve zaten tuzludur.",
+    "Doldur ve katla: {tortilla} tortillayı tezgâha ser. Harcı ikiye böl, her birinin yarısına kenardan 1 cm boşluk bırakarak ince yay. Kaşarı harcın üstüne paylaştır, boş yarıyı kapatıp elinle bastır. Açık kenarı ikişer kürdanla tuttur; yoksa airfryer'ın fanı tortillayı açar.",
+    "Yağla: {zeytinyagi} zeytinyağını fırçayla iki tortillanın dış yüzlerine ince bir kat sür. Yağsız kalan yer kızarmaz, kuru bir karton gibi sertleşir.",
+    "Airfryer'da pişir: Tortillayı sepete düz koy, 185 derecede 5 dakika pişir. Spatulayla çevir, 3 dakika daha pişir. Üstü benek benek kızarmış, kenardan bakınca kaşar erimiş olmalı. İkisi yan yana sığmıyorsa üst üste koyma, ikinciyi ardından pişir; yazan süreye bu dahildir.",
+    "Dinlendir ve dilimle: Kürdanları çıkar, sayısını kontrol et. Tahtada 2 dakika beklet; erimiş kaşar koyulaşır, keserken dışarı akmaz. Her birini keskin bıçakla üç üçgene böl, iki tabağa paylaştır."
+  ],
+  "puf": [
+    "En sık yapılan hata çok doldurmaktır. Harç 1 cm'den kalın olursa dışı kızarır, ortası soğuk kalır.",
+    "Tortilla katlarken çatlıyorsa kurumuştur. Isınan airfryer'da 20 saniye tut, yumuşayınca katla.",
+    "İlk pişeni beklerken tabakta kapatma; buhar kabuğu yumuşatır. Tel ızgarada ya da tahtada açık dursun.",
+    "Saklama: Pişmişi kapaklı kapta dolapta 2 gün durur. Airfryer'da 180 derecede 4 dakika ısıt, mikrodalgada yumuşar."
   ]
 }

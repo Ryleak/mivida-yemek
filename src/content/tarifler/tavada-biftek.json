@@ -1,17 +1,23 @@
 {
   "ad": "Tavada biftek",
   "ozet": "Basit ve hızlı.",
-  "sure": 20,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "biftek",
       "miktar": 400
     },
     {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
       "urun": "tereyagi",
-      "miktar": 15
+      "miktar": 10
     },
     {
       "urun": "kekik",
@@ -23,13 +29,18 @@
     }
   ],
   "adimlar": [
-    "Eti pişirmeden 30 dakika önce dolaptan çıkar; soğuk et dışı yanıp içi çiğ kalır. Kâğıt havluyla iyice kurula, iki yüzünü tuzla.",
-    "Döküm ya da kalın tabanlı tavayı en yüksek ateşte 4-5 dakika, duman çıkmaya başlayana kadar ısıt.",
-    "Eti koy, 3 dakika oynatma; kahverengi kabuk lezzetin kendisi. Çevir, 3 dakika daha mühürle.",
-    "Ateşi orta yap. Tereyağı, ezilmiş sarımsak ve kekiği ekle. Tavayı eğip eriyen yağı kaşıkla etin üstüne 2 dakika gezdir.",
-    "Pişme derecesi için ortasını kes: orta pişmiş pembe, iyi pişmiş gri olur. Kıyma değil bütün et olduğu için ikisi de güvenli.",
-    "Tabağa al, 5 dakika dinlendir; suyu dağılır, kesince tabağa akmaz. Liflerine dik dilimle."
+    "Eti dolaptan çıkar: {biftek} bifteği iki parça hâlinde, pişirmeden yarım saat önce dolaptan çıkar, üstü kapalı tezgâhta beklet. Soğuk etin dışı yanarken içi geride kalır. Vaktin yoksa beklemeden başla, her yüzü yarım dakika fazla tut. Süreler 2 cm kalınlık içindir; 1 cm'lik ince biftekte yarısı yeter.",
+    "Tavayı kızdır: 28 cm'lik döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt. Bir damla su boncuk gibi yuvarlanıp kaçınca hazırdır. Yapışmaz tavayı yüksek ateşte boş bırakma; orta ateşte en çok 2 dakika ısıt, eti koyunca ateşi yükselt.",
+    "Kurula, tuzla: Tava ısınırken eti hazırla, yıkama. Kâğıt havluyla bastırarak iki yüzünü ve kenarlarını kurula; ıslak yüz kabuk tutmaz. {zeytinyagi} zeytinyağını iki yüzüne ince bir tabaka sür, {tuz:4} tuzu serp. {sarimsak} sarımsağı bıçağın yan yüzüyle bastırıp ez, bütün bırak. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Eti mühürle: Biftekleri birbirine değmeden koy, 3 dakika hiç oynatma. Altında kahverengi kabuk oluşunca maşayla kolayca kalkar; yapışıyorsa henüz hazır değildir, yarım dakika bekle. Çevir, 2 dakika daha yüksek ateşte pişir.",
+    "Tereyağını gezdir: Ateşi ortaya indir. {tereyagi} tereyağını, ezilmiş sarımsağı ve {kekik} kekiği tavanın boş yanına koy. Tereyağı köpürünce tavayı hafifçe eğ, yağı kaşıkla etin üstüne 1–2 dakika gezdir. Sarımsak altın rengini geçmesin, yanarsa yağı acılaştırır.",
+    "Pişmesini kontrol et: Termometreyi yandan, en kalın yere batır; 63 °C'de ortası pembedir. Termometren yoksa parmağınla bastır: yumuşak ama yaylanıyorsa orta, sert duruyorsa çok pişmiştir. Daha pişmiş seversen orta ateşte her yüzü 1 dakika daha tut.",
+    "Dinlendir, dilimle: Eti tahtaya al, üstüne folyoyu gevşekçe ört, 4 dakika bekle; suyu içine dağılır, kesince akmaz. {karabiber:1} karabiberi şimdi çek. Liflerine dik yönde 1 cm'lik dilimler kes, tabağa diz, tavadaki kekikli tereyağını ve tahtaya akan suyu üstüne gezdir."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Çatalla çevirme. Açılan deliklerden su akar; maşa ya da spatula kullan.",
+    "Tereyağını baştan koyma. Yüksek ateşte bir dakikada yanar ve etin kabuğu acı olur.",
+    "Tava küçükse biftekleri tek tek pişir. Sıkışan et buharda kalır, rengi gri olur.",
+    "Saklama: Kalan eti dilimlemeden kapaklı kapta dolaba koy, 3 gün içinde ye. İnce dilimleyip orta ateşte 1 kaşık suyla ısıtırsan daha az kurur."
+  ]
 }

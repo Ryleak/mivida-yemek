@@ -4,6 +4,8 @@
   "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "butun-tavuk",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Tavuğu poşetten çıkar, kâğıt havluyla iyice kurula; yıkama, sıçrayan su mutfağa bakteri taşır.",
-    "Limonun yarısının suyunu yağ, ezilmiş sarımsak, kekik, tuz ve karabiberle karıştır. Tavuğun her yerine, derisinin altına da sür.",
-    "Kalan limonu dörde böl, tavuğun içine koy. Elini, tahtayı ve kabı sıcak, köpüklü suyla yıka.",
-    "Tavuğu göğsü yukarıda tepsiye koy, 40 dakika pişir; 20. dakikada tepsideki suyu üstüne gezdir.",
-    "Butla gövdenin birleştiği yeri kes: akan su berrak olmalı, pembelik kalmamalı. Termometren varsa en kalın yerde 74 derece.",
-    "10 dakika dinlendir, sonra parçala; suyu içinde kalır."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200); 12 dakikada ısınır. Parçaların aralıklı sığacağı, kenarlı bir tepsi seç. Kenarsız tepside eriyen yağ fırına damlar, duman yapar.",
+    "Tavuğu parçala: {butun-tavuk} bütün tavuğu kasapta 8 parçaya böldür (2 baget, 2 üst but, 2 göğüs, 2 kanat). Evde böleceksen budu gövdeden dışa bük, açılan eklemin arasından kes; göğsü ortadaki kemik boyunca ikiye ayır. Pişireceğin ana kadar dolapta tut, yıkama; sıçrayan su mikrobu mutfağa yayar.",
+    "Deriyi kurula, kesik at: Parçaları kâğıt havluyla bastırarak kurula, derisi kuru olsun ki kızarsın. But parçalarının en kalın yerine kemiğe kadar inen ikişer kesik at; geç pişen yer orasıdır, ısı oradan girer.",
+    "Limonla ov: {limon:50} limonun suyunu sık, çekirdeğini ayır. {sarimsak} sarımsağı soy, ez. İkisini {zeytinyagi} zeytinyağı, {kekik} kekik, {tuz:6} tuz ve {karabiber:1} karabiberle karıştır. Tavuğun her yanına, kesiklere ve derinin altına sür. Hemen pişebilir; vaktin varsa üstü kapalı, dolapta 1 saat beklet.",
+    "Tepsiye diz: {limon:50} limonu yarım santim kalınlığında dilimle, tepsinin ortasına yay. Parçaları derisi yukarıda, limonların üstüne koy; açıkta kalan dilim yanıp acılaşır. Butlar kenara, göğüsler ve kanatlar ortaya gelsin; tepsinin kenarı daha sıcaktır. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Pişir, suyunu gezdir: Orta rafta 20 dakika pişir. Tepsiyi çıkar, dipte biriken limonlu yağı kaşıkla derilerin üstüne gezdir. 10–12 dakika daha pişir. Deri koyu altın rengi ve gergin olmalı, tepsinin dibindeki su fokurdamalı.",
+    "Parça parça kontrol et: En kalın budu kemiğe kadar kes; suyu berrak olmalı, kemik dibinde pembe et kalmamalı (en az 74 °C). Göğsün en kalın yeri de bembeyaz olmalı. Önce pişen göğsü ve kanadı tabağa al, but pembeyse 5 dakika daha tut.",
+    "Dinlendir, sosla: Tavuğu tabakta, üstünü örtmeden 3 dakika beklet; örtersen deri yumuşar. Tepsideki pişmiş limonları kaşıkla ez, dipteki kahverengi tortuyla karıştır. Bu suyu tavuğun üstüne değil altına ve yanına dök, deri çıtır kalsın."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Bütün pişirmek istersen 900 gramlık tavuk 200 derecede 55–60 dakika ister. Parçalanınca her yer aynı anda pişer, göğüs kurumaz.",
+    "Parçalar iriyse (budun tanesi avucundan büyükse) süreye 8–10 dakika ekle. Deri erken kararırsa üstüne gevşekçe folyo ört.",
+    "Limonlu karışımda bir geceden uzun bekletme; ekşilik etin dışını beyazlatır, pişince unumsu yapar.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. 180 derece fırında 12 dakikada, ortası dumanı tütecek kadar ısıt."
+  ]
 }

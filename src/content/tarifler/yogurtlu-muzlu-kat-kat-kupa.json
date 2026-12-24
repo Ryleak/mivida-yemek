@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -36,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Yulafı rondoda iri kırıntı yap, tarçın ve kırılmış fındıkla karıştır.",
-    "Yoğurdu bal ve vanilyayla parlayana kadar çırp. Muzu ince dilimle.",
-    "İki bardağa sırayla yulaf, yoğurt ve muz koy, bir kat daha yinele. Muz dilimlerini cama yaslarsan güzel görünür.",
-    "Hemen yersen yulaf çıtır kalır; bir saat dolapta beklerse bisküvi gibi yumuşar."
+    "Fındığı kır: {findik} fındığı tahtaya yay, bıçağın yanıyla bastırıp kır, sonra 3–4 milimetrelik parçalara kıy. Toz olmasın; kupadaki tek çıtır parça fındıktır.",
+    "Kırıntıyı yap: {yulaf} yulafı rondoya (mutfak robotuna) koy, birer saniyelik 6–8 basışla iri kırıntıya çevir. Bir kâsede fındık ve {tarcin} tarçınla karıştır. Pişmediği için bütün yulaf sert gelir; kırılınca yoğurdun nemini çeker, bisküvi kırığı gibi olur.",
+    "Yoğurdu çırp: {suzme-yogurt} soğuk süzme yoğurdu, {bal} balı ve {vanilya} vanilyayı 1 dakika çırp. Balın dipte iz bırakmadığından ve yüzeyin parladığından emin ol. Akmayan, kaşıkta duran bir kıvamda kalmalı; muhallebinin yerini bu tutar.",
+    "Muzu dilimle: {muz} muzu soy, yarım santim kalınlığında halkalar kes. Bunu en son yap ve hemen yoğurtla kapat; hava alan muz 10 dakikada kararır.",
+    "İlk katı kur: Her kişi için geniş ağızlı bir bardak al. Kırıntının yarısını bardakların dibine paylaştır, kaşıkla hafif bastır. Üstüne yoğurdun yarısını yay, muzun yarısını diz. Birkaç muz halkasını cama yaslarsan katlar dışarıdan görünür.",
+    "İkinci katı kur: Kalan kırıntıyı, yoğurdu ve muzu aynı sırayla yinele. Kırıntıdan bir tutam artır, en üstteki muza serp. Hemen yiyebilirsin; kaşığı dibe kadar indir ki her lokmaya üç kat birden gelsin.",
+    "İstersen dinlendir: Magnolia gibi yumuşak bir kırıntı seviyorsan bardakların üstünü kapat, dolapta 30–60 dakika beklet. Yulaf yoğurdun nemini çeker. Vaktin yoksa bu adımı atla, kırıntı daha diri kalır."
+  ],
+  "puf": [
+    "Yoğurt süzme değilse katlar birbirine karışır. Kutunun üstünde biriken suyu da karıştırma, dök.",
+    "Bal soğuk yoğurtta topaklanıyorsa önce 1 yemek kaşığı yoğurtla ayrıca ez, sonra hepsine kat.",
+    "Bekleteceksen muzun tamamını yoğurdun altına koy, üstte yalnız kırıntı kalsın. Yoğurdun örttüğü muz kararmaz.",
+    "Saklama: Üstü kapalı olarak dolapta 1 gün durur, sonra muz sulanır. Bal olduğu için 1 yaşından küçük bebeğe verme."
   ]
 }

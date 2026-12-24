@@ -1,9 +1,10 @@
 {
   "ad": "Minik köfteli nohut yemeği",
   "ozet": "Köfteler önce kızarır, salçalı suda biter.",
-  "sure": 30,
+  "sure": 45,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Soğanın yarısını rendele, kalanını küçük doğra. Nohudu süz, durula.",
-    "Kıymayı rendelenmiş soğan, galeta unu, kimyon ve tuzla 2 dakika yoğur. Islak elle 2 santimlik 20 köfte yuvarla, elini köpüklü sıcak suyla yıka.",
-    "Tencerede yağı ısıt, köfteleri sallayarak 4 dakika kızart. Doğranmış soğanı ekle, 2 dakika çevir.",
-    "Salçayı 1 dakika kavur. Nohudu ve 350 ml sıcak suyu kat, kapaklı 11 dakika kısık ateşte pişir.",
-    "Bir köfteyi böl, içi pembe olmamalı. Naneyi serp, 2 dakika beklet."
+    "Nohudu ve rende soğanı hazırla: {haslanmis-nohut} haşlanmış nohudu süzgeçte köpüğü gidene kadar durula, süzülsün. {sogan:50} soğanı ince rendele ve avucunda sık; suyu harcı gevşetir, köfte tencerede dağılır.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Sıkılmış rende soğan, {galeta-unu} galeta unu, {kimyon} kimyon, {tuz:3} tuz ve {karabiber:1} karabiberle 3 dakika yoğur. Galeta unu etin suyunu tutar, yağsız kıyma kurumaz. Harcı dolapta 5 dakika bırak, galeta yumuşasın. Elini yıka, bu arada {sogan:50} soğanı yemeklik doğra, yani yarım santimden küçük küp kes.",
+    "Köfteleri yuvarla: Avucunu ıslat, harçtan 2,5 cm'lik 30 kadar top yap. Boyları yakın olsun ki aynı anda pişsinler. Tencere ısınana kadar tabakta, dolapta tut. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Köfteleri kızart: 26–28 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Köfteleri tek sıra diz, 2 dakika dokunma. Altları kabuk bağlayınca tencereyi sallayarak yuvarla, 3–4 dakika daha kızart. Her yanı kahverengi olsun; içi suda pişecek.",
+    "Soğanı ve salçayı çevir: Ateşi ortaya indir. Köfteleri kenara it, boşalan yere doğranmış soğanı koy, 3 dakika yumuşat. {domates-salcasi} domates salçasını ekle, 1 dakika ez. Köfteleri kaşıkla ezmeden salçaya bula.",
+    "Nohutla pişir: Nohudu, {su:350} sıcak suyu ve {tuz:2} tuzu ekle. Kaynayınca kapağı kapat, kısık ateşte 12 dakika pişir. Kaşıkla karıştırmak yerine tencereyi iki kulpundan tutup sallayarak çevir; köfte bütün kalır.",
+    "Kontrol et: Bir köfteyi ortadan böl; içi pembe olmamalı (71 °C). Sos kaşığı ince bir tabaka gibi kaplamalı. Sulu kaldıysa birkaç nohudu tencerenin kenarında ez, kapağı açıp 2 dakika kaynat.",
+    "Naneyi serp, dinlendir: Ocağı kapat, {kuru-nane} kuru naneyi avucunda ovalayarak serp. Kapağı kapalı 3 dakika beklet; nane buharda açılır. Derin tabağa önce nohudu, üstüne köfteleri koy, sosunu gezdir."
+  ],
+  "puf": [
+    "Köfteleri tencereye doldurup iki kat yapma. Buharda kalan köfte kızarmaz, suya girince de dağılır; sığmıyorsa iki seferde kızart.",
+    "Nohut evde haşlandıysa haşlama suyunu ayır, sıcak suyun yarısı yerine onu koy; sos daha dolgun olur.",
+    "Saklama: Dolapta 3 gün durur. Nohut suyu çeker, ısıtırken 3–4 kaşık sıcak su kat; köftenin ortası da dumanı tütene kadar ısınsın."
   ]
 }

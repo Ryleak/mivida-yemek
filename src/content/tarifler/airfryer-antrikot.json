@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt havluyla iyice kurula. Yağ, sarımsak tozu, karabiber ve tuzla ov.",
-    "Airfryer'ı 200 derecede 4 dakika boş çalıştır; sepet kızgın olursa etin yüzü kızarır.",
-    "Eti koy, 4 dakika pişir, çevir, 3-4 dakika daha pişir. 2 santimden kalınsa 2 dakika ekle.",
-    "4 dakika dinlendir, liflerine dik dilimle. Limonlu rokayla ye."
+    "Eti dolaptan çıkar: {dana-antrikot} antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet. Soğuk etin ortası geç ısınır, o arada kenarı kurur. Vaktin yoksa hemen pişir, toplam süreye 1–2 dakika ekle. Bu tarifin süresi 2 cm kalınlığındaki et içindir.",
+    "Airfryer'ı kızdır: Airfryer'ı sepeti takılı ve boş olarak 200 derecede 3 dakika çalıştır. Antrikotun altı ancak kızgın sepete değerse kahverengileşir.",
+    "Kurula ve baharatla: Bu sırada eti kâğıt havluyla iki yüzünden ve kenarından bastırarak kurula; ıslak yüz kızarmaz. {zeytinyagi:2} zeytinyağını, {sarimsak-tozu} sarımsak tozunu, {karabiber} karabiberi ve {tuz:2} tuzu karıştır, etin her yanına sür. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Eti sepetin ortasına yatır, çevresi boş kalsın ki hava dolaşsın. 200 derecede 4 dakika pişir. Üstü grileşmeli, kenardaki yağ şeridi parlayıp köpürmeli.",
+    "Çevir: Eti maşayla çevir; çatal batırma, suyu akar. 4–5 dakika daha pişir. Et 3 cm kalınlığındaysa 2 dakika ekle.",
+    "Pişmesini kontrol et: Etin en kalın yerine parmağınla bas; yaylanıyorsa orta pişmiştir, ortası pembe kalır (63 °C). Çok yumuşaksa 1–2 dakika daha tut. Pembe istemiyorsan 2 dakika ekle.",
+    "Dinlendir: Eti tahtaya al, üstünü örtmeden 3 dakika beklet; suyu etin içine dağılır. O arada {roka} rokayı yıka, kurula, {limon} limonun suyu ve {zeytinyagi:2} zeytinyağıyla karıştırıp tabağa yay.",
+    "Dilimle: Etin çizgilerinin hangi yöne gittiğine bak, bıçağı onlara dik tutup 1 cm'lik dilimler kes; böyle kesilen lif kısa kalır, çiğnemesi kolay olur. Dilimleri rokanın üstüne diz, tahtada kalan et suyunu üstüne dök."
+  ],
+  "puf": [
+    "Antrikotun yağı hazneye damlayıp duman yapabilir. Önceden sepetin altındaki hazneye iki kaşık su koy; damlayan yağ yanmaz.",
+    "Kenardaki yağ şeridini kesip atma, eti yumuşak tutan odur. Et kıvrılıyorsa şeride 3 cm arayla çentik at.",
+    "Et gri kaldıysa yüzü ıslaktı ya da sepet soğuktu. Kâğıt havluyla kurulayıp 1 dakika daha pişir, rengi toparlar.",
+    "Artan eti dilimlemeden kapaklı kapta dolaba koy, 3 gün içinde ye. Yeniden kızartma, sertleşir; ince dilimleyip soğuk hâliyle salataya kat."
   ]
 }

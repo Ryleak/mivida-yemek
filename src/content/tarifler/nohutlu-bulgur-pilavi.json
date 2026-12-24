@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu bulgur pilavı",
-  "ozet": "Yanına yoğurt yeter.",
-  "sure": 25,
+  "ozet": "Salçalı, tek tencerede pişen doyurucu pilav.",
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bulgur",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Soğanı ince doğra.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir, salçayı ekle, 1 dakika karıştır.",
-    "Bulguru ekle, 2 dakika çevir.",
-    "Nohudu, 400 ml sıcak suyu ve tuzu ekle.",
-    "Kaynayınca kapağı kapat, en kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, kapağın altına kâğıt havlu koyup 5 dakika demlendir."
+    "Soğanı doğra: {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küpler hâlinde kes. Pilavın içinde görünmesin, eriyip tat versin.",
+    "Soğanı yumuşat: 22–24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve soğanı koy, 4 dakika, kenarları şeffaflaşana kadar karıştır. Kızarmasını bekleme, bu pilavda tatlı ve yumuşak kalsın.",
+    "Nohudu süz: Soğan yumuşarken {haslanmis-nohut} haşlanmış nohudu süzgece dök, köpüğü bitene kadar soğuk suyla durula ve süzülmeye bırak. Su ısıtıcısında {su:500} su kaynat; soğuk su konursa bulgur geç ve düzensiz pişer.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını soğana ekle, tencerenin dibine yayarak 1 dakika çevir. Rengi koyulaşıp yağ kızarınca çiğ kokusu gitmiştir.",
+    "Bulguru çevir: {bulgur} pilavlık bulguru ekle; yıkaman ya da ıslatman gerekmez. 1 dakika karıştır, her tane salçalı yağa bulansın.",
+    "Nohudu ve suyu ekle: Nohudu, kaynayan suyu, {tuz:4} tuzu ve {karabiber:0.5} karabiberi koy, bir kez karıştır. Nohut konserveden geldiği için tuzu az tuttuk; suyun tadına bak, çorba tuzunda olmalı.",
+    "Kapalı pişir: Fokurdayınca kapağı kapat, ateşi en kısığa al, 12 dakika hiç açmadan pişir. Sonunda bulgurun yüzünde delikler açılmış, su kalmamış olmalı. Kaşığı dibine daldırıp bak; su varsa 2 dakika daha tut.",
+    "Demle ve kabart: Ocağı kapat, kapağın altına kâğıt havlu ser, 8 dakika beklet. Bu süre pişmenin parçasıdır, atlarsan üstü ıslak, ortası diri kalır. Çatalla kenardan kabart, nohutlar ezilmesin. Kâseye bastırıp tabağa ters çevirirsen düzgün durur."
+  ],
+  "puf": [
+    "Pilavlık, yani iri bulgur kullan. Köftelik ince bulgur aynı suda lapa olur.",
+    "Pilav sulu kaldıysa kapağı aç, en kısık ateşte 2–3 dakika kurut, sonra yeniden demle. Karıştırma; karıştırdıkça taneler ezilir, birbirine yapışır.",
+    "Kapağı yarıda açma. Bulguru pişiren şey içerideki buhardır; her açışta 2 dakika geri gidersin.",
+    "Kapaklı kapta dolapta 2 gün durur. Bir iki kaşık su serpip kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

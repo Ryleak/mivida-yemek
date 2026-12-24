@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle edamame.",
-  "sure": 10,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Üstüne limon suyu, zeytinyağı ve pul biber gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; edamameyi ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Suyu ocağa koy: Küçük tencereye {su:750} su ve {tuz:4} tuz koy, kapağını kapatıp yüksek ateşte kaynat; 5 dakikada kaynar. Su ısınırken pancarı rendeleyeceksin.",
+    "Pancarı beklemeye al: Eldiven tak, {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisiyle karıştır, kâsede beklet. 10 dakikada sertliği kırılır, suyu nar ekşisiyle birleşip sos olur.",
+    "Edamameyi haşla: {edamame} iç edamameyi dondurucudan çıkar, çözdürmeden kaynayan suya at. Su yeniden kaynayınca ateşi ortaya al, kapağı açık 4–5 dakika haşla. Bir taneyi soğutup ısır: çıtır değil, içi kestane gibi yumuşak ve sıcak olmalı. Diriyse 1 dakika daha tut.",
+    "Rokayı kurut, elmayı kes: Edamame haşlanırken {roka} rokayı yıka, kâğıt havluda kurut. {elma} elmayı kabuğuyla ince dilimle, sonra kibrit çöpü gibi çubuk kes. Çubukları {limon-suyu:3} limon suyuyla karıştır ki kararmasın.",
+    "Edamameyi tatlandır: Süzgece dök, 10 saniye soğuk su tut; rengi parlak yeşil kalır ama içi ılık olur. Suyunu silkele. {zeytinyagi} zeytinyağı, {limon-suyu:7} limon suyu, {pul-biber} pul biber ve {tuz:1} tuzla hemen karıştır. Ilık tane sosu çeker, soğuğunda sos dibe akar.",
+    "Kâseyi kur: Rokayı kâsenin yarısına, pancarı öbür yarısına koy. Edamameyi ortaya, sosuyla birlikte dök. Elmayı üstüne dağıt, {ceviz} cevizi elinle iri kırıp serp. Yerken alttan üste karıştır; roka pancarın sosunu alsın."
+  ],
+  "puf": [
+    "Kabuklu edamame aldıysan haşladıktan sonra taneleri parmağınla sıkıp çıkar, kabuk yenmez. Kabuklu paketin yarısı kabuktur, miktarı buna göre ayarla.",
+    "Donuk edamameyi çiğ yeme; pakette hazır yenir yazmıyorsa mutlaka kaynar suda haşla.",
+    "Haşlama suyunu tuzlamak boşuna değildir. Tane kalın zarlıdır, sonradan atılan tuz yüzeyde kalır.",
+    "Saklama: Haşlanmış edamame soslanmadan, kapaklı kapta dolapta 3 gün durur. Roka ve elmayı yiyeceğin zaman hazırla."
   ]
 }

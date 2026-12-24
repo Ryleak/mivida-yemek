@@ -4,6 +4,8 @@
   "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -23,12 +25,18 @@
     }
   ],
   "adimlar": [
-    "Butları kâğıt havluyla kurula. Kalın yerlerine bıçakla 2-3 çizik at; ısı içine işler.",
-    "Yağ, toz biber, sarımsak tozu, tuz ve karabiberle ov. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
-    "Airfryer'ı 190 derecede ısıt. Butları derisi altta tek sıra diz.",
-    "15 dakika pişir, çevir, 12 dakika daha pişir.",
-    "En kalın yeri kemiğe kadar kes: akan su berrak, et kemiğe yakın yerde de beyaz olmalı. Termometren varsa 74 derece."
+    "Budu hazırla: {tavuk-but} kemikli, derili tavuk budunu dolaptan pişirmeden hemen önce çıkar, yıkama. Kâğıt havluyla derinin üstünü ve altını kurula; ıslak deri çıtır olmaz. Kenarlardan sarkan fazla deriyi kes, yanıp duman yapar.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır, budu bu sırada çizip baharatlarsın. Kemikli but kalındır; soğuk cihazda dışı kurur, içi geri kalır.",
+    "Çizik at: Etin deri olmayan yüzünde, en kalın yere kemiğe kadar inen 2–3 çizik at. Kemiğin dibi en geç pişen yerdir, ısı çizikten içeri girer. Derili yüzü çizme; suyu oradan akar.",
+    "Baharatla ov: {zeytinyagi} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {tuz:5} tuzu ve {karabiber:1} karabiberi karıştır. Yarısını çiziklerin içine ve derinin altına, kalanını derinin üstüne sür. Bekletmen gerekmez; vaktin varsa airfryer'ı açmadan önce baharatlayıp üstü açık, dolapta 2 saat tut; deri kurur. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Derisi altta başla: Butları sepete derili yüzü altta, birbirine değmeden koy. 190 derecede 12 dakika pişir. Etli yüz beyazlaşıp renk almaya, sepetin altına yağ akmaya başlar.",
+    "Çevir, deriyi kızart: Maşayla çevir, deri üste gelsin ve bitene kadar üstte kalsın. 12–14 dakika daha pişir. Deri koyu altın rengi, gergin ve kuru olmalı. Deri erken koyulaşırsa ısıyı 170 dereceye indir, süreyi kısaltma.",
+    "Kontrol et, dinlendir: En kalın yeri kemiğin yanından kes; akan su berrak, kemiğe yapışık et de beyaz olmalı. Termometreyi kemiğe değdirmeden batır, en az 74 °C göstermeli. Pembeyse 4 dakika daha tut. Butları derisi üstte tabağa al, üstünü örtmeden 3 dakika dinlendir; suyu ete geri döner, deri yumuşamaz."
   ],
-  "alet": "airfryer",
-  "bulasik": 1
+  "puf": [
+    "Kalçasıyla birlikte satılan iri but 5 dakika fazla ister. Kemik eklem yerinde kolayca oynuyorsa pişmiştir.",
+    "But 74 derecede güvenlidir ama 80–85 derecede daha yumuşak olur; içindeki kirişler ancak o zaman çözülür. Birkaç dakika uzatmaktan korkma.",
+    "Kemiğin çevresindeki koyu kırmızılık çoğu zaman kemik iliğinin rengidir. Emin olmak için etin suyuna ve termometreye bak.",
+    "Saklama: Soğuyunca en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 170 derecede 8 dakikada, ortası dumanı tütene kadar ısıt."
+  ]
 }

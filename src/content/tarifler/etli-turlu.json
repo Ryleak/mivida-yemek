@@ -1,9 +1,10 @@
 {
   "ad": "Etli türlü",
   "ozet": "Mevsim sebzesiyle tek tencere.",
-  "sure": 75,
+  "sure": 95,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kusbasi",
@@ -43,9 +44,18 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, tencerede yağla yüksek ateşte 8 dakika kızart. Soğanı ekle, 3 dakika çevir.",
-    "2 su bardağı sıcak su koy, kapağı kapat, kısık ateşte 30 dakika pişir.",
-    "Sebzeleri iri doğra. Önce fasulyeyi ve patatesi, tuzla birlikte ekle, 12 dakika pişir.",
-    "Patlıcanı, kabağı, biberi ve domatesi koy, karıştırmadan 18 dakika daha pişir. Sebzeler yumuşak, et bıçaksız bölünür olmalı."
+    "Eti ve soğanı hazırla: {kusbasi} kuşbaşı eti dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula; ıslak et kızarmaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. {sogan} soğanı soyup 1 cm'lik küp doğra. Öbür sebzeler et pişerken doğranacak.",
+    "Eti kızart: 28 cm'lik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Eti tek sıra yay, 3 dakika oynatma. Altı kahverengi olunca çevir, 5 dakika daha her yanını kızart. Soğanı ekle, 3 dakika karıştır.",
+    "Eti yumuşat: {su:400} sıcak suyu dök, dipteki tortuyu tahta kaşıkla kazı. Kaynayınca kapağı kapat, kısık ateşte 40 dakika pişir. Sebze sonradan girecek; baştan girerse et yumuşayana kadar püreye döner.",
+    "Sert sebzeyi doğra: Et pişerken {taze-fasulye} taze fasulyenin uçlarını ve yan kılçıklarını sıyır, 4 cm boyunda kır. {patates} patatesi soyup 3 cm'lik parçalara böl, kararmasın diye soğuk suda tut. {domates} domatesi soy, 2 cm'lik küp doğra.",
+    "Yumuşak sebzeyi doğra: {biber} yeşil biberin çekirdeğini çıkar, 3 cm boyunda kes. {kabak} kabağı kabuğuyla 3 cm'lik kalın yarım ay yap. {patlican} patlıcanı alacalı soyup 3 cm'lik küp doğra; bunu en sona bırak, kesilince kararır.",
+    "Sert sebzeyi önce pişir: Fasulyeyi ve süzdüğün patatesi etin üstüne koy, {tuz:9} tuz ve {karabiber:1} karabiber serp. Kapağı kapat, kısık-orta ateşte 12 dakika pişir. Bıçak patatese girmeye başlamalı ama ortası diri kalmalı.",
+    "Yumuşak sebzeyi üste diz: Sırayla patlıcanı, kabağı, biberi ve en üste domatesi yay. Karıştırma; domatesin suyu aşağı süzülürken hepsini pişirir. Kapağı kapat, kısık ateşte 20 dakika pişir. Tencereyi iki kez kulplarından tutup hafifçe salla.",
+    "Kontrol et, dinlendir: Patlıcan kaşıkla kesilecek kadar yumuşak ve içi saydam, et çatalla bölünür olmalı. Suyu fazlaysa kapağı açıp orta ateşte 3 dakika kaynat. Ocağı kapat, 5 dakika beklet. Geniş kaşıkla dipten alıp tabağa koy ki sebzeler ezilmesin."
+  ],
+  "puf": [
+    "Sebzeyi iri tut. 3 cm'lik parça biçimini korur; küçük doğrarsan kabak ve domates erir, türlü çorbaya döner.",
+    "Patlıcanın ortası beyaz ve süngerimsi kaldıysa çiğdir. Suyun altına it, kapağı kapalı 5 dakika daha pişir.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Yeniden ısıtırken karıştırmadan, kısık ateşte dumanı tütene kadar beklet."
   ]
 }

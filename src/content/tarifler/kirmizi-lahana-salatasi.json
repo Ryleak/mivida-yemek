@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "kirmizi-lahana",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Lahananın dış yapraklarını ve sert sapını at. Kalanı bıçakla incecik doğra.",
-    "Bir tutam tuzla avucunla 2 dakika ov; yumuşar, rengi canlanır.",
-    "Havucu rendele.",
-    "Lahana ve havucu limon suyu ve yağla karıştır.",
-    "10 dakika beklet; lahana limonu çekip yumuşar. Dolapta 3 gün durur."
+    "Lahanayı hazırla: {kirmizi-lahana} kırmızı lahananın solmuş dış yaprağını at, kalanını akan suda yıka, kurula. Kesik yüzünü tahtaya oturt, sallanmasın. Ortadaki beyaz, sert sapı üçgen keserek çıkar; o kısım ne kadar ovsan da yumuşamaz.",
+    "İncecik doğra: Büyük, keskin bir bıçakla 2 milim eninde teller hâlinde doğra. Parmak uçlarını içe kıvır, bıçak boğumuna yaslansın. Kalın doğranan lahana ağızda lastik gibi kalır; bıçakla zorlanıyorsan rendenin dilimleme yüzünü kullan.",
+    "Tuzla ov: Lahanayı geniş, derin bir kaba al, {tuz:3} tuzu serp. Avuçlarınla sıkıp bırakarak 2 dakika ov. Hacmi üçte bir azalmalı, parlamalı ve elinde bükülmeli. Elin boyanmasın istersen eldiven tak; boya sabunla çıkar.",
+    "Havucu rendele: {havuc} havucu yıka, kabuğunu soy, rendenin iri gözüyle rendele. Lahana bu sırada tuzla yumuşamayı sürdürür. Havuç kolay su saldığı için tuzla ovulmaz, sonradan katılır.",
+    "Limonla renklendir: {limon} limonu sık, çekirdeğini ayır, suyunu lahananın üstüne gezdir ve 20 saniye çevir. Mor renk birden parlak pembeye döner; ekşi, lahananın boyasını değiştirir ve sertliğini kırar.",
+    "Yağla bitir: Havucu ve {zeytinyagi} zeytinyağını ekle, iki kaşıkla alttan üste 5–6 kez karıştır. Yağ limondan sonra girer, yoksa limon yaprağa işlemez. Bir tel tat; tuz ovarken girdiği için çoğu zaman yenisi gerekmez. Üç kâseye paylaştır, dibindeki suyuyla ye."
+  ],
+  "puf": [
+    "Hemen yenir ama 10 dakika bekleyince daha yumuşak olur. Akşam yemeği için öğleden yapmak en iyisidir.",
+    "Lahana sert kaldıysa yeterli ovulmamıştır. Limonlu hâliyle 1 dakika daha ov, sonra 10 dakika dolapta tut.",
+    "Rengi mavimsi mora döndüyse ekşisi az kalmıştır. Limonun sıkılmış kabuğunu bir kez daha sık, birkaç damla rengi geri getirir.",
+    "Saklama: Kapaklı cam kapta dolapta 3 gün durur, ertesi gün tadı daha iyidir. Plastik kabı boyar, cam kullan."
   ]
 }

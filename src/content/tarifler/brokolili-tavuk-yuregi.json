@@ -1,7 +1,7 @@
 {
   "ad": "Brokolili soyalı tavuk yüreği",
   "ozet": "Susamlı, bol soslu, pilavsız doyurur.",
-  "sure": 15,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Yüreklerin üstündeki yağı ve damarı kes, boyuna ikiye böl, yıkamadan kurula. Bıçağı ve tahtayı sıcak köpüklü suyla yıka.",
-    "Brokoliyi küçük çiçeklere ayır, zencefili ve sarımsağı rendele. Soya sosunu, balı ve 2 kaşık suyu karıştır.",
-    "Tavayı yüksek ateşte ısıt, yağla yürekleri tek sıra koy, 5 dakika çevirerek kızart.",
-    "Brokoliyi ve 50 ml suyu ekle, kapağı kapat, 3 dakika buharda pişir. Kapağı aç; yüreğin içinde pembelik kalmamış olmalı.",
-    "Zencefili, sarımsağı ve sosu dök, 1 dakika, sos parlayana kadar çevir. Susam serp; soya sosu tuzludur, tuz ekleme."
+    "Brokoliyi ve sosu hazırla: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır; sapını soyup yarım santim dilimle, o da yenir. {zencefil} zencefili kaşık kenarıyla soyup rendele, {sarimsak} sarımsağı ez. Bir kâsede {soya-sosu} soya sosunu, {bal} balı ve {su:30} suyu karıştır.",
+    "Yürekleri temizle: {tavuk-yurek} tavuk yüreğini dolaptan şimdi çıkar, yıkama. Her birinin geniş ucundaki beyaz renkli yağ şapkasını ve damar borusunu kes, boyuna ikiye böl. İçinde pıhtı varsa kâğıt havluyla silerek al. Yarımları kâğıt havluya yayıp bastırarak kurula.",
+    "Tezgâhı temizle, tavayı kızdır: Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka. 28 cm'lik kapaklı tavayı boşken orta-yüksek ateşte 2 dakika ısıt, bir damla su yuvarlanıp kaçsın. {zeytinyagi} zeytinyağını koy, tabana yay; yağ dalgalansın.",
+    "Yürekleri kızart: Yürekleri kesik yüzü altta, tek sıra diz, 2 dakika oynatma. Kesik yüz kahverengi olunca karıştır, 3 dakika daha çevirerek pişir. Yarımlar kıvrılır ve küçülür. Tavada su çıkarsa ateşi yükselt, uçsun; suda kalan yürek gri ve sert olur.",
+    "Brokoliyi buharla: Brokoliyi yüreklerin üstüne yay, {su:50} sıcak suyu tavanın kenarından dök, kapağı hemen kapat. Orta ateşte 3 dakika tut. Brokoli parlak yeşil olmalı, sapına çatal hafif dirençle girmeli.",
+    "Yüreği kontrol et: Kapağı aç, en kalın yarımı ortadan kes. İçi kahverengi, suyu berrak olmalı; pembelik ya da kan görürsen 1–2 dakika daha çevir (74 °C). Tavada kalan suyu bu sırada uçur, yoksa sos tutunmaz.",
+    "Sosla bitir: Zencefili ve sarımsağı at, 30 saniye kokusu çıkana kadar karıştır. Sosu dök, 1 dakika çevir; brokolinin üstü parlayınca ocağı kapat. {susam} susamı serp. Soya sosu tuzludur, tuz ekleme. İki tabağa böl, tavada kalan sosu üstüne kaşıkla."
+  ],
+  "puf": [
+    "Yürek kas etidir. Birkaç dakika fazla kalırsa lastikleşir; içindeki pembelik gittiği an sosa geç.",
+    "Yüreğin ucundaki yağı kesmezsen tavada sıçrar, ağızda yağlı bir tabaka bırakır. Temizleme bu yemeğin en uzun işidir, aceleye getirme.",
+    "Brokoli küçük doğranırsa buharda dağılır, iri kalırsa sapı çiğ kalır. Sap kalınsa çiçeği ortadan ikiye yar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt; brokoli biraz daha yumuşar."
   ]
 }

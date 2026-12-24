@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Donuk kanatları bir gece dolapta çözdür, iyice kurula, tuzla.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Kanatları tek sıra diz, 12 dakika pişir, çevir, 11 dakika daha pişir.",
-    "Kemiğe yakın yeri kes: pembe kalmasın. Tereyağını erit, acı sosla karıştır, kanatları kapta bununla çevir.",
-    "Yoğurdu sarımsak tozu ve tuzla karıştır. Kereviz sapı ve yoğurtla ye."
+    "Kanatları çözdür: {donuk-tavuk-kanat} donuk tavuk kanadını bir gece önceden derin bir kaba koyup dolapta çözdür. Unuttuysan ağzı kapalı poşette, yarım saatte bir değiştirdiğin soğuk suda 1,5–2 saatte çözülür. Bu bekleme süreye dahil değildir. Donuk kanat sepette haşlanır, kemiğinin dibi çiğ kalır.",
+    "Kurula, tuzla: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştırmaya başla. Kanatları dolaptan çıkar, yıkama. Biriken suyu dök, kanatları kâğıt havluya yay, üstten de bastır; havlu kuru kalana kadar yinele. {tuz:3} tuzu her yanına serp. Tahtayı, tezgâhı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Kanatları derili, kalın yanları altta olarak sepete tek sıra diz, aralarında parmak ucu kadar boşluk kalsın. Yağ sürme, derinin yağı yeter. 200 derecede 12 dakika pişir. Sığmıyorsa iki seferde pişir; üst üste duran kanat yumuşak kalır.",
+    "Yoğurdu ve kerevizi hazırla: {yogurt} yoğurdu {sarimsak-tozu} sarımsak tozu ve {tuz:0.5} tuzla çırp, dolaba koy; bekledikçe sarımsak yumuşar. {kereviz-sapi} kereviz sapını yıka, sırtındaki kalın lifleri bıçakla çekip al, 8 cm'lik çubuklara böl.",
+    "Çevir, bitir: Kanatları maşayla çevir, 10–11 dakika daha pişir. Deri koyu altın rengi ve kabarcıklı olmalı. En kalın kanadı kemiğe kadar kes; kemik dibindeki et beyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut.",
+    "Sosu bağla: Son 3 dakikada {tereyagi} tereyağını küçük bir kapta, kısık ateşte erit; köpürtme. Ocaktan al, {aci-sos} acı sosu ince ince dökerek çırp. Turuncu, parlak ve tek renk olunca hazırdır. Ateşte kaynatırsan yağı ayrılır, üstte yüzer.",
+    "Sosla, sun: Kanatları geniş bir kaba al, sosu dök, kabı sallayarak 20 saniye çevir; her parça parlasın. Hemen tabağa diz, yanına sarımsaklı yoğurdu ve kereviz çubuklarını koy. Bekleme, sosun suyu birkaç dakikada deriyi yumuşatır."
+  ],
+  "puf": [
+    "Sosu pişerken sürme. Acı sosun sirkesi ve biberi 200 derecede yanar, genzi yakan bir duman çıkarır.",
+    "Sos ayrıldıysa bir çay kaşığı sıcak su ekleyip hızla çırp, yeniden birleşir.",
+    "Acı sosların gücü markaya göre değişir. İlk kez kullanıyorsan yarısını tereyağına kat, tat, sonra kalanını ekle.",
+    "Saklama: Soslanmamış kanat kapaklı kapta dolapta 3 gün durur. Airfryer'da 180 derecede 5–6 dakikada yeniden çıtırlaşır, sosu ondan sonra dök."
   ]
 }

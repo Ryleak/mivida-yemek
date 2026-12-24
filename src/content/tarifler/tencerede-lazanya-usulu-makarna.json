@@ -1,9 +1,10 @@
 {
   "ad": "Tencerede lazanya usulü makarna",
   "ozet": "Kat kat dizmeden, labneli ve mozzarellalı.",
-  "sure": 29,
+  "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince kıy, ısıtıcıda su kaynat. Tencerede yağla kıymayı 5 dakika kızart, soğanı ekle, 2 dakika çevir.",
-    "Domatesi, kekiği, tuzu ve 350 ml kaynar suyu dök, karıştırıp kaynat.",
-    "Geniş kesim makarnayı ekle, sıvının altına bastır. Kapağı aralık, 12 dakika, arada dibinden karıştırarak pişir. Kurursa az su kat.",
-    "Kıymada pembelik kalmadığını, makarnanın yumuşadığını gör. Labneyi kaşıkla yer yer bırak, mozzarellayı parçala.",
-    "Ocağı kapat, kapağı ört, peynir eriyene kadar 3 dakika beklet."
+    "Hazırlık yap: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {mozzarella} mozzarellayı elinle küçük parçalara ayır, suluysa kâğıt havluya koy. {labne} labneyi dolaptan çıkar ki ılınsın. Isıtıcıda su kaynat.",
+    "Kıymayı kızart: 26–28 cm'lik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp dibe yay, 2 dakika dokunma. Ufalayarak 5 dakika daha çevir; suyu uçsun, yer yer kahverengileşsin.",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı ekle. 3–4 dakika, kenarları şeffaflaşana kadar karıştır. Soğanın suyu dipteki tortuyu gevşetir, tahta kaşıkla kazı; sosun koyu tadı oradan gelir.",
+    "Sosu kur: {domates-konserve} domates konservesini suyuyla dök, taneler bütünse kaşıkla ez. {kekik} kekiği, {tuz:4} tuzu, {karabiber:1} karabiberi ve {su:350} kaynar suyu ekle, karıştır. Orta-yüksek ateşte kaynat. Sulu görünmesi doğru; makarna bu suyu içecek.",
+    "Makarnayı pişir: {makarna} makarnayı ekle; geniş kesim ya da kırılmış lazanya yaprağı en iyi sonucu verir. Kaşıkla sıvının altına bastır. Kapağı aralık, orta ateşte 12 dakika pişir, 2–3 dakikada bir dibinden karıştır. Dip kurursa yarım çay bardağı sıcak su kat.",
+    "Kıvamını denetle: Bir makarna ısır; ortası yumuşamış ama dağılmamış olmalı. İri bir kıyma parçasını böl, pembelik kalmamalı (71 °C). Sos kaşıktan ağır ağır akmalı. Suluysa kapağı aç, 2 dakika kaynat; peynir sulu sosun içine batar.",
+    "Peynirleri bırak: Ateşi en kısığa al. Labneyi kaşık kaşık, aralıklı yerlere koy, karıştırma; beyaz adacıklar lazanyanın kremalı katı yerine geçer. Mozzarellayı üstüne dağıt, kapağı kapat, 1 dakika tut.",
+    "Erit ve dinlendir: Ocağı kapat, kapağı açmadan 3 dakika beklet. Mozzarella eriyip iplenmeli, sos toparlanmalı. Geniş kaşıkla dipten kaldırarak tabağa al; her tabağa labneli bir parça düşsün."
+  ],
+  "puf": [
+    "Tek tencerede en sık hata karıştırmayı unutmaktır. Geniş makarnalar üst üste yapışır, aralarına su girmez ve ortası çiğ kalır.",
+    "Labneyi kaynayan sosa karıştırırsan pütürlenir. Ocak kısıkken üstte bırakmak hem kesilmeyi hem renginin kaybolmasını önler.",
+    "Domates ekşi geldiyse sosu makarnadan önce 5 dakika fazla kaynat; ekşisi yumuşar.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Makarna sosu içtiği için yarım çay bardağı suyla, dumanı tütene kadar ısıt."
   ]
 }

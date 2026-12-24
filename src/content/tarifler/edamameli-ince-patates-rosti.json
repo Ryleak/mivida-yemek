@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve edamame.",
-  "sure": 22,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Röştiyi tabağa al, edamameyi üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Edamameyi buharda pişir: Isıtıcıda su kaynat. {edamame} edamameyi çözdürmeden 22–24 cm'lik kapaklı, yapışmaz tavaya koy, {su:100} kaynar suyu ekle. Kapağı kapat, orta ateşte 5 dakika pişir; bir taneyi ısır, dişe gelen ama yumuşak olmalı. Kabuklu aldıysan pişince taneleri çıkar, kabuğu yenmez.",
+    "Patatesi rendele ve sık: Edamame pişerken {patates} patatesi ve {sogan} soğanı soy, rendenin iri gözünde rendele. İkisini temiz bir mutfak bezine topla, lavabonun üstünde burarak 1 dakika sık. Damlalar seyrekleşince dur. Sulu patates kızarmaz, haşlanır; bekleyen patates de kararır, oyalanma.",
+    "Edamameyi kızart: Kapağı aç, tavadaki su uçana kadar bekle. {zeytinyagi:3} zeytinyağını ekle, 2 dakika çevir; tanelerde yer yer kahverengi benek çıkar. {pul-biber} pul biberi ve {tuz:0.5} tuzu at, 30 saniye karıştır. Kâseye al, {limon-suyu} limon suyunu gezdir, üstünü kapat.",
+    "Tavayı hazırla: Tavayı kâğıt havluyla sil, yanık biber kalmasın. Orta ateşe geri koy, 1 dakika ısıt, {zeytinyagi:3} zeytinyağını tabana yay. Bu sırada patatesi {tuz:1.5} tuzla karıştır. Tuzu şimdi at; erken atarsan patates yeniden sulanır.",
+    "Röştinin altını kızart: Patatesi tavaya boşalt, 17–18 cm çapında, 1 cm'den ince bir daire yap ve spatulayla sıkıca bastır. Dağılan telleri kenardan içeri it. Orta ateşte 7 dakika dokunma. Kenarı altın rengi olup tavayı sallayınca tek parça kayıyorsa hazırdır.",
+    "Ters çevir: Röştiyi düz bir tabağa kaydır, ikinci tabağı üstüne kapat ve ikisini birlikte ters çevir. Tavaya {zeytinyagi:3} zeytinyağını koy, röştiyi pişmemiş yüzü alta gelecek biçimde geri kaydır. 5–6 dakika daha pişir. Çatal ortasına zorlanmadan girmeli, ısırınca çiğ patates tadı kalmamalı.",
+    "Yoğurdu karıştır: Röşti pişerken {dereotu} dereotunu ince kıy, {yogurt} yoğurt ve {tuz:0.5} tuzla küçük bir kâsede çırp. Dolaptan yeni çıkmış soğuk yoğurt sıcak patatesin yanında iyi gider, ısıtma.",
+    "Tabağa al: Röştiyi tabağa kaydır. Edamame soğuduysa sıcak tavada 1 dakika çevirip röştinin üstüne dök. Yoğurdu üstüne değil yanına koy; çıtır yüz ıslanınca birkaç dakikada yumuşar."
+  ],
+  "puf": [
+    "Röşti çevirirken kırıldıysa parçaları tavada yan yana getir, spatulayla bastır. Patatesin nişastası pişerken yeniden yapıştırır.",
+    "Rendelenmiş patatesi suyla yıkama. Teller nişastası sayesinde bir arada durur, yıkanan patates dağılır.",
+    "Altı erken kararıyorsa ateş yüksektir; kısık-orta ateşe in ve 2 dakika uzat. Dışı yanık, içi çiğ kalması en sık hatadır.",
+    "Saklama: Edamame kapaklı kapta dolapta 3 gün, röşti 1 gün durur. Röştiyi yağsız tavada orta ateşte yüzü 3 dakika ısıt, yeniden çıtırlaşır."
   ]
 }

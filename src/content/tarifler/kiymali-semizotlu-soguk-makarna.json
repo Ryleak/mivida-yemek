@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve kıyma.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Kıymayı üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Suyu ve makarnayı koy: {su:600} suyu ısıtıcıda kaynatıp tencereye al, {tuz:6} tuzla yüksek ateşte yeniden fokurdat. {tam-bugday-makarna} tam buğday makarnayı at, ilk dakikada iki üç kez karıştır. Orta-yüksek ateşte, kapağı açık, paketin söylediği süre kadar (9–10 dakika) kaynasın.",
+    "Semizotunu ve domatesi hazırla: {semizotu} semizotunun kalın gövdesini at, yaprakları soğuk suda üç kez çalkala; her seferinde yaprağı sudan kaldır, suyu öyle dök. Kâğıt havluyla kurula. {domates} domatesi 1 cm'lik küp doğra, suyunu tahtada bırak.",
+    "Yoğurdu çırp: Geniş kapta {yogurt} yoğurdu {tuz:0.5} tuz ve ince kıydığın {feslegen} fesleğenle çırp, dolaba koy. Kıyma sıcak gelecek; yoğurt soğuk olursa aradaki fark hoş olur ve yoğurt kesilmez.",
+    "Kıymayı kızart: Makarnanın bitmesine 3 dakika kala 26 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan bu anda çıkar, tavaya yassı bir parça hâlinde bastır ve 2 dakika dokunma; altı kahverengi kabuk tutsun. Bu arada elini sabunla yıka.",
+    "Ufala ve kavur: Spatulanın kenarıyla kıymayı bezelye boyunda parçala, 4–5 dakika çevirerek kavur. Saldığı su çekilmeli, tavadan cızırtı gelmeli. {kimyon} kimyon, {karabiber} karabiber ve {tuz:1} tuzu at, 30 saniye daha çevir. İçinde pembe yer kalmasın (71 °C).",
+    "Makarnayı soğut: Kıyma kavrulurken makarnayı süz, soğuk suyun altında 30 saniye karıştırarak serinlet. Süzgeci silkele; dipte kalan su yoğurdu ayrana çevirir.",
+    "Kur ve ye: Kıymayı ocaktan alıp 2 dakika ılıt. Makarnayı yoğurtlu kapta bula, domatesi ve semizotunu ekleyip bir iki kez çevir, tabağa al. Kıymayı üstüne serp, karıştırmadan sofraya koy; çatalı dibe daldırarak ye."
+  ],
+  "puf": [
+    "Kıyma tavada su saldıysa tava soğuktu ya da kıyma baştan karıştırıldı. Ateşi yükselt, suyu çekene kadar bekle; sonra yeniden kızarır.",
+    "Yağsız kıyma çabuk kurur. Suyu çekilip cızırdadıktan sonra bir dakikadan çok tutma, yoksa kum gibi olur.",
+    "Tuzu kıymaya sonda koy. Baştan tuzlanan kıyma suyunu bırakır, kabuk tutmaz.",
+    "Artan kıyma ayrı kapta dolapta 3 gün durur. Isıtırken bir kaşık su kat, dumanı tütene kadar çevir; yoğurtlu makarnayla birlikte ısıtma."
   ]
 }

@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerlerin yağını ve damarını ayıkla, ikiye böl, çok iyi kurula; ıslak ciğer yağ sıçratır.",
-    "Soğanı yarım ay, biberi iri doğra. Tavada yağın yarısıyla 5 dakika çevir, tabağa al.",
-    "Kalan yağı yüksek ateşte ısıt, ciğeri tek sıra 3 dakika kızart, çevir, 3-4 dakika daha pişir.",
-    "Sebzeyi, kimyonu, pul biberi ve tuzu ekle, 1 dakika çevir. Tavuk ciğeri tam pişmeli: kesince içi pembe olmamalı. Maydanozla ye."
+    "Sebzeyi doğra: {sogan} soğanı soy, ikiye böl, yarım santim kalınlığında yarım ay kes. {biber} yeşil biberi yıka, çekirdeğini ayır, 2 cm'lik parçalar doğra. {maydanoz} maydanozu yıka, kurula, kalın sapını at, ince kıy; en sonda serpilecek.",
+    "Soğanı yumuşat: 28 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt, {zeytinyagi:5} zeytinyağını, soğanı ve biberi koy. 5 dakika, dakikada bir çevir; soğanın kenarı şeffaflaşıp hafif sararsın. Tabağa al.",
+    "Ciğeri ayıkla: Soğan pişerken {tavuk-cigeri} tavuk ciğerini dolaptan çıkar, yıkama. Üstündeki beyaz damarı, yağı ve varsa yeşil lekeli yeri kes at; yeşil yer safradır, acıdır. İki lobu ayır, irisini 3 cm'lik parçalara böl.",
+    "Kurula: Ciğeri iki kat kâğıt havlu arasında bastırarak kurula. Islak ciğer yağı sıçratır ve kızarmak yerine boz renkte haşlanır. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Ciğeri kızart: Ateşi yükseğe çıkar, {zeytinyagi:7} zeytinyağını koy; 20 saniyede dalgalanır. Ciğeri tavanın uzak ucundan başlayarak tek sıra diz, sıçramaya karşı elini çabuk çek. 3 dakika dokunma, altı kahverengi kabuk tutsun. Maşayla çevir, orta-yüksek ateşte 3 dakika daha pişir.",
+    "Kesip bak: En iri parçayı ortadan kes. İçi açık kahverengi olmalı, pembe yer kalmamalı, kanlı su akmamalı (74 °C). Pembeyse 1 dakika daha tut, sonra yeniden bak. Tavuk ciğeri ortası pembe yenmez, ama pişince de hemen ocaktan alınır.",
+    "Baharatla bitir: Soğanı ve biberi geri koy, {kimyon} kimyon, {pul-biber} pul biber ve {tuz:3} tuz serp. 1 dakika çevir, baharatın kokusu çıkınca ocağı kapat. İki tabağa böl, maydanozu üstüne serp, bekletmeden ye."
+  ],
+  "puf": [
+    "Ciğeri kayış gibi yapan fazla ateştir. Ortasındaki pembelik gittiği an ocağı kapat, bir dakika fazlası bile fark eder.",
+    "Tuzu sonda at. Baştan tuzlanan ciğer suyunu bırakır, tavada kabuk tutmaz.",
+    "Tava su dolduysa ciğer sıkışmıştır. Yarısını tabağa al, ateşi yükselt, suyu uçunca kalanını geri koy.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, ertesi gün bitir. Dumanı tütene kadar kısa ısıt; uzun ısınan ciğer sertleşir."
   ]
 }

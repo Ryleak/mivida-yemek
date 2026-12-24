@@ -1,9 +1,10 @@
 {
   "ad": "Pekmezli tahinli ekmek",
   "ozet": "Kış enerjisi.",
-  "sure": 5,
+  "sure": 6,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -19,9 +20,16 @@
     }
   ],
   "adimlar": [
-    "Ekmeği tost makinesinde ya da kuru tavada iki yüzü 2'şer dakika kızart.",
-    "Tahin şişesini çalkala; yağı üstte toplanır.",
-    "Tahin ve pekmezi küçük kasede kaşıkla karıştır; koyulaşıp parlak bir krema olur.",
-    "Sıcak ekmeğe sür, hemen ye."
+    "Tahini karıştır: Tahin kavanozunun kapağını aç, dibine kadar kaşıkla çevir. Yağı üstte, koyusu altta toplanır; karıştırmadan alırsan ya yalnız yağ ya da kuru bir macun gelir. Kaşıktan kesintisiz akıyorsa kıvamı yerine gelmiştir.",
+    "Tavayı ısıt: 24 cm'lik tavayı yağsız, orta ateşte 1–2 dakika ısıt. Elini 10 cm üstünde tuttuğunda sıcaklığı açıkça duyuyorsan hazırdır. Ekmeği kuru kızartacağın için duman çıkmasını bekleme, o kadar sıcakta yüzü hemen yanar.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} tam buğday ekmeğini 1,5 cm kalınlığında, bir büyük ya da iki küçük dilim hâlinde tavaya koy. Altını 1,5–2 dakika kızart, spatulayla hafifçe bastır ki her yeri değsin. Altın rengi olunca çevir, öteki yüzü 1–1,5 dakika tut.",
+    "Tahini ve pekmezi karıştır: Ekmek kızarırken küçük bir kâsede {tahin} tahini ve {pekmez} pekmezi kaşıkla 30 saniye çevir. Önce ayrı durur, sonra birden koyulaşıp parlak kahverengi olur. Çok katılaştıysa 1 çay kaşığı ılık su damlat.",
+    "Sür ve ye: Ekmeği tabağa al, yarım dakika beklet; buharı çıksın ki sürdüğün karışım altını ıslatmasın. Karışımı kenardan kenara eşit yay. Dilimi ikiye kes, ekmek çıtır ve ılıkken ye."
+  ],
+  "puf": [
+    "Pekmezi tavaya ya da ocağa koyma. Isınınca çabuk yanar, acılaşır; ekmeğin sıcağı kokusunu çıkarmaya yeter.",
+    "Karışım pürüzlü durursa bozulmamıştır, tahin az su görünce kesilir gibi olur. Birkaç damla su daha kat ve çevir, yeniden parlar.",
+    "Ekmek bir iki günlükse daha iyi kızarır. Taze ekmeğin nemi fazladır, kızarması yarım dakika uzun sürer.",
+    "Karışım kapaklı küçük bir kavanozda, serin yerde 1 hafta durur. Üstte yağ ayrılırsa kaşıkla yeniden karıştır."
   ]
 }

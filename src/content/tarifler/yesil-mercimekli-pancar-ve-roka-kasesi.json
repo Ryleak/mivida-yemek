@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle yeşil mercimek.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; mercimeği ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgece dök, akan su berraklaşana kadar soğuk suyla durula. Süzgeci birkaç kez silkele, altına kâğıt havlu koyup 2–3 dakika süzdür. Mercimek küçük tanedir, arasında su saklar; ıslak kalırsa sos incelir.",
+    "Pancarı rendele: Eldivenle {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla yarım dakika ov, kâsede bırak. Bekledikçe sertliği gider, dibinde koyu kırmızı bir sos birikir.",
+    "Sosu çırp: Geniş bir kapta {limon-suyu:7} limon suyunu, {kimyon} kimyonu ve {tuz:1} tuzu karıştır, tuz eriyince {zeytinyagi} zeytinyağını ekleyip çatalla 20 saniye çırp. Tuz yağda erimez; önce limonda eritmezsen kâsede tane tane kalır.",
+    "Mercimeği sosla: Süzülen mercimeği sosa at, geniş bir kaşıkla dipten yukarı kaldırarak karıştır. Bastırma, taneler püre olur. Tezgâhta 5 dakika beklet; mercimek limonu bu sürede çeker.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda kurut, iri yaprakları ikiye böl. {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {limon-suyu:3} limon suyuyla karıştır. {ceviz} cevizi elinle mercimekten iri kalacak biçimde kır, ağza gelsin.",
+    "Kâseyi kur: Rokayı ve pancarı kâsenin iki yarısına koy. Mercimeği ortaya, ikisine de değecek biçimde dök. Elmayı ve cevizi en üste serp. Kaşıkla ye; mercimek çatalın arasından dökülür. Yavansa bir tutam tuz at."
+  ],
+  "puf": [
+    "Mercimek toprak tadı taşır, pancar da öyle. İkisini dengeleyen limon ve elmadır; elmayı ekşi, yeşil türden seçersen kâse canlanır.",
+    "Kuru yeşil mercimekten yapacaksan 25–30 dakika haşla, taneler dağılmadan al ve soğuk suya tut. Kendi sıcağında kalırsa pişmeyi sürdürüp ezilir.",
+    "Konserve mercimek kutudan ezik çıktıysa bütün tutmaya uğraşma. Sosuyla çatalla ezip rokanın üstüne yay; tadı aynı kalır, sulanmaz.",
+    "Saklama: Soslu mercimek kapaklı kapta dolapta 3 gün durur. Yemeden 10 dakika önce çıkar, soğukken tadı kapalıdır."
   ]
 }

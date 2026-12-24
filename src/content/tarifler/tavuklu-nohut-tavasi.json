@@ -1,9 +1,11 @@
 {
   "ad": "Tavuklu nohut tavası",
   "ozet": "Yüksek proteinli tek tava.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Nohudu süz.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu kimyon ve tuzla tek sıra yay. 3 dakika oynatma, çevir, toplam 9 dakika kızart.",
-    "Bir parçayı kes: içi bembeyaz olmalı.",
-    "Doğranmış domatesi ve nohudu ekle, 6 dakika pişir.",
-    "Ispanağı ekle, karıştır, 1-2 dakikada sönünce ocağı kapat."
+    "Nohudu ve sebzeyi hazırla: {haslanmis-nohut} haşlanmış nohudu süzgece dök. Konserveyse köpüğü bitene kadar soğuk suyla durula, salamurasının tuzu gitsin. {domates} domatesi soyup 1 cm'lik küp doğra, suyunu da kapta tut. {ispanak} ıspanağı bol suda iki kez yıka, süz, iri yapraklarını elinle ikiye kopar.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Nohutla aynı lokmaya gelsin diye 2,5 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Kapağı olan 28 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, 20–30 saniye dalgalanmasını bekle.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı yay, 3 dakika oynatma. Altı altın rengi olunca çevir, 3 dakika daha kızart. Temiz bir tabağa al; ortası henüz çiğdir, nohutla birlikte tamamlanacak. Baştan sona sosta kalan göğüs kurur.",
+    "Kimyonu ve domatesi ekle: Ateşi ortaya indir. {kimyon} kimyonu tavada kalan yağa serp, 10 saniye çevir, kokusu çıkınca domatesi suyuyla dök. Dipteki kahverengi tortuyu tahta kaşıkla kazı. Kapak açık, 3–4 dakika, domatesin köşeleri kaybolana kadar pişir.",
+    "Nohutla pişir: Nohudu, {tuz:3} tuzu ve {karabiber:1} karabiberi ekle, tavuğu tabakta biriken suyuyla geri koy. Kapağı kapat, kısık-orta ateşte 5 dakika pişir; nohut ısınsın, sosu çeksin. Kaşığın tersiyle nohudun birkaçını ez, sos koyulaşır.",
+    "Kontrol et, ıspanağı kat: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Ispanağı üstüne yay, kapak açık 1–2 dakika karıştır; yapraklar sönünce hemen ocağı kapat. Derin tabağa sosuyla al."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Kimyonu tavukla birlikte kızgın yağa atma. 6 dakikada kararır ve bütün sosa acı tat verir.",
+    "Sos dibe yapışıyorsa 2–3 kaşık sıcak su ekle; çok suluysa ıspanaktan önce kapağı açıp 2 dakika kaynat.",
+    "Ispanağı en sona bırak. 2 dakikadan fazla kalırsa rengi kararır, saldığı su sosu sulandırır.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

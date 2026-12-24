@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yesil-mercimek",
@@ -27,10 +28,19 @@
     }
   ],
   "adimlar": [
-    "Yeşil mercimeği yıka, bol suda 15 dakika haşla, süz.",
-    "Soğanı ince, havucu küçük küp doğra.",
-    "Tencerede yağda soğan ve havucu orta ateşte 5 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Mercimeği, tuzu ve 2 su bardağı sıcak suyu ekle.",
-    "Kapağı aralık, kısık ateşte 20 dakika, mercimek yumuşayıp suyu koyulaşana kadar pişir."
+    "Mercimeği ayıkla: Isıtıcıda su kaynat. {yesil-mercimek} yeşil mercimeği düz bir tepsiye yay, taş ve kırık tane varsa ayır. Süzgeçte soğuk suyla yıka. Islatmak gerekmez, küçük tanedir, doğrudan pişer.",
+    "Yarı haşla: Mercimeği orta boy tencereye koy, {su:1200} kaynar suyu dök. Tuz atma. Yeniden kaynayınca orta ateşte, kapağı aralık 15 dakika haşla. Su koyu kahverengi olur; ısırınca dışı yumuşak, ortası diri gelir. Bu buruk suyu dökeceğiz, yemeğin rengi açık, tadı temiz kalacak.",
+    "Sebzeyi doğra: Mercimek haşlanırken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {havuc} havucu soy, uzunlamasına dörde böl, yarım santimlik küçük küpler yap. Havuç iri kalırsa mercimekten sonra yumuşar. Isıtıcıyı yemeğin suyu için yeniden doldurup çalıştır.",
+    "Sebzeyi çevir: 24 cm'lik kalın tabanlı ikinci tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını, soğanı ve havucu koy. 5–6 dakika karıştır; soğan şeffaflaşsın, havucun kenarı yumuşasın.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını ekle, dibe yayarak 1–2 dakika ez. Rengi koyulaşıp yağ kızarınca çiğ kokusu gitmiştir. Mercimeğin süresi dolmadıysa ocağı kapatıp bekle; salça yanmasın.",
+    "Mercimeği ekle: Mercimeği süzgece dök, suyu aksın. Salçalı tencereye al, {su:500} sıcak suyu, {tuz:5} tuzu ve {karabiber:1} karabiberi ekle. Dibini bir kez kazı, ateşi yükseltip kaynat.",
+    "Kısık ateşte bitir: Ateşi kısığa indir, kapağı aralık bırak, 16–18 dakika pişir. 5 dakikada bir dibinden karıştır, mercimek çöker ve tutar. Tane iki parmak arasında kolayca ezilmeli ama kabuğundan çıkıp dağılmamalı.",
+    "Kıvamını ayarla: Kaşığın arkasında tutunan, hafif koyu bir suyu olmalı. Suluysa kapağı açıp 2–3 dakika kaynat; koyuysa yarım çay bardağı sıcak su kat. Tuzuna bak, ocağı kapat. Derin tabağa sebzesi eşit dağılsın diye dipten kepçeyle al."
+  ],
+  "puf": [
+    "Mercimek bir türlü yumuşamıyorsa ya eskidir ya da salça erken girmiştir. Ekşi, kabuğu sertleştirir; bu yüzden önce sade suda haşlanır. Sıcak su ekleyip 10 dakika daha pişir.",
+    "Haşlama suyunu dökmek istemezsen ikinci seferde sıcak su yerine aynı ölçüde ondan koy. Yemek daha koyu renkli ve toprağımsı olur.",
+    "Yemek ocaktan inince koyulaşmayı sürdürür. Tencerede istediğinden biraz sulu bırak.",
+    "Saklama: Dolapta kapaklı kapta 3 gün, buzlukta 2 ay durur. Yarım çay bardağı suyla açıp dumanı tütene kadar ısıt."
   ]
 }

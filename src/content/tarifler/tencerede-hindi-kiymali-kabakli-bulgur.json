@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "hindi-kiyma",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Soğanı kıy, kabağı ve domatesi küçük küp doğra.",
-    "Tencerede yağı kızdır, hindi kıymasını topaklarını ezerek 5 dakika kavur. Soğanı ekle, 2 dakika daha çevir; kıymanın pembesi kaybolsun.",
-    "Kabağı, domatesi ve tuzu kat, 2 dakika karıştır. Bulguru ekle, 220 ml kaynar su dök.",
-    "Kaynayınca ateşi kıs, kapaklı 10 dakika, bulgur suyunu çekene kadar pişir.",
-    "Ocaktan al, 7 dakika kapaklı demle. Dereotunu kıyıp karıştır, yoğurtla ye. Çiğ kıymanın değdiği kabı köpüklü sıcak suyla yıka."
+    "Soğanı kıy: Isıtıcıda su kaynat. {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {yogurt} yoğurdu dolaptan çıkar, sofraya kadar buz gibi kalmasın.",
+    "Kıymayı kavur: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {hindi-kiyma} hindi kıymayı dolaptan o anda çıkar, tencereye yay, 2 dakika dokunma. Sonra topaklarını ezerek 3–4 dakika daha kavur; suyunu çeksin, pembe yer kalmasın.",
+    "Sebzeyi doğra: Önce kıymanın değdiği kabı ve ellerini sıcak, köpüklü suyla yıka. Kıyma kavrulurken, onu arada karıştırarak {kabak} kabağı yıka, kabuğuyla 1 cm'lik küp doğra. {domates} domatesi aynı boyda kes, suyunu da sakla.",
+    "Soğanı ve sebzeyi çevir: Ateşi ortaya indir, soğanı kıymaya kat, 2 dakika, kenarları şeffaflaşana kadar karıştır. Kabağı, domatesi, {tuz:5} tuzu ve {karabiber:0.5} karabiberi ekle, 2 dakika daha çevir. Domates suyunu salmaya başlasın.",
+    "Bulguru ekle: {bulgur} pilavlık bulguru tel süzgeçte hızla bir kez yıka, süz, tencereye kat, bir kez karıştır. {su:250} sıcak suyu dök. Olağan ölçüden az su koyuyoruz, çünkü kabak ve domates kalanını verecek.",
+    "Kısık ateşte pişir: Kaynayınca ateşi en kısığa al, kapağı kapat, 12 dakika açmadan pişir. Sonunda su çekilmiş, yüzeyde küçük delikler açılmış olmalı. Islaksa kapağı açıp 1–2 dakika daha tut; tane sertse 3 kaşık sıcak su serpip 3 dakika uzat.",
+    "Demle: Ocağı kapat, kapağın altına kâğıt havlu ger, 6 dakika beklet. İri bir kıyma parçasını böl; içinde pembelik olmamalı (74 °C).",
+    "Dereotuyla bitir: Pilav demlenirken {dereotu} dereotunu yıka, kurula, kalın sapını atıp ince kıy. Pilava serp, çatalla alttan üste, kabağı ezmeden kabart. Tabağa al, yoğurdu yanına koy; üstüne dökersen pilav sulanır."
+  ],
+  "puf": [
+    "Kabağı küçük doğrama. Yarım santimlik küp 12 dakikada erir, pilav hamurlaşır.",
+    "Kabak ve domatesin suyu mevsime göre değişir. İlk yapışta onuncu dakikada kapağı bir an açıp dibe bak, kuruduysa yarım çay bardağı sıcak su ver.",
+    "Dereotunu ocak kapandıktan sonra kat. Kaynayan dereotu kararır, kokusu uçar.",
+    "Saklama: Yoğurtsuz, kapaklı kapta dolapta 2 gün durur. 2–3 kaşık su serpip kapaklı, dumanı tütene kadar ısıt."
   ]
 }

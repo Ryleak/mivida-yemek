@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu pırasa",
   "ozet": "Limonla güzel olur.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "pirasa",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Pırasanın kökünü ve koyu yeşil uçlarını kes, boyuna yar, katlar arasındaki toprağı akan suda yıka. Halka doğra.",
-    "Havucu ince halka doğra. Nohudu süz.",
-    "Tencerede yağda pırasa ve havucu orta ateşte 5 dakika çevir.",
-    "Salçayı ekle, 1 dakika karıştır. Nohudu, tuzu ve 1 su bardağı sıcak suyu ekle.",
-    "Kapağı kapalı, kısık ateşte 15 dakika, havuç yumuşayana kadar pişir.",
-    "Limon suyunu sık, ılık ya da soğuk ye."
+    "Pırasayı temizle: {pirasa} pırasanın kökünü ve sert koyu yeşil ucunu kes, kuruyan dış yaprağını soy. Boyuna, dibine kadar yar. Kökü yukarı gelecek biçimde akan suyun altına tut, katları parmağınla aç; toprak yaprakların arasında saklanır. Suyunu silkele, 2 cm'lik parçalar kes.",
+    "Havucu ve nohudu hazırla: {havuc} havucu soy, yarım santim kalınlığında halka doğra. Kalın kesersen pırasa dağılırken havuç sert kalır. {haslanmis-nohut} haşlanmış nohudu süz, köpüğü bitene kadar durula. Isıtıcıda su kaynat.",
+    "Sebzeyi çevir: 24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını, havucu ve pırasayı koy. 5 dakika, ara sıra karıştır. Pırasa hacmini kaybedip parlar, beyazı şeffaflaşır. Kızarmasın; kahverengileşen pırasa acı olur.",
+    "Salçayı kavur: Sebzeyi kenara it, boşluğa {domates-salcasi} domates salçasını koy. 1 dakika ez, rengi koyulaşıp çiğ kokusu gidince sebzeyle karıştır.",
+    "Nohudu ve suyu ekle: Nohudu, {su:200} sıcak suyu, {tuz:3} tuzu ve {karabiber:0.5} karabiberi koy, bir kez karıştır. Su sebzenin yarısına gelir; az görünmesin, pırasa pişerken kendi suyunu da bırakacak.",
+    "Kapalı pişir: Kaynayınca kapağı kapat, kısık ateşte 15 dakika pişir. 10. dakikada tencereyi sallayarak karıştır, kaşık pırasayı ezer. Havuca çatal batır, direnmeden girmeli. Dibinde su kalmadıysa yarım çay bardağı sıcak su kat.",
+    "Limonu ver: Ocağı kapat, {limon-suyu} limon suyunu üstüne gezdir. Kaynarken giren limonun kokusu uçar, bu yüzden sona kalır. Kapağı açık birkaç dakika bırak, tuzuna bak. Dibindeki salçalı suyu üstüne dökerek tabağa al; ılık daha lezzetlidir, soğuk da yenir."
+  ],
+  "puf": [
+    "Pırasayı halka kestikten sonra yıkarsan toprak halkaların içinde kalır. Önce yar, sonra yıka, en son doğra.",
+    "Koyu yeşil kısmın yumuşak iç yapraklarını atma, ince kıyıp baştan tencereye koy. Dıştaki deri gibi olanlar pişse de çiğnenmez.",
+    "Yemek fazla suluysa kapağı açıp ateşi ortaya al, 2–3 dakika kaynat. Karıştırarak suyunu uçurmaya çalışma, pırasa püreye döner.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Soğuk yiyeceksen dolaptan çıkarıp 15 dakika beklet; buz gibi yağ tadı örter."
   ]
 }

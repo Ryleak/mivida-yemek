@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu susamlı lahana kavurması",
   "ozet": "Soya soslu, zencefilli çıtır lahana ve nohut.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Lahanayı ince şerit, havucu kibrit çöpü gibi doğra. Zencefili rendele.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Sebzeyi kızgın tavada iki kaşık suyla 4-5 dakika, sürekli çevirerek kavur. Diri kalsın; soya sosunu ve zencefili ekleyip bir dakika daha tut.",
-    "Nohudu tavaya kat, bir kez çevir. Susamı serpip hemen servis et; bekledikçe sulanır."
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla durula, süzgeci silkele. Kâğıt havluya yayıp avucunla yuvarlayarak kurula; soyulan ince kabukları at. Nohut ne kadar kuruysa o kadar çıtır olur, ıslak kalan tavada patlayıp yağ sıçratır.",
+    "Lahanayı ve havucu hazırla: {lahana} beyaz lahananın sert kökünü çıkar, yıka, kurula. Yaprakları üst üste koyup 3–4 milimetrelik şeritler kes. {havuc} havucu soy, önce ince uzun dilimle, sonra dilimleri kibrit çöpü gibi böl. İkisini ayrı tut, tavaya havuç önce girecek.",
+    "Susamı kavur: 28 cm'lik geniş tavaya {susam} susamı kuru kuru koy, orta ateşte 2 dakika salla. Renk değişince bekletmeden kaba al; susam altın renginden yanığa yarım dakikada geçer.",
+    "Nohudu çıtırlat: Ateşi orta-yükseğe al, {zeytinyagi:3} zeytinyağını koy. Nohudu tek kat dök, 2 dakika dokunma. Sonra tavayı yarım dakikada bir sallayarak 3–4 dakika daha kızart. Taneler benek benek kahverengileşmeli, sallayınca kuru ses çıkarmalı. {kimyon} kimyonu ve {tuz:0.5} tuzu at, 20 saniye çevirip tabağa al.",
+    "Zencefilli sosu karıştır: Nohut kızarırken {zencefil} taze zencefilin kabuğunu kazı, rendele. {soya-sosu} soya sosu ve {limon-suyu} limon suyuyla küçük kapta karıştır, ocağın yanında hazır dursun.",
+    "Sebzeyi kavur: Tavaya {zeytinyagi:2} zeytinyağını ve havucu koy, 1 dakika çevir. Lahanayı ekle, {su:30} suyu kenardan gezdir. Orta-yüksek ateşte, kapaksız, sık çevirerek 4–5 dakika kavur; yer yer kızarmalı, ısırınca direnmeli.",
+    "Sosla, nohudu üstüne koy: Sosu dök, 1 dakika çevir, sıvısı kalmayınca ocağı kapat. Lahanayı tabağa al, nohudu ve susamı üstüne serp. Nohudu tavada karıştırmazsan çıtırlığı sofraya kadar kalır. Tadına bak, bekletmeden ye."
+  ],
+  "puf": [
+    "Nohut kızarmıyor, yalnız ısınıyorsa taneler üst üstedir ya da ıslaktır. Tavayı doldurma, yarısını al, iki seferde yap.",
+    "Tavadan patlama sesi gelirse ateşi ortaya indir ve kapağı aralık koy. Tam kapatma, buhar kabuğu yumuşatır.",
+    "Lahana fazla yumuşadıysa geri dönmez. Bir dahaki sefere şeridi biraz kalın kes ve suyu yarıya indir.",
+    "Saklama: Lahana ve nohut ayrı kapaklı kaplarda dolapta 3 gün durur. Nohudu kuru tavada 3 dakika çevir, yeniden çıtırlaşır."
   ]
 }

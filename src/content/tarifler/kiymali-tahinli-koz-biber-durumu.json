@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve kıymayı ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıkayıp kurula. Gazlı ocağın orta-yüksek alevine doğrudan yatır, 2 dakikada bir maşayla çeyrek tur döndür. 8 dakikanın sonunda kabuğu kömür gibi, eti yumuşak olmalı. Elektrikli ocakta biberi boyuna ikiye bölüp derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Sosu çırp: Biberi çevirdiğin aralarda {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu} limon suyu ve {tuz:0.5} tuzla karıştır. Koyulaşıp macun gibi olunca {su:10} ılık suyu yavaşça ekle, akıcı ve açık renkli olana kadar çırp. {marul} marulu yıka, yapraklarını kurula, ince şerit doğra.",
+    "Biberi terlet: Kararan biberi kâseye koy, ağzını tabakla kapat ve 5 dakika beklet; buhar kabuğu gevşetir. Kıymayı bu arada kavuracaksın.",
+    "Kıymayı kızart: 26 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup tabana yay. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya ince bir tabaka hâlinde bastır ve 2 dakika dokunma. Altı kahverengi olunca spatulayla çevir, yarım santimlik parçalara ayır.",
+    "Baharatla kavur: Ateşi ortaya indir, 4–5 dakika karıştırarak kavur. Bıraktığı su çekilmeli, tavadan yeniden cızırtı gelmeli. {kimyon} kimyonu, {karabiber} karabiberi ve {tuz:1.5} tuzu ekle, 30 saniye çevir; kimyonun kokusu çıkınca ocağı kapat. En iri parçayı ez: içinde pembelik kalmamalı (71 °C).",
+    "Biberi soy: Biberin kabuğunu parmağınla sıyır, sapını çek, çekirdeklerini at. Suyla yıkama, tadı akıp gider. 1 cm'lik şeritler kes, fazla suyunu kâğıt havluya al.",
+    "Lavaşı sar: {tam-bugday-lavas} lavaşı boş bir tavada ya da maşayla tutup alevin üstünde her yüzü 10–15 saniye ısıt, yumuşasın. Sosu bütün yüzüne ince sür, kenarda 3 cm boşluk bırak; sos ufalanan kıymayı yerinde tutar. Marulu, biberi ve kıymayı ortaya diz, alt kenarı katla, sıkıca yuvarla. İkiye böl, kesik yüzleri yukarı bakacak biçimde tabağa koy ve sıcakken ye."
+  ],
+  "puf": [
+    "Yağsız kıymayı baştan karıştırırsan su salar ve gri kalır. İlk 2 dakika dokunmamak kızarmış tadı verir.",
+    "Kıyma kuruduysa bir kaşık sıcak su gezdirip 20 saniye çevir. Çok kavrulmuş yağsız kıyma lavaşta kum gibi dağılır.",
+    "Kimyonu baştan koyma; 6–7 dakika kavrulan kimyon acılaşır. Son 30 saniyede kıymanın yağıyla açılması yeter.",
+    "Saklama: Kavrulmuş kıyma kapaklı kapta dolapta 3 gün, sos ayrı kavanozda 3 gün durur. Kıymayı tavada dumanı tütene kadar ısıtıp taze lavaşa sar."
   ]
 }

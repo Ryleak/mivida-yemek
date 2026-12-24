@@ -1,9 +1,10 @@
 {
   "ad": "Muzlu dondurma",
-  "ozet": "İki malzeme.",
+  "ozet": "İki malzeme. Muz önceden 6 saat donar.",
   "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "muz",
@@ -15,10 +16,17 @@
     }
   ],
   "adimlar": [
-    "Olgun, kabuğu benekli muz kullan; daha tatlı olur.",
-    "Muzları soy, 2 cm'lik halkalar kes, kaba tek sıra dizip dondurucuda en az 6 saat ya da bir gece dondur.",
-    "Dondurucudan çıkar, 3 dakika beklet.",
-    "Robota muz ve kakaoyu koy. Önce ufalanır, sonra 2-3 dakikada krema gibi olur; arada kenarları sıyır.",
-    "Hemen yumuşak dondurma olarak ye ya da kaba alıp 1 saat dondur."
+    "Doğru muzu seç: Kabuğunda kahverengi benekler olan, kokusu belirgin muz al. Bu dondurmada kakaodan başka bir şey yok; sarı, sert muz ağızda buruk ve unumsu kalır. Kabuğu tamamen kararmış ama içi beyaz olan muz da olur.",
+    "Dilimleyip dondur: Bunu yemeden en az 6 saat önce, en kolayı bir gece önce yap. {muz} muzu soy, 2 cm'lik halkalara kes. Yağlı kâğıt serili düz bir tabağa tek sıra, birbirine değmeden diz ve dondurucuya koy. Üst üste yığarsan tek parça buz kalıbına döner.",
+    "3 dakika beklet: Donuk halkaları rondoya (mutfak robotuna) koy, dışarıda 3 dakika bırak. Yüzü hafif nemlensin, bıçağın ucu zorlanarak girsin. Bu sırada yiyeceğin kâseleri dondurucuya koy.",
+    "Kakaoyla kır: {kakao} kakaoyu muzların üstüne serp, kapağı kapat, birer saniyelik 10 kısa basış yap. Kapağı hemen açma, kakao tozu uçar. Karışım kahverengi, iri kırıntı gibi görünür.",
+    "Kıvam alana kadar çek: 2–3 dakika çalıştır, her 30 saniyede durdurup kenarları spatulayla aşağı it. Sırasıyla kuru kırıntı, yapışkan topak, sonra parlak ve pürüzsüz bir kıvama gelir. Topak aşamasında bırakma, en çok burada vazgeçilir.",
+    "Soğuk kâsede ye: Kaşıkta dik duruyorsa olmuştur. Kâselere al ve hemen ye; yumuşak, makineden yeni çıkmış dondurma gibidir. Top alınacak kadar sert istersen kapaklı kapta, üstünü düzleyerek 1 saat dondur."
+  ],
+  "puf": [
+    "Bıçak dönüyor ama muz dönmüyorsa rondonun kenarına yapışmıştır. Durdur, kaşıkla ortaya topla, 1 dakika bekle. Su eklersen dondurma buzlu olur.",
+    "Fazla çekilip sıvılaştıysa bozulmamıştır. Yayvan kaba dök, 30–40 dakika dondur, çatalla karıştırıp ye.",
+    "Kakao şekersiz olmalı. Hazır içecek tozu hem daha tatlıdır hem karışımı sulandırır.",
+    "Saklama: Kapaklı kapta dondurucuda 1 hafta durur. Yemeden 10 dakika önce dolaba al. Çekilmemiş muz halkaları torbada 2 ay bekler."
   ]
 }

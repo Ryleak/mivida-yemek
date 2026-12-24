@@ -37,13 +37,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 3 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Mantarı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 9 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, karabuğday patlağını yanına koy; üstüne koyarsan yumuşar."
+    "Mantarı temizle: {mantar} mantarı nemli bezle sil, sapının kuru ucunu kes. Suda bekletme, sünger gibi su çeker. Büyükleri dörde, küçükleri ikiye böl; pişerken yarıya yakın küçülür, ufak doğrama.",
+    "Tavuğu küp doğra: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu bula: Bir kapta {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi çırp. Tavuğu ekleyip çevir. Bekletme gerekmez; önceden hazırlayacaksan üstü kapalı olarak dolapta en çok 30 dakika dursun.",
+    "Önce tavuk: Tavuğu sepete aralıklı, tek sıra diz, 200 derecede 3 dakika pişir; mantardan uzun sürdüğü için önden başlar. O sırada mantarı ayrı bir kapta {zeytinyagi:5} zeytinyağıyla karıştır. Tuzunu şimdi koyma; tuzlanan mantar suyunu sepete bırakır ve tavuğu haşlar.",
+    "Mantarı ekle: Sepeti çek, küpleri çevir, mantarı kesik yüzü üste gelecek biçimde aralara yay. 4 dakika pişir, salla, 4 dakika daha pişir. Mantar küçülmüş, kenarları kahverengi ve kuru olmalı; yüzünde su parlıyorsa 1–2 dakika daha tut.",
+    "Kontrol et, tuzla: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Sepeti tabağa boşalt, mantara {tuz:0.5} tuz serp, 2 dakika beklet.",
+    "Tabağı kur: {karabugday-patlagi} karabuğday patlağını tabağın kuru kenarına, tavuğun suyundan uzağa koy. Tavuğu ve mantarı lokma lokma üstüne alıp hemen ısır; önceden dizersen patlak nem çekip yumuşar."
+  ],
+  "puf": [
+    "Mantar sulandıysa sepet doludur. Tavuğu al, mantarı tek başına 200 derecede 2 dakika daha tut; suyu uçar, tadı koyulaşır.",
+    "Tavuk küpleri 3 cm'den ufaksa mantar kızarana kadar kurur. Küçük doğradıysan mantarı tavukla aynı anda koy, toplam 8–9 dakika pişir.",
+    "Karabuğday patlağının paketini açtıktan sonra ağzını sıkıca kapat; bir gecede bayatlar.",
+    "Artan tavuk ve mantar kapaklı kapta dolapta 3 gün durur. Patlağı o öğünde pakette bırak, tabakta bekleyen saklanmaz."
   ]
 }

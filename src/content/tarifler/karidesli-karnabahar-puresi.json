@@ -1,9 +1,10 @@
 {
   "ad": "Karidesli karnabahar püresi",
   "ozet": "Patatessiz, kremamsı karnabahar püresi ve karides.",
-  "sure": 22,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, karidesleri içine al. Cevizi üstüne kır."
+    "Karnabaharı ocağa koy: Isıtıcıda su kaynat. {karnabahar} karnabaharı yıka, ceviz büyüklüğünde çiçeklere ayır, sapını yarım santim kalınlığında dilimle. Küçük tencereye al, {su:300} kaynar suyu ve {tuz:2} tuzu ekle. Kapağı kapat, orta ateşte 10 dakika pişir. {yogurt} yoğurdu dolaptan çıkar, tezgâhta ılısın.",
+    "Karidesi ayıkla: Donuk karidesi geceden dolapta çözdür; unuttuysan ağzı kapalı poşetle 20 dakika soğuk suda tut. {karides} ayıklanmış karidesin sırtını bıçak ucuyla çiz, siyah damarı çek, kâğıt havluyla sil. Yıkama, iki kat havlu arasında kurula. Üstü kapalı olarak dolaba geri koy. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Karnabaharı süz, kurut: Çatal sapa direnmeden giriyorsa ve çiçek bastırınca dağılıyorsa karnabahar pişmiştir. Süzgece al, silkele, boş tencereye geri koy. Kısık ateşte 1 dakika sallayarak buharını uçur. Karidesin suyu da püreye karışacağı için püre baştan koyu olmalı.",
+    "Püreyi ez: Ocağı kapat. {tereyagi} tereyağını at, ezeceğiyle ya da çatalla topaksız olana kadar ez. Yoğurdu ve {karabiber} karabiberi kat, tahta kaşıkla 30 saniye hızlıca karıştır. Kapağı kapat; püre karides pişene kadar tencerede sıcak kalır.",
+    "Tavayı kızdır: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, sonra ateşi orta-yükseğe al. Bu arada {sarimsak} sarımsağı ince kıy, karidesi {tuz:1} tuzla karıştır. {zeytinyagi} zeytinyağını koy; dalgalanınca karidesi alabilir.",
+    "Karidesi pişir: Karidesleri tek sıra, birbirine değmeden diz, 2 dakika oynatma. Altları pembeleşince çevir, sarımsağı ve {pul-biber} pul biberi aralarına serp, 1–1,5 dakika daha pişir. Gri yer kalmayıp C harfi gibi kıvrılınca tavayı ocaktan çek; sıcaklığı son saniyeleri tamamlar.",
+    "Tabağa al: Püreyi tabağa yay, ortasını kaşıkla çukurlaştır. Karidesleri biberli, sarımsaklı yağıyla çukura koy; kırmızı yağ püreye sızsın. {ceviz} cevizi elinle kırıp üstüne serp ve hemen ye."
+  ],
+  "puf": [
+    "Önce püreyi bitirmenin nedeni şudur: püre kapaklı tencerede 5 dakika bekler, karides ise beklerken sertleşir.",
+    "Karides halka gibi kapandıysa fazla pişmiştir. Geri dönüşü yok; küçük doğrayıp püreye karıştırırsan sertliği az belli olur.",
+    "Tereyağını karidesin tavasına koyma. Orta-yüksek ateşte yanar, acısı bütün tabağa geçer; yeri püredir.",
+    "Saklama: Karides dolapta kapaklı kapta 1 gün, püre 3 gün durur. Püreyi kısık ateşte ısıt, karidesi dumanı tütene kadar yalnız kısaca çevir."
   ]
 }

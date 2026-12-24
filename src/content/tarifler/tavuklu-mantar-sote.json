@@ -4,6 +4,8 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -23,12 +25,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Mantarı dilimle, soğanı yarım ay doğra.",
-    "Tavada yağın yarısını yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 4 dakika daha pişir. Bir parçayı kes: içi beyaz olmalı. Kenara al.",
-    "Kalan yağla soğanı 2 dakika çevir, mantarı ekle, suyunu salıp çekene kadar 5 dakika kavur.",
-    "Tavuğu geri koy, tuz ve karabiberle 2 dakika çevir. Pilav ya da bulgurla ye."
+    "Mantarı temizle: {mantar} mantarı yıkamadan, nemli kâğıt havluyla sil; çok topraklıysa suyun altından hızla geçirip hemen kurula. Sapının kuru ucunu kes, yarım santim kalınlığında dilimle. {sogan} soğanı yarım santimlik yarım ay doğra.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:5} zeytinyağını koy, 20–30 saniye dalgalanmasını bekle.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı yay, 3 dakika oynatma. Altı altın rengi olunca çevir, 4 dakika daha kızart. Temiz bir tabağa al; mantar sulanırken tavada kalırsa haşlanır, bu yüzden ayrı bekleyecek.",
+    "Mantarı kavur: Aynı tavaya {zeytinyagi:5} zeytinyağını ve mantarı koy, ateş orta-yüksek kalsın. Dilimleri yay, 2 dakika dokunma, sonra ara ara çevir. Önce su salar, 5–6 dakikada o su uçar ve dilimlerin kenarı kahverengileşir. Tuz atma; tuz suyunu daha çok salmasına yol açar.",
+    "Soğanı ekle: Mantarın suyu bitince soğanı at, ateşi ortaya indir. 3 dakika, soğanın kenarı şeffaflaşana kadar çevir. Dipteki kahverengi tabakayı tahta kaşıkla kazı; tutuyorsa {su:30} sıcak suyu döküp çöz.",
+    "Birleştir, kontrol et: Tavuğu biriken suyuyla geri koy. {tuz:4} tuzu ve {karabiber:1} karabiberi serp, 2 dakika çevir. En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha tut. Tabağa al, tavanın suyunu üstüne gezdir."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Mantar başta tavayı doldurur, telaş etme; 5 dakikada yarısına iner. Tavan küçükse yine de iki seferde kavur.",
+    "Mantar grimsi ve lastik gibiyse suyu bitmeden durulmuştur. Ateşi yükselt, dip kuruyana kadar sürdür.",
+    "Mantarı suda bekletme. Sünger gibi su çeker, sonra tavada kızarmaz.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1–2 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

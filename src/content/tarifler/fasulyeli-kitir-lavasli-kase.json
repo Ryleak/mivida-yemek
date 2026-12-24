@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve fasulye.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -48,10 +49,17 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, fasulyeyi ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Fasulyeyi süz ve kurula: {fasulye-konserve} konserve fasulyeyi süzgece boşalt; bu ağırlık süzülmüş tane içindir. Soğuk suyun altında köpük kalmayana kadar durula, konservenin tuzu da akar gider. Taneleri kâğıt havluya tek sıra yay, üstünü de hafifçe bastırıp kurula. Islak tane tavada sıçrar ve kabuğu kızarmaz.",
+    "Sebzeyi doğra: {marul} marulu yaprak yaprak yıka, kurula ve iki parmak genişliğinde şeritler kes. {domates} domatesi ve {salatalik} salatalığı yıkayıp 1,5 cm'lik küp doğra. Hepsini servis kâsesine al. Tuz atma; tuzlanan sebze su salar, kâsenin dibi göllenir.",
+    "Yoğurdu çırp: Küçük bir kapta {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu pürüzsüz olana kadar kaşıkla çırp. Kâseyi kurana kadar dolapta dursun.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bu sırada {tam-bugday-lavas} tam buğday lavaşı 8 üçgene kes. Üçgenleri yağsız tavaya tek sıra diz, her yüzünü 1–2 dakika tut; üstünde kahverengi benekler çıkınca olmuştur. Üst üste koymadan bir tabağa yay; tavadan yumuşak çıkar, 2 dakika soğuyunca sertleşir.",
+    "Fasulyeyi kızart: Ateşi orta-yükseğe al, aynı tavaya {zeytinyagi} zeytinyağını koy. 20 saniyede dalgalanınca fasulyeyi tek kat yay ve 2 dakika dokunma. Sonra tavayı sallayarak 2 dakika daha çevir; kabuklarda altın rengi noktalar ve küçük çatlaklar görünmeli. Kaşıkla sürekli karıştırırsan taneler ezilir.",
+    "Kimyon ve limonla bitir: Ateşi kıs, {kimyon} kimyonu ve {tuz:0.5} tuzu serpip 30 saniye, kokusu çıkana kadar çevir. Tavayı ocaktan al ve {limon-suyu} limon suyunu gezdir. Ocak yanarken dökersen sıçrar, kokusu da uçar.",
+    "Kâseyi kur: Fasulyeyi sıcakken sebzenin bir yanına, sumaklı yoğurdu öbür yanına koy. Lavaşları kâsenin kenarına dik daya, yoğurda değmesinler. Bir lavaşla fasulyeyi, sebzeyi ve yoğurdu birlikte alıp ye."
+  ],
+  "puf": [
+    "Lavaş soğuduğu hâlde bükülüyorsa içinde nem kalmıştır. Boş tavada, orta ateşte her yüzünü 1 dakika daha tut.",
+    "Konserve fasulye zaten pişmiştir; tavadaki amaç ısıtmak ve kabuğunu kurutmaktır. 5 dakikadan uzun tutarsan içi de kurur, unlaşır.",
+    "Kâse hazır bekletilmez, lavaş yumuşar. Fasulye kapaklı kapta dolapta 3 gün durur; tavada 1 kaşık suyla dumanı tütene kadar ısıtıp kâseyi yerken kur."
   ]
 }

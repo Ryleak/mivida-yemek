@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, ton balığını içine al. Cevizi üstüne kır."
+    "Karnabaharı ince doğra: Isıtıcıda su kaynat. {karnabahar} karnabaharı yıka, çiçekleri 2 cm'lik küçük parçalara ayır, sapını yarım santimden ince dilimle. Bu tarifte süreyi parçanın boyu belirler; iri çiçek 5 dakika daha ister.",
+    "Karnabaharı pişir: Küçük tencereye karnabaharı, {su:250} kaynar suyu ve {tuz:1.5} tuzu koy. Kapağı kapat, orta ateşte 8–9 dakika pişir. Kapağı sık açma, sebzeyi buhar yumuşatıyor. Bir sap dilimini çatalla ez; hiç direnmeden dağılıyorsa pişmiştir.",
+    "Ton balığını süz: Bu sürede {ton-baligi} ton balığını süzgece al, kaşığın tersiyle bastırıp sıvısını akıt. Çatalla iri parçalara ayır. {limon-suyu} limon suyu, {zeytinyagi} zeytinyağı ve {karabiber:1} karabiberle, ezmeden harmanla. Konserve balık pişmiştir, ısıtman gerekmez.",
+    "Cevizi ve yoğurdu hazırla: {ceviz} cevizi elinle iri parçalara kır. {yogurt} yoğurdu dolaptan çıkarıp kâsede çatalla pürüzsüz olana kadar çırp. Topaklı yoğurt pürenin içinde beyaz benekler bırakır.",
+    "Suyunu uçur: Karnabaharı süz, süzgeçte silkele. Tencereye geri koyup kısık ateşte 1 dakika, kapaksız sallayarak kurut. Buhar seyrekleşince ocağı kapat.",
+    "Püreyi ez: {tereyagi} tereyağını ve {karabiber:1} karabiberi ekle, ezeceğiyle ya da çatalla 1–2 dakika ez. Yoğurdu kat, hızlıca karıştır. Tadına bakarken balığın tuzlu olduğunu unutma; püre tek başına hafif tuzsuz gelmeli.",
+    "Tabağa al: Püreyi sıcakken tabağa yay, ortasını kaşıkla çukurlaştır. Ton balığını limonlu yağıyla içine koy, cevizi serp. Sıcak püre balığı alttan ılıtır. Bekletirsen püre soğur, hemen ye."
+  ],
+  "puf": [
+    "Balığı pürenin içine karıştırma. Rengi grileşir, tadı da tek düze olur; çatala ikisini birlikte almak yeter.",
+    "Püre sulu kaldıysa suçlu çoğu zaman süzgeçtir. Tencereyi kısık ateşe al, 1 dakika durmadan karıştırarak suyunu uçur.",
+    "Limon balığın ağır kokusunu keser. Balığı en az 5 dakika önce limonlarsan tat içine işler; karnabahar pişerken bunun için zaman var.",
+    "Saklama: Püre kapaklı kapta dolapta 3 gün, limonlu ton balığı 1 gün durur. Püreyi dumanı tütene kadar ısıt, balığı soğuk koy."
   ]
 }

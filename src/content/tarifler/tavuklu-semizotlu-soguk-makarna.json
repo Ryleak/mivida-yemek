@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Tavuğu üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Salata malzemesini önce kes: Makarna suyu için su ısıtıcıyı doldurup çalıştır. {domates} domatesi 1 cm'lik küp doğra. {semizotu} semizotunun yapraklı uçlarını kopar, kalın sapını at; kum bitene kadar birkaç kez bol soğuk suda çalkala, kurula. İkisini dolaba koy. Tahtaya önce sebze, sonra tavuk değsin; tersi olursa çiğ tavuğun suyu salataya bulaşır.",
+    "Makarnayı haşla: {su:600} kaynar suyu tencereye al, {tuz:6} tuzla yüksek ateşte yeniden fokurdat. {tam-bugday-makarna} tam buğday makarnayı at, 1 dakika karıştır. Kapaksız, orta-yüksek ateşte paketteki süre dolana kadar, 9–10 dakika kadar pişir.",
+    "Tavuğu küp doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2,5 cm'lik küpler kes. Bir kapta {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla bula; hemen pişireceksin, beklemesi gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Makarnayı soğut: Süresi dolan makarnayı süzgece dök, soğuk suyun altında 30 saniye elinle çevir. Serinleyince silkele, süzgeçte damlamaya bırak.",
+    "Tavuğu kızart: 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca küpleri aralıklı diz. 3–4 dakika oynatma, altı kızarıp kendiliğinden kalksın. Ateşi yükseltme; tavuk toz biberle kaplı, biber etten önce yanar. Küpleri çevire çevire 5–6 dakika daha pişir.",
+    "Keserek bak: En iri küpü ikiye böl; içi bembeyaz, suyu berrak olmalı (74 °C). Pembelik varsa 1–2 dakika daha çevir. Temiz bir tabağa al, 3 dakika beklet; suyu etin içine çekilir, ısısı da yoğurdu kesmeyecek kadar düşer.",
+    "Yoğurtla bula: {yogurt} yoğurdu, {tuz:1} tuzu ve elinle kopardığın {feslegen} fesleğeni geniş kapta çırp. Makarnayı ve domatesi ekle, her tane beyaza bulanana kadar çevir; koyuysa bir kaşık soğuk su kat. Semizotunu en son at, bir iki kez karıştır. Tabağa al, tavuğu üstüne koy."
+  ],
+  "puf": [
+    "Küpler eş boyda olmalı. Yarısı küçük, yarısı iri kesilirse küçükler kururken irilerin içi pembe kalır.",
+    "Tavuğu yoğurdun içine sıcak sıcak karıştırma; yoğurt topaklanır. Topaklandıysa bir kaşık soğuk suyla çırparak toparla.",
+    "Baharat karardıysa tava fazla kızgındı. Küpleri al, tavayı kâğıt havluyla sil, kalanını orta ateşte bitir.",
+    "Öğle yemeği için tavuğu bir gün önce pişirebilirsin; kapaklı kapta dolapta 3 gün durur, soğuk hâliyle de olur. Semizotunu yerken karıştır."
   ]
 }

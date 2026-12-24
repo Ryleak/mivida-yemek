@@ -1,9 +1,10 @@
 {
   "ad": "Kayısılı tavuk but ve kuskus",
   "ozet": "Tarçınlı, hafif tatlı, bademli.",
-  "sure": 29,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -43,10 +44,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ve havucu ince dilimle, kayısıları dörde böl. Kemiksiz butu 3 santim parçala, tuz, kimyon ve tarçınla ov. Tahtayı ve elini köpüklü sıcak suyla yıka.",
-    "Tencerede yağı ısıt, tavuğun her yüzünü toplam 6 dakika kızart. Soğanı ve havucu ekle, 2 dakika çevir.",
-    "Kayısıyı ve 250 ml sıcak suyu kat. Kapağı ört, orta kısık ateşte 11 dakika pişir. Tavuğun suyu berrak aksın, içi pembe olmasın.",
-    "Kuskusu yemeğin suyuna serp, sıvının altında kalsın. Ocağı kapat, kapaklı 5 dakika beklet.",
-    "Bademi iri kıy, kuskusu çatalla kabartıp üstüne serp."
+    "Tavuğu baharatla: Isıtıcıda su kaynat. {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, 3 cm'lik parçalara böl. {tuz:3} tuz, {kimyon} kimyon, {tarcin} tarçın ve {karabiber:0.5} karabiberle ov, bekletmen gerekmez. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Bademi kavur: 24–26 cm'lik kalın tabanlı tencereyi orta ateşe koy, {badem} bademi içine at. 2–3 dakika sallayarak kavur, tencere de bu sırada ısınır. Kokusu çıkınca tabağa al, iri kıy.",
+    "Tavuğu kızart: Aynı tencereye {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe aç. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma, çevirip 3 dakika daha kızart. Tarçın çabuk koyulaşır; kararmaya başlarsa ateşi ortaya indir.",
+    "Sebzeyi ve kayısıyı doğra: Tavuk kızarırken, temiz tahtada {sogan} soğanı yarım santim kalınlığında yarım ay kes. {havuc} havucu soy, 3 mm'lik ince halka doğra; kalın halka 11 dakikada yumuşamaz. {kuru-kayisi} kuru kayısının her birini dörde böl. Üçüncü dakikada tavuğu çevirmeyi unutma.",
+    "Soğanı ve havucu çevir: Ateşi ortaya al, soğanı ve havucu ekle. 2–3 dakika, soğan yumuşamaya başlayana kadar karıştır. Dipteki baharatlı tortuyu soğanın suyuyla kazı.",
+    "Kayısıyla pişir: Kayısıyı ve {su:280} sıcak suyu ekle. Kaynayınca ateşi kısık-ortaya al, kapağı kapat, 11 dakika pişir. Kayısı şişmeli, havuç çatalla ezilmeli. En iri parçayı kes; içi pembesiz, suyu berrak olmalı (74 °C).",
+    "Kuskusu ekle: Suyun kaynadığından emin ol. {kuskus} kuskusu her yere eşit serp, kaşıkla sıvının altına bastır, karıştırmayı bırak. Ocağı kapat, kapağı ört, 5 dakika hiç açmadan beklet. Kuskus yemeğin suyunu içip yumuşar.",
+    "Kabart ve tabağa al: Çatalla alttan üste, taneleri ayırarak kabart. Dişe sert geliyorsa 3 kaşık kaynar su gezdirip kapağı 2 dakika daha kapat. Tabağa tümsek yap, tavuğu üste çıkar, bademi serp."
+  ],
+  "puf": [
+    "Bu tarif, taneleri 1–2 mm olan ve kaynar suda beklemesi yeten ince kuskus içindir. İri, yuvarlak taneli olanı paketindeki süre kadar, daha çok suyla kaynatmak gerekir.",
+    "Kuskusu ocak açıkken bırakma; dibi yapışır, üstü kuru kalır. Tencerenin kendi sıcaklığı yeter.",
+    "Kayısı çok sert ve kuruysa doğradıktan sonra tavuk kızarana kadar sıcak suda beklet, süzüp kat.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Üstüne 2–3 kaşık su serp, kapaklı, dumanı tütene kadar ısıt. Bademi yerken koy."
   ]
 }

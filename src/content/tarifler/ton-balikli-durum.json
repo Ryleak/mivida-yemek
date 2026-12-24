@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı dürüm",
-  "ozet": "Ocak yok, bulaşık yok.",
-  "sure": 6,
+  "ozet": "Ocak açmadan, tek kâseyle hazır.",
+  "sure": 8,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "ocaksiz",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Ton balığını süzgeçte iyice süz, mısırı süz.",
-    "Ton balığını çatalla ufala, süzme yoğurt, mısır, tuz ve karabiberle karıştır.",
-    "Yeşilliği yıka, iyice kurula.",
-    "Lavaşı kuru tavada 15 saniye ısıt ki kırılmasın.",
-    "Ortasına yeşillik ve harcı şerit halinde koy, altını içe katla, sıkıca sar."
+    "Balığı ve mısırı süz: Konserve ton balığını süzgece dök, çatalla bastır; süzülmüş {ton-baligi} ton balığı olsun. {misir-konserve} konserve mısırı süzgecin öbür yanına al, yalnız onu soğuk suyla durula, silkele. İkisi de ıslak kalırsa yoğurtlu harç akar.",
+    "Yeşilliği hazırla: {yesillik} yeşilliği iki kez soğuk suda yıka, kâğıt havluya yay, üstüne havlu bastırarak kurula. Kalın sapları kopar, dürümü deler. Uzun yaprakları elinle ikiye böl.",
+    "Harcı karıştır: Kâsede {suzme-yogurt} süzme yoğurdu, {tuz:0.5} tuzu ve {karabiber:0.3} karabiberi karıştır. Ton balığını çatalla ufalayıp ekle, mısırı kat. Harç kaşıkta yığılı durmalı. Süzme yoğurt koyu olduğu için balığı bağlar, su eklemen gerekmez.",
+    "Lavaşı yumuşat: {lavas} lavaşı temiz bir havlunun üstüne ser, ıslattığın elini bir kez yüzüne gezdir ve havluyu üstüne kapat. 1 dakikada yumuşar, bükünce kırılmaz. Taze ve yumuşak lavaşı olduğu gibi kullan.",
+    "Doldur: Yeşilliği lavaşın ortasının biraz altına, 6 cm genişliğinde bir yatak gibi ser. Harcı üstüne yay, iki yanda üçer santim boş kalsın. Yaprak yatağı yoğurdun lavaşa geçmesini geciktirir.",
+    "Sar: Alt kenarı harcın üstüne çek, parmak uçlarınla geriye bastırıp sıkılaştır. Yanları içeri katla, sona kadar yuvarla. Gevşek sarılan dürümün harcı ilk ısırıkta alttan çıkar.",
+    "Kes, ye: Dürümü birleşme yeri altta olarak tabağa koy, 1 dakika beklet; kenar kendi nemiyle yapışır. Ortasından verev kes. Balık da yoğurt da soğuk yenir, tezgâhta bekletmeden bitir."
+  ],
+  "puf": [
+    "Harç sulu olduysa balık az süzülmüştür. Bir kaşık mısırı çatalla ezip kat, suyu tutar.",
+    "Mısırın bir kısmı ezilirse sorun değil, harcı koyulaştırır. Bütün taneler ise tatlı ve kıtır kalır.",
+    "Sıcak seviyorsan sarılmış dürümü kuru yapışmaz tavada, orta ateşte yüzü 1 dakika ısıt. Yoğurt kesilmesin diye uzatma.",
+    "Harç kapaklı kapta dolapta 1 gün durur. Sarılmış dürümü soğuk çantada taşı, 4 saat içinde ye."
   ]
 }

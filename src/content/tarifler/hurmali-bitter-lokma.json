@@ -1,9 +1,10 @@
 {
   "ad": "Hurmalı bitter lokma",
-  "ozet": "Hurma, kakao ve fındıkla kalıp çikolata.",
+  "ozet": "Hurma, kakao ve fındıktan yumuşak, koyu lokma.",
   "sure": 15,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,9 +25,18 @@
     }
   ],
   "adimlar": [
-    "Hurmaların çekirdeğini çıkarıp sıcak suda 10 dakika yumuşat, suyunu iyice süz.",
-    "Fındığı kuru tavada 3-4 dakika kavur, iri kır.",
-    "Hurma, kakao ve yağı rondoda parlak bir macun olana kadar çek. Fındığı kaşıkla karıştır.",
-    "Kâğıt serili kapta bir parmak kalınlığında bastır. 30 dakika dondur, kare kes. Dolapta sakla, oda sıcağında yumuşar."
+    "Hurmayı yumuşat: {hurma} hurmayı boyuna yar, çekirdeğini ve sapındaki sert ucu çıkar. Bir kâseye koy, {su:300} kaynar su dök, 6 dakika beklet; su hurmanın üstünü örtmeli. Parmakla kolay eziliyorsa yumuşamıştır, kuru hurmaya 3 dakika daha ver. Çekirdekleri say; rondoda kalan tek çekirdek hem bıçağı hem dişi kırar.",
+    "Fındığı kır: Hurma beklerken {findik} fındığı kesme tahtasına yay, geniş bıçağın yanıyla bastırarak kır, sonra 3–4 mm'lik parçalara kes. Toz hâline getirme, lokmada ısırınca duyulsun. Yarısını bir tabağa ayır.",
+    "Yağı erit: {hindistan-cevizi-yagi} hindistan cevizi yağını küçük bir bardağa koy, bardağı sıcak su dolu bir kâseye oturt. 1–2 dakikada şeffaflaşır. Katı girerse macunun içinde beyaz topaklar kalır.",
+    "Hurmayı süz: Hurmayı süzgece al, elinle hafifçe sıkıp suyunu akıt. Kâğıt havluyla dışını kurula. Fazla su kalırsa macun cıvık olur ve yuvarlanmaz.",
+    "Macunu çek: Hurmayı rondoda 1 dakika çek, kenarı sıyır. {kakao} kakaoyu ve erimiş yağı ekle, 1 dakika daha çek. Koyu, parlak ve bıçağın çevresinde top olan bir macun çıkmalı. Dağılıyorsa 1 tatlı kaşığı su kat, tekrar çevir.",
+    "Fındığı kat: Macunu rondodan çıkar, ayırmadığın fındığı spatulayla içine yedir. Rondoda çevirme, fındık toza döner. Macun eline çok yapışıyorsa 2–3 dakika dolaba koy.",
+    "Yuvarla: Avcunu suyla hafifçe ıslat. Macunu 12 parçaya böl, her birini 3 cm'lik top yap. Ayırdığın fındıkta yuvarlarken hafifçe bastır ki tutunsun. Kişi başı iki lokma düşer; hemen yersen yumuşak, dolapta 30 dakika beklersen sıkılaşır, ısırınca kırılır."
+  ],
+  "puf": [
+    "Fındığın çiğse kırmadan önce kuru tavada orta ateşte 4–5 dakika salla. Kabuğu çatlayıp kokusu çıkınca al, soğusun.",
+    "Kakao şekersiz olmalı; tatlılığı hurma verir. Yumuşak ve etli hurma seç; kuru hurma daha az tatlıdır, lokma acıya kaçar.",
+    "Macun cıvık kaldıysa düz bir kaba yayıp 15 dakika buzlukta tut. Toparlanınca yuvarla.",
+    "Saklama: Kapaklı kapta dolapta 1 hafta, buzlukta 2 ay durur. Sıcak odada yağı yumuşar, lokma elde bulaşır."
   ]
 }

@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Havucu soy, yarım parmak kalınlığında çubuklar kes; ince çubuk çabuk pişer.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Havucu kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 14 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Balığı ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Havuç yavaş piştiği için önce onu hazırla.",
+    "Havucu çubuk kes: {havuc} havucu soy, uçlarını at. 6 cm uzunluğunda böl, her parçayı boyuna 1 cm kalınlığında çubuklara kes. Kalınlıkları eşit olsun; ince çubuk yanarken kalını sert kalır. Kâğıt havluyla kurula.",
+    "Havucu fırına ver: Çubukları tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır, aralıklı yay. Isınmış fırının orta rafında 14 dakika pişir. Uçları kahverengileşmeye başlar, ortası daha serttir; balıkla birlikte tamamlanacak.",
+    "Köri karışımını yap: Küçük bir kâsede {kori} köriyi, {zerdecal} zerdeçalı, {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi karıştır. 5 dakika dursun; kuru baharat yağda açılır, fırında tozlu kalmaz.",
+    "Mezgiti hazırla: {mezgit} mezgit filetosu donmuşsa bir gece önceden dolaba alıp çözdürmüş ol. Havucun bitmesine 3 dakika kala dolaptan çıkar, yıkama. Kâğıt havluyla iki yüzüne bastırıp suyunu al. Karışımı kaşığın sırtıyla iki yüzüne sür, zerdeçal elini sarartır. Kullandığın kapları sıcak, köpüklü suyla yıka.",
+    "Balığı ekle: Tepsiyi çıkar, havuçları çevirip kenarlara it, balığı ortaya koy. İnce ucu varsa altına katla. Orta rafta 12–14 dakika daha pişir, balığı çevirme. Üstündeki köri kurur, kenarları hafifçe koyulaşır.",
+    "Kontrol et, tabağa al: Balığın en kalın yerini çatalla arala; köri dışını sarartır, sen içine bak. İçi mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Havuca bıçak ucu kolay girmeli. Balık önce hazırsa tabağa al, havucu 4–5 dakika daha tut. Geniş spatulayla servis et."
+  ],
+  "puf": [
+    "Körinin tuzlu çeşitleri var. Paketin arkasında tuz yazıyorsa balığın tuzunu yarıya indir.",
+    "Havuç hâlâ sertse kalın kesilmiştir. Tepsinin üstünü folyoyla kapatıp 5 dakika daha pişir; içeride kalan buhar onu yumuşatır.",
+    "Zerdeçal tahta kaşığı, plastiği ve bezi boyar. Cam ya da çelik kâse kullan, dökülen yeri hemen sil.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Kapaklı tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

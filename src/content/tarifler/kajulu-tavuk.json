@@ -1,7 +1,7 @@
 {
   "ad": "Kajulu tavuk",
   "ozet": "Soyalı, kuruyemişli tava.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -45,9 +45,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 2 santim küp doğra, kurula. Biberi ve soğanı aynı boy kes. Soya, bal, nişasta ve 4 kaşık suyu karıştır.",
-    "Kajuyu kuru tavada 2 dakika kavur, tabağa al.",
-    "Yağı yüksek ateşte ısıt, tavuğu tek sıra 6 dakikada çevirerek kızart. Soğan, biber ve ezilmiş sarımsağı ekle, 3 dakika çevir.",
-    "Sosu karıştırıp dök, 1 dakika koyulaştır. Tavuğun içi beyaz olmalı. Kajuyu en son kat."
+    "Sebzeyi ve sosu hazırla: {kapya-biber} kapya biberin çekirdeğini ayır, {sogan} soğanı soy, ikisini de 2 cm'lik karelere doğra; soğanın katlarını ayır. {sarimsak} sarımsağı ez, ayrı tut. Bir kâsede {soya-sosu} soya sosunu, {bal} balı, {nisasta} nişastayı ve {su:60} soğuk suyu topak kalmayana kadar karıştır. Sıcak su nişastayı topaklar.",
+    "Kajuyu kavur: 28 cm'lik geniş tavaya {kaju} kajuyu yağsız koy, orta ateşte 2–3 dakika sallayarak kavur. Yer yer altın benekler çıkınca hemen tabağa al. Başından ayrılma; kaju yarım dakikada yanar, sıcak tavada kalırsa kararmayı sürdürür.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik küpler doğra, boyları eş olsun. Tuzlamak ve bekletmek gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: Aynı tavayı orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma. Altı altın rengi olunca çevir, 2 dakika daha kızart. İçi henüz tam pişmemiş olabilir, sebzeyle tamamlanacak.",
+    "Sebzeyi ekle: Biberi ve soğanı tavuğun arasına at, 3 dakika sık sık çevir. Soğanın kenarı şeffaflaşsın, biber parlasın ama ısırınca ses versin. Sarımsağı ekle, 30 saniye çevir.",
+    "Sosla koyulaştır: Sosu yeniden karıştır; nişasta dibe çöker, karıştırmazsan tavaya su dökersin. Ateşi ortaya indir, sosu dök, 1 dakika durmadan çevir. Önce bulanık görünür, kaynayınca saydamlaşıp parlar ve parçaları sarar.",
+    "Kontrol et, kajuyu kat: En iri küpü kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 kaşık su ekleyip 1–2 dakika daha çevir. Ocağı kapat, kajuyu kat, bir kez karıştır ve iki tabağa böl. Soya sosu tuzludur, tuz ekleme."
+  ],
+  "puf": [
+    "Kajuyu sosla birlikte pişirme. Suyu çeker, yumuşar; en sonda girerse her lokmada kıtırlığı kalır.",
+    "Sos jöle gibi olduysa nişasta fazla kaynamıştır. 2–3 kaşık sıcak su kat, kısık ateşte karıştır, açılır.",
+    "Tuzlu kaju kullanıyorsan soya sosunun üçte birini ayır, sonunda tadına bakıp ekle.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ama kaju yumuşar. Bekleteceksen kajuyu ayrı sakla; yemeği dumanı tütene kadar ısıt, kajuyu sonra serp."
   ]
 }

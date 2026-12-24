@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle mezgit.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; mezgidi ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Mezgidi çöz ve kurula: {mezgit} mezgit filetosu donuksa geceden dolaba indir, süzgeçli bir kapta çözülsün; bu süre tarife girmez. Yıkama. Kâğıt havluya yatır, üstüne de havlu bastırıp suyunu çek, sonra yeni havluyla yinele. Kılçığı varsa cımbızla al, pişirene kadar dolapta tut. Salataya geçmeden elini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Pancarı rendele: Eldivenle {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştır, kâsede beklet. Mezgidin tadı hafiftir; pancarın topraksı tadı ekşide yumuşamazsa balığı bastırır.",
+    "Elmayı ve rokayı hazırla: {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {limon-suyu:4} limon suyuyla karıştır. {roka} rokayı yıkayıp kurut. {ceviz} cevizi iri kır. Balık pişince beklemez, bu yüzden hepsi hazır olsun.",
+    "Tavayı kızdır: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı çevirerek tabanın her yanına yay. Yağ dalgalanınca filetonun iki yüzüne {tuz:1.5} tuzu ve {karabiber} karabiberi serp.",
+    "İlk yüzü kızart: Filetoları aralıklı yatır; ince kuyruk ucunu altına katla ki kurumasın. 3–4 dakika hiç dokunma. Kenarlar matlaşıp altı açık altın rengi olunca balık tavadan kendiliğinden kayar; tavayı hafifçe sallayıp dene.",
+    "Bir kez çevir: Geniş spatulayı boydan boya altına sok, öbür elinle bir kaşıkla üstten tut, yavaşça çevir. 2 dakika daha pişir. En kalın yeri çatalla ayır; saydam yer kalmamalı, et iri beyaz yapraklar hâlinde açılmalı (63 °C).",
+    "Kâseyi kur: Balığı tavadan al, {limon-suyu:6} limon suyunu hemen üstüne gezdir. Rokayı ve pancarı kâsenin iki yarısına yay, mezgidi elinle kırmadan ortaya koy. Elmayı ve cevizi serp. Balığa değdikçe boyayacağı için pancarı yerken karıştır."
+  ],
+  "puf": [
+    "Mezgit çok su taşır. Kurulamadan tavaya koyarsan haşlanır ve çevirirken dağılır; kurulamaya ayırdığın iki dakika bu yemeğin en önemli işidir.",
+    "Balık yine de dağıldıysa üzülme, parçaları tavada 1 dakika daha kızart ve salataya didiklenmiş olarak kat.",
+    "Limonu pişirmeden önce sürme. Asit bu ince eti dışından yumuşatır, tavaya yapışmasına yol açar.",
+    "Tava kalabalık olmasın. İki fileto yan yana sığmıyorsa sırayla pişir; değen kenarlar birbirine yapışır ve buğulanır."
   ]
 }

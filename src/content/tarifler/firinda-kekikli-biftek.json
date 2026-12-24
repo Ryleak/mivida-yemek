@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 °C’ye ısıt. Eti 15 dakika önce dolaptan çıkar, kurula; yağın yarısı, ezilmiş sarımsak, kekik ve karabiberle ov.",
-    "Mantarı ikiye böl, biberi ve soğanı kalın dilimle. Kalan yağla karıştırıp tepsiye yay, 10 dakika pişir.",
-    "Eti sebzenin üstüne koy. 5 dakika sonra çevir, kalınlığına göre 4-7 dakika daha tut.",
-    "Ortası 63 °C olunca çıkar. Tahtada 5 dakika dinlendir, erken kesersen suyu akar.",
-    "Liflere dik ince dilimle, tepsideki sebze ve suyla servis et."
+    "Eti çıkar: {biftek} bifteği pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta beklet. 1,5–2 cm kalınlığında dilim bu tarife uygundur. İki yüzünü kâğıt havluyla kurula.",
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortanın bir üstüne koy. 10–12 dakikada ısınır; sebzeyi ve eti bu sürede hazırla.",
+    "Sebzeyi hazırla: {mantar} mantarı nemli kâğıt havluyla sil, ikiye böl. {kapya-biber} kapya biberin çekirdeğini çıkar, 2 cm genişliğinde şerit kes. {kirmizi-sogan} kırmızı soğanı 1 cm kalınlığında dilimle. Kenarlı tepside {zeytinyagi:6} zeytinyağı ve {tuz:2} tuz ile karıştır.",
+    "Sebzeyi önden pişir: Tek kat yay, 10 dakika pişir. Mantar önce suyunu salar, sonra çekmeye başlar; biberin kenarları yumuşar. Et daha çabuk piştiği için sonra girecek.",
+    "Eti ov: {sarimsak} sarımsağı ez, {zeytinyagi:6} zeytinyağı, {kekik} kekik, {karabiber} karabiber ve {tuz:3} tuz ile karıştır. Bifteğin iki yüzüne sür. Hemen pişecekse bekletmen gerekmez.",
+    "Eti sebzenin üstünde pişir: Tepsiyi çıkar, sebzeyi karıştır, eti üstüne yan yana koy. 4 dakika pişir, maşayla çevir, ortası pembe olsun dersen 3–4 dakika, iyi pişmiş için 6–7 dakika daha tut. Fırındaki biftek tavadaki gibi koyu kabuk bağlamaz; üstü kahverengi olur.",
+    "Kontrol et, dinlendir: En kalın yeri 63 °C göstermeli; bastırınca yaylanmalı, akan suyu pembe olmalı. Suyu kırmızıysa 2 dakika daha tut. Tahtaya al, 3 dakika beklet. Erken kesersen suyu tahtaya akar. Sebze sönmüş fırında sıcak kalsın.",
+    "Dilimle, tabağa al: Bifteğin liflerini bul, onlara dik yönde yarım santim kalınlığında dilimle. Sebzeyi tabağa yay, eti üstüne diz, tepsideki ve tahtadaki suyu gezdir."
+  ],
+  "puf": [
+    "Biftek 1 cm'den inceyse her yüze 2–3 dakika yeter. İnce et uzun kalırsa kösele gibi sertleşir.",
+    "Mantar tepside göl gibi su bıraktıysa eti koymadan önce suyu bir kaşıkla al; yoksa et haşlanır, gri kalır.",
+    "Daha kızarık bir yüz istersen son 2 dakikada yalnız üst ısıtıcıyı aç ve fırının başında bekle.",
+    "Saklama: Et ve sebze kapaklı kapta dolapta 3 gün durur. Tavada orta ateşte, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Tavada körili tavuk, karnabahar",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 26,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Karnabaharı ve 3 kaşık suyu ekle, kapağı kapat, 9 dakika pişir. Suyu bitince kızarsın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Karnabaharı ayır: {karnabahar} karnabaharı yıka, 3 cm'lik çiçeklere ayır; iri olanı sapından ikiye böl. Kesilen düz yüz tavaya oturur ve daha iyi kızarır. Kalın sapı da soyup ince dilimle, ziyan olmaz.",
+    "Kapakta yumuşat: Karnabaharı 28 cm'lik kapaklı, yapışmaz tavaya yay, {su:75} su ve {tuz:1} tuz ekle. Kapağı kapat, orta ateşte 5–6 dakika tut. Sapına bıçak girmeli ama hafif direnmeli.",
+    "Tavuğu körile: Karnabahar yumuşarken {tavuk-gogsu} tavuk göğsünü dolaptan al, yıkama, kâğıt havluyla kurula, 3 cm'lik küpler doğra. Bir kapta {zeytinyagi:4} zeytinyağı, {kori:1} köri, {zerdecal} zerdeçal ve {tuz:1.5} tuzla karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Karnabaharı kızart: Kapağı aç, kalan suyu 1 dakikada uçur. {zeytinyagi:4} zeytinyağını ve {kori:1} köriyi serp, ateşi orta-yükseğe çıkar. 4 dakikada iki kez çevir; düz yüzlerde kahverengi lekeler oluşmalı. Tabağa al.",
+    "Tavuğu pişir: Boşalan tava sıcaktır, yeniden ısıtman gerekmez. Ateşi ortaya al, tavuğu tek sıra yay, 3 dakika oynatma. Çevir, 4–5 dakika daha pişir. Köri koyu altına döner, kararmamalı.",
+    "Kontrol et: En iri küpü ortadan kes. İçi beyaz, suyu berrak olmalı (74 °C). Dış yüzü sarı olduğu için renge değil, kesiğin içine bak. Pembeyse 2 dakika daha çevir.",
+    "Birleştir: Karnabaharı geri koy, {limon-suyu} limon suyunu ve {su:15} suyu dök. 1 dakika karıştırıp tavanın dibindeki baharatı çöz. Ocağı kapat, tadına bak, derin bir tabağa al."
+  ],
+  "puf": [
+    "Karnabahar önce buğuda, sonra yağda pişer. Çiğken kızartılırsa ucu yanar, sapı sert kalır.",
+    "Köriyi kuru tavaya atma, yağla buluştur. Yağda kokusu açılır, kuru tavada birkaç saniyede acılaşır.",
+    "Zerdeçal tahta kaşığı ve plastik kabı boyar. Karıştırmak için çelik kaşık ve cam kap kullan.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada, kapağı açık, dumanı tütene kadar ısıtırsan karnabahar sulanmaz."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Hindi fümeli kahvaltı tortilla",
   "ozet": "Yumurtalı, elde yenir.",
-  "sure": 8,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Yumurtaları biraz tuzla çırp. Ispanağı yıka, kurula. Kaşarı rendele.",
-    "Tavada yağı orta ateşte ısıt, ıspanağı 30 saniye çevir, yumurtayı dök.",
-    "Altı tutunca kaşarı ve fümeyi yay, tortillayı üstüne kapat, hafif bastır, 1 dakika bekle; yumurtaya yapışır.",
-    "Çevir, tortillayı 1 dakika kızart, katlayıp ye."
+    "Ispanağı hazırla: {ispanak} ıspanağın kalın saplarını kopar, yaprakları bol soğuk suda iki kez çalkala, her seferinde suyu dök. Kâğıt havluyla bastırarak kurula; ıslak yaprak yumurtayı sulandırır. 2 cm eninde şeritler doğra.",
+    "Yumurtayı ve iç malzemeyi hazırla: {yumurta} yumurtayı derin bir kapta {tuz:0.5} tuzla 20 saniye çırp, akı sarısına karışsın. Füme ve peynir tuzludur, tuzu artırma. {kasar} kaşarı rendele. {hindi-fume} hindi fümeyi 2 cm eninde şeritlere böl; hazır pişmiştir, yalnız ısınacak.",
+    "Tavayı ısıt: Tortillanla aynı boyda, 24–26 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı eğip kenarlara kadar yay. Tava tortilladan çok büyükse yumurta kenardan taşar ve katlanmaz.",
+    "Ispanağı söndür, yumurtayı dök: Ispanağı 30–40 saniye çevir, yaprak çökünce tabana yay. Yumurtayı üstüne dök, tavayı çevirerek eşit dağıt. 40–60 saniye bekle; altı tutacak, üstü ıslak kalacak.",
+    "Tortillayı yapıştır: {tortilla} tortillayı ıslak yumurtanın üstüne ser, avcunla değil spatulayla her yerine hafifçe bastır. 1 dakika tut. Yumurta pişerken tortillaya yapışır, ikisi tek parça olur.",
+    "Ters çevir: Spatulayı kenardan altına sok, tavayı biraz eğip tek hareketle çevir. Tortilla altta, yumurta üstte kalır. Yumurtada akışkan yer varsa kapağı 1 dakika kapat. Sıvı yumurta bitmeden peyniri koyma.",
+    "Doldur, katla: Kaşarı yumurtanın bir yarısına serp, hindi fümeyi üstüne yay. Öbür yarıyı üstüne katla, spatulayla bastır. Kısık-orta ateşte her yüzünü 40–60 saniye kızart; peynir erisin, tortilla altın benekler alsın.",
+    "Kes ve ye: Tahtaya al, 1 dakika beklet ki kaşar akmasın. Ortadan ikiye kes. Yanında taşıyacaksan alt ucunu yağlı kâğıda sar, sıcakken elinde ye."
+  ],
+  "puf": [
+    "Yumurta tümüyle pişince tortilla yapışmaz. Üstü hâlâ parlak ve ıslakken ser; geç kaldıysan ayrı ayrı katla, tadı değişmez.",
+    "Çevirmekten çekiniyorsan tavanın üstüne düz bir tabak kapat, ters çevir, sonra tabaktan tavaya geri kaydır.",
+    "Tortillayı en son kızartmanın nedeni ince olmasıdır. Yüksek ateşte bir dakikada yanar ve katlarken kırılır.",
+    "Soğuyunca tortilla yumuşar. Dolapta kapalı kapta 1 gün durur; kuru tavada kısık ateşte, ortası sıcak olana kadar her yüzünü 2 dakika ısıt."
   ]
 }

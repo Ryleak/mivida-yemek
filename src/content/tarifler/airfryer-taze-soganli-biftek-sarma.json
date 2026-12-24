@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer taze soğanlı biftek sarma",
   "ozet": "İnce et, teriyaki sos.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Kasapta 3 milim inceltilmiş biftekleri 8 şerit yap. Taze soğanı et eninde kes, havucu 3 milimlik çubuklar doğra.",
-    "Her şeride soğan ve havuç koy, sıkıca sar, kürdanla tuttur. Dışına yağ sür. Tahtayı, bıçağı ve elini köpüklü sıcak suyla yıka.",
-    "Sarmaları ek yeri altta, tek kat diz, 5 dakika pişir.",
-    "Çevir, teriyaki sosu sür, susamı bastır, 3 dakika daha pişir. Sarmanın ortasındaki et de renk değiştirmiş olmalı.",
-    "Kürdanları çıkar, pirinç patlağıyla ye. Teriyaki tuzludur, ayrıca tuz atma."
+    "Eti şerit yap: {biftek} bifteği kasapta 3 milim inceliğinde açtır; kalın et sarılmaz. Dolaptan şimdi çıkar, kâğıt havluyla kurula. 8 cm eninde, 15 cm boyunda şeritlere böl; kişi başı dört şerit çıkar. Yırtılan yer olursa iki parçayı üst üste bindir.",
+    "Sebzeyi kes: {taze-sogan} taze soğanı yıka, kökünü kes, kurula, 8 cm'lik parçalara böl; kalın beyaz kısmı boyuna ikiye ayır. {havuc} havucu soy, 8 cm boyunda, kibrit çöpü inceliğinde çubuklar kes. Havuç 8 dakikada ancak bu incelikte yumuşar.",
+    "Sar ve tuttur: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada sebzeyi şeritlere paylaştır, kısa kenar boyunca yatır, çekerek sıkıca sar, ucunu kürdanla deşip tuttur. Gevşek sarılan rulo pişince açılır.",
+    "Yağla: Ruloların dışına {zeytinyagi} zeytinyağını elinle ince sür. Teriyaki tuzlu olduğu için et için ayrıca tuz atma. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Ruloları ek yeri alta gelecek biçimde, tek kat ve aralıklı diz. 200 derecede 5 dakika pişir. Etin dışı kahverengiye dönmeli, ek yeri kapanmalı.",
+    "Sosla ve bitir: Ruloları maşayla çevir. {teriyaki:20} teriyaki sosu fırçayla ya da kaşıkla üstlerine sür, {susam} susamı serpip parmağınla bastır. 3 dakika daha pişir. Sos parlayıp yapışkan olmalı, susam altın rengi almalı.",
+    "Kontrol et: Bir ruloyu ortadan kes; en içteki et katı da renk değiştirmiş olmalı, kırmızılık kalmamalı. Kalmışsa ısıyı 180 dereceye indirip 2 dakika daha tut; 200 derecede sos yanar.",
+    "Tabağa al: Kürdanları say ve hepsini çıkar. Ruloları ikiye bölüp kesik yüzü üste gelecek biçimde diz. {pirinc-patlagi} pirinç patlağını yanına koy, ayırdığın {teriyaki:20} teriyaki sosu küçük kapta ver. Pirinç patlağını sosla ıslatıp bekletme, saniyeler içinde yumuşar."
+  ],
+  "puf": [
+    "Teriyaki şekerlidir, başta sürülürse et pişmeden yanar. Bu yüzden son 3 dakikada sürülür.",
+    "Çiğ ete değen fırçayı ayırdığın sosa batırma. Sosu baştan iki kaba bölmenin nedeni budur.",
+    "Kalın kürdan eti yırtar. Kürdanı ruloya boydan değil, ek yerinden enine geçir.",
+    "Saklama: Rulolar kapaklı kapta dolapta 2 gün durur. 170 derecede 3 dakika ısıt, sosu sonra gezdir."
   ]
 }

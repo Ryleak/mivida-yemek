@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu avokadolu salata",
   "ozet": "Proteinli kâse.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu streç arasında 1,5 cm kalınlığa döv, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavayı orta ateşte ısıt, birkaç damla yağla tavuğun iki yüzünü 6'şar dakika pişir. Kes: içi bembeyaz olmalı. 3 dakika dinlendir, dilimle.",
-    "Marulu yıka, iyice kurula, doğra. Domatesi küp doğra.",
-    "Avokadoyu küp doğra, hemen limonun bir kısmını sık; kararmaz.",
-    "Kalan yağ, limon ve tuzu çırp, sebzeyi harmanla.",
-    "Tavuğu ve avokadoyu üstüne koy, hemen ye."
+    "Yeşilliği hazırla: {marul} marulu yaprak yaprak ayır, bol soğuk suda yıka, süz ve temiz bezle kurula. Islak marul sosu sulandırır. 3 cm'lik parçalara kopar, geniş bir kâseye koy. {domates} domatesi yıka, 2 cm'lik küp doğra, suyu akarsa kâseye alma.",
+    "Tavuğu küp doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik küpler hâlinde doğra; avokadoyla aynı boyda olunca çatala birlikte gelir. {tuz:3} tuz ve {karabiber:1} karabiberle ov, bekletme. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 1,5–2 dakika ısıt, bir damla su cızırdayıp yuvarlansın. {zeytinyagi:4} zeytinyağını koy, tavayı eğerek yay. Yağ dalgalanınca hazırdır, duman çıkarsa ateşten çekip yarım dakika bekle.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı diz, 3 dakika oynatma; altı altın rengi olsun. Sonra spatulayla çevirerek 4–5 dakika daha pişir. En iri küpü ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembelik varsa 1–2 dakika daha çevir.",
+    "Tavuğu ılıt: Tavuğu temiz bir tabağa al, 3–4 dakika beklet. Suyu içinde kalır, buharı gider. Tavadan çıktığı gibi kâseye atarsan marul söner, avokado ılınıp ezilir.",
+    "Avokadoyu doğra: Bu sırada {avokado} avokadoyu boydan kes, çekirdeği çıkar, etini kaşıkla bütün hâlde al. 2 cm'lik küp doğra. {limon} limonu sık, suyunun yarısını hemen avokadonun üstüne gezdir; hava alan kesik yüz 10 dakikada kararır, limon bunu geciktirir.",
+    "Sosu çırp: Kalan limon suyunu, {zeytinyagi:6} zeytinyağını ve {tuz:1} tuzu bir bardakta çatalla 15 saniye çırp; bulanık ve hafif koyu olsun. Tadına bak. Avokado yağlı ve tatlımsıdır, sos tek başına biraz ekşi gelmeli.",
+    "Harmanla: Marulu ve domatesi sosla dipten yukarı 5–6 kez çevir. Avokadoyu ve tavuğu üstüne koy, yalnız bir iki kez hafifçe karıştır; fazla karıştırırsan avokado ezilip salatayı bulamaç yapar. İki kâseye bölüp hemen ye."
+  ],
+  "puf": [
+    "Olgun avokado, sapının yanına bastırınca hafifçe içeri göçer. Taş gibi sertse bu salataya girmez; kâğıt torbada tezgâhta 2–3 gün beklet.",
+    "Avokadoyu elinde bıçakla çekirdek çıkararak kesme. Tahtaya koy, çekirdeğin altına kaşık sokup kaldır; el kesiklerinin çoğu bu işte olur.",
+    "Avokadolu salata saklanmaz, kararır. Artacaksa tavuğu ayrı kapta dolaba koy, 3 gün içinde ye; avokadoyu yiyeceğin zaman kes."
   ]
 }

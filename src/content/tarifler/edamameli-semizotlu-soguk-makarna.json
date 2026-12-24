@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve edamame.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Üstüne limon suyu, zeytinyağı ve pul biber gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Edamameyi üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Suyu kaynat: {su:1000} suyu su ısıtıcısında kaynat, orta boy tencereye dök, yüksek ateşe koy. Fokurdayınca {tuz:10} tuzu at. Aynı suda edamame de haşlanacak; su bol olmazsa donuk taneler kaynamayı durdurur.",
+    "Makarnayı at: {tam-bugday-makarna} tam buğday makarnayı kaynar suya dök, ilk 1 dakika karıştır ki dibe yapışmasın. Orta-yüksek ateşte, kapaksız, paketteki süre kadar pişir; tam buğdayda bu çoğu zaman 9–10 dakikadır. Soğuk yenecek makarnayı erken alma, soğuyunca sertleşir.",
+    "Semizotunu ayıkla: Makarna pişerken {semizotu} semizotunun yapraklarını ve ince uçlarını kopar, kalın saplarını at. Bol soğuk suya bastır, 1 dakika bekle, suyun içinden kaldırarak al; kum dipte kalır. Dipte kum gördükçe suyu yenile, sonra kâğıt havluyla kurula.",
+    "Edamameyi aynı suya ekle: Makarnanın bitmesine 5 dakika kala {edamame} iç edamameyi donuk hâliyle tencereye at, çözdürme. Su 1 dakikada yeniden kaynar. Sonunda bir tane tat: içi sıcak ve yumuşak olmalı, dişe hafifçe direnmeli.",
+    "Yoğurdu çırp: {domates} domatesi 1 cm'lik küp doğra, akan çekirdekli suyunu tahtada bırak. Geniş bir kapta {yogurt} yoğurdu, elinle küçük parçalara kopardığın {feslegen} fesleğeni ve {tuz:1} tuzu 20 saniye çırp.",
+    "Süz ve soğut: Makarnayla edamameyi birlikte süzgece dök. Soğuk suyun altında 30–40 saniye, elinle karıştırarak soğut; ılıklık kalmasın, sıcak makarna yoğurdu sulandırır ve semizotunu pörsütür. Süzgeci damla akmayana kadar silkele.",
+    "Karıştır ve tamamla: Edamameli makarnayı yoğurdun içine al, semizotunu ve domatesi ekle, alttan üste 4–5 kez çevir. {limon-suyu} limon suyunu ve {zeytinyagi} zeytinyağını gezdir, {pul-biber} pul biberi serp. Tadına bak; koyu geldiyse bir kaşık soğuk suyla aç. Semizotu diriyken, hemen ye."
+  ],
+  "puf": [
+    "Kabuklu edamame aldıysan bu tarife kabuğuyla girmez, kabuğu yenmez. Kaynar suda 5 dakika haşla, soğuk suda tut, taneleri parmakla sıkıp çıkar.",
+    "Makarna yoğurdu çekip kuruduysa yeniden yoğurt arama; bir iki kaşık soğuk su ve limon suyuyla karıştır, açılır.",
+    "Semizotu tuzla buluşunca suyunu salar. Yanında götüreceksen semizotunu ve domatesi ayrı kapta taşı, yerken karıştır.",
+    "Yoğurtlu makarna kapaklı kapta dolapta 1 gün durur; semizotu karışmışsa ertesi gün sulanır, süzüp karıştır."
   ]
 }

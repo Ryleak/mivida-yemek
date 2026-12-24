@@ -1,9 +1,10 @@
 {
   "ad": "Yumurtalı mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve yumurta.",
-  "sure": 19,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, yumurta şeritlerini üstüne ekle ve sıcak ye."
+    "Sebzeleri hazırla: Yulafın suyu için su ısıtıcıyı doldurup çalıştır. {ispanak} ıspanağı iki kez yıka, süz, kalın saplarını atıp ince doğra. {misir-konserve} konserve mısırı süzgeçte durula. {parmesan} parmesanı rendele. Yumurta çabuk piştiği için bunların hepsi baştan hazır olsun.",
+    "Yumurtayı çırp: {yumurta} yumurtayı derin bir kâseye kır, {yumurta-beyazi} yumurta beyazını, {karabiber:1} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30 saniye çırp; ak ile sarı ayrı ayrı görünmemeli. Fazla köpürtme, kabarır ama tavada söner. Çiğ yumurta değen elini sabunla yıka.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta-kısık ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı çevirerek tabana ve kenarına yay. Yumurtadan bir damla düşür; hemen beyazlayıp sessizce tutuyorsa tava hazır, sertçe cızırdıyorsa fazla sıcaktır.",
+    "Yumurtayı pişir: Karışımı dök, 30 saniye bekle. Tutan kenarları spatulayla ortaya çek, tavayı eğip sıvı yumurtayı boşalan yere akıt; bunu 1 dakika sürdür. Üstü hâlâ parlakken kapağı kapat, kısık ateşte 3–4 dakika pişir. Ortasına bastır: akışkan yer kalmamalı, hafifçe yaylanmalı (71 °C).",
+    "Yulafı ocağa koy: Tavanın kapağını kapatınca küçük tencerede {su:200} sıcak su ile {yulaf} yulaf ezmesini orta ateşe al. Kaynadıktan sonra 5 dakika, dibini sıyırarak karıştır; taneler şişsin, lapa kaşığın arkasını kaplasın.",
+    "Yumurtayı dilimle: Pişen yumurtayı kesme tahtasına kaydır, 2 dakika beklet; hemen kesersen buharı çıkarken sulanır. Ortadan ikiye katla, 2 cm genişliğinde şeritlere kes.",
+    "Ispanağı söndür: Lapaya mısırı ve ıspanağı kat, 1–2 dakika, yapraklar tamamen sönene kadar karıştır. Koyuysa {su:30} sıcak su ekle; suluysa 1 dakika daha kaynat.",
+    "Parmesanla bitir: Ocağı kapat, parmesanı ve kalan {karabiber:1} karabiberi lapada erit, tuzuna bak. Kâseye al, yumurta şeritlerini üstüne diz. Şeritler sıcak lapanın üstünde ılık kalır; bekletmeden ye."
+  ],
+  "puf": [
+    "Yumurtanın altı kahverengileşip üstü çiğ kalıyorsa ateş yüksektir. Tavayı 20 saniye ateşten kaldır, kapağı kapalı tut, sonra kısık ateşte bitir.",
+    "Yumurta beyazı yağsızdır, fazla pişince lastik gibi olur. Kapağı 4 dakikadan önce aç ve bak; ortası tuttuğu an al.",
+    "Çiğ yumurtayı lapaya karıştırma. Pıhtılaşıp topak topak olur ve lapayı sulandırır; ayrı pişen şeritler dokusunu korur.",
+    "Saklama: Yumurta ve lapa ayrı kaplarda dolapta 1 gün durur. Isıtırken ikisinin de ortası dumanı tütecek kadar ısınsın."
   ]
 }

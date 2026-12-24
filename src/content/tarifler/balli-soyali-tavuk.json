@@ -1,9 +1,10 @@
 {
   "ad": "Ballı soyalı tavuk",
   "ozet": "Parlak soslu, susamlı.",
-  "sure": 20,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Pirinci üç kez yıka. 1 ölçü pirince 1,5 ölçü su ve bir tutam tuz koy; kaynayınca kısık ateşte kapağı kapalı 12 dakika pişir.",
-    "Bu arada tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Soya, bal ve ezilmiş sarımsağı karıştır.",
-    "Tavayı yüksek ateşte ısıt, birkaç damla yağ koy. Tavuğu tek sıra yay, 3 dakika oynatmadan kızart, çevir, 3 dakika daha pişir.",
-    "Sosu dök, sürekli çevirerek 3 dakika koyulaştır; parlak kaplama olunca tamam.",
-    "Bir parçayı kes: içi beyaz olmalı. Pilavın üstüne al, susamla bitir."
+    "Pirinci ocağa koy: {pirinc} pirinci süzgeçte, akan su berraklaşana kadar 1–2 dakika yıka; nişastası gidince taneler birbirine yapışmaz. Kapaklı küçük bir tencereye al, {su:240} sıcak su ve {tuz:2} tuz ekle. Orta ateşte kaynayınca bir kez karıştır, kapağı kapat, en kısık ateşte 12 dakika pişir.",
+    "Tavuğu doğra: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, sallanan iri yağları kesip at. 3 cm'lik küpler doğra. Marine etmek gerekmez, tadı sostan alacak. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu karıştır: {sarimsak} sarımsağı ez. {soya-sosu} soya sosunu, {bal} balı ve {su:15} suyu küçük bir kâsede sarımsakla karıştır; bal dipte kalmasın, kaşığa yapışan kısmı erisin. Bu miktar soya bütün yemeğin tuzudur, tavuğu ayrıca tuzlama.",
+    "Pirinci demle: 12 dakika dolunca ocağı kapat, kapağı açmadan 10 dakika beklet. Dipteki buhar üstteki tanelere geçer, sert kalan yer yumuşar. Tavuğu bu sürede pişireceksin.",
+    "Tavuğu kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdamalı. Yağ koyma, budun kendi yağı yeter. Tavuğu tek sıra, aralıklı yay, ateşi orta-yükseğe çıkar ve 4 dakika oynatma. Altı kahverengi olunca çevir, 4 dakika daha pişir.",
+    "Sosla parlat: Ateşi ortaya indir, sosu tavuğun üstüne dök. 2–3 dakika sürekli çevir. Önce köpürür, sonra ağırlaşır; kaşığın geçtiği yer bir an açık kalıyor ve parçalar cilalı görünüyorsa hemen ocaktan al. Bal bu noktadan sonra bir dakikada yanar.",
+    "Kontrol et, kâseye al: En iri parçayı kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse {su:30} su ekle, kapağı kapat, kısık ateşte 2 dakika daha tut. Pirinci çatalla havalandır, iki kâseye böl. Tavuğu sosuyla üstüne koy, {susam} susamı serp."
+  ],
+  "puf": [
+    "Tavuk su salıp fokurduyorsa tava kalabalık ya da ateş düşüktür. Suyu uçurmadan sosu dökme; sos sulanır, parçaya yapışmaz.",
+    "Sos taş gibi koyulaştıysa bal karamele dönmüştür. Tavayı ocaktan çek, 2 kaşık sıcak su döküp karıştır, yeniden açılır.",
+    "Göğüs etiyle yaparsan kızartmayı 3'er dakikaya indir. But fazla pişince kurumaz, göğüs kurur.",
+    "Saklama: Pirinci ve tavuğu ayrı kaplarda, 2 saat dolmadan dolaba koy. Pirinci ertesi gün, tavuğu 3 gün içinde, dumanı tütene kadar ısıtıp ye."
   ]
 }

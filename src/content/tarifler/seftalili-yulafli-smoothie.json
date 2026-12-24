@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,15 @@
     }
   ],
   "adimlar": [
-    "Şeftalinin çekirdeğini çıkar, kabuğuyla doğra. Kabuk tüylüyse iyi yıka ya da soy.",
-    "Yulafı ve bademi blenderda ince çek.",
-    "Süt, yoğurt ve şeftaliyi ekle, bir dakika pürüzsüz olana kadar çalıştır.",
-    "Soğuk istersen şeftaliyi önceden dondur, buz sulandırır. Hazırlayınca hemen iç."
+    "Yulafla bademi çek: {yulaf} yulafı ve {badem} bademi kuru blender haznesine koy, kapağı kapat, 30 saniye yüksek hızda çalıştır. Pudra gibi ince olmalı, parmağının arasında badem kırığı hissetmemelisin. Sıvıdan sonra girerlerse bıçaktan kaçar, iri kalırlar.",
+    "Sütle beklet: {sut} sütü üstüne dök, 5 saniye çalıştır, kapağı kapalı bırak. Sen şeftaliyi hazırlarken yulaf sütü çeker, içecekte çiğ yulaf tadı kalmaz.",
+    "Şeftaliyi doğra: {seftali} şeftaliyi akan suda ovarak yıka; kabuğun tüyü ağızda kaşındırır. Çizgisi boyunca çepeçevre kes, iki yarıyı ters yöne çevirip ayır, çekirdeğini çıkar. Kabuğuyla 2–3 cm'lik parçalara doğra. Tüyü çıkmıyorsa kabuğunu soy.",
+    "Pürüzsüz çek: Şeftaliyi ve {yogurt} yoğurdu dolaptan çıkmış, soğuk hâliyle hazneye ekle. 1 dakika yüksek hızda çalıştır. Renk eşit açık turuncu olmalı, kabuk küçücük benekler hâlinde kalmalı. Parça takılırsa durdur, kaşıkla aşağı it, yeniden çek.",
+    "Bardağa al: Bir kaşıkla kıvamına bak; kaşıktan ağır ağır akmalı. Çok koyuysa 1–2 kaşık soğuk su ekleyip 5 saniye daha karıştır. Büyük bir bardağa dök ve 10 dakika içinde iç, bekledikçe yulaf koyulaştırır."
+  ],
+  "puf": [
+    "Tatlılığın tamamı şeftaliden gelir. Sapının dibine hafifçe bastır; esniyor ve kokuyorsa olgundur. Sert şeftaliyi 1–2 gün tezgâhta beklet.",
+    "Daha soğuk istersen şeftaliyi bir gece önceden doğrayıp dondur, donuk hâliyle çek. Buz koyma, eriyince tadı sulandırır.",
+    "Saklama: Kapaklı şişede dolapta 1 gün durur. Üstü kararır ve ayrışır, bozulduğundan değildir; çalkalayıp iç."
   ]
 }

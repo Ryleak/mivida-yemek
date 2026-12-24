@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Patatesleri yıka, çatalla del, yağ ve tuzla ov. Airfryer'da 195 derecede 35-40 dakika, bıçak kolay girene kadar pişir.",
-    "O sırada kıymayı kızgın tavada soğanla 7 dakika kavur, salçayı ve 2 kaşık suyu ekle, 1 dakika pişir.",
-    "Patatesleri yar, içini çatalla kabart, kaşarı karıştır; sıcakken erir.",
-    "Kıymayı doldur, yoğurdu üstüne koy."
+    "Patatesleri hazırla: {patates} patatesi akan suyun altında elinle ovarak yıka; kabuğu da yenecek. Hepsi eş boyda, yumruktan biraz küçük olsun ki aynı anda pişsin. Kâğıt havluyla kurula. Her birini çatalla 6–7 yerinden, 1 cm derine kadar del; buhar oradan çıkar, patates patlamaz.",
+    "Yağla ve tuzla: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada {zeytinyagi:3} zeytinyağını ve {tuz:3} tuzu patateslerin üstüne dök, kabukları parlayana kadar elinle ov.",
+    "Patatesi pişir: Patatesleri sepete aralarında boşluk kalacak biçimde diz. 200 derecede 32–35 dakika pişir, 18. dakikada maşayla çevir. İnce bir bıçak ortasına kadar takılmadan giriyorsa pişmiştir. Takılıyorsa 4–5 dakika daha tut.",
+    "Malzemeyi doğra: Patatesin bitmesine 15 dakika kala {sogan} soğanı yemeklik, yani yarım santimden küçük küp doğra. {kasar} kaşarı rendele. Kıymayı dolapta tut, tava ısınınca çıkaracaksın.",
+    "Kıymayı kavur: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:2} zeytinyağını ve soğanı koy, 3 dakika, kenarları şeffaflaşana kadar çevir. Ateşi orta-yükseğe al, {yagsiz-kiyma} yağsız kıymayı ekle, 1 dakika dokunma, sonra tahta kaşıkla ezerek 5 dakika kavur. Kıyma önce su salar; su uçup cızırtı başlayınca kahverengileşir. İçinde pembe parça kalmamalı (71 °C).",
+    "Salçayla bağla: Ateşi ortaya indir. {domates-salcasi} domates salçasını kıymanın ortasına koy, kokusu çıkana kadar 1 dakika çevir. {su:60} sıcak su, {tuz:2} tuz ve {karabiber:0.5} karabiber ekle. 1–2 dakika, su azalıp harç nemli kalana kadar pişir. Ocağı kapat, üstünü ört; patatesi beklerken kurumaz.",
+    "Patatesi kabart: Patatesleri tabağa al, boyuna yar ama dibini kesme. Temiz bir bezle iki ucundan tutup ortaya doğru it, ağzı açılır. İçini kabuğu delmeden çatalla kabart, kaşarı paylaştırıp hemen karıştır; patates sıcakken kaşar kendiliğinden erir.",
+    "Doldur: Sıcak kıymayı patateslerin içine paylaştır, taşanı yanına bırak. {yogurt} yoğurdu en üste kaşıkla koy. Bekletme; soğudukça kaşar sertleşir, yoğurt sulanır."
+  ],
+  "puf": [
+    "Avucunu dolduran iri patates 45 dakikayı bulur. Elindekiler böyleyse boyuna ikiye böl, kesik yüzü üste diz; 25 dakikada pişer.",
+    "Patatesi folyoya sarma. Folyoda buğulanır, kabuğu yumuşak ve ıslak kalır.",
+    "Kıyma tavada su içinde kalıyorsa ateş düşüktür. Ateşi yükselt, karıştırmayı azalt; su 2 dakikada uçar, kıyma ondan sonra kızarır.",
+    "Saklama: Patatesi ve kıymayı en geç 2 saat içinde ayrı kaplarda dolaba koy, 2 gün içinde ye. Airfryer'da 180 derecede 8 dakika, ortasından duman çıkana kadar ısıt; yoğurdu sonra koy."
   ]
 }

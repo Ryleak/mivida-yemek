@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pirinç eriştesini derin kaba koy, üstünü kaynar suyla ört, 6 dakika ya da paketteki süre kadar beklet, süz.",
-    "O sırada lahanayı ince şerit, taze soğanı 4 santim boyunda doğra, sarımsağı ez.",
-    "Tavayı yüksek ateşte ısıt. Kıymayı yağsız koy, 5 dakika, pembesi kalmayıp kenarları çıtırlaşana kadar ezerek kavur.",
-    "Kimyonu, acı pul biberi ve sarımsağı ekle, 30 saniye çevir. Lahanayı kat, 2 dakika diri kalacak kadar döndür.",
-    "Erişteyi, soya sosunu, sirkeyi ve taze soğanı ekle, 1 dakika karıştır. Soya sosu tuzludur, ayrıca tuz atma."
+    "Suyu kaynat, sebzeyi doğra: Isıtıcıda {su:1000} suyu kaynamaya bırak. O sırada {lahana} lahananın kalın damarını çıkar, yaprakları yarım santim genişliğinde şerit kes. {taze-sogan} taze soğanı yıka, 4 cm'lik boylara ayır. {sarimsak} sarımsağı soy, ez.",
+    "Erişteyi ıslat: {pirinc-eriste} pirinç eriştesini derin kaba koy, kaynar suyu üstüne dök, hepsi altta kalsın. 6 dakika ya da pakette yazan süre kadar beklet, bir kez çatalla ayır. Isırınca ortası hafif diri olmalı; tavada bir dakika daha yumuşayacak. Beklerken {soya-sosu} soya sosunu ve {sirke} sirkeyi küçük bir kapta birleştir, hemen kıymaya geç.",
+    "Kıymayı kızart: 28–30 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika ısıt. {kuzu-kiyma} kuzu kıymayı dolaptan o anda çıkar, yağsız tavaya yayıp bastır. 3 dakika dokunma, altı kahverengi olsun. Ufala, 2–3 dakika daha kavur; pembelik kalmamalı (71 °C), kenarları çıtırlaşmalı. Elini sıcak, köpüklü suyla yıka.",
+    "Erişteyi süz: Kıyma kızarırken erişteyi süzgece al, soğuk sudan geçir, sallayarak suyunu akıt. Soğuk su pişmeyi durdurur ve yüzündeki nişastayı alır; yoksa tavada tek parça olur.",
+    "Baharatı kokula: Tavada 1 yemek kaşığından çok yağ biriktiyse fazlasını kaşıkla al. Ateşi ortaya indir; {kimyon} kimyonu, {pul-biber-aci} acı pul biberi ve sarımsağı kıymaya kat. 30 saniye karıştır, kokusu yükselince dur. Kimyon daha uzun kalırsa acılaşır.",
+    "Lahanayı çevir: Ateşi yükselt, lahanayı ekle, 2 dakika sürekli çevir. Rengi parlaklaşmalı, hacmi biraz inmeli ama ısırınca ses çıkarmalı. Kısık ateşte bekleyen lahana su salar ve haşlanır.",
+    "Sosla birleştir: Erişteyi, soyalı sosu ve taze soğanı ekle. 1 dakika, iki kaşıkla alttan üste kaldırarak karıştır; erişte koyu renge boyanmalı, dipte su kalmamalı. Yapışırsa 2 kaşık su serp. Tadına bak, tuz ekleme; soya sosu yeter. Derin kâselere hemen paylaştır."
+  ],
+  "puf": [
+    "Erişteyi süreden fazla suda unutma. Lapa olan pirinç eriştesi tavada parçalanır, geri dönüşü yoktur; şüphede kalırsan erken süz.",
+    "Kuzunun yağı soğuyunca donar ve damağa yapışır. Bu yemek sıcak yenir; tabakları önceden sıcak suya tutup kurula.",
+    "Sirke, kuzu yağının ağırlığını keser. Yemek ağır geldiyse tuz değil, bir çay kaşığı daha sirke ekle.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 2 gün içinde ye. Tavada 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

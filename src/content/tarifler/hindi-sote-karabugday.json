@@ -3,6 +3,8 @@
   "ozet": "Yeşillikli, hafif akşam yemeği.",
   "sure": 25,
   "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -19,14 +21,24 @@
     {
       "urun": "yesillik",
       "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Karabuğdayı yıka. Kaynayan tuzlu suya at, 15 dakika haşla, süz.",
-    "Hindi donmuşsa dolapta çözdür. Kuşbaşı doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavayı yüksek ateşte ısıt, yağı koy. Hindiyi tek sıra yay, 3 dakika oynatma, çevir, 3-4 dakika daha pişir.",
-    "Tuz ve karabiber ekle. Bir parçayı kes: içi beyaz olmalı.",
-    "Yeşilliği yıka, kurula. Karabuğday, hindi ve yeşilliği aynı tabağa al; limon sıkabilirsin."
+    "Karabuğdayı haşla: Hindi göğsün donuksa bir gece önceden dolaba al, orada çözülsün. {su:700} suyu ısıtıcıda kaynatıp küçük tencereye al, {tuz:3} tuzu at. {karabugday} karabuğdayı süzgeçte su berraklaşana kadar yıka, kaynayan suya koy. Orta ateşte, kapaksız 13–15 dakika haşla. Bol suda piştiği için ölçü tutturman gerekmez.",
+    "Yeşilliği yıka: {yesillik} yeşilliği soğuk suda yıka, kâğıt havluyla kurula, iri yaprakları elinle böl. Islak kalırsa sos tutmaz, tabağın dibi sulanır. Dolapta beklet.",
+    "Hindiyi hazırla: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, beyaz sinirini ayır, 2 cm'lik küp doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, bir damla su cızırdayıp yuvarlansın. {zeytinyagi:3} zeytinyağını koy, ateşi orta-yükseğe aç; yağ dalgalanınca hazırdır.",
+    "Hindiyi kızart: Parçaları aralıklı, tek sıra yay, 3 dakika oynatma. Altı altın rengi olunca çevir, 4 dakika daha, öbür yüzleri de renk alana kadar pişir. {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi son dakikada at. En iri parçayı kes; içi bembeyaz, suyu berrak olmalı (74 °C).",
+    "Karabuğdayı süz: Bir tane ısır; yumuşak ama dağılmamış olmalı. Süzgece dök, 2 dakika buharı çıksın. Hindinin tavasına al, ocak kapalıyken yarım dakika çevir; tavada kalan yağ ve et suyu tanelere geçsin.",
+    "Tabağı kur: {limon-suyu} limon suyunu, {zeytinyagi:2} zeytinyağını ve {tuz:0.5} tuzu çırp, yeşilliği bununla harmanla. Karabuğdayla hindiyi tabağın bir yanına, yeşilliği öbür yanına koy ki sıcak yemek yaprağı söndürmesin."
   ],
-  "ogun": "ana"
+  "puf": [
+    "Hindi göğsü yağsızdır, 2 dakika fazlası bile kurutur. İçi beyazlayınca tavadan al; sıcak tavada beklerse pişmeyi sürdürür.",
+    "Karabuğday 15 dakikayı geçerse patlar, lapa olur. On üçüncü dakikada tatmaya başla.",
+    "Karabuğdayı 2–3 öğünlük haşlayıp kapaklı kapta dolapta 2 gün tutabilirsin. Tavada dumanı tütene kadar ısıtırsan akşam yemeği 12 dakikaya iner."
+  ]
 }

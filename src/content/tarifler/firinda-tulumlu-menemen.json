@@ -1,9 +1,10 @@
 {
   "ad": "Tulumlu fırın menemeni",
   "ozet": "Önce domates kızarır, yumurta sonra girer.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Domatesi 1 santimlik küp, çarliston biberi ince halka doğra.",
-    "İkisini zeytinyağıyla geniş fırın kabına tek kat yay. 13 dakika, domatesin suyu azalana kadar pişir.",
-    "Yumurtaları pul biberle çırp. Tulum peyniri tuzludur, ayrıca tuz atma.",
-    "Kabı çıkar, yumurtayı sebzenin üstüne dök, bir kez karıştır, ufalanmış tulumu serp.",
-    "5-6 dakika daha pişir. Ortası sıvı kalırsa karıştırıp 1 dakika daha tut, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. 20x25 cm'lik bir fırın kabı çıkar. Isı yüksek olmalı; ılık fırında domates kızarmaz, kendi suyunda haşlanır.",
+    "Sebzeyi doğra: {domates} domatesi yıka, sapının sert yerini çıkar, 1 cm'lik küp doğra. Tahtada biriken suyu kaba alma. {carliston} çarliston biberin sapını ve çekirdeğini çıkar, 3 mm'lik halkalara kes. Kabuk domateste kalabilir, bu ısıda yumuşar.",
+    "Yağla ve yay: Domatesi ve biberi fırın kabına al, {zeytinyagi} zeytinyağını gezdirip elinle karıştır. Tek kat yay; üst üste gelen domates suyunu uçuramaz. Tuz koyma, tuz domatesin suyunu baştan akıtır. Tulum sonda tadını verecek.",
+    "Sebzeyi kızart: Kabı orta rafa koy, 220 derecede 13–15 dakika pişir. 8. dakikada kaşıkla bir kez çevir. Domatesin kenarları koyulaşmalı, biber yumuşamalı, kabın dibinde yalnız 2–3 kaşık koyu su kalmalı. Su çoksa 3 dakika daha tut.",
+    "Yumurtayı çırp: Bu sırada {yumurta} yumurtayı {pul-biber} pul biberle çatalla 20 saniye çırp. Ak ile sarı tam karışmasa da olur, menemen damarlı durur. {tulum-peyniri} tulum peynirini parmaklarınla 1 cm'lik parçalara ufala.",
+    "Yumurtayı kat: Kabı tutacakla çıkar, tezgâhta kuru bir bezin üstüne koy. Yumurtayı sebzenin üstüne gezdir, kaşıkla dipten bir kez karıştır; kızgın kap kenardakini hemen tutmaya başlar. Tulumu üstüne serp.",
+    "Fırında bitir: 220 derecede 5–6 dakika daha pişir. Kenarlar katılaşmalı, ortası nemli ama akışkan olmamalı (71 °C), tulum yer yer erimeli. Ortada sıvı yumurta duruyorsa kaşıkla kenardan ortaya çevir, 1–2 dakika daha tut.",
+    "Tadına bak, paylaştır: 1 dakika beklet; yumurta kabın ısısıyla son kıvamını alır. Tadına bak, tulumun hafifse üstüne bir tutam tuz serp. Kaşığı dibe kadar daldırıp kızaran domatesle birlikte iki tabağa böl, hemen ye."
+  ],
+  "puf": [
+    "Menemeni sulandıran yumurta değil, az pişen domatestir. Yumurtayı dökmeden önce dipteki suyun azaldığını gör.",
+    "Yumurtayı kuru görünene kadar fırında tutma; kap çıkınca da pişirmeyi sürdürür. Hafif nemliyken çıkan menemen tabakta tam kıvamına gelir.",
+    "Tulum çok tuzluysa ufaladıktan sonra 5 dakika suda beklet, süz ve kurula. Yağlı tulum kullanırsan zeytinyağını yarıya indir.",
+    "Kızarmış domatesli tabanı kapalı kapta dolapta 2 gün tutabilirsin. Isıtıp yumurtayı taze kır; pişmiş menemen bekleyince su salar."
   ]
 }

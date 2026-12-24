@@ -1,9 +1,10 @@
 {
   "ad": "Kuru fasulye",
-  "ozet": "Etsiz.",
-  "sure": 75,
+  "ozet": "Etsiz. Fasulye bir gece önceden 12 saat ıslanır.",
+  "sure": 95,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuru-fasulye",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi akşamdan bol suda ıslat; 12 saat beklesin. Sabah suyunu dök, yıka.",
-    "Soğanı ve biberi ince doğra. Tencerede yağda orta ateşte 5 dakika çevir.",
-    "Salçayı ekle, 1 dakika kokusu çıkana kadar karıştır.",
-    "Fasulyeyi ve üstünü 3 parmak geçecek kadar sıcak su ekle. Kaynayınca köpüğünü al.",
-    "Kapağı aralık, kısık ateşte en az 1 saat pişir. Su azalırsa sıcak su ekle; soğuk su fasulyeyi sertleştirir.",
-    "Fasulye parmakla kolay eziliyorsa tuzla, 10 dakika daha pişir. Pilav ve turşuyla ye."
+    "Fasulyeyi akşamdan ıslat: {kuru-fasulye} kuru fasulyeyi ayıkla, buruşuk ve kırık taneleri at. Büyük kapta üstünü 8–10 cm geçecek soğuk suda 12 saat beklet; iki katına çıkar. Mutfak sıcaksa dolapta tut. Bu bekleme pişirme süresinin dışındadır.",
+    "Bir taşım kaynat: Islatma suyunu dök, fasulyeyi durula. Büyük tencerede {su:1500} sıcak suyla yüksek ateşte kaynat, fokurdarken 10 dakika tut, süz. Çiğ fasulyede mideyi bozan bir madde vardır, ancak hızlı kaynamayla yok olur. Gaz yapan maddenin bir kısmı da bu suyla gider.",
+    "Soğanı ve biberi kavur: Fasulye kaynarken {sogan} soğanı soy, {biber} yeşil biberin çekirdeğini çıkar, ikisini de yarım santimden küçük doğra. 24 cm'lik kalın tabanlı tencereyi orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını, soğanı ve biberi koy. 5–6 dakika, soğan şeffaflaşana kadar çevir.",
+    "Salçayı aç: {domates-salcasi} domates salçasını ekle, 1–2 dakika ezerek kavur. Yağ kızarıp salçanın çiğ kokusu gidince süzülen fasulyeyi kat, bir kez karıştır ki her tane salçaya bulansın.",
+    "Kısık ateşte pişir: {su:1300} sıcak suyu ekle; fasulyenin üstünü 3 cm geçsin. Kaynayınca köpüğünü al, kapağı 1 cm aralık bırak, kısık ateşte 60 dakika pişir. 15 dakikada bir bak. Su fasulyenin hizasına inerse yarım su bardağı kaynar su ekle; soğuk su kabuğu sertleştirir.",
+    "Tuzla: Bir taneyi dilinle damağının arasında ez; direnmeden dağılmalı. Sertse tuzlamadan 15 dakika daha pişir. Yumuşadıysa {tuz:9} tuz ve {karabiber:1} karabiber ekle, 10 dakika daha pişir; tuz tanenin içine bu sürede geçer.",
+    "Kıvamı ayarla, dinlendir: Yemeğin suyu kaşıkta hafif koyu akmalı. Suluysa 3–4 kaşık fasulyeyi tencerenin kenarında ez, karıştırıp 2 dakika kaynat. Ocağı kapat, kapağı kapalı 5 dakika beklet. Derin tabağa suyuyla birlikte, taneleri ezmeden kepçeyle al."
+  ],
+  "puf": [
+    "Sık karıştırma, kabuklar soyulur ve yemek bulanır. Tencereyi kulplarından tutup sallamak yeterlidir.",
+    "Akşamdan ıslatmayı unuttuysan fasulyeyi 3 dakika kaynat, ocağı kapat, kendi suyunda 1 saat beklet. Suyunu döküp ikinci adımdan başla.",
+    "Düdüklüde salçalı karışımı ve fasulyeyi koy, suyu 1 litreye indir, düdük çıkınca kısık ateşte 30 dakika say. Tuzu kapağı açınca at.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün suyu koyulaşır. Yarım çay bardağı suyla dumanı tütene kadar ısıt."
   ]
 }

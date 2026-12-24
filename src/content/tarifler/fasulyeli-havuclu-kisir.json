@@ -4,6 +4,7 @@
   "sure": 18,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -48,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, fasulyeyi üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. {ince-bulgur} ince bulguru kapaklı bir kâseye koy, yıkama. {tuz:1} tuzu serp, üstüne {su:60} kaynar suyu gezdirerek dök, bir kez karıştır. Kapağı ya da bir tabağı kapat, 10–12 dakika beklet. Su az görünür; salça ve ekşilerle tamamlanacak.",
+    "Fasulyeyi durula: {fasulye-konserve} konserve fasulyeyi süzgece dök, köpük bitene kadar soğuk suyla durula; tuzunun bir kısmı da gider. Kâğıt havluya yay, üstüne hafifçe bastırıp kurula. Konserve taneler yumuşaktır, ovarsan kabuğu soyulur.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy; su damlası cızırdıyor, yağ dalgalanıyorsa hazırdır.",
+    "Fasulyeyi kızart: Fasulyeyi tek sıra yay, 2 dakika oynatma; altı ince bir kabuk tutsun. Tavayı sallayarak çevir, 2 dakika daha tut. Kaşıkla karıştırırsan ezilir. {kimyon} kimyonu serp, 30 saniye salla, tabağa al.",
+    "Salçayı kavur: Ateşi kısığa indir, aynı tavaya {zeytinyagi:2} zeytinyağı ve {domates-salcasi} domates salçasını koy. 1 dakika, rengi koyulaşıp çiğ kokusu gidene kadar ez. {su:15} sıcak suyu ekle, karıştır, ocağı kapat. Kavrulan salça kısıra ekşi değil tatlı bir domates tadı verir.",
+    "Sebzeleri doğra: {havuc} havucu soyup ince rendele. {salatalik} salatalığı yarım santimden küçük küp doğra. {maydanoz} maydanozu yıkayıp kurula, ince kıy. Bunu bulgur demlenirken bitirirsin.",
+    "Kısırı karıştır: Bulguru çatalla kabart. Sıcak salçayı, {nar-eksisi} nar ekşisini ve {limon-suyu} limon suyunu dök, her tane kızarana kadar 1–2 dakika karıştır. Havucu şimdi, salatalık ve maydanozu bulgur ılıyınca kat. Dişe sert geliyorsa bir kaşık sıcak suyla 3 dakika daha kapalı beklet.",
+    "Tabağa kur: Tadına bak; konserve tuzlu olduğu için tuzu en sonda düzelt. Kısırı tabağa yay, fasulyeyi üstüne serp. Bir kısmını karıştırıp bir kısmını üstte bırakırsan her lokmada hem yumuşak hem kabuklu tane gelir."
+  ],
+  "puf": [
+    "Fasulye tavada dağılıyorsa ıslak girmiştir ya da çok karıştırılmıştır. Dağılanı kısıra kat, bulguru bağlar; kalanı oynatmadan kızart.",
+    "Salça yağ azken çabuk yanar. Kararmaya başlarsa suyu hemen dök, tava anında soğur.",
+    "Kısırın ekşisi bekledikçe hafifler. Ertesi gün yiyeceksen limonu yerken bir kez daha tat ve düzelt.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur, soğuk yenir. Salatalığı yiyeceğin gün eklersen kısır sulanmaz."
   ]
 }

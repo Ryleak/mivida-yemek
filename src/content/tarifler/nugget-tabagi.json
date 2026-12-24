@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede 2 dakika ısıt. Nuggetları donuk halde tek sıra koy.",
-    "9-10 dakika pişir, yarısında salla. Birini böl, içi buhar çıkaracak kadar sıcak ve beyaz olmalı.",
-    "O sırada lahanayı çok ince kıy, havucu rendele, limon suyu ve tuzla 1 dakika ov; yumuşar.",
-    "Yoğurdu sarımsak tozuyla karıştır, sos olarak yanına koy."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Nuggetı bu sürede dondurucuda tut; ne tezgâhta ne buzdolabında çözdür. Çözülen kaplama yumuşar, sepete yapışır ve soyulur.",
+    "Nuggetları diz: {tavuk-nugget} tavuk nuggetı donuk hâliyle, aralıklı ve tek sıra koy. Kaplamasında yağ vardır, sürmen gerekmez. 200 derecede 5 dakika pişir. Paketin üstünde airfryer için başka derece yazıyorsa ona uy.",
+    "Lahanayı kıy: {kirmizi-lahana} kırmızı lahananın kalın beyaz damarını çıkar, kalanı kibrit çöpünden ince şeritler kes; kalın kalan lahana ağızda sert durur. {havuc} havucu soy, rendenin iri gözünde rendele.",
+    "Salatayı ov: Lahanayı ve havucu {limon-suyu} limon suyu ve {tuz:1} tuzla bir kaba al. Elinle 1 dakika sıkarak ov. Lahana yumuşar, hacmi azalır, limonla rengi mordan pembeye döner. Nugget pişene kadar beklesin, suyu çıksın.",
+    "Nuggetları çevir: 5. dakikada sepeti çek, parçaları maşayla ters çevir. 4–5 dakika daha pişir. İki yüzü de koyu altın rengi olmalı, maşayla dokununca kaplama sert gelmeli.",
+    "Sosu karıştır: Son dakikalarda {yogurt} yoğurdu {sarimsak-tozu} sarımsak tozu ve {tuz:0.5} tuzla pürüzsüz olana kadar çırp. Sarımsak tozu birkaç dakikada nem çekip açılır; tadına ondan sonra bak.",
+    "Kontrol et, tabağa al: En kalın nuggetı ortadan böl; içi beyaz olmalı, ortasından buhar tütmeli (74 °C). Ortası soğuk ya da pembeyse 2 dakika daha pişir. Salatanın suyunu hafifçe süzüp tabağa koy, nuggetları yanına diz; üstüne koyarsan kaplaması ıslanır. Yoğurda batırarak ye."
+  ],
+  "puf": [
+    "Nuggetları üst üste yığma. Buhar arada kalır, kaplama çıtır olmaz; sığmıyorsa iki seferde pişir.",
+    "Paketteki ürün çiğ de olabilir, ön pişmiş de. Dışı kızardı diye alma, mutlaka birini böl ve içine bak.",
+    "Salata çok ekşi geldiyse bir kaşık sosu içine karıştır; yoğurt limonu yumuşatır.",
+    "Saklama: Ovulmuş lahana kapaklı kapta dolapta 2 gün durur ve yumuşadıkça güzelleşir. Artan nuggetı 180 derecede 4 dakika ısıt."
   ]
 }

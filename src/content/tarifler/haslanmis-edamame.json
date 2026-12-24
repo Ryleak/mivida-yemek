@@ -1,9 +1,10 @@
 {
   "ad": "Haşlanmış edamame",
   "ozet": "Tuzlu ve hafif.",
-  "sure": 8,
+  "sure": 13,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "edamame",
@@ -19,10 +20,18 @@
     }
   ],
   "adimlar": [
-    "Bir tencere suyu kaynat, tuzla.",
-    "Edamameyi donuk haliyle at, kaynamaya devam ederek 5 dakika haşla.",
-    "Süz, 1 dakika soğuk sudan geçir; rengi parlak kalır.",
-    "Soya sosu ve susamla harmanla.",
-    "Kabuğu yenmez: dişlerinle sıyırıp içindeki taneleri ye."
+    "Suyu kaynat: {su:1200} suyu ısıtıcıda kaynatıp orta boy tencereye al, kapağını kapat, yüksek ateşte fokurdat; hepsi 5–6 dakika sürer. Edamameyi bu sırada dondurucuda bırak, çözdürmek gerekmez; çözülen tane haşlanırken ezilir.",
+    "Susamı kavur: Su ısınırken {susam} susamı küçük, kuru bir tavaya koy. Orta ateşte 2 dakika, tavayı sallayarak kavur. Rengi saman sarısına dönüp kokusu çıkınca hemen küçük bir tabağa al; sıcak tavada kalırsa yanıp acılaşır.",
+    "Edamameyi haşla: Su fokurdayınca {tuz:12} tuzu at, {edamame} iç edamameyi donuk hâliyle boşalt. Yapışan taneleri kaşıkla ayır. Suyun kaynaması durur, 1–2 dakikada yeniden başlar. O andan sonra kapağı açık, orta-yüksek ateşte 4–5 dakika tut.",
+    "Bir tanesini dene: Kaşıkla bir tane al, soğuk suya tutup ısır. Dişe hafif diri gelmeli ama ortası sert olmamalı. Sertse 1 dakika daha haşla. Parlak yeşil rengi sarıya dönmeye başladıysa geç kalmışsındır, hemen süz.",
+    "Süz ve ılıt: Süzgece dök, 10–15 saniye soğuk su altında çevir. Pişme durur, yeşil rengi parlak kalır, içi ise ılık kalır. Süzgeci birkaç kez salla, taneleri kâğıt havluya alıp kurula; ıslak tanede sos tutunmaz.",
+    "Sosla harmanla: Edamameyi geniş bir kâseye al. {soya-sosu} soya sosunu üstüne gezdir, kaşıkla alttan üste çevir. Kavrulmuş susamı serp, bir kez daha karıştır. Soya sosu tuzlu olduğu için ayrıca tuz atma.",
+    "Paylaştır, ılıkken ye: İki küçük kâseye böl, dipte biriken sosu ve susamı kaşıkla üstüne al. Ilıkken kaşıkla ye; bekleyen tanenin dışı buruşur, sos dibe iner."
+  ],
+  "puf": [
+    "Kabuklu edamame aldıysan iki katını haşla, çünkü ağırlığın yarısı kabuktur; süresi 5–6 dakikadır. Kabuk yenmez, dişlerinin arasından çekip içindeki taneleri sıyır.",
+    "Haşlama suyu tuzlu olmalı, çünkü tuz tanenin içine ancak haşlanırken geçer. Sonradan serpilen tuz yalnız dışında kalır.",
+    "Edamame soya fasulyesidir. Soyaya ya da susama alerjisi olana verme.",
+    "Saklama: Sossuz hâliyle kapaklı kapta dolapta 3 gün durur. Soğuk da yenir; sosu ve susamı yerken ekle."
   ]
 }

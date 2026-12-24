@@ -1,9 +1,10 @@
 {
   "ad": "Fındıklı hurma kreması",
-  "ozet": "Şeker eklenmemiş, ekmeğe sürülen kakaolu krema.",
-  "sure": 20,
+  "ozet": "Şeker eklenmemiş, hurmayla tatlanan kakaolu krema.",
+  "sure": 25,
   "porsiyon": 12,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Hurmaların çekirdeğini çıkar, üstünü örtecek sıcak suda 10 dakika yumuşat.",
-    "Fındığı kuru tavada orta ateşte 5 dakika, kokusu çıkana kadar çevir. Ilınınca bezle ovup kabuğunu dök.",
-    "Fındığı rondoda yağını salıp macun olana kadar 3-4 dakika çek; arada kenarları sıyır.",
-    "Süzülmüş hurmayı, kakaoyu, sütü ve vanilyayı ekleyip pürüzsüz olana kadar çalıştır. Katıysa bir kaşık süt daha ver.",
-    "Temiz kavanoza al, buzdolabında tut ve 5 gün içinde bitir. Bir porsiyon bir yemek kaşığıdır."
+    "Hurmayı yumuşat: {hurma} hurmayı boydan yar, çekirdeğini ve ucundaki sert sapı çıkar; içini kontrol et, bozuk olanı at. Bir kâseye koy, üstüne {su:300} kaynar su dök ve 10 dakika beklet. Parmağınla ezilecek kadar yumuşamalı. {sut} sütü dolaptan çıkarıp tezgâha koy, soğuk süt ezmeyi topaklatır.",
+    "Fındığı kavur: Hurma beklerken {findik} fındığı 24–28 cm'lik geniş tavaya yağsız ve tek sıra yay. Orta-kısık ateşte ısıt, sık sık sallayarak 5–6 dakika kavur. Zarı çatlayıp kokusu çıkınca hazırdır. Bir taneyi ikiye böl; içi açık bej olmalı, kahverengiyse yanmaya başlamıştır.",
+    "Zarını ov: Fındığı temiz bir mutfak bezine dök, bezi üstüne katla, 3 dakika beklet. Buhar zarı gevşetir. Bezin içinde avuçlarınla ov, zarların çoğu dökülür. Taneleri zardan ayırarak al; inatçı birkaç zar kalabilir, hepsi kalırsa krema buruk olur.",
+    "Fındığı macun yap: Fındığı kuru rondoya koy, 1 dakika çek; önce kum gibi olur. Durdur, kenarları spatulayla sıyır, 3–4 dakika daha çek. Yağını salıp parlak, akıcı bir macuna dönmeli. Hurmayı bundan önce koyma; ıslanan fındık yağını salmaz ve pütürlü kalır.",
+    "Hurmayı süz: Hurmayı süzgece al, bekleme suyundan yarım çay bardağını bir kenara ayır. Hurmayı elinle hafifçe sık ki krema sulu olmasın. Rondoya macunun üstüne ekle, 1 dakika çek; koyu bir hamura döner.",
+    "Kakaoyla pürüzsüzleştir: {kakao} kakaoyu, sütü ve {vanilya} vanilyayı ekle. Önce kısa kısa çalıştır, kakao havaya kalkmasın. Sonra kenarları sıyırarak 2 dakika çek; kaşığın sırtında iz bırakan, pütürsüz bir krema olmalı. Katıysa ayırdığın hurma suyundan birer kaşık ekle. Tadına bak, tane geliyorsa 1 dakika daha çek.",
+    "Kavanoza al: Kaynar suyla çalkalanıp kurutulmuş kavanoza doldur, üstünü kaşıkla düzle, kapağını kapatıp hemen dolaba koy. 1 saat sonra koyulaşıp kolay sürülür, ama beklemeden de yenir. Bir porsiyon, bir yemek kaşığıdır."
+  ],
+  "puf": [
+    "Hurmaların kuru ve sertse suda 10 dakika yetmez. Suyu yenileyip 10 dakika daha beklet, yoksa kremada kabuk parçası kalır.",
+    "Rondo zorlanıp dönmüyorsa kapat, karışımı spatulayla gevşet, bir kaşık hurma suyu ekle. Zorlanan motor hem ısınır hem kremayı pütürlü bırakır.",
+    "İçinde süt olduğu için oda sıcaklığında bırakma. Dolapta kapalı kavanozda 5 gün durur; her seferinde kuru kaşık kullan.",
+    "Pastörize ya da kutu süt kullan. Elinde çiğ süt varsa önce kaynatıp soğut, çünkü bu krema pişmiyor."
   ]
 }

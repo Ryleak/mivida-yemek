@@ -1,7 +1,7 @@
 {
   "ad": "Karidesli çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde karides, mozzarella ve roka.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Karidesleri lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Karidesi temizle: {karides} ayıklanmış karidesi pişirmeden hemen önce dolaptan çıkar. Donuksa geceden dolapta çözdür; vaktin yoksa ağzı kapalı poşette soğuk suya koy, 20 dakikada çözülür. Sırtını bıçak ucuyla çiz, siyah damarı çekip at. Yıkama, kâğıt havluyla bastırarak kurula; ıslak karides kızarmaz, haşlanır. Tava ısınana kadar üstü kapalı dolapta dursun.",
+    "Üstünü hazırla: Tahtayı sıcak, köpüklü suyla yıka. {roka} rokayı iki su yıkayıp kurula. {mozzarella} mozzarellayı ince dilimle, sulu bir türse kâğıt havluyla bastır. {domates} domatesi rendele, kabuğunu at; süzgeçte 1 dakika bekletip suyunu akıt. {sarimsak} sarımsağı soyup ince kıy.",
+    "Tavayı kızdır: 28 cm'lik kapaklı tavayı boşken orta ateşte 2 dakika ısıt, su damlası yuvarlanınca {zeytinyagi:3} zeytinyağını koy. Yağ dalgalanınca ateşi orta-yükseğe çıkar.",
+    "Karidesi pişir: Karidesleri aralıklı, tek sıra diz, üstüne {tuz:1} tuz serp. 1,5–2 dakika oynatma; kenarları pembeleşip yukarı doğru matlaşır. Çevir, 1–1,5 dakika daha tut. C harfi gibi kıvrılıp her yanı mat pembe olunca hemen tabağa al. Halka gibi kapandıysa fazla pişmiş, sertleşmiştir.",
+    "Sosu aynı tavada yap: Ateşi kısığa indir. {zeytinyagi:2} zeytinyağını ve sarımsağı koy, 20–30 saniye, kokusu çıkana kadar çevir. {pul-biber} pul biberi, domatesi ve {kekik} kekiği ekle. Orta ateşte 2 dakika karıştır; kaşığı çekince tavanın dibinde iz kalmalı. Kaba al, tavayı kâğıt havluyla sil.",
+    "Lavaşı çıtırlat: {tam-bugday-lavas} tam buğday lavaşını kuru tavaya koy, kısık-orta ateşte 2 dakika ısıt. Alt yüz benek benek kızarıp kâğıt gibi sertleşince çevir.",
+    "Peyniri erit: Çevirdiğin çıtır yüze sosu ince bir kat sür, kenarda parmak kadar boşluk bırak. Mozzarellayı dağıt, kapağı kapat, kısık ateşte 3 dakika tut. Peynir eriyince kapağı kaldır, 1 dakika açıkta beklet; biriken buğu gitmezse taban yumuşar.",
+    "Karidesle tamamla: Karidesleri erimiş peynirin içine hafifçe bastırarak diz, 30 saniye ısınsın. Pizzayı tahtaya al, rokayı üstüne yay, dörde kes. Lavaş sertken, bekletmeden ye."
+  ],
+  "puf": [
+    "Karides sona kalır, çünkü kapak altında 4 dakika daha pişerse lastik gibi olur. Peynire bastırman kayıp düşmesini önler.",
+    "Pembe satılan donuk karides önceden haşlanmıştır. Onu yalnız ısınana kadar, yüzü 30–40 saniye tavada tut.",
+    "Sarımsak esmerleşirse acı verir. Öyle olduysa tavayı sil, sosu sarımsaksız sürdür; yanmış sarımsağı domates örtmez.",
+    "Artan karidesi 2 saat içinde kapaklı kapta dolaba koy, ertesi gün soğuk ye; yeniden ısıtınca sertleşir."
   ]
 }

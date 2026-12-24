@@ -1,7 +1,7 @@
 {
   "ad": "Tavuk kıymalı lavaş lahmacunu",
   "ozet": "Hamursuz, incecik ve çabuk.",
-  "sure": 22,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Fırını içindeki ters çevrilmiş tepsiyle 240 dereceye ısıt. Domatesin çekirdekli suyunu at. Domatesi, biberi, soğanı ve maydanozun yarısını çok ince kıy.",
-    "Sebzenin suyunu sık. Tavuk kıyma, salça, pul biber ve tuzla karıştır.",
-    "Lavaşları kağıda koy, harcı 3 milimden kalın olmayacak şekilde kenara kadar bastırarak yay. Ellerini ve kabı sıcak köpüklü suyla yıka.",
-    "Kağıdı kızgın tepsiye kaydır, 8-9 dakika pişir. Sığmazsa iki tepsi kullan. Ortadan bir parça kopar: kıyma pembe ve ıslak kalmamalı.",
-    "Kalan maydanozu serp, limonu sık, sar. Yoğurdu tuz ve soğuk suyla çırp, yanında iç."
+    "Fırını ısıt: Tepsiyi ters çevirip orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200); 12–14 dakikada ısınır. Ters tepsinin düz yüzü lavaşı alttan taş gibi kurutur, kâğıt da üstüne kolayca kayar. Kâğıdın paketinde en az 220 derece yazmalı.",
+    "Sebzeyi incecik kıy: {domates} domatesi ikiye böl, çekirdekli suyunu parmağınla çıkarıp at. {sogan} soğanı soy, {kapya-biber} kapya biberin çekirdeğini ayır, {maydanoz:10} maydanozu yıka. Hepsini 2–3 milimlik parçalar kalana kadar kıy; iri kalırsa harç lavaştan dökülür. Avucuna alıp suyunu sık.",
+    "Harcı karıştır: Bir kapta sebzeyi, {biber-salcasi} biber salçasını, {pul-biber} pul biberi, {tuz:2.5} tuzu ve {karabiber:0.5} karabiberi karıştır. {tavuk-kiyma} tavuk kıymasını dolaptan şimdi çıkar, ekle, 1 dakika yoğur; sürülebilen, yapışkan bir harç olur. Bekletmen gerekmez.",
+    "Lavaşa yay: {lavas} lavaşı ortadan ikiye kes, yarımları pişirme kâğıdına diz. Harcı dörde böl, nemli elinle bastırarak kenara kadar 3 mm kalınlığında yay. Kalın yer çiğ kalır, açık kalan kenar yanar. Elini, kabı ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Pişir: Kâğıdı kızgın tepsinin üstüne kaydır, 9–10 dakika pişir. Harcın üstü matlaşmalı, kenarları kızarmalı, lavaşın altı benek benek kahverengi olmalı. Hepsi tek tepsiye sığmazsa kalanını ikinci seferde pişir; bu, süreye 10 dakika ekler.",
+    "Ayranı çırp: Lahmacun pişerken {yogurt} yoğurdu {tuz:1} tuzla pürüzsüz olana kadar çırp, {su:150} soğuk suyu azar azar ekleyip köpürene kadar çırpmayı sürdür. Bardaklara böl, dolapta tut.",
+    "Kontrol et, sar: Harcın en kalın yerinden bir parça kopar; pembe ve ıslak yer kalmamalı (74 °C), kalmışsa 2 dakika daha tut. Lahmacunları üst üste koyup temiz bir bezle 1 dakika ört, kuruyan kenarlar yumuşar. {maydanoz:5} maydanozu serp, {limon} limonu sık, sar, ayranla ye."
+  ],
+  "puf": [
+    "Lavaş ıslandıysa sebzenin suyu sıkılmamıştır. Pişen lahmacunu kâğıtsız, doğrudan sıcak tepsiye alıp 2 dakika daha tut.",
+    "Tavuk kıyması yağsızdır, fazla pişince kum gibi olur. Harcı ince yayıp kısa pişirmek bu yüzden önemli.",
+    "Harcı önceden yapacaksan kapalı kapta dolapta en çok birkaç saat tut, lavaşa pişirmeden hemen önce sür; yoksa hamurlaşır.",
+    "Saklama: Pişmiş lahmacun kapaklı kapta dolapta 2 gün durur. Yağsız tavada orta ateşte 3–4 dakikada, dumanı tütene kadar ısıt."
   ]
 }

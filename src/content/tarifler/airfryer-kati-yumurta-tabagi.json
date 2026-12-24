@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -24,10 +25,17 @@
     }
   ],
   "adimlar": [
-    "Yumurtaların kabuğunda çatlak olmadığına bak; çatlak olan sepette patlar.",
-    "Kabuğuyla sepete diz, 140 derecede 14 dakika tut; sarısı tam katı olur.",
-    "Hemen soğuk suya al, 3 dakika beklet; pişmesi durur, kolay soyulur.",
-    "Bu arada domatesi ve salatalığı doğra.",
-    "Yumurtaları soyup ikiye böl, tuz ve karabiberle ver."
+    "Yumurtayı kontrol et: {yumurta} yumurtayı dolaptan çıkar, ılınmasını bekleme; süre soğuk yumurtaya göredir. Her birini ışığa tutup parmağınla yokla. Çatlak olanı ayır, sepette içindeki ak dışarı taşar ve yanar. Yıkama, kuru kalsın.",
+    "Sepete diz: Yumurtaları sepete yan yatır, birbirine değmesin. Airfryer'ı boş ısıtmana gerek yok; kabuk yavaş ısınırsa çatlamaz. Isıyı 140 dereceye ayarla. Daha yüksek ısıda ak sertleşir, kabukta kahverengi lekeler çıkar.",
+    "Airfryer'da pişir: 15 dakika tut, sepeti açma ve sallama. Bu sürede ak sıkı, sarı baştan sona katı olur. Ortası hafif yumuşak sarı için 12 dakikada al. İlk denemende önce bir tanesini kesip bak; cihazlar arasında 1–2 dakika fark çıkar.",
+    "Soğuk suyu ve sebzeyi hazırla: Yumurta pişerken derin bir kâseye {su:1000} soğuk su koy, yakında dursun. {domates} domatesi yıka, sekiz dilime böl. {salatalik} salatalığı yıka, uçlarını at, yarım santim kalınlığında halka doğra. {zeytin} zeytini süzüp tabağın kenarına koy.",
+    "Soğut: Yumurtaları maşayla doğrudan soğuk suya al, 3 dakika beklet. Pişme orada durur, sarının çevresinde yeşil halka oluşmaz. Su ılırsa dök, yenisini koy. Yumurta elini yakmıyorsa soyulmaya hazırdır.",
+    "Soy ve tabağı kur: Yumurtanın geniş ucunu tezgâha vur, avucunun altında yuvarlayıp kabuğu her yanından çatlat. Geniş uçtan başla, akan suyun altında soy; su zarın altına girer, kabuk parça parça yapışmaz. Uzunlamasına ikiye böl, {tuz:1} tuzu ve {karabiber:0.5} karabiberi serp. Zeytin tuzludur, sebzeye ayrıca tuz atma."
+  ],
+  "puf": [
+    "Çok taze yumurta zor soyulur, ak kabuğa yapışır. Bu tabak için bir haftadır dolapta duranları seç.",
+    "Kestin, sarısı akışkan çıktıysa kabuklu olanları 140 derecede 2 dakika daha tut. Kesilmiş olanı kesik yüzü üstte, küçük bir kapta geri koy.",
+    "Kabukta küçük kahverengi benekler olağandır, sıcak havanın değdiği yerdir. Tadı değişmez.",
+    "Saklama: Kabuğuyla dolapta 2 gün durur, soyulmuşu aynı gün ye. Üstüne pişirdiğin günü kurşun kalemle yaz."
   ]
 }

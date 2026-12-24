@@ -1,9 +1,10 @@
 {
   "ad": "Mercimek köftesi",
   "ozet": "Çay saatine de.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kirmizi-mercimek",
@@ -32,14 +33,30 @@
     {
       "urun": "zeytinyagi",
       "miktar": 25
+    },
+    {
+      "urun": "kimyon",
+      "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 20
     }
   ],
   "adimlar": [
-    "Mercimeği yıka, 2,5 su bardağı suyla kaynat, kısık ateşte 15 dakika, suyunu çekip dağılana kadar pişir.",
-    "Ocağı kapat, bulguru ve tuzu ekle, karıştır, kapağı kapalı 15 dakika şişmeye bırak.",
-    "Bu arada soğanı ince doğra, yağda 5 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Soğanı mercimeğe ekle, ılıyınca 5 dakika yoğur; bulgur yumuşar.",
-    "Taze soğanı ve maydanozu ince kıy, ekle, yoğur. Tadına bak, istersen pul biber ve limon ekle.",
-    "Avucunda sıkarak parmak izli köfteler yap. Marul ve limonla ye."
+    "Mercimeği yıka: Isıtıcıda su kaynat. {kirmizi-mercimek} kırmızı mercimeği süzgeçte, su berraklaşana kadar 1–2 dakika yıka, süz. Islatmak gerekmez. Bulguru yıkama; ıslanırsa sonradan suyu çekmez, köfte cıvık olur.",
+    "Mercimeği pişir: Mercimeği 22 cm'lik kalın tabanlı tencereye al, {su:600} sıcak suyu ekle. Kaynayınca köpüğünü al, kapağı 2 cm aralık bırak, kısık ateşte 14–15 dakika pişir. Son 5 dakikada iki kez dibinden karıştır. Taneler dağılmalı, üstte hâlâ yarım santim kadar sulu bir tabaka kalmalı; bulguru bu su şişirecek.",
+    "Bulguru şişir: Ocağı kapat. {ince-bulgur} ince bulguru ve {tuz:8} tuzu mercimeğin üstüne serp, bir kez karıştır, düzelt. Kapağı kapat, 12 dakika dokunma. Bulgur ocakta pişmez, kapalı tencerenin sıcağında yumuşar. Bir tutam tat; dişe sert geliyorsa 3 kaşık kaynar su gezdirip 5 dakika daha kapat.",
+    "Salçalı soğanı hazırla: Bulgur beklerken {sogan} soğanı soyup yarım santimden küçük doğra. 20–24 cm'lik tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy, 5 dakika, yumuşayana kadar çevir. {domates-salcasi} domates salçasını ekle, 1–2 dakika ez. {kimyon} kimyonu at, 20 saniye karıştır, ocağı kapat.",
+    "Yeşillikleri kıy: {taze-sogan} taze soğanın kökünü ve dış zarını al, yeşiliyle birlikte 3–4 milim incelikte doğra. {maydanoz} maydanozu yıka, kâğıt havluyla kurula, kalın saplarını atıp ince kıy. Islak maydanoz harcı sulandırır.",
+    "Harcı ılıt ve yoğur: Mercimekli bulguru geniş tepsiye yay, salçalı soğanı yağıyla üstüne dök, 4 dakika beklet; elini yakmayacak kadar ılısın. {limon-suyu} limon suyunu ekle, 3–4 dakika avucunla bastırarak yoğur. Rengi eşit dağılmalı, harç elinden toplu hâlde ayrılmalı.",
+    "Yeşilliği kat: Taze soğanı ve maydanozu ekle, yalnız yarım dakika, dağılana kadar karıştır. Uzun yoğurursan yeşillik ezilip suyunu salar. Tadına bak; soğuyunca tuzu azalmış gibi gelir, bu yüzden sıcakken tuzu belirgin olmalı.",
+    "Biçim ver: Elini soğuk suyla ıslat. Harçtan 4 cm çapında bir top al, avucunda sıkarak parmak izli, 6 cm boyunda köfte yap. Yaklaşık 28–30 köfte çıkar, kişi başı 7 tane düşer. Elin yapışmaya başlayınca yeniden ıslat. Servis tabağına yan yana diz, ılık ya da soğuk ye."
+  ],
+  "puf": [
+    "Harç cıvıksa kuru bulgur ekleme, dişte sert kalır. Üstü açık 10 dakika beklet; içindeki bulgur suyu çekmeyi sürdürür. Yine cıvıksa dolapta yarım saat tut.",
+    "Harç kuruysa ve köfte çatlıyorsa bulgur susuz kalmıştır. Bir iki kaşık ılık suyla yeniden yoğur.",
+    "Pilavlık bulgurla olmaz; iri tane yalnız sıcakta beklemekle yumuşamaz, dişte sert kalır. Paketin üstünde ince ya da köftelik yazmalı.",
+    "Saklama: Üstü kapalı kapta dolapta 2 gün durur. Oda sıcaklığında 2 saatten çok bırakma, içindeki taze soğan çabuk ekşir."
   ]
 }

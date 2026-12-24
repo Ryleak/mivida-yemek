@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Muzun yarısını çatalla ez, kalanını dilimle. Cevizi elinle iri kır.",
-    "Yulafı, sütü ve ezilmiş muzu küçük tencereye koy. Orta ateşte 5-6 dakika, dibi tutmasın diye sürekli karıştırarak pişir.",
-    "Lapa kaşıktan ağır ağır akınca kahveyi ve tarçını ekle, bir dakika daha çevir.",
-    "Kâseye al, muz dilimlerini ve cevizi üstüne koy. Beklerse koyulaşır, bir yudum sütle açılır."
+    "Muzu ve cevizi hazırla: {muz} muzu soy, ikiye böl. Bir yarısını kâsede çatalla pürüzsüz olana kadar ez; lapayı o tatlandıracak. Öteki yarısını yarım santimlik yuvarlaklar doğra, üstüne ayır. {ceviz} cevizi elinle iri kır.",
+    "Kahveyi sütle aç: {turk-kahvesi} Türk kahvesini ve {tarcin} tarçını bir fincana koy. {sut:30} soğuk sütü üstüne dök, topak kalmayana kadar kaşıkla karıştır. Kuru kahve doğrudan sıcak lapaya atılırsa küçük topaklar kalır ve ağza acı gelir.",
+    "Yulafı ısıt: {yulaf} yulafı, {sut:190} sütü ve ezilmiş muzu 16–18 cm'lik kalın tabanlı küçük tencereye koy. Muz sütün içinde dağılana kadar karıştır. Orta ateşte 2–3 dakika, kenarda küçük kabarcıklar çıkana kadar ısıt.",
+    "Karıştırarak pişir: Ateşi kısık-ortaya al, kapağı açık bırak, 3 dakika pişir. Kaşığı durmadan dipte gezdir; muzun şekeri dibi çabuk tutturur. Yulaf şişmeye, süt koyulaşmaya başlar ama lapa hâlâ akışkandır.",
+    "Kahveyi kat: Fincandaki kahveli sütü bir kez karıştırıp tencereye dök, dipte telve bırakma. 2 dakika daha, karıştırarak pişir. Rengi eşit açık kahverengi olur, lapa kaşıktan ağır ağır akar. Kahveyi en baştan koyma; uzun kaynayınca acılaşır.",
+    "Kâseye al: Ocağı kapat, 1 dakika beklet; lapa bu sürede biraz daha toparlanır. Kâseye al, muz dilimlerini üstüne diz, cevizi serp. Tadına bak: kahve sert geldiyse muz dilimlerini lapaya karıştırarak ye, tatlısı dengeler."
+  ],
+  "puf": [
+    "Kabuğu benekli, yumuşak muz kullan. Yeşilimsi muz tatlı değildir, ezilince de pütürlü kalır.",
+    "Lapa beklerken katılaşır. Bir iki yemek kaşığı sıcak su ekleyip kısık ateşte yarım dakika karıştırınca eski kıvamına döner.",
+    "Kahvenin telvesi lapada kalır ve kafeini az değildir. Akşam yiyeceksen kahveyi yarıya indir; çocuk için hiç koyma.",
+    "Bu lapa bekletmeye gelmez: muz kararır, kahve acılaşır. Yalnız bir kâselik yap, pişince hemen ye."
   ]
 }

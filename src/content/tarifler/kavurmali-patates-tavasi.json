@@ -33,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi soy, 1,5 santimlik küpler doğra, suda çalkala, kurula. Soğanı ve biberi iri doğra.",
-    "Kavurmanın donmuş yağından 1 kaşığı geniş tavada erit. Patatesi tek sıra yay, kapağı kapalı orta ateşte 9 dakika pişir, arada bir salla.",
-    "Kapağı aç, 4 dakika daha, kenarları kızarana kadar çevir. Bıçak kolayca girmeli.",
-    "Soğanı ve biberi ekle, 3 dakika kavur. Kavurmayı parçalayıp kekikle kat, 3 dakika, iyice ısınana kadar çevir.",
-    "Kavurma tuzludur; önce tat, gerekirse tuz at. Yoğurtla ye."
+    "Patatesi doğra: {patates} patatesi soy, 1,5 cm'lik küpler doğra. Hepsi aynı boyda olsun, yoksa küçükler yanarken iriler çiğ kalır. Soğuk suda 20 saniye çalkala, süz, temiz bir bezle kurula. Dışındaki yapışkan tabaka gidince parçalar birbirine yapışmadan kızarır.",
+    "Yağı erit: {kavurma:20} kavurma yağını, etin kenarında donmuş beyaz bölümden kaşıkla ayır. 28 cm'lik kapaklı, yapışmaz tavada orta ateşte 1–2 dakika erit. Yağ şeffaflaşıp tabana yayılınca bir patates küpü at; cızırdıyorsa hazırdır.",
+    "Patatesi kapaklı pişir: Patatesi tek sıra yay, kapağı kapat, orta ateşte 9–10 dakika pişir. Üç dakikada bir kapağı açmadan tavayı ileri geri salla. İçi buharla yumuşar, altı renk almaya başlar. Bıçağın ucu küpe zorlanmadan girmeli.",
+    "Soğanı ve biberi kes: Patates pişerken {sogan} soğanı 1 cm'lik parçalara, {biber} yeşil biberi çekirdeğini çıkarıp 2 cm'lik parçalara böl. Kalan {kavurma:210} kavurmayı elinle iri lokmalara ayır, üstündeki fazla donmuş yağı kenara koy.",
+    "Patatesi kızart: Kapağı aç, {tuz:1} tuzu serp, ateşi orta-yükseğe al. 4–5 dakika, dakikada bir çevirerek kızart. Kapak açılınca buhar kaçar ve yüzler altın rengi kabuk tutar.",
+    "Soğanı ve biberi ekle: Soğanı ve biberi patatesin arasına at, 3 dakika çevir. Soğanın kenarı şeffaflaşsın, biber hafif diri kalsın. Tava kuru görünüyorsa ayırdığın yağdan 1 tatlı kaşığı kat.",
+    "Kavurmayı ısıt: Kavurmayı ve {kekik} kekiği ekle, ateşi ortaya indir, 3 dakika çevir. Et zaten pişmiştir, ortası da dumanı tütecek kadar ısınması yeter. Uzun kalırsa lifleri kurur.",
+    "Yoğurtla sun: Bir patates ve bir parça etin tadına bak, tuz eksikse o zaman ekle. {yogurt} yoğurdu dolaptan çıkarıp bir kâsede kaşıkla çırp. Tavayı iki tabağa böl, soğuk yoğurdu yemeğin üstüne değil yanına koy; patates çıtır kalsın."
+  ],
+  "puf": [
+    "Patates kapaklı pişmeden açıkta kızartılırsa dışı kahverengi, içi sert kalır. Önce buhar, sonra kuru ısı bu yüzden gerekir.",
+    "Yağsız bir kavurma aldıysan en yağlı parçaları ilk sen tavaya koy, 2 dakikada yağını bırakır. Sonra kenara çekip patatesi ekle.",
+    "Patates tavaya yapıştıysa kazıma. 1 dakika daha bekle; kabuk tutan yüz kendiliğinden ayrılır.",
+    "Saklama: Yoğurtsuz hâli kapaklı kapta dolapta 2 gün durur. Kapaksız tavada orta ateşte, dumanı tütene kadar çevirerek ısıt."
   ]
 }

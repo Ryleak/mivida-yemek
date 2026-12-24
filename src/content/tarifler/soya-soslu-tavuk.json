@@ -1,9 +1,10 @@
 {
   "ad": "Soya soslu tavuk",
-  "ozet": "Tatlı tuzlu.",
-  "sure": 20,
+  "ozet": "Susamlı, tatlı tuzlu tavuk, yanında pilav.",
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci üç kez yıka. 1,5 katı su ve tuzla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir, 5 dakika demlendir.",
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Soya, bal ve ezilmiş sarımsağı karıştır.",
-    "Yapışmaz tavayı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 4 dakika daha pişir.",
-    "Bir parçayı kes: içi beyaz olmalı. Sosu dök, 2 dakika, koyulaşıp parlayana kadar çevir.",
-    "Pilavın üstüne al, susam serp."
+    "Pirinci yıkayıp ocağa koy: {pirinc} pirinci bir kâsede üç kez soğuk suyla çalkala, su berraklaşınca süz. Kapağı sıkı kapanan küçük bir tencereye al, {su:240} sıcak suyu ve {tuz:2} tuzu ekle. Orta ateşte 3–4 dakikada kaynar. O anda kapağı kapat, ateşi en kısığa indir ve 12 dakika say.",
+    "Sosu hazırla: {soya-sosu} soya sosunu, {bal} balı, ezilmiş {sarimsak} sarımsağı ve {su:15} suyu bir fincanda karıştır. Bal eriyince bırak. Sos tavaya son iki dakikada girecek, elinin altında dursun.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla bastırıp kurula, 3 cm'lik küpler doğra. Göğüs yağsızdır ve bu tarifte yağ yoktur; kuru et ve yapışmaz tava bu yüzden önemlidir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Pilavı demlemeye bırak: 12 dakika dolunca ocağı kapat, kapağı açma ve karıştırma. 10 dakika beklesin; taneler suyu çeker, birbirinden ayrılır. Bu süre tavuğu pişirmene yeter.",
+    "Tavuğu kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Küpleri tek sıra, aralıklı diz ve ateşi orta-yükseğe çıkar. 3 dakika oynatma; altı altın rengi olunca kendiliğinden kalkar. Çevir, 4 dakika daha, her yüzü renk alana kadar pişir.",
+    "Kontrol et: En iri küpü ortadan kes. İçi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha çevir; göğüs bunun ötesinde her dakika kurur, o yüzden sık sık bak.",
+    "Sosla sar: Ateşi ortaya indir, sosu dök, 1–2 dakika durmadan çevir. Kabarcıklar irileşip sos tavuğa yapışınca ve rengi koyu kehribara dönünce ocağı kapat. Sos tuzludur, tuz ekleme.",
+    "Kâseyi kur: Pilavı çatalla alttan kaldırarak havalandır, iki kâseye böl. Tavuğu üstüne koy, tavada kalan sosu pilavın üstüne gezdir. {susam} susamı en son serp."
+  ],
+  "puf": [
+    "Tavuğu soya sosunda bekletme. Tuz etin suyunu çeker, ıslak küp yağsız tavada yapışır ve renk almaz.",
+    "Sosu erken dökersen bal, tavuk pişmeden yanar. Sos karardıysa tavuğu hemen başka tabağa al, dipteki yanığı kazıma; acılık orada kalsın.",
+    "Pilav suyunu çekmediyse kapağı aç, kısık ateşte 1–2 dakika tut. Taneler sertse 2 kaşık sıcak su serp, kapağı kapatıp 3 dakika bekle.",
+    "Saklama: Pilavı 2 saat içinde, tavuğu ayrı kapta dolaba koy. Pilavı ertesi gün, tavuğu 3 gün içinde ye; ikisini de dumanı tütene kadar ısıt."
   ]
 }

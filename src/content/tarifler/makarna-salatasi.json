@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; yumuşak değil diri kalsın.",
-    "Süz, soğuk sudan geçir, tamamen soğut; sıcak makarna yoğurdu sulandırır.",
-    "Mısırı süz, turşuyu küçük doğra, dereotunu kıy.",
-    "Yoğurdu tuzla çırp.",
-    "Makarna, mısır, turşu, dereotu ve yoğurdu karıştır.",
-    "Dolapta 15 dakika beklet. Ertesi gün daha lezzetli olur, 2 gün durur."
+    "Suyu kaynat: {su:1800} suyun yarısını ısıtıcıda, yarısını 4 litrelik tencerede yüksek ateşte ısıt, sonra tencerede birleştir; 5–6 dakikada kaynar. Kaynayınca {tuz:18} tuzu at. Soğuk yenen makarnanın tadı yavanlaşır, tuzunu suyundan alması gerekir.",
+    "Makarnayı haşla: {makarna} makarnayı suya dök, ilk 1 dakika karıştır ki birbirine yapışmasın. Burgu, kelebek gibi kısa ve kıvrımlı olanı seç; sosu kıvrımında tutar. Orta-yüksek ateşte, kapağı açık, paketteki sürenin tamamı kadar pişir; çoğu 9–11 dakikadır. Kesince ortasında beyaz nokta kalmamalı.",
+    "Mısırı ve turşuyu hazırla: Makarna pişerken {misir-konserve} konserve mısırı süzgece boşalt, durula, suyunu iyice silkele. {tursu} turşuyu kâğıt havluyla kurula, yarım santimlik küpler doğra. Küçük doğranan turşu her kaşığa ekşi bir parça düşürür, irisi ise tadı bastırır.",
+    "Makarnayı soğut: Haşlama suyundan 3 yemek kaşığını bir fincana ayır. Makarnayı süz, soğuk suyun altında karıştırarak 1 dakika, elinde serin gelene kadar durula. Sıcak makarna yoğurdu keser. Süzgeci salla, 3 dakika süzülsün; kıvrımların içindeki su da aksın.",
+    "Yoğurt sosunu yap: {dereotu} dereotunu yıka, kurula, kalın saplarını at, ince kıy. Büyük bir kâsede {yogurt} yoğurdu, ayırdığın haşlama suyunun 2 kaşığını ve {karabiber:0.5} karabiberi pürüzsüz olana kadar çırp. Dereotunu kat. Tuz atma; turşunun ve haşlama suyunun tuzu var.",
+    "Sosla karıştır: Makarnayı sosa ekle, kaşıkla alttan üste 5–6 kez çevir, her parçanın yüzü beyaz bir katla kaplansın. Mısırı ve turşuyu kat, 2 kez daha çevir. Sos topak topak duruyorsa kalan 1 kaşık haşlama suyunu ekle.",
+    "Tadına bak ve paylaştır: Bir parça makarnayı turşuyla birlikte tat; gerekirse bir tutam tuz at. Üç tabağa paylaştır, hemen ye. Daha serin istersen üstü kapalı olarak dolapta 15 dakika beklet, yemeden önce bir kez karıştır."
+  ],
+  "puf": [
+    "Makarnayı diri bırakma. Soğuyunca sertleşir, sıcakken tam kıvamında olan parça salatada çiğ gibi gelir.",
+    "Bekledikçe makarna yoğurdu çeker ve salata kurur. Yemeden önce 1–2 yemek kaşığı soğuk suyla bir kez çevir, eski hâline döner.",
+    "Salata sulandıysa sebebi iyi süzülmemiş makarna ya da mısırdır. Kâseyi eğip biriken suyu kaşıkla al, salatayı 10 dakika dolapta tut.",
+    "Saklama: Kapaklı kapta dolapta en çok 2 gün durur. Yoğurtlu olduğu için sofrada ve çantada 2 saatten uzun bekletme."
   ]
 }

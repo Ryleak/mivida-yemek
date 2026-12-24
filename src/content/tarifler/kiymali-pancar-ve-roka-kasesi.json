@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle kıyma.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; kıymayı ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı hazırla: Eldiven tak, {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla yarım dakika ov, kâsede beklet. Kıyma kavrulurken yumuşar, ekşi suyu salatanın sosu olur.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı çalkalayıp kumunu akıt, kâğıt havluda kurut. {elma} elmanın çekirdekli yerini çıkar, kabuğuyla kibrit çöpü gibi kes. {ceviz} cevizi nohut iriliğinde kır.",
+    "Tavayı kızdır: 24–26 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt, bir damla su cızırdayınca {zeytinyagi} zeytinyağını koy ve yay. Yağsız kıyma tavaya yapışır; bu kadarcık yağ altının kızarması içindir.",
+    "Kıymayı yay ve bekle: {yagsiz-kiyma} yağsız kıymayı dolaptan ancak şimdi çıkar, tezgâhta bekletme. Tavaya iri parçalar hâlinde koy, spatulayla yarım santim kalınlığında yassılt, elini sabunla yıka. 2–3 dakika dokunma; altı kahverengi kabuk tutsun.",
+    "Ufalayarak kavur: Kıymayı çevir, spatulanın kenarıyla mercimek iriliğinde ufala. 4–5 dakika, ara ara karıştırarak pişir. Su salarsa ateşi yükselt, suyunun tamamı uçana ve cızırtı yeniden başlayana kadar sürdür. Hiç pembe tane kalmamalı (71 °C).",
+    "Baharatı ve cevizi ekle: Ateşi kısığa indir. {kimyon} kimyonu, {karabiber} karabiberi, {tuz:1.5} tuzu ve cevizi kıymaya kat, 1 dakika çevir. Baharat etin yağında açılır, ceviz ısınıp çıtırlaşır. Kuru görünüyorsa {su:15} su ekleyip dibini kazı.",
+    "Kâseyi kur: Tavayı ocaktan al, kıymayı 1 dakika beklet; çok sıcakken rokayı söndürür. Rokayı ve pancarı kâsenin iki yarısına koy, kıymayı ortaya dök. Elmayı en üste dağıt. Kıyma ılıkken, karıştırarak ye."
+  ],
+  "puf": [
+    "Kıymayı tavaya atar atmaz karıştırırsan suyunu salar, gri ve lapa gibi olur. İlk kabuğu beklemek bu yemeğin bütün tadıdır.",
+    "Kimyonu baştan koyma. Kıymanın suyunda haşlanır, su bitince de tavanın dibinde yanar.",
+    "Yanında ayrıca sos arama. Ekşi pancarın suyu kıymanın yağını keser; ağır geldiyse elmayı pancara karıştırıp ye.",
+    "Saklama: Kavrulmuş kıyma kapaklı kapta dolapta 3 gün durur. Soğuk kıyma serttir; tavada bir kaşık suyla, dumanı tütene kadar ısıtıp yeni salataya koy."
   ]
 }

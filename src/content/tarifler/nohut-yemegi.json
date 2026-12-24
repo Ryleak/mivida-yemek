@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Soğanı ince doğra, domatesi rendele.",
-    "Tencerede yağda soğanı orta ateşte 5 dakika çevir.",
-    "Salçayı ekle, 1 dakika karıştır. Domatesi ekle, 3 dakika pişir.",
-    "Nohudu, tuzu ve 1 su bardağı sıcak suyu ekle.",
-    "Kaynayınca kapağı aralık, kısık ateşte 15 dakika pişir; suyu biraz çekilsin.",
-    "Pilav ve turşuyla ye."
+    "Soğanı doğra: {sogan} soğanı soy, yemeklik doğra, yani yarım santimden küçük küp kes. Isıtıcıda su kaynat. 22–24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt.",
+    "Soğanı yumuşat: Tencereye {zeytinyagi} zeytinyağını ve soğanı koy. 5 dakika, iki dakikada bir karıştırarak çevir. Kenarları şeffaflaşsın, hafif sararsın ama kahverengiye dönmesin; yanan soğan suyuna acılık verir.",
+    "Nohudu ve domatesi hazırla: Soğan ocaktayken {haslanmis-nohut} haşlanmış nohudu süzgece dök, köpüğü bitene kadar soğuk suyla durula. {domates} domatesi ortadan kes, rendenin iri yüzünde kabuğuna kadar rendele. Kabuğu elinde kalır, at.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını soğana ekle, dibe yayarak 1–2 dakika ez. Yağ kızarıp salçanın çiğ kokusu gidince domatesi suyuyla koy. 3 dakika, kenarında kabarcıklar çıkıp koyulaşana kadar kaynat.",
+    "Suyunu ver: Nohudu, {su:300} sıcak suyu, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. Su nohudun üstüne ancak çıkmalı. Soğuk su dökersen yemek soğur, kaynaması 5 dakikayı bulur. Ateşi yükseltip kaynat.",
+    "Kısık ateşte pişir: Kaynayınca ateşi kısığa al, kapağı parmak aralığı kadar açık bırak, 14–15 dakika pişir. Nohut zaten yumuşak; bu süre salçalı suyu içine çeksin diyedir. 10. dakikada 2 kaşık nohudu tencerenin kenarında ezip karıştır, suyu kendiliğinden koyulaşır.",
+    "Kıvamına bak: Kaşığı daldır; suyu çorba gibi değil, kaşığın sırtında ince bir iz bırakacak koyulukta olmalı. Suluysa kapağı açıp 2 dakika daha kaynat, kuruduysa yarım çay bardağı sıcak su kat. Tuzunu şimdi ayarla. Derin tabağa suyuyla birlikte al."
+  ],
+  "puf": [
+    "Konserve nohudu durulamazsan kutunun nişastalı suyu yemeği bulandırır ve fazla tuz getirir. Duruladıktan sonra bile tuzu bir kerede boşaltma, sonunda tat.",
+    "Kuru nohutla yapacaksan 220 gramı akşamdan bol suda ıslat, sabah suyunu değiştirip 60–90 dakika yumuşayana kadar haşla. Buradaki süreye bunu ekle.",
+    "Domates kışın tatsız ve ekşiyse suyu koymadan önce 2 dakika fazla kavur; ekşiliği kırılır, rengi koyulaşır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün suyunu çekip koyulaşır. 3–4 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

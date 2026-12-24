@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde mezgit.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, mezgidi üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Mezgidi tuzla: {mezgit} mezgit filetosunu dolaptan çıkar; donuksa geceden dolapta çözdür. Yıkama. Parmağını orta çizgide gezdir, batan kılçıkları çek. Kâğıt havluyla kurula, {tuz:1.5} tuzu iki yüzüne serp, tabağıyla dolaba koy; tava ısınana kadar orada beklesin. Tuz bu sulu balığın fazla suyunu çeker. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Bulguru ıslat: Su kaynat. Kâsede {domates-salcasi} domates salçasını {su:15} kaynar suyla pürüzsüz olana kadar aç, {su:60} kaynar suyu ve {tuz:0.5} tuzu ekle. {ince-bulgur} ince bulguru dök, karıştır, tabakla kapat, 10–12 dakika beklet. İnce bulgurun yıkanması gerekmez.",
+    "Sebzeleri doğra: {havuc} havucu soy, ince rendele. {salatalik} salatalığı yıkayıp yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koyup yay. Bu arada balığın saldığı suyu yeni bir havluyla al, {karabiber} karabiberi serp. İnce kuyruk ucunu altına katla.",
+    "Mezgidi pişir: Balığı yağ dalgalanınca koy, 3 dakika oynatma. Altı sararıp kenarı beyazlaşınca geniş spatulayla bir kez çevir, 2 dakika daha tut. Çatalla itince yaprak yaprak ayrılmalı, ortasında saydam yer kalmamalı (63 °C). Ocağı kapat, {limon-suyu:5} limon suyunu üstüne gezdir.",
+    "Kısırı karıştır: Bulguru çatalla kabart, dişe sertse bir kaşık sıcak su serpip 3 dakika daha kapat. {limon-suyu:5} limon suyunu, {nar-eksisi} nar ekşisini, {zeytinyagi:2} zeytinyağını ve havucu ekle, 1 dakika karıştır. Buharı azalınca salatalığı ve maydanozu kat.",
+    "Tabağa kur: Kısırı tabağa yay. Mezgidi tavada iki çatalla iri lokmalara ayır, tavadaki limonlu yağı üstünden akıtarak kısıra yerleştir. Tuzuna bak, bekletmeden ye; mezgit soğuyunca sertleşir."
+  ],
+  "puf": [
+    "Mezgit çevirirken kırılırsa parçaları olduğu yerde bırak, tek tek çevir. Zaten lokmaya bölünecek.",
+    "Tavada su birikirse balık haşlanır. Suyu kâğıt havluyla çek, ateşi biraz yükselt, altı sararmadan çevirme.",
+    "Mezgidin kendi tadı azdır; kısırın ekşisini ve tuzunu tam tut, tabağı dengeleyen odur.",
+    "Saklama: Kısır dolapta 2 gün durur, balık 1 gün. Ayrı kaplara koy, balığı soğuk ye ya da tavada dumanı tütene kadar ısıt."
   ]
 }

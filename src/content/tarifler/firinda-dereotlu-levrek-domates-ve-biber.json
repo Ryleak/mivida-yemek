@@ -37,12 +37,19 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Levreği bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Levreği ve sebzeyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 16 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalla ayrılıyor ve eti mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. 10 dakikada ısınır. Küçük, kenarlı bir tepsiye pişirme kâğıdı ser.",
+    "Sebzeyi hazırla: {domates} domatesi yıka, 1,5 cm kalınlığında dilimle. {biber} biberin sapını ve çekirdeğini çıkar, boyuna ikiye böl. Kâğıt havluyla kurula, tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuz ile karıştır, kenarlara yay; ortası balığa kalsın.",
+    "Sebzeyi önden pişir: Orta rafta 6 dakika pişir. Domates yumuşamaya, biberin kabuğu kabarmaya başlar. Levrek fileto 12 dakikada olur, biber bu sürede yetişmez; o yüzden önce girer.",
+    "Dereotlu sosu yap: {dereotu} dereotunu yıka, kurula, kalın saplarını ayır, yapraklarını ince kıy. {sarimsak} sarımsağı ez. İkisini {zeytinyagi:6} zeytinyağı, {limon-suyu:5} limon suyu, {tuz:2} tuz ve {karabiber:1} karabiberle karıştır.",
+    "Levreği hazırla: {levrek} levrek filetoyu dolaptan şimdi çıkar, yıkama, iki yüzünü kâğıt havluyla kurula. Ortasında parmağını gezdir, kılçık gelirse cımbızla çek. Derisini soyma; altta kalıp eti kurumaktan korur. Sosu yalnız etli yüzüne sür. Bekletme, limon balığın yüzünü ağartır.",
+    "Balığı pişir: Tepsiyi çıkar, levreği derisi alta gelecek biçimde ortaya koy. 11–13 dakika pişir, çevirme. Etin rengi camsıdan mat beyaza döner, kenarlarında birkaç damla beyaz su belirir.",
+    "Kontrol et: En kalın yerine çatal batırıp hafifçe çevir; et yaprak yaprak ayrılmalı (63 °C). Ortası saydamsa 2 dakika daha tut. İnce kuyruk tarafı önce olur, kararı kalın yerden ver.",
+    "Tabağa al: Spatulayı deriyle et arasına sokarsan balık derisiz kalkar, derisi kâğıtta kalır. Domatesi ve biberi yanına koy, kâğıtta biriken suyu {limon-suyu:5} limon suyuyla karıştırıp balığın üstüne dök."
+  ],
+  "puf": [
+    "Beyaz damlalar bol bol çıkıyorsa balık fazla pişiyordur. Hemen fırından al, sıcak tepside bekletme.",
+    "Dereotu üstte kuruyorsa yağı az gelmiştir. Sürerken yağlı sosun hepsini kullan, dereotu yağın altında yeşil kalır.",
+    "Fileto yerine bütün levrek alırsan 200 derecede 20–25 dakika pişir; omurga yanındaki et mat olmalı.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. 170 derece fırında, folyo altında 6–8 dakika, dumanı tütene kadar ısıt."
   ]
 }

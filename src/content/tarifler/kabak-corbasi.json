@@ -1,9 +1,10 @@
 {
   "ad": "Kabak çorbası",
   "ozet": "Dereotlu hafif.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kabak",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı ve patatesi küçük küp, soğanı ince doğra.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir. Kabak ve patatesi ekle, 3 dakika çevir.",
-    "800 ml sıcak su ve tuzu ekle. Kaynayınca kısık ateşte 15 dakika, patates çatalla ezilene kadar pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
-    "Kaselere al, üstüne bir kaşık yoğurt ve ince kıyılmış dereotu koy."
+    "Sebzeyi doğra: Su ısıtıcıda 1 litre su kaynat. {kabak} kabağı yıka, uçlarını kes, soymadan 2 cm'lik küp doğra; rengi kabuğundan gelir. {patates} patatesi soy, 1 cm'lik küp doğra. Patates daha sert olduğu için küçük kesilir, böylece ikisi aynı anda yumuşar. {sogan} soğanı küçük doğra.",
+    "Sebzeyi çevir: 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy, 3 dakika saydamlaştır. Kabağı ve patatesi ekle, 3 dakika daha çevir. Kabağın kenarları parlayıp yumuşamaya başlar.",
+    "Az suyla pişir: {su:700} kaynar suyu ve {tuz:6} tuzu ekle; su sebzenin üstüne ancak çıkar. Kabak pişerken kendi suyunu bırakacağı için daha fazlasını koyma. Kaynayınca ateşi kıs, kapağı aralık bırak, 12 dakika pişir. Patates kaşığın kenarıyla bastırınca dağılmalı.",
+    "Otu ve yoğurdu hazırla: Çorba pişerken {dereotu} dereotunu yıka, kurula, kalın saplarını ayır, ince kıy. {yogurt} yoğurdu dolaptan çıkar, çatalla pürüzsüz olana kadar çırp. Yoğurt tencereye girmeyecek, kâsede eklenecek.",
+    "Pürüzsüz çek: Tencereyi ocaktan al, 1 dakika bekle. El blenderının ucunu dibe daldırıp 1–2 dakika çek. Kabağın kabuğu ince yeşil benekler hâlinde kalır; bu normaldir, süzme.",
+    "Kıvamını ayarla: Çorba kaşıktan ağır akmalı. Suluysa kapağı açık, orta ateşte 3 dakika kaynat; koyuysa 3–4 kaşık sıcak su kat. Tuzuna bak, dereotunun yarısını ekleyip karıştır ve ocağı kapat.",
+    "Yoğurtla sun: Çorbayı dört kâseye paylaştır. Her birinin ortasına bir kaşık çırpılmış yoğurt bırak, kalan dereotunu üstüne serp. Yoğurdu yerken karıştır; çorba hem ılınır hem kıvam alır."
+  ],
+  "puf": [
+    "Kabak iriyse çekirdekleri serttir; ortasını kaşıkla sıyırıp at. Doğrarken bir parçanın ucunu tat: acı kabağı hiç kullanma, pişince acısı geçmez ve mideyi bozar.",
+    "Dereotunu baştan koyma; 10 dakika kaynayan dereotu kararır ve kokusunu yitirir.",
+    "Çorba yavan geldiyse önce tuzuna bak. Kabağın kendi tadı hafiftir, eksik tuz hemen belli olur.",
+    "Yoğurtsuz hâli kapaklı kapta dolapta 3 gün durur. Beklerken suyu üste çıkar; karıştırarak kaynama noktasına kadar ısıt, yoğurdu kâsede ekle."
   ]
 }

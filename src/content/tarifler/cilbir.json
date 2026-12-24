@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -24,14 +25,25 @@
     {
       "urun": "pul-biber",
       "miktar": 1
+    },
+    {
+      "urun": "sirke",
+      "miktar": 15
     }
   ],
   "adimlar": [
-    "Yoğurdu oda sıcaklığına gelsin diye önceden çıkar. Ezilmiş sarımsak ve tuzla karıştır, iki tabağa yay.",
-    "Geniş bir tencerede 4 parmak suyu kaynat, 1 kaşık sirke ekle, ateşi kıs; su hafif fokurdasın.",
-    "Yumurtayı önce bir kaseye kır, sonra suya yavaşça bırak. İkincisini de aynı şekilde.",
-    "Akı ve sarısı tamamen katılaşana kadar 5-6 dakika pişir.",
-    "Kevgirle al, kâğıt havluda süzdür, yoğurdun üstüne koy.",
-    "Tereyağını küçük tavada erit, pul biberi ekle, köpürünce hemen gezdir."
+    "Yoğurdu ılıt: Su ısıtıcıda 1,5 litre su kaynat. {sarimsak} sarımsağı ez. {yogurt} yoğurdu dolaptan çıkar, bir kâsede sarımsak ve {tuz:1} tuzla pürüzsüz olana kadar çırp. Kâseyi içinde sıcak musluk suyu olan daha geniş bir kaba oturt; buz gibi yoğurt yumurtayı hemen soğutur.",
+    "Yumurtayı kır: {yumurta} yumurtayı dolaptan çıkarıp iki ayrı küçük kâseye kır, sarısı delinmesin. Suya doğrudan kırma; kabuk düşer, sarı dağılır. Akın sulu kısmı çoksa yumurtayı ince süzgeçte 10 saniye tut, o kısım akıp gider ve suda saçaklanmaz.",
+    "Suyu hazırla: 20–22 cm çapında geniş bir tencereye {su:1500} kaynar suyu ve {sirke} sirkeyi koy. Orta ateşte kaynat, sonra kıs; dipten tek tük kabarcık çıkmalı, yüzey kıpırdamamalı. Sirke akın çabuk toplanmasını sağlar, yumurtaya belirgin bir tat vermez. Suya tuz atma.",
+    "Yumurtayı suya bırak: Kâseyi suya değecek kadar yaklaştır, yumurtayı yavaşça kaydır. İkincisini tencerenin öbür yanına bırak. İlk 1 dakika dokunma; sonra kaşıkla dibinden hafifçe kurtar.",
+    "Zamanını tut: 4 dakikada ak tamamen beyaz ve sert, sarı akışkan olur. Sarının da pişmesini istersen 6 dakika bekle. Hamileysen, küçük çocuğa ya da yaşlıya veriyorsan 6 dakikayı seç; sarıya bastırınca sert durmalı.",
+    "Biberli yağı yap: Yumurta sudayken küçük tavada {tereyagi} tereyağını orta ateşte erit. Köpüğü sönünce ocaktan al, {pul-biber} pul biberi at, 10 saniye çevir. Yağ kızarır, biber yanmaz; tavanın kendi sıcağında bekleyebilir.",
+    "Süzdür ve sun: Yoğurdu ılık bir tabağa yay, ortasını kaşıkla çukurlaştır. Yumurtayı kevgirle tek tek al, kevgirin altını kâğıt havluya değdirip 20 saniye süzdür; sulu yumurta yoğurdu cıvıtır. Yoğurdun üstüne yan yana koy, biberli yağı gezdir. Sarıyı çatalla yarıp yoğurda karıştırarak hemen ye."
+  ],
+  "puf": [
+    "En iyi sonuç taze yumurtayla olur. Bayatladıkça ak sulanır ve suya beyaz ipler hâlinde dağılır; bu yumurtayı kabuğuyla haşlamak için ayır.",
+    "Su fokur fokur kaynarsa akı parçalar. Yumurtayı bırakmadan ateşi kıs, su sakinleşmiyorsa yarım bardak soğuk su ekle.",
+    "Yoğurdu ocakta ısıtma, kesilir. Sıcak suya oturtulan kâse ona yeter; elini kâsenin altına koyunca ılık olmalı.",
+    "Çılbır bekletilmez. Yalnız sarımsaklı yoğurdu önceden hazırlayabilirsin; kapaklı kapta dolapta 1 gün durur, sarımsağı keskinleşir."
   ]
 }

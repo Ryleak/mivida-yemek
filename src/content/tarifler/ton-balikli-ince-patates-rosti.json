@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve ton balığı.",
-  "sure": 16,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Röştiyi tabağa al, ton balığını üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Patatesi rendele: {patates} patatesi ve {sogan} soğanı soy, rendenin iri gözünde rendele. Rendeyi uzun hareketlerle kullan; teller uzun olursa röşti birbirine daha iyi tutunur.",
+    "Suyunu sık: Rendeyi temiz bir mutfak bezine topla, lavabonun üstünde burarak 1 dakika sık. Bezden damla düşmez olunca bir kâseye al, {tuz:1} tuzla karıştır. Tuzu ölçülü tut, üstüne gelecek ton balığı tuzludur.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:4} zeytinyağını koyup tabana yay. Bir patates teli değdiği anda cızırdamalı; sessiz kalıyorsa yarım dakika daha bekle.",
+    "Altını kızart: Patatesi 17–18 cm çapında, 1 cm'den ince bir daire yapıp spatulayla sıkıca bastır. Orta ateşte 7 dakika oynatma. Kenarları altın rengine dönünce ve tavayı sallayınca tek parça kayınca çevirme zamanıdır.",
+    "Çevir: Röştiyi düz bir tabağa kaydır, ikinci tabağı üstüne kapat, birlikte ters çevir. {zeytinyagi:3} zeytinyağını tavaya koy, röştiyi geri kaydır. 5–6 dakika daha pişir; çatal ortasına kolayca girmeli, iki yüzü de altın rengi olmalı.",
+    "Ton balığını hazırla: Röştinin ikinci yüzü pişerken {ton-baligi} ton balığını süzgece al, kaşıkla bastırıp sıvısını akıt. Çatalla iri parçalara ayır. {limon-suyu} limon suyu, {zeytinyagi:2} zeytinyağı ve {karabiber} karabiberle, ezmeden harmanla. Konserve balık pişmiştir, tavaya girmez.",
+    "Yoğurdu karıştır: {dereotu} dereotunu ince kıy, {yogurt} yoğurtla çırp. Tuz koyma; balıktan gelen tuz yoğurda da yeter. Yoğurt çok katıysa 1 tatlı kaşığı soğuk su kat.",
+    "Tabağa al: Röştiyi tavadan alınca 1 dakika tel ızgarada beklet, altındaki buhar uçsun. Tabağa koy, ton balığını ortasına yığ. Dereotlu yoğurdu yanına kaşıkla. Balık soğuk, patates sıcak ve çıtır olacak; bekletmeden ye."
+  ],
+  "puf": [
+    "Balığın sıvısı röştiye akarsa çıtır yüz hemen yumuşar. Süzgeçte bastırma işini atlama.",
+    "Ortası çiğ kaldıysa röştiyi tavaya geri koy, kapağı kapat ve kısık ateşte 2–3 dakika tut. Sonra kapağı açıp 1 dakika kurut.",
+    "Rendelenmiş patates 10 dakikada kararır. Ton balığını önceden süzebilirsin, ama patatesi tava ısınmadan hemen önce rendele.",
+    "Saklama: Ton balıklı harç kapaklı kapta dolapta 1 gün durur. Röştiyi taze ye; artarsa yağsız tavada yüzü 3 dakika ısıt."
   ]
 }

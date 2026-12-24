@@ -1,9 +1,11 @@
 {
   "ad": "Tavuklu brokoli tava",
   "ozet": "Yüksek proteinli.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,12 +29,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Brokoliyi küçük çiçeklere ayır.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay, 3 dakika oynatma, çevir, 4 dakika daha kızart.",
-    "Brokoliyi ve 2 kaşık suyu ekle, kapağı kapat, 4 dakika buharda pişsin.",
-    "Kapağı aç, ezilmiş sarımsak ve soyayı ekle, 1 dakika çevir.",
-    "Bir tavuk parçasını kes: içi bembeyaz olmalı. Brokoli parlak yeşil ve diri kalmalı. Pilavla ye."
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, silkele. 3 cm'lik çiçeklere böl; iri olanları sapından ikiye ayır. Kalın sapın dış kabuğunu soyup yarım santimlik dilimler kes, o da yenir. Çiçekler eş boyda olmazsa küçükler ezilirken büyükler çiğ kalır.",
+    "Sosu hazırla: {sarimsak} sarımsağı ez ya da ince rendele, küçük bir kâsede {soya-sosu} soya sosuyla karıştır. Son dakikada tavaya bir kerede dökeceksin.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. {tuz:1} tuzu ve {karabiber:0.5} karabiberi serp; soya sosu zaten tuzlu, fazlasını koyma. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Kapağı olan 28 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, 20–30 saniye dalgalanmasını bekle.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı yay. 3 dakika oynatma, altı altın rengi olunca çevir, 3 dakika daha kızart. Temiz bir tabağa al; ortası henüz tam pişmedi, geri dönecek.",
+    "Brokoliyi buharda pişir: Ateşi ortaya indir. Brokoliyi aynı tavaya koy, {su:60} sıcak suyu dök, dipteki kahverengi tortuyu kazı. Kapağı hemen kapat, 3 dakika açma. Süre dolunca rengi parlak yeşil olmalı, sapına bıçak hafif dirençle girmeli.",
+    "Sosla birleştir: Kapağı aç, ateşi orta-yükseğe çıkar, kalan suyu 1 dakikada uçur. Tavuğu biriken suyuyla geri koy, soyalı sarımsağı dök. 2 dakika sürekli çevir; sos azalıp parçaları kaplasın.",
+    "Kontrol et, tabağa al: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp 1–2 dakika daha tut. Hemen tabağa al, tavanın dibindeki sosu üstüne gezdir; tavada bekleyen brokoli yeşilini kaybeder."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Tavuğu tavadan çıkarmadan brokoliyi eklersen buhar tavuğun kızarmış yüzünü yumuşatır, göğüs de kurur.",
+    "Sarımsağı soyayla birlikte sona bırak. Baştan kızgın yağa girerse 1 dakikada yanar ve bütün yemeği acıtır.",
+    "Brokoli yumuşak seviliyorsa kapağı 2 dakika daha kapalı tut; sarıya dönmeye başladıysa fazla pişmiştir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

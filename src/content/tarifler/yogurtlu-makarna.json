@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -27,9 +28,19 @@
     }
   ],
   "adimlar": [
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında olsun, soğuk yoğurt makarnayı soğutur.",
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla, süz.",
-    "Makarnayı tabağa al, yoğurdu üstüne dök.",
-    "Tereyağını küçük tavada erit, pul biberi ekle, köpürünce hemen gezdir."
+    "Yoğurdu çıkar: {yogurt} yoğurdu dolaptan ilk iş olarak çıkar, geniş bir kâseye koy, ocağın yakınında dursun. Buz gibi yoğurt sıcak makarnayı bir dakikada soğutur, tereyağını da üstünde dondurur.",
+    "Suyu kaynat: {su:1800} suyun çoğunu ısıtıcıda, üçte birini büyük tencerede, kapağı kapalı ve yüksek ateşte aynı anda kaynat; 4 dakika sürer. Tencerede birleştir, fokurdarken {tuz:17} tuzu at. Yoğurdun altında yavan kalmaması için makarnanın kendisi tuzlu suda pişmelidir.",
+    "Makarnayı haşla: {makarna} makarnayı kaynayan suya at, ilk dakika karıştır ki yapışmasın. Kapaksız, fokurdayarak, paketteki süre kadar pişir; kısa makarnada 8–9 dakikadır. Bu yemekte sosla ayrıca pişmeyecek, onun için erken alma.",
+    "Sarımsaklı yoğurdu çırp: Makarna pişerken {sarimsak} sarımsağı soy, {tuz:1} tuzla birlikte bıçağın yanıyla macun gibi ez. Tuz tanesi sarımsağı ezmeyi kolaylaştırır. Yoğurda kat, çatalla 1 dakika, pürüzsüz olana kadar çırp.",
+    "Yoğurdu ılıt: Makarna tenceresinden 3 yemek kaşığı sıcak su al, yoğurda birer kaşık ekleyerek çırp. Yoğurt ılınır, kaşıktan şerit gibi akar. Suyu bir kerede dökersen yoğurt pütürlenir.",
+    "Tereyağını kızdır: Makarnanın bitmesine 2 dakika kala küçük bir tavada {tereyagi} tereyağını orta ateşte erit. Köpürüp köpüğü sönmeye başlayınca ocağı kapat, {pul-biber} pul biberi at, tavayı salla. Kalan ısı biberi açar; ocak açıkken atarsan saniyeler içinde kararır.",
+    "Süz: Bir makarna ısır; ortasında sertlik kalmamış ama lapa da olmamış olmalı. Süzgece dök, iyi silkele. Üstünde su kalırsa yoğurt tabakta sulanır. Durulama, soğur.",
+    "Tabağı kur: Makarnayı iki derin tabağa böl, 1 dakika beklet, en yakıcı buharı çıksın. Yoğurdu ortasından dök, üstüne biberli tereyağını gezdir. Karıştırmadan sofraya götür, herkes yerken karıştırsın; bekleyen makarna yoğurdu içine çeker."
+  ],
+  "puf": [
+    "Çiğ sarımsak yoğurtta bekledikçe keskinleşir. Hafif seversen yarısını koy ya da ezdikten sonra tereyağında 20 saniye çevir.",
+    "Yoğurt çok suluysa üstündeki suyu kaşıkla al, makarna suyundan 1 kaşık yeter. Koyu yoğurtta 4–5 kaşığa çıkabilirsin.",
+    "Tereyağı kahverengiye döndüyse kokusu hoştur, kullan. Siyah nokta oluştuysa acıdır, dök ve yeniden erit.",
+    "Saklama: Yoğurtlanan makarna saklanmaz. Artacaksa makarnayı ayrı kapta dolaba koy, 1–2 gün içinde ısıtıp yoğurdu taze çırp."
   ]
 }

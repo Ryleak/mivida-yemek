@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Hindiyi küçük doğrayıp robotta kıyma kıvamına gelene kadar çek. Robotu sıcak, köpüklü suyla yıka.",
-    "Soğanı rendele, suyunu sık. Maydanozu ince kıy, yulafı ez.",
-    "Hindi, soğan, maydanoz, yulaf, yumurta, tuz ve karabiberi 2 dakika yoğur. Hindi yumuşak olur; ıslak elle çalış.",
-    "Lokma büyüklüğünde köfteler yap, hafif yassılt.",
-    "Tavayı orta ateşte ısıt, yağı koy. Köfteleri her yüzü 4-5 dakika pişir.",
-    "Birini ortadan kes: içi bembeyaz olmalı, pembelik kalmamalı."
+    "Soğanı ve maydanozu hazırla: {sogan} soğanı ince rendele, avucunda sıkıp suyunu akıt; suyu kalırsa köfte dağılır. {maydanoz} maydanozu yıka, kurula, kalın saplarını at, ince kıy. {yulaf} yulafı robotta 10 saniye çekip ince kırıntı yap, büyük bir kaba boşalt.",
+    "Hindiyi çek: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula, 2 cm'lik küpler doğra. Aynı robotta kısa kısa basarak 10–15 kez çek. Kıyma gibi taneli kalmalı; macuna dönerse köfte lastik gibi olur. Robotun yoksa kasaptan iki kez çekilmiş al.",
+    "Harcı yoğur: Hindiyi yulafın üstüne koy. Soğanı, maydanozu, {yumurta} yumurtayı, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle, elinle 2 dakika yoğur. Üstünü kapat, dolapta 5 dakika beklet; yulaf suyu çeker, harç sıkılaşır. Robotu, tahtayı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Şekil ver: Ellerini soğuk suyla ıslat. Harçtan 4 cm'lik toplar al, avucunda bastırıp 1,5 cm kalınlığa getir; 14 köfte kadar çıkar. Harç yumuşaktır, elin yapıştıkça yeniden ıslat. Hepsi aynı kalınlıkta olsun ki aynı anda pişsin.",
+    "Tavayı ısıt: Son köfteleri yaparken 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tavayı eğip her yere yay.",
+    "Köfteleri kızart: Köfteleri aralarında parmak ucu kadar boşlukla diz. 4–5 dakika hiç dokunma; altı kahverengi kabuk bağlamadan çevirirsen kırılır. İnce spatulayla çevir, 4–5 dakika daha pişir. Hepsi sığmazsa yağın yarısıyla iki seferde yap.",
+    "Kontrol et, dinlendir: En kalın köfteyi ortadan böl; içi bembeyaz, suyu berrak olmalı, pembelik kalmamalı (74 °C). Pembeyse ateşi kıs, kapağı kapat, 2 dakika daha tut. Tabağa yan yana al, 2 dakika beklet; suyu içine dağılır, ısırınca akmaz."
+  ],
+  "puf": [
+    "Göğüs eti yağsızdır, fazla pişince kurur. Süreyi uzatmak yerine kapağı kapatıp ısıyı içeride tut.",
+    "Harç şekil tutmayacak kadar cıvıksa dolapta 10 dakika daha beklet; yulaf su çektikçe toparlanır.",
+    "Harcın tuzunu merak ediyorsan çiğ tatma. Bir çay kaşığı harcı tavada 1 dakika pişir, onu tat.",
+    "Saklama: Pişen köfte kapaklı kapta dolapta 3 gün durur. Çiğ köfteleri aralarına pişirme kâğıdı koyup 2 ay dondurabilirsin, dolapta çözdür."
   ]
 }

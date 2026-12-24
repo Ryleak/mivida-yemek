@@ -1,9 +1,10 @@
 {
   "ad": "Salçalı kıymalı şehriye",
   "ozet": "Pilav gibi, ama pirinçten çabuk.",
-  "sure": 15,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Biberi küçük doğra.",
-    "Tencereyi yüksek ateşte ısıt, kıymayı yağsız 5 dakika, suyu uçup pembesi kalmayana kadar kavur.",
-    "Tereyağını, biberi ve salçayı ekle, 1 dakika çevir. Tel şehriyeyi kat, tuzla, 1 dakika kavur.",
-    "240 ml kaynar su dök, kapaklı, orta kısık ateşte 5 dakika, su çekilene kadar pişir. Yarısında bir kez karıştır.",
-    "Ocaktan al, 2 dakika beklet, üstüne beyaz peyniri ufala."
+    "Hazırlık yap: Isıtıcıda su kaynat. {biber} yeşil biberin sapını ve çekirdeğini ayır, yarım santimlik halkalar kes. {sehriye} tel şehriyeyi ölçüp tencerenin yanına koy; kavurmaya başlayınca ara verecek zaman yok. {beyaz-peynir} beyaz peyniri ufalayıp dolaba geri koy.",
+    "Kıymayı kızart: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp yağsız koy, dibe bastır, 2 dakika dokunma. Ufalayıp 5 dakika daha çevir. Yağsız olduğu için önce yapışır; suyu uçup kızarınca dipten kendiliğinden kalkar. Pembelik kalmasın (71 °C).",
+    "Biberi ve salçayı ekle: Ateşi ortaya indir. {tereyagi} tereyağını ve biberi koy, 2 dakika çevir. {domates-salcasi} domates salçasını ekle, 1 dakika ez. Tereyağı hem salçayı açar hem birazdan girecek şehriyeyi kaplar.",
+    "Şehriyeyi kavur: Tel şehriyeyi kat, 1–2 dakika hiç durmadan karıştır. Teller salçayla kızarıp hafif kavruk kokmalı. Karartma; ince tel birkaç saniyede yanar ve acılaşır.",
+    "Suyu ekle: {su:260} kaynar suyu dök, sıçramaması için kenardan. {tuz:2} tuzu ve {karabiber:1} karabiberi at; peynir de tuzlu, fazlasını koyma. Dibini kazıyarak bir kez karıştır, su şehriyenin her yerine ulaşsın.",
+    "Kısık ateşte çektir: Kapağı kapat, kısık ateşte 5–6 dakika pişir. 3. dakikada kapağı açıp bir kez dipten çevir; tel şehriye topak olmaya yatkındır. Su çekilmeli, tel ısırınca yumuşak ama ezilmemiş olmalı. Diriyse 2 kaşık sıcak su kat, 1 dakika daha tut.",
+    "Demlendir, peyniri ufala: Ocağı kapat, kapağı kapalı 3 dakika beklet; dipteki nem yukarı çıkar, şehriye tane tane ayrılır. Çatalla havalandır, tabağa al, beyaz peyniri üstüne serp. Peynir erimez, sıcakta yumuşar."
+  ],
+  "puf": [
+    "Kavurma atlanırsa şehriye suda birbirine yapışır. Yağla kaplanan tel ayrı kalır, tadı da kuruyemişi andırır.",
+    "Arpa şehriye kullanırsan suyu yarım çay bardağı artır, pişmeyi 10–12 dakikaya çıkar; daha kalın olduğu için geç su çeker.",
+    "Bekleyince suyu çekip topaklaşır. Dolapta 1–2 gün durur; 2–3 kaşık sıcak suyla açarak, dumanı tütene kadar ısıt."
   ]
 }

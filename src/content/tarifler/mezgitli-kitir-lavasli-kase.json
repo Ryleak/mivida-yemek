@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve mezgit.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, mezgidi ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Mezgidi çöz ve kurula: {mezgit} mezgit filetosu donuksa geceden dolaba, bir tabağın içine koy; tezgâhta çözme. Pişireceğin zaman çıkar, yıkama. Orta çizgisinde parmağını gezdirip kalan kılçıkları cımbızla çek. Kâğıt havluya yatır, üstüne de havlu bastır, ıslanan havluyu değiştir. Tuzlamadan dolaba geri koy.",
+    "Sebzeyi ve yoğurdu hazırla: Elini ve tahtayı sıcak, köpüklü suyla yıka. {marul} marulu yıkayıp kurula, lokmalık kopar. {domates} domatesi ve {salatalik} salatalığı 1,5 cm'lik küp doğra, hepsini kâseye al. {yogurt} yoğurdu {sumak} sumak ve {tuz:0.5} tuzla ayrı bir kapta çırpıp dolaba koy.",
+    "Lavaşı kıtırlaştır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı 8 üçgene böl, yağsız tavaya tek sıra diz. Her yüzünü 1–2 dakika tut; benek benek kızarınca al, tabağa aralıklı yay.",
+    "Balığı baharatla: Mezgidi dolaptan çıkar, yüzeyi yeniden nemlendiyse bir daha kurula. {tuz:1.5} tuzu ve {karabiber} karabiberi iki yüzüne serp. Bunu tavaya koymadan hemen önce yap; tuz bekledikçe balığın suyunu dışarı çeker.",
+    "İlk yüzü pişir: Boşalan tavaya {zeytinyagi} zeytinyağını koy, orta ateşte dalgalanana kadar 30 saniye ısıt. Filetoları aralıklı yatır, ince kuyruk ucunu altına katla ki kalınlık eşitlensin. 3 dakika oynatma; alt kenar altın rengi olur, matlık etin yarısına kadar çıkar.",
+    "Bir kez çevir: Geniş spatulayı boydan boya altına sok, tavayı hafif eğerek çevir. 2 dakika daha pişir. Çatalı en kalın yerine batır; et bembeyaz ve mat olmalı, yaprak yaprak ayrılmalı (63 °C). Saydam yer görürsen 1 dakika daha tut.",
+    "Kâseyi kur: Mezgidi sebzenin üstüne kaydır, {limon-suyu} limon suyunu üzerine gezdir. Yoğurdu balığın yanına kaşıkla; üstüne dökersen kızaran yüzü ıslanır. Lavaşları kenara diz ve balık sıcakken ye."
+  ],
+  "puf": [
+    "Mezgit yağsız ve narindir, çevirirken dağılabilir. Dağılırsa bozulmuş değildir; bu yemekte zaten lokma lokma kâseye giriyor.",
+    "Donuk filetoyu çözmeden tavaya koyma. Saldığı su tavayı soğutur, dışı haşlanır, ortası buz kalır.",
+    "Vaktin yoksa donuk filetoyu ağzı kapalı poşette soğuk suda 30 dakikada çözebilirsin; sıcak su dışını pişirir. Çözülen balığı yeniden dondurma.",
+    "Artanı kapaklı kapta dolapta 1 gün durur. Kapağı kapalı tavada 1 kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

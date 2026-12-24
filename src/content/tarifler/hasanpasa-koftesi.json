@@ -4,6 +4,7 @@
   "sure": 50,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Patatesi soyup küp doğra, tuzlu suda 15 dakika haşla, süz. Sıcakken süt ve tereyağıyla ez.",
-    "Kıyma, rendelenmiş soğan, galeta unu, tuz ve karabiberi 3 dakika yoğur. 6 topa böl, tepside başparmağınla ortalarını çukurlaştır.",
-    "Çanakları 12 dakika önden pişir. Çıkan fazla yağı dök.",
-    "Çukurlara püreyi doldur, kaşarı serp. Salçayı 1 çay bardağı sıcak suyla açıp tepsiye dök.",
-    "15 dakika daha, üstü kızarana kadar pişir. Köftenin kenarını kes: pembelik kalmasın."
+    "Patatesi haşlamaya koy: {patates} patatesi soy, yıka, 2 cm'lik küpler doğra. Orta boy tencereye al, üstünü 2 parmak geçecek kadar, {su:1200} soğuk su ve {tuz:8} tuz koy. Yüksek ateşte kaynat, kaynayınca ortaya indir, kapağı aralık 12–14 dakika haşla. Soğuk suda başlarsa içi dışıyla birlikte yumuşar.",
+    "Fırını ısıt: Patates ocaktayken fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 20 x 30 cm'lik kenarlı bir fırın kabı hazırla; salçalı su içinde kalacak.",
+    "Köfteyi yoğur: {sogan} soğanı ince rendele, suyunu avucunda sık. {kiyma} kıymayı dolaptan şimdi çıkar; soğanı, {galeta-unu} galeta ununu, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. 3–4 dakika, harç pürüzsüz ve yapışkan olana kadar yoğur. İyi yoğrulmayan harç çanak olunca çatlar.",
+    "Çanakları yap: Elini ıslat, harcı 6 eşit topa böl, kaba aralıklı diz. Her topun ortasına başparmağını bastır, kenarlarını yükselterek 1 cm kalınlığında duvarlı, 7–8 cm eninde çanak yap. Dibi de 1 cm kalsın. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Çanakları önden pişir: Kabı orta rafa ver, 15 dakika pişir. Köfte toplanır, rengi griden kahverengiye döner, çukurda erimiş yağ toplanır. Kâğıt havluyla bu yağı al; kalırsa püre köfteye tutunmaz.",
+    "Püreyi yap: Patatese bıçak direnmeden giriyorsa süz, tencereye geri koy, kısık ateşte 1 dakika sallayarak kurut. Ocağı kapat. {tereyagi} tereyağını ekleyip ez, sonra {sut} sütü ısıtıp azar azar kat. Kaşıktan düşmeyecek kadar koyu olmalı; {tuz:1} tuzla tadını düzelt.",
+    "Doldur ve sosla: Püreyi çanaklara kaşıkla tepeleme doldur, üstünü çatalla çiz; çizgiler daha iyi kızarır. {kasar} kaşarı rendeleyip serp. {domates-salcasi} domates salçasını {su:150} sıcak suyla pürüzsüz aç, köftelerin üstüne değil kabın dibine dök.",
+    "Kızart ve kontrol et: 12–14 dakika daha pişir; kaşar altın rengi olmalı, sos kenarlardan fokurdamalı. Bir köftenin duvarını dibine kadar kes; pembelik kalmamalı (71 °C). Pembeyse 3 dakika daha tut. 3 dakika beklet, geniş spatulayla tabağa al, dipteki sosu köftenin çevresine gezdir."
+  ],
+  "puf": [
+    "Püreyi robotta çekme. Patates sakız gibi uzar; çatalla ya da patates ezeceğiyle ez.",
+    "Çanak pişerken kenarı çatladıysa püreyle içeriden sıva, kaşar da üstünü kapatır.",
+    "Çanakları çiğken doldurursan püre altındaki et çiğ kalır, yağı da püreye geçer. Önden pişirmenin nedeni budur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında üstü folyoyla kapalı 15 dakika, ortasının dumanı tütene kadar ısıt."
   ]
 }

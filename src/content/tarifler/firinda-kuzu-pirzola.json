@@ -37,9 +37,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Patatesi parmak kalınlığında dilimle, yağın çoğu ve tuzla tepside karıştır, 20 dakika önden pişir.",
-    "Pirzolaları kurula, ezilmiş sarımsak, kekik ve kalan yağla ov.",
-    "Patatesi çevir. Pirzolaları, domates ve biberi üstüne diz; pirzolalar üst üste gelmesin.",
-    "15-18 dakika daha pişir. Patates yumuşak, etin kenarı kızarmış olmalı. 5 dakika dinlendir."
+    "Eti çıkar, fırını ısıt: {pirzola} pirzolayı dolaptan çıkar, tabakta beklet; patates pişerken 20–30 dakikası dolar, ayrıca beklemezsin. Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortanın bir üstüne koy. 10 dakikada ısınır.",
+    "Patatesi doğra: {patates} patatesi soy, 1 cm kalınlığında dilimle, iri dilimleri ikiye böl. Yıkayıp kâğıt havluyla kurula; yüzündeki nişasta ve su kalırsa tepsiye yapışır. Pişirme kâğıdı serili geniş tepside {zeytinyagi:7} zeytinyağı ve {tuz:3} tuz ile karıştır, tek kat yay.",
+    "Patatesi önden pişir: Ortanın bir üstündeki rafta 20 dakika pişir. Altı altın rengine döner, bıçak ortasına biraz zorlanarak girer. Patates pirzoladan üç kat uzun pişer, bu yüzden önce girer.",
+    "Pirzolayı baharatla: Pirzolaları kurula; kemik kenarındaki talaşı kâğıt havluyla sil. {sarimsak} sarımsağı ez, {zeytinyagi:3} zeytinyağı, {kekik} kekik, {tuz:3} tuz ve {karabiber:1} karabiberle karıştırıp iki yüze sür. Hemen pişirebilirsin.",
+    "Domatesi ve biberi hazırla: {domates} domatesi yıka, dörde böl. {biber} biberin sapını ve çekirdeğini çıkar, boyuna ikiye böl. İkisini de kurula; tepsi sulanırsa patates yumuşar.",
+    "Tepsiyi birleştir: Tepsiyi çıkar, patatesleri spatulayla çevirip kenarlara topla. Pirzolaları ortaya, üst üste gelmeden koy. Domatesi kabuğu alta gelecek biçimde köşelere, biberi aralara yerleştir.",
+    "Pirzolayı pişir: Aynı rafta 6 dakika pişir, pirzolaları maşayla çevir, 6 dakika daha tut. 2 cm kalınlıkta ortası pembe kalır. İyi pişmiş için 3 dakika ekle. Yağ şeridi kızarıp cızırdamalı.",
+    "Kontrol et, dinlendir: Kemikten uzak en kalın yer 63 °C olmalı; bıçak ucuyla baktığında kırmızı değil pembe görünmeli. Pirzolaları tabağa al, 3 dakika beklet. Patates hâlâ sertse bu sürede fırında kalsın.",
+    "Tabağa al: Patatesi, domatesi ve biberi tabağa paylaştır, pirzolayı üstüne yasla. Tabakta biriken et suyunu patatese gezdir."
+  ],
+  "puf": [
+    "Pirzola 1 cm kadar inceyse her yüze 4 dakika yeter. İnce pirzolayı patatesle aynı anda koymak onu kupkuru yapar.",
+    "Patates kızarmıyorsa tepsi doludur. İki tepsiye böl, pirzolayı üst rafa koy, yarıda yerlerini değiştir.",
+    "Kenar yağını kesip atma; pişerken eti yağlar. İstemiyorsan tabakta ayır.",
+    "Saklama: Et ve patates kapaklı kapta dolapta 3 gün durur. 200 derece fırında 8 dakika, dumanı tütene kadar ısıt; patates yeniden çıtırlaşır."
   ]
 }

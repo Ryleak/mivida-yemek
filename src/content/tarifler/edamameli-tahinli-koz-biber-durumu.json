@@ -1,10 +1,10 @@
 {
   "ad": "Edamameli tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde edamame.",
-  "sure": 11,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
-  "alet": "ocaksiz",
+  "alet": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Üstüne limon suyu, zeytinyağı ve pul biber gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve edamameyi ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi ve suyu başlat: Su ısıtıcısına {su:500} su koy, çalıştır. {kapya-biber} kapya biberi yıka, kurula, boyuna ikiye böl, çekirdeğini at, avucunla düzleştir. 24–26 cm'lik kalın tabanlı tavayı orta-yüksek ateşte 1,5 dakika ısıt.",
+    "Biberi közle: Biberi kabuğu alta gelecek biçimde yağsız tavaya koy, spatulayla sık sık bastır. 6–7 dakikada kabuk kabarıp yer yer kararır, eti yumuşar. Ocağı kapat, biberi derin bir kaba al, üstünü tabakla ört; 3 dakika buharında kalsın.",
+    "Edamameyi haşla: Biber közlenirken kaynar suyu küçük tencereye dök, {tuz:3} tuz at. {edamame} iç edamameyi donuk hâliyle ekle, yüksek ateşte yeniden kaynadıktan sonra 4 dakika pişir. Tane parmakla ezilecek kadar yumuşamalı. Süz, süzgeçte silkele.",
+    "Tahin sosunu yap: Edamame kaynarken {tahin} tahin, {limon-suyu:8} limon suyu, ezilmiş {sarimsak} sarımsak ve {tuz:0.5} tuzu karıştır. {su:15} soğuk suyu kaşık kaşık ekle; önce katılaşır, çırptıkça açılıp akıcı olur.",
+    "Edamameyi kabaca ez: Süzülen edamameyi kaba al, yarısını çatalla ez, kalanı bütün kalsın. {zeytinyagi} zeytinyağı, {limon-suyu:10} limon suyu, {pul-biber} pul biber ve {tuz:0.5} tuzla karıştır. Hepsi bütün kalırsa taneler dürümün ucundan yuvarlanıp dökülür.",
+    "Marulu, biberi, lavaşı hazırla: {marul} marulu yıka, çok iyi kurula, ince şerit kes. Biberin kabuğunu parmağınla sıyır, şerit doğra; çıkmayan yer kalabilir. Tavayı orta ateşte yarım dakika yeniden ısıt, {tam-bugday-lavas} lavaşı her yüzü 15 saniye tut; yumuşayınca al.",
+    "Sar: Lavaşa, kenarlarda 3 cm boşluk bırakarak sosun yarısını sür. Ezilmiş edamameyi ortaya uzun bir şerit gibi yay, biberi ve marulu üstüne koy, kalan sosu gezdir. Alt ucu içe katla, yandan bastırarak sıkı sar. İkiye böl; sığmayan edamameyi yanında ye."
+  ],
+  "puf": [
+    "Evde közlenmiş biberin varsa közlemeyi atla; süzüp kurulaman yeter, dürüm 10 dakikada biter.",
+    "Edamame ezilmiyorsa az haşlanmıştır. Bir kaşık haşlama suyuyla yeniden ısıt; soğuyunca büsbütün sertleşir.",
+    "Dürüm açılıyorsa dolgu çoktur ya da lavaş soğuktur. Katlı yüzünü alta getirip sıcak tavada yarım dakika tut, yapışır.",
+    "Edamame ezmesi ve sos ayrı kapaklı kaplarda dolapta 2 gün durur. Sarılmış dürümü bekletme, marul lavaşı ıslatır."
   ]
 }

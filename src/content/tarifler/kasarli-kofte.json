@@ -1,7 +1,7 @@
 {
   "ad": "Kaşarlı köfte",
   "ozet": "Kesince içinden kaşar akar.",
-  "sure": 25,
+  "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kaşarı 6 küçük çubuk kes. Soğanı rendeleyip suyunu sık.",
-    "Kıyma, soğan, galeta unu, maydanoz, kimyon, tuz ve karabiberi 3 dakika yoğur. 6 parçaya böl.",
-    "Her parçayı elinde aç, ortasına kaşar koy, dikişsiz kapat, hafif bastır. Açık kalan yerden peynir akar.",
-    "Orta ateşte ısınmış yağsız tavada her yüzünü 5-6 dakika pişir. Ateş yüksek olursa dışı yanar, içi çiğ kalır. Kıyma kısmında pembelik kalmasın."
+    "Galeta ununu ıslat: {sogan} soğanı soy, geniş bir kaba rendenin ince yüzüyle rendele, suyunu atma. {galeta-unu} galeta ununu üstüne dök, karıştır, 3 dakika beklet. Un soğanın suyunu çeker; köfte hem yumuşak kalır hem dağılmaz.",
+    "Kaşarı ve maydanozu kes: Bekleme sürerken {kasar} kaşarı 6 eş çubuğa böl, her biri 3 cm boyunda, 1 cm kalınlığında olsun. Dolaba geri koy; soğuk peynir geç erir, köfteden akmaz. {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar, soğanlı kaba ekle. Maydanozu, {kimyon} kimyonu, {tuz:3} tuzu ve {karabiber:1} karabiberi kat, 3 dakika yoğur. Harç pürüzsüz ve yapışkan olmalı; gevşek harç peynirin üstünde kapanmaz. 6 eş parçaya böl.",
+    "Peyniri içine kapat: Elini suyla ıslat. Bir parçayı avucunda 1 cm kalınlığında aç, ortasına kaşar çubuğunu koy, kenarları üstünde topla. Birleşen yeri parmağınla sıvayıp izini yok et. Hafifçe bastır, 2 cm kalınlığında, 7–8 cm genişliğinde olsun. Hepsini yap, elini ve kabı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: 28 cm'lik kapaklı yapışmaz tavayı orta ateşte 2 dakika ısıt. Köfteleri birleşme yeri alta gelecek biçimde aralıklı koy; et önce orada pişip mühürlenir. Yağ koyma, kıyma kendi yağını bırakır. 5 dakika oynatma, altı kahverengi olsun.",
+    "Çevir, kapakla bitir: Köfteleri spatulayla dikkatle çevir, ateşi kısık-ortaya indir, kapağı kapat. 5–6 dakika pişir. Kapağın altındaki sıcak hava kalın köftenin ortasına ulaşır; ateş yüksek olsaydı dışı yanar, içi çiğ kalırdı.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan böl. Peynir erimiş, çevresindeki kıymada pembelik kalmamış olmalı (71 °C). Pembeyse kapağı kapatıp 2 dakika daha pişir. Tabağa al, 2 dakika beklet; peynir biraz koyulaşır, ilk lokmada ağzını yakmaz. Tavadaki suyu üstlerine gezdir."
+  ],
+  "puf": [
+    "Peynir akmaya başladıysa köfteyi oynatma. Tavaya değen kaşar 1 dakikada kabuk bağlar, deliği kendisi kapatır.",
+    "Köfteyi spatulayla bastırma; ince yerinden yarılır, peynir tavaya boşalır.",
+    "Vaktin varsa doldurulmuş köfteleri üstü kapalı tabakta, dolapta 15 dakika beklet. Şekli sağlamlaşır; beklemeden de pişirilebilir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada kısık ateşte 1 kaşık suyla, ortası da dumanı tütene kadar ısıt."
   ]
 }

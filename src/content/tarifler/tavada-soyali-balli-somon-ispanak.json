@@ -37,12 +37,19 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt, yağı gezdir. Somonu derili yüzü alta gelecek biçimde koy, 5 dakika oynatma. Çevirip 8 dakikaya tamamla. Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Somonu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Somonu kurula: {somon} somonu dolaptan pişireceğin zaman çıkar, yıkama. Kâğıt havluyla önce derisini, sonra etini kurula. Parmağını kalın yerinde gezdir, takılan kılçığı cımbızla yattığı yöne doğru çek. Tuz serpme, soya sosu yemeğin tuzunu verir. Üstü kapalı dolapta tut, tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Sosu çırp: {zencefil} zencefilin kabuğunu kaşıkla kazı, etini ince rendele. {soya-sosu} soya sosu, {bal} bal ve {su:15} suyla bir kâsede bal eriyene kadar karıştır. Bu sos tavaya en son, bir dakikalığına girecek.",
+    "Ispanağı yıka: {ispanak} ıspanağı bol suda iki kez çalkala, her seferinde suyun üstünden al. Süz, havluya sarıp sık, iri doğra. Islak yaprak tavada uzun süre kaynar ve ezilir.",
+    "Susamı kavur, ıspanağı söndür: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı kuru tavada 1–2 dakika, altın rengi olana kadar sallayarak kavur, kaba boşalt. Isınan tavaya {zeytinyagi:3} zeytinyağını ve ıspanağı at, 2 dakika çevir. Sönüp suyu uçunca tabağa al, üstünü kapat.",
+    "Somonun derisini kızart: Tavayı kâğıt havluyla sil, orta ateşte {zeytinyagi:3} zeytinyağını ısıt. Yağ dalgalanınca somonu derisi alta gelecek biçimde koy, 20 saniye bastır, 5 dakika oynatma. Mat renk alttan yarıyı geçince geniş spatulayla çevir.",
+    "Öteki yüzü pişir: 2 dakika daha tut. En kalın yere çatal batır; et yaprak yaprak ayrılmaya başlamış, ortası saydamlığını yitirmiş olmalı (63 °C). Çok camsıysa sosu koymadan önce 1–2 dakika daha bekle, çünkü sosla uzun süre pişiremezsin.",
+    "Sosla kapla: Ateşi kısığa indir, tavada biriken yağı kâğıt havluyla al. Sosu balığın yanına dök, 40–60 saniye fokurdat ve kaşıkla sürekli somonun üstüne gezdir. Sos parlayıp kaşığı kaplayınca ocağı kapat; bekletirsen acılaşır.",
+    "Tabakla: Somonu ıspanağın üstüne al, tavadaki sosu üstüne sıyır, susamı serp. 1 dakika beklet ki sos balığa tutunsun, sonra sıcakken ye. Ispanağa ayrıca tuz atma, sos ona da yeter."
+  ],
+  "puf": [
+    "Somonu soyayla baştan ıslatıp kızartma. Bal ve soya daha balığın içi ısınmadan kararır.",
+    "Sos çabuk koyulaşıp yapış yapış olduysa ateşten al, 1–2 kaşık sıcak suyla çırp; yeniden akar.",
+    "Tavadaki fazla somon yağını silmeden sosu dökersen yağ ile sos ayrılır, balığa tutunmaz.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün ye. Kısık ateşte 1 kaşık suyla, kapağı kapalı, dumanı tütene kadar bir kez ısıt."
   ]
 }

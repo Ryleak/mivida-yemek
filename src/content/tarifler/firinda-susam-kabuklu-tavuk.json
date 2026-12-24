@@ -1,7 +1,7 @@
 {
   "ad": "Susam kabuklu tavuk dilimleri",
   "ozet": "Un yok, kabuk susam ve yumurta akından.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Tavuğu 1 santim kalınlıkta uzun dilimlere kes, kurula.",
-    "Yumurta beyazını tuz ve sarımsak tozuyla çatalla çırp. Dilimleri buna batır, sonra susama bas.",
-    "Tepsiye kağıt ser, yağını sür, dilimleri aralıklı koy. Çiğ etin değdiği kabı ve tahtayı köpüklü sıcak suyla yıka.",
-    "8 dakika pişir, spatulayla çevir, 5-6 dakika daha tut. Susam altın renkte, etin içi bembeyaz olmalı.",
-    "Bu arada salatalığı ve havucu soyacakla şerit çıkar, limon suyuyla karıştır. Pirinç patlağıyla birlikte ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir, fanlıysa 200 dereceye; 12–14 dakikada ısınır. Tepsiye pişirme kâğıdı ser, {zeytinyagi} zeytinyağını fırçayla ya da parmağınla kâğıda sür. Yağ alttan kızartır, susam kâğıda yapışmaz.",
+    "Tavuğu dilimle: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. 1 cm kalınlığında, parmak uzunluğunda dilimler kes. Kâğıt havluyla iki yüzünü de kurula; ıslak ete yumurta tutunmaz, kabuk pişerken soyulur.",
+    "Kabukları hazırla: Derin bir tabakta {yumurta-beyazi} yumurta beyazını {sarimsak-tozu} sarımsak tozu, {tuz:3.5} tuz ve {karabiber:0.5} karabiberle, üstü köpürene kadar çatalla 20 saniye çırp. {susam} susamı ayrı, düz bir tabağa yay.",
+    "Susama bas: Dilimi bir elinle yumurta beyazına batır, fazlasını tabağın kenarında sıyır. Öteki elinle susama bastır, çevir, yine bastır. Bir el ıslak, bir el kuru kalırsa susam parmaklarında topaklanmaz. Tepsiye aralarında 2 cm boşlukla diz. Elini, tahtayı ve tabakları sıcak, köpüklü suyla yıka.",
+    "Pişir, bir kez çevir: Orta rafta 8 dakika pişir, bu sürede dokunma; kabuk ancak kuruyunca kâğıttan kalkar. İnce spatulayı altına sokup çevir, 5–6 dakika daha pişir. Susam altın rengi olmalı, koyu kahverengiye dönmeden çıkar.",
+    "Salatayı yap: Tavuk pişerken {salatalik} salatalığı ve {havuc} havucu yıka, havucu soy. İkisini de sebze soyacağıyla uzun, ince şeritler hâlinde çıkar; salatalığın sulu çekirdek kısmına gelince dur. {limon-suyu} limon suyu ve {tuz:1} tuzla sofraya oturmadan hemen önce karıştır, yoksa sulanır.",
+    "Kontrol et, tabağa al: En kalın dilimi kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Dilimleri 1 dakika tepside beklet, kabuk sertleşir. Salatayla ve {pirinc-patlagi} pirinç patlağıyla tabağa koy; patlak kuru kalsın diye salatanın üstüne değil yanına diz."
+  ],
+  "puf": [
+    "Susamın çoğu dökülüyorsa et ıslaktır ya da susam bastırılmamıştır. Avucunla iki yandan bastır, tepside bir daha yerinden oynatma.",
+    "Kabuk solgun kaldıysa tepsiyi son 2 dakikada üst rafa al ve başından ayrılma; susam bir dakikada yanabilir.",
+    "Yumurta beyazı bu kabukta yapıştırıcıdır, kalın bir tabaka istemez. Fazlası kâğıda akar, dilimin çevresinde etek gibi pişer.",
+    "Saklama: Dilimler salatasız, kapaklı kapta dolapta 3 gün durur. 180 derece fırında 7–8 dakika, dumanı tütene kadar ısıt; kabuk yeniden çıtırlaşır."
   ]
 }

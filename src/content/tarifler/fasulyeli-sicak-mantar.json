@@ -4,6 +4,7 @@
   "sure": 16,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Konserve sade beyaz fasulyeyi süz, durula. Ispanağı yıka, mantarı dilimle.",
-    "Tavada yağla mantarı suyunu çekene kadar pişir.",
-    "Fasulyeyi üç kaşık suyla ekle. Bir bölümünü spatulayla ezerek sos oluştur.",
-    "Ispanağı ilave et. Yapraklar sönene ve yemek tamamen ısınana kadar karıştır.",
-    "Kıvam koyuysa bir kaşık sıcak suyla aç. Bekletmeden ye."
+    "Fasulyeyi süz: {fasulye-konserve} konserve beyaz fasulyeyi süzgece boşalt, akan soğuk suda köpük bitene kadar durula. Kutunun suyu tuzludur, yemeği de bulandırır. Süzgeci bir kâsenin üstünde bırak, sen öbür işleri yaparken suyu aksın.",
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini kes, yaprakları geniş bir kap dolusu soğuk suda elinle çalkala. Kum dibe çöker; yaprakları üstten al, suyu dök, bir kez daha yıka. Silkele, 3–4 cm'lik parçalara böl, süzgeçte beklet.",
+    "Mantarı dilimle: {mantar} mantarı nemli kâğıt havluyla sil. Suya sokma, çektiği suyu tavada geri salar ve kızarmaz. Sapının kurumuş ucunu kes, yarım santim kalınlığında dilimle. Son mantarlara gelince 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "Mantarı kızart: {zeytinyagi} zeytinyağını tavaya yay, mantarı ekle ve ateşi orta-yükseğe al. 3 dakika oynatma, sonra 3–4 dakika ara ara çevir. Önce suyunu salar; su bitip dilimlerin kenarı kahverengi olunca hazırdır.",
+    "Fasulyeyi ez: Ateşi ortaya indir, fasulyeyi, {su:75} sıcak suyu, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Fokurdayınca fasulyenin üçte birini spatulanın sırtıyla tavanın kenarında ez. 2 dakika karıştır; ezilen taneler suyu bağlar, sos koyulaşır.",
+    "Ispanağı söndür: Ispanağı iki seferde ekle, ilk yarısı çökünce ötekini koy. Karıştırarak 1–2 dakika pişir. Yapraklar yumuşayıp parlak yeşil kalınca dur; uzun pişen ıspanak kararır ve su bırakır.",
+    "Kıvamını ayarla: Kaşığı tavanın dibinde gezdir, iz yavaşça kapanıyorsa kıvamı iyidir. Koyuysa 1–2 yemek kaşığı sıcak su kat, suluysa 1 dakika daha kaynat. Tuzuna bak, derin bir tabağa al ve sıcakken kaşıkla ye."
+  ],
+  "puf": [
+    "Mantara tuzu baştan atarsan suyunu bir anda bırakır ve haşlanır. Bu yüzden tuz, mantar kızardıktan sonra fasulyeyle birlikte girer.",
+    "Fasulyenin hepsini ezme. Üçte biri sos olur, gerisi bütün kalınca yemek püreye dönmez.",
+    "Kutunun etiketine bak: domates soslu fasulye değil, yalnız su ve tuzla haşlanmış olanı al. Soslusunun tadı mantarı bastırır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kısık ateşte 2 yemek kaşığı suyla, dumanı tütene kadar ısıt."
   ]
 }

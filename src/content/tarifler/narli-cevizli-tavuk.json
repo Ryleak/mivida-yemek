@@ -1,9 +1,10 @@
 {
   "ad": "Narlı cevizli tavuk",
   "ozet": "Ekşi tatlı, koyu soslu.",
-  "sure": 45,
+  "sure": 60,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Cevizi kuru tavada 3 dakika kavur, robotta toz gibi çek.",
-    "Tencerede yağla kurulanmış iri but parçalarını 6 dakika kızart, tabağa al. Soğanı aynı yağda 6 dakika yumuşat.",
-    "Cevizi, nar ekşisini, balı, tarçını, tuzu ve 1,5 su bardağı sıcak suyu ekle, karıştır.",
-    "Tavuğu geri koy, kısık ateşte kapağı aralık 25 dakika pişir; dibi tutmasın diye ara ara karıştır. Tavuk beyaz olmalı, nar tanesi serp."
+    "Cevizi kavur ve çek: {ceviz} cevizi kuru tavada, orta ateşte 3–4 dakika sürekli karıştır; kokusu çıkınca hemen tabağa al, sıcak tavada kalırsa yanar. 5 dakika soğusun. Sonra robotta kısa kısa çalıştırarak ince kum gibi olana kadar çek. Uzun çekersen yağını salar, macun olur.",
+    "Soğanı kıy, narı ayıkla: Ceviz soğurken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes; sosta erimesi gerekiyor. {nar} nar tanesini ayıkla, beyaz zarını at, dolaba kaldır.",
+    "Tavuğu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama. Kâğıt havluyla kurula, her parçayı 5 cm'lik iri lokmalara böl; küçük parça uzun pişmede dağılır. {tuz:3} tuzla ov. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 26 cm'lik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra diz, 4 dakika oynatma. Altı kızarınca çevir, 3 dakika daha tut. Sığmazsa iki seferde yap. Tabağa al; içi henüz çiğdir, sosta pişecek.",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı tencerede kalan yağa koy. 5–6 dakika, sararıp yumuşayana kadar karıştır. Dipteki kahverengi tortuyu soğanın suyuyla kazı. {tarcin} tarçını at, 30 saniye çevir.",
+    "Sosu kur: Çekilmiş cevizi ekle, 1 dakika karıştır. {nar-eksisi} nar ekşisini, {bal} balı, {tuz:2} tuzu ve {su:400} sıcak suyu kat. Topak kalmayana kadar karıştır, kaynat. Sos bu aşamada açık renkli ve suludur, pişerken koyulaşır.",
+    "Kısık ateşte pişir: Tavuğu biriken suyuyla geri koy, sosa göm. Ateşi en kısığa al, kapağı aralık bırak, 35 dakika pişir. 5 dakikada bir dibinden karıştır; ceviz çöker ve çabuk tutar. Sos koyu kahverengiye döner, kenarında ince bir yağ halkası belirir.",
+    "Kontrol et, tabağa al: En iri parçayı kes; içi beyaz, suyu berrak olmalı (74 °C), et çatalla kolay ayrılmalı. Sosun tadına bak: çok koyu ya da ekşiyse 3–4 kaşık sıcak su kat, suluysa kapaksız 5 dakika daha pişir. Ocağı kapat, 3 dakika beklet. Tabağa sosuyla al, nar tanesini üstüne serp."
+  ],
+  "puf": [
+    "Bu yemeğin sosunu cevizden çıkan yağ koyulaştırır. Ateşi yükseltip süreyi kısaltırsan yağ çıkmaz, sos pütürlü ve sulu kalır.",
+    "Robotun yoksa cevizi kalın poşete koyup oklavayla ez, sonra bıçakla incelt. İri parça kalırsa sos bağlanmaz.",
+    "Nar ekşisinin ekşiliği markaya göre değişir. İlk seferde üçte ikisini koy, kalanını pişmenin sonunda tadarak ekle.",
+    "Saklama: Ertesi gün tadı daha oturur. Dolapta kapaklı kapta 3 gün durur; kısık ateşte biraz suyla, dumanı tütene kadar ısıt. Nar tanesini yerken serp."
   ]
 }

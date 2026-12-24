@@ -1,9 +1,10 @@
 {
   "ad": "Sucuklu domatesli kuskus",
   "ozet": "Yağ eklenmez, sucuğunki yeter.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "sucuk",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Sucuğun zarını soy, küçük küp kes. Biberi ve domatesi ince doğra, maydanozu kıy.",
-    "Sucuğu soğuk tencereye koy, orta ateşte 3 dakika, yağı çıkana kadar çevir. Yağın fazlasını kaşıkla al.",
-    "Biberi ekle, 1 dakika kavur. Domatesi kat, 3 dakika ezerek pişir. Sucuğun içi pişmiş olsun.",
-    "Kuskusu ve 130 ml kaynar suyu karıştır. Ocağı kapat, kapaklı 4 dakika beklet.",
-    "Çatalla kabart, maydanozu serp, süzme yoğurtla ye. Sucuk tuzludur, tuz ekleme."
+    "Sucuğu kes: Isıtıcıda su kaynat. {sucuk} sucuğu dolaptan çıkar, zarını boydan boya çizip soy. Uzunlamasına dörde böl, 1 cm'lik küpler yap. İri kesersen dışı kararırken içi çiğ kalır. Bıçağı ve tahtayı sıcak, köpüklü suyla yıka; hemen ardından sebze doğrayacaksın.",
+    "Sucuğu ocağa koy: Sucuğu 22–24 cm'lik tencereye soğukken koy, kısık-orta ateşi yak. Sen sebzeyi doğrarken 4 dakikada yağı erir, kenarları koyulaşır; iki üç kez karıştır. Kızgın tencerede dışı hemen sertleşir, yağ içinde kalır.",
+    "Sebzeyi doğra: Sucuk ocaktayken {biber} yeşil biberin çekirdeğini çıkar, yarım santimlik küçük parçalar yap. {domates} domatesi 1 cm'lik küp doğra, suyunu da kaba al.",
+    "Biberi ve domatesi pişir: Tencerede 1 yemek kaşığı yağ bırak, fazlasını kaşıkla al. Ateşi ortaya getir, biberi ekle, 1 dakika çevir. Domatesi suyuyla kat, 3 dakika, kaşıkla ezerek pişir. Domates dağılıp sulu bir sos olmalı. Bir sucuk parçasını böl; içinde pembe, yumuşak yer kalmamalı (71 °C).",
+    "Kuskusu demle: {su:130} kaynar suyu ve {karabiber:0.5} karabiberi ekle, fokurdayınca {kuskus} kuskusu her yere eşit serp. Bir kez karıştır, ocağı kapat, kapağı ört. 5 dakika açmadan beklet; taneler suyu ve sosu çekip kabarır. Beklerken {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Kabart, tat: Çatalla alttan üste, topakları ayırarak kabart. Dişe sert geliyorsa 2 kaşık kaynar su serp, kapağı 2 dakika daha kapat. Islak kaldıysa kapağı aç, 1 dakika buharı çıksın. Tuz ekleme, sucuk kuskusun tamamını tuzlar.",
+    "Yoğurtla tabağa al: Maydanozu serp, bir kez karıştır, iki tabağa böl. {suzme-yogurt} süzme yoğurdu dolaptan çıkarıp yanına kaşıkla koy. Üstüne dökersen sulanır, taneler yapışır. Soğuk yoğurt sucuğun yağını ve acısını hafifletir."
+  ],
+  "puf": [
+    "Taneleri 1–2 mm olan ince kuskus al. İri, yuvarlak taneli kuskus kaynatılarak pişer, bu kadar suda sert kalır.",
+    "Domates çok suluysa sosu bir dakika daha kaynat, sonra suyu koy. Fazla sıvı kuskusu lapa yapar.",
+    "Aldığın sucuk yağını lavaboya dökme, soğuyunca donup boruyu tıkar. Kâğıt havluyla silip çöpe at.",
+    "Saklama: Yoğurtsuz hâliyle dolapta 2 gün durur. 2 kaşık su serp, kapaklı, sucuğun ortası da dumanı tütene kadar ısıt."
   ]
 }

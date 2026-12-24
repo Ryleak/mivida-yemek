@@ -1,7 +1,7 @@
 {
   "ad": "Fırında paçanga usulü lavaş muskası",
   "ozet": "Kızartmadan pastırmalı, kaşarlı börek tadı.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesin çekirdekli suyunu ayır, etini küçük doğra. Çarlistonu ince halka kes.",
-    "Her lavaşı uzunlamasına iki banda böl. Kaşarı rendele, pastırmayı küçük parçalara ayır.",
-    "Bantların ucuna pastırma, kaşar, domates ve çarlistonu paylaştır. Üçgen katlayarak kapat; dört muska çıkar. Pastırma tuzludur, tuz ekleme.",
-    "Muskaları tepsiye katlı ucu altta koy, üstlerine zeytinyağı sür.",
-    "Orta rafta 3 dakika pişir, çevir, 2-3 dakika daha tut. Lavaş çabuk yanar, başından ayrılma."
+    "Izgarayı ısıt: Teli orta rafa tak, fırını ızgara ayarına (yalnız üst ısıtıcı) al, 240 dereceye getir. Üst ısıtıcı 5–6 dakikada kızarır, harcı o arada doğra. Izgara ayarın yoksa alt-üst 230 dereceyi tam ısıt; ısınması 10–12 dakika sürer, yemek 22 dakikayı bulur. Tepsiye pişirme kâğıdı serme; ızgaraya yakın kâğıt tutuşabilir.",
+    "Harcı doğra: {domates} domatesi ikiye böl, çekirdekli suyunu kaşıkla sıyır, etini 1 cm'lik küp doğra, kâğıt havluyla kurula. {carliston} çarlistonu çekirdeğinden ayır, 3 mm'lik halka kes. Domatesin suyu içeride kalırsa lavaş yırtılır.",
+    "Peyniri ve pastırmayı hazırla: {kasar} kaşarı rendele. {pastirma} pastırmayı dolaptan çıkar, kenarındaki çemeni bıçakla hafifçe kazı; kalın çemen fırında yanıp acılaşır. Dilimleri 2 cm'lik parçalara böl.",
+    "Lavaşı böl: {lavas} lavaşı uzunlamasına ortadan kes, dört uzun bant elde et. Kuruyup kırılıyorsa üstüne birkaç damla su serp, 30 saniye bezin altında beklet; yumuşar ve katlanınca çatlamaz.",
+    "Muska katla: Her bandın alt ucuna önce kaşarı, sonra pastırma, domates ve çarlistonu paylaştır, kenarlarda 1 cm boşluk bırak. Köşeyi çaprazlama karşı kenara getir, üçgen oldu; üçgeni bandın sonuna kadar çevir. Kaşar içeride eriyip her şeyi yapıştırır. Pastırma tuzludur, tuz atma.",
+    "Yağla ve diz: Tepsinin dibine {zeytinyagi:3} zeytinyağını sür. Muskaları lavaşın ucu altta kalacak biçimde diz, kendi ağırlığı ucu kapalı tutar. Üstlerine {zeytinyagi:5} zeytinyağını fırçayla sür; kuru kalan yer kızarmadan yanar.",
+    "Kızart ve çevir: Orta rafta 3 dakika pişir, maşayla çevir, 2–3 dakika daha tut. Izgarasız fırında her yüze 4–5 dakika ver. İki yüzü altın rengi ve kıtır olmalı, uçlardan kaşar sızmalı. Lavaş saniyeler içinde kararır, başından ayrılma.",
+    "Beklet, ver: Muskaları tabağa al, 1 dakika bekle; içindeki kaşar ve domates ağzını yakacak kadar sıcaktır. Kişi başı iki muska koy. Birini ortadan kesersen dolgu görünür ve çabuk soğur."
+  ],
+  "puf": [
+    "Dolguyu az koymak daha iyidir. Şişkin muska katlanırken yırtılır, kaşarı tepsiye akar.",
+    "Muska açılıyorsa ucunu bir damla suyla ıslatıp bastır, önce o yüzünü pişir. Isınan lavaş kapalı kalır.",
+    "Tepside akan kaşar kızarıp sertleşir. Spatulayla kazı, o da kıtır kıtır yenir.",
+    "Bu börek bekletilmez, lavaş 15 dakikada yumuşar. Artanı dolapta 1 gün durur, kuru tavada her yüzü 2 dakikada ısınır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'a sığan küçük bir fırın kabını yağla sil.",
-    "Domatesi küçük küp doğra, çekirdekli suyunu süz; sulu domates yumurtayı gevşetir.",
-    "Loru, domatesi, kekiği ve bir tutam tuzu kapta karıştırıp yay. Kaşıkla iki çukur aç.",
-    "Yumurtaları çukurlara kır.",
-    "170 derecede 10 dakika pişir. Akı bembeyaz olmalı; sarısını katı istersen 2 dakika daha tut.",
-    "Kap çok sıcak olur, bezle tut. 2 dakika bekleyip kaşıkla ye."
+    "Loru hazırla: Sepete sığan 12–15 cm'lik kenarlı seramik ya da metal kabı {zeytinyagi} zeytinyağıyla yağla. {lor} loru kaba koy, çatalla topaklarını ez. {kekik} kekiği ve {tuz:0.5} tuzu ekle, aynı kapta karıştır; ayrı kâse kirlenmez.",
+    "Çukurları aç: Loru kabın dibine bastırarak yay. Kaşığın sırtıyla 4 cm genişliğinde iki çukur aç, dibinde ince bir lor katı kalsın. Aralarında lordan bir duvar bırak ki yumurtalar birbirine akmasın.",
+    "Lorun suyunu uçur: Airfryer'ı boş ısıtma; bunun yerine kabı şimdi koy, 180 derecede 4 dakika çalıştır. Hem cihaz hem lor ısınır. Lorun kenarı kuruyup hafif çatlar. Soğuk lorun üstüne kırılan yumurtanın altı geç pişer.",
+    "Domatesi doğra: Lor ısınırken {domates} domatesi yıka, ikiye böl. Çekirdekli sulu kısmını kaşıkla al, kalanını yarım santimlik küp doğra. Kâğıt havluya koyup bir kez bastır; suyu kalırsa yumurtanın akı tutmaz, çanağın dibinde su birikir.",
+    "Yumurtayı kır: {yumurta} yumurtayı dolaptan çıkar, ayrı ayrı bardaklara kır. Kabı eldivenle çıkar, domatesi kenarlara ve aradaki lor duvarına serp, her çukura bir yumurta kaydır. Akın üstüne {tuz:0.5} tuz serp; sarının üstüne atarsan beyaz benekler kalır.",
+    "Yumurtayı pişir: Isıyı 170 dereceye indir, 8 dakika pişir. Ak bembeyaz olmalı, kabı hafifçe salladığında yalnız sarı titremeli. Sarıyı katı istersen ya da çocuğa, hamileye vereceksen 2 dakika daha tut. Üstü erken kızarırsa kabı folyoyla ört, kenarını sık.",
+    "Çanaktan ye: Kabı eldivenle çıkar, tahta altlığa koy; kenarı uzun süre elini yakacak kadar sıcak kalır. 1 dakika bekle, lor yumurtanın çevresinde toplanır. Kaşığı dibe kadar batır ki her lokmada lor, domates ve yumurta olsun."
+  ],
+  "puf": [
+    "Lor markaya göre sulu olabilir. Kapta su görüyorsan loru önce süzgeçte kaşıkla bastır, sonra ölç.",
+    "Akı geç pişiyorsa kap kalındır. Isıyı artırma, sarı kurur; aynı ısıda ikişer dakika uzat.",
+    "Loru tuzlamadan önce tat. Bazı lorlar tuzlu satılır; öyleyse harca tuz koyma, yalnız akın üstüne serp.",
+    "Saklama: Taze yenir. Yumurtasız lor harcını akşamdan hazırlayıp üstü kapalı, dolapta 1 gün tutabilirsin."
   ]
 }

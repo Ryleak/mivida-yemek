@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer baharatlı karides, mantar, yeşillik",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 19,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -45,12 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Mantarı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Karidesi ve mantarı sepete tek sıra yay; üst üste gelirse kızarmaz. 9 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Yeşilliği ve salatalığı doğra, limonu sık. Sıcak yemeği yeşilliğin üstüne koy; suyu sosu olur."
+    "Karidesi kurula: {karides} karides donmuşsa akşamdan dolapta, süzgeçli kapta çözdür. Acelen varsa sıkı kapalı poşette soğuk suda 20 dakikada çözülür. Süz, sırtındaki siyah ipliği çek, kâğıt havlunun arasında bastırarak kurula. Mantarı doğrarken dolapta beklet.",
+    "Mantarı böl: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {mantar} mantarı yıkama, nemli kâğıt havluyla sil. Sapının kuru ucunu kes, mantarları dörde böl. {zeytinyagi:3} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Mantarı başlat: Mantarı sepete tek kat yay, 200 derecede 4 dakika tek başına pişir. Mantar önce suyunu salar; karidesle birlikte girerse o su karidesi haşlar.",
+    "Karidesi baharatla: Mantar pişerken bir kapta {zeytinyagi:5} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu ve {tuz:1} tuzu karıştır. Karidesi at, her yanı kızıl olana kadar çevir. Bekletmen gerekmez.",
+    "Birlikte pişir: Sepeti salla, karidesi mantarın arasına tek kat yay. 3 dakika pişir, karidesleri maşayla çevir, 2–3 dakika daha pişir. Mantarın kenarı kahverengi, karidesin üstü kuru ve pembe olmalı.",
+    "Salatayı hazırla: Bu sırada {yesillik} yeşilliği yıka, kâğıt havluyla kurula, elinle böl. {salatalik} salatalığı yarım santim kalınlığında dilimle. {limon} limonun suyunu, {zeytinyagi:3} zeytinyağını ve {tuz:0.5} tuzu karıştırıp üstüne dök, çevir ve tabağa yay.",
+    "Kontrol et, üstüne koy: Bir karidesi kes; içi mat beyaz olmalı, camsı yer kalmamalı; kalmışsa 1 dakika daha tut. Pişen karides C harfi gibi kıvrılır, sıkı halka olduysa fazla pişmiştir. Karidesi ve mantarı 1 dakika tabakta dinlendir, sonra yeşilliğin üstüne koy. Hemen koyarsan yapraklar pörsür."
+  ],
+  "puf": [
+    "Toz biber 200 derecede çabuk koyulaşır. Yağla karıştırıp karidese yapıştırırsan yanmaz, sepete kuru serpersen acılaşır.",
+    "Mantar sepeti doldurduysa ilk 4 dakikayı 6'ya çıkar. Suyu uçmadan karidesi ekleme.",
+    "Yeşillik ıslak kalırsa sos tutunmaz, tabağın dibine iner. İki kat kâğıt havluda silkeleyerek kurula.",
+    "Karides ve mantar dolapta 1 gün durur, soğuk hâliyle salataya katılır. Soslanan yeşillik saklanmaz, yiyeceğin kadarını soslandır."
   ]
 }

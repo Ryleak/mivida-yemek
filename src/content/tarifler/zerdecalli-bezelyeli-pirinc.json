@@ -1,9 +1,10 @@
 {
   "ad": "Zerdeçallı bezelyeli pirinç",
   "ozet": "Sarı renkli, bezelyeli tane tane pilav.",
-  "sure": 30,
+  "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci suyu berrak akana kadar yıka, süz. Soğanı ince kıy.",
-    "Tereyağını orta ateşte erit, soğanı 3 dakika yumuşat. Pirinci ve zerdeçalı ekleyip 2 dakika, taneler parlayana kadar çevir.",
-    "Bezelyeyi ve 300 ml kaynar suyu ekle. Kaynayınca ateşi en kısığa al, kapağı kapalı 13-14 dakika pişir. Karıştırma, lapa olur.",
-    "Su çekilip üstünde delikler görününce ocağı kapat. Kapağın altına havlu koy, 10 dakika beklet.",
-    "Karabiberi serpip çatalla havalandır. Artanı bir saat içinde buzdolabına kaldır."
+    "Pirinci ıslat: {pirinc} pirinci derin kaba koy, {su:500} ılık suyu ve {tuz:3} tuzu ekle, 10 dakika beklet. Pirinç nişastasını suya bırakır, pilav tane tane olur. Bu arada soğan hazırlanacak, boş beklemiş olmazsın.",
+    "Soğanı yumuşat: {sogan} soğanı soy, elinden geldiğince ince kıy; pilavda parçası görünmesin. 20–22 cm'lik kalın tabanlı tencerede {tereyagi} tereyağını orta ateşte erit. Köpürünce soğanı koy, 4 dakika, şeffaflaşana kadar çevir. Tereyağı kahverengiye dönerse ateşi kıs.",
+    "Pirinci yıka: Pirinci süzgece al, akan su berraklaşana kadar soğuk suyla yıka. Süzgeci birkaç kez salla ve 1 dakika süzülmeye bırak. Bu sırada ısıtıcıda su kaynat. Üstünde su kalan pirinç yağda kavrulmaz, yapışır.",
+    "Zerdeçalla kavur: {zerdecal} zerdeçalı soğana at, 15 saniye karıştır; yağda açılıp rengini verir. Pirinci hemen ekle, 2 dakika tahta kaşıkla yavaşça çevir. Her tane sarıya boyanıp parlamalı. Sert karıştırma, ıslanmış pirinç kırılır.",
+    "Bezelyeyi ve suyu ekle: {bezelye} donuk bezelyeyi çözdürmeden serp. {su:320} kaynar suyu ve {tuz:4} tuzu koy, bir kez karıştır. Ateşi yükselt; bezelye suyu soğutur, yeniden kaynaması 1–2 dakika sürer.",
+    "Kısık ateşte pişir: Fokurdayınca kapağı kapat, ateşi en kısığa al, 13 dakika pişir. Kapağı açma, karıştırma; karışan pirinç nişasta salıp lapa olur. Sonunda su çekilmiş, yüzünde küçük delikler açılmış olmalı. Hâlâ su varsa 2 dakika daha tut.",
+    "Demle: Ocağı kapat, tencereyi sıcak gözden çek. Kapağın altına temiz bir havlu ya da kâğıt havlu ger, 10 dakika beklet. Havlu buharı emer, buhar pirincin üstüne damlamaz.",
+    "Kabart: {karabiber} karabiberi serp. Çatalı kenardan daldırıp alttan üste kaldırarak kabart, bezelyeler ezilmesin. Bir kâseye hafifçe doldurup tabağa ters çevir ya da kaşıkla yığ."
+  ],
+  "puf": [
+    "Pirincin ortası sertse suyu az gelmiştir. Üstüne 3 kaşık kaynar su serp, kapağı kapat, en kısık ateşte 3 dakika tut, sonra yeniden demle.",
+    "Zerdeçal tahta kaşığı, plastik kabı ve tezgâhı sarartır. Dökülürse hemen sil; metal kaşık ve cam kâse kullan.",
+    "Rengi soluksa zerdeçal eskidir. Miktarı artırma, acılık verir; yeni paketle rengi kendiliğinden koyulaşır.",
+    "Saklama: Pilavı geniş kaba yayıp soğut, 1 saat içinde dolaba koy, ertesi gün bitir. Kapaklı tencerede 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

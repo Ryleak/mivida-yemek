@@ -1,7 +1,7 @@
 {
   "ad": "Tavada dereotlu mezgit, kuşkonmaz",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Balığı bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Balığı koy, 4 dakika oynatma. Geniş spatulayla bir kez çevirip 8 dakikaya tamamla. Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kuşkonmazı ekle, 6 dakika, rengi parlak yeşile dönene kadar çevir.",
-    "Balığı geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti kurula: {mezgit} mezgit filetosu donuksa bir gece önceden dolaba al; unuttuysan kapalı poşetle soğuk suda 30 dakikada çözülür, bu süre tarife dahil değildir. Yıkama. Kâğıt havluyu iki yüzüne bastır, ıslandıkça yenile. Kılçık kaldıysa cımbızla çek. {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp, üstü kapalı dolapta tut. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Kuşkonmazı kır: {kuskonmaz} kuşkonmazı yıka, kurula. Her dalı iki ucundan tutup bük; dip tarafı nereden koparsa odunsu kısım orada biter, o parçayı at. Kalanını 4–5 cm'lik parçalara kes, uçları ayrı tut.",
+    "Yeşilliği hazırla: {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy. {sarimsak} sarımsağı incecik kıy. {limon-suyu} limon suyunu bir fincana koy. Sos yarım dakikada biteceği için hepsi elinin altında olsun.",
+    "Kuşkonmazı pişir: 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:2} zeytinyağını ve sap parçalarını koy. 2 dakika çevir. Uçları, {tuz:1} tuzu ve {su:30} suyu ekle, kapağı kapat, 2 dakika buharda yumuşat. Kapağı aç, su uçana kadar 1 dakika çevir. Parlak yeşil olmalı, bıçak hafif dirençle girmeli. Tabağa al.",
+    "Balığı kızart: Tavayı kâğıt havluyla sil, orta ateşte {zeytinyagi:4} zeytinyağını ısıt. Yağ dalgalanınca filetoyu yatır, 3 dakika oynatma; kenarı beyazlaşır, altı altın rengi olur. İnce, geniş spatulayla bir kez çevir, 2 dakika daha pişir.",
+    "Piştiğini anla: En kalın yere çatal bastır. Et mat beyaz görünüyor ve yaprak yaprak ayrılıyorsa pişmiştir (63 °C). Camsı yer kaldıysa 1 dakika daha tut. Balığı kuşkonmazın üstüne al.",
+    "Dereotlu sosu yap: Ateşi kısığa indir, tavaya {zeytinyagi:2} zeytinyağını ve sarımsağı koy, 20–30 saniye çevir; kokusu çıksın, rengi dönmesin. Ocağı kapat, limon suyunu ve dereotunu at, tavayı bir kez salla. Sosu kaşıkla balığın ve kuşkonmazın üstüne dök, hemen ye."
+  ],
+  "puf": [
+    "Dereotunu balıkla birlikte kızartma. Tavada kararır, kokusu uçar; sönmüş ocakta birkaç saniye yeter.",
+    "Kuşkonmaz kurşun kalemden inceyse buhar süresini 1 dakikaya indir. Rengi haki yeşile döndüyse fazla pişmiştir.",
+    "Sarımsak kahverengiye döndüyse at, tavayı sil ve baştan başla; yanık sarımsak bütün tabağı acı yapar.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

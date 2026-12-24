@@ -37,9 +37,17 @@
     }
   ],
   "adimlar": [
-    "Turşuyu uzunlamasına ince dilimle, kağıt havluyla kurula; ekmek ıslanmasın.",
-    "Yoğurdu ve hardalı küçük bir tabakta karıştır, çavdar ekmeği dilimlerinin iç yüzüne sür.",
-    "Yıkanıp kurulanmış marulu alta koy. Dana jambonu dilim dilim katlayarak üstüne yığ.",
-    "Cheddar ve turşuyu ekle, ekmeği kapat, sıkıca bastırıp ikiye kes. Jambon, turşu ve hardal tuzludur, ayrıca tuz koyma."
+    "Marulu yıka: {marul} marulun yapraklarını ayır, soğuk suda yıka, kâğıt havlunun arasında bastırarak kurula. Kalın orta damarını kes; sandviçte tümsek yapar, ekmek üstüne oturmaz.",
+    "Turşuyu kurula: {tursu} turşuyu kavanozdan çatalla çıkar, uzunlamasına 3 mm kalınlığında dilimle. Kâğıt havluya yay, üstüne de bastır. Turşunun suyu ekmeğe geçerse çavdar 5 dakikada hamurlaşır.",
+    "Sosu sür: Küçük bir kapta {yogurt} yoğurdu ve {hardal} hardalı kaşıkla karıştır. {cavdar-ekmegi} çavdar ekmeğini tezgâha yay, sosu bütün dilimlerin tek yüzüne, kenara kadar ince sür. Yoğurt hardalın keskinliğini alır.",
+    "Jambonu katla: {dana-jambon} dana jambonu dolaptan şimdi çıkar; pişmiş üründür, ısıtmak gerekmez. Dilimleri tek tek ayır, her birini gevşekçe ikiye kıvır. Düz üst üste konan dilimler sıkışır, ısırınca bütün hâlinde dışarı çekilir.",
+    "Sırayla diz: Ekmeklerin yarısına önce marulu koy, ekmeği nemden o korur. Jambonu üstüne kıvrım kıvrım yığ. {cheddar} cheddarı ince dilimleyip jambonun üstüne, turşuyu da en üste yay. Jambon, cheddar, turşu ve hardal tuzlu, tuz koyma.",
+    "Bastır, kes: Kalan dilimleri soslu yüzleri içe gelecek biçimde kapat. Avucunla 10 saniye bastır, katlar birbirine tutunsun. Tırtıklı bıçakla, bastırmadan ileri geri çekerek ortadan kes. Kesik yüzleri yukarıda, tabağa koyup hemen ye."
+  ],
+  "puf": [
+    "Çavdar ekmeği sıkı ve ekşidir, tuzlu jambonu dengeler. Ekmek kuruysa dilimleri kuru tavada, orta ateşte yüzü 1 dakika ısıt; sosu soğuyunca sür.",
+    "Cheddarı buzdolabından son anda çıkar. Soğukken ince kesilir, ılıkken bıçağa yapışıp ufalanır.",
+    "Sandviç dağılıyorsa çok yüksektir. Kesmeden önce iki yanına birer kürdan batır, bıçağı kürdanların arasından geçir.",
+    "Yanında götüreceksen turşuyu ayrı kaba koy, sandviçi kâğıda sarıp soğuk çantada taşı ve aynı gün ye."
   ]
 }

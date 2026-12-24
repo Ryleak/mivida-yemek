@@ -1,7 +1,7 @@
 {
   "ad": "Fırında domatesli tavuk but, patates",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 42,
+  "sure": 45,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Tavuğu ve patatesi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 30 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Patatesi suya koy: {patates} patatesi soy, 2 cm'lik küpler doğra, soğuk su dolu kaba at ve 5 dakika beklet. Yüzündeki nişasta suya geçer; geçmezse küpler birbirine ve kâğıda yapışır.",
+    "Fırını ısıt: Bu arada fırını alt-üst ayarda 200 dereceye ayarla, raf ortada dursun; fanlıda 180 derece. Tepsiye pişirme kâğıdı ser.",
+    "Patatesi kurula: Patatesi süz, temiz bir bezin ya da kâğıt havlunun arasında bastırarak iyice kurut; ıslak patates kızarmaz. {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır, tepsinin dış yanlarına tek sıra diz.",
+    "Budu doğra: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar. Yıkamadan kâğıt havluyla kurula, 4–5 cm'lik iri parçalara böl; patates yarım saate yakın pişecek, küçük et o sürede kurur. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Salçalı sosa bula: Bir kapta {domates-salcasi} domates salçası, {zeytinyagi:5} zeytinyağı, {kekik} kekik, {karabiber} karabiber, {tuz:1} tuz ve {su:15} suyu ez. Etleri at, ince bir kat sosla kaplanana kadar çevir. Bekletmeden tepsinin ortasına, aralıklı koy.",
+    "Pişir ve çevir: Orta rafta 15 dakika pişir. Patatesin altı renk almışsa tepsiyi çıkar, patatesi spatulayla, eti maşayla çevir. 13–15 dakika daha pişir. Patates altın rengi, salça koyu kiremit rengi olmalı; salçanın kenarı siyahlaşıyorsa fırını 180 dereceye indir.",
+    "Bıçakla dene: En kalın eti kes; içi pembe olmamalı, suyu berrak akmalı (74 °C). Patatesin ortasına bıçak batır, dirençsiz girmeli. Tepside 2 dakika beklet. Patatesi tabağa yay, eti ve tepside kalan sosu üstüne al."
+  ],
+  "puf": [
+    "Patates geç kaldıysa eti tabağa alıp üstünü kapat, patatesi üst rafta 5 dakika daha tut. İkisini birden bekletirsen salça yanar.",
+    "Suya koyup kurulamadan pişirmek, suya hiç koymamaktan kötüdür. Kurulama en önemli dakikadır.",
+    "Kekiği parmaklarının arasında ovarak at; ezilen yaprak kokusunu daha çok verir.",
+    "Saklama: Dolapta kapalı kapta 3 gün. Patates mikrodalgada yumuşar; 200 derece fırında 8 dakikada yeniden kızarır, etin de dumanı tütmeli."
   ]
 }

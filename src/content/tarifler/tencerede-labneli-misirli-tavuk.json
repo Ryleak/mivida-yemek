@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -35,10 +36,17 @@
     }
   ],
   "adimlar": [
-    "Mısırı süz. Kapya biberi küçük küp doğra. Tavuğu ayrı tahtada 1 santim ince şeritlere kes, tuz ve paprikayla karıştır.",
-    "Tencereyi yağla yüksek ateşte ısıt. Tavuğu 5 dakika, iki yüzü renk alana kadar kızart; o sırada tahtayı köpüklü sıcak suyla yıka.",
-    "Biberi ve mısırı ekle, 3 dakika çevir.",
-    "Ateşi kıs, labneyi ve 60 ml suyu karıştır, kaynatmadan 2 dakika ısıt. Bir şeridi böl, ortası beyaz olmalı.",
-    "Ekmeği kızart, sosa banarak ye."
+    "Mısırı ve labneyi çıkar: {misir-konserve} konserve mısırı süzgece dök, durula, suyunu silkele; ıslak mısır kızarmaz, haşlanır. {labne} labneyi dolaptan çıkar ki sosa buz gibi girmesin.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula. Ayrı tahtada, liflere dik, 1 cm kalınlığında ince şerit doğra; bu incelik 5 dakikada pişer. {tuz:2.5} tuzla ov, bekletme.",
+    "Tavuğu kızart: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt; o sırada tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca şeritleri tek sıra yay, 2–3 dakika oynatma, çevirip 2 dakika daha kızart. Tavuk kızarırken {kapya-biber} kapya biberin çekirdeğini ayır, temiz tahtada 1 cm'lik küp doğra.",
+    "Biberi ve mısırı ekle: Kapya biberi ve mısırı kat, aynı ateşte 3 dakika çevir. Biberin kenarı yumuşasın, mısır yer yer kızarsın. {fume-paprika} füme paprikayı ve {karabiber:0.5} karabiberi at, 30 saniye karıştır; uzun kalırsa acılaşır.",
+    "Ekmeği kızart: Biber pişerken {tam-bugday-ekmegi} tam buğday ekmeğini kızartma makinesinde ya da kuru tavada orta ateşte, her yüzünü 1–2 dakika kızart. Yumuşak ekmek sosta dağılır.",
+    "Sosu bağla: Ateşi en kısığa al. {su:60} sıcak suyu dök, dibi kazı. Labneyi ekle, 1–2 dakika karıştır; pürüzsüz, kaşığın sırtını kaplayan bir sos olmalı. Kaynatma, labne pütürlenir. En kalın şeridi böl; ortası beyaz, suyu berrak olmalı (74 °C).",
+    "Tabağa al: Sos koyuysa 1–2 kaşık sıcak su kat, tuzuna bak. Tavuğu sosuyla çukur tabağa al, ekmeği yanına koy. Sosu ekmekle sıyırarak ye."
+  ],
+  "puf": [
+    "Labne pütürlendiyse tencereyi ateşten çek, 2 kaşık sıcak su koyup hızlıca çırp; çoğu zaman toparlanır.",
+    "Tencere darsa tavuğu iki seferde kızart. Üst üste gelen şeritler su salar ve gri kalır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Kısık ateşte biraz suyla, kaynatmadan, dumanı tütene kadar karıştırarak ısıt. Ekmeği yerken kızart."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı kuskus",
   "ozet": "Kuskus demlenirken kıyma pişer.",
-  "sure": 15,
+  "sure": 17,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Kuskusu kapta 150 ml kaynar su ve biraz tuzla karıştır, kapağını kapat, 6 dakika beklet, çatalla kabart.",
-    "Soğanı ve biberi küçük doğra. Tavada yağı ısıt, kıymayı 5 dakika kızart.",
-    "Soğanı, biberi ve bezelyeyi ekle, 4 dakika çevir. Salçayı ve kimyonu kat, 1 dakika kavur, 3 kaşık suyla aç.",
-    "Kuskusu tavaya al, tuzunu tat, 1 dakika karıştırıp ısıt."
+    "Suyu kaynat, soğanı doğra: Isıtıcıda su kaynamaya bırak. O sırada {sogan} soğanı soy, yarım santimden küçük küp doğra.",
+    "Kuskusu demle, tavayı ısıt: {kuskus} ince kuskusu orta boy bir kaba koy, {tuz:1} tuzla karıştır, {su:150} kaynar suyu üstüne eşit dök. Kabı tabakla kapat, en az 6 dakika hiç karıştırma; taneler suyun tamamını çekip kabarır. Fazla beklemesi zarar vermez, tavadaki iş bitene kadar kapalı dursun. 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını ekle. Yağ birkaç saniyede dalgalanır.",
+    "Kıymayı kızart: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yayıp bastır, 3 dakika dokunma. Altı kahverengi olunca ufala, 2 dakika daha çevir; pembe yer kalmasın. Elini sıcak, köpüklü suyla yıka. Beklerken {kapya-biber} kapya biberin çekirdeğini ayır, 1 cm'lik küp doğra.",
+    "Sebzeyi pişir: Soğanı, biberi ve {bezelye} donuk bezelyeyi çözdürmeden ekle. 4 dakika, arada karıştırarak pişir. Soğanın kenarları saydamlaşmalı, bezelye parlak yeşil ve sıcak olmalı; bir tanesini ısır, ortası buz gibi kalmasın.",
+    "Salçayı kavur: Ateşi ortaya indir, {domates-salcasi} domates salçasını, {kimyon} kimyonu ve {tuz:2} tuzu kat. 1 dakika ez, salçanın rengi koyulaşsın. {su:60} sıcak suyu dök, dipteki kahverengi tortuyu kazı. Bu az sos kuskusu boyayacak.",
+    "Kuskusu kabart ve kat: Kabı aç, kuskusu çatalın ucuyla tarayarak kabart; kaşık taneleri ezer. Tavaya al, 1 dakika alttan üste karıştır. Taneler ayrı durmalı ve kızıla boyanmalı.",
+    "Kontrol et, tabağa al: En iri kıyma parçasını ez; içinde pembelik olmamalı (71 °C). Tadına bak, tuzunu tamamla. Kuru geldiyse 2 kaşık sıcak su serp, ocağı kapatıp kapak altında 1 dakika beklet. Çatalla son kez kabartıp tabağa al."
+  ],
+  "puf": [
+    "İnce kuskus kullan, pakette 5–6 dakikada hazır yazar. Boncuk gibi iri kuskus demlenerek pişmez, bol kaynar suda haşlanması gerekir.",
+    "Kuskus topaklandıysa su eşit dağılmamıştır. Çatalla ayır, 1 kaşık kaynar su serp, kapağı 2 dakika daha kapat.",
+    "Demlenen kuskusu karıştırma. Karışan tane nişastasını bırakır ve lapa olur; kabartma işi en sona kalır.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 2 gün içinde ye. Tavada 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

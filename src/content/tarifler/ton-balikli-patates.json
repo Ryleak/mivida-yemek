@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi kabuğuyla yıka, üstünü geçecek kadar soğuk suda kaynat. Kısık ateşte 20 dakika, bıçak kolayca girene kadar haşla.",
-    "Süz, sıcakken soy, çatalla iri iri ez.",
-    "Ton balığını süz, ufala. Dereotunu ince kıy.",
-    "Patates ılıyınca ton balığı, yoğurt, dereotu, tuz ve karabiberle karıştır.",
-    "Limonu sık. Ilık ya da soğuk ye; dolapta 2 gün durur."
+    "Patatesi doğra: {patates} patatesi soy, 2,5 cm'lik küp doğra. Bütün haşlanan patates yarım saatten uzun sürer, küp olanı 12 dakikada pişer. Küpleri eş boyda tut ki kimi dağılırken kimi sert kalmasın. Doğradıklarını soğuk suda bir kez çalkala, süz.",
+    "Soğuk sudan başlat: Patatesi 20 cm'lik tencereye koy, {su:1000} soğuk su ve {tuz:8} tuz ekle; su patatesin üstünü 2 cm geçsin. Orta-yüksek ateşte, kapağı kapalı kaynat. Kaynar suya atarsan dışı ezilir, ortası çiğ kalır.",
+    "Haşla: Su kaynayınca kapağı arala, ateşi ortaya indir, 10–12 dakika pişir. Bıçağın ucunu bir küpe batır; kendi ağırlığıyla girip çıkıyorsa hazırdır. Kenarları dökülmeye başladıysa hemen süz, fazla pişen patates su içer.",
+    "Öbür malzemeyi hazırla: Patates haşlanırken {ton-baligi} ton balığını süzgeçte kaşıkla bastırarak süz; ağırlık süzülmüş balık içindir. Çatalla iri parçalara ayır. {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy. {limon} limonu sık, çekirdeğini ayır.",
+    "Buharını uçur: Patatesi süz, sıcak tencereye geri koy, ocağı kapalı tutup 1 dakika salla. Yüzeyi matlaşıp unlanınca nemi gitmiştir. Geniş kâseye al, limon suyunu üstüne gezdir; sıcak patates ekşiyi içine çeker, soğuk patates çekmez.",
+    "Ilıt ve yoğurdu karıştır: Patatesi 5 dakika beklet; parmağını yakmayacak kadar ılık olsun. Bu arada {yogurt} yoğurdu dereotu, {tuz:1} tuz ve {karabiber:1} karabiberle pürüzsüz olana kadar çırp. Çok sıcak patatese giren yoğurt kesilir, sulanır.",
+    "Birleştir: Yoğurtlu karışımı patatese dök, kaşıkla alttan üste üç dört kez çevir. Küplerin bir kısmı köşelerinden ezilip sosu koyultur, çoğu bütün kalır. Ton balığını en son ekle, bir kez karıştır; fazla karıştırırsan ezme olur. Tadına bak, iki tabağa böl. Ilık ya da dolapta soğutup ye."
+  ],
+  "puf": [
+    "Karışım kuru göründüyse bir iki kaşık haşlama suyu ekle; patates bekledikçe yoğurdu çeker.",
+    "Sulu kaldıysa patates iyi süzülmemiş ya da ton balığının suyu kalmıştır. Birkaç küpü çatalla ezip karıştır, toparlar.",
+    "Yeni mahsul, ince kabuklu patates biçimini daha iyi korur. Unlu, eski patates ezilmeye yatkındır; 2 dakika erken kontrol et.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Yeniden ısıtma, yoğurt kesilir; soğuk ye, oda sıcaklığında 2 saatten çok bırakma."
   ]
 }

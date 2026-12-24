@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Yağı da kat. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 16 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Somonu ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ve tepsiyi ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Boş tepsiyi de içine koy, birlikte ısınsınlar; patates sıcak tepsiye değince altı hemen kızarmaya başlar. Isınma 10–12 dakika sürer.",
+    "Patatesi doğra, beklet: {patates} patatesi soy, 1,5–2 cm'lik küpler doğra. Küpler eş boyda olsun, küçüğü yanarken büyüğü çiğ kalmasın. Bir kâse soğuk suda 5 dakika beklet; yüzündeki nişasta gider, birbirine yapışmaz. Süz, temiz bir bezle sıkıca kurula. Islak patates kızarmaz, buharda pişer.",
+    "Patatesi fırına ver: Küpleri kâsede {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla her yanı parlayana kadar karıştır. Kızgın tepsiyi eldivenle çıkar, üstüne pişirme kâğıdı ser, patatesi aralıklı yay. Orta rafta 16 dakika pişir. Balıktan önce girer, çünkü pişmesi yarım saati bulur.",
+    "Hardallı sosu çırp: Küçük bir kâsede {hardal} hardalı, {bal} balı, {zeytinyagi:3} zeytinyağını, {karabiber} karabiberi ve {tuz:1} tuzu koyu, parlak bir sos olana kadar çırp. Su ekleme; sos balığın üstünde kalın dursun.",
+    "Somonu hazırla: Patatesin süresi bitmeden 3–4 dakika önce {somon} somonu dolaptan çıkar. Yıkama, kâğıt havluyla kurula. Elinle yoklayıp batan kılçığı cımbızla çek. Sosu yalnız üst yüzüne ve yanlarına sür; derinin altına akan bal tepside yanar. Kullandığın tabağı sıcak, köpüklü suyla yıka.",
+    "Balığı ekle: Tepsiyi çıkar, patatesleri spatulayla çevirip kenarlara it. Somonu ortaya, derisi altta koy. Orta rafta 12–14 dakika daha pişir. Sosun kenarları karamel rengi olur, patatesler altın sarısına döner.",
+    "Kontrol et, tabağa al: Somonu en kalın yerinden çatalla arala; yaprak yaprak ayrılıyor, ortası mat pembeyse hazırdır (63 °C). Patatesin içine çatal kolayca girmeli. Patates geride kaldıysa balığı tabağa al, tepsiyi 5 dakika daha tut. Balığı 2 dakika dinlendirip patatesle birlikte ye."
+  ],
+  "puf": [
+    "Bal çabuk yanar. Sosun üstü 8. dakikada koyu kahverengiyse balığın üstünü folyoyla gevşekçe ört, pişmeye altında devam etsin.",
+    "Patates yumuşak kalıyorsa sebebi çoğu zaman sıkışık tepsidir. Küplerin arasında bir parmak boşluk bırak.",
+    "Sosu bir gece önceden hazırlayıp kapaklı kapta dolapta tutabilirsin. Balığa ise fırına girerken sür; tuzlu sosta bekleyen somon suyunu bırakır.",
+    "Saklama: Balığı ve patatesi kapaklı kapta dolapta 1–2 gün tut. Fırında 180 derecede dumanı tütene kadar ısıt; mikrodalgada patates yumuşar."
   ]
 }

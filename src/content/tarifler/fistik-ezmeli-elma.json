@@ -1,9 +1,10 @@
 {
   "ad": "Fıstık ezmeli elma",
   "ozet": "Tatlı isteğini keser.",
-  "sure": 4,
+  "sure": 5,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -24,9 +25,16 @@
     }
   ],
   "adimlar": [
-    "Fıstık ezmesini ve protein tozunu küçük bir kasede karıştır.",
-    "1-2 kaşık suyu azar azar ekle; koyu, sürülebilir krema olunca dur.",
-    "Elmayı yıka, çekirdeğini çıkar, ince dilimle.",
-    "Dilimleri kremaya banarak ye; üstüne tarçın serp."
+    "Ezmeyi ölç: Kavanozun üstünde yağ birikmişse önce dipten yukarı karıştır; yoksa üstü akışkan, altı kupkuru olur. {fistik-ezmesi} fıstık ezmesini küçük, derin bir kâseye al. Dolaptan yeni çıktıysa ve sertse kaşıkla 30 saniye ezerek yumuşat.",
+    "Protein tozunu yedir: {whey} protein tozunu ve {su:15} suyu ekle. Kaşığın tersiyle kâsenin kenarına bastırarak 1 dakika ez. Önce topaklanır ve kuru görünür, karıştırdıkça açılır; hemen su eklemeye kalkma.",
+    "Kıvamını aç: {su:10} suyu tatlı kaşığıyla iki seferde kat, her seferinde karıştır. Kaşıktan ağır ağır düşen, elmaya yapışacak kadar koyu bir sos olunca dur. Bu kıvama erken geldiyse suyun kalanını koyma.",
+    "Elmayı dilimle: {elma} elmayı yıka ve kâğıt havluyla kurula; ıslak yüzeye sos tutunmaz. Dörde böl, çekirdek yatağını çıkar, yarım santim kalınlığında dilimle. Daha ince dilim sosun içinde kırılır.",
+    "Tabağa diz: Dilimleri tabağa üst üste binen bir sıra hâlinde aç, sos kâsesini yanına koy. {tarcin} tarçını elmanın ve sosun üstüne serp. Dilimi kabuklu kenarından tut, ucunu sosa batırıp ye. Elma kararmadan bitir."
+  ],
+  "puf": [
+    "Sos sulandıysa 5 dakika beklet. Protein tozu suyu çektikçe koyulaşır, üstüne toz eklemen gerekmez.",
+    "Topak kaldıysa su birden konmuştur. Topakları kaşığın tersiyle kenara bastırarak ez; çatalla çırpmak onları yalnız döndürür.",
+    "Yanında götüreceksen elmayı evde kesme. Sosu kapaklı küçük bir kaba koy, elmayı bütün taşı, yiyeceğin yerde dilimle.",
+    "Saklama: Sos kapaklı kapta dolapta 2 gün durur ve katılaşır. 1 tatlı kaşığı suyla karıştırınca yeniden açılır."
   ]
 }

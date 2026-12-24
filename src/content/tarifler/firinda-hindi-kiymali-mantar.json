@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. İri mantarların saplarını çıkar, ince kıy. Şapkaları yağın yarısıyla ov, çukuru alta gelecek şekilde tepside 6 dakika önden pişir.",
-    "Tavada kalan yağla kıymayı ve sapları 7 dakika, suyu ve pembesi kalmayana kadar kavur. Son dakikada ezilmiş sarımsağı ekle.",
-    "Ateşten al, labneyi, kuru maydanozu ve az tuzu karıştır. Mantarları çevir, biriken suyu dök, harcı doldur.",
-    "Etimeği ufala, rendelenmiş parmesanla karıştırıp üstlerine serp. Parmesan tuzludur, tuzu ona göre ayarla.",
-    "10 dakika, üstü kızarana kadar pişir. 2 dakika beklet, içi çok sıcak olur."
+    "Mantarı ayıkla: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya al. {mantar} iri mantarı nemli kâğıt havluyla sil, yıkama. Saplarını parmağınla yana iterek kopar, ince ince kıy. Şapkaları bütün bırak.",
+    "Şapkaları önden pişir: Tepsiye pişirme kâğıdı ser. Şapkaları {zeytinyagi:5} zeytinyağıyla ov, çukur yüzü alta gelecek biçimde diz. Fırın ısınmayı bitirmeden tepsiyi ver, 10 dakika tut. Mantar suyunu burada bırakır; çiğ doldurursan bu su harcın içine dolar.",
+    "Tavayı kızdır: Bu arada 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. {hindi-kiyma} hindi kıymayı dolaptan o anda çıkar, tavaya yay ve 2 dakika hiç karıştırma; altı kızarsın.",
+    "Harcı kavur: Kıymayı tahta kaşıkla ufalayarak dağıt, kıyılmış sapları ekle. 5 dakika, mantarın suyu uçup tava kuruyana kadar çevir. {sarimsak} sarımsağı ezip at, 30 saniye karıştır. Kıymada pembe yer kalmamalı, taneler beyaz ve kuru görünmeli (74 °C).",
+    "Labneyle bağla: Tavayı ateşten al, 1 dakika bekle. {labne} labneyi, {kuru-maydanoz} kuru maydanozu ve {tuz:2} tuzu karıştır. Ateş üstünde koyarsan labne kesilip sulanır. Harç kaşıkta top gibi durmalı.",
+    "Üst kırıntıyı yap: {etimek} etimeği poşette ezip iri kırıntıya çevir, {parmesan} rendelenmiş parmesanla karıştır. Etimek burada peynirin yağını çeker ve çıtır bir kapak olur.",
+    "Doldur: Tepsiyi çıkar, şapkaları maşayla ters çevir. Çukurda ve kâğıtta biriken suyu kâğıt havluyla al. Harcı kaşıkla doldur, üstünü hafif tümsek yap ve bastır. Etimekli karışımı üstlerine serp.",
+    "Kızart, beklet: Orta rafta 9–10 dakika pişir. Üstü altın rengi olmalı, mantarın kenarına bıçak direnmeden girmeli. Fırından alıp 2 dakika beklet; harç hem toparlanır hem dilini yakmayacak kadar ılır. Spatulayla alıp iki tabağa böl."
+  ],
+  "puf": [
+    "Mantar seçerken şapkası 4 cm'den geniş ve kapalı olanları al. Küçük mantara harç sığmaz; artan harcı tepsinin kenarında pişir.",
+    "Dolma sulu kaldıysa şapkaların suyu dökülmemiştir. Tepsiyi alt rafa alıp 3 dakika daha tut, sonra kâğıt havlunun üstüne koy.",
+    "Hindi kıyma yağsızdır, 7 dakikadan uzun kavrulursa kum gibi olur. Pembesi gider gitmez ateşten al; labne nemini geri verir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. 180 derece fırında 8 dakika, içi dumanı tütene kadar ısıt."
   ]
 }

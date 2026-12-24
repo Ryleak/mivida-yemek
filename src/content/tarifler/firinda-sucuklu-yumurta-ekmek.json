@@ -1,7 +1,7 @@
 {
   "ad": "Fırında sucuklu yumurtalı ekmek",
-  "ozet": "Ekmeğin içi oyulur, yumurta kırılır.",
-  "sure": 20,
+  "ozet": "Çukurlaştırılan ekmekte sucuk, yumurta ve kaşar.",
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "firin",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Ekmeği uzunlamasına ikiye böl, içini bastırarak çukurlaştır.",
-    "Sucuğu ince, domatesi ve biberi küçük doğra, çukurlara dağıt.",
-    "Her parçanın ortasına 1 yumurta kır, kaşarı kenarlara serp. Sucuk ve kaşar tuzludur, tuz atma.",
-    "12-14 dakika pişir. Yumurtanın akı tamamen, sarısı istediğin kadar katılaşsın."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. Tepsiye pişirme kâğıdı ser; sucuğun yağı ve eriyen kaşar taşarsa tepsi temiz kalır. Fırın 8–10 dakikada ısınır.",
+    "Ekmeği çukurlaştır: Dilimlenmemiş yarım somun al, {ekmek} ekmek kadar gelir. Uzunlamasına, sandviç gibi ikiye böl. Yumuşak içini parmaklarınla dibe ve yanlara bastırarak 2–3 cm derinliğinde çukur aç. Koparıp atma; sıkışan iç, yumurtanın kabuğa sızmasını önler. Kenarda 1,5 cm duvar kalsın.",
+    "Malzemeyi doğra: {sucuk} sucuğu şimdi dolaptan çıkar, zarını soy, 2–3 mm kalınlığında dilimle; kalın dilimin ortası çiğ kalır. {domates} domatesin sulu çekirdeğini kaşıkla al, etini yarım santimlik küp doğra. {biber} yeşil biberi ayıkla, ince halka kes. {kasar} kaşarı rendele.",
+    "Önce sucuğu pişir: Ekmekleri tepsiye koy, sucuğu çukurların dibine ve yanlarına tek kat döşe. Orta rafta 200 derecede 5 dakika tut. Sucuğun kenarları kıvrılır, yağı ekmeğe geçer; ekmeğin içi de hafifçe kızarıp yumurtaya dayanıklı olur.",
+    "Doldur: Tepsiyi çıkar. Domatesi ve biberi çukurun iki ucuna dağıt, ortayı boş bırak. {yumurta} yumurtayı birer birer küçük kâseye kır, her ekmeğin ortasına bir tane kaydır. Kaşarı yalnız kenarlara serp; akın üstünü kapatırsa piştiğini göremezsin. Sucuk ve kaşar tuzludur, tuz atma.",
+    "Pişir: 200 derecede 10–12 dakika daha pişir. Ak her yerde beyaz ve sert, kaşar erimiş, ekmeğin kenarı kızarmış olmalı. Bir sucuk dilimini kaldırıp böl, içinde yumuşak pembe yer kalmamalı (71 °C). Ak titriyorsa 2 dakika daha tut, ekmek kararıyorsa üstünü folyoyla ört.",
+    "Beklet, böl: Ekmekleri kesme tahtasına al, 2 dakika beklet; ak oturur, kaşar akmaz. Tırtıklı bıçakla enine ikiye kes ya da bütün hâlde tabağa koy. Elle yenir, altına peçete al."
+  ],
+  "puf": [
+    "Yumurta taşıyorsa çukur sığdır. Sarıyı ve sığan akı koy, kalan akı domatesin üstüne dök; orada da pişer.",
+    "Bayat ekmek bu iş için daha iyidir, sıvıyı geç çeker. Taze ekmeği sucuktan önce boş olarak 3 dakika fırında kurut.",
+    "Sucuk çok yağ bıraktıysa yumurtayı kırmadan önce fazlasını kâğıt havluyla al. Yağda yüzen ak zor katılaşır.",
+    "Bekletme ve saklama önerilmez: ekmek yumurtanın nemini çeker, yeniden ısıtınca yumurta sertleşir."
   ]
 }

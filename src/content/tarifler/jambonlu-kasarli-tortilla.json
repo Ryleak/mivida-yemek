@@ -1,7 +1,7 @@
 {
   "ad": "Jambonlu kaşarlı tortilla",
-  "ozet": "Altı dakikada sıcak kahvaltı.",
-  "sure": 7,
+  "ozet": "İçi eriyen, dışı çıtır, katlanmış sıcak kahvaltı.",
+  "sure": 8,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -29,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi ince dilimle, suyunu süz. Kaşarı rendele.",
-    "Tortillanın yarısına kaşarın yarısını, jambonu, domatesi ve kalan kaşarı diz, öbür yarısını üstüne katla.",
-    "Orta ateşte ısınmış kuru tavada her yüzünü 2 dakika, bastırarak kızart.",
-    "Açıp rokayı içine koy, kapat, ikiye kes. Roka önceden girerse pörsür."
+    "Domatesi kurut: {domates} domatesi 3 mm kalınlığında dilimle, kâğıt havlunun üstüne yay, üstüne de bir kat kapatıp bastır. Suyu akmazsa peynirle tortillanın arasına sızar, dışı çıtır olsa bile içi ıslak kalır.",
+    "Öbür malzemeyi hazırla: {kasar} kaşarı rendele; dilim kaşar geç erir, tortilla o sırada yanar. {roka} rokayı soğuk suda çalkala, kâğıt havluyla kurula, kalın saplarını kopar. {dana-jambon} dana jambonu dolaptan şimdi çıkar.",
+    "Tortillayı diz: {tortilla} tortillayı tezgâha ser. Kaşarın yarısını bir yarısına serp, üstüne jambonu, domatesi ve kalan kaşarı koy. Kenardan 1 cm boş bırak. Peynir iki yanda olunca hepsini birbirine yapıştırır. Boş yarıyı üstüne katla.",
+    "Tavayı ısıt: 26 cm'lik yapışmaz tavayı yağsız, orta ateşte 1–2 dakika ısıt. Avcunu 10 cm yukarıda tut, sıcaklığı belirgin duyuyorsan hazırdır. Dumanı çıkana kadar bekleme, tortilla saniyeler içinde kararır.",
+    "İlk yüzü kızart: Katlanmış tortillayı tavaya koy, ateşi kısık-ortaya indir. Spatulayla hafifçe bastırarak 2 dakika tut. Kenarını kaldırıp bak; altın benekler çıktıysa çevirme zamanıdır.",
+    "Çevir, peyniri erit: Spatulayı açık kenardan değil kat yerinden sok ve çevir, içi dökülmesin. Öteki yüzü de 1,5–2 dakika kızart. Kenardan bakınca kaşar eriyip akmaya başlamalı, jambon sıcak olmalı.",
+    "Rokayı koy, kes: Tahtaya al, 1 dakika beklet. Kenarını hafifçe aç, rokayı içine yay, yeniden kapat ve üçgen olacak biçimde ikiye kes. Tuz koyma, jambon ve kaşar tuzludur. Çıtırken elinle ye."
+  ],
+  "puf": [
+    "Roka tavaya girerse bir dakikada kararıp suyunu bırakır. Sona kalınca hem diri hem keskin durur.",
+    "Dışı kızardı ama peynir erimediyse ateşi kapat, tavanın üstünü kapakla ört ve 1 dakika bekle.",
+    "Tortillayı tıka basa doldurma. Kalın olunca orta ısınmaz, çevirirken de açılır.",
+    "Akşamdan rokasız dizip katlayabilir, streç filmle sarıp dolapta tutabilirsin. Domatesi sabah koy, tavada yarım dakika fazla kızart."
   ]
 }

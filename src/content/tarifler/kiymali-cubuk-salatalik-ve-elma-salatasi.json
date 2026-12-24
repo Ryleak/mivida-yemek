@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı çubuk salatalık ve elma salatası",
   "ozet": "Çıtır salatalık ve elma, dereotlu yoğurt ve kıyma.",
-  "sure": 25,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Kıymadan parmak kalınlığında küçük köfteler yap. 190 °C’de 10-11 dakika pişir, yarısında çevir. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, kıymayı yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Köfteyi bu sırada şekillendireceksin; sıcak sepete giren köfte yapışmaz, dışı hemen kızarır.",
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {kimyon} kimyon, {karabiber} karabiber ve {tuz:1.5} tuzu serp, 1 dakika yoğur; kıyma elinde yapışkanlaşınca dur. İçinde bağlayıcı yok, köfteyi dağılmadan tutan bu kısa yoğurmadır. Uzatırsan köfte sertleşir.",
+    "Köfteyi şekillendir: Elini ıslat, kıymayı altı eş parçaya böl. Her birini 6 cm uzunluğunda, 2 cm kalınlığında parmak yap, çatlaklarını kapat. {zeytinyagi} zeytinyağını avcuna alıp köftelerin dışına ince bir kat sür. Yağsız kıyma bu kat olmadan kurur. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Köfteyi pişir: Köfteleri sepete aralarında bir parmak boşlukla diz. 190 derecede 5 dakika pişir, maşayla çevir, 4–5 dakika daha tut. Dışı koyu kahverengi olmalı. Birini ortadan kes; pembe yer kalmamalı, çıkan su berrak olmalı (71 °C).",
+    "Salatalığı ve elmayı kes: Köfte pişerken {salatalik} salatalığı yıka, 6 cm'lik parçalara böl, her parçayı boyuna 1 cm kalınlığında çubuk yap. {elma} elmayı yıka, kabuğunu soyma, çekirdek evini çıkar, aynı boyda çubuk kes. Elmayı hemen {limon-suyu} limon suyuyla karıştır, yoksa birkaç dakikada kararır.",
+    "Yoğurdu ve bademi hazırla: {dereotu} dereotunu yıka, kurula, kalın sapını atıp ince kıy. {yogurt} yoğurdu dereotu ve {tuz:0.5} tuzla pürüzsüz olana kadar çırp. {badem} bademi bıçakla üçe dörde böl.",
+    "Dinlendir, tabağa kur: Köfteleri tabakta 2 dakika beklet; suyu etin içine dağılır. Yoğurdu geniş bir tabağın tabanına yay, salatalık ve elma çubuklarını üstüne yığ, köfteleri yanına diz. Bademi en son serp. Köfteyi yoğurda batırarak ye."
+  ],
+  "puf": [
+    "Yağsız kıymada 1–2 dakika fazlası bile hissedilir. 9. dakikada bir köfte kes, pişmişse hepsini çıkar.",
+    "Köfteler sepette dağılıyorsa kıyma az yoğrulmuştur ya da çok ıslak elle şekil verilmiştir. Şekil verdikten sonra 5 dakika dolapta tutarsan toparlanır.",
+    "Tuzu salatalığa değil yoğurda koy. Tuzlanan salatalık birkaç dakikada su bırakır, yoğurt sulanır.",
+    "Saklama: Köfte kapaklı kapta dolapta 3 gün durur, 180 derecede 3–4 dakikada, dumanı tütene kadar ısınır. Çubukları ve yoğurdu yiyeceğin gün hazırla."
   ]
 }

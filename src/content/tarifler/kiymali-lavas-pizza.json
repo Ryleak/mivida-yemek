@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı lavaş pizza",
   "ozet": "Lahmacun kolayı.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt.",
-    "Soğan, biber ve domatesi küçük doğra.",
-    "Tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur. Soğan ve biberi ekle, 3 dakika çevir. Domatesi ve tuzu ekle, 4 dakika suyu çekilene kadar pişir; sulu harç lavaşı ıslatır.",
-    "Lavaşları pişirme kâğıdı serili tepsiye koy, harcı yay.",
-    "Rendelenmiş kaşarı serp.",
-    "8 dakika, kenarlar kızarıp peynir eriyene kadar pişir. Dilimle, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst 220 dereceye ayarla (fanlıda 200), harcı hazırlarken 10–12 dakika ısınsın. Rafı ortanın bir altına tak; alttan gelen ısı lavaşın tabanını kıtırlaştırır. Tepsiye pişirme kâğıdı ser.",
+    "Sebzeyi ince doğra: {sogan} soğanı ve çekirdeği çıkarılmış {biber} yeşil biberi yemeklik doğra, yani yarım santimden küçük küp kes. {domates} domatesi de aynı boyda doğra, suyunu ayrı tut ve harca koyma. İri parça lavaşın üstünde diri kalır, dilimlerken dökülür.",
+    "Kıymayı kavur: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan şimdi çıkar, yağ koymadan tavaya yay; kendi yağı yeter. Elini sabunla yıka. 2 dakika dokunma, sonra spatulayla ufala. 3–4 dakika daha kavur, pembe yer kalmasın (71 °C).",
+    "Harcı koyulaştır: Ateşi ortaya al, soğanı ve biberi ekle, 3 dakika, soğan saydamlaşana kadar çevir. Domatesi, {tuz:3} tuzu ve {karabiber:0.5} karabiberi kat. 4 dakika açıkta pişir. Kaşıkla tavanın dibine çizgi çek: çizgiye su dolmuyorsa harç hazırdır.",
+    "Lavaşı kurut: Harç pişerken {kasar} kaşarı rendele. {lavas} lavaşı tepsiye yan yana diz; sığmazsa ikiye kes, üst üste getirme. Boş lavaşı fırında 2 dakika tut, yüzü kuruyup hafif sertleşsin. Çıkarırken fırın eldiveni kullan.",
+    "Harcı yay, pişir: Harcı lavaşlara ince bir kat olarak yay, kenarda 1 cm boşluk bırak. Kaşarı üstüne serp. 6–8 dakika pişir; kaşar eriyip yer yer kabarmalı, lavaşın kenarı kahverengileşmeli. Lavaş incedir, 6. dakikadan sonra başında dur.",
+    "Beklet ve dilimle: Tepsiyi çıkar, 1 dakika beklet; kaşar biraz donar, dilimlerken harcı sürüklemez. Pişirme kâğıdıyla kesme tahtasına kaydır, büyük bıçakla bastırarak üçgen kes. Alttan tutup sıcakken ye."
+  ],
+  "puf": [
+    "Bu yemeği bozan şey sulu harçtır. Harç tavada kurumadan yayılırsa lavaş hamur gibi olur ve elde yırtılır.",
+    "Harcın üstünde yağ göllendiyse tavayı eğ, fazlasını kaşıkla al. Yağlı harç da lavaşı yumuşatır.",
+    "Kenarlar kararıyor ama kaşar erimemişse lavaş üst dirence yakındır. Tepsiyi bir raf aşağı al, üstünü gevşekçe folyoyla ört.",
+    "Harç kapaklı kapta dolapta 3 gün durur; lavaşı yiyeceğin zaman doldurup pişir. Artan dilimleri 200 derecede 4–5 dakikada, dumanı tütene kadar ısıt."
   ]
 }

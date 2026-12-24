@@ -1,9 +1,10 @@
 {
   "ad": "Yoğurtlu meyve barı",
-  "ozet": "Dondurulmuş.",
-  "sure": 15,
+  "ozet": "Çilekli donuk yoğurt; 3 saat donar.",
+  "sure": 12,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yogurt",
@@ -23,11 +24,18 @@
     }
   ],
   "adimlar": [
-    "Tepsiye ya da düz bir kaba pişirme kâğıdı ser.",
-    "Yoğurdu balla çırp.",
-    "Kâğıda 1 cm kalınlığında yay.",
-    "Çileği yıka, dilimle, yoğurdun üstüne diz, granolayı serp, hafifçe bastır.",
-    "Dondurucuda en az 3 saat, tamamen sertleşene kadar beklet.",
-    "Parçalara kır, hemen ye; çabuk erir. Kalanını kapalı kapta dondurucuda sakla."
+    "Dondurucuda yer aç: Hazırlık 12 dakika sürer, sonra en az 3 saat donar; yemekten bir akşam önce de yapabilirsin. Yaklaşık 20 x 20 cm'lik düz bir tepsi ya da kap seç, dondurucuya düz sığdığını dene. Pişirme kâğıdı ser, uçları kenardan taşsın.",
+    "Çileği kurula: {cilek} çileği yıka, kâğıt havluyla kurula, sonra saplarını çıkar. Yarım santim kalınlığında dilimle, dilimleri de kâğıt havluya yayıp üstüne hafifçe bastır. Çileğin suyu donunca buz taneleri olur, bar dişe sert gelir.",
+    "Yoğurdu çırp: {yogurt} yoğurdun üstünde su birikmişse dök. Bir kâsede {bal} balla 30 saniye, pürüzsüz olana kadar karıştır. Tadına bak; şimdi biraz tatlı gelmeli, çünkü soğuk tatlılığı bastırır.",
+    "Kâğıda yay: Yoğurdu tepsinin ortasına dök, kaşığın sırtıyla 1 cm kalınlığında yay. Kenarı ortasından ince olmasın; ince yer önce erir ve elinde kırılır. Tepsiyi tezgâha bir kez hafifçe vur, yüzeyi düzleşsin.",
+    "Üstünü diz: Çilek dilimlerini aralıklı koy, {granola} granolayı boş yerlere serp. Avucunla hafifçe bastır, yarısı yoğurda gömülsün. Yüzeyde kalan granola donunca kopup dökülür.",
+    "Dondur: Tepsinin üstünü kâğıtla ya da kapakla ört, dondurucuda düz duracak biçimde en az 3 saat tut. Ortasına parmağınla bastır; çökmüyor ve ses çıkarıyorsa hazırdır. Bu bekleme tarifin süresine katılmadı.",
+    "Kır ve ye: Kâğıdın uçlarından çekip tahtaya al, 2 dakika beklet. Büyük bir bıçağı bastırarak ya da elinle kırarak 8 parçaya böl; bir porsiyon iki parçadır. Hemen ye, 5 dakika sonra yumuşar. Yalnız yiyeceğin kadarını çıkar."
+  ],
+  "puf": [
+    "Tam yağlı ve koyu yoğurt daha yumuşak donar. Sulu yoğurdu önce temiz tülbentte 30 dakika süz, yoksa buz gibi olur.",
+    "Bıçak girmiyorsa zorlama, kayar. Tahtada 2–3 dakika daha beklet.",
+    "Granola donunca çıtırlığını biraz yitirir. Çıtır seviyorsan yarısını yerken üstüne serp.",
+    "Saklama: Parçaları aralarına kâğıt koyarak kapaklı kapta dondurucuda 2 hafta tut. Eriyeni yeniden dondurma."
   ]
 }

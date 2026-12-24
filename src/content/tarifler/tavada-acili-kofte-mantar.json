@@ -1,7 +1,7 @@
 {
   "ad": "Tavada acılı köfte, mantar",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 24,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Köfteleri bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Köfteleri diz, 4 dakika dokunma, çevir. İki yüzü kızarınca ateşi kıs, 10 dakikaya tamamla. Bir köfteyi ortadan kes: içinde pembelik kalmamalı. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Mantarı ekle, yüksek ateşte 6 dakika, suyunu salıp çekene kadar çevir.",
-    "Köfteleri geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Harcı yoğur: {yagsiz-kiyma} kıymayı dolaptan çıkar, bir kâseye koy. {kimyon} kimyon, {pul-biber} pul biber, {tuz:1.5} tuz, {karabiber:0.5} karabiber ve {su:15} soğuk suyu ekle, 2 dakika yoğur. Yağsız kıyma tavada kurur; bu bir kaşık su köfteyi sulu tutar.",
+    "Köfteleri yap: Elini ıslat, harcı 5 parçaya böl. Her birini 5 cm çapında, 1,5 cm kalınlığında yassılt, ortasına parmağınla hafif çukur bas; pişerken top gibi şişmez. Tabağa koy, üstünü kapat, mantar hazırlanana kadar dolapta tut. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Mantarı hazırla: {mantar} mantarı nemli kâğıt havluyla sil, suya sokma; su çeken mantar kızarmaz. Sapının kuru ucunu kes, mantarları dörde böl. {biber-salcasi} biber salçasını küçük bir kâseye ölç, elinin altında dursun.",
+    "Tavayı ısıt: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, tabana yay. Yağ dalgalanınca hazırdır; duman çıkarsa tavayı ocaktan çekip yarım dakika bekle.",
+    "Köfteleri kızart: Köfteleri aralıklı diz, 4–5 dakika oynatma. Altı koyu kahverengi olunca çevir, 4 dakika daha pişir. Üstüne bastırma, suyu akar gider. Tabağa al; son bir iki dakikasını sosun içinde tamamlayacak.",
+    "Mantarı kızart: Tavayı yıkama. {zeytinyagi:5} zeytinyağını ve mantarı koy, ateşi yükselt. 2 dakika dokunma, sonra 4 dakika çevir. Mantar önce suyunu salar; su bitip kenarları kızarana kadar bekle. {tuz:0.5} tuzu bu noktada at.",
+    "Salçayı kavur: Ateşi ortaya indir, salçayı mantarın arasına koy, 1 dakika karıştır; çiğ kokusu gitsin, rengi koyulaşsın. {su:45} sıcak suyu dök, dipteki tortuyu tahta kaşıkla kazı.",
+    "Köfteyi sosla bitir: Köfteleri tabakta biriken suyuyla tavaya al, 1–2 dakika sosta çevir. Birini ortadan kes: pembelik kalmamalı, suyu berrak olmalı (71 °C). Pembeyse kapağı kapatıp 2 dakika daha tut. Köfteleri tabağa diz, acılı mantarı sosuyla üstüne dök."
+  ],
+  "puf": [
+    "Salçayı çiğ köfteye sürme. Kızgın tavada et pişmeden salça yanar; mantarla kavrulunca tadı açılır, acılaşmaz.",
+    "Mantarı tavaya üst üste yığarsan kendi suyunda haşlanır. Tava küçükse iki seferde kızart.",
+    "Acısı fazla geldiyse sosu 2 kaşık sıcak suyla aç, bir dakika kaynat.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

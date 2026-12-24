@@ -1,9 +1,10 @@
 {
   "ad": "Gece yulafı",
-  "ozet": "Akşamdan hazır.",
+  "ozet": "Akşamdan karılır, dolapta en az 6 saat bekler.",
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -27,10 +28,16 @@
     }
   ],
   "adimlar": [
-    "Yulaf, yoğurt, süt ve chiayı kapaklı bir kavanozda iyice karıştır.",
-    "Kapağı kapat, dolapta en az 6 saat ya da bir gece beklet.",
-    "Sabah karıştır; çok koyuysa birkaç kaşık süt ekle.",
-    "Donuk meyveyi akşamdan üstüne koyarsan sabaha çözülür; yoksa ekleyip 5 dakika beklet.",
-    "Kavanozdan doğrudan ye; işe götürmek için de uygun."
+    "Akşamdan başla: Yulaf pişmez, dolapta en az 6 saat bekleyip yumuşar; işi yatmadan önce yap. En az yarım litre (iki buçuk su bardağı) alan, geniş ağızlı ve kapaklı bir kavanoz al. Meyve de içine gireceği için üstte üç parmak boşluk kalmalı.",
+    "Kuruları karıştır: Kavanoza {yulaf} yulafı ve {chia} chia tohumunu koy, kaşıkla birkaç kez çevir. Chia önce yulafın arasına dağılırsa ıslanınca birbirine yapışıp topak yapmaz.",
+    "Sütü ve yoğurdu ekle: {sut} sütü dök, dipteki kuru yulaf ıslanana kadar karıştır. {yogurt} yoğurdu ekle, 1 dakika daha karıştır. Kaşığı kavanozun köşelerinde gezdir; kuru kalan yulaf sabaha da sert kalır. Karışım şimdi sulu görünmeli, gece koyulaşacak.",
+    "Meyveyi üstüne koy: {donuk-meyve} donuk meyveyi çözdürmeden en üste yay, karıştırma. Gece boyunca ağır ağır çözülür, suyu yulafa sızıp tat verir. Üstte kaldığı için yulafı baştan sulandırmaz.",
+    "Dolapta beklet: Kapağı kapat, buzdolabına koy, en az 6 saat ya da bütün gece beklet. Yulaf tanesi dişe gelmeden eziliyor, karışım kaşıkta duruyorsa hazırdır.",
+    "Sabah karıştır: Meyveyi suyuyla birlikte yulafa karıştır. Çok koyulaştıysa 1–2 kaşık soğuk su ekle; suluysa 5 dakika bekle, chia toparlar. Isıtmadan, kavanozdan kaşıkla ye."
+  ],
+  "puf": [
+    "İri ve bütün taneli yulaf ezmesi sabaha hafif diri kalır, ince ezme püreye döner. Ağzına hangisi uygunsa onu al, ölçü değişmez.",
+    "Meyveyi akşam unuttuysan sabah koyup 10 dakika beklet ya da ayrı bir kapta bir gece dolapta çözdür. Tezgâhta bütün gece bırakma.",
+    "Saklama: Kapalı kavanozda dolapta 2 gün durur. İşe götürürken yolun 2 saatten uzunsa soğuk tutan çantaya koy."
   ]
 }

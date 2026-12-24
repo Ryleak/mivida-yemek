@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra; daha küçük doğrarsan yanar.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tatlı patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 5 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Somonu ekle, üst üste gelmesin. 10 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi soy, 2 cm'lik küpler kes. Daha küçük doğranırsa somon pişene kadar yanar. Kâğıt havluyla kurula, {zeytinyagi:5} zeytinyağı ve {tuz:0.5} tuzla her yanı parlayana kadar karıştır.",
+    "Patatesi başlat: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Küpleri sepete tek kat yay, 7 dakika pişir. Patates somonun iki katı sürede yumuşar, bu yüzden önce girer.",
+    "Somonu hazırla: Patates pişerken {somon} somonu dolaptan çıkar, yıkama. Kâğıt havluyla iki yüzünü bastırarak kurula. Parmağını kafa yönünden kuyruğa gezdir, batan kılçıkları cımbızla, yattığı yöne doğru çek.",
+    "Baharatlı yağı sür: {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu, {zeytinyagi:6} zeytinyağını ve {tuz:1.5} tuzu karıştır. Somonun derisiz yüzüne ve yanlarına sür, deriye sürme; deri altta kalıp balığı koruyacak. Bekletmen gerekmez. Elini sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Sepeti salla, patatesleri kenarlara it. Somonu ortaya, derisi alta gelecek biçimde koy. 190 derecede 8–10 dakika pişir. Somonu çevirme; 5. dakikada yalnız patatesi maşayla karıştır. Baharat koyu kızıl, patatesin köşeleri kahverengi olmalı.",
+    "Pişmesini kontrol et: Somonun en kalın yerine çatal batırıp hafif çevir; yaprak yaprak ayrılmalı, içi mat pembe olmalı (63 °C). Ortası koyu ve camsıysa 2 dakika daha tut. Patatese bıçak dirençsiz girmeli; girmiyorsa balığı çıkar, patatesi 2–3 dakika daha pişir.",
+    "Dinlendir, tabağa al: Somonu spatulayla derisinden ayırarak kaldır; deri sepete yapışırsa orada kalsın. Tabakta 2 dakika beklet, sıcaklığı ortasına yayılır. Patatesi yanına koy, tabakta biriken kızıl yağı patatese bula."
+  ],
+  "puf": [
+    "Somonun yüzünde beyaz köpük çıkarsa fazla ısınmıştır. Yenir ama kurumaya başlamıştır; bir dahaki sefere 1–2 dakika erken bak.",
+    "Kuyruk tarafı incedir, 6 dakikada pişer. Mümkünse balıkçıdan eş kalınlıkta orta parça iste.",
+    "Dondurulmuş somonu akşamdan dolapta çözdür. Donuk girerse dışındaki baharat yanar, ortası çiğ kalır.",
+    "Somon dolapta 1 gün durur, soğuk hâliyle salataya katılır. Patatesi 190 derecede 4 dakikada yeniden kızart."
   ]
 }

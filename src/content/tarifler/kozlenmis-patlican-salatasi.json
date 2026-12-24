@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patlican",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Fırını en yüksek ızgara ayarına ya da 240 dereceye ısıt.",
-    "Patlıcanları çatalla birkaç yerinden del; patlamasın. Biberle birlikte tepsiye koy.",
-    "30 dakika, ara ara çevirerek kabukları kararıp içleri tamamen yumuşayana kadar közle. Ocakta doğrudan ateşte közlersen daha lezzetli olur.",
-    "Bir kaba al, üstünü kapat, 5 dakika terlet; kabuk kolay soyulur.",
-    "Kabuklarını soy, patlıcanın çekirdekli koyu kısmını mümkünse ayır. Bıçakla doğra.",
-    "Ezilmiş sarımsak, limon, yağ ve tuzla karıştır."
+    "Izgarayı aç: Rafı üstten ikinci sıraya koy, fırını ızgara ayarına, yani yalnız üst ısıtıcıya al ve en yüksek dereceye getir. 5 dakikada kızarır. Aspiratörü ya da camı aç, kabuk yanarken duman çıkar. Izgara ayarın yoksa alt-üst 240 dereceyi kullan (fanlıda 220); o zaman közleme 40 dakikayı, yemek bir saati bulur.",
+    "Patlıcanı del: {patlican} patlıcanı ve {kapya-biber} kapya biberi yıka, kurula, saplarını kesme. Her patlıcanı çatalla 6–7 yerinden, 1 cm derinliğe kadar del. İçinde sıkışan buhar çıkacak yer bulamazsa patlıcan fırında patlar. Biberi delmek gerekmez.",
+    "Közle: Tepsiye alüminyum folyo ser, patlıcanları ve biberi aralıklı diz. Tepsiyi aynı rafa sür, 25 dakika közle; her 6–7 dakikada bir maşayla çeyrek tur çevir ki her yüzü yansın. Biberin kabuğu kabarıp kararınca, yaklaşık 15. dakikada onu çıkar, kapaklı bir kaba koy.",
+    "Piştiğini anla: Patlıcanın sapa yakın, en kalın yerine maşayla bas; içeri çökmeli ve hiç direnmemeli. Kabuğu kara ve kırılgan, gövdesi sönmüş görünmeli. Sert bir yer kaldıysa 5 dakika daha tut; az pişen patlıcan soyulmaz, tadı da acı olur.",
+    "Terlet: Patlıcanları biberin yanına koy, kapağı kapat, 5 dakika tezgâhta beklet. İçerideki buhar kabuğu etten ayırır, elini yakmayacak kadar da soğutur.",
+    "Sosu hazırla: Sebze terlerken {sarimsak} sarımsağı soy, {tuz:3} tuzla bıçağın yanıyla macun olana kadar ez. {limon} limonun suyunu sık, çekirdeğini ayır. Salata kabında sarımsak, limon suyu ve {zeytinyagi} zeytinyağını karıştır.",
+    "Soy, süz: Patlıcanı uzunlamasına yar, etini kaşıkla kabuktan sıyır. Suyun altında yıkama, dumanlı tadı akar gider; yapışan kara parçaları parmağınla al. Eti süzgeçte 2 dakika beklet, acı suyu aksın. Biberin kabuğunu, sapını ve çekirdeğini çıkar.",
+    "Doğra, karıştır: Patlıcanı tahtada bıçakla 1 cm'lik parçalara, biberi ince şeritlere doğra. Blender kullanma, salata bulamaca döner. Hemen sosun içine al ve çatalla çevir; limon etin kararmasını önler. Tadına bak, düz bir tabağa yay, ılık ya da soğuk ye."
+  ],
+  "puf": [
+    "İnce ve uzun patlıcan seç; çabuk közlenir, çekirdeği azdır. Tombul patlıcan 10 dakika daha ister, koyu çekirdekli yerini kaşıkla ayır.",
+    "Gazlı ocağın varsa patlıcanı orta ateşte doğrudan alevin üstünde, maşayla çevirerek 12–15 dakikada közleyebilirsin. Dumanlı tat daha belirgin olur, ocağın çevresine folyo ser.",
+    "Salata sulandıysa patlıcan süzülmemiştir. Kabı eğ, biriken suyu dök, tuzuna yeniden bak.",
+    "Saklama: Üstü kapalı olarak dolapta 2 gün durur. Sarımsağın tadı bekledikçe keskinleşir, ertesi güne kalacaksa yarısını koy."
   ]
 }

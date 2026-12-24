@@ -4,6 +4,7 @@
   "sure": 200,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "dana-kaburga",
@@ -31,9 +32,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 150 dereceye ısıt. Kaburganın arkasındaki zarı bıçak ucuyla kaldırıp çek.",
-    "Paprika, sarımsak tozu, esmer şeker, tuz ve karabiberi karıştır, etin her yerine ov.",
-    "Tepsiye koy, elma sirkesini ve yarım çay bardağı suyu dibe dök. Folyoyla sıkıca kapat, 165 dakika pişir.",
-    "Folyoyu aç, barbekü sosunu sür. Fırını 220 dereceye çıkar, 12-15 dakika, sos parlayana kadar pişir. Kemik çekince oynamalı."
+    "Fırını ısıt, zarı çek: Fırını alt-üst ayarda 160 dereceye getir (fanlıda 140), rafı ortanın bir altına koy. {dana-kaburga} dana kaburgayı dolaptan çıkar, kâğıt havluyla kurula. Kemikli arka yüzünde ince, parlak bir zar vardır; bıçak ucuyla bir köşesini kaldır, kâğıt havluyla tutup çek. Bu zar pişince de sert kalır, baharatı içeri sokmaz.",
+    "Baharatı karıştır: Bir kapta {tatli-paprika} tatlı paprika, {sarimsak-tozu} sarımsak tozu, {esmer-seker} esmer şeker, {tuz:9} tuz ve {karabiber:2} karabiberi karıştır. Şekerin topaklarını parmağınla ez, yoksa o noktalar yanar.",
+    "Eti ov: Karışımı kaburganın iki yüzüne ve yanlarına serp, elinle bastırarak ov. Bekletmen gerekmez, üç saate yakın pişerken içine işler. Vaktin varsa üstünü kapatıp dolapta bir gece tut. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Tepsiyi kapat: Eti kenarları yüksek bir tepsiye, kemikli yüzü alta gelecek biçimde koy. {elma-sirkesi} elma sirkesi ve {su:100} sıcak suyu tepsinin dibine dök; etin üstüne dökersen baharat akar. Tepsiyi iki kat folyoyla ört, kenarlarını parmağınla bastırarak sıkıştır. Buhar kaçarsa et kurur.",
+    "Kapalı pişir: Tepsiyi ortanın altındaki rafa sür, 165 dakika pişir. Folyoyu arada açma; her açışta buhar gider, süre uzar. Et bu ısıda yavaşça çözülür, acele ettirirsen sıkılaşır.",
+    "Yumuşaklığı dene: Tepsiyi çıkar, folyonun uzak köşesini önce aç; buhar yüzüne gelmesin. Kemik uçları yaklaşık 1 cm açığa çıkmış olmalı, bıçak iki kemik arasına direnmeden girmeli (termometre 93–95 °C). Direniyorsa kapat, 20–30 dakika daha tut.",
+    "Sosla: Fırını 220 dereceye çıkar, rafı ortanın bir üstüne al. Tepside biriken yağlı suyu bir kaba boşalt; içinde sos tutunmaz. Eti {barbeku-sos:60} barbekü sosla, fırçayla ya da kaşığın tersiyle ince bir kat kapla.",
+    "Üstünü parlat: Üstü açık 7 dakika pişir. {barbeku-sos:60} barbekü sosu ikinci kat olarak sür, 5–7 dakika daha tut. Sos kabarcıklanıp koyulaşınca, dokununca parmağına yapışınca hazırdır. Şekerlidir, bu dakikalarda fırının başından ayrılma.",
+    "Dinlendir, kes: Tezgâhta 5 dakika beklet; et çok yumuşak olduğu için sıcakken dağılır. Kemik aralarından bıçakla ayır, dört tabağa paylaştır. Boşalttığın suyun üstündeki yağı kaşıkla al, altındaki koyu suyu etin yanına koy."
+  ],
+  "puf": [
+    "Kemiği tutup çevir; kolay oynuyorsa et olmuştur. Süre dolduğu hâlde oynamıyorsa sos sürme, kapalı pişirmeye dön.",
+    "Sosu baştan sürersen üç saatte yanar ve acılaşır. Bu yüzden yalnız son 15 dakikada girer.",
+    "Kapalı pişirmeyi bir gün önce yapabilirsin. Eti suyuyla dolapta tut; ertesi gün folyo altında 160 derecede 25 dakika ısıt, sonra sosla.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Folyoya sarıp 160 derecede, ortası dumanı tütene kadar ısıt."
   ]
 }

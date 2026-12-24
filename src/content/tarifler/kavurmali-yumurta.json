@@ -1,7 +1,7 @@
 {
   "ad": "Kavurmalı yumurta",
   "ozet": "Kavurmanın kendi yağıyla.",
-  "sure": 8,
+  "sure": 9,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -25,9 +25,18 @@
     }
   ],
   "adimlar": [
-    "Biberi küçük doğra. Kavurmayı tavaya koy, orta ateşte 2 dakika, yağı çözülene kadar ısıt. Fazla yağı kaşıkla al.",
-    "Biberi ekle, 2 dakika çevir.",
-    "Yumurtaları üstüne kır. Beyazı tutana kadar 3 dakika pişir; sarısını iyi pişmiş istersen kapağı kapat.",
-    "Kavurma tuzludur; tatmadan tuz atma. Pul biber serpip tavadan ye."
+    "Kavurmayı ısıt: {kavurma} kavurmayı elinle küçük lokmalara ayır. 22–24 cm'lik kapaklı, yapışmaz tavaya, tava soğukken koy ve ocağı orta ateşte yak. 2–3 dakika ısıt; etin çevresindeki beyaz donmuş yağ çözülüp şeffaflaşır. Ayrıca yağ koyma, yemeğin yağı budur.",
+    "Biberi doğra: Kavurma ısınırken {biber} yeşil biberin çekirdeğini çıkar, 1 cm'lik parçalara kes. İnce kesersen yağda hemen esmerleşip acılaşır.",
+    "Yağı ayarla: Tavada 1 yemek kaşığı kadar yağ kalsın, fazlasını kaşıkla küçük bir kâseye al. Yumurta bu yağda pişecek; çoğu tabakta ağır bir göl olarak kalır. Ayırdığını dolapta tutup başka yemekte kullanabilirsin.",
+    "Biberi çevir: Biberi ekle, 2 dakika karıştır. Rengi parlayıp kenarı hafif yumuşasın, içi diri kalsın. Etin ortasını yokla; dumanı tütüyorsa ısınmıştır, daha fazla kavrulursa sertleşir.",
+    "Yumurtayı kır: Et ile biberi kenara çekip iki boşluk aç, {yumurta} yumurtayı buralara kır. Ateşi kısık-ortaya indir. {pul-biber} pul biberi yumurtanın akına ve etin üstüne serp; yağa düşerse yanar.",
+    "Kapakta pişir: Kapağı kapat, 3 dakika tut. Ak tümüyle mat beyaz olur, sarı koyulaşmaya başlar. Sarısı da katı olsun istersen 1–2 dakika daha bekle. Çocuğa, hamileye ya da yaşlıya veriyorsan sarısını katılaşana kadar pişir.",
+    "Tadına bak, ye: Ocağı kapat, önce bir parça etin tadına bak. Kavurma tuzludur, çoğu zaman tuz gerekmez; eksikse yalnız yumurtanın üstüne bir tutam at. Tavadan ye ya da spatulayla dağıtmadan tabağa al; donan yağ damağa yapışır, bekletme."
+  ],
+  "puf": [
+    "Kavurmayı soğuk tavada ısıtmaya başlamanın nedeni yağdır. Kızgın tavada dışı sertleşir, yağı içinde kalır.",
+    "Akın kenarı kahverengi dantel gibi oluyorsa ateş yüksektir. Kıs ve kenardan 1 tatlı kaşığı su verip kapağı kapat, buhar üstünü pişirir.",
+    "Yumurtayı çırpılmış seversen aynı anda tavaya dök, kısık ateşte 1–2 dakika karıştır; akışkan yer kalmayınca al.",
+    "Açılan kavurma paketini üstü kapalı kapta dolapta tut, etiketindeki süre içinde bitir. Bu yemeği pişirdikten sonra saklama, yumurta lastikleşir."
   ]
 }

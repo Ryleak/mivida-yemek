@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Biberi yarım santimlik küçük küp doğra, donuk mısırla birlikte tepsinin bir yarısına yay, tuzla.",
-    "1,5 santim kalınlığındaki kemiksiz pirzolaları kurula, füme paprika ve az tuzla ov. Derisi üstte tepsinin öbür yarısına koy. Çiğ etin değdiği yeri sıcak köpüklü suyla yıka.",
-    "13 dakika pişir. Mısırı karıştır, barbekü sosu fırçayla etin üstüne sür.",
-    "5-6 dakika daha tut, sos kabarcık yapsın. Eti en kalın yerinden kes, suyu berrak akmalı.",
-    "Taze soğanı doğra, yoğurtla birlikte mısıra karıştır. Pirzolanın yanında ılık ye."
+    "Fırını ısıt: Rafı ortanın bir üstüne tak, fırını alt-üst ayarda 220 dereceye getir; fanlıda 200 derece. Büyük tepsiye pişirme kâğıdı ser; barbekü sosu şekerlidir, çıplak tepside yanıp yapışır.",
+    "Mısırı yay: {kapya-biber} kapya biberin çekirdeğini çıkar, yarım santimlik küçük küpler doğra. {donuk-misir} donuk mısırı çözdürmeden biberle ve {tuz:1} tuzla karıştır, tepsinin bir yarısına ince bir kat yay. Donuk mısır tek kat olunca suyu hızla uçar, kavrulur.",
+    "Pirzolayı hazırla: {tavuk-pirzola} kemiksiz tavuk pirzolayı dolaptan şimdi çıkar, yıkama, iki yüzünü kâğıt havluyla kurula. Kalınlığı 1,5 cm'yi geçen yeri bıçakla yatay açıp düzle. {fume-paprika} füme paprika ve {tuz:3} tuzu her yanına ov. Bekletme gerekmez.",
+    "Tepsiye koy: Pirzolaları tepsinin öbür yarısına, derisi varsa üste gelecek biçimde, aralıklı diz. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Sossuz pişir: Isınan fırında 11 dakika pişir. Etin üstü matlaşıp kenarları büzülmeli, mısırın suyu çekilmiş olmalı. Sos bu aşamada yok; baştan sürülürse et pişmeden şekeri yanar.",
+    "Sosu sür: Tepsiyi çıkar. {barbeku-sos} barbekü sosunu fırçayla ya da kaşığın tersiyle pirzolaların üstüne yay. Mısırı spatulayla karıştır, tavuğun eriyen yağına bulansın. 6–7 dakika daha pişir; sos kabarcıklanıp parlamalı, mısırların bir kısmı kahverengi benekli olmalı.",
+    "Kontrol et: En kalın pirzolayı ortasından kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Olmadıysa 3 dakika daha tut, sos kararıyorsa üstüne folyo ört. Pirzolaları tepside 3 dakika dinlendir.",
+    "Mısırı bağla: Et dinlenirken {taze-sogan} taze soğanı ince doğra. Mısırı bir kâseye al, 1–2 dakika dumanı gitsin, sonra {yogurt} yoğurdu ve soğanı kat; çok sıcakken koyarsan yoğurt kesilir. Tadına bak. Tabağa yay, pirzolayı üstüne koy, ılık ye."
+  ],
+  "puf": [
+    "Barbekü sosu tuzlu ve tatlıdır; etin tuzunu bu yüzden düşük tuttuk. Sosun çok tuzluysa mısırdaki tuzu hiç koyma.",
+    "Mısır hâlâ sulu ve solgunsa et dinlenirken tek başına üst rafta 3–4 dakika daha kavur. Patlayıp sıçrayabilir, kapağı yavaş aç.",
+    "Sos etin altına akarsa yanar ve acı koku çıkarır. Fırçayla ince sür, artanı tabakta üstüne dök.",
+    "Saklama: Eti ve mısırı ayrı kapaklı kaplarda dolapta 3 gün tut. Eti dumanı tütene kadar ısıt, yoğurtlu mısırı ısıtmadan soğuk ye."
   ]
 }

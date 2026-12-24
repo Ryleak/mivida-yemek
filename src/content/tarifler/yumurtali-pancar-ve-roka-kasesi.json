@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; yumurta şeritlerini ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı ov: Eldiven tak. {pancar} pancarı soyup rendenin ince tarafıyla rendele, {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştır, kâsede beklet. 10 dakikada yumuşar. Boyası yumurtayı lekeler, bu yüzden rendeyi ve tezgâhı yumurtaya geçmeden sil.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda tamamen kurut. {elma} elmayı kabuğuyla kibrit çöpü gibi kes. {ceviz} cevizi iri kır. Yumurta birkaç dakikada piştiği için bunlar baştan hazır olsun.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30–40 saniye çırp. Çatalı kaldırınca ucundan uzun, saydam bir ak ipi sarkmıyorsa olmuştur. Çiğ yumurta değen elini yıka.",
+    "Tavayı ısıt: 26–28 cm'lik yapışmaz tavayı boşken orta-kısık ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, kâğıt havluyla tabana ve kenarına ince bir kat yay. Damlattığın yumurta 2–3 saniyede beyazlıyorsa tava hazırdır.",
+    "İnce bir kat pişir: Karışımı dök, tavayı çevirerek tabana eşit yay. 1 dakika sonra kenarları spatulayla kaldır, üstteki sıvıyı altına akıt. Kapağı kapat, kısık ateşte 2–3 dakika pişir. Üstü mat olmalı, ortasında akışkan yer kalmamalı (71 °C).",
+    "Rulo yap ve kes: Yumurtayı kesme tahtasına kaydır, 1 dakika buharı çıksın. Bir kenarından başlayıp gevşekçe rulo yap, 1 cm genişliğinde kes. Dilimleri parmağınla açınca uzun şeritler olur; salatada iri parçalardan daha iyi dağılır.",
+    "Kâseyi kur: Rokayı kâsenin yarısına, pancarı öteki yarısına koy. Yumurta şeritlerini ortaya yumak gibi yığ, elmayı ve cevizi serp. Yumurta ılıkken ye; pancarı en son karıştır ki şeritler sarı kalsın."
+  ],
+  "puf": [
+    "Yumurta tavada kabarıp delik delik oluyorsa ateş fazladır. Tavayı yarım dakika ocaktan kaldır, sonra en kısık ateşte bitir.",
+    "Rulo yaparken çatlıyorsa yumurta fazla pişmiştir. Zorlamadan üst üste katla ve şerit kes, tadı değişmez.",
+    "Yumurta beyazını kendin ayırdıysan artan sarıları kapaklı kapta dolapta tut, 2 gün içinde kullan.",
+    "Saklama: Şeritler kapaklı kapta dolapta 1 gün durur ve soğuk da yenir. Pancarla aynı kaba koyma, bir gecede pembeleşir."
   ]
 }

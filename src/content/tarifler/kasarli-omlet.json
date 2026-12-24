@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -19,11 +20,18 @@
     }
   ],
   "adimlar": [
-    "Yumurtaları bir tutam tuzla çatalla 30 saniye çırp; köpürsün.",
-    "Kaşarı rendele.",
-    "Tavada tereyağını orta-kısık ateşte erit, köpürünce yumurtayı dök.",
-    "Kenarları katılaştıkça spatulayla ortaya çek, akan kısmı boşluğa yay.",
-    "Üstü hâlâ hafif ıslakken kaşarı yarısına serp, öbür yarısını üstüne katla.",
-    "Kapağı kapat, 1-2 dakika, peynir eriyip içi tamamen pişene kadar tut."
+    "Kaşarı rendele: {kasar} kaşarı rendenin iri gözünden geçir, bir tabağa al. Dilim ya da kalın parça koyarsan yumurta pişer, peynirin ortası katı kalır. Omlet iki üç dakikada biter; tavayı ısıtmadan her şey elinin altında olsun.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kaba kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber at. Çatalla 30 saniye, bileğinle hızlı hızlı çırp. Akın iplikleri kaybolup üstü köpürünce dur. Tuz az, çünkü kaşar tuzludur.",
+    "Tereyağını erit: 24 cm'lik kapaklı, yapışmaz tavayı kısık-orta ateşte 1–2 dakika ısıt, {tereyagi} tereyağını koy. Eriyince tavayı eğip kenarlara yay. Köpürür, sonra köpüğü sönmeye başlar; yumurtanın girme anı budur.",
+    "Yumurtayı topla: Yumurtayı bir kerede dök, 15 saniye bekle. Tutan kenarı spatulayla ortaya çek, tavayı eğip akan yumurtayı açılan yere gönder. Dört bir yandan bunu yap, 1–1,5 dakika sürer. Yumuşak kıvrımlar oluşur, omlet ince ve kuru olmaz.",
+    "Kaşarı koy: Üstü parlak ama akmıyorsa karıştırmayı bırak, ateşi kısığa al. Kaşarı bir yarısına yay, kenardan 1 cm boş kalsın. Peyniri kıvrımların üstüne eşit dağıt; yığarsan ortası soğuk kalır.",
+    "Katla, kapağı kapat: Boş yarının altına spatulayı sok, kaşarın üstüne kapat. Kapağı ört, kısık ateşte 1,5–2 dakika tut. Kat yerini arala; peynir uzuyor, yumurtada akışkan yer kalmıyorsa hazırdır.",
+    "Tabağa kaydır: Tavanın kenarını tabağa daya, eğ ve omleti iterek kaydır. Yarım dakika beklet, kesince peynir hepsi birden akmasın. Kaşar soğuyunca sertleştiği için hemen ye."
+  ],
+  "puf": [
+    "Tereyağı kahverengiye döndüyse tavayı sil ve baştan başla. Yanık yağ yumurtayı hem karartır hem acılaştırır.",
+    "Omlet lastik gibi olduysa fazla pişmiştir. Ocağı, içi neredeyse tuttuğunda kapat; kapak altında kalan ısı işi bitirir.",
+    "Yumurta dolaptan yeni çıktıysa sorun olmaz, yalnız ilk 15 saniyelik beklemeyi 25 saniyeye uzat.",
+    "İki kişilik yapacaksan tek büyük omlet yerine iki ayrı omlet pişir. Altı yumurta bu tavada üstü çiğ, altı yanık olur."
   ]
 }

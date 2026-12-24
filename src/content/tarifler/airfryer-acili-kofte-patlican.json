@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer acılı köfte, patlıcan",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 24,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Patlıcanı alacalı soy, 2 cm'lik küpler doğra, tuzlayıp 10 dakika beklet. Yıkayıp sıkarak kurula; acısı gider.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Patlıcanı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Köfteleri ve patlıcanı sepete tek sıra yay; üst üste gelirse kızarmaz. 14 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Patlıcanı hazırla: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {patlican} patlıcanı bir şerit soyup bir şerit bırakarak alacalı soy, 2 cm'lik küpler kes. Geniş kapta {zeytinyagi:7} zeytinyağını gezdirerek ver, {tuz:1} tuz at, hemen karıştır; yağ tek yerde kalmasın.",
+    "Patlıcanı önden pişir: Küpleri sepete tek sıra yay, 200 derecede 5 dakika pişir. Patlıcanın yumuşaması köfteden uzun sürer. Tuzlayıp bekletmen gerekmez, bugünün patlıcanı acı değildir.",
+    "Kıymayı yoğur: O sırada {yagsiz-kiyma} yağsız kıymayı dolaptan çıkar. {biber-salcasi:6} biber salçası, {pul-biber} pul biber, {kimyon} kimyon, {tuz:1} tuz ve {karabiber:0.5} karabiberle 2 dakika yoğur; kıyma birbirini tutup ele yapışmaya başlayınca hazırdır. Acısı içine geçer, yalnız dışında kalmaz.",
+    "Köfteye şekil ver: Elini ıslat, 5 parça kopar, yuvarlayıp 1,5 cm kalınlığa bastır. Ortalarına parmağınla küçük bir çukur aç; pişerken kabarıp top gibi olmaz. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Yüzüne sos sür: {biber-salcasi:6} biber salçasını {zeytinyagi:4} zeytinyağı ve {su:10} suyla ez, köftelerin iki yüzüne ince sür. Yağsız kıyma kolay kurur, bu kat hem korur hem renk verir.",
+    "Birlikte pişir: Sepeti çek, patlıcanı salla, köfteleri aralara yerleştir. Isıyı 190 dereceye indir, 5 dakika pişir. Köfteleri çevir, patlıcanı karıştır, 5 dakika daha pişir. Köftenin üstü koyu kızıl, patlıcanın kenarları kahverengi olmalı.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan kes; pembelik kalmamalı, suyu berrak olmalı (71 °C). Salça içini kızıl gösterir, o yüzden akan suya bak. Patlıcan çatalla ezilmiyorsa köfteyi al, patlıcanı 3 dakika daha tut. Patlıcanı tabağa yay, köfteleri üstüne koy, 2 dakika beklet; suyu patlıcana geçsin."
+  ],
+  "puf": [
+    "Kıymayı tuzsuz yoğurursan tutmaz, dağılır. Tuz eti birbirine bağlar, bu yüzden baştan girer.",
+    "Köfte dilini yakıyorsa patlıcanı çatalla ezip üstüne yay; yumuşak ve yağlı olduğu için acıyı bastırır.",
+    "Patlıcanın yağı az görünür, yine de ekleme. Pişerken içtiği yağı geri bırakır, sepetin altında birikir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada iki kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

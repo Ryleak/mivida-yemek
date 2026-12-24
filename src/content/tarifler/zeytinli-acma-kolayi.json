@@ -1,9 +1,10 @@
 {
   "ad": "Zeytinli açma kolayı",
   "ozet": "Mayasız rulo.",
-  "sure": 35,
+  "sure": 45,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "un",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, tepsiye pişirme kâğıdı ser.",
-    "Yumurtanın sarısını ayır; üstüne sürülecek.",
-    "Yoğurt, yağ, yumurta akı ve bir tutam tuzu karıştır. Un ve kabartma tozunu azar azar ekleyerek ele yapışmayan yumuşak bir hamur yoğur.",
-    "Zeytinin çekirdeğini çıkar, küçük doğra.",
-    "Hamuru unlu tezgâhta yarım cm kalınlığında dikdörtgen aç, zeytini yay, uzun kenardan sıkıca rulo yap.",
-    "3 cm'lik dilimler kes, kesik yüzü üstte tepsiye diz, yumurta sarısı sür. 22 dakika, altın rengi olana kadar pişir."
+    "Yumurtayı ayır: {yumurta} yumurtayı kır. Akını büyük yoğurma kabına, sarısını küçük bir kâseye al. Sarıya {su:5} su koyup çatalla çırp ve üstünü tabakla ört; ruloların üstüne sürülecek.",
+    "Hamuru yoğur: Yumurta akına {yogurt} yoğurdu, {aycicek-yagi} ayçiçek yağını ve {tuz:3} tuzu ekle, çırp. {un:285} un ile {kabartma-tozu} kabartma tozunu ayrı kapta karıştır, iki seferde kat. Elinle 2 dakika yoğur. Hamur yumuşak ve pürüzsüz olmalı, parmağını bastırınca izi yavaşça dolmalı. Zeytin tuzlu olduğu için hamurun tuzu az tutuldu.",
+    "Fırını ısıt, hamuru beklet: Hamuru bezle ört, tezgâhta 5 dakika dinlensin; dinlenmeyen hamur açarken geri toplanır. Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. Tepsiye pişirme kâğıdı ser.",
+    "Zeytini hazırla: {zeytin} zeytini bıçağın yanıyla bastır, çekirdeği kendiliğinden ayrılır. Yarım santimlik parçalara doğra, kâğıt havluya yayıp suyunu al. Islak zeytin hamuru kaydırır, rulo sıkı durmaz. Parçaların arasında çekirdek kalmadığına bak.",
+    "Aç ve sar: Tezgâha {un:15} un serp. Hamuru oklavayla yarım santim kalınlığında, 36x25 cm'lik dikdörtgen aç. Zeytini yay, karşı uzun kenarda 2 cm boş bırak. Yakınındaki uzun kenardan başlayıp arada boşluk bırakmadan sıkıca sar. Boş kenarı parmağınla ıslat, bastırıp yapıştır.",
+    "Dilimle ve sür: Ruloyu tırtıklı bıçakla, bastırmadan ileri geri keserek 3 cm'lik 12 dilime böl. Kesik yüzü üstte, 3 cm aralıkla tepsiye diz. Ezilenleri elinle yuvarla. Yumurta sarısını fırçayla üstlerine ve yanlarına ince sür.",
+    "Pişir: Orta rafta 180 derecede 22–24 dakika pişir. İlk 15 dakika kapağı açma. Üstü ve halkaların arası altın rengi olmalı. En ortadaki halkaya kürdan batır; hamursuz çıkmalı. Üstü kızardı ama ortası hamursa folyoyla ört, 4 dakika daha tut.",
+    "Ilıt: Açmaları tel ızgaraya al, 3 dakika beklet. Altı hava alır, terleyip ıslanmaz. Yumuşak kalsın istersen bu sırada üstlerine temiz bir bez ört. Tabağa halkaları üstte kalacak biçimde diz, ılık ye."
+  ],
+  "puf": [
+    "Rulo gevşek sarılırsa fırında ortası yukarı fırlar. Fırladıysa kaşığın sırtıyla sıcakken hafifçe bastır.",
+    "Keserken biçimi bozuluyorsa hamur ısınmıştır. Ruloyu 10 dakika dolaba koy, sonra kes; ip gibi temiz dilimlenir.",
+    "Bu hamur mayasızdır, mayalı açma gibi tel tel ayrılmaz. Yumuşak kalması için uzun yoğurma ve fırında kurutma.",
+    "Saklama: Soğuyunca kapalı kapta tezgâhta 1 gün, dolapta 3 gün durur. 170 derece fırında 5 dakika ısıt."
   ]
 }

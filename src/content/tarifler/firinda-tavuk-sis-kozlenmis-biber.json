@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırının ızgara ayarını en yükseğe al, 8 dakika ısıt. Şişler tahta çubukluysa çubuğun ucunu ıslat, yanmasın.",
-    "Çarliston biberleri bütün bırak, domatesi ikiye böl, ikisini de yağla. Şişlerle birlikte tel ızgaraya diz, altına tepsi koy.",
-    "Üstten ikinci rafta 7 dakika pişir. Şişleri ve biberleri çevir, 6-7 dakika daha tut. En iri parçayı böl, içi beyaz olmalı.",
-    "Soğanı ince dilimle, sumak ve az tuzla ov. Hazır şişler çoğu zaman tuzludur, ete ayrıca tuz atma.",
-    "Lavaşı kapalı fırının sıcağında 1 dakika ısıt. Şişi çubuktan sıyır, köz sebze ve soğanla sar."
+    "Izgarayı ısıt: Tel rafı üstten ikinci sıraya tak; ısıtıcıyla etin arasında 10–12 cm kalsın. Bir alt sıraya folyo serili tepsi koy, damlayan yağı tutar. Fırının ızgara (üst ısıtıcı) ayarını en yükseğe getir, 10 dakika ısıt. Izgara ayarı yoksa alt-üst ayarda 240 dereceyi 15 dakika önceden aç, her yüzü 3 dakika uzun tut; yemek 35–40 dakikada hazır olur.",
+    "Sebzeyi hazırla: {carliston} çarliston biberi yıka, kurula, bütün bırak; bıçak ucuyla ikişer delik aç, yoksa içindeki buharla patlar. {domates} domatesi ortadan ikiye böl. Hepsine {zeytinyagi:5} zeytinyağını sür, domatesin kesik yüzüne {tuz:1} tuz serp.",
+    "Şişleri hazırla: {tavuk-sis} tavuk şişi dolaptan şimdi çıkar, yıkama, kâğıt havluyla hafifçe kurula. Çubuğa takılı değilse parçaları 4 çubuğa, aralarında yarım santim boşlukla diz. Çubuk tahtaysa açıkta kalan uçlarını folyoyla sar, ızgara altında yanar. Ete {zeytinyagi:3} zeytinyağını sür. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Rafa diz: Kızgın rafı eldivenle çek. Şişleri ortaya, biberleri yanlara, domatesleri kesik yüzü yukarıda diz. Isı ortada en güçlüdür; et orada kızarır. Şişler birbirine değmesin.",
+    "İki yüzünü pişir: 7 dakika pişir; etin üstü altın rengi, biberin kabuğu yer yer siyah olmalı. Şişleri ve biberleri maşayla çevir, domatese dokunma. 6–7 dakika daha pişir. Izgaranın altında bir dakika fark eder, fırının başından ayrılma.",
+    "Sumaklı soğanı ov: Et pişerken {kirmizi-sogan} kırmızı soğanı soy, kâğıt inceliğinde yarım ay doğra. {sumak} sumak ve {tuz:0.5} tuzla 30 saniye, avucunla sıkarak ov; soğan yumuşar, keskinliği gider.",
+    "Kontrol et: En iri parçayı çubuktan ayırıp ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tadına bak; hazır şiş çoğu zaman tuzlu satılır, tuz ancak eksikse eklenir.",
+    "Lavaşa sar: Fırını kapat, {lavas} lavaşı rafta 1 dakika ısıt. Eti çubuktan lavaşın içine sıyır. Biberin sapını çek, kabuğunun yanık yerini soy, domatesi çatalla ezip altına yay. Soğanı üstüne koy, sıkıca sar."
+  ],
+  "puf": [
+    "Et kızarmadan suyu akıyorsa ızgara soğuktur. 10 dakikalık ön ısıtmayı kısaltma, kapıyı da pişirirken açık tutma.",
+    "Dışı kararıp içi pembe kaldıysa rafı bir sıra aşağı indir, ayarı alt-üst 200 dereceye çevir, 3–4 dakika daha pişir.",
+    "Alttaki tepsiye pişirme kâğıdı serme; kızgın ızgaranın altında tutuşabilir. Folyo ya da boş tepsi kullan.",
+    "Saklama: Et ve sebze lavaştan ayrı, kapaklı kapta dolapta 3 gün durur. Kapağı kapalı tavada dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kupada elma tatlısı",
   "ozet": "Mikrodalgada.",
-  "sure": 6,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "elma",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Elmayı yıka, çekirdeğini çıkar, küçük küp doğra.",
-    "Büyük bir kupaya elmayı ve tarçını koy, karıştır.",
-    "Mikrodalgada tam güçte 2 dakika ısıt; elma yumuşasın.",
-    "Yulafı, kırılmış cevizi ve balı ekle, karıştır.",
-    "1 dakika daha ısıt. Kupa çok ısınır, bezle tut. 2 dakika soğut."
+    "Elmayı doğra: {elma} elmayı yıka, dörde böl, çekirdek yatağını kes. Kabuğunu soyma, parçaların dağılmasını önler. 1,5 cm'lik küp doğra; iri kalan parça mikrodalgada yumuşamaz, çok küçük olan püreye döner.",
+    "Kupaya koy: En az 400 ml'lik, mikrodalgaya uygun, metal süsü olmayan bir kupa seç. Elmayı koy, {tarcin} tarçını ve {su:15} suyu ekle, kaşıkla çevir. Su buhara döner, elma kurumadan pişer.",
+    "Elmayı yumuşat: Kupanın ağzını küçük bir tabakla kapat, buhar çıksın diye yanından aralık bırak. En yüksek ayarda 2 dakika çalıştır (800 watt için). Bir küpü çatalla dene: ucu kolay girmeli, küp dağılmamalı. Sertse 30 saniye ekle.",
+    "Üstünü karıştır: Elma dönerken {ceviz} cevizi elinle küçük parçalara kır. Küçük bir kâsede {yulaf} yulaf ve {bal} balla karıştır, bal bütün tanelere bulaşsın. Böylece yulaf kuru kalmaz, üstte topak topak bir kat olur.",
+    "Yulafı pişir: Tabağı bezle tutarak kaldır, buhar yüzüne gelmesin. Elmayı bir kez karıştır, yulaflı karışımı üstüne yay, hafifçe bastır. Üstü açık olarak 1 dakika daha pişir. Kenarda elmanın suyu köpürmeli, yulaf koyulaşıp yumuşamalı.",
+    "Dinlendir ve ye: Kupayı bezle tutup çıkar, 2 dakika tezgâhta beklet. Elmanın içi dışından çok daha sıcaktır, dilini yakar. Bu sürede yulaf elmanın suyunu çeker. Kaşığı dibe kadar daldır, her lokmada hem elma hem üstteki kat gelsin."
+  ],
+  "puf": [
+    "Mikrodalga kızartmaz, üst kat fırındaki gibi çıtır olmaz. Çıtır istersen yulafı, cevizi ve balı kuru tavada kısık ateşte 3 dakika çevir, yerken üstüne koy.",
+    "Ekşi, sert elma biçimini korur; kumlu ve yumuşak elma çabuk dağılır. Yumuşak elmada ilk pişirmeyi 90 saniyede kes.",
+    "Dipte çok su kaldıysa üstü açık 30 saniye daha ısıt. Kuruysa 1 kaşık su ekleyip karıştır.",
+    "Hemen ye. Artarsa üstü kapalı olarak dolapta 1 gün durur, 40 saniyede ısınır."
   ]
 }

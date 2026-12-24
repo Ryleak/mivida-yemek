@@ -1,9 +1,10 @@
 {
   "ad": "Edamame ve mısır kâsesi",
   "ozet": "Soğuk kâse, bol bitkisel protein.",
-  "sure": 8,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "edamame",
@@ -24,13 +25,24 @@
     {
       "urun": "marul",
       "miktar": 70
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 15
     }
   ],
   "adimlar": [
-    "Yenmeye hazır veya önceden tam pişmiş iç edamameyi soğuk kullan. Dondurulmuş çiğ tanelerle başlama.",
-    "Mısırı iyice süz. Salatalığı ince çubuk doğra.",
-    "Kuru marulu elinle küçük koparıp kâseye yay.",
-    "Edamame ve mısırı karıştır, salatalığı yanına al.",
-    "Susamı hafifçe ezip üstüne serp. Soya ve susam alerjisinde kullanma."
+    "Suyu kaynat: {su:1000} suyu ısıtıcıda kaynatıp küçük tencereye al, {tuz:6} tuz at, yüksek ateşte fokurdamaya bırak. Donuk edamame çiğ ya da yarı pişmiş satılır; soğuk yenecek olsa da önce haşlanması gerekir.",
+    "Edamameyi haşla: {edamame} iç edamameyi buzluktan çıkar, çözdürmeden kaynar suya at. Su yeniden kaynayınca süreyi başlat, 5 dakika pişir. Bir taneyi ısır; ortası sıcak ve yumuşak, dışı hafif diri olmalı. Sertse 1 dakika daha tut.",
+    "Soğut: Edamameyi süzgece dök, 1 dakika akan soğuk suyun altında karıştır. Rengi parlak yeşil kalır, sıcağıyla marulu da soldurmaz. Süzgeci iyice salla, taneleri kâğıt havluya yayıp kurula; ıslak tane limonu sulandırır.",
+    "Susamı kavur: Edamame haşlanırken {susam} susamı kuru küçük tavaya koy, orta ateşte 2 dakika sallayarak saman rengi alana kadar çevir. Hemen küçük bir tabağa boşalt, tavada bırakırsan yanar. Kaşığın sırtıyla hafifçe ez; kırılan susamın kokusu ve yağı ortaya çıkar.",
+    "Sebzeyi hazırla: {marul} marulu yıka, kurula, elinle 4 cm'lik parçalara böl. {salatalik} salatalığı yıkayıp 5 cm boyunda, yarım santim kalınlığında çubuk kes. {misir-konserve} konserve mısırı süz, soğuk suda durula, bir kez daha süz.",
+    "Tatlandır: Edamame ile mısırı ayrı bir kâsede {limon-suyu} limon suyu ve {tuz:1} tuzla karıştır, 1 dakika beklet. Tuzu ve limonu önce tanelere vermek gerekir; marula doğrudan dökersen yaprak hemen söner.",
+    "Kâseyi kur: Marulu derin kâsenin dibine yay. Edamameli karışımı limonlu suyuyla ortaya koy, salatalığı kenarına diz. Ezilmiş susamı en üste serp ve yaprak diriyken ye."
+  ],
+  "puf": [
+    "Kabuklu edamame aldıysan kabuğu yenmez. 6 dakika haşla, soğut, taneleri kabuktan sıkarak çıkar; listedeki tane ağırlığının iki katı kadar kabuklu gerekir.",
+    "Edamame soya fasulyesidir. Soya ya da susam alerjisi olan bu kâseyi yememeli.",
+    "Saklama: Haşlanmış edamameyi kapaklı kapta dolapta 2 gün tutabilirsin. Marulu, salatalığı ve limonu yiyeceğin zaman ekle, yoksa sulanır."
   ]
 }

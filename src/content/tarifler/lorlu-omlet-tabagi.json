@@ -3,6 +3,8 @@
   "ozet": "Protein ağırlıklı, hızlı kahvaltı.",
   "sure": 12,
   "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,14 +29,25 @@
     {
       "urun": "domates",
       "miktar": 100
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
     }
   ],
   "adimlar": [
-    "Yumurta, yumurta beyazı, lor ve bir tutam tuzu çatalla çırp; lor topakları kalabilir.",
-    "Yapışmaz tavayı kısık ateşte ısıt, birkaç damla yağla sil, karışımı dök.",
-    "Kapağı kapat, 5-6 dakika pişir. Üstü tamamen katılaşınca ikiye katla.",
-    "Bu arada ekmeği kızart, domatesi ve salatalığı dilimle.",
-    "Hepsini tabağa al, karabiber serp."
+    "Sebzeleri dilimle: {domates} domatesi ve {salatalik} salatalığı yıka, kurula, yarım santim kalınlığında yuvarlak dilimle. Servis tabağının bir yanına diz. Tuzlama; tuzlanan domates beklerken suyunu salar ve ekmeği ıslatır.",
+    "Harcı çırp: {yumurta} yumurtayı derin bir kâseye kır, {yumurta-beyazi} yumurta beyazını, {lor} loru ve {tuz:1} tuzu ekle. Çatalla 30 saniye çırp; beyaz ile sarı ayrı ayrı görünmesin. Lorun 1 cm'den iri topaklarını kâsenin kenarına bastırıp ez, küçükler kalsın; omletin içinde yumuşak lokma olurlar.",
+    "Tavayı ısıt: 24 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını koy, katlanmış kâğıt havluyla tabana ve kenara ince bir tabaka hâlinde yay. Tavaya damlattığın harç hafifçe cızırdayıp hemen beyazlaşıyorsa hazırdır.",
+    "Tabanı tuttur: Harcı dök, ateşi kısığa indir. 30 saniye dokunma. Kenarları beyazlaşınca spatulayla kenardan ortaya doğru çek, tavayı eğ, üstteki akışkan yumurta açılan boşluğa aksın. Bunu çepeçevre 1 dakika sürdür; böylece alt yanmadan içi de ısınır.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 4–5 dakika karıştırmadan bekle. Üst yüz buharla pişer. 4. dakikada bak: ortası mat görünmeli, tavayı sallayınca akan yer kalmamalı. Hâlâ parlak ve akışkansa kapağı kapatıp 1 dakika daha tut.",
+    "Ekmeği kızart: Omlet kapak altındayken {tam-bugday-ekmegi} ekmeği kızartma makinesinde 2–3 dakika, altın rengi olana kadar kızart. Makinen yoksa omleti tabağa aldıktan sonra aynı tavada orta ateşte her yüzünü 1 dakika tut; tavada kalan yağ yeter.",
+    "Tabağı kur: Spatulayla omletin kenarını çepeçevre gevşet, ikiye katla, tavayı eğip sebzelerin yanına kaydır. {karabiber:0.5} karabiberi omletin üstüne serp. Ekmeği yanına koy, omlet soğuyup sertleşmeden ye."
   ],
-  "ogun": "kahvalti"
+  "puf": [
+    "Ateşi yükseltip süreyi kısaltma. Yumurta beyazı çok olan omlet yüksek ateşte altta lastikleşir, üstü çiğ kalır.",
+    "Omlet dibe tuttuysa zorlama. Ocağı kapat, kapağı kapalı 1 dakika beklet; buhar altını gevşetir.",
+    "Yumurta beyazı için şişede satılan sıvı beyaz da iki yumurtadan ayırdığın beyaz da olur. Artan sarıları kapaklı kapta dolaba koy, ertesi gün omlete kat.",
+    "Lor suluysa süzgeçte 2 dakika tut, kaşıkla bastır. Sulu lor omleti ıslatır ve katlarken yırtar."
+  ]
 }

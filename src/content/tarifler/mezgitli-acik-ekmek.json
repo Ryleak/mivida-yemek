@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli açık ekmek",
   "ozet": "Kızarmış ekmekte sıcak balık.",
-  "sure": 17,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,17 @@
     }
   ],
   "adimlar": [
-    "Ekmeği kuru tavada iki yüzlü kızart. Marulu ve dereotunu yıka, kurut.",
-    "Kılçığı alınmış mezgit filetoyu kurula. Tavayı orta ateşe getir, yağı yay.",
-    "Balığı fazla oynatmadan pişir, bir defa çevir. Merkezi 63 °C’yi görsün.",
-    "Temiz bir çatalla iri parçalar ayır. Kılçıkları yeniden kontrol et.",
-    "Ekmeğe marulu, balığı ve kıyılmış dereotunu yerleştir. Islaklığı bekletmeden ye."
+    "Mezgiti hazırla: {mezgit} mezgit filetosu donuksa bir gece önceden dolaba al; unuttuysan kapalı poşetle soğuk suda 30 dakikada çözülür. Yıkama, iki yüzüne kâğıt havlu bastırıp suyunu al. Parmağını ortasından kuyruğa gezdir, kılçık varsa cımbızla çek. {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Tavaya girene kadar dolapta dursun.",
+    "Tahtayı temizle: Balığın değdiği tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka. Yeşillik çiğ yeneceği için bu işi atlama.",
+    "Ekmeği kızart: Tahtayı yıkarken 26 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini yağsız tavaya koy, her yüzünü 2 dakika, altın rengi olup sertleşene kadar kızart. Tabağa dik daya; düz koyarsan altı terler. Ekmek balıktan önce kızarır, yoksa balığın yağını emer.",
+    "Yeşilliği hazırla: Ekmek kızarırken {marul} marulu yaprak yaprak yıka, havluyla kurula, ekmek boyunda parçalara kopar. {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy.",
+    "Balığı pişir: Tavayı orta ateşte tut, {zeytinyagi} zeytinyağını koyup eğerek yay. Yağ dalgalanınca filetoyu yatır, 3 dakika oynatma; altı altın rengi olur, kenarları beyazlaşır. Geniş spatulayla bir kez çevir, 2 dakika daha pişir. İnce fileto için ikinci yüze 1 dakika yeter.",
+    "Kontrol et, parçala: En kalın yere çatal bastır; et mat beyazsa ve yaprak yaprak ayrılıyorsa pişmiştir (63 °C). Camsı yer varsa 1 dakika daha tut. Balığı temiz bir tabağa al, temiz çatalla 3–4 cm'lik parçalara ayır. Ayırırken gözden kaçan kılçığa bir daha bak.",
+    "Ekmeği kur: Önce marulu diz; ekmekle balığın arasında durup ekmeğin ıslanmasını geciktirir. Balığı üstüne koy, tavada kalan yağı kaşıkla gezdir, dereotunu serp. Ekmek çıtırken, çatal bıçakla ye."
+  ],
+  "puf": [
+    "Balığı ince ince didikleme. İri parça suyunu içinde tutar, ufalanmış mezgit birkaç dakikada kurur.",
+    "Marul ıslak kalırsa ekmek hemen yumuşar. Yıkadıktan sonra havluya sarıp hafifçe silkele.",
+    "Yanında götüreceksen ekmeği, marulu ve soğumuş balığı ayrı kaplarda, soğuk çantada taşı, yerken birleştir. Pişen balık 2 saat içinde dolaba girmeli ve ertesi gün bitmelidir."
   ]
 }

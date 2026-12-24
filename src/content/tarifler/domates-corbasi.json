@@ -1,9 +1,10 @@
 {
   "ad": "Domates çorbası",
   "ozet": "Kaşarlı.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "domates",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Domatesleri ikiye kes, rendenin iri yüzüyle rendele; kabuk elinde kalır.",
-    "Tencerede tereyağını kısık ateşte erit, unu ekle, sürekli karıştırarak 2 dakika kavur; çiğ un kokusu gider.",
-    "Domatesi ekle, karıştırarak 3 dakika pişir.",
-    "500 ml sıcak suyu azar azar, çırpma teliyle karıştırarak ekle; topaklanmasın.",
-    "Kaynayınca kısık ateşte 15 dakika pişir, tuzla. İstersen el blenderıyla pürüzsüz yap.",
-    "Sütü ılıt, azar azar ekle; ondan sonra kaynatma, kesilir. Üstüne rendelenmiş kaşar serp."
+    "Domatesi rendele: Su ısıtıcıda 3 su bardağı su kaynat, {sut} sütü dolaptan çıkarıp bardağa koy, ılınsın. {domates} domatesi yıka, enine ikiye böl, kesik yüzünü rendenin iri gözüne sürt. Avucunda yalnız kabuk kalınca at. Suyunu dökme, rendeyle birlikte kapta tut.",
+    "Unu kavur: 3–4 litrelik kalın tabanlı tencerede {tereyagi} tereyağını kısık-orta ateşte erit. {un} unu ekle, çırpma teliyle 2 dakika durmadan karıştır. Köpüklü, açık sarı bir macun olmalı; çiğ un kokusu yerini kavrulmuş kokuya bırakır. Kahverengiye döndürme.",
+    "Domatesi yedir: Domatesin üçte birini dök, hızla çırp; önce macun gibi toplanır. Kalanını iki seferde kat, her seferinde topak kalmayana kadar çırp. Orta ateşte 3 dakika, rengi koyulaşana kadar pişir.",
+    "Suyla kaynat: {su:500} sıcak suyu ince ince dökerek çırp, {tuz:7} tuzu ekle. Kaynayınca ateşi kıs, kapağı aralık bırak, 10 dakika pişir. Üç dört kez dibini karıştır, un dibe çöküp tutabilir. Domatesin çiğ, keskin kokusu gitmiş olmalı.",
+    "Pürüzsüz yap: Ocağı kapat, fokurdama dinsin. El blenderının ucunu dibe daldırıp 1 dakika çek. Blender yoksa çorbayı süzgeçten kaşığın sırtıyla bastırarak geçir; çekirdekler süzgeçte kalır.",
+    "Sütü alıştır: Süte bir kepçe sıcak çorbayı azar azar dökerek karıştır; soğuk süt ekşi domatesle birden buluşursa kesilir. Ilınan sütü tencereye ince ince kat, {karabiber:1} karabiberi ekle. En kısık ateşte 1–2 dakika ısıt, kaynatma.",
+    "Kaşarla sun: {kasar} kaşar peynirini rendenin ince gözünden geçir. Çorbayı dört kâseye paylaştır, peyniri hemen üstüne serp; çorbanın sıcağı 1 dakikada eritir. Çorba fazla koyuysa kâseye almadan önce 3–4 kaşık sıcak su kat."
+  ],
+  "puf": [
+    "Domates ekşiyse tuzu artırıp bastırmaya çalışma. Sütten önce 5 dakika daha kaynat; ekşilik azalır, tat yoğunlaşır.",
+    "Süt kesilip pütürlendiyse atma. Yenir; el blenderıyla yarım dakika çekersen pütürler büyük ölçüde kaybolur.",
+    "Peyniri tencereye koyma. Dibe çöker, uzayan bir topak olur ve tencereye yapışır; kâsede herkesinki kendi üstünde erir.",
+    "Peynirsiz hâli kapaklı kapta dolapta 2 gün durur. Kısık ateşte karıştırarak dumanı tütene kadar ısıt, fokurdatma."
   ]
 }

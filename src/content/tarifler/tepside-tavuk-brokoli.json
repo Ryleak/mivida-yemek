@@ -1,7 +1,7 @@
 {
   "ad": "Tepside tavuk ve brokoli",
   "ozet": "Fırına at, duşa gir.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,11 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Butları kurula, kalın yerlerine 2-3 çizik at. Havucu çubuk doğra. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
-    "Tavuk ve havucu yağ, kekik, sarımsak tozu ve tuzla pişirme kâğıdı serili tepside harmanla. Brokoliyi ayrı tut; erken girerse yanar.",
-    "18 dakika pişir.",
-    "Brokoliyi çiçeklere ayırıp kalan yağla harmanla, tepsiye ekle. 15 dakika daha pişir.",
-    "En kalın butu kemiğe kadar kes: akan su berrak, et beyaz olmalı."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya al. 12–15 dakikada ısınır. Geniş fırın tepsisine pişirme kâğıdı ser, tavuğu ve havucu bu arada hazırla.",
+    "Butları kurula, çiz: {tavuk-but} kemikli tavuk budunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla derisini ve altını kurula; ıslak deri kızarmaz. En kalın yerlerine kemiğe kadar inen 2–3 çizik at. Isı kemiğin dibine buradan girer, but daha çabuk ve eşit pişer. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Havucu kes: {havuc} havucu yıka, soy, 6 cm uzunluğunda, 1 cm kalınlığında çubuklara böl. İnce kesersen but pişene kadar kararır.",
+    "Baharatla ov: Tepside {zeytinyagi:10} zeytinyağını, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu ve {tuz:4} tuzu karıştır. Butları ve havucu bu karışıma bula, çiziklerin içine de sür. Butları derili yanı yukarı bakacak biçimde aralıklı diz, havucu çevrelerine yay. Bekletmen gerekmez.",
+    "İlk pişirme: Tepsiyi orta rafa ver, 18 dakika pişir. Derinin yağı erir, rengi sararmaya başlar. Brokoli daha girmedi; baştan girerse uçları yanar.",
+    "Brokoliyi ekle: Bu arada {brokoli} brokoliyi yıka, 4 cm'lik çiçeklere ayır, çok iyi kurula. {zeytinyagi:5} zeytinyağı ve {tuz:2} tuzla karıştır. 18 dakika dolunca tepsiyi çıkar, havucu çevir, brokoliyi butların arasına tek sıra yerleştir. Butları çevirme, derisi üstte kalsın.",
+    "Bitir: 14 dakika daha pişir. Deri koyu altın rengi ve gergin, brokolinin uçları hafif kahverengi olmalı. Deri solgunsa tepsiyi son 3 dakikada üst rafa al.",
+    "Kontrol et, dinlendir: En kalın budu kemiğe kadar kes; akan su berrak, kemiğin dibi beyaz olmalı (74 °C). Pembeyse brokoliyi tabağa al, butları 5 dakika daha pişir. Tepside 3 dakika beklet. Budu sebzenin üstüne koy, tepsideki yağlı suyu gezdir."
+  ],
+  "puf": [
+    "Kemik dibindeki koyu kırmızı renk her zaman çiğ demek değildir; genç tavukta kemikten renk sızar. Karar için suyun berraklığına ya da termometreye bak.",
+    "But 250 gramdan iriyse ilk pişirmeyi 24 dakikaya çıkar, brokolinin süresini değiştirme.",
+    "Brokoli ıslak girerse buharda pişer ve kokusu ağırlaşır. Yıkadıktan sonra havlunun üstünde birkaç dakika bırak.",
+    "Saklama: 2 saat içinde dolaba koy, 3 gün içinde ye. Budu 180 derece fırında 12–15 dakika, dumanı tütene kadar ısıt; brokoliyi son 4 dakikada ekle."
   ]
 }

@@ -33,13 +33,17 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra; daha küçük doğrarsan yanar.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tatlı patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, sepete tek sıra yay, 3 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 12 dakika daha pişir. Yarısında sepeti bir kez salla.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi yıka, soy, 2 cm'lik eş küpler doğra. Serttir; önce boyuna ikiye böl, düz yüzünü tahtaya oturt, sonra doğra ki bıçak kaymasın. Kâğıt havluyla kurula. Suda bekletmen gerekmez, çıtırlığı patates kadar nişastasına bağlı değildir.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada küpleri {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır; her yüzü parlasın, kuru köşe çabuk yanar.",
+    "Önce tatlı patates: Küpleri sepete tek sıra yay, 200 derecede 4 dakika pişir. Göğüs etinden geç yumuşar; birlikte girerlerse ya içi sert kalır ya da tavuk kurur.",
+    "Tavuğu hazırla: Bu 4 dakikada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula ve liflerine dik yönde 3 cm'lik küpler doğra. Aynı kapta {zeytinyagi:6} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {sarimsak-tozu} sarımsak tozu, {kimyon} kimyon ve {tuz:1.5} tuzla bula. Bekletmen gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu ekle: Sepeti çek, tatlı patatesleri salla ve kenarlara it. Tavukları ortaya, birbirine değmeden diz. 200 derecede 6 dakika pişir. Tavukları maşayla çevir, patatesi karıştır, 5–6 dakika daha pişir. Tavuğun kenarı kızıl kahverengi, tatlı patatesin köşeleri koyu turuncu olmalı.",
+    "Kontrol et, beklet: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tatlı patatese çatal batır, direnmeden girmeli. Tavuk pişmiş, patates sertse tavuğu al, patatesi 2–3 dakika daha tut. Tabakta 2 dakika beklet; tatlı patatesin dışı bu arada biraz sertleşir. Tavuğun kapta kalan baharatlı suyunu üstüne dökme, çiğdir."
+  ],
+  "puf": [
+    "Tatlı patates normal patates gibi çıtır olmaz; şekerlidir, dışı karamelleşir, içi ezilecek kadar yumuşar. Çıtır olsun diye süreyi uzatırsan yanar.",
+    "Köşeler çabuk kararıyorsa küpler küçük kesilmiştir. Isıyı 185 dereceye indir, süreye 2 dakika ekle.",
+    "Turuncu etli olan daha tatlı ve suludur, beyaz etli olan daha kuru ve sıkıdır. Beyazı 2 dakika erken koy.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 5 dakikada, tavuğun ortası dumanı tütene kadar ısıt."
   ]
 }

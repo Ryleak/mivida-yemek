@@ -1,9 +1,10 @@
 {
   "ad": "Ali nazik",
   "ozet": "Yoğurtlu közlenmiş patlıcan, kuzu.",
-  "sure": 40,
+  "sure": 50,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kuzu-kusbasi",
@@ -35,9 +36,20 @@
     }
   ],
   "adimlar": [
-    "Patlıcanı çatalla del, 230 derece fırında 30 dakika, içi çökene kadar közle. Soy, süzgeçte suyunu bırak, ince kıy.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, ılık patlıcanla karıştır.",
-    "Kuzuyu fındık büyüklüğünde doğra, kurula. Kızgın tavada kendi yağıyla 10 dakika, yumuşayıp kızarana kadar çevir.",
-    "Tereyağını, salçayı ve pul biberi ekle, 1 dakika çevir. Patlıcanlı yoğurdun üstüne dök."
+    "Patlıcanı fırına ver: Fırını alt-üst ayarda 230 dereceye (fanlıda 210) aç, rafı ortanın bir üstüne koy. {patlican} patlıcanı yıka, kurula, her birini çatalla 8–10 yerinden del; delmezsen içinde sıkışan buharla patlar. Kâğıt serili tepsiye aralıklı diz, fırının ısınmasını beklemeden ver.",
+    "Patlıcanı közle: Fırın ısınırken geçen süreyle birlikte 35–40 dakika tut, yarısında maşayla çevir. Kabuğu buruşup koyulaşmalı, sapına yakın yerine bastırınca içine çökmeli. Orası sertse 5 dakika daha tut. Eti ve yoğurdu bu sırada hazırlayacaksın.",
+    "Eti doğra: {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, kâğıt havluyla kurula. Kalın sinirleri ve yağ parçalarını ayıkla. Eti 1 cm'lik küpler doğra; bu yemekte et küçük olur, çabuk yumuşar. Budundan kesilmiş kuşbaşı al; kol ve gerdan bu sürede sert kalır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yoğurdu çırp: {sarimsak} sarımsağı {tuz:2} tuz ile ez. Geniş bir kapta {suzme-yogurt} süzme yoğurda kat, pürüzsüz olana kadar çırp. Tezgâhta bırak; soğuğu kırılsın ki patlıcanı buz gibi yapmasın.",
+    "Eti kızart: 28 cm'lik kapaklı tavayı orta ateşte 2 dakika boş ısıt, ateşi yükselt. Yağ koyma, kuzunun kendi yağı yeter. Eti tek sıra yay, 2 dakika oynatma, sonra 4–5 dakika çevir. Önce su salar; suyunu çekip kenarları kahverengileşene kadar sürdür.",
+    "Eti yumuşat: {su:100} sıcak su ve {tuz:3} tuz ekle, kapağı kapat, kısık ateşte 15 dakika pişir. Bir parça tat; dişe direnmemeli. Sertse {su:50} sıcak su ekleyip 5 dakika daha tut. Sonra kapağı aç, tavada su kalmayana kadar kaynat.",
+    "Patlıcanı soy: Patlıcanı tabağa al, 3 dakika ılıt. Boydan yar, içini kaşıkla çıkar, yapışan kabuk parçalarını ayıkla. Süzgeçte 3–4 dakika suyunu bırak, kaşığın tersiyle hafifçe bastır. Tahtada bıçakla ince kıy; robotta çekersen lapa olur.",
+    "Yoğurtla karıştır: Ilık patlıcanı yoğurda kat, karıştır, tadına bak. Bu karışımı ocağa koyma, yoğurt kesilir. İki tabağa yay, ortasını kaşığın tersiyle hafif çukurlaştır.",
+    "Eti sosla, üstüne al: Et tavasını orta ateşe koy, {tereyagi} tereyağını ekle. Köpürünce {biber-salcasi} biber salçasını kat, 1 dakika çevir; kokusu çıkar, yağ kızıla döner. {pul-biber} pul biberi at, 10 saniye karıştırıp ocağı kapat. Eti yağıyla birlikte patlıcanın ortasına dök, hemen ye."
+  ],
+  "puf": [
+    "İnce uzun patlıcan seç. İri ve tombul patlıcanın içi bu sürede çökmez, 50 dakikayı bulur; elindeki iriyse boyuna ikiye bölüp kesik yüzü alta koy.",
+    "Patlıcanın suyunu süzmezsen yoğurt cıvıklaşır, et tabağın dibine batar. Yine de sulandıysa süzgece geri alıp 5 dakika beklet.",
+    "Pul biber en son girer; kızgın yağda uzun kalırsa kararır ve acılaşır.",
+    "Saklama: Eti ve patlıcanlı yoğurdu ayrı kapaklı kaplarda dolapta 2 gün tut. Yalnız eti ısıt, yoğurdu soğuktan çıkarıp 20 dakika beklet."
   ]
 }

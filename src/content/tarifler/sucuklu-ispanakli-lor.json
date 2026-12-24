@@ -1,7 +1,7 @@
 {
   "ad": "Sucuklu ıspanaklı lor tavası",
   "ozet": "Lor sucuğun yağını toplar.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -29,9 +29,17 @@
     }
   ],
   "adimlar": [
-    "Ispanağı bol suda yıka, süz, iri doğra. Sucuğun zarını soy, yarım ay dilimle, sarımsağı ez.",
-    "Sucuğu soğuk tavaya yağsız koy, orta ateşte 3 dakika, iki yüzü de kızarana kadar pişir. Biriken yağın çoğunu kaşıkla al.",
-    "Sarımsağı ve ıspanağı ekle, yüksek ateşte 2 dakika, suyu uçana kadar çevir.",
-    "Loru iri parçalar halinde kat, karıştırmadan 1 dakika ısıt. Pul biber serp; sucuk tuzlu olduğu için tuz atma."
+    "Ispanağı yıka: {ispanak} ıspanağın kök ucunu kes, yapraklarını bol soğuk suda elinle çalkala. Ispanağı sudan kaldırarak al, suyu dök; toprak dibe çöker. Suda kum kalmayana kadar 2–3 kez yinele. Süzgeçte silkele, 3 cm genişliğinde doğra. Üstünde kalan nem sönmesine yeter.",
+    "Sucuğu dilimle: {sucuk} sucuğun zarını boydan çizip soy. Boyuna ikiye kes, yarım santim kalınlığında yarım ay dilimle. {sarimsak} sarımsağı soyup ince kıy. {lor} loru bir tabakta süzdür, 2 cm'lik parçalara ayır; ufalarsan tavada kaybolur.",
+    "Sucuğu kızart: Sucuğu 28 cm'lik geniş tavaya soğukken, yağsız ve tek sıra diz. Orta ateşi aç. Tavayla birlikte ısınan sucuk yağını yavaşça bırakır, dışı yanmadan pişer. Yağ cızırdamaya başlayınca bir yüzünü 2 dakika, öteki yüzünü 1–2 dakika kızart. Kenarları koyulaşmalı, kesince içinde yumuşak ve çiğ yer kalmamalı.",
+    "Yağı ayır: Tavayı hafifçe eğ, biriken yağın fazlasını kaşıkla bir kâseye al; tavada ince bir tabaka kalsın. Hepsini bırakırsan ıspanak yağ içinde kalır, hepsini alırsan sarımsak yanar. Sıcak yağı lavaboya dökme, soğuyunca çöpe at.",
+    "Ispanağı söndür: Sarımsağı at, 20–30 saniye kokusu çıkana kadar çevir. Ateşi yükselt, ıspanağın yarısını koy; 30 saniyede söner, yer açılınca kalanını ekle. 2 dakika karıştır. Tavanın dibinde su görünmeyince dur; sulu kalırsa lor dağılıp suya karışır.",
+    "Loru ısıt: Ateşi kısığa indir. Lor parçalarını aralıklı serp, karıştırmadan 1–2 dakika tut; kenarları yumuşasın ama biçimi bozulmasın. {pul-biber} pul biberi üstüne gezdir. Sucuk tuzlu olduğu için tuz atma, önce tadına bak.",
+    "Tabağa al: Ocağı kapat, tavadakini geniş spatulayla alttan, loru bozmadan alıp iki tabağa böl. Her tabağa sucuk, ıspanak ve lor eşit düşsün. Hemen ye; bekleyen ıspanak suyunu salar."
+  ],
+  "puf": [
+    "Tavayı önceden kızdırma. Sıcak tavaya giren sucuk 1 dakikada kararır, içi pişmez ve yağı acılaşır.",
+    "Ispanak çok su saldıysa loru koymadan önce tavanın bir yanına topla, açılan yerde suyu yüksek ateşte 1 dakika uçur.",
+    "Loru serptikten sonra karıştırma. Karıştırdıkça ufalanır, tavadaki yağı emip gri bir ezmeye döner."
   ]
 }

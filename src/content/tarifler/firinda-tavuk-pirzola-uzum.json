@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Soğanı ince halka kes, üzümü sapından ayır. İkisini yağla tepside karıştır.",
-    "Kemiksiz pirzolaları kurula, 1,5 santimden kalın yerlerini hafifçe yar. Biberiye, tuz ve karabiberle ov, derisi üstte sebzenin üstüne koy.",
-    "Etin değdiği tahtayı ve bıçağı sıcak köpüklü suyla yıka. Tepsiyi üst rafta 18-20 dakika pişir.",
-    "En kalın yeri kes: et pembe olmamalı, suyu berrak akmalı. Deri solgunsa üst ızgarayı 2 dakika aç.",
-    "Sirkeyi tepsideki üzümlere karıştır. Eti 2 dakika dinlendir, roka ve tepsinin suyuyla ye."
+    "Fırını ısıt: Rafı ortanın bir üstüne tak, fırını alt-üst ayarda 230 dereceye getir (fanlıda 210); 12 dakika kadar sürer. Etin ve üzümün tek sıra sığacağı, kenarlı bir tepsi seç; üzümün suyu dışarı akmasın.",
+    "Üzümü ve soğanı hazırla: {uzum} üzümü yıka, saplarından ayır, kâğıt havluyla kurula. {kirmizi-sogan} kırmızı soğanı soy, yarım santim kalınlığında halkalar kes. Tepside {zeytinyagi} zeytinyağı ve {tuz:1} tuzla karıştırıp tek sıra yay.",
+    "Pirzolayı düzelt: {tavuk-pirzola} kemiksiz, derili tavuk pirzolayı dolaptan şimdi çıkar, yıkama. İki yüzünü kâğıt havluyla kurula, özellikle deriyi. Etli yüzünde 1,5 cm'den kalın yerleri bıçakla yarım kalınlığa kadar yar, kitap gibi aç; et eş kalınlıkta olunca birlikte pişer.",
+    "Biberiyeyle ov: {biberiye} biberiyeyi parmaklarınla ufala. {tuz:4} tuz ve {karabiber:1} karabiberle karıştır, çoğunu etli yüze, birazını deriye ov. Bekletmen gerekmez. Pirzolaları derisi yukarıda üzümün üstüne aralıklı koy. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Pişir: Tepsiyi üst-orta rafa sür, 16–18 dakika pişir; kapağı açma. Üzümlerin bir kısmı patlayıp suyunu salmalı, derinin yağı erimiş, üstü altın rengi olmalı. Deri solgunsa son 2 dakikada üst ızgarayı aç, başında bekle.",
+    "Kontrol et: En kalın yeri kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Değilse 3 dakika daha pişir. Pirzolaları tabağa al, 2 dakika dinlendir; suyu etin içine çekilir.",
+    "Tepside sos yap: Et dinlenirken {sirke} sirkeyi sıcak tepsiye dök. Üzümlerin birkaçını çatalla ez, soğanla karıştır, dipteki kahverengi tortuyu kazı. {roka} rokayı yıka, kurula, tabaklara yay. Pirzolayı üstüne koy, üzümlü sosu kenarından gezdir; deriye dökme, çıtırlığı gider."
+  ],
+  "puf": [
+    "Çekirdeksiz, sıkı üzüm seç. Yumuşak üzüm erken dağılır ve şekeri tepside yanar.",
+    "Tepsi çok sulu kaldıysa eti tabağa aldıktan sonra üzümü 3 dakika daha fırında bırak, sonra sirkeyi kat. Sos kaşığı kaplayınca hazırdır.",
+    "Sirke olmazsa sos yalnız tatlı kalır. Az gelirse tuzu değil sirkeyi birkaç damla artır.",
+    "Saklama: Rokayı ayır. Et ve üzüm kapaklı kapta dolapta 3 gün durur; 190 derece fırında 8–10 dakikada, ortası dumanı tütecek kadar ısıt."
   ]
 }

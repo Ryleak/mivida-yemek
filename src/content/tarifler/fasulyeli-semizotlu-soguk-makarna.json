@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve fasulye.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Fasulyeyi üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Makarna suyunu koy: {su:600} suyu ısıtıcıda kaynatıp küçük bir tencereye al, yüksek ateşte yeniden fokurdat, {tuz:6} tuzu ekle. {tam-bugday-makarna} tam buğday makarnayı at, ilk dakika boyunca karıştır.",
+    "Makarnayı pişir: Ateşi orta-yükseğe al, kapaksız, paketteki süre kadar (9–10 dakika) kaynat. Bir tanesini ısır; ortasında beyaz, unlu çizgi kalmamalı. Soğuk makarna sıcağından sert gelir, onun için süresinden önce alma.",
+    "Fasulyeyi terbiye et: Makarna kaynarken {fasulye-konserve} konserve kuru fasulyeyi süzgece dök, köpüklü suyu gidene kadar soğuk suyla durula, 1 dakika süzülsün. Geniş bir kapta {limon-suyu} limon suyu, {zeytinyagi} zeytinyağı, {kimyon} kimyon ve {tuz:0.5} tuzla karıştır. Tezgâhta makarna pişene kadar beklesin, limonla kimyon taneye işler.",
+    "Semizotunu yıka: {semizotu} semizotunun kalın alt saplarını kes. Yaprakları geniş kapta soğuk suda çalkala, elinle kaldırıp süzgece al, suyu dök. Kapta kum kalmayana kadar 2–3 kez yinele. Kâğıt havluya yayıp kurula; ıslak yaprak yoğurdu sulandırır.",
+    "Domatesi ve yoğurdu hazırla: {domates} domatesi 1 cm'lik küp doğra. {yogurt} yoğurdu {tuz:0.5} tuz ve ince kıydığın {feslegen} fesleğenle küçük bir kapta, topak kalmayana kadar çırp.",
+    "Makarnayı soğut: Makarnayı süz, soğuk suyun altında 30 saniye karıştırarak elle dokununca serin gelene kadar soğut. Süzgeci iyice silkele, 1 dakika damlasın.",
+    "Birleştir: Makarnayı fasulyenin üstüne dök, yoğurdu ekle ve taneleri ezmeden, kaşığı dipten kaldırarak karıştır. Semizotunu ve domatesi en son kat, iki kez çevir. Tadına bak, ekşisi az geldiyse birkaç damla limon suyu ekle. Çukur tabağa al, serinken ye."
+  ],
+  "puf": [
+    "Durulamayı atlama. Konservenin koyu suyu hem tuzludur hem de yoğurdu grileştirir, ağızda yapışkan bir tat bırakır.",
+    "Fasulye dağılıyorsa çok yumuşak konservedir. Karıştırma, makarnayı tabağa alıp fasulyeyi üstüne kaşıkla koy.",
+    "Kimyonun kokusu sana sert geliyorsa yarısını koy, bir dakika bekleyip tat; yağla buluştukça kokusu açılır.",
+    "Saklama: Fasulyeyle karışmış makarna semizotu olmadan dolapta kapalı kapta 1 gün durur. Semizotunu yiyeceğin zaman ekle."
   ]
 }

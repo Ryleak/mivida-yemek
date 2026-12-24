@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer sarımsaklı biftek lokma",
-  "ozet": "Küp et, on dakikada masada.",
-  "sure": 13,
+  "ozet": "Küp et, sarımsaklı tereyağı, 15 dakika.",
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Eti 2,5 santim küp kes, kurula. Mantarı ikiye böl. İkisini worcestershire ve tuzla karıştır.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Et ve mantarı tek sıra yay.",
-    "4 dakika pişir, salla, 3 dakika daha pişir. Et fazla kalırsa sertleşir.",
-    "Tereyağını ezilmiş sarımsakla erit, maydanozla birlikte sıcak ete karıştır."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Et 7 dakikada pişeceği için sepet baştan kızgın olmalı, yoksa küpler kızarmadan kurur.",
+    "Eti küp doğra: {dana-kontrfile} kontrfileyi dolaptan çıkar, kâğıt havluyla kurula. Kenarındaki sert siniri kes, 2,5 cm'lik küpler doğra. Küçük küp çabuk pişer, tezgâhta bekletmen gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Mantarı hazırla: {mantar} mantarı yıkamadan nemli kâğıt havluyla sil; su emen mantar sepette haşlanır. Sapının kuru ucunu kes, mantarları ikiye böl.",
+    "Sosla karıştır: Eti ve mantarı bir kaba al, {worcestershire} worcestershire sosu, {tuz:1} tuz ve {karabiber:0.5} karabiber ekle, her parça ince bir renk alana kadar çevir. Sos tuzlu olduğu için tuzu artırma. Kapta sos kalırsa sepete dökme.",
+    "Pişir ve salla: Eti ve mantarı sepete tek sıra, aralıklı yay. 200 derecede 4 dakika pişir. Sepeti çekip kuvvetlice salla ya da küpleri maşayla döndür, 3 dakika daha pişir. Küplerin köşeleri koyu kahverengi, mantarlar küçülmüş olmalı.",
+    "Sarımsaklı yağı yap: Et pişerken {sarimsak} sarımsağı ez, {maydanoz} maydanozu yıkayıp ince kıy. {tereyagi} tereyağını küçük bir cezvede kısık ateşte erit, sarımsağı at, 30 saniye, kokusu çıkana kadar çevir. Sarımsak sararmadan ocaktan al; kahverengi olursa acılaşır.",
+    "Kontrol et, yağla bula: En iri küpü kes; ortası pembe, dışı kahverengi olmalı (63 °C). Tamamı pişsin istersen 1–2 dakika daha tut. Eti ve mantarı tabağa al, sarımsaklı tereyağını ve maydanozu üstüne dök, çevir. 2 dakika beklet, yağı çeksin."
+  ],
+  "puf": [
+    "Küplerin eş boyda olması süreden önemlidir. Biri 2, öteki 4 cm olursa küçüğü kurur, büyüğü çiğ kalır.",
+    "Tereyağını sepete koyma. 200 derecede sütlü kısmı yanar, duman yapar ve sarımsakla birlikte acılaşır.",
+    "Et sert olduysa ya fazla pişmiştir ya da parça sinirlidir. Kontrfile yoksa bonfile al; sote etini bu sürede pişirme.",
+    "Bu yemek bekleyince kurur, yapınca ye. Artanı dolapta 2 gün durur; tavada kısık ateşte 2 dakika ısıt."
   ]
 }

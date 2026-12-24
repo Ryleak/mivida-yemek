@@ -1,7 +1,7 @@
 {
   "ad": "Karidesli tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde karides.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve karidesleri ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Karidesi çözdür: {karides} ayıklanmış karidesi bir gece önceden dondurucudan dolaba al. Unuttuysan ağzı kapalı poşette soğuk suya batır, 20 dakikada çözülür; bu süre tarife dahil değildir. Sıcak suda ya da tezgâhta çözdürme, dışı bozulurken içi donuk kalır.",
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula. Gazlı ocakta orta-yüksek alevin üstüne koy, maşayla 2 dakikada bir çevirerek 7–8 dakika, kabuğu bütünüyle kararana kadar tut. Kâseye al, üstünü tabakla kapat, 5 dakika terlesin. Gazlı ocağın yoksa boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Karidesi temizle, bula: Biber közlenirken karidesi dolaptan çıkar. Sırtında siyah bir çizgi görürsen bıçağın ucuyla çekip al. Kâğıt havluya yay, üstüne de havlu bastır; ıslak karides kızarmaz, su salıp lastikleşir. {sarimsak:3} sarımsağı ince kıy. Karidesi sarımsak, {pul-biber} pul biber, {zeytinyagi} zeytinyağı ve {tuz:1} tuzla karıştır, tavaya girene kadar dolapta tut.",
+    "Sosu ve marulu hazırla: Kalan {sarimsak:2} sarımsağı ez. {tahin} tahini, {limon-suyu} limon suyunu ve {tuz:0.5} tuzu sarımsakla karıştır; tahin önce koyulaşıp topak yapar. {su:10} ılık suyu azar azar kat, açık renkli ve akıcı olana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Biberi soy: Ilıyan biberin kabuğunu parmaklarınla sıyır, sapını ve çekirdeklerini at. Küçük siyah parçalar kalırsa bıçağın sırtıyla kazı, suyla yıkama. 1 cm'lik şeritler kes ve kâğıt havluya koy.",
+    "Karidesi pişir: Biberi soyarken 26 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; su damlası cızırdayıp yuvarlanınca karidesleri aralıklı, tek sıra diz. Yağ üstlerinde, ayrıca koyma. 2 dakika dokunma, altı pembeleşip kenarı kızarsın. Tek tek çevir, 1–1,5 dakika daha tut. Karides mat pembe ve C harfi gibi kıvrık olunca pişmiştir; ortasında saydam gri yer varsa 30 saniye daha bekle. Hemen tabağa al.",
+    "Lavaşı ısıt, sar: Aynı tavayı orta ateşe al, {tam-bugday-lavas} lavaşı her yüzü 15–20 saniye ısıt; dipteki sarımsaklı yağ da lavaşa geçer. Sosu ortasına yay, kenarlarda üç parmak boşluk kalsın. Önce marulu, sonra biberi ve karidesi koy. Alt kenarı içe katlayıp yandan sıkıca yuvarla, ortadan eğik kes ve sıcakken ye."
+  ],
+  "puf": [
+    "Karides halka gibi kapandıysa fazla pişmiştir ve serttir. Kurtarmak için küçük doğra, tahin sosunun yarısıyla karıştırıp öyle sar.",
+    "Sarımsak tavada kararmaya başlarsa ateş fazladır; tavayı ocaktan çek, karidesleri çevir ve kısarak bitir. Yanık sarımsak bütün dürümü acılaştırır.",
+    "Marulu en alta koy: sos ile biberin suyunu tutar, lavaşın dibi delinmez.",
+    "Çözülen karidesi yeniden dondurma, aynı gün pişir. Pişmiş karides kapaklı kapta dolapta 1–2 gün durur; soğuk da sarılabilir, yeniden ısıtınca sertleşir."
   ]
 }

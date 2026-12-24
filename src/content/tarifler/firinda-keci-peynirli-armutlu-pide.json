@@ -1,9 +1,10 @@
 {
   "ad": "Keçi peynirli armutlu pide",
   "ozet": "Tuzlu peynir, tatlı armut, taze roka.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "pide",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Armudu soymadan 3 milimlik ince dilimle, cevizi iri kır.",
-    "Pideyi yatay ikiye aç, kesik yüzleri üste gelecek biçimde tepside boş olarak 3 dakika ısıt.",
-    "Armudu yay, keçi peynirini parçalayıp üstüne dağıt. Peynir tuzludur, tuz ekleme.",
-    "7 dakika pişir. Cevizi serp, 2 dakika daha tut; daha uzun kalırsa acılaşır.",
-    "Rokayı balzamikle karıştırıp sıcak pidenin üstüne koy, balı ince gezdir."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), orta rafa düz bir tepsi koy, o da ısınsın. Isınması 8–10 dakika sürer. Üst malzemeyi bu arada hazırla.",
+    "Armudu dilimle: {armut} armudu yıka, kurula, soyma. Dörde böl, çekirdek yatağını kes at. 3 mm kalınlığında dilimle; kalın dilim pide kızarana kadar yumuşamaz. Armut sıkı olsun, çok olgunu fırında sulanır ve hamuru ıslatır.",
+    "Peyniri ve cevizi ayır: {keci-peyniri} keçi peynirini dolaptan çıkar, 1 cm'lik parçalara böl. Soğukken daha kolay ufalanır. {ceviz} cevizi elinle iri kır, ayrı bir kapta dursun; tepsiye en son girecek.",
+    "Pideyi önden ısıt: {pide} pideyi bıçakla yatay ikiye aç. Armut ve peynir hazır olur olmaz, fırının tam ısınmasını beklemeden, kesik yüzleri üste gelecek biçimde tepsiye koy. 3–4 dakika, yüzeyi kuruyana kadar boş ısıt. Kuruyan yüz armudun suyunu çekmez, altı çıtır kalır.",
+    "Üstünü diz: Tepsiyi çıkar. Armut dilimlerini uçları birbirine değecek biçimde tek kat yay. Peyniri aralara dağıt, {karabiber:0.5} karabiber serp. Peynir tuzludur, tuz ekleme.",
+    "Pişir: Orta rafta 7 dakika pişir. Peynirin uçları sararmalı, armudun kenarı saydamlaşmalı. Cevizi serp, 2 dakika daha tut. Ceviz yağlıdır, daha uzun kalırsa yanar ve acılaşır.",
+    "Rokayla bitir: Pide fırındayken {roka} rokayı yıka, iyi kurula, yemeden hemen önce {balzamik} balzamikle karıştır; erken karışırsa söner. Pideleri dilimle, rokayı üstüne koy, {bal} balı kaşığın ucundan ince ince gezdir. Kişi başı bir yarım pide düşer."
+  ],
+  "puf": [
+    "Pidenin kenarı erken kararırsa ortasını bozmadan üstüne gevşekçe folyo ört, süreyi tamamla.",
+    "Bal fırına girmez. Yüksek ısıda önce o yanar; sıcak pidenin üstünde kendiliğinden akışkan olur.",
+    "Armudu çok önceden dilimlersen kararır. Peynirle cevizi önce hazırla, armudu fırın ısınırken kes.",
+    "Bu pide bekletilmez, roka söner ve hamur yumuşar. Yarısını ayıracaksan rokasız ve balsız ayır; dolapta 1 gün durur, fırında 4 dakikada ısınır."
   ]
 }

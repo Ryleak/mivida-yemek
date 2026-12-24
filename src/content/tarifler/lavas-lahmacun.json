@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -32,14 +33,29 @@
     {
       "urun": "domates-salcasi",
       "miktar": 10
+    },
+    {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
+      "urun": "limon",
+      "miktar": 50
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt.",
-    "Soğan, biber, domates ve maydanozu çok ince kıy ya da robotta çek. Süzgeçte bastırarak suyunu süz; sulu harç lavaşı ıslatır.",
-    "Kıyma, sebze, salça, tuz ve pul biberi 2 dakika yoğur. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Lavaşları pişirme kâğıdı serili tepsiye koy. Harcı ıslak elle kenara kadar incecik yay.",
-    "10 dakika, kenarlar kızarıp kıyma tamamen pişene kadar pişir.",
-    "Maydanoz, limon ve soğanla sarıp ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye getir (fanlıda 210), 10–12 dakika ısınsın. İki tepsi kullanacaksan bir rafı ortaya, birini onun üstüne tak. Tepsilere pişirme kâğıdı ser.",
+    "Sebzeyi kıy: {sogan:35} soğanı, çekirdeği alınmış {biber} yeşil biberi, {domates} domatesi ve yıkanıp kurulanmış {maydanoz:6} maydanozu bıçakla 2 milimetrelik parçalara kıy ya da robotta 5–6 kez kısa kısa çek. İri parça ince harçta yanar, çiğ de kalır.",
+    "Suyunu süz: Kıydıklarını ince süzgece al, kaşığın tersiyle 1 dakika bastır, akan suyu bir kapta tut. Lavaş hamurdan incedir; sulu harç onu ıslatır, altı kızarmaz.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar. Süzülmüş sebzeyi, {domates-salcasi} domates salçasını, {pul-biber} pul biberi, {tuz:2.5} tuzu ve {karabiber:0.5} karabiberi ekle. 2 dakika, harç kaşıkla sürülecek kadar yumuşak ve bir örnek olana kadar yoğur. Çok katıysa süzdüğün sudan 1 kaşık kat.",
+    "Lavaşa yay: {lavas} lavaşı tepsilere koy; sığmıyorsa ikiye kes. Harcı paylaştır, ıslak elinle ortadan kenara doğru 2–3 milimetre kalınlıkta yay. Kenarda yalnız yarım santim boşluk bırak, açıkta kalan lavaş yanar. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Pişir: Tepsileri fırına ver, 8–9 dakika pişir. İki tepsi varsa 5. dakikada raflarını değiştir. Kıyma griden kahverengiye dönmeli, üstünde parlak yağ damlaları görülmeli, lavaşın kenarı altın rengi olmalı.",
+    "Kontrol et, sar: En kalın yerden küçük bir parça kaldır; kıymada pembelik kalmamalı (71 °C). Pembeyse 1–2 dakika daha tut. Kalan {sogan:15} soğanı ince dilimle, {maydanoz:4} maydanozu iri kopar, üstüne koy. {limon} limonu sıkıp gezdir. Lavaş kıtırlaşmadan, 1–2 dakika içinde rulo yap ve ye."
+  ],
+  "puf": [
+    "Harcı kalın yayma. Kıyma pişene kadar lavaşın kenarı kömürleşir; ince harç ikisini aynı anda bitirir.",
+    "Lavaş çok kıtır olduysa üstüne nemli bez ört, 1 dakika beklet; yeniden katlanır.",
+    "Harcı sabahtan yoğurup kapaklı kapta dolapta tutabilirsin, aynı gün kullan. Lavaşa yaydıktan sonra bekletme, hemen pişir.",
+    "Saklama: Pişmişi aralarına kâğıt koyup dolapta 2 gün tut. Kuru tavada 2 dakikada, dumanı tütene kadar ısıt."
   ]
 }

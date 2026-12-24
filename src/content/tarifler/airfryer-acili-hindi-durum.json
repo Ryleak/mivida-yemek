@@ -41,13 +41,19 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Hindiyi sepete tek sıra yay, 3 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 9 dakika daha pişir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Sebzeyi hazırla: {domates} domatesi dörde böl, çekirdekli sulu kısmını parmağınla sıyırıp çıkar; o su dürümü ıslatır. {biber} yeşil biberi boyuna ikiye kes, çekirdeğini al. İkisini {zeytinyagi:4} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kurula. Etin çizgilerini bul, onlara dik yönde 2 cm kalınlığında, parmak boyunda şeritler kes. Lif kısalınca dürümü ısırınca et uzayıp çıkmaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Acılı sosa bula: {biber-salcasi} biber salçasını {zeytinyagi:7} zeytinyağı, {pul-biber} pul biber, {kimyon} kimyon, {tuz:1} tuz ve {su:15} suyla ez; su salçayı açar, yanmasını geciktirir. Hindiyi ekleyip çevir. Bekletme şart değil; vaktin varsa üstü kapalı, dolapta 15 dakika dursun.",
+    "Airfryer'ı ısıt: Sosu karıştırırken airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. 200 dereceye çıkma; salça et pişmeden kararır.",
+    "Önce hindi: Şeritleri sepetin bir yanına aralıklı, tek sıra yay. 190 derecede 3 dakika pişir. Sos kurumaya, eti sarmaya başlar.",
+    "Sebzeyi ekle: Hindiyi çevir. Domatesi kesik yüzü üste gelecek biçimde, biberi yanına koy. 8 dakika pişir. Domatesin kenarı büzülmüş, biberin kabuğu yer yer kararmış, hindinin üstü koyu kızıl olmalı.",
+    "Kontrol et: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha pişir. Beyazsa hemen al, hindi göğsünde fazladan 2 dakika bile eti kurutur.",
+    "Sar: Airfryer'ı kapat, {lavas} lavaşı dörde katlayıp sıcak boş sepette yarım dakika yumuşat. Tezgâha aç, domatesleri ortasına koyup çatalla ez; sosu bu olur. Üstüne hindiyi ve biberi diz, iki kenarı içe katla, sıkıca sar. Kat yeri altta 1 dakika beklet, sonra ortadan kes."
+  ],
+  "puf": [
+    "Lavaş katlarken çatlıyorsa kurumuştur. Nemli elini üstünde gezdir, ikiye katlayıp yarım dakika beklet, yeniden dene.",
+    "Çok acı gelirse pul biberi bırak, salça kalsın. Rengi ve tadı salça verir, yakan pul biberdir.",
+    "Dürüm akıyorsa domatesin suyu fazladır. Ezdikten sonra lavaşı hafif eğ, suyunu tabağa akıt.",
+    "Saklama: Sarılmış dürüm bekleyince ıslanır. Hindiyle sebzeyi kapaklı kapta dolapta 3 gün tut, lavaşa yiyeceğin zaman sar."
   ]
 }

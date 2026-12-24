@@ -1,9 +1,10 @@
 {
   "ad": "Fesleğenli zeytin ezmesi",
-  "ozet": "Kahvaltıya ya da sandviçe, üç dakikada.",
-  "sure": 8,
+  "ozet": "Rondoda çekilen, pütürlü kahvaltılık.",
+  "sure": 10,
   "porsiyon": 8,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -36,9 +37,17 @@
     }
   ],
   "adimlar": [
-    "Zeytinin çekirdeğini çıkar. Tuzluysa 5 dakika suda beklet ve süz.",
-    "Maydanozu ve fesleğeni yıkayıp kurut, biberi iri doğra.",
-    "Hepsini rondoda birkaç kısa basışla parçala. Püre değil, pütürlü kalsın.",
-    "Yağ, limon suyu ve karabiberle karıştır. Tuz ekleme, zeytin yeter. Kapalı kapta buzdolabında 5 gün durur."
+    "Zeytini ayıkla: {zeytin} zeytinin her birini tahtaya koy, geniş bıçağın yanıyla bastır; ezilince çekirdeği kendiliğinden ayrılır. Çekirdekleri sayarak at, rondoda kalan tek çekirdek dişini kırabilir. Çekirdeksiz zeytin aldıysan bu işi atla.",
+    "Tuzunu al: Bir tane tat. Çok tuzluysa zeytinleri soğuk suda 3–4 dakika beklet, süz ve kâğıt havluyla kurula. Kurulamayı atlama; ıslak zeytin ezmeyi sulandırır, yağ da üstünde ayrı durur.",
+    "Yeşillikleri kurut: Zeytin beklerken {maydanoz} maydanozu ve {feslegen} fesleğeni soğuk suda çalkala, bezin arasında kurula. Maydanozun kalın sapını kes. Fesleğenin yalnız yaprağını kullan, sapı acıdır.",
+    "Biberi parçala: {kapya-biber} kapya biberin sapını, çekirdeğini ve beyaz damarını çıkar, 2 cm'lik parçalara doğra. Rondoya biberi ve yeşillikleri koy, 1 saniyelik 4–5 basışla iri iri kıy. Sulu ve lifli oldukları için zeytinden önce girerler.",
+    "Zeytini çek: Zeytini ekle, 5–6 kısa basış daha yap, arada kenarları spatulayla sıyır. 2–3 milimlik parçalar görünmeli. Sürekli çalıştırırsan koyu gri bir macun olur, biberin kırmızısı kaybolur.",
+    "Yağla bağla: Ezmeyi bir kâseye al. {zeytinyagi} zeytinyağını, {limon-suyu} limon suyunu ve {karabiber} karabiberi ekle, çatalla 20 saniye karıştır. Tuz ekleme, zeytin yeter. Kaşıkta toplu durmalı; bir porsiyon, dolu bir yemek kaşığıdır."
+  ],
+  "puf": [
+    "Rondon yoksa hepsini bıçakla kıy. 5 dakika daha uzun sürer ama ezmenin dokusu daha da iyi olur.",
+    "Kâsenin dibinde su biriktiyse biberden gelmiştir. Ezmeyi süzgeçte 2 dakika beklet, sonra yağını kat.",
+    "Yağlı, etli siyah zeytin yumuşak ve tatlı bir ezme verir. Yeşil zeytinle daha ekşi olur; o zaman limonu yarıya indir.",
+    "Saklama: Kapaklı cam kapta dolapta 4–5 gün durur. Her seferinde temiz ve kuru kaşıkla al, yoksa erken küflenir."
   ]
 }

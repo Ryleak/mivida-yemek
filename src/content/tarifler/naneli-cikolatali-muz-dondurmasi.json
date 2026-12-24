@@ -1,9 +1,10 @@
 {
   "ad": "Naneli çikolatalı muz dondurması",
-  "ozet": "Taze nane ve bitter parçacıklı.",
-  "sure": 8,
+  "ozet": "Taze nane ve bitter parçacıklı. Muz 6 saat donar.",
+  "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,9 +25,18 @@
     }
   ],
   "adimlar": [
-    "Muzları dilimleyip önceki geceden dondur. Çikolatayı bıçakla ince kıy.",
-    "Nane yapraklarını saplarından ayır, yoğurtla birlikte rondoda çek; böylece yaprak parçası kalmaz.",
-    "Donmuş muzu ekleyip kremalaşana kadar iki üç dakika çalıştır, arada kenarları sıyır.",
-    "Çikolatayı kaşıkla karıştır, rondoda çekersen rengi bulanır. Bekletmeden ye."
+    "Muzu önceden dondur: En az 6 saat önce, mümkünse bir gece önce {muz} olgun muzu soy, 1,5 cm'lik dilimle. Yağlı kâğıt serili tabağa aralıklı dizip dondur. Dilim iki parmağının arasında ezilmiyorsa hazırdır.",
+    "Çikolatayı kıy: {bitter-cikolata} bitter çikolatayı tahtada, bıçağın ucunu sabit tutup sapını indirip kaldırarak 3–4 milimetrelik parçalara kıy. Daha irisi donunca dişe sert gelir. Elinle uzun tutma, erir; kıyınca dolaba koy.",
+    "Naneyi ince kıy: {nane} taze naneyi yıka, kâğıt havlunun arasında bastırarak kurula, yapraklarını sapından ayır. Yaprakları üst üste koyup rulo yap, önce ince şerit, sonra ters yönden kıy. Az miktar yaprağı rondo yakalayamaz, bütün kalır; bıçakla kıymak bunu önler.",
+    "Muzu dinlendir: Donuk muzu, naneyi ve {yogurt} soğuk yoğurdu rondoya (mutfak robotuna) koy, 3 dakika beklet. Muzun kenarı parlasın, ortası sert kalsın. Yiyeceğin kâseleri de bu sırada dondurucuya koy. Yoğurt bıçağın dönmesini kolaylaştırır, nanenin kokusunu da taşır.",
+    "Çek: 10 kısa basışla kır, sonra 2–3 dakika çalıştır; iki üç kez durdurup kenarları sıyır. Kırıntı önce topaklanır, sonra açık yeşil benekli, parlak ve koyu bir kıvama gelir. Kaşıkta dik duruyorsa dur.",
+    "Çikolatayı elle kat: Bıçağı çıkar, çikolatayı spatulayla alttan üste üç dört kez çevirerek karıştır. Rondoda çekersen çikolata toza döner, dondurma gri kahverengi olur ve çıtırtısı kalmaz.",
+    "Hemen ye: Soğuttuğun kâselere paylaştır, 5 dakika içinde ye. Biraz sert istersen kapaklı kapta 1 saat dondur, sonra sıcak suya batırılmış kaşıkla top al."
+  ],
+  "puf": [
+    "Nane tadı az geldiyse bir dahaki sefere kıydığın naneyi yoğurtla karıştırıp dolapta 30 dakika beklet. Yaprağı artırmak otsu bir tat verir.",
+    "Muz kırıntı hâlinde kalıyorsa çok donuktur. 2 dakika beklet, yeniden çalıştır; yoğurdu artırma, buzlanır.",
+    "Nane ıslak girerse yaprağın suyu donup buz tanesi yapar ve rengi kararır. Kurulamayı bu yüzden atlama.",
+    "Saklama: Dondurucuda 1 hafta durur, nanenin kokusu üç günden sonra azalır. Yemeden 10 dakika önce dolaba al."
   ]
 }

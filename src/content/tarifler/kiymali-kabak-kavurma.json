@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı kabak kavurma",
   "ozet": "Tek tavada kıyma, kabak ve dereotu.",
-  "sure": 19,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Havucu iri rendele, kabağı ince çeyrek ay kes. Dereotunu yıka ve ayır.",
-    "Tavaya yağı sür. Kıymayı geniş yüzeye ince yay. Altı renk alınca spatulayla iri parçalara ayır.",
-    "Havucu ekle ve birkaç dakika karıştır. Tavada boşluk açıp kabağı ilave et.",
-    "Kabağı suyunu salıp hafif yumuşayana kadar pişir. En kalın kıyma parçaları en az 71 °C olsun.",
-    "Ateşten alınca dereotu ekle. Kabağın suyunu fazla bırakmamak için kapağı açık servis et."
+    "Sebzeyi hazırla: {kabak} kabağı yıka, uçlarını kes, soyma. Boyuna dörde böl, yarım santim kalınlığında dilimle; çeyrek ay biçiminde parçalar çıkar. {havuc} havucu soy, rendenin iri yüzüyle rendele. {dereotu} dereotunu yıka, kurula, kalın saplarını atıp kıy.",
+    "Tavayı ısıt: Sebzenin sonuna gelirken 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koyup tabana yay. {yagsiz-kiyma} yağsız kıymayı dolaptan ancak şimdi çıkar. Geniş tava önemli; kabak üst üste binerse kavrulmaz, haşlanır.",
+    "Kıymayı kızart: Kıymayı tavaya ince bir kat yay, ateşi orta-yükseğe çıkar. 3 dakika dokunma. Altı kahverengi olunca spatulayla ufala, 2 dakika daha çevir. Dipteki su uçmalı, pembe yer kalmamalı. Elini sıcak, köpüklü suyla yıka.",
+    "Havucu ekle: Havucu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi kat, 2 dakika çevir. Havuç kabaktan önce girer, çünkü daha geç yumuşar; tatlılığı da kıymanın yağına geçer.",
+    "Kabağı kavur: Kıymayı tavanın kenarına it, kabağı boşalan yere yay. 2 dakika dokunma, sonra hepsini karıştır, 3–4 dakika daha pişir. Kapağı kapatma. Kabağın kenarları saydamlaşıp benek benek kızarmalı, ortası çatala hafif direnmeli.",
+    "Kontrol et: {tuz:1} tuzu şimdi at, bir kez karıştır; erken tuzlanan kabak suyunu bırakır. En iri kıyma parçasını ez, içi pembe olmamalı (71 °C). Dipte su varsa ateşi yükselt, 1 dakikada uçur.",
+    "Dereotuyla bitir: Ocağı kapat, dereotunu serp, karıştır. Ateşte kalan dereotu kararır ve kokusunu yitirir. 1 dakika beklet, tadına bak, tavadan doğrudan tabağa al; sıcak tavada kalırsa kabak yumuşamayı sürdürür."
+  ],
+  "puf": [
+    "Kabak sulu çıktıysa kaşıkla bastırma, ezilip püreye döner. Ateşi yükselt, tavayı sallayarak suyu uçur.",
+    "Kabağın içi iri çekirdekliyse o yumuşak kısmı kaşıkla sıyır; suyun çoğu oradadır.",
+    "Kıyma yağsız olduğu için uzun kavrulunca kum gibi kurur. Pembeliği gider gitmez sebzeye geç.",
+    "Saklama: Kapaklı kapta, 2 saat geçmeden dolaba koy, 2 gün içinde ye. Kapaksız tavada, dumanı tütene kadar ısıt; saldığı su uçsun."
   ]
 }

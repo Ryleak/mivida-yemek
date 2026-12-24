@@ -4,6 +4,7 @@
   "sure": 17,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp, tabağa yay. Dolap soğuğu gitsin diye dışarıda beklet.",
-    "Airfryer'ı 170 derecede 3 dakika ısıt. Küçük bir fırın kabını yağla sil, yumurtaları içine kır.",
-    "Kabı sepete koy, 8-9 dakika pişir. Akı bembeyaz, sarısı katılaşmış olmalı; değilse 2 dakika daha tut.",
-    "Tereyağını pul biberle küçük bir metal kaba koy, kapatılmış sıcak sepette 1 dakika erit.",
-    "Yumurtaları kaşıkla yoğurdun üstüne al, biberli tereyağını gezdir."
+    "Kabı ve airfryer'ı ısıt: Sepete sığan 15–18 cm'lik kenarlı metal ya da seramik kabı boş sepete koy, 170 derecede 4 dakika çalıştır. Yumurta sıcak kaba düşerse altı hemen tutar; soğuk kapta üstü pişerken altı akışkan kalır.",
+    "Yoğurdu hazırla: {yogurt} yoğurdu ilk iş dolaptan çıkar, kâseye al; ılık yumurtanın altında buz gibi kalmasın. {sarimsak} sarımsağı ez, {tuz:1} tuzla birlikte yoğurda kat. Pürüzsüz olana kadar çırp, çukur bir tabağa yay, ortasını kaşıkla hafif çukurlaştır.",
+    "Yumurtaları kır: {yumurta} yumurtayı dolaptan çıkar, teker teker bardağa kırıp bak; kabuk düştüyse şimdi al. Sıcak kabı eldivenle çıkar, içini {zeytinyagi} zeytinyağıyla fırçayla yağla. Yumurtaları yan yana, sarıları birbirine değmeyecek biçimde kaydır.",
+    "Yumurtayı pişir: Kabı sepete geri koy, 170 derecede 8 dakika pişir. Ak bembeyaz ve sıkı olmalı, kabı oynatınca yalnız sarı titremeli. Şeffaf ak kaldıysa 1–2 dakika daha tut. Sarısı da katı olsun istersen toplam 11 dakikayı bul; çocuğa ya da hamileye böyle ver.",
+    "Tereyağını erit: Yumurta kabını çıkar, tezgâhta beklet. {tereyagi} tereyağını ağır, küçük bir metal kaba koy, sepette 170 derecede 1–2 dakika erit. Köpürmeye başlayınca eldivenle çıkar; kahverengiye dönerse acılaşmıştır.",
+    "Biberi yağda aç: {pul-biber} pul biberi sepetin dışında, eriyen tereyağına at ve karıştır. Sıcak yağ 30 saniyede kırmızıya döner, koku verir. Biberi baştan sepete koymamanın nedeni budur; orada kavrulup kararır.",
+    "Tabağı kur: Kaşığı yumurtanın kenarından altına sok, yumurtaları bütün hâlde yoğurdun ortasına al. Kapta su biriktiyse yoğurda akıtma. Biberli tereyağını yumurtaların üstüne gezdir, bekletmeden ye."
+  ],
+  "puf": [
+    "Yoğurt suluysa üstündeki suyu dök, çırpmadan önce karıştırma. Koyu yoğurt yumurtayı taşır, sulu yoğurt tereyağıyla karışıp akar.",
+    "Sarısı yanlışlıkla dağıldıysa sorun değil. Pişmeyi sürdür, yoğurda parçalar hâlinde al; tadı aynıdır.",
+    "Yoğurdu ocakta ya da sepette ısıtmaya kalkma, kesilir. Tezgâhta geçirdiği 15 dakika soğuğunu almaya yeter.",
+    "Çılbır saklanmaz. Sarımsaklı yoğurdu fazla yaparsan kapaklı kapta dolapta 1 gün durur."
   ]
 }

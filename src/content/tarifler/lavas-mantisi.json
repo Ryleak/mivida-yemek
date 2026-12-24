@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra. Tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur. Soğanı ekle, 3 dakika çevir, tuzla.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında olsun.",
-    "Lavaşları kuru tavada ya da fırında 2-3 dakika çıtırlat, lokmalık parçalara kır.",
-    "Lavaşı derin tabağa al, üstüne kıymayı koy, yoğurdu dök.",
-    "Tereyağını küçük tavada erit, naneyi ve istersen pul biberi ekle, köpürünce hemen üstüne gezdir."
+    "Yoğurdu hazırla: {yogurt} yoğurdu dolaptan ilk iş çıkar, derin bir kaba al. {sarimsak} sarımsağı {tuz:1} tuzla ez, yoğurda kat, pürüzsüz olana kadar çırp. Sen öbür işleri yaparken 15 dakika tezgâhta dursun; buz gibi yoğurt yemeği anında soğutur.",
+    "Lavaşı kes: {lavas} lavaşı makasla ya da bıçakla 3 cm'lik karelere kes. Mantı hamurunun yerini bu parçalar tutacak, lokmalık olsunlar.",
+    "Lavaşı çıtırlat: 28 cm'lik yapışmaz tavayı orta ateşte 1–2 dakika ısıt, yağ koyma. Lavaş parçalarını at, 4–5 dakika sürekli karıştır. Renkleri altın sarısına dönmeli, kaşığa çarpınca kuru ses çıkarmalı. Derin tabaklara paylaştır; tavada kalırsa yanar.",
+    "Kıymayı kavur: Aynı tavayı orta-yüksek ateşe al, 1 dakika ısıt. {kiyma} kıymayı dolaptan şimdi çıkar, tavaya yay; kendi yağı yeter. Kaşıkla küçük küçük ufalayarak 5–6 dakika kavur. Önce su salar, sonra suyu uçar ve cızırdamaya başlar; o an pembelik kalmamış olmalı (71 °C).",
+    "Soğanla tamamla: Kıyma kavrulurken {sogan} soğanı yarım santimden küçük doğra, tavaya kat. Ateşi ortaya indir, 3 dakika, soğan şeffaflaşana kadar çevir. {tuz:2} tuz, {karabiber:0.5} karabiber ve {su:45} sıcak su ekle, 1 dakika daha pişir; harç nemli kalsın, kuru kıyma boğazda kalır.",
+    "Naneli yağı yap: Küçük bir tavada {tereyagi} tereyağını orta ateşte 1 dakika erit. Köpürünce ateşten al, {kuru-nane} kuru naneyi at, çevir. Nane sıcak yağda 10 saniyede kokusunu verir; ocakta bırakırsan kararır ve acılaşır.",
+    "Kat kat topla: Kıymayı lavaşların üstüne yay, yoğurdu ortadan dök, naneli yağı en üste gezdir. Yoğurdu ocağa koyma, kesilir. Hemen ye; ilk birkaç dakikada altı çıtır, üstü yumuşaktır."
+  ],
+  "puf": [
+    "Yumuşak mantı seversen lavaşın üstüne kıymadan önce 2–3 kaşık sıcak su gezdir, yarım dakika bekle.",
+    "Tereyağının dibinde kahverengi tortu oluştuysa sorun yok, tadı daha derindir. Siyahlaştıysa dök, yeniden erit.",
+    "Yoğurt çok koyuysa bir iki kaşık suyla aç; kaşıktan şerit gibi akmalı, yoksa lavaşın arasına inmez.",
+    "Saklama: Üç katı ayrı sakla. Kıyma dolapta 3 gün, çıtır lavaş kapaklı kavanozda tezgâhta 2 gün durur. Birleştirilen tabak saklanmaz."
   ]
 }

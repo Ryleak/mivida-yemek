@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Dil peynirini 6 santim boyunda, 1,5 santim kalınlığında çubuklar kes, kurula.",
-    "Yumurtayı kapta çırp. Unu bir tabağa, kekikle karışık galeta ununu başka tabağa yay. Çubukları una, yumurtaya, galetaya bula; sonra bir kez daha yumurta ve galetadan geçir.",
-    "Tavada yağı orta ateşte 2 dakika ısıt. Çubukları aralıklı diz, toplam 4 dakika, dört yüzü kızarana kadar çevir. Peynir sızmaya başlarsa hemen al.",
-    "Kağıt havluya koy. Domates sosunu silinmiş tavada 1 dakika ısıt, çubukları batırarak ye. Peynir tuzludur, ayrıca tuz atma."
+    "Peyniri kes: {dil-peyniri} dil peynirini dolaptan son anda çıkar; soğuk peynir tavada geç akar. 6 cm boyunda, 1,5 cm kalınlığında çubuklar kes, yaklaşık 12 tane çıkar. Kâğıt havluyla kurula, ıslak yere un topak olarak yapışır.",
+    "Üç kabı diz: Birinci tabağa {un} unu yay. İkinci, derin tabakta {yumurta} yumurtayı {su:15} suyla çatalla çırp. Üçüncü tabakta {galeta-unu} galeta ununu {kekik} kekikle karıştır. Tuz koyma, peynir tuzludur.",
+    "İki kat kapla: Çubuğu una bula, silkele, yumurtaya batır, galetada yuvarla. Sonra yumurtadan ve galetadan bir kez daha geçir. Kısa uçları da kapat, peynir en çok oradan sızar. Bir elinle kuruya, ötekiyle yumurtaya dokunursan parmakların kaplanmaz.",
+    "Yağı ısıt: Son çubukları kaplarken 26 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt, {aycicek-yagi} ayçiçek yağını koy, 1 dakika daha bekle. Bir kırıntı at; çevresinde hemen kabarcık çıkıyorsa hazırdır. Duman çıkarsa tavayı ocaktan çek.",
+    "Dört yüzünü kızart: Çubukları aralıklı diz. Her yüzünü yaklaşık 1 dakika, toplam 4–5 dakika, maşayla çevirerek kızart. Kaplama altın rengi ve sert olsun. Bir yerden peynir sızarsa o çubuğu hemen al, ötekiler devam etsin.",
+    "Yağını süz: Çubukları kâğıt havlu serili tabağa al, 1 dakika beklet. Üst üste koyma, buhar kaplamayı yumuşatır. İçi çok sıcaktır; hemen ısırırsan ağzını yakar.",
+    "Sosu ısıt, batır: Tavayı kâğıt havluyla sil, {domates-sosu} domates sosunu dök, kısık ateşte 1 dakika karıştır, kenarı fokurdasın. Küçük bir kâseye al. Çubukları peynir uzarken, sosa batırarak ye."
+  ],
+  "puf": [
+    "Çubuklar kaplandıktan sonra buzlukta 15 dakika bekleyebilirse sızma riski iyice azalır. Vaktin yoksa iki kat kaplama tek başına da tutar.",
+    "Yağ ılıkken konan çubuk yağı çeker ve peynir kabuk oluşmadan erir. Kırıntı denemesini atlama.",
+    "Ortada açılan delik kapanmaz. Sızan peyniri spatulayla toplayıp al, tavada kalırsa yanar ve ötekilere yapışır.",
+    "Bekletince lastikleşir, o yüzden yiyeceğin kadarını kızart. Kaplanmış ama kızarmamış çubuk kapaklı kapta dolapta 1 gün durur."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu soğuk ayran çorbası",
   "ozet": "Yaz öğlesi için naneli, serin çorba.",
-  "sure": 10,
+  "sure": 12,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Konserve nohudu süz, akan suda durula. Salatalığı küçük küpler halinde doğra.",
-    "Yoğurdu derin kapta çırp. 200 mililitre çok soğuk suyu azar azar ekle, topaksız ve içilecek kıvamda olsun.",
-    "Nohudu, salatalığı, kıyılmış dereotunu ve nanenin yarısını kat, tuzunu ayarla.",
-    "Zeytinyağını pul biberle karıştır. Çorbayı kaselere bölüştür, yağı damlat, kalan naneyi serp.",
-    "Hemen ye; bekleyecekse kapağını kapatıp dolaba koy, servisten önce karıştır."
+    "Yağı biberle beklet: Küçük bir kâsede {zeytinyagi} zeytinyağını {pul-biber} pul biberle karıştır, kenara koy. Yağ ısınmadığı için rengi ve acısı yavaş geçer; sen çorbayı kurana kadar turuncuya döner.",
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süzgece dök (yazan miktar süzülmüş hâlidir), soğuk suyun altında köpüğü bitene kadar 30 saniye durula. Süzgeci salla, 2 dakika süzülsün. Bir taneyi parmağınla ez; ezilmiyorsa sert kalmıştır, soğuk çorbada yumuşamaz, başka kutu kullan.",
+    "Salatalığı doğra: {salatalik} salatalığı yıka, uçlarını kes, acı olup olmadığına bak. Kabuğuyla yarım santimlik küp doğra. Kaşığa nohutla birlikte sığacak boyda olsun. Rendeleme; suyunu salar, çorba incelir.",
+    "Otları kıy: {dereotu} dereotunu ve {nane} taze naneyi yıka, kurula. Nanenin yapraklarını sapından ayır. İkisini ayrı ayrı ince kıy, nanenin üçte birini üstüne serpmek için ayır.",
+    "Ayranı çırp: {yogurt} yoğurdu dolaptan çıkar, derin bir kapta tek başına 1 dakika çırp. Topak kalmayınca {su:200} buz gibi soğuk suyu üç seferde ekle, her seferinde çırp. Suyu birden dökersen yoğurt topak topak kalır. Kıvamı içilen ayrandan biraz koyu olmalı.",
+    "Birleştir: Nohudu, salatalığı, dereotunu, kalan naneyi ve {tuz:2} tuzu kat, kaşıkla karıştır. 2 dakika bekle, sonra tat; tuz soğukta geç duyulur. Koyuysa 2 yemek kaşığı soğuk su ekle, suluysa 1 kaşık nohudu ezip karıştır.",
+    "Kâselere paylaştır: Kepçeyi dibe indirerek doldur, nohut dipte kalır. Biberli yağı kaşıkla halka halka gezdir, ayırdığın naneyi serp. Pişmediği için beklemesine gerek yok, soğukken hemen ye."
+  ],
+  "puf": [
+    "Yoğurdu, nohudu ve suyu önceden dolapta tutarsan çorba buz istemez. Buz eridikçe ayranı sulandırır, tuzu da azalır.",
+    "Tuz az yazıldı, çünkü konserve nohut durulansa da tuzlu kalır. Evde haşladığın tuzsuz nohutla yapıyorsan bir tutam daha gerekir.",
+    "Yoğurt çok ekşiyse çorba keskin olur. Suyu 2–3 yemek kaşığı artır, tuzuna yeniden bak.",
+    "Saklama: Yağı ve naneyi koymadan, kapaklı kapta dolapta 1 gün durur. Salatalık su salar; yemeden önce karıştır, tuzunu tamamla."
   ]
 }

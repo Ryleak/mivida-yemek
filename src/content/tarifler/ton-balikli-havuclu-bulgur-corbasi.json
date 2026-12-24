@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "corba",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Havucu ve kabağı rendenin kalın tarafıyla rendele.",
-    "Tencerede salçayı bir dakika kokusu çıkana dek çevir. Sebzeyi, bulguru ve 350 ml kaynar suyu ekle; kapağı aralık 10-12 dakika, bulgur yumuşayana kadar pişir.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Naneyi ve limon suyunu ekleyip ocağı kapat. Ton balığını kâseye koy, çorbayı üstüne dök."
+    "Balığı süzmeye bırak: Su ısıtıcıda yarım litre su kaynat. {ton-baligi} ton balığını süzgece al; ağırlık süzülmüş balık içindir. Kaşığın sırtıyla bastırıp suyunu ya da yağını akıt, sen öbür işleri yaparken süzülmeye devam etsin.",
+    "Sebzeyi rendele: {havuc} havucu soy, {kabak} kabağı yıka ve uçlarını kes. İkisini de rendenin iri gözünden geçir. Rende hâli önemli: doğranmış havuç 15 dakikada yumuşamaz, rendelenmişi bulgurla aynı anda pişer.",
+    "Salçayı yağda aç: 2 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. {domates-salcasi} domates salçasını ekle, kaşıkla ezerek 1 dakika çevir. Yağ kırmızıya döner, çiğ salça kokusu gider.",
+    "Çorbayı pişir: Havucu, kabağı ve {ince-bulgur} ince bulguru tencereye al. {su:400} kaynar suyu ve {tuz:2} tuzu ekle, karıştır. Kaynayınca ateşi orta-kısığa al, kapağı aralık bırak, 8–9 dakika pişir. Bir kez dipten karıştır. Bulgur şişip yumuşamalı, havuç dişe direnmemeli.",
+    "Balığı tatlandır: Çorba pişerken ton balığını yiyeceğin kâseye koy, çatalla 2 cm'lik parçalara ayır. {limon-suyu:10} limon suyu ve {karabiber} karabiberle bir iki kez çevir. Ezme; ufalanan balık çorbada dağılıp suyu bulandırır.",
+    "Naneyle bitir: Ocağı kapat. {kuru-nane} kuru naneyi avucunda ovarak çorbaya serp, {limon-suyu:8} limon suyunu kat. Tadına bak; ton balığı tuzlu olduğu için tuzu artırmadan önce balıkla birlikte tat.",
+    "Balığın üstüne dök: Çorbayı ton balığının üstüne boşalt, 1 dakika bekle. Balık pişmiş geldiği için bu sıcaklık ona yeter. Çorba koyu geldiyse 3–4 kaşık kaynar su ekle, dipten bir kez karıştırıp ye."
+  ],
+  "puf": [
+    "Ton balığını tencerede kaynatma. Lifleri kurur, kokusu ağırlaşır ve bütün çorbaya yayılır.",
+    "Yağda ton kullanıyorsan iyi süz; kutunun yağı kaşıkladığın çorbaya eklenir ve üstünde katman yapar.",
+    "Bulgur dibe çöküp tutabilir. Kaynadıktan sonraki ilk 2 dakikada bir kez karıştırırsan taneler birbirinden ayrılır.",
+    "Artan çorba dolapta 2 gün durur. Balığı ayrı, kapaklı kapta sakla; çorbayı sıcak suyla açıp dumanı tütene kadar ısıt, üstüne dök."
   ]
 }

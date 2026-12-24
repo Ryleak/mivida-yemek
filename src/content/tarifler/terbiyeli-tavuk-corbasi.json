@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 1,5 litre soğuk su ve tuzla kaynat, köpüğünü al, kısık ateşte 25 dakika haşla.",
-    "Tavuğu çıkar, ortasından kes: içi bembeyaz olmalı. Didikle, suyu süz, tencereye geri koy.",
-    "Bir kasede yoğurt, un, yumurta ve limonun suyunu topaksız çırp.",
-    "Çorbadan 2 kepçe sıcak suyu azar azar, sürekli çırparak terbiyeye ekle; yumurta pişip kesilmesin diye ılıştırırsın.",
-    "Ateşi kıs, terbiyeyi çorbaya ince ince dökerken sürekli karıştır.",
-    "Tavuğu ekle, karıştırarak bir taşım kaynat, ocağı kapat. Karabiberle ye."
+    "Tavuğu suya koy: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama. 4 litrelik tencereye bütün olarak al, {su:1500} soğuk suyu dök. Orta-yüksek ateşte 9–10 dakikada kaynar. Bütün parça suya tadını yavaş verir, eti de kurumaz. Elini sıcak, köpüklü suyla yıka.",
+    "Köpüğünü al, kısık pişir: Kaynarken çıkan gri köpüğü kaşıkla topla. {tuz:8} tuzu at, ateşi kıs, kapağı aralık bırak. 16–18 dakika pişir. Yüzeyde tek tük kabarcık görünsün; fokurdayan suda göğüs lif lif sertleşir.",
+    "Terbiyeyi çırp: Tavuk pişerken {yumurta} yumurtayı ve {yogurt} yoğurdu dolaptan çıkar, derin bir kâseye koy. {limon} limonun suyunu çekirdeksiz sık, ekle. {un} unu serp, çırpma teliyle 1 dakika, hiç topak kalmayana kadar çırp. Kâseyi ocağın yanında tut, soğukluğu gitsin.",
+    "Tavuğu kontrol et, didikle: Göğsü çıkar, en kalın yerinden kes. İçi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse tencereye koyup 3 dakika daha pişir. Tabakta 3 dakika beklet, iki çatalla ince liflere ayır. Suda tortu kaldıysa suyu ince süzgeçten geçirip tencereye geri al.",
+    "Terbiyeyi ılıt: Tencerenin altını kısığa al. İki kepçe sıcak suyu terbiyeye çok ince akıtarak kat, öteki elinle durmadan çırp. Kâsenin dışı elini ısıtmalı. Bu adım yumurtanın sıcağa alışmasını sağlar; atlarsan çorbada pıhtı olur.",
+    "Çorbaya kat: Ilıyan terbiyeyi tencereye ip gibi dökerken çorbayı tek yöne karıştır. Ateşi ortaya aç, 4–5 dakikada hafifçe kaynasın; o ana kadar kaşığı bırakma. İlk kabarcıklar çıkınca ateşi kıs, 3 dakika daha pişir ki unun çiğ tadı gitsin.",
+    "Tavuğu ekle, bitir: Didiklenen tavuğu koy, 1 dakika ısıt, ocağı kapat. Çorba kaşığın sırtını ince bir örtü gibi kaplamalı. Koyuysa yarım çay bardağı sıcak su kat, suluysa 2 dakika daha karıştır. Ekşisine ve tuzuna bak, {karabiber:1} karabiberi serp, dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Çorba kesilip pütürlendiyse ocaktan al, tavuk girmeden el blenderıyla 20 saniye çek. Görüntüsü toparlanır, tadı bozulmaz.",
+    "Kesilmenin iki nedeni vardır: terbiye ılıtılmamıştır ya da çorba yüksek ateşte kaynamıştır. Un korur ama tek başına yetmez.",
+    "Tencerenin kapağını terbiye girdikten sonra kapatma. Isı birikir, çorba sen görmeden taşar ve kesilir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kısık ateşte sürekli karıştırarak dumanı tütene kadar ısıt, fokurdatma."
   ]
 }

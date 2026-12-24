@@ -1,9 +1,10 @@
 {
   "ad": "Tarçınlı karanfilli limonlu su",
   "ozet": "Baharat kokulu, sıcak ya da soğuk.",
-  "sure": 10,
+  "sure": 15,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,17 @@
     }
   ],
   "adimlar": [
-    "Suyu tarçın ve karanfille küçük tencerede kaynat. Çubuk tarçın kullanırsan su berrak kalır.",
-    "Ateşi kısıp 5 dakika demle, sonra ocağı kapat.",
-    "Yıkanmış limonu dilimle, naneyle birlikte ekle. 3 dakika beklet, süz.",
-    "Sıcak iç ya da soğutup sürahiye al. Buzdolabında bir gün durur. Şekersizdir; istersen bardağına biraz bal kat."
+    "Suyu kaynat: {su} suyu orta boy bir tencereye koy, kapağını kapat, yüksek ateşte kaynat. 6–7 dakika sürer; ısıtıcıda kaynatırsan 3–4 dakikaya iner. Baharatı soğuk suya atma, uzun kaynayan karanfil acılaşır.",
+    "Limonu ve naneyi hazırla: Su ısınırken {limon} limonu ılık su altında ovarak yıka; dilimleri kabuğuyla kullanacaksın. 3–4 milimetre kalınlığında halkalar kes, çekirdeklerini bıçağın ucuyla çıkar. {nane} taze naneyi yıka, suyunu silkele, yapraklarını saplarından ayır.",
+    "Baharatı demle: Su kaynayınca ateşi kısığa al. {karanfil} karanfili ve {tarcin} tarçını ekle, kaşıkla karıştır. Toz tarçın yüzeyde topaklanır, kaşığın sırtıyla bastırıp ıslat. Kapağı aralık, 5 dakika hafifçe kıpırdayarak pişsin; su açık kahverengiye döner.",
+    "Ocağı kapat, limonu ekle: Tencereyi ocaktan al, 1 dakika bekle. Limon dilimlerini ve nane yapraklarını at, kaşıkla suya batır. Kapağı kapat, 3 dakika demle. Limon kaynarsa kabuğundaki beyaz kısım suyu acılaştırır, nane de kararır.",
+    "İnce süz: Süzgecin içine temiz bir tülbent ya da kâğıt filtre ser, içeceği sürahiye yavaşça süz. Dipteki son parmak kadar suyu dökme; tarçının tortusu oradadır. Limonları sıkma, acısı karışır.",
+    "Sıcak ya da soğuk iç: Sıcak içeceksen dört bardağa hemen paylaştır, elini yakmasın diye kulplu bardak seç. Soğuk içeceksen tezgâhta 30–40 dakika ılıt, sonra dolaba koy. Bardağa almadan önce karıştır, kalan ince tortu dibe iner."
+  ],
+  "puf": [
+    "Çubuk tarçının varsa toz yerine 1 küçük çubuk kullan. Tortu bırakmaz, su berrak kalır.",
+    "Tadı keskin geldiyse karanfil fazla demlenmiştir. Bardağa yarı yarıya sıcak su ekleyerek aç.",
+    "Toz tarçın bekledikçe suyu kayganlaştırır ve dibe çöker. Bu yüzden içeceği sıcakken süz, tortuyla bekletme.",
+    "Saklama: Limonu ve naneyi içinde bırakma. Süzülmüş hâliyle kapaklı sürahide dolapta 1 gün durur."
   ]
 }

@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Kıymayı fazla yoğurmadan tuzla, 1,5 santim kalınlıkta 2 geniş burger yap, ortasına parmağınla çukur bas.",
-    "Tel ızgarayı tepsinin üstüne koy, burgerleri yerleştir. 7 dakika pişir, çevir, 6 dakika daha tut.",
-    "Ortası pembe kalmadığında cheddarı koy, 1 dakika erit. Ekmekleri aynı anda fırında ısıt.",
-    "Hardal ve ketçap sür. Marul, domates, soğan ve burgeri dizip kapat."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye getir (fanlıda 210), 10–12 dakika ısınsın. Rafı ortanın bir üstüne tak. Tepsiye folyo ser, üstüne tel ızgarayı koy; yağ alta damlar, burger yağının içinde haşlanmaz.",
+    "Burgerleri biçimlendir: {kiyma} kıymayı dolaptan şimdi çıkar, yoğurma. İkiye böl, her parçayı elinle hafifçe toplayıp 1,5 cm kalınlığında, 12 cm eninde yuvarlak yap. Pişince küçülür, bu yüzden ekmekten 2 cm geniş olsun. Ortasına parmağınla sığ bir çukur bas, yoksa top gibi kabarır. Elini sıcak, köpüklü suyla yıka.",
+    "Dışını tuzla: Burgerlerin iki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp, hemen tele yerleştir. Tuzu içine karıştırıp yoğurursan burger sıkı, köfte gibi olur.",
+    "İlk yüzü pişir: 7 dakika pişir. Üstü grileşir, kenarlarında yağ köpürür. O sırada {marul} marulu yıka, kurula. {domates} domatesi yarım santim halka kes, kâğıt havluya koy. {kirmizi-sogan} kırmızı soğanı ince halka doğra.",
+    "Çevir ve kontrol et: Burgerleri geniş spatulayla çevir, 6 dakika daha pişir. Birini yandan ortasına kadar kes; pembelik kalmamalı, suyu berrak akmalı (71 °C). Kıymada biftek gibi pembe bırakılmaz. Pembeyse 2 dakika daha tut.",
+    "Peyniri erit: {cheddar} cheddarı burgerlerin üstüne koy. {hamburger-ekmegi} hamburger ekmeğini yatay ikiye kes, kesik yüzü üste gelecek biçimde telin boş yerine diz. 1–2 dakika, peynir kenarlardan sarkana, ekmek hafif kızarana kadar tut. Çıkar, burgerleri telde 2 dakika dinlendir; suyu ekmeğe akmaz.",
+    "Burgeri kur: Ekmeklerin alt parçasına {hardal} hardalı, üst parçasına {ketcap} ketçabı sür. Alta marulu koy, ıslaklığı o keser. Üstüne burgeri, domatesi ve soğanı diz, kapat. Elinle hafifçe bastır ve beklemeden ye."
+  ],
+  "puf": [
+    "Yağsız kıyma bu burgerde kurur. Yüzde 15–20 yağlı dana kıyma iste; yağın çoğu zaten tepsiye damlar.",
+    "Pişerken üstüne spatulayla bastırma; akan şey suyudur, burger kuru kalır.",
+    "Ekmek fırında 2 dakikadan uzun kalırsa gevrekleşir ve ısırınca kırılır. Tel doluysa ekmeği burgerler dinlenirken kapalı fırında ısıt.",
+    "Çiğ burgerleri aralarına pişirme kâğıdı koyup 2 ay dondurabilirsin. Bir gece dolapta çöz, pişireceğin an tuzla."
   ]
 }

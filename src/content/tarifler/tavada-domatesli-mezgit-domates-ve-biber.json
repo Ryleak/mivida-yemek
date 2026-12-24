@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Balığı bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Balığı koy, 4 dakika oynatma. Geniş spatulayla bir kez çevirip 8 dakikaya tamamla. Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Balığı geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti çözdür, kurula: {mezgit} mezgit filetosunu bir gece önceden dondurucudan dolaba al; unuttuysan kapalı poşetle soğuk suda 30 dakikada çözülür, bu süre tarife dahil değildir. Yıkama. Kâğıt havlu bastırıp suyunu al, yoksa sosu sulandırır. Kılçığını yokla, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Sos hazır olana kadar dolapta tut. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {domates} domatesi rendele, kabuğu elinde kalınca at. {biber} yeşil biberin sapını ve çekirdeğini çıkar, yarım santim genişliğinde halka kes; ince halka balıkla aynı sürede yumuşar.",
+    "Biberi yumuşat: 26 cm'lik, kapağı olan yapışmaz tavayı orta ateşte 1–2 dakika ısıt. {zeytinyagi} zeytinyağını ve biberi koy, 3 dakika, rengi solup kenarları yumuşayana kadar çevir.",
+    "Sosu kur: {domates-salcasi} domates salçasını ekle, 1 dakika ezerek kavur. Domatesi, {kekik} kekiği, {karabiber:0.5} karabiberi ve {su:60} sıcak suyu kat, karıştır. Kapağı açık, 5 dakika, hafif fokurdayarak pişir. Çiğ domates kokusu gitmeli, ama sos hâlâ akışkan olmalı; balık onun buharında pişecek.",
+    "Balığı sosa yatır: Ateşi kısık-ortaya indir. Filetoyu 2–3 iri parçaya böl, sosun içine tek kat yerleştir, üstlerine birer kaşık sos gezdir. Kapağı kapat, 5–6 dakika pişir. Karıştırma ve çevirme, mezgit hemen dağılır; sosu oynatmak istersen tavayı sapından hafifçe salla.",
+    "Piştiğini anla: En kalın parçaya çatal bastır. İçi mat beyazsa ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Saydam yer görürsen kapağı kapatıp 1–2 dakika daha ver.",
+    "Kıvamı ayarla, tabakla: Balık suyunu saldıysa parçaları spatulayla tabağa al, sosu açıkta 1–2 dakika kaynatıp koyulaştır. Tadına bak, salça tuzlu olduğu için tuzu en son düşün. Sosu balığın üstüne ve yanına kaşıkla, çukur tabakta sıcak ye."
+  ],
+  "puf": [
+    "Mezgit yağsız ve kırılgan bir balıktır. Sosun içinde kapalı pişince hem parçalanmaz hem kurumaz.",
+    "Sos sert kaynıyorsa balık lif lif ayrılır. Yüzeyde tek tük kabarcık yeter, fazlaysa ateşi kıs.",
+    "Kış domatesi ekşi olursa sosu 2–3 dakika daha pişir, kapağı balığı koyana kadar açık tut; uzun kaynayan domates tatlanır.",
+    "Saklama: Sosuyla birlikte kapaklı kapta dolapta 1 gün durur. Kapağı kapalı, kısık ateşte karıştırmadan, dumanı tütene kadar ısıt."
   ]
 }

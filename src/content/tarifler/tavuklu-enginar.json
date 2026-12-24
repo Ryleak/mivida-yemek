@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu enginar",
   "ozet": "Donuk enginarla, limonlu.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kusbasi",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu kurula, geniş tencerede yağla 5 dakika kızart. Küp havucu ekle, 2 dakika çevir.",
-    "Unu limon suyu ve 1,5 su bardağı ılık suyla topaksız aç, tencereye dök, tuzla.",
-    "Enginarları donuk halde yerleştir, kapağı kapat, kısık ateşte 18 dakika pişir.",
-    "Bezelyeyi ekle, 5 dakika daha tut. Enginara bıçak kolay girmeli, tavuk beyaz olmalı. Dereotuyla ye."
+    "Sebzeyi hazırla: {havuc} havucu soy, 1 cm'lik küp doğra. {dereotu} dereotunu yıka, kurula, kalın saplarını atıp ince kıy. {donuk-enginar} donuk enginarı ve {bezelye} bezelyeyi buzlukta tut; çözdürürsen enginar su salar ve dağılır.",
+    "Terbiyeyi aç: Bir kâseye {un} unu ve {limon-suyu:15} limon suyunu koy, çatalla pürüzsüz bir bulamaç yap. {su:300} soğuk suyu azar azar dökerek çırp. Un sıcak suya girerse topaklanır, bu yüzden su soğuk olmalı. Kenarda beklet.",
+    "Tavuğu kurula: {tavuk-kusbasi} tavuk kuşbaşını dolaptan pişireceğin anda çıkar, yıkama. Kâğıt havluyla kurula, 3 cm'den iri parça varsa ikiye böl ki hepsi aynı anda pişsin. Çiğ tavuğun değdiği yeri ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 26–28 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma, çevirip 2 dakika daha tut. Uçuk altın rengi yeter; bu açık renkli bir yemektir, koyu kızartma.",
+    "Havucu ekle: Ateşi ortaya indir, havucu kat, 2 dakika çevir. Havuç enginardan geç yumuşadığı için önce girer.",
+    "Enginarı yerleştir: Terbiyeyi bir kez daha karıştır, tencereye dök, {tuz:5} tuzu ekle. Sos kaynayıp hafif koyulaşana kadar 2 dakika karıştır. Donuk enginarı tek kat diz, üstlerine kaşıkla sos gezdir. Yeniden kaynaması 3–4 dakika sürer.",
+    "Kapalı pişir: Kaynayınca ateşi kısığa al, kapağı kapat, 12 dakika pişir. Bezelyeyi serp, kapağı kapatıp 6 dakika daha tut. Bıçağın ucu enginarın ortasına dirençsiz girmeli. En iri tavuğu kes; içi beyaz, suyu berrak olmalı (74 °C).",
+    "Limonla bitir: Ocağı kapat, {limon-suyu:10} limon suyunu gezdir, 2 dakika kapaklı beklet. Sos suluysa kapağı açıp 2 dakika kaynat, koyuysa 2 kaşık sıcak su kat. Enginarı tabağa çukuru üste gelecek biçimde koy, tavuğu ve sebzeyi üstüne kaşıkla, dereotunu serp."
+  ],
+  "puf": [
+    "Enginar havayla ve metalle kararır. Limonlu terbiye bunu önler; yemeği döküm ya da alüminyum tencerede değil, çelik ya da kaplamalı tencerede yap.",
+    "Limonun bir kısmını sona saklamanın nedeni kokusudur. Baştan giren limon kaynarken uçar, yalnız ekşiliği kalır.",
+    "Enginarı pişerken karıştırma, kalpler dağılır. Tencereyi kulplarından tutup hafifçe sallaman yeter.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

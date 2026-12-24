@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Biberi şerit, domatesi dilim kes. Yağla karıştırıp tepsiye yay.",
-    "Kemiksiz, derisiz butları aç, kalın yerlerini yarıp 1,5 santime getir. Salçayı iki yüzüne ince sür, sebzenin üstüne koy.",
-    "Etin değdiği tahtayı ve elini sıcak köpüklü suyla yıka. Tepsiyi 14 dakika fırında tut.",
-    "Tulumu ufala, dövülmüş ceviz ve pul biberle karıştır. Tulum tuzludur, başka tuz atma. Karışımı etlerin üstüne bastır.",
-    "5-6 dakika daha, kabuk kızarana kadar pişir. En kalın butu kes, içi pembe olmamalı."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200); 12 dakikada ısınır. Butların yan yana, aralıklı sığacağı kenarlı bir tepsi çıkar.",
+    "Sebzeyi yay: {dolmalik-biber} dolmalık biberi yıka, sapını ve çekirdeğini çıkar, 1 cm eninde şeritler kes. {domates} domatesi yarım santim kalınlığında dilimle. Tepside {zeytinyagi} zeytinyağı ve {tuz:1} tuzla karıştır, tek kat yay. Domatesin suyu etin altını nemli tutar.",
+    "Budu düzle: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Tahtaya aç. Kalın yerlerini yarım kalınlığa kadar yarıp yana kapat; et her yerde 1,5 cm olsun. Sarı yağlarını kes.",
+    "Salçayı sür: {biber-salcasi} biber salçasını {karabiber:0.5} karabiberle karıştır, etin iki yüzüne ince bir kat sür. Salça ve tulum tuzludur, ete tuz atma. Butları sebzenin üstüne düz ser, uçlarını altına kıvırma. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Bekletmen gerekmez.",
+    "Önce eti pişir: Orta rafta 13 dakika pişir. Etin üstü kurumuş, salçası koyulaşmış olmalı. Peynir şimdiden konursa et pişene kadar yanar, o yüzden sonra girecek.",
+    "Kabuğu hazırla: Bu sırada {ceviz} cevizi poşete koyup tava tabanıyla ez; toz değil, 3–4 mm'lik kırık kalsın. {tulum-peyniri} tulum peynirini parmağınla ufala. İkisini {pul-biber} pul biberle karıştır; avucunda sıkınca bir arada durmalı.",
+    "Kabukla bitir: Tepsiyi çıkar, karışımı butların üstüne kaşığın sırtıyla bastır. 5 dakika daha pişir; peynir yumuşayıp altın rengi olmalı, ceviz kokmalı. En kalın budu kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse üstüne folyo ört, 3 dakika daha tut. Kabuğu dağıtmamak için geniş spatulayla, altındaki sebzeyle birlikte tabağa al."
+  ],
+  "puf": [
+    "Ceviz çabuk yanar ve acılaşır. Son 5 dakikada fırının başında kal; kenarı kararmaya başlarsa hemen çıkar.",
+    "Kabuk kayıyorsa etin üstü sulu kalmıştır. Peyniri koymadan önce yüzeyi kâğıt havluya hafifçe dokundurarak kurula.",
+    "Tulumun tuzu markasına göre çok değişir. Çok tuzluysa sebzeye koyduğun tuzu atla.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında 10 dakikada, ortası dumanı tütecek kadar ısıt; mikrodalgada kabuk yumuşar."
   ]
 }

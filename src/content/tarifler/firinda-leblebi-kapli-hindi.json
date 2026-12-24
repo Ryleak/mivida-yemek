@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Leblebiyi robotta ya da poşette iri kırıntı olana kadar ez; paprika, soğan tozu ve tuzla karıştır.",
-    "Hindiyi 1 santim kalınlıkta, 2 santim enli çubuklara kes. Önce yoğurda, sonra leblebiye bula, bastır.",
-    "Kağıt serili tepsiye aralıklı diz, yağı üstlerine damlat. Kapları, tahtayı ve ellerini sıcak köpüklü suyla yıka.",
-    "8 dakika pişir, çevir, 5-6 dakika daha tut. Bir çubuğu ortadan böl, pembelik kalmamalı.",
-    "Marulu ve domatesi doğra, tuzla. Çıtırlar yumuşamadan yanına koy."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya koy. 12–15 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Leblebiyi kır: {leblebi} leblebiyi rondoda kısa kısa çalıştır ya da kalın poşette merdaneyle ez. En irisi 2–3 milimetre olsun; toz olursa yoğurdu emip hamurlaşır, iri kalırsa hindiye tutunmaz. Geniş tabakta {tatli-paprika} tatlı paprika ve {sogan-tozu} soğan tozuyla karıştır.",
+    "Hindiyi çubuk kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla her yüzünü kurula. Çizgilerine dik yönde 1 cm kalınlığında, 2 cm eninde çubuklar kes. Kalınlık eşit olsun, ince olanlar erken kurur.",
+    "Kapla: Bir kapta {yogurt} yoğurdu {tuz:3} tuzla karıştır. Çubukları at, ince bir film gibi kaplansın. Tek tek al, fazlasını sıyır, leblebiye yatırıp her yüzünden bastır. Tepsiye aralarında 1 cm boşlukla diz. Kapları, tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Yağla ve pişir: {zeytinyagi} zeytinyağını çay kaşığıyla çubukların üstüne damlat, her birine değsin. Isınan fırında 7 dakika pişir. Üstteki kırıntı koyulaşmaya başlar, alttaki kâğıda yapışmaz.",
+    "Çevir, bitir: Çubukları maşayla nazikçe çevir, 5–6 dakika daha pişir. Kaplama kuru ve altın kahverengi olmalı. Leblebi zaten kavrulmuştur; koyu kahverengiye dönerse acılaşır, bu renkten önce al.",
+    "Salatayı hazırla: Hindi fırındayken {marul} marulu yaprak yaprak yıka, süz, kurula, 2 cm eninde şeritler kes. {domates} domatesi 1,5 cm'lik küpler doğra. Temiz tahta ve bıçak kullan. {tuz:0.5} tuzu tam yerken serp; erken tuzlanan domates marulu sular.",
+    "Kontrol et, tabağa al: En kalın çubuğu ortadan böl; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Çubukları tel ızgarada 1 dakika beklet. Salatayı tabağın bir yanına, çubukları öteki yanına koy; ıslak marula değen kaplama yumuşar."
+  ],
+  "puf": [
+    "Tuzsuz leblebi al. Tuzlu türdense yoğurttaki tuzu yarıya indir, yoksa kabuk yenmeyecek kadar tuzlu olur.",
+    "Kaplama tepside kalıyorsa erken çevirmişsindir. Bir dakika bekle; alt kabuk sertleşince çubuk kendiliğinden bırakır.",
+    "Kaplanmış çiğ çubukları tezgâhta bekletme, leblebi yoğurdun suyunu çeker. Fırın ısınmadıysa tepsiyi dolapta tut.",
+    "Saklama: Hindiyi salatadan ayrı, kapaklı kapta dolapta 3 gün tut. 200 derece fırında 6–7 dakika, dumanı tütene kadar ısıt; kabuk yeniden çıtırlaşır."
   ]
 }

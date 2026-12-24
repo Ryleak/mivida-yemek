@@ -1,6 +1,6 @@
 {
   "ad": "Airfryer baget",
-  "ozet": "Derisi çıtır, yağsız.",
+  "ozet": "Derisi çıtır, bir tatlı kaşığı yağla.",
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
@@ -25,9 +25,18 @@
     }
   ],
   "adimlar": [
-    "Bagetleri kâğıt havluyla çok iyi kurula. Kabartma tozu deriyi çıtırlatır; baharat ve tuzla karıştırıp üstüne ov.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Bagetleri aralıklı diz, yağı fırçayla sür.",
-    "12 dakika pişir, çevir, 12 dakika daha pişir.",
-    "Kemiğe kadar kes: akan su berrak olmalı, et kemiğe yapışık kalmamalı. Değilse 4 dakika daha tut."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Bagetleri bu sırada hazırlarsan ikisi aynı anda biter.",
+    "Bagetleri kurula: {tavuk-baget} tavuk bagetini dolaptan şimdi çıkar, yıkama. Kâğıt havluyla her yanını sil, derinin altına giren suyu da elinle sıvazlayıp al. Et kemiğe yakın yerde en kalındır; orada derinin üstünden kemiğe kadar birer kesik at, ısı içeri daha çabuk girer.",
+    "Baharatla ov: Küçük bir kapta {kabartma-tozu} kabartma tozunu, {tavuk-baharati} tavuk baharatını ve {tuz:4} tuzu topak kalmayana kadar karıştır. Bagetlere serp, 1 dakika ov. Kabartma tozu deriyi kurutur ve pürüzlü yapar, çıtırlık oradan gelir. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Yağla, diz: {zeytinyagi} zeytinyağını avucuna alıp bagetlerin üstüne ince bir tabaka hâlinde sür; kuru kalan baharatı fan uçurur. Bagetleri sepete tek sıra, kalın ucu bir içe bir dışa bakacak biçimde diz. Böyle dizince araları açık kalır, hava dolaşır.",
+    "İlk yüzü pişir: 190 derecede 12 dakika pişir. Bu sürede sepeti çekme; derinin yağı erir, üstü açık altın rengi olur.",
+    "Çevir, bitir: Bagetleri kemiğinden maşayla tutup çevir, 11–12 dakika daha pişir. Deri koyu altın rengi ve kuru olmalı, et kemiğin ince ucundan yukarı doğru çekilmeli. Bu çekilme piştiğinin ilk işaretidir.",
+    "Kontrol et, beklet: En iri bageti en kalın yerinden kemiğe kadar kes; akan su berrak, et kemikten kolay ayrılıyor olmalı (74 °C). Pembeyse 4 dakika daha tut. Tabağa üst üste koymadan al, 2 dakika beklet; suyu ete dağılır, derisi gevrek kalır."
+  ],
+  "puf": [
+    "Kabartma tozunun yerine karbonat koyma, aynı ölçüde acı ve sabunumsu bir tat bırakır.",
+    "Kemiğin çevresi piştikten sonra da pembemsi görünebilir; genç tavukta ilik rengidir. Kararı ete ve suyun rengine bakarak ver, kuşkuluysan 3–4 dakika daha tut. Baget kolay kurumaz.",
+    "Hazır tavuk baharatlarının çoğunda tuz vardır. Paketin üstünde tuz ilk sıralardaysa ayrıca koyduğun tuzu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 180 derecede 7–8 dakikada içi dumanı tütene kadar ısınır, derisi yeniden gevrer."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Domatesli lorlu soğuk içecek",
   "ozet": "Soğuk çorba gibi, tuzlu ve proteinli.",
-  "sure": 6,
+  "sure": 8,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Ispanağı bol suda yıka, saplarını ayır. Domatesi dörde böl.",
-    "Domates ve ıspanağı blenderda pürüzsüz olana kadar çek.",
-    "Loru, limon suyunu ve suyu ekleyip bir dakika daha çalıştır.",
-    "Karabiberi serp, soğuk iç. Kâseye koyup soğuk çorba gibi kaşıkla da yenir."
+    "Soğuk malzeme kullan: Bu içecek soğuk içilir ama buz konmaz; eriyen buz domatesin tadını sulandırır. Vaktin varsa domatesi ve suyu 1 saat önce dolaba koy. Yoksa musluğu soğuyana kadar akıt; lor dolaptan geldiği için içecek yine serin olur.",
+    "Ispanağı yıka: {ispanak} ıspanağın kalın saplarını kopar. Yaprakları derin bir kap soğuk suya bastır, elinle çalkala, 1 dakika bekle; kum dibe çöker. Yaprakları suyun içinden kaldırarak al, suyu değiştirip bir kez daha yinele, silkele.",
+    "Domatesi doğra: {domates} domatesi yıka, sapın bağlandığı beyaz göbeği oyup at. Kabuğuyla ve çekirdeğiyle sekize böl. Kabuk blenderda parçalanır, soyman gerekmez.",
+    "Önce sebzeyi çek: Blenderın dibine domatesi, üstüne ıspanağı koy; sulu olan altta kalınca bıçak boşa dönmez. Kapağı kapat, yüksek devirde 1 dakika çalıştır. Yaprak parçası görünmemeli. Kırmızıyla yeşil karıştığı için renk kiremit kahvesine döner, bu normaldir.",
+    "Loru ekle: {lor} loru, {limon-suyu} limon suyunu, {tuz:1} tuzu ve {su} soğuk suyu koy. 1 dakika daha çalıştır, durdur. Kaşığın ucuyla tat; dile pütür gelmiyorsa hazırdır, geliyorsa 30 saniye daha çek.",
+    "Bardağa dök: Büyük bir bardağa boşalt, {karabiber} karabiberi üstüne serp. Kıvamı ağır akan ama içilen bir çorba gibi olmalı. Koyu gelirse 1 yemek kaşığı soğuk suyla karıştır. Hemen iç ya da kâseye koyup soğuk çorba gibi kaşıkla ye."
+  ],
+  "puf": [
+    "Tadı domates belirler. Soluk, sert domates ekşi ve yavan kalır; koyu kırmızı, hafif yumuşamış olanı burada en iyisidir.",
+    "Bekleyince su altta, köpük üstte ayrılır; bozulmuş değildir. Dipten yukarı 10 saniye karıştırınca toparlanır.",
+    "Kabuk kırıntısı kaldıysa blenderın gücü yetmemiştir. İçeceği tel süzgeçten, kaşığın tersiyle bastırarak geçir.",
+    "Saklama: Kapaklı şişede dolapta 1 gün durur. İçmeden önce çalkala ve tuzuna yeniden bak, soğukta tuz daha az duyulur."
   ]
 }

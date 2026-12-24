@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Göğsü 1,5 santim kalınlığa aç, kurula, tuzla, yoğurdu sür. Yoğurt peyniri tutar.",
-    "Parmesanı rendele, fesleğen ve sarımsak tozuyla karıştır, üstüne bastır.",
-    "Airfryer'ı 190 derecede 2 dakika ısıt. Tavuğu koy, çevirmeden 10-11 dakika pişir.",
-    "En kalın yerini kes, içi beyaz olmalı. Yeşillikle ye."
+    "Tavuğu aç: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. İki kat pişirme kâğıdının arasına koy, kalın ucundan başlayarak tavanın tabanıyla vur, her yeri 1 cm kalınlığa getir. Göğüs 3 cm'den kalınsa önce yandan kesip kitap gibi aç. İnce et çabuk pişer, eşit et kurumaz.",
+    "Kurula ve yoğurdu sür: Eti kâğıt havluyla kurula, iki yüzüne {tuz:1} tuz ve {karabiber:0.5} karabiber serp; peynir de tuzludur, daha çok koyma. {yogurt} yoğurdu yalnız üst yüze ince bir kat sür. Yoğurt hem peyniri tutar hem eti nemli bırakır. Tahtayı, tavanın tabanını ve elini sıcak, köpüklü suyla yıka.",
+    "Peyniri bastır: {parmesan} parmesanı ince rendele; {kuru-feslegen} kuru fesleğen ve {sarimsak-tozu} sarımsak tozuyla karıştır. Yoğurtlu yüze eşit yay, avucunla hafifçe bastır. Kenarlara da ulaşsın, açıkta kalan yer kızarmaz.",
+    "Pişir: Tavuğu, göğsün boyunda kesilmiş temiz, delikli pişirme kâğıdıyla birlikte sepete, peynirli yüzü üstte koy. Kâğıdı boş sepete önceden serme; üstünde ağırlık olmayınca fan savurur. 200 derecede, çevirmeden 8–9 dakika pişir. Peynir erir, köpürür, sonra altın rengi ve sert bir kabuk olur.",
+    "Yeşilliği hazırla: Tavuk pişerken {yesillik} yeşilliği temiz bir kapta suya bastır, çıkar, bir kez daha durula. Beze sarıp kurula; ıslak yaprak tabağı sulandırır. Lokmalık kopar, tabağın yarısına yay.",
+    "Kontrol et, dinlendir: Göğsün en kalın yerini yandan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ve peynir koyulaştıysa ısıyı 170 dereceye indirip 2–3 dakika daha tut. Temiz tahtada 2 dakika dinlendir, kabuk da bu sürede sertleşir. Parmak kalınlığında dilimle, yeşilliğin yanına al; etin bıraktığı suyu yaprakların üstüne gezdir."
+  ],
+  "puf": [
+    "Tavuğu çevirme. Peynirli yüz alta gelirse sepete yapışır, çevirirken kabuk orada kalır.",
+    "Hazır toz parmesan yerine kalıptan rendelenmişi daha düzgün erir. İnce rendele; iri parça erimeden yanar.",
+    "Yoğurdu kalın sürersen kabuk kaymaya başlar ve altı ıslak kalır. Etin rengi yoğurdun altından seçilmeli.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 4–5 dakika ısıt; yeşilliği o gün taze hazırla."
   ]
 }

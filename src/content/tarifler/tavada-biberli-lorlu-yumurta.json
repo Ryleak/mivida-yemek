@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Biberi ince halka doğra.",
-    "Tavada yağı orta ateşte ısıt, biberi 4 dakika, kenarları kızarana kadar çevir.",
-    "Loru ekle, 1 dakika ısıt; fazla durursa sulanır.",
-    "Yumurtaları üstüne kır, hafif tuzla, çatalla dağıt.",
-    "2-3 dakika karıştırarak tamamen katılaşana kadar pişir, ocağı kapat, pul biberi serp."
+    "Biberi doğra: {biber} yeşil biberi yıka, iyice kurula; ıslak biber yağı sıçratır. Sapını kes, yarım santim kalınlığında halka doğra. Çekirdekleri acıysa ya da çoksa halkaları tahtaya vurup dök, az çekirdek kalabilir.",
+    "Loru ve yumurtayı hazırla: {lor} loru çatalla 1 cm'den küçük parçalara ufala. Kabında su birikmişse önce süzgeçte bastır. {yumurta} yumurtayı ayrı bir kâseye kır, {tuz:1} tuz ekle, çatalla 15 saniye çırp.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 1,5 dakika ısıt. Bir damla su cızırdayınca {zeytinyagi} zeytinyağını koy, tavayı eğip yay. Yağ dalgalanınca biberin sırasıdır.",
+    "Biberi kızart: Biberi tek kat yay, orta ateşte 2 dakika oynatma, sonra 2 dakika çevirerek pişir. Kabuğu yer yer kahverengi benek tutacak, halkalar yumuşayıp eğilecek. Diri biber yumurtanın içinde çiğ kalır, çünkü yumurta birkaç dakikada biter.",
+    "Loru ısıt: Ateşi orta-kısığa indir, loru ekle. 1 dakika, biberin yağına bulanana kadar karıştır. Lor su saldıysa ateşi yarım dakika ortaya aç ve suyu uçur; yumurta suya girerse lapa olur.",
+    "Yumurtayı kat: Yumurtayı her yere gelecek biçimde dök, 15 saniye bekle. Spatulayla kenardan ortaya geniş hareketlerle it. Orta-kısık ateşte 2–3 dakika sürdür. Parlak ve akışkan yer kalmayınca pişmiştir; lor parçaları beyaz ve yumuşak durmalı.",
+    "Pul biberle bitir: Ocağı kapat, {pul-biber} pul biberi serp, bir kez çevir. Kalan sıcak pul biberin kokusunu açar, ocak açıkken atılırsa yanıp acılaşır. Tadına bak, lor tuzsuzsa bir tutam tuz ekle. Hemen tabağa al, sıcakken ye."
+  ],
+  "puf": [
+    "Lor yumurtadan çoktur, tavada uzun kalırsa taneleşip kurur. Kuruduysa ocağı kapat, bir kaşık sıcak su serpip karıştır.",
+    "Biberin acısını önce ucundan tadarak anla. Çok acıysa çekirdekle birlikte beyaz damarını da sıyır, acının çoğu oradadır.",
+    "Yumurtayı kırıp tavada dağıtmak yerine çırparak dökmek, akın çiğ kalmasını önler. Lorun altında kalan ak gözden kaçar.",
+    "Biberi akşamdan kızartıp kapaklı kapta dolaba koyabilirsin, 2 gün durur. Sabah tavada ısıt, lorla yumurta 4 dakikada tamamlanır."
   ]
 }

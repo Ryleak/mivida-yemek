@@ -4,6 +4,7 @@
   "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt. Makarnayı tuzlu suda paketteki süreden 2 dakika az haşla, süz; fırında pişmeye devam eder.",
-    "Tencerede tereyağını erit, unu ekle, sürekli karıştırarak 2 dakika kavur.",
-    "Soğuk sütü azar azar ekle, çırpma teliyle topaklanmadan karıştır. Koyulaşınca tuzla, ocaktan al.",
-    "Sos ılıyınca yumurtayı çırpıp ekle; sıcakken eklersen pişip topaklanır.",
-    "Makarnayı sosla ve kaşarın yarısıyla karıştır, yağlanmış fırın kabına yay. Kalan kaşarı serp.",
-    "25 dakika, üstü altın rengi olana kadar pişir. 10 dakika dinlendir, sonra kes; sıcakken dağılır."
+    "Fırını ve suyu ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), teli orta rafa tak. Büyük tencerede {su:3000} suyu kapağı kapalı kaynat; yarısını ısıtıcıda kaynatırsan birkaç dakika kazanırsın. Su kaynayınca {tuz:30} tuzu at.",
+    "Kabı ve kaşarı hazırla: 20×30 cm'lik fırın kabını {tereyagi:5} tereyağıyla köşelerine kadar yağla, makarna yapışmasın. {kasar} kaşarı rendele, yarısını sosa, yarısını üstüne ayır. {yumurta} yumurtayı küçük kâsede {sut:50} soğuk sütle çırp, kenarda tut.",
+    "Makarnayı diri haşla: {makarna} makarnayı kaynayan suya dök, ilk dakika karıştır. Paketteki süreden 2 dakika erken al; ısırınca ortası hafif sert olmalı, fırında sosu çekip yumuşayacak. Süzmeden önce {su:150} haşlama suyunu ayır. Süzünce soğuk suya tutma, sos tutunmaz.",
+    "Unu kavur: Makarna haşlanırken {tereyagi:20} tereyağını orta ateşte ikinci bir tencerede erit. {un} unu ekle, çırpma teliyle 2 dakika karıştır. Köpüklü ve açık sarı kalmalı; koyulaşırsa sosun tadı yanık olur.",
+    "Sosu pişir: {sut:350} soğuk sütü azar azar dök, her seferinde pürüzsüz olana kadar çırp. Orta ateşte 4–5 dakika, dibini sıyırarak pişir. Kaşığı kaplayınca ayırdığın haşlama suyunu, {tuz:3} tuzu ve {karabiber:1} karabiberi kat, ocaktan al. Sos ince görünmeli; makarna fırında çoğunu içer.",
+    "Yumurtayı alıştır: Sosu 2 dakika soğut. Yumurtalı süte iki kepçe sıcak sosu çırparak ekle, sonra hepsini tencereye geri dök. Doğrudan sıcak sosa kırarsan yumurta pişip pütür pütür olur.",
+    "Birleştir ve fırınla: Makarnayı sos ve kaşarın yarısıyla tencerede karıştır, kaba yay, üstünü kaşıkla düzelt. Kalan kaşarı serp. Orta rafta 20 dakika pişir. Üstü altın rengi olmalı, kenarlarda sos fokurdamalı, ortası sallanınca akmamalı (71 °C).",
+    "Dinlendir, kes: Kabı tezgâhta 6–8 dakika beklet. Yumurta ve sos bu sürede toparlanır; hemen kesersen dilim dağılır. Bıçakla dörde böl, spatulayı dibe kadar sokup kaldır."
+  ],
+  "puf": [
+    "En sık şikâyet kuruluktur. Kaba koyduğunda kenarda birkaç kaşık sos görünmeli; görünmüyorsa yarım çay bardağı sıcak su gezdir.",
+    "Üstü erken kızarırsa folyoyu gevşekçe ört, son 3 dakikada aç. Folyo kaşara değmesin, yapışır.",
+    "Kalem makarna ya da fırın makarnası gibi delikli bir çeşit seç; sos içine girer, dilim dik durur.",
+    "Dolapta 2 gün durur. Dilimin üstüne bir kaşık su serpip kapalı kapta 180 derecede 12 dakika ısıt."
   ]
 }

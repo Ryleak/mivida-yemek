@@ -1,9 +1,10 @@
 {
   "ad": "Mantar çorbası",
   "ozet": "Sütlü ve yoğun.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "mantar",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı silip ince dilimle, soğanı ince doğra.",
-    "Tencerede tereyağını orta-yüksek ateşte erit. Soğanı 3 dakika çevir, mantarı ekle.",
-    "Mantar önce suyunu salar; suyu çekip hafif kızarana kadar 8 dakika kavur.",
-    "Unu ekle, 1 dakika karıştır.",
-    "500 ml sıcak suyu azar azar, karıştırarak ekle, sonra sütü ekle. Kısık ateşte 10 dakika, kaşığı hafif kaplayana kadar pişir; kaynatma.",
-    "Tuz ve karabiberle tatlandır; istersen yarısını el blenderıyla çek, kıvamı kremamsı olur."
+    "Mantarı dilimle: Su ısıtıcıda 3 su bardağı su kaynat. {mantar} mantarı nemli kâğıt havluyla tek tek sil, toprağı kalan yeri bıçakla kazı. Yıkarsan suyu içine çeker, kızarması uzar. Sap uçlarını kes, yarım santimden ince dilimle. {sogan} soğanı yarım santimden küçük doğra.",
+    "Soğanı yumuşat: 4 litrelik geniş, kalın tabanlı tencerede {tereyagi} tereyağını orta ateşte erit. Köpüğü sönünce soğanı koy, 3 dakika, saydamlaşana kadar karıştır. Tereyağı kahverengileşiyorsa ateşi kıs.",
+    "Mantarın suyunu uçur: Ateşi orta-yükseğe al, mantarı ekle. İlk 3–4 dakikada tencere suyla dolar; telaşlanma, kapağı kapatma. Su uçup cızırtı başlayınca 3–4 dakika daha kavur. Dilimler yarıya iner, kenarları kahverengi olur. Çorbanın bütün tadı bu 8 dakikada oluşur.",
+    "Unu kavur: Ateşi ortaya indir, {un} unu mantarın üstüne her yana serp. 1 dakika durmadan karıştır; un yağı çeker, mantara bulanır, kuru beyaz yer kalmaz.",
+    "Suyu azar azar kat: {su:500} sıcak suyun bir çay bardağı kadarını dök, topaksız bir bulamaç olana kadar karıştır. Kalanını iki seferde ekle, çırpma teliyle dibini de tara. Kaynayınca ateşi kıs, 5 dakika pişir; un ancak kaynayınca koyulaşır.",
+    "Sütü ekle: {sut} sütü ince ince dök, {tuz:6} tuzu ve {karabiber:1} karabiberi kat. Kısık ateşte 3–4 dakika, arada karıştırarak ısıt. Kenarda küçük kabarcıklar belirince yeter; fokurdarsa süt taşar.",
+    "Kıvamını seç: Kaşığın sırtına parmağınla çizgi çek; iz kapanmıyorsa kıvam tamamdır. Daha yoğun istersen el blenderını 5–6 saniye çalıştır, mantarın bir bölümü ezilir, kalanı dişe gelir. Dört kâseye dipten alarak paylaştır, sıcak iç."
+  ],
+  "puf": [
+    "Mantar suyunu bırakmışken un koyma. Un o suda topaklanır, mantar da haşlanmış ve soluk kalır.",
+    "Tencere darsa mantarı iki seferde ekle. İlk yarısı küçülünce kalanını koyarsan su birikmez.",
+    "Çorba topaklandıysa süzgeçten geçirme, mantarı yitirirsin. El blenderıyla birkaç saniye çek; topak da açılır.",
+    "Kapaklı kapta dolapta 2 gün durur ve koyulaşır. Bir çay bardağı sıcak suyla açıp kısık ateşte karıştırarak dumanı tütene kadar ısıt."
   ]
 }

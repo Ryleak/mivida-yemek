@@ -45,10 +45,20 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Levreği lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Domatesi süzmeye bırak: {domates} domatesi rendele, kabuğunu at. {kekik} kekik ve {tuz:0.5} tuzla karıştırıp ince süzgece koy, altına kâse yerleştir. Balık pişene kadar kendi kendine süzülsün; bu pizzada domates çiğ sürülür, levreğin yanında taze kalır.",
+    "Rokayı ve peyniri hazırla: {roka} rokayı yıka, kurula, iri yaprakları elinle ikiye böl. {mozzarella} mozzarellayı ince dilimle, dilimlerin suyunu kâğıt havluyla al.",
+    "Levreği kurula: {levrek} levrek filetosunu dolaptan pişirmeden hemen önce çıkar, yıkama. Et yüzünde parmağını baştan kuyruğa gezdir, batan kılçıkları cımbızla ucundan çek. İki yüzünü, en çok da derisini kâğıt havluyla kurula. {tuz:1} tuz ve {karabiber} karabiberi serp. Limonu şimdi sürme; ıslanan deri tavaya yapışır.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, su damlası yuvarlanınca {zeytinyagi} zeytinyağını koy. 20 saniye sonra dalgalanır, balık o an girer.",
+    "Levreği pişir: Filetoyu derisi altta koy, ilk 20 saniye spatulayla hafifçe bastır; deri büzülmesin, her yeri tavaya değsin. 3–4 dakika oynatma. Etin kenarı yukarı doğru beyazlaşınca bir kez çevir, 1–2 dakika daha tut. Çatalla ayırınca yaprak yaprak açılmalı, içi mat olmalı (63 °C).",
+    "Balığı ayır: Levreği tabağa al, {limon-suyu:5} limon suyunu üstüne gezdir. 2 dakika sonra çatalla iri parçalara böl; kalan kılçık varsa şimdi görünür. Deri çıtırsa bırak, yumuşaksa çek at. Tavayı önce kâğıt havluyla, sonra nemli bezle sil ki lavaş balık kokmasın.",
+    "Lavaşı çıtırlat: {tam-bugday-lavas} tam buğday lavaşını kuru tavada kısık-orta ateşte 2 dakika tut. Altı beneklenip sertleşince çevir. Kabaran yer olursa spatulayla bastır.",
+    "Peyniri erit: Süzülen domatesi çıtır yüze ince sür, mozzarellayı dağıt. Kapağı kapat, kısık ateşte 3 dakika, peynir akmaya başlayana kadar tut. Kapağı aç, levrek parçalarını peynirin üstüne koy, 1 dakika açıkta beklet; balık ısınır, taban kurur.",
+    "Rokayla bitir: Pizzayı tahtaya al. Rokayı {limon-suyu:5} limon suyuyla karıştırıp üstüne yay, dörde kes. Limonlu roka lavaşı ıslatır; kestiğin gibi ye."
+  ],
+  "puf": [
+    "Deri tavaya yapıştıysa çekiştirme, 30–40 saniye daha bekle; kızarınca kendisi bırakır.",
+    "Fileto incecikse (1 cm'den az) ikinci yüze 1 dakika yeter. Üstünde beyaz damlalar belirmesi fazla piştiğini gösterir.",
+    "Balığı küçük ufalama. İri parça hem ağızda dolgun kalır hem dilim kaldırınca dökülmez.",
+    "Artan levreği ayrı kapta dolapta 1 gün tut, soğuk olarak salatayla ye. Kurulmuş pizza saklanmaz, lavaşı yumuşar."
   ]
 }

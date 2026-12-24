@@ -1,9 +1,10 @@
 {
   "ad": "Karidesli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve karides.",
-  "sure": 19,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, karidesleri üstüne ekle ve sıcak ye."
+    "Karidesi hazırla: {karides} ayıklanmış karides donuksa geceden dolapta, süzgeçli bir kapta çöz. Pişireceğin zaman çıkar. Sırtında siyah damar görünüyorsa bıçağın ucuyla ince bir çizik at, damarı çekip al. Yıkama; kâğıt havluyla iki kez kurula, sonra dolaba geri koy. Islak karides kızarmaz, suda haşlanır.",
+    "Sebzeyi doğra: Elini ve tahtayı sıcak, köpüklü suyla yıka. Yulafın suyu için su ısıtıcıyı doldurup çalıştır. {ispanak} ıspanağı kumu gidene kadar yıka, silkele, 1 cm eninde doğra. {misir-konserve} konserve mısırı süz, durula. {sarimsak} sarımsağı bıçağın yanıyla ezip incecik kıy.",
+    "Önce yulafı pişir: Küçük tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika, dibini sıyırarak karıştır. Kaşık iz bırakacak kadar koyulaşınca mısırı ve ıspanağı ekle, 1–2 dakika, yapraklar sönene kadar çevir.",
+    "Lapayı beklemeye al: Tencereyi ocaktan çek, rendelenmiş {parmesan} parmesanı ve {karabiber} karabiberi karıştır, kapağını kapat. Lapa kapak altında 5 dakika sıcak kalır; karides ise 1 dakika bile beklemez, o yüzden sona kaldı.",
+    "Karidesi kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Ateşi orta-yükseğe al, {zeytinyagi} zeytinyağını koy, 20 saniyede dalgalanır. Karidese {tuz:1} tuz serp ve tek sıra diz. 1,5–2 dakika dokunma; alt yüzü pembeleşir, kenarı hafif kızarır.",
+    "Çevir, sarımsağı kat: Karidesleri maşayla çevir, 1 dakika daha pişir. Ateşi kıs, sarımsağı ve {pul-biber} pul biberi yağa at, 30 saniye karıştır. Karides pembe ve mat, C harfi gibi kıvrık olmalı. Gri, saydam yeri kalan varsa 30 saniye daha tut, ötekileri tabağa al.",
+    "Kâseyi kur: Lapanın kapağını aç, karıştır; katılaştıysa {su:50} sıcak suyla gevşet, tadına bakıp eksikse {tuz:0.5} tuz ekle. Kâseye yay, karidesleri üstüne diz. Tavadaki sarımsaklı kırmızı yağı son damlasına kadar üzerine akıt, hemen ye."
+  ],
+  "puf": [
+    "Karides halka gibi sıkıca kapandıysa fazla pişmiştir, lastikleşir. İri ve ufak karışıksa ufakları yarım dakika önce al.",
+    "Sarımsak baştan tavaya girerse karides kızarana kadar yanar. Kahverengiye döndüyse yağı dökme, sarımsak parçalarını kaşıkla ayıkla.",
+    "Çözdürmeyi unuttuysan karidesi ağzı kapalı poşette 15–20 dakika soğuk suya batır. Sıcak suda dışı pişer, içi buzlu kalır.",
+    "Artan karides ve lapa ayrı kapaklı kaplarda dolapta 1 gün durur. Karidesi ısıtırken dumanı tütünce hemen al, sertleşmesin."
   ]
 }

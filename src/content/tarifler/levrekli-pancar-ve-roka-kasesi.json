@@ -1,7 +1,7 @@
 {
   "ad": "Levrekli pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle levrek.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; levreği ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı ov: Eldiven tak. {pancar} pancarı soy, rendenin ince tarafıyla rendele, {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştır. Kâsede en az 10 dakika dursun; balığın yanında çiğ pancarın sert tadı öne çıkmasın.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda kurut, sert saplarını kopar. {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {limon-suyu:3} limon suyuyla karıştır ki kararmasın. {ceviz} cevizi elinle kır.",
+    "Levreği hazırla: {levrek} levrek filetosunu dolaptan pişireceğin an çıkar, yıkama. Parmağını orta çizgide baştan kuyruğa gezdir, eline gelen kılçığı cımbızla yatış yönünde çek. Derisini kâğıt havluyla bastırarak kurula, 3 cm arayla iki sığ çizik at; çizilmeyen deri tavada büzülür. Elini ve balığın değdiği yeri sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tabana yay, dalgalanmasını bekle. Balığa {tuz:1.5} tuzu bu sırada, iki yüzüne serp. Limonu şimdi sürme; ıslak deri çıtırlaşmaz.",
+    "Derili yüzü pişir: Filetoyu derisi alta gelecek biçimde koy, spatulayla 20 saniye bastır ki deri tavaya tam değsin. 3–4 dakika hiç oynatma. Etin kenarından yukarı doğru beyazlık çıkar; saydam bölüm yalnız üstte ince bir şerit kalınca çevirme zamanıdır.",
+    "Çevir ve kontrol et: Geniş spatulayı derinin altına sokup tek hamlede çevir, 1–2 dakika daha pişir. En kalın yere çatalı batırıp hafifçe çevir; et mat olmalı ve yaprak yaprak ayrılmalı (63 °C). Saydam yer kaldıysa 1 dakika daha tut.",
+    "Kâseyi kur: Rokayı bir yana, pancarı öbür yana koy. Levreği derisi üstte olacak biçimde ortaya yatır, {limon-suyu:7} limon suyunu ve {karabiber} karabiberi etin açık kenarlarına gezdir. Elmayı ve cevizi çevresine serp, balığı iri parçalara ayırarak ye."
+  ],
+  "puf": [
+    "Deri tavaya takılıyorsa çekiştirme, 30 saniye daha bekle. Kızaran deri kendini bırakır, erken kaldırılan deri tavada kalır.",
+    "Levrek filetosu ince bir balıktır; kuyruk tarafı önce pişer. O ucu tavanın kenarına, daha az ısınan yere denk getir.",
+    "Pancarı balığın altına koyma. Hem beyaz eti pembeye boyar hem de derinin çıtırını buharla yumuşatır.",
+    "Saklama: Pişmiş levrek dolapta kapaklı kapta 1 gün durur. Yeniden ısıtınca kurur; soğuk olarak didikleyip salataya kat."
   ]
 }

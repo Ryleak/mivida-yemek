@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer çıtır kalamar",
   "ozet": "Kısa pişer, lastik olmaz.",
-  "sure": 15,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Temizlenmiş kalamarı 1 santimlik halkalar kes, kağıt havluyla iyice kurula.",
-    "Galeta ununu yağ ve tuzla ovala; yağlı galeta sepette uçmaz ve kızarır.",
-    "Halkaları una, çırpılmış yumurtaya, sonra galetaya bula. Elini ve kapları köpüklü sıcak suyla yıka.",
-    "Tek kat, aralıklı diz, 7 dakika pişir, yarısında çevir. Kalamar opak ve beyaz olmalı; uzun kalırsa sertleşir.",
-    "Yoğurdu ezilmiş sarımsak ve kıyılmış dereotuyla karıştır, limonla birlikte yanına koy."
+    "Kalamarı kes, kurula: {kalamar} temizlenmiş kalamarı dolaptan pişireceğin an çıkar; donuksa bir gece önceden dolapta çözdür. İçinde saydam kıkırdak ya da zar kaldıysa çek. 1 cm genişliğinde halkalar kes, kâğıt havluyla içini de dışını da kurula. Islak halkada kaplama soyulur.",
+    "Üç kap hazırla: Airfryer'ı boş olarak 200 derecede 4 dakika çalışmaya bırak. Birinci kaba {un} unu ve {tuz:2} tuzu koy. İkincide {yumurta} yumurtayı çatalla çırp. Üçüncüde {galeta-unu} galeta ununu {zeytinyagi:10} zeytinyağı ve {tuz:1} tuzla, ıslak kum gibi olana kadar ov.",
+    "Halkaları kapla: Halkayı una at, silkele; yumurtaya batır, fazlasını akıt; galetaya bastır. Bir elini kuru kaplara, ötekini yumurtaya ayır, parmakların hamurlaşmaz. Önce halkaların yarısını kapla ve pişirmeye başla, kalanını o sırada kaplarsın.",
+    "İlk partiyi pişir: Sepete {zeytinyagi:1} zeytinyağı sür, halkaları değmeyecek aralıkla tek kat diz. 200 derecede 7–8 dakika pişir, 4. dakikada maşayla çevir. Kaplama altın rengi olmalı. Bir halkayı kes: et mat beyaz olmalı, saydam yer kalmamalı.",
+    "Sosu karıştır: Kalan halkaları kapla, sonra elini, kapları ve tezgâhı sıcak, köpüklü suyla yıka. {sarimsak} sarımsağı ez, {dereotu} dereotunu ince kıy. İkisini {yogurt} yoğurda {tuz:0.5} tuzla karıştır ve dolaba koy.",
+    "İkinci partiyi pişir: Pişenleri tel ızgaraya ya da kâğıt havluya tek kat al, üstünü örtme. Sepete {zeytinyagi:1} zeytinyağı sür, kalan halkaları diz. Cihaz sıcak olduğu için 6–7 dakika yeter, yarısında çevir.",
+    "Tabağa al: Halkaları geniş bir tabağa yay, üst üste yığma. Yoğurtlu sosu küçük bir kâsede yanına koy, {limon} limonu dilimleyip ekle. Limonu yerken sık, kaplama kuru kalsın."
+  ],
+  "puf": [
+    "Kalamar ya kısa pişer ya çok uzun. 10 dakikayı geçince lastik gibi olur; rengi solgun diye bekletme, ısıyı değil yağı artır.",
+    "Kaplama solgun kaldıysa galeta yağsız kalmıştır. Kuru görünen yere fırçayla yağ değdir, 1 dakika daha pişir.",
+    "Halkaları iki partide pişirmek zorunludur. Birbirine değen kaplama buharda yumuşar ve ayırırken soyulur.",
+    "Saklama: Kaplı kalamar ertesi güne yumuşar. Artarsa kapaklı kapta dolapta 1 gün tut, 200 derecede 2–3 dakika ısıt."
   ]
 }

@@ -3,6 +3,9 @@
   "ozet": "Fırına ver, işine bak.",
   "sure": 40,
   "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -22,14 +25,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Tatlı patatesi 2 cm'lik küpler, tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "İkisini yağ, tuz ve karabiberle harmanla, pişirme kâğıdı serili tepsiye tek sıra yay.",
-    "20 dakika pişir.",
-    "Donuk sebzeyi ekle, karıştır, 15 dakika daha pişir.",
-    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye aç (fanlıda 190), rafı ortaya koy. 12 dakika kadar ısınır. Küçük bir tepsiye pişirme kâğıdı ser. Donuk sebzeyi henüz çıkarma; çözülürse su salar, tepside haşlanır.",
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi yıka, soy, 1,5–2 cm'lik küpler doğra ve kâğıt havluyla kurula. Tepside {zeytinyagi:3} zeytinyağı ve {tuz:1} tuzla karıştır, tek sıra yay.",
+    "Önce tatlı patates: Tepsiyi ısınan fırına ver, 12 dakika pişir. Kenarları yumuşamaya başlar, ortası hâlâ serttir. Tavuk 35 dakika fırında kalırsa kuruyacağı için sonra girecek.",
+    "Tavuğu hazırla: Bu arada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. {zeytinyagi:2} zeytinyağı, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle ov, hemen pişirebilirsin. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuğu ve sebzeyi ekle: Tepsiyi çıkar, patatesleri çevirip bir yana topla. Tavuğu ortaya, küpler birbirine değmeden diz. {karisik-sebze} karışık donuk sebzeyi dondurucudan alıp doğrudan tepsinin boş yanına yay, {tuz:0.5} tuz serp. Tavuğun üstüne koyma, buzu eriyince tavuğu ıslatır.",
+    "Birlikte pişir: 15 dakika pişir. 8. dakikada tepsiyi çekip sebzeyi karıştır, tavuğu çevir. Sonunda sebzenin buzu ve suyu uçmuş, tavuğun kenarları altın rengi olmalı.",
+    "Kontrol et, tabağa al: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Değilse 2–3 dakika daha tut. Tepside su kaldıysa tavuğu tabağa al, sebzeyi 3 dakika daha fırınla. Sebzeyi alta, tavuğu üstüne koy."
   ],
-  "ogun": "ana",
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Donuk sebzeyi çözdürmeden kullan. Çözülmüş sebze suyunu tepsiye bırakır, hem kendisi lapa olur hem patates yumuşar.",
+    "Sebze torbasında iri parçalar varsa onları tepsinin kenarına koy; kenar ortadan daha sıcaktır, buzları çabuk uçar.",
+    "Tek kişilik yemek büyük tepsiye seyrek yayılınca kenarları yanabilir. Malzemeyi tepsinin ortasında, aralarında 1 cm boşlukla topla.",
+    "Ertesi güne ayırmak için iki katını yap: kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
+  ]
 }

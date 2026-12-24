@@ -39,7 +39,9 @@ export function miktarYaz(miktar: number, birim: Birim): string {
     const buyuk = (miktar / 1000).toLocaleString('tr', { maximumFractionDigits: 2 });
     return `${buyuk} ${birim === 'g' ? 'kg' : 'l'}`;
   }
-  return `${miktar.toLocaleString('tr', { maximumFractionDigits: 1 })} ${birim}`;
+  // Mutfak tartısı gramın kesrini göstermez; kesir yalnız azda anlamlıdır.
+  const kesir = birim !== 'adet' && miktar >= 10 ? 0 : 1;
+  return `${miktar.toLocaleString('tr', { maximumFractionDigits: kesir })} ${birim}`;
 }
 
 /** Arama anahtarı: küçük harf, Türkçe harfler sadeleşmiş, yalnız harf ve rakam. */

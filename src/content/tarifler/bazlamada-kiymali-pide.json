@@ -1,7 +1,7 @@
 {
   "ad": "Bazlamada kıymalı pide",
   "ozet": "Hamuru hazır pide.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Domatesi, biberi ve soğanı çok ince kıy, suyunu süz; sulu harç hamuru ıslatır.",
-    "Kıymayı sebze, salça, pul biber, maydanoz ve tuzla karıştır. Kavurma, ince yayılınca fırında pişer.",
-    "Bazlamaların üstüne kenara kadar, yarım santim kalınlıkta yay.",
-    "Tepside 13-15 dakika pişir. Kıymada pembelik kalmasın, kenarlar çıtırlaşsın. Dilimleyip sıcak ye."
+    "Fırını ve tepsiyi ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 220 dereceye aç (fanlıda 200). 12–15 dakikada ısınır. Çiğ kıymanın suyu bazlamaya iner; kızgın tepsi bu suyu alttan kurutur, taban hamur kalmaz.",
+    "Sebzeyi ince kıy: {sogan} soğanı, çekirdeği alınmış {biber} yeşil biberi ve {domates} domatesi bıçakla 2–3 milimetrelik parçalara kıy. İri parça ince yayılan kıymayı deler. Hepsini süzgece koy, kaşıkla bastırarak suyunu akıt; en çok suyu domates verir.",
+    "Maydanozu ekle: {maydanoz} maydanozu yıka, kâğıt havluyla kurula, saplarıyla birlikte ince kıy. Süzülen sebzeyle karıştır. Islak ot harcı sulandırır.",
+    "Kıymayı karıştır: {yagsiz-kiyma} yağsız kıymayı dolaptan o anda çıkar. Sebzeyi, {domates-salcasi} domates salçasını, {pul-biber} pul biberi, {tuz:3} tuzu ve {karabiber:0.5} karabiberi ekle. Elinle 1–2 dakika karıştır, salça her yere dağılsın. Önceden kavurma; ince yayılan çiğ kıyma fırında bazlamayla birlikte pişer.",
+    "Bazlamaya yay: {bazlama} bazlamayı pişirme kâğıdına koy. Harcı ikiye böl, ıslak elle bastırarak yarım santim kalınlığında, tam kenara kadar yay. Kıyma pişince büzülür; kenarda boşluk bırakırsan bazlama çıplak kalıp yanar. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Pişir: Kızgın tepsiyi fırın eldiveniyle çek, kâğıdı üstüne kaydır. Orta rafta 12–14 dakika pişir. Kıymanın üstü kahverengileşmeli, kenarı bazlamadan hafifçe çekilmeli, bazlamanın yanı sertleşmeli.",
+    "Kontrol et, dilimle: Pidenin tam ortasından kıymayı bıçak ucuyla aç; pembe yer kalmamalı (71 °C). Üstte su göllenmişse 2 dakika daha tut. Tahtada 2 dakika beklet, suyu bazlama yerine kıymaya dağılsın. Her birini dörde böl, kenarından tutarak ye."
+  ],
+  "puf": [
+    "Bu pidede yağ yok, tadı sebze ve salça verir. Daha yumuşak bir harç istersen kıymayı orta yağlı al.",
+    "Altı yumuşak kaldıysa pideyi kâğıttan ayır, doğrudan fırın teline koy ve 2 dakika daha tut.",
+    "Kıyma bazlamadan kopuyorsa yayarken bastırılmamıştır. Elinin ayasıyla bastır, bazlamanın gözeneklerine girsin.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. Kapaklı tavada, kısık ateşte, yağsız 5–6 dakika, dumanı tütene kadar ısıt; altı yeniden sertleşir."
   ]
 }

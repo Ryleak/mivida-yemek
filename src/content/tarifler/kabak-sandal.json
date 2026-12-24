@@ -4,6 +4,7 @@
   "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kabak",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Kabakları boyuna ikiye böl, çay kaşığıyla içini oy; 1 cm et bırak. Oyduğun içi doğra, sakla.",
-    "Soğanı ince doğra. Tavada kıymayı kendi yağında ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Soğanı ve kabağın içini ekle, 3 dakika çevir. Doğranmış domates, tuz ve karabiberi ekle, 3 dakika pişir.",
-    "Harcı kabaklara doldur, tepsiye diz, dibine yarım su bardağı su koy.",
-    "Rendelenmiş kaşarı serp, 25 dakika, kabak yumuşayıp peynir kızarana kadar pişir."
+    "Kabakları oy: {kabak} kabağı yıka, soyma, sapını kes, boyuna ikiye böl. Çay kaşığıyla ortasını oyup kenarda ve dipte 1 cm et bırak; daha ince kalırsa pişince çöker. Çıkan içi küçük doğra, sakla. Çekirdekleri iri ve sertse yalnız onları at.",
+    "Sandalları önden pişir: Kabakları oyuk yüzü üste gelecek biçimde kenarlı tepsiye diz, içlerine {tuz:2} tuz serp. Fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), ısınmasını beklemeden tepsiyi orta rafa sür. 15 dakika kalsın. Kabak kıymadan geç pişer; bu süre ona öne geçme payı verir.",
+    "Kıymayı kavur: {sogan} soğanı yemeklik, yani yarım santimden küçük doğra. 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan şimdi çıkar, tavaya yağsız koy; kendi yağı yeter. Kaşıkla ufalayarak 5–6 dakika, pembelik kalmayıp suyu uçana kadar kavur.",
+    "Harcı tamamla: Ateşi ortaya indir. Soğanı ekle, 3 dakika, şeffaflaşana kadar çevir. Kabağın içini koy, 3 dakika daha pişir; suyunu salıp çekmeli. {domates} domatesi soyup küçük doğra, {tuz:2.5} tuz ve {karabiber:1} karabiberle ekle. 3–4 dakika, kaşığı çekince tavanın dibi görünene kadar koyulaştır.",
+    "Sandalları doldur: Tepsiyi çıkar, oyuklarda biriken suyu kâğıt havluyla al. Harcı kabaklara paylaştır, kaşığın tersiyle bastır, hafif tepeleme kalsın. {kasar} kaşarı rendeleyip üstlerine serp. Tepsinin dibine {su:100} sıcak su dök; buharı kabağın altını yumuşatır.",
+    "Fırınla: Tepsiyi orta rafa geri ver, 200 derecede 18–20 dakika pişir. Kaşar altın rengi benekler almalı, kabağın kenarları kırışmalı. Kaşar erken kızarırsa üstüne gevşekçe folyo ört.",
+    "Kontrol et, sun: Kabağın kenarına çatal batır, direnmeden girmeli; sertse 5 dakika daha tut. Kıyma tavada pişti, ortası da dumanı tütecek kadar sıcak olmalı (71 °C). 3 dakika beklet, geniş spatulayla altından alıp tabağa koy, tepside kalan suyu kaşıkla gezdir."
+  ],
+  "puf": [
+    "Kısa ve kalın kabak seç. İnce uzun kabağın oyuğuna harç sığmaz, iri kabağın da içi çekirdekli olur.",
+    "Tabakta su birikiyorsa harç ıslak doldurulmuştur. Harcı tavada, dibinde su kalmayana kadar tutmak bunu önler.",
+    "Sandallar devriliyorsa altlarından ince bir dilim kesip düzlet; o dilimi de harca doğra.",
+    "Saklama: Dolapta 3 gün durur. 180 derece fırında 10 dakikada ısıt. Harcı bir gün önceden yapıp kapalı kapta dolapta tutabilirsin."
   ]
 }

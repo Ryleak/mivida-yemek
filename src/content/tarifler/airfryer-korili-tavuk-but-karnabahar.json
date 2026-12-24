@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 195 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 3 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 13 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Karnabaharı ayır: {karnabahar} karnabaharı yıka, 3 cm'lik çiçeklere ayır; iri olanları sapından ikiye böl. Kâğıt havluya yay, çiçeklerin arasında su kalmayana kadar kurula. Eş boyda olsunlar ki küçükler yanarken büyükler diri kalmasın.",
+    "Tavuğu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kenarındaki sarı yağ topaklarını kes. 4 cm'lik parçalara böl; kalın yerleri bıçakla açarak öteki parçalarla eş kalınlığa getir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 195 derecede 3 dakika çalıştır. Sen tavuğu ve karnabaharı köriyle bularken hazır olur.",
+    "Köriyle bula: Bir kapta {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu, {kori:1} köriyi, {zerdecal} zerdeçalı, {tuz:2} tuzu ve {karabiber:0.5} karabiberi karıştır. Tavuğu at, her yanı sarıya boyanana kadar çevir. Bekletmen gerekmez; vaktin varsa airfryer'ı açmadan önce bulayıp üstü kapalı, dolapta 30 dakika tut.",
+    "Karnabaharı yağla: Tavuğu bir kenara al, aynı kaba karnabaharı koy. {zeytinyagi:5} zeytinyağı, {kori:1} köri ve {tuz:1} tuzla, çiçeklerin arasına girene kadar karıştır. Kapta kalan tavuk suyu sorun olmaz, karnabahar da sepette tam pişecek.",
+    "Birlikte pişir: Tavuğu ve karnabaharı sepete tek sıra yay, tavuklar birbirine değmesin. 195 derecede 7 dakika pişir. Sepeti çek, tavukları maşayla çevir, karnabaharı salla; 7 dakika daha pişir. Tavuğun kenarı kızarmalı, karnabaharın uçları kahverengileşmeli.",
+    "Kontrol et, beklet: En kalın but parçasını ortadan kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Karnabaharın sapına bıçak batır, direnmeden girmeli. Biri olmadıysa 2 dakika daha tut. Tabakta 2 dakika beklet, sonra ye; sepetin altında biriken sarı suyu da üstüne gezdir."
+  ],
+  "puf": [
+    "But, göğse göre yağlıdır; 2–3 dakika fazla kalsa da kurumaz. Kuşkun varsa çiğ bırakmak yerine süreyi uzat.",
+    "Köri yağla buluşunca kokusunu verir. Kuru köriyi sepetteki yemeğin üstüne serpersen fan savurur, kalanı da acılaşır.",
+    "Karnabaharın uçları erken kararıyorsa çiçekler küçük kesilmiştir. Isıyı 180 dereceye indir, süreyi değiştirme.",
+    "Zerdeçal tahta kaşığı ve plastiği boyar; karışımı cam ya da çelik kapta yap. Artanı kapaklı kapta dolapta 3 gün durur."
   ]
 }

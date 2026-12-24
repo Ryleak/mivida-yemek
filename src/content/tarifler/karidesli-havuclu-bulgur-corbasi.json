@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 1,
   "ogun": "corba",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -48,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Havucu ve kabağı rendenin kalın tarafıyla rendele.",
-    "Tencerede salçayı bir dakika kokusu çıkana dek çevir. Sebzeyi, bulguru ve 350 ml kaynar suyu ekle; kapağı aralık 10-12 dakika, bulgur yumuşayana kadar pişir.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tek kat dizip 190 °C’de 5-6 dakika pişir, yarısında salla. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Naneyi ve limon suyunu ekleyip ocağı kapat. Karidesleri kâseye koy, çorbayı üstüne dök."
+    "Karidesi hazırla: Karides donuksa akşamdan dolaba alıp çözdür; unuttuysan ağzı kapalı poşetiyle 20–30 dakika soğuk suda tut. {karides} ayıklanmış karidesin sırtında siyah damar varsa bıçağın ucuyla çizip çek. Yıkama, kâğıt havluyla kurula, tencereye girene kadar dolapta tut. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi rendele: Su ısıtıcıda yarım litre su kaynat. {havuc} havucu soy, {kabak} kabağı yalnız yıka, ikisini de rendenin iri gözünden geçir. Kabağın suyunu sıkma, çorbaya girecek. {sarimsak} sarımsağı ez.",
+    "Karidesi kızart: 2–3 litrelik geniş tencereyi orta-yüksek ateşte 1–2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca karidesi tek kat diz. 1,5 dakika oynatma, çevir, 1 dakika daha pişir. Sarımsağı ve {pul-biber} pul biberi ekleyip 20–30 saniye çevir. Karides pembe ve mat, C harfi gibi kıvrık olmalı; hemen yiyeceğin kâseye al.",
+    "Salçayı aç: Ateşi ortaya indir. Tencerede kalan kırmızı yağa {domates-salcasi} domates salçasını koy, kaşığın sırtıyla ezerek 1 dakika çevir. Rengi koyulaşınca olmuştur. Dip kuruyup yapışıyorsa 1 yemek kaşığı su ekle, sarımsak yanmasın.",
+    "Sebzeyi ve bulguru pişir: Havucu, kabağı ve {ince-bulgur} ince bulguru salçaya kat, bir kez çevir. {su:400} kaynar suyu ve {tuz:3} tuzu ekle, dibi kaşıkla kazı. Kaynayınca ateşi kıs, kapağı aralık bırak, 10–12 dakika pişir. İki kez karıştır; bulgur dibe çöker. Bir bulgur tanesi dişinin altında yumuşaksa çorba hazırdır.",
+    "Tatlandır: Ocağı kapat. {kuru-nane} kuru naneyi avucunda ovarak serp, {limon-suyu} limon suyunu kat, karıştır. Çorba kaşıktan akmalı ama su gibi olmamalı. Koyulaştıysa 3–4 kaşık kaynar suyla aç, suluysa kapağı açık 2 dakika daha kaynat.",
+    "Kâsede buluştur: Sıcak çorbayı karidesin üstüne dök, 1 dakika bekle. Karides yeniden ısınır ama pişmeye devam etmez, yumuşak kalır. Dipteki bulguru kaşıkla kaldırarak ye."
+  ],
+  "puf": [
+    "Karidesi çorbada 10 dakika kaynatırsan lastik gibi olur. Önce kızar, sonda döner; yağda bıraktığı tat da çorbaya geçer.",
+    "Karides halka gibi tam kapandıysa fazla pişmiştir. Geri dönüşü yok ama ikiye bölüp koyarsan sertliği daha az duyulur.",
+    "Limonu ocak kapandıktan sonra ekle. Kaynayan çorbada ekşiliği kalır, kokusu uçar.",
+    "Çorba dolapta 1 gün durur, bulgur suyu çektiği için koyulaşır. Karidesi ayrı kapta sakla, çorbayı sıcak suyla açıp ısıt ve karidesi son dakikada kat."
   ]
 }

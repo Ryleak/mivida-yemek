@@ -1,9 +1,10 @@
 {
   "ad": "Kupada omlet",
   "ozet": "Mikrodalgada, bulaşıksız.",
-  "sure": 4,
+  "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Biberi çok küçük doğra, kaşarı rendele.",
-    "Büyük bir kupanın içini birkaç damla yağla sil.",
-    "Yumurta, süt, biber, kaşar ve bir tutam tuzu kupada çatalla çırp.",
-    "Mikrodalgada tam güçte 1 dakika pişir, çıkar, karıştır.",
-    "45 saniye daha pişir. Tamamen katılaşmamışsa 15'er saniye ekle."
+    "Kupayı seç: En az 350 mililitrelik, düz kenarlı, porselen ya da cam bir kupa al. Üstünde yaldız ya da metal süs olmasın, mikrodalgada kıvılcım çıkarır. İçini suyla ıslatıp dök; ince su tabakası omletin yapışmasını azaltır.",
+    "Malzemeyi doğra: {biber} yeşil biberi yıka, çekirdeğini çıkar, yarım santimden küçük doğra. Bir buçuk dakikada iri parça pişmez, çiğ ve sulu kalır. {kasar} kaşar peynirini rendenin ince gözünden geçir.",
+    "Kupada çırp: {yumurta} yumurtayı dolaptan çıkarıp kupaya kır, {sut} sütü ve {tuz:0.5} tuzu ekle. Çatalla yarım dakika, sarısı ve akı tek renk olana kadar çırp. Sarı bütün kalırsa mikrodalgada patlar. Biberi ve peyniri kat, bir kez karıştır. Kupa yarısını geçmemeli.",
+    "İlk turu pişir: Kupayı ağzı açık, tablanın kenarına yakın koy. 800 vatta 45 saniye çalıştır. Kenarlar katılaşır, ortası sıvı kalır. Kulpu sıcak olabilir, bezle tut. Çatalla kenardaki pişmiş kısmı ortaya çek, sıvıyı kenara gönder.",
+    "Kısa turlarla bitir: 30 saniye daha pişir, karıştır, ardından 15–20 saniye daha ver. Omlet kupanın ağzına kadar kabarır, durunca iner; taşacak gibi olursa mikrodalganın kapağını aç, sönsün. Ortasına çatal batır; akışkan yumurta gelmemeli (71 °C). Geliyorsa 10'ar saniye ekle.",
+    "Dinlendir ve ye: Kupayı 1 dakika tezgâhta beklet. İçindeki ısı ortasını pişirmeyi sürdürür, kabarıklık oturur. Kenarından bıçak gezdirip tabağa ters çevir ya da doğrudan kupadan kaşıkla ye. İlk lokmada dikkat et, ortası dışından sıcaktır."
+  ],
+  "puf": [
+    "Tek seferde 2 dakika çalıştırma. Kenarı lastik gibi olur, ortası çiğ kalır, yarısı da taşar; kısa turların nedeni bu.",
+    "Mikrodalganın gücü süreyi değiştirir. 600–700 vatta her tura 10–15 saniye ekle, 1000 vatta ilk turu 35 saniyeye indir.",
+    "Omletin dibinde su kaldıysa biber fazla iridir ya da yıkandıktan sonra kurulanmamıştır. Suyu süzüp 10 saniye daha pişir.",
+    "Kupaya hemen ılık su doldurup beklet; soğuk su sıcak kupayı çatlatabilir, kuruyan yumurta sonradan zor çıkar. Omleti sıcakken bitir, yeniden ısınınca sertleşir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve kıyma.",
-  "sure": 24,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, kıymayı üstüne ekle ve sıcak ye."
+    "Sebzeyi hazırla: Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {ispanak} ıspanağı bol suda iki kez yıka, saplarının kalın kısmını at, silkeleyip iki parmak eninde doğra. {misir-konserve} konserve mısırı süz, soğuk suyla durula. {parmesan} parmesanı ince rendele.",
+    "Tavayı kızdır: 24–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Ateşi orta-yükseğe al, {zeytinyagi} zeytinyağını koyup tavayı eğerek yay. {yagsiz-kiyma} yağsız kıymayı dolaptan bu anda çıkar; önceden çıkarıp bekletme.",
+    "Kıymayı kızart: Kıymayı tavaya koy, spatulayla bastırıp 1 cm kalınlığında yay, elini sabunla yıka. 2 dakika dokunma, altı kahverengileşsin. Spatulanın kenarıyla ufala, 5–6 dakika daha, saldığı su uçup cızırtı başlayana kadar kavur. Pembe yer kalmamalı (71 °C).",
+    "Yulafı aynı anda pişir: Kıymayı ufaladıktan sonra küçük tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika pişir; bir yandan yulafın dibini sıyır, arada kıymayı çevir. Lapa ağır ağır kabarcıklanınca koyulaşmıştır.",
+    "Kıymayı baharatla: Kıymanın ateşini kıs. {kimyon} kimyonu, {karabiber:1} karabiberi ve {tuz:1.5} tuzu serp, 30 saniye çevir. Tava kuru görünüyorsa 1 kaşık sıcak su kat; kıyma parlasın. Ocağı kapat.",
+    "Lapayı tamamla: Mısırı ve ıspanağı yulafa ekle, 1–2 dakika, yapraklar koyu yeşil olup sönene kadar karıştır. Tencereyi ocaktan al, parmesanı ve {karabiber:1} karabiberi kat. Koyuysa {su:50} sıcak suyla aç.",
+    "Kâseye al: Lapayı kâseye yay, kıymayı ortasına topla. Önce ikisinden birlikte bir kaşık tat; kıyma tuzlu olduğu için lapaya ayrıca tuz gerekmeyebilir. Eksikse bir tutam serp ve sıcakken ye."
+  ],
+  "puf": [
+    "Lapaya tuzu baştan atma. Parmesan ve kıyma tuzunu getirir, üçü birleşince fazla gelir.",
+    "Kıyma su içinde fokurduyorsa ateş düşüktür. Yükselt, suyu uçana kadar karıştırmayı bırak; kızarma ancak ondan sonra başlar.",
+    "İki ocağı birden yetiştiremiyorsan önce kıymayı bitir, kapağını kapat, sonra yulafı pişir. 5 dakika uzar, tadı değişmez.",
+    "Kavrulmuş kıyma dolapta 3 gün, lapa 1–2 gün durur; ayrı kapaklı kaplara koy. Lapayı suyla açıp ikisini de dumanı tütene kadar ısıt."
   ]
 }

@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve elmayı parmak uzunluğunda çubuklar halinde kes. Elma kararmasın diye limon suyuyla hemen karıştır.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Yoğurdu kıyılmış dereotuyla çırp. Bademi bıçakla iri kır.",
-    "Çubukları tabağa yığ, ton balığını yanına al. Yoğurdu gezdir, bademi en son serp."
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece dök, kaşığın arkasıyla bastır ve sen öbür işleri yaparken lavabonun üstünde süzülsün. Konservede pişmiştir, ısıtman gerekmez. Sulu kalırsa yoğurdu ve çubukları ıslatır.",
+    "Elmayı kes: {elma} elmayı yıka, kabuğunu soyma; renk ve çıtırlık oradadır. Çekirdek evini çıkar, 1 cm kalınlığında dilimle, dilimleri aynı kalınlıkta çubuklara böl. Hemen {limon-suyu:5} limon suyuyla karıştır, yoksa birkaç dakikada kararır.",
+    "Salatalığı kes: {salatalik} salatalığı yıka, uçlarını at, 6 cm'lik parçalara böl. Her parçayı boyuna dörde ayır, ortasındaki sulu çekirdekli yeri bıçakla ince bir şerit hâlinde al, kalanını 1 cm'lik çubuklar yap. Kâğıt havluya koyup bir kez bastır.",
+    "Yoğurdu çırp: {dereotu} dereotunu yıka, kurula, kalın sapını atıp ince kıy. {yogurt} yoğurdu dereotuyla pürüzsüz olana kadar çırp. Tuz koyma, ton balığının tuzu tabağa yeter.",
+    "Balığı tatlandır: Süzülen balığı kâseye al, {zeytinyagi} zeytinyağı, {limon-suyu:10} limon suyu ve {karabiber} karabiberi ekle. Çatalla iki üç kez, alttan üste çevir; iri parçalar kalsın. Ezersen macun olur, kuru bir tat bırakır.",
+    "Bademi kır: {badem} bademi tahtada bıçağın yanıyla bastırarak ikiye üçe böl. İnce toz yapma, salatanın tek kuru ve sert parçası odur.",
+    "Tabağa kur: Yoğurdu tabağın tabanına kaşığın arkasıyla yay. Çubukları karıştırıp üstüne yığ, ton balığını ortaya koy, bademi en son serp. Tadına bak; tuzu eksikse bir tutam yalnız balığa at. Kurar kurmaz ye, salatalık bekledikçe su bırakır."
+  ],
+  "puf": [
+    "Yağda duran ton balığı kullanıyorsan iyi süz ve üstüne ayrıca yağ koymadan önce tadına bak; kendi yağı yetebilir.",
+    "Yoğurdu alta yaymanın nedeni çubukları kuru tutmaktır. Üstten dökersen beş dakikada hepsi sulanır.",
+    "Yanında götüreceksen üç kap kullan: çubuklar, balık, yoğurt. Üçü de dolapta 1 gün durur, yerken birleştir.",
+    "Balık ağır kokuyorsa süzgeçte soğuk sudan bir kez geçir, kâğıt havluyla sık. Tadı hafifler, tuzu da azalır."
   ]
 }

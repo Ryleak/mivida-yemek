@@ -1,9 +1,10 @@
 {
   "ad": "Yayla çorbası",
   "ozet": "Yoğurtlu.",
-  "sure": 35,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yogurt",
@@ -31,11 +32,18 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka. 1 litre suda tuzla kaynat, kısık ateşte 15 dakika, yumuşayana kadar pişir.",
-    "Bir kasede yoğurt, un ve yumurtayı topaksız çırp.",
-    "Tencereden 2 kepçe sıcak suyu azar azar, sürekli çırparak yoğurda ekle; yoğurt ılınır, çorbada kesilmez.",
-    "Ateşi kıs. Yoğurdu tencereye ince ince dökerken sürekli aynı yöne karıştır.",
-    "Karıştırmaya devam ederek bir taşım kaynat, 2 dakika pişir, ocağı kapat.",
-    "Tereyağını küçük tavada erit, naneyi ekle, köpürünce çorbaya gezdir."
+    "Pirinci haşla: Su ısıtıcıda 1 litreden biraz fazla su kaynat, {yogurt} yoğurdu dolaptan çıkar. {pirinc} pirinci süzgeçte bir kez durula. 4 litrelik tencerede {su:1000} kaynar suya pirinci at, karıştır. Tekrar kaynayınca ateşi kıs, kapağı aralık bırak, 16 dakika pişir. Tuz koyma, sırası sonda.",
+    "Terbiyeyi çırp: Pirinç pişerken yoğurdu derin bir kâseye al. {un} unu ve {yumurta} yumurtayı ekle, çırpma teliyle 1 dakika, tek topak kalmayana kadar çırp. Un ve yumurta yoğurdu tutar; bu çorba kaynayınca bu yüzden kesilmez.",
+    "Pirinci kontrol et: Bir taneyi parmaklarının arasında ez. Dağılacak kadar yumuşak olmalı; pilavdaki gibi diri kalırsa çorbada taş gibi gelir. Sertse 3–4 dakika daha tut. Yoğurt girdikten sonra pirinç pek yumuşamaz.",
+    "Terbiyeyi ılıt: Tencerenin suyundan bir kepçe al, ince ince dökerken çırp. İkinci ve üçüncü kepçeyi aynı yolla kat. Kâsenin dışı elini ısıtmalı. Soğuk terbiyeyi doğrudan dökersen yumurta pişip iplik iplik ayrılır.",
+    "Çorbaya kat: Ateşi en kısığa al. Terbiyeyi ip gibi dökerken öbür elinle hep aynı yöne karıştır. Ateşi ortaya getir, ilk kabarcıklar çıkana kadar, 4–5 dakika karıştırmayı bırakma; bıraktığın an dibe çöken un tutar.",
+    "Kısık ateşte bağla: Ateşi kıs, 3 dakika hafifçe fokurdat. Un pişer, yumurta tam ısınır, çorba kaşığın sırtını kaplar. {tuz:7} tuzu şimdi ekle. Koyuysa 4–5 kaşık sıcak su kat, suluysa 2 dakika daha pişir.",
+    "Naneli yağı gezdir: Küçük tavada {tereyagi} tereyağını orta ateşte erit. Köpüğü sönünce tavayı ocaktan al, {kuru-nane} kuru naneyi atıp 10 saniye çevir; yeşil kalmalı, kararırsa acıdır. Çorbayı dört kâseye böl, yağı üstlerine gezdir."
+  ],
+  "puf": [
+    "Tuzu yoğurttan önce koymak kesilmenin en sık nedenidir. Çorba bağlanıp fokurdadıktan sonra ekleyince güvendesin.",
+    "Çorba yine de pütürlendiyse ocaktan al, yağı koymadan el blenderıyla 10 saniye çek. Pirinç biraz ezilir ama çorba düzelir.",
+    "Yoğurt çok ekşiyse terbiyeye yarım çay bardağı su ekleyerek çırp. Sulu yoğurdun üstündeki suyu dökme, çorbaya o da girer.",
+    "Kapaklı kapta dolapta 2 gün durur ve koyulaşır. Sıcak suyla açıp kısık ateşte sürekli karıştırarak dumanı tütene kadar ısıt."
   ]
 }

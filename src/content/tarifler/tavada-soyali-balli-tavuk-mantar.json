@@ -1,7 +1,7 @@
 {
   "ad": "Tavada soyalı ballı tavuk, mantar",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 23,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Mantarı ekle, yüksek ateşte 6 dakika, suyunu salıp çekene kadar çevir.",
-    "Tavuğu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Mantarı sil, susamı kavur: {mantar} mantarı nemli kâğıt havluyla sil, sapının ucunu kes, yarım santim kalınlığında dilimle. 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı 2 dakika karıştırarak kavur. Açık kahverengi olunca küçük bir kaba al.",
+    "Mantarı kızart: Isınmış tavaya {zeytinyagi:3} zeytinyağını ve mantarı koy, ateşi yükselt. İlk 2 dakika dokunma, sonra 5 dakika arada çevir. Mantar suyunu bırakır, su biter, kenarları kahverengileşir. Tuz atma, sosu tuzludur. Tabağa al.",
+    "Tavuğu doğra: Mantar tavadayken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik küpler kes; ince kuyruk ucunu biraz daha iri bırak ki kurumasın. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu karıştır: {zencefil} taze zencefilin kabuğunu kaşıkla kazı, ince rendele. Üstüne {soya-sosu} soya sosunu, {bal} balı ve {su:15} suyu ekle, bal eriyene kadar çırp.",
+    "Tavuğu kızart: Boşalan sıcak tavayı orta-yüksek ateşe al, {zeytinyagi:3} zeytinyağını yay. Tavuğu tek sıra koy, 3 dakika oynatma. Altı altın rengi olunca çevir, 4–5 dakika daha pişir.",
+    "İçine bak: Sos eti kahverengiye boyamadan en iri küpü kes. İçi bembeyaz, suyu berrak olmalı (74 °C). Pembelik varsa 1–2 dakika daha çevir.",
+    "Birleştir: Mantarı geri koy, ateşi ortaya indir, sosu dök. 1–2 dakika karıştır; sos ince şurup kıvamına gelir, mantar parlar. Ocağı hemen kapat. Derin tabağa al, susamı serp, tavada kalan sosu üstüne kazı."
+  ],
+  "puf": [
+    "Mantar tavuktan önce pişer, çünkü saldığı su tavuğun kızarmasını engeller. Ayrı pişince ikisi de renk alır.",
+    "Zencefil iri rendelenirse lifi ağza gelir. Rendenin en ince yüzünü kullan, elinde kalan lif demetini at.",
+    "Sos şerit gibi uzayıp dibe yapışıyorsa fazla koyulaşmıştır. Ocağı kapat, bir kaşık su ekleyip karıştır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte, bir kaşık suyla, dumanı tütene kadar ısıt; susamı yemeden önce serp."
   ]
 }

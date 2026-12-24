@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. İri mantarları nemli bezle sil, saplarını çıkarıp ince kıy.",
-    "Kapakları çukur yüzü alta gelecek biçimde tepsiye diz, orta rafta 4 dakika pişir.",
-    "Bu arada kavurmanın donmuş yağını sıyır, etini küçük didikle. Mantar sapı ve pul biberle karıştır. Kavurma tuzludur, tuz ekleme.",
-    "Kapakları çevir, içinde biriken suyu dök. Harcı doldur, rendelenmiş kaşarı üstüne koy.",
-    "5 dakika daha pişir; harç iyice ısınsın, peynir kızarsın. Kıyılmış maydanozla ye."
+    "Izgarayı ısıt: Teli orta rafa tak, fırını ızgara ayarına (yalnız üst ısıtıcı) al, 250 dereceye getir. Üst ısıtıcı sen mantarı temizlerken, 5 dakikada kızarır. Izgara ayarın yoksa alt-üst 230 dereceyi tam ısıt; ısınması 10–12 dakika sürer. O zaman aşağıdaki iki pişirmeye 2'şer dakika ekle, yemek 25 dakikayı bulur. Kenarlı bir tepsi çıkar, mantar su bırakacak.",
+    "Mantarı sil ve ayır: {mantar} mantarın iri olanlarını seç; 6–7 cm çapındakilerden 8–10 tane çıkar. Suya tutma, sünger gibi çeker; nemli bezle sil. Sapını tutup hafifçe çevir, tek parça kopar. Sapların kurumuş ucunu kes, kalanını yarım santimden küçük kıy.",
+    "Kapakları önden pişir: Kapakları çukur yüzü aşağı gelecek biçimde tepsiye diz, orta rafta 4 dakika pişir. Mantar burada suyunun çoğunu bırakır. Bunu atlarsan su harcın altında birikir, peynir üstünde yüzer.",
+    "Harcı karıştır: Bu 4 dakikada {kavurma} kavurmayı dolaptan çıkar, üstündeki donmuş yağı bıçağın sırtıyla sıyır, eti 1 cm'den küçük didikle. Kıyılmış mantar sapı ve {pul-biber} pul biberle karıştır. Kavurma tuzludur, tuz atma. {kasar} kaşarı rendele.",
+    "Doldur: Tepsiyi çıkar, kapakları maşayla ters çevir, üstlerinde kalan suyu silkele. Tepsideki suyu da kâğıt havluyla al. Harcı çukurlara tepeleme koy, parmağınla hafif bastır, kaşarı üstlerine paylaştır.",
+    "Kızart: Orta rafta 5–6 dakika daha pişir. Kaşar köpürüp kahverengi benekler almalı, harcın dumanı tütmeli, kapağın kenarı buruşup koyulaşmalı. Peynir erken kızardıysa tepsiyi bir alt rafa indir, 2 dakika daha ver; et ortasına kadar ısınsın.",
+    "Maydanozla ver: {maydanoz} maydanozu yıka, kurula, ince kıy. Kapakları tepside 1 dakika beklet, sonra maşayla kaldırıp tabağa al; dibindeki suyu tepside bırak. Maydanozu üstlerine serp, hemen ye. Bekleyen mantar yeniden su salar."
+  ],
+  "puf": [
+    "Küçük mantarla yapacaksan harcı içine değil üstüne yay. Bütün mantarları ikiye böl, tepsiye diz, süreyi aynı tut.",
+    "Kavurmanın yağını sıyırmak lezzeti azaltmaz. Kalan ince yağ fırında eriyip mantara siner, fazlası tepside göl olur.",
+    "Kapakları harçla önceden doldurma, mantar beklerken sulanır. Harcı sabahtan yapıp dolapta tutabilirsin.",
+    "Artanı dolapta 1–2 gün durur. Sıcak fırında 5 dakika, eti dumanı tütene kadar ısıt."
   ]
 }

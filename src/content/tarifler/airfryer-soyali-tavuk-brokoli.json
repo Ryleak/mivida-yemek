@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer soyalı tavuk ve brokoli",
-  "ozet": "Karıştır, at, unut.",
-  "sure": 20,
+  "ozet": "Tek sos, tek sepet; brokoli sonradan girer.",
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Brokoliyi lokma büyüklüğünde çiçeklere ayır, yıka, iyice kurula.",
-    "Soya, bal, yağ ve sarımsak tozunu bir kapta karıştır; tavuğu ve brokoliyi buna bula.",
-    "Hazneye pişirme kâğıdı ser, tek sıra yay. 190 derecede 14 dakika pişir, yarısında salla.",
-    "En kalın tavuk parçasını kes: içi bembeyaz olmalı. Brokoli uçları hafif kararınca lezzetli olur."
+    "Sosu karıştır: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. Geniş bir kapta {soya-sosu} soya sosunu, {bal} balı, {sarimsak-tozu} sarımsak tozunu ve {zeytinyagi} zeytinyağını bal çözülene kadar çırp. {karabiber:0.5} karabiber ekle, tuz koyma; soya sosu yemeğin tuzunu karşılar. Sosun yarısını başka bir kaba ayır, brokoliye kalacak.",
+    "Tavuğu küp doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik, eş boyda küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu bula: Küpleri birinci kaba at, her yüzü kahverengiye boyanana kadar çevir. Bekletmen gerekmez; vaktin varsa airfryer'ı açmadan önce bulayıp üstü kapalı, dolapta en çok 30 dakika tut.",
+    "Önce tavuk: Küpleri sepete tek sıra, aralıklı diz, 190 derecede 5 dakika pişir. Kapta kalan sosu sepete dökme; altta yanar ve duman yapar. Isıyı 200 dereceye çıkarma, sostaki bal çabuk kararır.",
+    "Brokoliyi hazırla: Tavuk pişerken {brokoli} brokoliyi yıka, 4 cm'lik çiçeklere ayır; sapını soyup yarım santimlik dilimle. Süzgeçte silkele, kâğıt havluya yayıp bastırarak kurula. Su kalırsa sos çiçeğe tutunmaz, sepetin altına akar.",
+    "Brokoliyi ekle: Brokoliyi ayırdığın sosla, çiçeklerin arasına girene kadar karıştır. Sepeti çek, küpleri çevir, brokoliyi aralara ve üste yay. 4 dakika pişir, sepeti salla, 4 dakika daha pişir. Tavuk parlak kahverengi, brokolinin uçları hafif kararmış olmalı.",
+    "Kontrol et, beklet: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Brokolinin sapına çatal batır, diri ama yenir olmalı. Tabağa al, 2 dakika beklet; altta biriken sosu üstüne gezdir."
+  ],
+  "puf": [
+    "İki porsiyon küçük sepete tek sıra sığmaz. Üst üste binen tavuk haşlanır; iki seferde pişir, ilk partiyi tabakta kâğıtla örtüp sıcak tut.",
+    "Çiğ tavuğun durduğu sosu yemeğin üstüne gezdirme. Brokolinin payını bu yüzden baştan ayırırsın.",
+    "Yemek tuzlu geldiyse soya sosunun markası keskindir. Bir sonraki sefere üçte birini suyla değiştir.",
+    "Saklama: Soğuyunca en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 170 derecede 4–5 dakikada ısınır."
   ]
 }

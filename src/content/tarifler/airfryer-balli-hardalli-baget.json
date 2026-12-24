@@ -29,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Bagetleri kurula, sarımsak tozu ve biraz tuzla ov.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Bagetleri diz, 11 dakika pişir, çevir, 9 dakika daha pişir.",
-    "Hardal, bal ve soyayı karıştır, bagetlere sür. 4 dakika daha pişir; bal erken girerse yanar.",
-    "Kemiğe kadar kes, pembe yer kalmasın."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır, sen bagetlere geç.",
+    "Bagetleri hazırla: {tavuk-baget} tavuk bagetini dolaptan şimdi çıkar, yıkama. Kâğıt havluyla derisini kuruyana kadar sil. En kalın yerine kemiğe inen iki kesik at; hem çabuk pişer hem sos etin içine girer. {sarimsak-tozu} sarımsak tozu ve {tuz:3} tuzla ov. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Bagetleri sepete tek sıra, birbirine değmeden diz. Yağ koyma, derisinden çıkan yeter. 190 derecede 11 dakika pişir.",
+    "Sosu karıştır: Bu sırada {hardal} hardalı, {bal} balı ve {soya-sosu} soya sosunu küçük bir kapta, tek renk olana kadar karıştır. Bal kaşığa yapışıp açılmıyorsa kabı sıcak suyun içine oturt, 1 dakikada gevşer. Tuz ekleme, soya sosu ve hardal tuzludur.",
+    "Çevir: Bagetleri maşayla çevir, 9 dakika daha pişir. Derinin yağı bu aşamada erimiş, rengi altın sarısı olmalı. Sos girmeden önce et neredeyse pişmiş olur.",
+    "Sosu sür: Sepeti çek, sosun yarısını fırçayla ya da kaşığın sırtıyla bagetlerin üstüne sür. 2 dakika pişir. Çevir, kalan sosu öteki yüze sür, 2 dakika daha pişir. Sos kabarcıklanır, parlak ve yapışkan olur. Kenarı siyahlaşmaya başlarsa hemen çıkar.",
+    "Kontrol et, beklet: En kalın bageti kemiğe kadar kes; suyu berrak olmalı, pembe yer kalmamalı (74 °C). Pişmediyse ısıyı 170 dereceye indirip 4 dakika daha tut, sos yanmadan içi tamamlanır. Tabakta 2–3 dakika beklet; sos ılıdıkça deriye tutunur, eline akmaz."
+  ],
+  "puf": [
+    "Bal 160 derecenin üstünde hızla kararır. Sosu baştan sürersen bagetin dışı yanık, içi çiğ olur.",
+    "Sosun tümünü bir kerede dökme. İki yüze ayrı ayrı sürülen ince tabaka tutunur, kalın dökülen sos sepetin altına akar ve orada yanar.",
+    "Sepetin tabanına damlayan ballı sos sertleşip yapışır. Sepet ılıkken içine sıcak su doldur, 10 dakikada kendiliğinden çözülür.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 160 derecede 8–9 dakikada ısıt; daha yüksek ısı balı yakar."
   ]
 }

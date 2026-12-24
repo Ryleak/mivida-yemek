@@ -1,9 +1,10 @@
 {
   "ad": "Paprikalı hindi but ve erişte",
   "ozet": "Erişte hindinin suyunda pişer, süzülmez.",
-  "sure": 28,
+  "sure": 40,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "hindi-but",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ve kapya biberi ince dilimle. Kemiksiz hindi butunu ayrı tahtada 1,5 santim küp kes. Tahtayı ve bıçağı köpüklü sıcak suyla yıka.",
-    "Tencerede yağı yüksek ateşte ısıt, hindiyi 5 dakika kızart. Soğanı ve biberi ekle, 3 dakika çevir.",
-    "Salçayı, paprikayı ve tuzu 30 saniye karıştır. 500 ml sıcak su dök, kapaklı 6 dakika kaynat.",
-    "Erişteyi ekle, kapaksız 8 dakika, arada karıştırarak pişir. Dipte biraz sos kalsın, kurursa az su kat. Hindinin ortası pembe kalmasın.",
-    "Ocağı kapat, 2 dakika beklet. Süzme yoğurdu bir kaşık sıcak sosla açıp üstüne koy."
+    "Sebzeyi dilimle: {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes. {kapya-biber} kapya biberin çekirdeğini ayır, aynı incelikte şerit yap. İkisi aynı anda tencereye girecek, bir kapta toplayabilirsin. Isıtıcıda su kaynat, birazdan lazım olacak.",
+    "Hindiyi doğra: {hindi-but} kemiksiz hindi budunu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, içinden geçen sert beyaz sinirleri bıçakla ayır. 1,5 cm'lik küp doğra; but göğüsten geç yumuşar, küçük parça çabuk pişer. Bekletmek gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Hindiyi kızart: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca hindiyi tek kat yay, 3 dakika oynatma. Altı kahverengi olunca çevir, 3 dakika daha kızart. Dipte kalan koyu tortuyu atma, sosa rengini o verecek.",
+    "Soğanla biberi yumuşat: Ateşi ortaya indir, soğanı ve biberi ekle. 4–5 dakika, soğanın kenarları şeffaflaşana kadar karıştır. Sebzenin suyu dipteki tortuyu çözmeye başlar, tahta kaşıkla kazı.",
+    "Salçayı ve paprikayı aç: {domates-salcasi} domates salçasını ekle, 1 dakika, rengi koyulaşana kadar ez. {tatli-paprika} tatlı paprikayı, {tuz:4} tuzu ve {karabiber:1} karabiberi at, yalnız 30 saniye çevir. Paprika çabuk yanar ve acılaşır; suyu elinin altında tut.",
+    "Suyla kaynat: {su:500} sıcak suyu dök, dibini bir kez daha kazı. Kaynayınca kapağı kapat, kısık-orta ateşte 6 dakika pişir. Et bu sürede yumuşamaya başlar, su da erişteye tat verecek kadar koyulaşır.",
+    "Erişteyi pişir: {eriste} erişteyi serp, kaşıkla suyun altına bastır. Kapağı aç, orta ateşte 8–9 dakika pişir, 2 dakikada bir dibinden karıştır. Erişte ısırınca hafif diri kalmalı, dipte kaşığa gelen bir sos durmalı. Erken kurursa 3–4 kaşık sıcak su kat. Bir hindi parçasını böl; içinde pembelik kalmamalı (74 °C).",
+    "Dinlendir, yoğurdu koy: Ocağı kapat, 3 dakika beklet; erişte sosun kalanını çeker. {suzme-yogurt} süzme yoğurdu küçük kapta 2 kaşık sıcak sosla karıştırıp ılıt. Erişteyi derin tabağa al, yoğurdu ortasına bırak."
+  ],
+  "puf": [
+    "En sık hata kapağı kapalı bırakıp gitmektir. Erişte süzülmediği için nişastası dibe çöker; karıştırmazsan yapışır.",
+    "Yoğurdu tencereye katma. Kaynar sosta kesilir, pütürlenir; sosla ılıtıp tabakta koymak bunu önler.",
+    "Bekleyen erişte sosu içer ve katılaşır. Isıtırken yarım çay bardağı sıcak su kat, dumanı tütene kadar karıştır. Dolapta kapaklı kapta 2 gün durur, yoğurdu ayrı sakla."
   ]
 }

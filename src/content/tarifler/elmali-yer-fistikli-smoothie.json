@@ -1,9 +1,10 @@
 {
   "ad": "Elmalı yer fıstıklı smoothie",
   "ozet": "Tok tutan, yoğurtlu elma içeceği.",
-  "sure": 5,
+  "sure": 7,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,17 @@
     }
   ],
   "adimlar": [
-    "Elmayı yıka, çekirdeğini çıkar, kabuğuyla küçük doğra.",
-    "Fıstığı ve sütü blenderda önce tek başına çek, dişe gelen parça kalmasın.",
-    "Elmayı, yoğurdu ve tarçını ekleyip bir dakika çalıştır. Koyuysa biraz su ekle.",
-    "Elma kararmadan hemen iç. Yer fıstığı alerjisinde yerine yulaf koy."
+    "Fıstığı hazırla: {yer-fistigi} yer fıstığının kabuğu varsa kır. Kahverengi ince zarını avucunda ovup üfleyerek ayır; zar içeceğe buruk bir tat verir. Fıstık tuzluysa süzgeçte suyla çalkala.",
+    "Fıstığı sütle çek: {sut} soğuk sütü ve fıstığı blendera koy, yüksek devirde 1 dakika çalıştır. Fıstık önce ve tek başına girer; yoğurt karışımı koyulaştırınca bıçağa değmeden döner, parça kalır. Süt bej renge dönmeli, dipte kırıntı görünmemeli.",
+    "Elmayı doğra: {elma} elmayı yıka, dörde böl, çekirdek yatağını çıkar. Kabuğuyla 2 cm'lik parçalara doğra. Bu işi fıstıktan sonraya bırakmanın nedeni elmanın kararmasıdır.",
+    "Elmayı ve yoğurdu kat: Elmayı, {suzme-yogurt} süzme yoğurdu ve {tarcin} tarçını ekle. 1 dakika çek, durdur, kenara yapışanı kaşıkla sıyır, 20 saniye daha çalıştır. Elma kabuğu yalnız küçük benekler hâlinde görünmeli.",
+    "Kıvamını ayarla: Kaşığı kaldır, içecek kalın bir şerit hâlinde akmalı. Kaşıkta asılı kalıyorsa {su:30} soğuk suyu ekle ve 10 saniye çalıştır. Zaten akıyorsa suyu koyma.",
+    "Hemen iç: Büyük bir bardağa dök, 10 dakika içinde bitir. Elma beklerse esmerleşir, lifi de suyu çekip içeceği koyulaştırır. İçerken dibini karıştır, fıstığın ağır parçaları aşağı iner."
+  ],
+  "puf": [
+    "Yer fıstığı güçlü bir alerjendir. Başkasına vereceksen önce sor, blenderı da sonra sıcak, köpüklü suyla yıka.",
+    "Geniş haznede sütün miktarı bıçağı örtmeyebilir, fıstık da çekilmez. O zaman fıstığı ve sütü dar, uzun bir kapta el blenderıyla çek.",
+    "Tatlı kırmızı elma bu içeceğe tek başına yeter. Yeşil, ekşi elmayla yoğurdun ekşiliği öne çıkar; o zaman yarım yeşil, yarım kırmızı kullan.",
+    "Saklama: En iyisi hemen içmektir. Kapaklı kapta dolapta birkaç saat durur; içmeden önce çalkala, koyulaştıysa 1 yemek kaşığı soğuk su kat."
   ]
 }

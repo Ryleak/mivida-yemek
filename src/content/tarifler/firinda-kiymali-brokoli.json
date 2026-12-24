@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Brokoliyi küçük çiçeklere ayır, kaynar tuzlu suda 2 dakika haşla, iyice süz.",
-    "Tavada yağla kıymayı 6 dakika kızart. Sarımsağı ekle, 30 saniye çevir, tuzla.",
-    "Ateşten al, labne, muskat ve 3 kaşık sıcak suyu karıştır. Brokoliyi kat, fırın kabına yay.",
-    "Rendelenmiş kaşarı serp. 12 dakika, üstü kızarana kadar pişir."
+    "Fırını ve suyu ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortanın bir üstüne tak. Aynı anda geniş bir tencerede {su:1500} suyu kapağı kapalı, yüksek ateşte kaynat, kaynayınca {tuz:10} tuz at.",
+    "Brokoliyi ayır: Su ısınırken {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır. İri çiçekleri sapından ikiye böl. Kalın sapın dış kabuğunu soy, içini yarım santim dilimle; o da yenir.",
+    "Kısa haşla: Brokoliyi kaynar suya at, kapağı açık 2 dakika haşla. Rengi parlak yeşile döner, sapı hâlâ diri kalır; fırında yumuşamaya devam edecek. Suyundan {su:45} suyu bir fincana ayır. Brokoliyi süzgece al, kıyma pişene kadar üstü açık dursun ki buğusu çıksın.",
+    "Kıymayı kızart: Brokoli haşlanırken 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yay ve 2 dakika dokunma; altı kahverengileşsin. Tahta kaşıkla ufalayarak 4 dakika daha, pembelik kalmayıp suyu uçana kadar çevir. {sarimsak} sarımsağı ezip ekle, 30 saniye karıştır, {tuz:2} tuz at.",
+    "Labneyle birleştir: Tavayı ateşten al. {labne} labneyi, {muskat:0.5} muskatı, {karabiber:0.5} karabiberi ve ayırdığın haşlama suyunu ekle, kıymayı saran ak bir sos olana kadar karıştır. Ocağın üstünde yaparsan labne kesilir, pütür pütür olur.",
+    "Kaba yerleştir: Brokoliyi sosun içine at, çiçekleri ezmeden iki üç kez çevir. 20 x 30 cm'lik fırın kabına yay. {kasar} kaşarı rendele, {muskat:0.5} muskatla karıştırıp her yere eşit serp.",
+    "Fırınla, dinlendir: 10–12 dakika pişir; kenarlar fokurdamalı, kaşar altın rengi lekeler almalı. Kıyma tavada pişti, burada yalnız ortasının dumanı tütecek kadar ısınır (kıymada ölçü 71 °C). Çıkar, 3 dakika beklet; sos koyulaşır, tabağa akmadan alınır."
+  ],
+  "puf": [
+    "Sosun sulanmasının nedeni ıslak brokolidir. Süzdükten sonra buğusunu bırakmazsan suyu kabın dibinde toplanır.",
+    "Kap sulu çıktıysa üstünü açık bırakıp 4–5 dakika daha pişir. Kaşar yanmaya başlarsa üstüne folyo ört.",
+    "Brokoliyi 2 dakikadan uzun haşlama; fırından çıktığında ezilir, rengi de haki olur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında 10 dakika, ortası da dumanı tütene kadar ısıt."
   ]
 }

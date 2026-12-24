@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer kıymalı çıtır lavaş",
   "ozet": "Lahmacun tadı.",
-  "sure": 18,
+  "sure": 17,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi ve biberi çok ince kıy; iri parça olursa lavaş ıslanır.",
-    "Kıymayı, sebzeyi, salçayı, tuz ve karabiberi elinle 1 dakika yoğur. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Lavaşı hazneye sığacak boyda katla ya da kes. Harcı kenara kadar incecik, eşit kalınlıkta sür.",
-    "Airfryer'ı 190 derecede ısıt, lavaşı yerleştir, 9 dakika pişir.",
-    "Kıymanın en kalın yerine bak: pembelik kalmamalı, kenarlar kızarmış olmalı. Rulo yapıp yeşillikle ye."
+    "Sebzeyi ince kıy: {domates} domatesi ikiye böl, çekirdekli sulu kısmını sıyırıp at, etli kısmını 3 milimetrelik parçalar hâlinde kıy. {biber} yeşil biberin çekirdeğini ayır, onu da aynı incelikte kıy. İkisini kâğıt havlunun arasında sık. Sulu ya da iri parça lavaşı ıslatır, altı çıtırlaşmaz.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3–4 dakika çalıştır, sen harcı yoğurup lavaşı katlayana kadar ısınır. Sıcak sepet lavaşın altını hemen kurutur; soğuk sepette lavaş önce harcın suyunu çeker.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. Domates, biber, {domates-salcasi} domates salçası, {su:10} su, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle 1 dakika yoğur. Harç köfte gibi sıkı değil, kaşıkla sürülecek kadar yumuşak olmalı.",
+    "Lavaşı ölç, katla: {lavas} lavaşı tezgâha aç. Kenarlarını içe katlayıp sepetin tabanından 1 cm küçük bir kare yap, katlanan yüzü alta getir. Çift kat kenar harcı taşır, ince kenar gibi yanmaz. Sepetin çok küçükse lavaşı ikiye kes, iki seferde pişir.",
+    "Harcı sür: Harcı lavaşın üstüne koy, ıslattığın kaşığın sırtıyla en uca kadar yay. Kalınlığı yarım santimi geçmesin, ortası kenardan kalın olmasın. Ağırlığı lavaşı aşağıda tutar, fan kaldıramaz. Elini, kabı ve kaşığı sıcak, köpüklü suyla yıka.",
+    "Pişir: Lavaşı iki spatulayla ya da tabaktan kaydırarak sepete al. 190 derecede 8–9 dakika pişir, çevirme. 6. dakikada bak; kenar kararıyorsa ısıyı 175 dereceye indir. Kıymanın üstü kahverengi, kenarı çıtır ve altın rengi olmalı.",
+    "Kontrol et, dilimle: Harcın ortasını bıçakla arala; pembelik kalmamalı (71 °C). Pembeyse 2 dakika daha pişir. Tabağa al, 1 dakika beklet, bıçakla dörde kes ve elinle ye. Rulo yapmak istersen üstünü temiz bir bezle 2 dakika ört; buhar lavaşı yumuşatır, çatlamadan sarılır."
+  ],
+  "puf": [
+    "Lavaşın altı yumuşak kaldıysa ters çevirme, harç dökülür. Dilimleyip sepete geri koy, 2 dakika daha tut.",
+    "Harcı sürüp bekletme, hemen pişir. Beş dakika bekleyen lavaş ıslanır, kaldırırken yırtılır.",
+    "Lavaş bayatlayıp sertleştiyse katlamadan önce nemli elini üstünde gezdir, yarım dakika bekle; kırılmadan katlanır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Airfryer'da 180 derecede 3–4 dakikada, dumanı tütene kadar ısıtınca çıtırlığı geri gelir."
   ]
 }

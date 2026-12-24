@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Göğsü yatay ikiye böl, kurula, tuzla. Ispanağı yıka, süz, domatesleri yarıya böl.",
-    "Tavada yağı orta-yüksek ateşte ısıt, tavuğu her yüzü 4 dakika kızart, tabağa al.",
-    "Domates ve sarımsağı 1 dakika çevir, ıspanağı ekle, sönene kadar 1 dakika karıştır.",
-    "Krema ve parmesanı kat, tavuğu suyuyla geri koy, 2 dakika hafif kaynat. En kalın yeri beyaz olmalı."
+    "Göğsü incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Elini üstüne bastır, bıçağı tahtaya paralel tutup kalınlığının ortasından ikiye ayır; 1–1,5 cm kalınlığında dilimlerin olsun. İki yüzüne {tuz:2.5} tuzu ve {karabiber:0.5} karabiberi serp. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Tavuğu keserken 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay.",
+    "Tavuğu kızart: Dilimleri yan yana koy, ateş ortada kalsın. 4 dakika oynatma, altı altın rengi olunca çevir, 3 dakika daha kızart. Temiz bir tabağa al; kalan pişmesini sosta tamamlayacak.",
+    "Sebzeyi hazırla: Tavuk kızarırken {ispanak} ıspanağı bol suda iki kez yıka, süzgeçte sallayıp suyunu akıt, kalın saplarını kopar. {cherry-domates} çeri domatesleri yıka, ikiye böl. {sarimsak} sarımsağı ince dilimle, {parmesan} parmesanı ince rendele.",
+    "Domatesi ve ıspanağı çevir: Orta ateşteki aynı tavaya domatesi ve sarımsağı koy, 1 dakika çevir; sarımsak sararmadan dur. Ispanağı ekle, 1 dakika karıştır, hacmi inip koyu yeşile dönsün. Dipte su biriktiyse yarım dakika daha uçur, yoksa sos sulu olur.",
+    "Kremayı kat: Ateşi kısığa indir. {krema} kremayı dök, dipteki tortuyu kazıyarak karıştır. Kenarları kabarcıklanınca parmesanı azar azar serp, eriyene kadar karıştır. Peynir ve tavuk sosa tuz verir, ayrıca tuz atma.",
+    "Tavuğu tamamla: Tavuğu biriken suyuyla sosa yatır, kısık ateşte 2 dakika pişir, bir kez çevir. En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tabağa önce ıspanaklı sosu, üstüne tavuğu koy."
+  ],
+  "puf": [
+    "Krema koyulaşıp ayrılmaya başladıysa ateş yüksektir. Ocaktan al, 1–2 kaşık sıcak su ekleyip hızla karıştır, toparlanır.",
+    "Parmesanı kaynayan sosa bir kerede atarsan topaklanır. Ateş kısıkken serpe serpe ekle.",
+    "Ispanağın kumu dibe çöker. Yapraklar suyun içindeyken elinle alıp çıkar; suyu üstüne dökersen kum geri döner.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kısık ateşte 1–2 kaşık suyla, kaynatmadan, dumanı tütene kadar ısıt."
   ]
 }

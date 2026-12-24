@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Nar ekşisi, pul biber, sarımsak tozu ve tuzu karıştır. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Tavuğu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye."
+    "Sebzeyi kes: {kabak} kabağı ve {kapya-biber} kapya biberi yıka, kurula. Kabağı soymadan boyuna dörde böl, 1,5 cm'lik parçalar kes. Biberin çekirdeğini ayır, aynı boyda kareler doğra. Kesilen kabağı kâğıt havluya yay, yüzündeki suyu alsın.",
+    "Sosu karıştır: Küçük bir kapta {nar-eksisi} nar ekşisini, {pul-biber} pul biberi, {sarimsak-tozu} sarımsak tozunu ve {su:30} suyu çırp. Bu sos şekerlidir; baştan girerse yanar, en sonda dökülecek.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkamadan kâğıt havluyla kurula. 3 cm'lik küpler doğra, {tuz:1.5} tuzla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:5} zeytinyağını koy, ateşi orta-yükseğe çıkar; yağ dalgalanınca tavuğu tek sıra yay. 3 dakika kımıldatma, çevir, 4–5 dakika daha pişir.",
+    "Pişti mi, bak: En kalın küpü kes; içinde pembelik kalmamalı, akan su berrak olmalı (74 °C). Kontrolü sostan önce yap, nar ekşisi eti koyultur. Tavuğu tabağa al.",
+    "Kabağı ve biberi çevir: Tavaya {zeytinyagi:3} zeytinyağını ve biberi koy, 2 dakika çevir; biber kabaktan geç yumuşar. Kabağı ekle, tek kat yay, 4 dakikada iki üç kez çevir. Yüzleri kızarmalı, ortası diri kalmalı. {tuz:1} tuzu at.",
+    "Sosu parlat: Tavuğu geri koy, ateşi ortaya indir, sosu dök. 1–2 dakika çevir; kabarcıklar irileşir, sos koyulaşıp parçalara yapışır. Tavanın dibinde kaşıkla yol açılıyorsa ocağı kapat. Derin tabağa al, sosun kalanını üstüne sıyır."
+  ],
+  "puf": [
+    "Nar ekşisinin tadı şişeden şişeye değişir. Yemek fazla ekşi geldiyse sosu bir dakika daha koyultma, bir kaşık suyla aç.",
+    "Sos dibe yapışıp kararmaya başladıysa tavayı hemen ateşten çek, iki kaşık su ekle, ateşin dışında karıştır.",
+    "Kabak suyunu salıp haşlanıyorsa tava dolu demektir. Ateşi yükselt, kabağı kenarlara yay, suyu bitmeden sosu dökme.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte bir kaşık suyla, dumanı tütene kadar ısıt; yüksek ateşte sosu yanar."
   ]
 }

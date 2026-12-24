@@ -41,13 +41,19 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 3 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 9 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Tavuğu doğrayıp bulaman bu kadar sürer.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra, boyları eş olsun. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka; domates aynı tahtada kesilecek.",
+    "Salçaya bula: Bir kapta {domates-salcasi} domates salçasını, {zeytinyagi:6} zeytinyağını, {kekik} kekiği, {karabiber} karabiberi, {tuz:1.5} tuzu ve {su:10} suyu ez. Salça açılıp parlayınca tavuğu ekle, her yüzü kaplanana kadar çevir. Bekletmen gerekmez; vaktin varsa airfryer'ı açmadan önce bulayıp üstü kapalı, dolapta 30 dakika tut.",
+    "Önce tavuk: Tavuğu sepetin ortasına tek sıra, aralıklı diz. 200 derecede 4 dakika pişir.",
+    "Sebzeyi hazırla: Bu sırada {domates} domatesi yıka, kurula, dörde böl; soyma, kabuğu dilimi bir arada tutar. {biber} yeşil biberleri yıka, bütün bırak, her birine bıçağın ucuyla bir çizik at; çiziksiz biber şişip patlar. Biberleri ve domatesin kesik yüzlerini {zeytinyagi:5} zeytinyağıyla yağla.",
+    "Birlikte pişir: Sepeti çek, tavuğu çevir. Domatesleri kabuğu altta, kesik yüzü yukarıda olacak biçimde kenara diz; suyu sepete akmaz, içinde kalır. Biberleri boşluklara koy. 200 derecede 6 dakika pişir.",
+    "Ekmeği ekle: {tam-bugday-ekmegi} tam buğday ekmeğini tavukların üstüne koy, 2 dakika daha pişir; hem ısınır hem kenarı kıtırlaşır. Domatesin kenarı büzüşmüş, biberin kabuğu yer yer kararmış olmalı. Ekmek küçük parçaysa fan uçurur, dilimi bölme.",
+    "Kontrol et, sun: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ekmeği ve sebzeyi al, tavuğu 2 dakika daha tut. Domatesleri tabakta çatalla ez, {tuz:1} tuz serp; tavuğu ve biberi yanına koy, 2 dakika beklet. Ekmeği ezilen domatesin suyuna banarak ye."
+  ],
+  "puf": [
+    "Domatesi ince dilimleme. Airfryer'da ince dilim suyunu alttaki hazneye bırakır, tabağa yalnız kabuğu gelir.",
+    "Tuz domatese pişmeden konursa suyunu çeker; bu yüzden tabakta serpiyorsun.",
+    "Domates sert ve ekşi çıktıysa 2 dakika daha tut. Uzun pişen domatesin suyu koyulaşır, tadı şekerlenir.",
+    "Saklama: Tavuğu ve sebzeyi kapaklı kapta dolapta 3 gün tut. Tavada kısık ateşte 1 kaşık suyla, dumanı tütene kadar ısıt; ekmeği o an kızart."
   ]
 }

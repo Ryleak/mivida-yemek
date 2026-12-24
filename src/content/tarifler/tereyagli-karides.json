@@ -1,9 +1,11 @@
 {
   "ad": "Tereyağlı karides",
-  "ozet": "On dakikada sofrada.",
-  "sure": 10,
+  "ozet": "Sarımsaklı tereyağı, kızarmış ekmekle.",
+  "sure": 12,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "karides",
@@ -27,13 +29,17 @@
     }
   ],
   "adimlar": [
-    "Karidesi çözdür, kâğıt havluyla iyice kurula. Sarımsağı ince dilimle.",
-    "Ekmeği dilimle, kuru tavada ya da tost makinesinde kızart.",
-    "Tavada tereyağını orta ateşte erit, sarımsağı 30 saniye çevir; kararmasın.",
-    "Ateşi aç, karidesi tek sıra yay, 2 dakika pişir, çevir, 2 dakika daha. Hepsi pembe ve opak olmalı; fazla tutarsan lastikleşir.",
-    "Tuz ve pul biber serp.",
-    "Tavadan, sosunu ekmeğe banarak ye."
+    "Karidesi kurula: {karides} ayıklanmış karidesi bir gece önceden dolapta çözdür. Unuttuysan kapalı poşetle soğuk suda 20–30 dakikada çözülür; bu süre tarife dahil değildir. Yıkama. Kâğıt havluya yay, üstüne ikinci bir havlu bastır; ıslak karides tereyağını köpürtür ve haşlanır. Sırtında siyah damar varsa bıçak ucuyla çek, dolapta tut. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: 28 cm'lik geniş tavayı orta ateşte 1 dakika ısıt. {ekmek} ekmeği 1,5 cm kalınlığında dilimle, yağsız tavada her yüzünü 1–2 dakika, altın rengi olana kadar kızart. Tabağa dik daya. Tava da karides için ısınmış olur.",
+    "Sarımsağı dilimle: Ekmek kızarırken {sarimsak} sarımsağı soyup kâğıt gibi ince dilimle. {pul-biber} pul biberle birlikte ocağın yanına koy. Ezilmiş sarımsak tereyağında hemen yanar, dilim daha dayanıklıdır.",
+    "Karidesi kızart: Ateşi orta-yükseğe çıkar, {tereyagi:8} tereyağını koy. Köpüğü sönmeye başlayınca karidesleri tek sıra diz, {tuz:2} tuz serp. 2 dakika oynatma; altı pembeleşip kenarı matlaşınca tek tek çevir, 1 dakika daha pişir. Tavaya sığmıyorsa tereyağını bölüp iki seferde yap.",
+    "Sarımsaklı tereyağını yap: Ateşi kısığa indir, karidesleri kenara it. Boşluğa {tereyagi:12} tereyağını ve sarımsağı koy, 30–40 saniye, sarımsağın kenarı saydamlaşıp kokusu çıkana kadar çevir. Pul biberi at, karidesleri bu yağa bula, 20 saniye daha tut.",
+    "Kontrol et, tabakla: Karides mat pembe ve C harfi gibi kıvrıksa pişmiştir; ortasında gri, saydam yer varsa 30 saniye daha bekle. Ocağı kapatıp hemen iki tabağa böl, tavadaki yağı üstüne sıyır. Kızarmış ekmeği bu yağa banarak, tereyağı donmadan ye."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Tereyağını ikiye bölmenin nedeni yanmasıdır. İlk parça kızartır, sonra eklenen parça taze kalıp sosu yapar.",
+    "Tereyağı açık kahverengiye döndüyse sorun yok, kokusu kavrulmuş olur; siyah benek çıktıysa tavayı sil, yeniden başla.",
+    "Karidesin sürekli karıştırılması en sık yapılan hatadır. Yerinden oynamayan karides kızarır, oynayan su salar.",
+    "Saklama: Karidesi kapaklı kapta dolaba koy, ertesi gün ye. Kısık ateşte, dumanı tütene kadar kısaca ısıt; ekmeği yeniden kızart."
+  ]
 }

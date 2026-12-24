@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve yumurta.",
-  "sure": 23,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Röştiyi tabağa al, yumurta şeritlerini üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Patatesi rendele ve sık: {patates} patatesi ve {sogan} soğanı soy, rendenin iri gözünde rendele. Temiz bir mutfak bezine topla, lavabonun üstünde burarak 1 dakika sık; damla kesilince dur. {tuz:1.5} tuzla karıştır. Rende beklerse kararır ve yeniden sulanır, tavayı hemen ocağa koy.",
+    "Röştinin altını kızart: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını tabana yay. Patatesi 17–18 cm çapında, 1 cm'den ince bir daire hâlinde bastır. 7 dakika oynatma. Kenarı altın rengi olup tavayı sallayınca tek parça kayıyorsa altı tamamdır.",
+    "Ters çevir: Röştiyi düz bir tabağa kaydır, ikinci tabağı üstüne kapatıp çevir. Tavaya {zeytinyagi:3} zeytinyağını koy, röştiyi geri kaydır, 5–6 dakika daha pişir. Çatal ortasına kolayca girince tel ızgaraya al. Tabağa düz koyarsan altı buğudan yumuşar.",
+    "Yumurtayı çırp: Röştinin ikinci yüzü pişerken {yumurta} yumurtayı dolaptan çıkar, bir kâseye kır. {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 1 dakika, rengi eşitlenip üstü köpürene kadar çırp.",
+    "Yoğurdu karıştır: {dereotu} dereotunu ince kıy, {yogurt} yoğurt ve {tuz:0.5} tuzla küçük bir kâsede çırp. Omlet pişerken dolapta dursun; serin yoğurt sıcak yumurtanın yanında daha belirgin gelir.",
+    "Omleti pişir: Tavayı ocaktan 1 dakika çek; röştiden kızgın kalan tava yumurtayı anında sertleştirir. Ateşi orta-kısığa al, {zeytinyagi:2} zeytinyağını yay, yumurtayı dök. 1 dakika boyunca kenarı spatulayla ortaya it. Kapağı kapat, 3–4 dakika pişir; ortasında akışkan yer kalmamalı (71 °C).",
+    "Şerit kes: Omleti tahtaya kaydır, 1–2 dakika beklet ki toparlansın. Gevşekçe rulo yap, parmak kalınlığında dilimle, şeritleri elinle aç.",
+    "Tabağa al: Röştiyi tabağa koy, yumurta şeritlerini üstüne kabarık biçimde yığ. Yoğurdu yanına ver. Röşti soğuduysa boş tavada orta ateşte yüzünü 1 dakika tut, sonra yumurtayı koy."
+  ],
+  "puf": [
+    "Tavanın dibinde patates kırıntısı kaldıysa yumurtadan önce sil. Kırıntı yanar, omlet oradan yapışır.",
+    "Kapağın yoksa omletin üstüne düz bir tabak kapat. Üst yüz buharla pişer; ters çevirmeye uğraşma, ince omlet yırtılır.",
+    "Beyazı kendin ayırdıysan sarıları kapaklı kapta dolaba koy, 2 gün içinde kullan. Hazır kutu beyaz da aynı sonucu verir.",
+    "Saklama: Yumurta ve röşti dolapta ayrı kaplarda 1 gün durur. Röştiyi yağsız tavada ısıt; yumurtayı ortası da dumanı tütene kadar ısıtıp ye."
   ]
 }

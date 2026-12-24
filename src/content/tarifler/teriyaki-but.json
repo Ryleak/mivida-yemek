@@ -1,7 +1,7 @@
 {
   "ad": "Teriyaki but",
   "ozet": "Kemiksiz but, parlak sos.",
-  "sure": 18,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -29,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz butu 3 santim parçala, kurula. Brokoliyi küçük çiçeklere ayır.",
-    "Tavada yağı orta-yüksek ateşte ısıt, eti 5 dakika dokunmadan kızart, çevir, 5 dakika daha pişir.",
-    "Brokoliyi ve 3 kaşık suyu ekle, kapağı 3 dakika kapat.",
-    "Kapağı aç, teriyakiyi dök, 2 dakika, sos yapışana kadar çevir. Etin içi beyaz olmalı. Susam serp."
+    "Susamı kavur: 28 cm'lik yapışmaz tavaya {susam} susamı koy, orta ateşte 1–2 dakika sallayarak kavur. Rengi açık altına dönüp kokusu çıkınca hemen küçük bir kâseye dök; tavada kalırsa yanar. Tava böylece ısınmaya da başlamış olur, ocaktan al.",
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 3 cm'lik küçük çiçeklere böl, suyunu silkele. İri çiçekleri sapından ikiye ayır ki 3 dakikada hepsi aynı anda pişsin.",
+    "Budu kes: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kenarındaki sarı yağ topaklarını al, 3 cm'lik parçalar kes. Tuz atma; teriyaki sosun kendi tuzu yeter. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Eti kızart: Tavayı orta ateşte 1–2 dakika ısıt; bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar. Budu tek sıra yay, 5 dakika oynatma. Altı koyu altın rengi olunca çevir, 4 dakika daha kızart. Tavada çok yağ biriktiyse kâğıt havluyla bir kısmını çek; yağlı ete sos tutunmaz.",
+    "Brokoliyi buharda pişir: Ateşi ortaya indir. Brokoliyi etin arasına dağıt, {su:45} sıcak suyu dök, kapağı hemen kapat, 3 dakika açma. Rengi parlak yeşil olmalı, sapına bıçak hafif dirençle girmeli.",
+    "Eti kontrol et: Sosu dökmeden önce en iri parçayı ortadan kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse kapağı kapatıp 2 dakika daha tut. Sonra kapağı aç, dipte kalan suyu 1 dakikada uçur.",
+    "Sosu yapıştır: {teriyaki} teriyaki sosu her yere gezdir, orta ateşte 1–2 dakika sürekli çevir. Önce ince köpürür, sonra koyulaşıp parçalara parlak bir kat olarak yapışır. Kaşığın arkasını kapladığı an ocağı kapat. Tabağa al, susamı serp."
+  ],
+  "puf": [
+    "Teriyaki şekerlidir, parlak hâlden yanığa 1 dakikada geçer. Sosu en sona bırak ve tavanın başından ayrılma.",
+    "Sos fazla koyulaşıp yapış yapış olduysa 1–2 kaşık sıcak su kat, çevir; yeniden açılır.",
+    "But göğüsten geç pişer ama kurumaz. Kuşkun varsa sosu koymadan önce 2 dakika fazla pişirmek zarar vermez.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

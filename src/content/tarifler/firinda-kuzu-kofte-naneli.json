@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kabağı yarım santim halka kes, yağ ve tuzla geniş tepsiye tek kat yay.",
-    "Kuzu kıymayı kıyılmış nane, galeta unu, ezilmiş sarımsak ve tuzla 2 dakika yoğur. 10 küçük yassı köfte yap.",
-    "Köfteleri kabakların yanına diz. 9 dakika pişir, köfteleri ve kabağı çevir.",
-    "7-8 dakika daha pişir. Köftenin içi pembe kalmasın. Ezineyi ufalayıp ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 10 dakika ısınsın. Rafı ortaya tak. En geniş tepsine pişirme kâğıdı ser.",
+    "Kabağı dilimle: {kabak} kabağı yıka, uçlarını kes, soyma; kabuğu dilimi bir arada tutar. Yarım santim kalınlığında halkalar kes, kâğıt havluyla iki yüzünü kurula. Kesince bekletme, su salar. {zeytinyagi} zeytinyağıyla harmanla, tepsinin yarısından biraz fazlasına tek kat yay.",
+    "Harcı yoğur: {nane:6} taze naneyi yıka, kurula, saplarını atıp yapraklarını ince kıy. {sarimsak} sarımsağı ez. {kuzu-kiyma} kuzu kıymayı dolaptan şimdi çıkar; naneyi, sarımsağı, {galeta-unu} galeta ununu, {tuz:3} tuzu ve {karabiber:0.5} karabiberi ekle. 2 dakika, harç toparlanana kadar yoğur. Kuzu kıyma yağlıdır, elinde uzun kalırsa yağı erir ve harç gevşer.",
+    "Köfteleri diz: Elini ıslat, harçtan 10 küçük köfte yap; 1,5 cm kalınlıkta, 5 cm eninde olsunlar. Tepsinin boş yanına aralıklı diz. Beklemesi gerekmez. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Tepsiyi orta rafa ver, 9 dakika pişir. Köftelerin çevresinde erimiş yağ toplanır, kabağın kenarları büzülmeye başlar.",
+    "Çevir ve bitir: Köfteleri ve kabak halkalarını maşayla çevir. Kabağa {tuz:1} tuz serp; baştan tuzlarsan suyunu salar, kızarmaz. 7–8 dakika daha pişir. Köfte kahverengi, kabak yer yer altın rengi olmalı.",
+    "Kontrol et, topla: Bir köfteyi ortadan kes; içi pembe olmamalı, suyu berrak akmalı (71 °C). Pembeyse 2 dakika daha tut. Köfteleri 2 dakika dinlendir. Kabağı tabağa yay, köfteleri üstüne koy, {ezine} ezine peynirini ufala, {nane:2} taze naneyi elinle koparıp serp."
+  ],
+  "puf": [
+    "Tepside biriken kuzu yağını tabağa dökme; soğuyunca donar ve ağır gelir. Köfteyi maşayla alırsan yağ tepside kalır.",
+    "Kabak sulandıysa köfteleri al, tepsideki suyu dök, kabağı üst rafta 3–4 dakika daha tut.",
+    "Ezine tuzludur, bu yüzden köftenin tuzu az tutuldu. Peynirin çok tuzluysa soğuk suda 5 dakika beklet, kurula.",
+    "Saklama: Köfteler kapaklı kapta dolapta 3 gün durur. Kabak ertesi gün yumuşar, onu ilk gün bitir."
   ]
 }

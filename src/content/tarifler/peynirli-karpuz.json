@@ -4,6 +4,7 @@
   "sure": 8,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "karpuz",
@@ -19,9 +20,17 @@
     }
   ],
   "adimlar": [
-    "Karpuzu soy, 3 cm'lik küpler doğra, çekirdeklerini ayıkla.",
-    "Beyaz peyniri iri ufala.",
-    "Naneyi yaprak yaprak ayır, büyükse elinle yırt.",
-    "Karpuzu tabağa al, peyniri ve naneyi üstüne serp. Dolapta soğuk tut, hemen ye."
+    "Karpuzu yıka: Karpuzun kabuğunu kesmeden önce akan suda ov, kurula; bıçak kabuktaki kiri içine taşır. Miktar kabuksuz ettir, 5 kiloluk bir karpuzun aşağı yukarı altıda biri yeter. Karpuz dolaptan soğuk çıkarsa tabak daha iyi olur.",
+    "Kabuğunu ayır: Dilimi tahtaya yatır, yuvarlak kenarı boyunca keserek yeşil kabuğu ve altındaki beyaz kısmı ayır. Beyaz kısım sert ve tatsızdır. Kaymaması için tahtanın altına nemli bir bez ser.",
+    "Küp doğra: {karpuz} karpuzu 3 cm'lik küplere doğra. Görünen çekirdekleri bıçağın ucuyla çıkar. Küpleri süzgeçte 2 dakika beklet, fazla suyu aksın; yoksa peynir tabakta erir gibi dağılır.",
+    "Naneyi ayıkla: {nane} taze naneyi soğuk suda çalkala, kâğıt havluyla hafifçe kurula. Yapraklarını kopar, sapını at. İri yaprağı elinle ikiye üçe yırt; bıçak kesilen kenarı karartır.",
+    "Peyniri ufala: {beyaz-peynir} beyaz peyniri dolaptan şimdi çıkar, suyunu kâğıt havluya al. Elinle 1–2 cm'lik parçalara böl. Çok küçük ufalarsan karpuzun suyunda kaybolur.",
+    "Tabağı kur: Karpuzu geniş bir tabağa tek kat yay. Peyniri aralarına bırak, naneyi en üste serp. Tuz ekleme, karpuzun tatlısını peynirin tuzu dengeler. Bekletmeden, soğukken ye."
+  ],
+  "puf": [
+    "Peynir fazla tuzluysa dilimini 10 dakika soğuk suda beklet, kurula, öyle ufala.",
+    "Karpuzu seçerken yere değen yerine bak: sarı leke olgunluk işaretidir. Lekesi beyaz olan erken toplanmıştır, tadı yavan olur.",
+    "Karıştırma, diz. Kaşıkla çevrilen peynir karpuza sıvanır, tabak pembe ve bulanık olur.",
+    "Saklama: Doğranmış karpuz kapaklı kapta dolapta 2 gün durur. Peyniri ve naneyi yiyeceğin anda ekle."
   ]
 }

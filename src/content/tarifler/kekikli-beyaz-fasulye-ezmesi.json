@@ -1,9 +1,10 @@
 {
   "ad": "Kekikli beyaz fasulye ezmesi",
   "ozet": "Humusa kardeş, tahinsiz meze.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Beyaz fasulyeyi süz, bol suyla durula. Süsleme için bir kaşığını ayır.",
-    "Kalan fasulyeyi sarımsak, limon suyu, tuz ve yağın üçte ikisiyle blenderdan geçir. Koyuysa birer kaşık soğuk su ekle.",
-    "Havucu soy. Havucu ve salatalığı parmak kalınlığında çubuklara kes.",
-    "Ezmeyi tabağa al, kaşığın tersiyle ortasını çukurlaştır. Kalan yağı, kekiği ve ayırdığın taneleri ortaya koy.",
-    "Sebze çubukları ve krakerle ye. Artanı kapalı kapta dolapta 2 gün saklanır."
+    "Fasulyeyi durula: Konserve kuru fasulyeyi süzgece dök, koyu suyu aksın; yazan miktar süzülmüş hâlidir. Soğuk suyun altında köpük kalmayana kadar 30 saniye durula; fazla tuzu ve kutu tadı gider. Süzgeci salla. {fasulye-konserve:20} fasulyeyi üstüne koymak için ayır, {fasulye-konserve:280} fasulyeyi blendera al.",
+    "Sarımsağı ez: {sarimsak} sarımsağı soy. Tahtada {tuz:1} tuzla birlikte bıçağın yanıyla bastırarak macun yap. Küçük bir kapta {limon-suyu} limon suyuyla karıştır ve sebzeyi doğrarken beklet; limon çiğ sarımsağın keskinliğini alır.",
+    "Sebzeyi çubuk kes: {havuc} havucu yıka, soy, uçlarını at. {salatalik} salatalığı yıka, kurula, kabuğuyla bırak. İkisini de 7 cm uzunluğunda, 1 cm kalınlığında çubuklara kes. Daha incesi koyu ezmeyi taşırken kırılır.",
+    "Ezmeyi çek: Fasulyenin üstüne sarımsaklı limon suyunu ve {zeytinyagi:12} zeytinyağını ekle. 1 dakika çek, durdur, kenarları sıyır. {su:30} soğuk suyu yemek kaşığıyla azar azar katarak 1 dakika daha çek. Ezme pürüzsüz olmalı, kaşıkla alınca şeklini korumalı; bu kıvama gelince suyun kalanını koyma.",
+    "Tadına bak: Bir havuç çubuğunu batırıp öyle tat; ezme tek başına tuzlu gelse de havuçla dengelenir. Tuz eksikse bir tutam ekle, 5 saniye daha çek.",
+    "Tabağa al: Ezmeyi yayvan bir tabağa boşalt, kaşığın tersiyle halka biçiminde bir oluk aç. {zeytinyagi:6} zeytinyağını oluğa dök. {kekik} kekiği avucunda ovarak serp, ayırdığın taneleri ortaya koy.",
+    "Çevresini diz: Havuç ve salatalık çubuklarını bir yana, {tam-tahilli-kraker} tam tahıllı krakeri öbür yana koy. Kraker ıslak sebzeye değerse yumuşar. Ezmenin beklemesi gerekmez, hemen batırarak ye."
+  ],
+  "puf": [
+    "Ezme pütürlü kaldıysa fasulye fazla soğuktur ya da su azdır. 1 yemek kaşığı ılık su ekle, 1 dakika daha çek; ılıkken kabuklar daha kolay ezilir.",
+    "Fazla sulandıysa kapaklı kapta dolapta 30 dakika tut. Fasulye suyu çeker, ezme kendiliğinden toplanır.",
+    "Tuz baştan az konur, çünkü konserve fasulye tuzlu suda bekler ve markadan markaya değişir. Sonradan eklemek kolaydır, fazlası geri alınmaz.",
+    "Saklama: Ezme kapaklı kapta dolapta 2 gün durur. Çubukları ayrı kapta sakla. Dolaptan çıkan ezme katılaşır, 10 dakika dışarıda bekleyince açılır."
   ]
 }

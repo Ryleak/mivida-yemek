@@ -49,9 +49,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu yarım santimden küçük doğra, kurula. Soğanı ince kıy, sumak ve maydanozla ov, domatesi küçük doğra.",
-    "Tavayı yüksek ateşte ısıt, yağı ve tavuğu koy, 4 dakika çevir.",
-    "2 kaşık su, toz biber, pul biber ve tuz at; su buharlaşırken 2 dakika daha pişir. Et bembeyaz olmalı.",
-    "Lavaşı tavadaki yağa bastırıp ısıt. Tavuk, domates ve soğanı koy, sar, limonla ye."
+    "Soğanı ov: {sogan} soğanı incecik yarım ay kes. {maydanoz} maydanozu yaprağıyla ince kıy. İkisini {sumak} sumak ve {tuz:0.5} tuzla bir kâsede 30 saniye parmaklarınla ov; soğan yumuşar, acısı gider. {domates} domatesi yarım santimlik küp doğra, ayrı beklet.",
+    "Tavuğu incecik doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kurula. Önce yarım santim kalınlığında şerit, sonra şeritleri yan yana dizip yarım santimlik küçük parçalar kes. Tantuniyi tantuni yapan bu boydur; iri parça hem geç pişer hem lavaşta yuvarlanır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 26–28 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, 20 saniyede dalgalanır.",
+    "Tavuğu kavur: Tavuğu tavaya yay, 1 dakika oynatma. Sonra tahta kaşıkla topakları ayırarak 3–4 dakika çevir. Saldığı su çekilmeli, parçaların pembesi kalmamalı ve kenarları hafif kızarmalı.",
+    "Baharatı ve suyu ver: Ateşi ortaya indir. {kirmizi-toz-biber} kırmızı toz biberi, {pul-biber} pul biberi ve {tuz:1.5} tuzu at, 15 saniye çevir. Hemen {su:45} sıcak suyu dök; su, baharatın yanmasını önler. 2 dakika, dipte yalnız kırmızı yağlı bir sos kalana kadar pişir. En iri parçayı böl; içi bembeyaz olmalı (74 °C).",
+    "Lavaşı yağa bastır: Tavuğu tavanın bir yanına it. {lavas} lavaşı boş kalan yere ser, kırmızı yağa bastır, 15–20 saniye tut. Yalnız bir yüzü yağlansın, yumuşasın; uzun kalırsa kurur ve sararken kırılır.",
+    "Sar: Lavaşı yağlı yüzü üstte tahtaya al. Ortasına boydan boya tavuğu, domatesi ve sumaklı soğanı diz. {limon} limonu üstüne sık, alt ucunu 3 cm içe katla, yanlardan sıkıca sar. Hemen ye; beklerse domatesin suyu lavaşı ıslatır."
+  ],
+  "puf": [
+    "Göğsü kesmeden önce 10 dakika dondurucuda tutarsan sertleşir, ince doğramak kolaylaşır. Vaktin yoksa atla.",
+    "Tavuk hep beyaz kalıyor ve su içinde yüzüyorsa ateş düşüktür. Baharatı atmadan önce ateşi yükselt, suyu uçur.",
+    "Toz biber yağda 30 saniyeden uzun kalırsa kararıp acılaşır. Suyu elinin altında hazır tut.",
+    "Saklama: Yalnız tavuğu sakla, kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla, dumanı tütene kadar ısıt; lavaşı yerken sar."
   ]
 }

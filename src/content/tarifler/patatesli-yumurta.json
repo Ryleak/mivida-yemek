@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "patates",
@@ -23,10 +24,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi soy, 1 cm'lik küpler doğra, kâğıt havluyla kurula. Soğanı ince doğra.",
-    "Tavada yağı orta ateşte ısıt, patatesi tek sıra yay, kapağı kapalı 8 dakika, ara ara çevirerek pişir.",
-    "Kapağı aç, soğanı ekle, 4 dakika patates kızarıp soğan yumuşayana kadar çevir. Tuzla.",
-    "Yumurtaları kır, istersen hafifçe karıştır.",
-    "Ateşi kıs, kapağı kapat, 4-5 dakika, yumurta tamamen katılaşana kadar pişir."
+    "Patatesi doğra: {patates} patatesi soy, 1 cm'lik küpler doğra. Büyük küpün içi çiğ kalır, küçüğü dağılır; boyları eşit tut. Süzgeçte soğuk suyla 10 saniye durula, yüzündeki nişasta gitsin. Temiz bir bezle iyice kurula; ıslak patates tavaya yapışır ve yağ sıçratır.",
+    "Tavayı ısıt: 28 cm'lik kapaklı yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tavayı eğip her yere yay. Yağ dalgalanınca hazırdır; bu arada {sogan} soğanı soyup yarım santimden küçük küpler doğra.",
+    "Patatesi kapakla pişir: Patatesi tek sıra yay, 3 dakika oynatma, altı tutsun. Kapağı kapat, orta ateşte 5–6 dakika pişir. Bu sürede kapağı iki kez aç, spatulayla alttan çevir. İçi buharla yumuşar; bıçağın ucu küpe dirençsiz girmeli.",
+    "Patatesi kızart: Kapağı aç, buhar çıksın. Orta ateşte 3 dakika, iki kez çevirerek kızart. Küplerin en az iki yüzü altın rengi olsun. Kapağı açmadan kızartmaya çalışma; içeride kalan buhar kabuğu yumuşatır.",
+    "Soğanı ekle: Soğanı ve {tuz:2} tuzu ekle, 3 dakika, soğan şeffaflaşıp kenarı sararana kadar çevir. Soğan baştan girseydi patates pişene kadar yanardı. {karabiber:0.5} karabiberi serp, bir küpün tadına bak; tuzu şimdi ayarla.",
+    "Yumurtayı kır: Ateşi kısığa indir, patatesi eşit yay. Kaşığın sırtıyla üç yer aç, {yumurta} yumurtayı tek tek oraya kır. Yumurtaların üstüne {tuz:0.5} tuz serp. Karışık seversen yumurtayı kâsede çatalla çırpıp patatesin üstüne gezdir; süresi aynıdır.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 4–5 dakika tut. Beyazda saydam yer kalmamalı, sarının üstü mat ve dokununca toplu olmalı. Beyaz patateslerin arasında geç pişer; spatulayla bir köşeyi kaldırıp altına bak.",
+    "Tabağa al: Ocağı kapat, kapağı açıp 1 dakika beklet. Geniş spatulayı tavanın dibine kadar sok, kızarmış alt yüzü kopmadan iki tabağa böl. Patates sıcakken çıtırdır, bekledikçe yumuşar; hemen ye."
+  ],
+  "puf": [
+    "Patates tavaya yapıştıysa kazıma. Yarım dakika daha bekle; kabuk oluşunca kendiliğinden kalkar.",
+    "Tavayı doldurma. Küpler üst üste gelirse kızarmaz, haşlanır; küçük tavada iki seferde kızart.",
+    "Kapağın içinde biriken suyu patatesin üstüne damlatma. Kapağı yana eğerek aç, suyu lavaboya silk.",
+    "Haşlanmış artık patates de olur: kapaklı bölümü atla, doğrudan 5 dakika kızart. Yemeğin kalanını kapaklı kapta dolaba koy, ertesi gün dumanı tütene kadar ısıtıp ye."
   ]
 }

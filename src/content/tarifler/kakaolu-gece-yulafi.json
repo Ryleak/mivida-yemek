@@ -1,9 +1,10 @@
 {
   "ad": "Kakaolu gece yulafı",
-  "ozet": "Çikolata tadında.",
+  "ozet": "Çikolata tadında. Dolapta en az 6 saat bekler.",
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Muzun yarısını kavanozda çatalla ez.",
-    "Süt ve kakaoyu ekle, kakao topak kalmayana kadar karıştır.",
-    "Yulafı ekle, karıştır, kapağı kapat.",
-    "Dolapta en az 6 saat ya da bir gece beklet.",
-    "Sabah karıştır, kalan muzu dilimleyip üstüne koy, fıstık ezmesini ekle."
+    "Akşamdan başla: Yulafın yumuşaması için dolapta en az 6 saat gerekir, bu yüzden bir gece önce hazırla. Yaklaşık iki su bardağı alan, geniş ağızlı ve kapaklı bir kavanoz seç; muzu içinde ezeceksin.",
+    "Muzu ez: {muz:50} muzu kavanoza koy, çatalla püre olana kadar ez. Kalan yarısını kabuğuyla bırak, kesik yüzünü streçle sar ve dolaba kaldır. İçinde şeker yok, tadı bu ezilen muz veriyor; kabuğu benekli, olgun bir muz al.",
+    "Kakaoyu aç: {kakao} kakaoyu ve {sut:30} sütü muzun üstüne koy. Kaşığın tersiyle bastıra bastıra 1 dakika karıştır; parlak, koyu bir macun olmalı. Kakao soğuk sütün tamamına birden dökülürse yüzer ve kuru topak kalır.",
+    "Yulafı kat: {sut:150} sütü azar azar ekle, her seferinde karıştır; rengi eşit kahverengi olsun. {yulaf} yulafı ekle, dibe kadar 30 saniye çevir. Karışım bu hâliyle bol sulu görünür, yulaf gece sütü çekecek.",
+    "Dolapta beklet: Kapağı kapat, buzdolabında en az 6 saat ya da bütün gece beklet. Yulaf ezilecek kadar yumuşamış, süt koyulaşmış olmalı. Üstünde ince bir sıvı kaldıysa sorun değil, karışınca kaybolur.",
+    "Muz ve ezmeyle bitir: Sabah dibinden yukarı karıştır; kaşık zor dönüyorsa 1–2 kaşık soğuk su kat. {muz:50} muzu soyup yarım santimlik dilimle, üstüne diz. {fistik-ezmesi} fıstık ezmesini kaşıkla küçük parçalar hâlinde aralarına bırak, kavanozdan ye."
+  ],
+  "puf": [
+    "Şekerli kakaolu içecek tozu kullanma; tarif şekersiz, koyu kakaoya göredir. İçecek tozuyla renk açık, tat fazla tatlı olur.",
+    "Fıstık ezmesi dolaptan çıkınca taş gibiyse kavanozunu 2 dakika ılık suda tut; soğuk cam sıcak suda çatlayabilir. Akşamdan katarsan da olur, tadı bütün yulafa yayılır.",
+    "Acı geldiyse muzun hamdır. Kalan muzu dilimlemek yerine ezip karıştır, tatlılığı dağılsın.",
+    "Saklama: Üstü konmamış hâliyle kapalı kavanozda dolapta 2 gün durur. Dilimlenmiş muzu yiyeceğin sabah ekle, yoksa kararır."
   ]
 }

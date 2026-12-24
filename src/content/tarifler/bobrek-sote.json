@@ -1,7 +1,7 @@
 {
   "ad": "Böbrek sote",
   "ozet": "Sirkede bekler, çabuk pişer.",
-  "sure": 15,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Böbrekleri ortadan böl, ortasındaki beyaz damarı kes. Sirkeli soğuk suda 5 dakika beklet, durula, kurula, dilimle.",
-    "Soğanı ve mantarı ince doğra. Tavada tereyağının yarısıyla 5 dakika, suyu çekilene kadar çevir, tabağa al.",
-    "Ateşi yükselt, kalan tereyağında böbreği tek sıra 3-4 dakika kızart. Fazlası sertleştirir.",
-    "Mantarı geri koy, kekik ve tuz ekle, 1 dakika çevir. İçi pembe akmamalı. Maydanozla ye."
+    "Böbreği temizle: {kuzu-bobrek} kuzu böbreğini dolaptan çıkar. Üstünde saydam zar varsa soy. Her birini boyuna ikiye böl, ortadaki sert, beyaz damarı ve çevresindeki yağı mutfak makasıyla dipten kes; ağır koku oradan gelir, pişince de sert kalır. Tahtayı ve makası sıcak, köpüklü suyla yıka.",
+    "Sirkeli suda beklet: Bir kâseye {su:500} soğuk su ve {sirke} sirke koy, böbrekleri içine bırak. Üstünü kapat, sebze kızarana kadar 10–15 dakika dolapta beklet; kokusu hafifler. Yarım saati geçirme, sirke eti sertleştirir. Musluğun altında yıkama, su çevreye sıçrar.",
+    "Sebzeyi doğra: Böbrek beklerken {mantar} mantarı nemli kâğıt havluyla sil, yarım santim kalınlığında dilimle. {sogan} soğanı yarım santim kalınlığında yarım ay kes. {maydanoz} maydanozu kıy, ayrı tut.",
+    "Mantarı ve soğanı kızart: Böbrek hâlâ dolaptayken 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika ısıt, {tereyagi:6} tereyağını erit. Mantarı koy, 4 dakika çevir; suyunu salıp çeksin. Soğanı ekle, 3 dakika daha, soğan şeffaflaşıp mantar kızarana kadar pişir. Tabağa al.",
+    "Böbreği kurula, dilimle: Böbreği süz, suyunu lavaboya sıçratmadan dök. Kâğıt havluyla iki kez kurula; böbrek çok su tutar, ıslak girerse gri bir suda haşlanır. 1 cm kalınlığında dilimler kes ve yeniden havluya bastır.",
+    "Böbreği kızart: Tavayı orta-yüksek ateşte 1 dakika ısıt, {tereyagi:6} tereyağını koy, köpüğü sönmeye başlayınca böbreği tek sıra yay. 2 dakika oynatma, çevir, 2 dakika daha pişir. Tavaya sığmıyorsa iki seferde yap. Su birikirse ateşi yükselt, uçur.",
+    "Birleştir, kontrol et: Mantarı ve soğanı geri koy, {kekik} kekiği, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle, 1 dakika çevir. En kalın dilimi kes; içi gri-kahve olmalı, pembe su akmamalı (71 °C). Akıyorsa 1 dakika daha tut. Ocağı kapat, 1 dakika beklet, tabağa al, maydanozu serp."
+  ],
+  "puf": [
+    "Böbrek ya çok kısa ya çok uzun pişer. 5–6 dakikayı aşınca lastikleşir; öyle olduysa yarım su bardağı sıcak suyla kapağı kapalı, kısık ateşte 30 dakika pişirip yumuşat.",
+    "Beyaz damarı tümüyle çıkar. Kokunun çoğu ondandır, sirkeli su tek başına gidermez.",
+    "Tuzu en sonda at. Tavada tuzlanan böbrek suyunu bırakır, kızarması durur.",
+    "Böbreği aldığın gün pişir. Kalan yemeği kapaklı kapta dolaba koy, ertesi gün ye; dumanı tütene kadar, uzatmadan ısıt."
   ]
 }

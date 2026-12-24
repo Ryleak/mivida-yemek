@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Hindiyi üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Sebzeyi önce hazırla: Makarna suyu için su ısıtıcıyı doldurup çalıştır. Çiğ et tahtaya değmeden {domates} domatesi 1 cm'lik küp doğra. {semizotu} semizotunun kalın saplarını ayır, yapraklarını bol suda iki üç kez, kum çıkmayana kadar yıka, kurula. İkisini ayrı kaplarda dolaba koy; soğuk girerlerse salata daha diri olur.",
+    "Makarnayı haşla: Orta boy tencereye {su:600} kaynar suyu dök, yüksek ateşte yeniden fokurdat, {tuz:6} tuzu at. {tam-bugday-makarna} tam buğday makarnayı ekle, bir dakika karıştır, sonra kapaksız, orta-yüksek ateşte paketteki süre kadar pişir. Bu 9–10 dakikada hindiyi hazırlayacaksın.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde, 1 cm kalınlığında, parmak boyu şeritler kes; hindi göğsü yağsızdır, ince ve eş boyda kesilince kurumadan pişer. {zeytinyagi:2} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla ov. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Makarnayı soğut: Makarnayı süz, soğuk suyun altında 30 saniye çevirerek soğut, süzgeçte bırak damlasın. Üstüne sıcak et geleceği için makarnanın serin olması şart; ikisi de sıcak olursa yoğurt kesilir.",
+    "Hindiyi kızart: 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, su damlası cızırdayınca {zeytinyagi:4} zeytinyağını koy. Şeritleri aralıklı diz, 2 dakika oynatma. Altı kızarınca çevir, 3–4 dakika daha, ara sıra karıştırarak pişir. Ateşi yükseltme, toz biber yanarsa acılaşır.",
+    "Piştiğini gör, beklet: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut. Tabağa alıp 3 dakika beklet, hem suyu içinde kalır hem yoğurda değecek kadar ılır.",
+    "Yoğurtla karıştır: Et dinlenirken {yogurt} yoğurdu, elinle parçaladığın {feslegen} fesleğeni ve {tuz:1} tuzu geniş kapta çırp. Makarnayı ve domatesi ekleyip bula, semizotunu en son kat. Çukur tabağa al, hindiyi tabakta biriken kırmızı yağıyla üstüne yay."
+  ],
+  "puf": [
+    "Hindi göğsü tavukta alışık olduğundan çabuk kurur. İçi beyazlaştığı an al; tavada unutulan 2 dakika eti lif lif yapar.",
+    "Et kuruduysa şeritleri daha ince kes ve sıcakken yoğurtlu makarnanın içine karıştır; yoğurt kuruluğu örter.",
+    "Şeritler tavada su saldıysa tava soğuktu ya da kalabalıktı. Suyu çekene kadar dokunma, sonra kızarmaya başlar.",
+    "Saklama: Hindiyi makarnadan ayrı, kapaklı kapta dolapta 3 gün tutabilirsin. Yoğurtlu makarna 1 gün dayanır, semizotunu yerken ekle."
   ]
 }

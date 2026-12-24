@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Ispanağı hazırla: {ispanak} ıspanağın kök ucunu kes. Yaprakları su dolu geniş bir kaba bastır, elinle çalkala ve kaldırıp al; suyu süzgece dökersen dipteki kum geri gelir. Dipte kum kalmayana kadar suyu değiştir. Süzgeçte sertçe silkele, iri yaprakları ikiye böl.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, liflerine dik yönde 3 cm'lik küpler doğra. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Limonla ov: 26 cm'lik yapışmaz tavayı boş olarak orta ateşe koy, 2 dakika ısınsın. Bu arada tavuğu bir kapta {zeytinyagi:6} zeytinyağı, {limon-suyu:4} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır. Bekletme; limon ince parçayı çabuk sertleştirir.",
+    "Tavuğu kızart: Ateşi orta-yükseğe çıkar, tavuğu aralıklı ve tek sıra yay. 3 dakika oynatma, altı altın rengi olsun. Çevir, 4–5 dakika daha, her yüzü renk alana kadar pişir.",
+    "Kesip kontrol et: En iri küpü ortadan ayır. İçi bembeyaz, suyu berrak olmalı (74 °C). Pembe yer görürsen 1–2 dakika daha tut. Tabağa al, tavanın dibindeki kahverengi tortuyu silme.",
+    "Ispanağı söndür: Ateş orta-yüksekte kalsın. Tavaya {zeytinyagi:2} zeytinyağını ve ıspanağı koy; tepeleme durur, korkma, 1 dakikada iner. Maşayla çevirerek 2–3 dakika pişir. Yapraklar koyu yeşile dönüp dipteki su bitince {tuz:0.5} tuzu serp.",
+    "Bitir: Tavuğu ve tabakta biriken suyunu geri koy, yarım dakika çevir. Ocağı kapat, {limon-suyu:6} limon suyunu gezdir. Ispanağı tabağın ortasına topla, tavuğu çevresine diz, tavada kalan limonlu suyu üstüne dök."
+  ],
+  "puf": [
+    "Ispanak yıkandıktan sonra ne kadar ıslaksa tavada o kadar su bırakır. Silkelemek yetmediyse kâğıt havluya yayıp bastır.",
+    "Ispanak 3 dakikayı geçerse ezilir ve sulanır. Tavuk eksik piştiyse onu ıspanaktan önce tamamla, ikisini birlikte bekletme.",
+    "Tavuk yapıştıysa henüz kızarmamıştır. Zorlama, yarım dakika daha bekle; kabuk oluşunca kendiliğinden bırakır.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi güne kadar bitir. Yalnız yiyeceğin kadarını, dumanı tütene kadar bir kez ısıt."
   ]
 }

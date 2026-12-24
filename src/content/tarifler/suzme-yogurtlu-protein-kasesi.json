@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "suzme-yogurt",
@@ -23,9 +24,15 @@
     }
   ],
   "adimlar": [
-    "Protein tozunu yoğurda 2-3 kaşık suyla birlikte ekle.",
-    "Çatalla topak kalmayana kadar 1 dakika karıştır; kuru eklersen topaklanır.",
-    "Yaban mersinini yıka, üstüne koy.",
-    "Bademi iri doğrayıp serp, hemen ye."
+    "Tozu suyla aç: Bir kâseye {whey} protein tozunu koy, {su:45} soğuk suyu azar azar dökerken çatalla karıştır. 30 saniyede parlak, akıcı bir bulamaç olur. Toz doğrudan koyu yoğurda girerse dışı ıslanır, içi kuru topaklar kalır.",
+    "Yoğurdu kat: {suzme-yogurt} süzme yoğurdun önce 2 kaşığını bulamaca ekle, pürüzsüz olunca kalanını koy. 1 dakika karıştır; kaşığın izi yüzeyde kalmalı, içinde toz beneği görünmemeli.",
+    "Meyveyi yıka: {yaban-mersini} yaban mersinini süzgeçte soğuk suyla çalkala, ezik ve yumuşak taneleri ayır. Kâğıt havluya yay, hafifçe kurula. Islak meyvenin suyu yoğurdun üstünde birikir.",
+    "Bademi kır: {badem} bademi tahtaya yay, bıçağın ucunu tahtada tutup sapını indirerek her birini 3–4 parçaya böl. Toz etme; yumuşak yoğurdun yanında dişe gelen tek şey badem.",
+    "Üstünü diz: Yoğurdun yüzünü kaşıkla düzelt, yaban mersinini ortaya, bademi kenarlara serp. Badem yumuşamadan, yoğurt soğukken hemen ye."
+  ],
+  "puf": [
+    "Topak kaldıysa daha çok su ekleme. Topakları kâsenin kenarına çatalla bastırıp ez, 1 dakika sonra kaybolur.",
+    "Protein tozunun şekeri ve kıvamı markadan markaya değişir. Karışım macun gibi sertleştiyse 1 kaşık daha su kat; aromalı tozla tadı kendiliğinden tatlı olur.",
+    "Saklama: Üstü konmamış karışım kapalı kapta dolapta 1 gün durur. Meyveyi ve bademi yiyeceğin anda ekle."
   ]
 }

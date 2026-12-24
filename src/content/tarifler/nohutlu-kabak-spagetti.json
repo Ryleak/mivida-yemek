@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu kabak spagetti",
   "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve nohut.",
-  "sure": 24,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Nohudu üstüne koyup bekletmeden ye."
+    "Nohudu kurut: {haslanmis-nohut} haşlanmış nohudu süzgeçte soğuk suyla durula, köpüğü bitsin. Mutfak havlusuna yay, üstünden ikinci bir havluyla ovala ve ayrılan kabukları at. Nohut ne kadar kuru olursa tavada o kadar çıtır olur.",
+    "Kabağı şerit yap: {kabak} kabağı yıka, iki ucunu kes, kabuğu üstünde kalsın. Soyacağı boydan boya çekip uzun şeritler çıkar; çekirdekli kısım görününce kabağı çevir. Ortada kalan göbeği ince dilimle. Hepsini kâğıt havluya yay, üstünden hafifçe bastır.",
+    "Çekirdeği kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {kabak-cekirdegi} kabak çekirdeğini yağsız at. 2 dakika sallayarak, taneler kabarıp çıtırdayana kadar kavur. Hemen havana ya da tahtaya al, sıcak tavada kararır. Tava ısındı, ocağı kapatma.",
+    "Nohudu kızart: Tavaya {zeytinyagi} zeytinyağını koy, nohudu tek kat yay. Orta-yüksek ateşte 3 dakika oynatma, sonra 3–4 dakika sallayarak çevir. Dışı altın rengi olup tavaya çarptıkça tıkırdamalı. Ateşi kıs, {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye çevir ve tabağa al.",
+    "Yeşil sosu döv: Nohut kızarırken çekirdeği {feslegen} fesleğen yaprağı ve {sarimsak} sarımsakla iri bir ezme olana kadar döv; havanın yoksa bıçakla incecik kıy. {yogurt} yoğurt, {limon-suyu} limon suyu ve {tuz:1} tuzla karıştır. Limon sosu canlandırır, fesleğenin kararmasını da geciktirir.",
+    "Kabağı çevir: Boş tavayı yüksek ateşte yarım dakika ısıt. Şeritleri yağsız ve tuzsuz koy, maşayla 2 dakika durmadan çevir. Bükülüyor ama ısırınca diri geliyorsa dur. Kapağı kapatma, kabağın suyu uçsun.",
+    "Sosla karıştır, tabağa al: Tavayı ocaktan al, dipte su biriktiyse dök, 1 dakika bekle. Sosu ekleyip şeritlere sar. Kabağı tabağa çatalla döndürerek koy, nohudu en son üstüne serp. Tadına bak, tuzu eksikse bir tutam ekle ve hemen ye."
+  ],
+  "puf": [
+    "Nohudu sosa karıştırma. Yoğurda değen nohut birkaç dakikada yumuşar, üstte kalırsa çıtırtısı sürer.",
+    "Nohut tavadan fırlıyorsa içinde su kalmıştır. Tavayı ocaktan 10 saniye çek, yarım kapatılmış kapakla sürdür.",
+    "Kuru nohut kullanacaksan geceden 10–12 saat ıslat, ertesi gün 60–90 dakika haşla. Çoğunu bir kerede haşlayıp buzlukta saklayabilirsin.",
+    "Saklama: Nohut dolapta kapaklı kapta 3 gün durur, tavada 3 dakikada yeniden çıtırlaşır. Soslu kabağı saklama, sulanır."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Sütlaç",
-  "ozet": "Ocakta.",
+  "ozet": "Ocakta pişer, dolapta 3 saat soğur.",
   "sure": 40,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "sut",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka. 1 su bardağı suyla küçük tencerede, kapağı kapalı kısık ateşte 10 dakika, suyunu çekip yumuşayana kadar pişir.",
-    "Sütü ekle, orta ateşte ara ara karıştırarak kaynat; süt taşar, başından ayrılma.",
-    "Kaynayınca şekeri ekle, kısık ateşte 15 dakika pişir.",
-    "Nişastayı yarım su bardağı soğuk suda topaksız aç, sürekli karıştırarak sütlaca ekle.",
-    "5 dakika, kaşığı kaplayacak kadar koyulaşana kadar karıştır. Vanilyayı ekle.",
-    "Kaselere dök, oda sıcaklığına gelince dolapta 3 saat soğut. Tarçınla ye."
+    "Zamanını ayarla, pirinci yıka: Ocak işi 40 dakika sürer, sütlaç sonra dolapta 3 saat soğur. Akşam yiyeceksen öğlen başla. {pirinc} pirinci süzgeçte soğuk suyla bir iki kez yıka. Uzun yıkama ve ıslatma; taneden çıkan nişasta sütlacı koyulaştırır.",
+    "Pirinci suda pişir: En az 3 litrelik, kalın tabanlı tencereye pirinci ve {su:250} suyu koy. Orta ateşte kaynat, kapağı kapat, kısık ateşte 12 dakika pişir. Tane iki parmak arasında ezilmeli, dipte çok az su kalmalı. Pirinç sütte zor yumuşar, bu yüzden önce suda pişer.",
+    "Sütü ayrı ısıt: Pirinç pişerken {sut} sütü ikinci bir tencerede orta ateşe koy. 8–10 dakika, arada dibini karıştırarak ısıt. Kenarda küçük kabarcıklar çıkınca altını kapat. Sıcak süt pirincin pişmesini kesmez, sana da 10 dakika kazandırır.",
+    "Birleştir ve kaynat: Sıcak sütü pirincin üstüne dök, tahta kaşıkla dipten karıştır. Orta ateşte kaynama başlayınca hemen kıs. Süt saniyeler içinde kabarıp taşar, o ana kadar başından ayrılma. Kapaksız, kısık ateşte 12 dakika pişir; iki dakikada bir dibini sıyır.",
+    "Şekeri ekle: Bir pirinç tanesi tat; tamamen yumuşaksa {seker} şekeri koy. 2 dakika karıştır. Şeker erken girerse pirincin yumuşaması durur, taneler diri kalır. Tane sertse şekeri bekletip 4–5 dakika daha pişir.",
+    "Nişastayla koyulaştır: {nisasta} nişastayı küçük kâsede {su:60} soğuk suyla topaksız aç, dökmeden önce bir daha karıştır; dibe çöker. Bir elinle sütlacı karıştırırken ötekiyle ince ince akıt. Kısık-orta ateşte 3–4 dakika, kabarcıklar ağırlaşana kadar durmadan karıştır.",
+    "Kıvamına bak: Kaşığı daldırıp çıkar; sırtını ince bir örtü gibi kaplamalı, damlaları yavaş düşmeli. Soğuyunca epey koyulaşır, tencerede akışkan bırak. Ocağı kapat, {vanilya} vanilyayı ekleyip karıştır.",
+    "Kâselere al, soğut: Dört kâseye, pirinci dipten alarak paylaştır. Tezgâhta 30 dakika ılıt, sonra üstünü kapatıp dolapta 3 saat tut. Üstünde ince bir kabuk olur, sütlacın olağan hâlidir. Kaşık batınca izi kalıyorsa hazırdır, soğuk ye."
+  ],
+  "puf": [
+    "Dip tuttuysa kazıma. Üstünü başka tencereye aktar, orada sürdür; yanık tadı karışmaz.",
+    "Soğuyunca çok katı olduysa üstüne 1–2 kaşık soğuk süt gezdirip karıştır. Sulu kaldıysa tencereye geri al, 3 dakika daha kaynat, yeniden soğut.",
+    "Tencerenin yarısı boş kalmalı. Ağzına tahta kaşığı enine koymak taşmayı biraz geciktirir ama ateşi kısmanın yerini tutmaz.",
+    "Saklama: Üstü kapalı kâselerde dolapta 3 gün durur. Oda sıcaklığında 2 saatten uzun bekletme."
   ]
 }

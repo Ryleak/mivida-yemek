@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kaşarı rendele, taze soğanı ince kıy. Hepsini kıyma, galeta unu, sarımsak tozu, karabiber ve tuzla karıştır; uzun yoğurma, sertleşir.",
-    "Islak elle 8 yassı köfte yap. Elini ve kabı köpüklü sıcak suyla yıka.",
-    "Tavada yağı orta-yüksek ateşte ısıt, köfteleri 4 dakika dokunmadan kızart.",
-    "Çevir, 4 dakika daha pişir. Ortası bembeyaz olmalı, pembe yer varsa kapağı kapatıp 2 dakika daha tut."
+    "Kaşarı ve soğanı hazırla: {kasar} kaşar peynirini rendenin ince yüzüyle rendele; iri parça tavada eriyip dibe akar. {taze-sogan} taze soğanı yıka, kurula, yarım santimden ince halkalar kıy.",
+    "Harcı karıştır: Derin bir kaba kaşarı, soğanı, {galeta-unu} galeta ununu, {sarimsak-tozu} sarımsak tozunu, {karabiber} karabiberi ve {tuz:2.5} tuzu koy. {tavuk-kiyma} tavuk kıymayı dolaptan en son çıkarıp ekle. Elinle 1 dakika, yalnız her yere dağılana kadar karıştır; uzun yoğurma köfteyi lastik gibi yapar.",
+    "Tavayı ısıt, köfteyi biçimle: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Bu arada elini soğuk suyla ıslat, harcı 8 eş parçaya böl, yuvarla ve 1,5 cm kalınlığında yassılaştır. Ortasına parmağınla hafif bir çukur bas; köfte pişerken şişip top gibi olmaz.",
+    "Temizle: Elini, harç kabını ve tezgâhı sıcak, köpüklü suyla yıka. Çiğ tavuğa değen kaşığı ve tabağı pişmiş köfte için kullanma, temiz bir tabak ayır.",
+    "İlk yüzü kızart: Tavaya {zeytinyagi} zeytinyağını yay, dalgalanınca köfteleri 1 cm arayla diz. Orta ateşte 4 dakika dokunma ve üstüne bastırma. Altı kızarınca spatula altına kolayca girer; yapışıyorsa yarım dakika daha bekle.",
+    "Öbür yüzü pişir: Köfteleri çevir, 4–5 dakika daha pişir. Yan yüzlerinde pembe şerit kalmamalı, üstüne basınca yaylanmalı. Dışı çabuk kararırsa ateşi kısık-ortaya indir.",
+    "Kontrol et, beklet: En kalın köfteyi ortadan böl; içi baştan sona beyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp 2 dakika daha tut. Temiz tabağa al, 1 dakika beklet; içindeki erimiş kaşar toparlanır, ısırınca akmaz. Tabakta tek sıra tut, üst üste yığılırsa kabuğu yumuşar."
+  ],
+  "puf": [
+    "Harç eline çok yapışıyorsa elini yeniden ıslat, fazladan galeta unu katma; köfte kurur.",
+    "Köfte dağılıyorsa harç ısınmıştır. Biçimlediklerini üstü kapalı, dolapta 15 dakika tut, sonra kızart. Vaktin varsa baştan da böyle yap.",
+    "Kaşar tavaya sızıp kızarırsa korkma, çıtır bir kenar olur. Kararmaya başlarsa spatulayla sıyırıp al.",
+    "Saklama: Pişen köfte kapaklı kapta dolapta 3 gün durur. Kısık ateşte, kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

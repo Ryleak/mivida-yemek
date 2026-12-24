@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { basligiAyir, miktarHatalari } from './adim';
 import { tarifMakro } from './diyet';
 import { urunler } from './katalog';
 import {
@@ -34,6 +35,8 @@ describe('tabak kur', () => {
     const bozuk = hepsi.filter((s) => {
       const t = tabakKur(s);
       if (!t || t.adimlar.length < 5 || t.adimlar.some((a) => !a)) return true;
+      if (t.adimlar.some((a) => basligiAyir(a).baslik === '') || miktarHatalari(t).length > 0)
+        return true;
       const m = tarifMakro(t);
       return m.kcal < 100 || m.kcal > 1200 || m.protein < 12 || tabakCoz(t.id)?.ad !== t.ad;
     });
@@ -50,7 +53,8 @@ describe('tabak kur', () => {
     expect(t?.ad).toBe('Tavuklu havuçlu kabak şeritleri');
     expect(t?.malzemeler[0]?.urun).toBe('tavuk-gogsu');
     expect(t?.malzemeler.find((m) => m.urun === 'zeytinyagi')?.miktar).toBe(12);
-    expect(t?.adimlar[0]).toBe('Zeytinyağını ayır: ana malzemeye 5 g, tabağa 4 g, sosa 3 g.');
+    const yag = (t?.adimlar.join(' ') ?? '').match(/\{zeytinyagi:\d+\}/g);
+    expect(yag).toEqual(['{zeytinyagi:5}', '{zeytinyagi:3}', '{zeytinyagi:4}']);
     expect(t?.sure).toBe(25);
   });
 

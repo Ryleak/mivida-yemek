@@ -1,9 +1,10 @@
 {
   "ad": "Yulaflı fincan keki",
   "ozet": "Tek kişilik.",
-  "sure": 8,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Büyük bir fincanın içini birkaç damla yağla sil.",
-    "Muzu fincanda çatalla püre olana kadar ez.",
-    "Yumurtayı ekle, çırp. Yulaf, kakao ve kabartma tozunu ekle, karıştır.",
-    "Mikrodalgada tam güçte 2 dakika pişir.",
-    "Ortası hâlâ ıslaksa 20'şer saniye ekle; toplam 3 dakikayı geçme, kurur.",
-    "Fincan çok ısınır, bezle tut. 2 dakika soğut."
+    "Fincanı seç, muzu ez: En az 350 ml'lik, mikrodalgaya uygun, metal süsü olmayan bir fincan al. {muz} olgun muzu içine koy, çatalın sırtıyla püre olana kadar ez. Bu kekin sıvısı da tadı da muzdan gelir, iri parça bırakma.",
+    "Yumurtayı kat: {yumurta} yumurtayı muzun üstüne kır, çatalla 30 saniye çırp. Karışım tek renk ve hafif köpüklü olsun, akın sümüksü şeritleri kalmasın.",
+    "Kuru malzemeyi ekle: {yulaf} yulafı, {kakao} kakaoyu ve {kabartma-tozu} kabartma tozunu serp. Kakao yüzeyde topaklanır; önce çatalla hafifçe bastırarak ıslat, sonra dibinden çevirerek karıştır. Rengi her yerde aynı koyulukta olmalı.",
+    "Yulafı bekletme: Fincanı tezgâhta 2 dakika beklet. Yulaf muzun suyunu çeker ve yumuşar; hemen pişirirsen taneler kuru ve sert kalır. Hamurun üstünü kaşıkla düzle, fincanın yarısını geçmediğine bak.",
+    "Mikrodalgada pişir: Fincanı üstü açık, tablanın ortasına koy. En yüksek ayarda 2 dakika çalıştır (800 watt için). Kek yükselir, kenarları fincandan hafifçe ayrılır.",
+    "Kürdanla dene: Kürdanı ortasına dibe kadar batır. Hamur bulaşıyorsa 20 saniye daha pişir ve yeniden dene; toplam 3 dakikayı geçme, kurur. Ortasında ıslak, parlak yumurta kalmamalı (71 °C).",
+    "Soğut ve ye: Fincan elini yakar, bezle tut. 2 dakika beklet; kek bu sırada içindeki buharla pişmeyi tamamlar ve yumuşar. Kaşıkla fincandan ye."
+  ],
+  "puf": [
+    "Kek acımsı geldiyse muz hamdı. Bu tarifte başka tatlı yok, kabuğu kahverengi benekli muz kullan.",
+    "Kuru çıktıysa süre fazladır. Bir dahaki sefere 100 saniyede kürdanla bakmaya başla; her mikrodalganın gücü ayrıdır.",
+    "İnce yulaf ezmesi daha yumuşak kek yapar. İri taneli olanı 2 yerine 5 dakika beklet.",
+    "Sıcakken en güzelidir. Artarsa üstünü kapatıp dolapta 1 gün tut, 20 saniye ısıt."
   ]
 }

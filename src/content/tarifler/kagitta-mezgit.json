@@ -4,6 +4,8 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 0,
   "malzemeler": [
     {
       "urun": "mezgit",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt.",
-    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla kurula.",
-    "Domatesi yarım ay, biberi şerit doğra.",
-    "İki büyük pişirme kâğıdı kes. Ortalarına sebzenin yarısını, üstüne balığı koy. Tuzla, yağı ve limonun yarısının suyunu gezdir.",
-    "Kâğıdın uçlarını birleştirip birkaç kez katla, yanları şeker gibi bük; buhar kaçmasın.",
-    "Tepsiye koy, 20-22 dakika pişir. Paketi dikkatle aç, sıcak buhar çıkar. Balık çatalla ayrılıyorsa hazır."
+    "Mezgiti çözdür: {mezgit} mezgit filetosu donmuşsa bir gece önceden dolaba al. Kâğıdın içinde su kaçacak yer bulamaz; yarı donuk balık kendi suyunda yüzer, tadını yitirir. Pişireceğin ana kadar dolapta tut.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Düz bir tepsi çıkar, içini boş bırak.",
+    "Sebzeyi ince kes: {domates} domatesi yarım santim kalınlığında yarım ay dilimle. {biber} yeşil biberin çekirdeğini al, uzunlamasına yarım santimlik şeritler kes. Sebze paketin içinde buharla pişer; kalın kesilen biber balık bittiğinde hâlâ çiğ olur. {tuz:1} tuzla karıştır.",
+    "Balığı kurula, tatlandır: Mezgiti yıkama. Kâğıt havluyla iki yüzüne bastırıp suyunu al. İki yüzüne {tuz:3} tuz ve {karabiber:0.5} karabiber serp. Tahtayı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Kâğıdı doldur: Kişi başına, 40 cm uzunluğunda bir pişirme kâğıdı kes. Sebzeyi kâğıtların ortasına paylaştır, balığı üstüne tek kat koy. {zeytinyagi} zeytinyağını ve {limon:20} limonun suyunu üstlerine eşit gezdir. Sebze altta dursun; balığı tepsinin kuru sıcağından korur.",
+    "Paketi kapat: Kâğıdın iki uzun kenarını balığın üstünde birleştir, 1 cm'lik kıvrımlarla 3 kez aşağı katla. Yan uçları sıkıca bük, altına kıstır. Balıkla kâğıt arasında iki parmak boşluk kalsın, buhar orada dolaşır. Yırtık varsa ikinci bir kâğıda sar; kaçan buhar balığı kurutur.",
+    "Fırınla: Paketleri tepsiye katlı yüzleri üstte, birbirine değmeden diz. Orta rafta 16–18 dakika pişir. Kâğıt şişer ve kenarları sararır, içeriden fokurtu duyarsın. Süre dolmadan açma, buhar kaçar.",
+    "Aç, kontrol et: Paketi tabağa al, 1 dakika bekle. Yüzünü geri çekip kâğıdı makasla ortadan kes; çıkan buhar eli yakar. En kalın yere çatal batır: mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Değilse kâğıdı kapatıp 3 dakika daha pişir. {limon:20} limonu üstüne sık, kâğıttaki suyuyla ye."
   ],
-  "alet": "firin",
-  "bulasik": 0
+  "puf": [
+    "Kâğıt şişmediyse bir yerden buhar kaçıyordur. Kenarını yeniden katla, süreye 3 dakika ekle.",
+    "Folyo kullanma; limon ve domatesin asidi folyoyla uzun süre temas edince balığa metal tadı geçer.",
+    "Paketleri sabah hazırlayıp dolaba koyabilirsin ama limonu ve tuzu pişirmeden hemen önce ekle, yoksa balık suyunu bırakır.",
+    "Saklama: Balığı kâğıttan çıkar, suyuyla kapaklı kapta dolapta 1–2 gün tut. Kapaklı tavada dumanı tütene kadar ısıt."
+  ]
 }

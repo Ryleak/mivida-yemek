@@ -1,9 +1,10 @@
 {
   "ad": "Ispanak soslu makarna",
-  "ozet": "Yeşil sosu çiğ ıspanak ve lordan, kremasız.",
-  "sure": 18,
+  "ozet": "Yeşil sosu ıspanak ve lordan, kremasız.",
+  "sure": 20,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol kaynar suda paketteki süre kadar haşla. Süzmeden önce bir bardak suyunu ayır.",
-    "Ispanağı birkaç su yıka. Süzgece koy, makarnayı üstüne süz; sıcak su yaprakları söndürür.",
-    "Ispanağı ayırıp lor, yoğurt, sarımsak ve yağla blenderdan geçir. Ayırdığın sudan 3-4 kaşık ekleyip akıcı yap.",
-    "Sosu ocağı kapalı tencerede makarnayla karıştır; kaynarsa yoğurt kesilir.",
-    "Kırılmış cevizi ve karabiberi serp, hemen ye."
+    "Suyu kaynat: {su:2400} suyun yarısını ısıtıcıda, yarısını büyük tencerede, kapağı kapalı ve yüksek ateşte aynı anda ısıt; 5–6 dakikada kaynar. Tencerede birleştir, {tuz:22} tuzu at. {yogurt} yoğurdu ve {lor} loru dolaptan çıkar; buz gibi sos makarnayı soğutur.",
+    "Ispanağı yıka: {ispanak} ıspanağın kalın saplarını kes. Derin kapta soğuk suya bas, çalkala, elinle yukarı al, suyu değiştirip iki kez daha yap. Su ısınırken bu iş biter.",
+    "Ispanağı söndür: Ispanağı kaynayan suya at, 30–40 saniye tut. Yapraklar çöker, yeşili parlar. Kevgirle al, soğuk suyun altından geçir ve avucunda sıkarak suyunu çıkar. Tencerenin suyunu dökme, makarna aynı suda pişecek.",
+    "Makarnayı haşla: Su yeniden kaynayınca {tam-bugday-makarna} tam buğday makarnayı at, ilk dakika karıştır. Kapaksız, paketteki süre kadar pişir; çoğu 9–11 dakikadır. Tam buğday makarnanın ortası beyaz görünmez, ısırarak bak: yumuşak ama diri olmalı.",
+    "Sosu çek: Bu arada ıspanağı, loru, yoğurdu, soyulmuş {sarimsak} sarımsağı ve {zeytinyagi} zeytinyağını blendera koy. Tencereden aldığın 4 yemek kaşığı haşlama suyunu ekle, 1 dakika çek. Açık yeşil, kaşıktan şerit gibi akan bir sos olmalı; koyuysa 1–2 kaşık su daha kat.",
+    "Cevizi kır, makarnayı süz: {ceviz} cevizi elinle iri kır. Haşlama suyundan yarım su bardağı ayır, makarnayı süz ve boş tencereye geri koy. Tencereyi ocaktan al, 1 dakika beklet; fokurdayan ısıda yoğurt kesilir.",
+    "Sosla karıştır: Sosu makarnanın üstüne dök, ateşi yakmadan 1 dakika alttan üste çevir. Tencerenin sıcağı sosu ılıtmaya yeter. Makarna sosu içip kuruyorsa ayırdığın sudan kaşık kaşık ekle.",
+    "Tabağa al: Tuzunu tat; lorun tuzu markadan markaya değişir. Derin tabaklara böl, cevizi ve {karabiber} karabiberi üstüne serp. Hemen ye, sos soğudukça katılaşır."
+  ],
+  "puf": [
+    "Ispanağı sıkmayı atlama. Suyu kalan ıspanak sosu sulandırır, makarnanın dibinde yeşil bir su birikir.",
+    "Yoğurt kesilip pütürlendiyse ocakta düzelmez. Sosu 2 kaşık soğuk yoğurtla yeniden blenderdan geçir.",
+    "Blenderın yoksa ıspanağı incecik kıy, sarımsağı ez, loru çatalla açıp hepsini karıştır. Sos pütürlü olur, tadı aynıdır.",
+    "Saklama: Dolapta 1 gün durur. Kısık ateşte, 3 kaşık suyla, kaynatmadan ama dumanı tütene kadar karıştırarak ısıt."
   ]
 }

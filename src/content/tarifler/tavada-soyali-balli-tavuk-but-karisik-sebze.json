@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Donmuş sebzeyi çözdürme, paketten doğrudan kullan; çözülünce hamurlaşır.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Butları orta ateşte tek sıra yay, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 13 dakikaya tamamla. En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Donmuş sebzeyi at, yüksek ateşte 7 dakika, suyu uçana kadar çevir.",
-    "Tavuğu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Susamı kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı kuru tavaya serp. 2 dakika, durmadan karıştır; rengi açık kahveye dönüp kokusu çıkınca hemen küçük bir tabağa al. Tavada kalırsa ocak kapalıyken bile yanar. Tava da böylece ısınmış olur, ocağı kapat.",
+    "Sosu hazırla: {zencefil} taze zencefili kaşığın kenarıyla kazıyarak soy, ince rendele. {soya-sosu} soya sosu, {bal} bal ve {su:15} suyla karıştır, bal dipte kalmasın. Soya tuzludur, ayrıca tuz girmeyecek.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi al, yıkama. Kâğıt havluyla iyice kurula, kenardaki yağları kes, 4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Budu kızart: Tavayı yeniden orta ateşe al, 1 dakika ısıt, {zeytinyagi} zeytinyağını yay. Butları aralıklı koy, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 8 dakika daha pişir. Kenarları kızarıp hafif kıvrılmalı.",
+    "Kontrol et: En kalın parçayı kes; pembe yer kalmamalı, suyu berrak akmalı (74 °C). Gerekirse kapağı kapatıp 2 dakika daha tut. Tabağa al, tavada kalan yağı dökme; sebze onunla kızaracak.",
+    "Sebzeyi pişir: {karisik-sebze} karışık sebzeyi dondurucudan bu anda çıkar, çözdürmeden tavaya dök. Ateşi yükseğe al, 7–8 dakika sık sık çevir. Önce buz erir ve su çıkar, sonra su uçar ve cızırtı başlar. En iri parça çatalla ezilmeli, ortası soğuk kalmamalı.",
+    "Sosla kapla: Ateşi ortaya indir, budu suyuyla geri koy, sosu karıştırıp dök. 1–2 dakika çevir; sos köpürür, koyulaşır, eti parlak kahverengi kaplar. Ocağı kapat, tabağa al, kavrulmuş susamı üstüne serp."
+  ],
+  "puf": [
+    "Sebzeyi çözdürürsen suyunu tezgâhta bırakır, tavada pörsür. Donmuşken ve yüksek ateşte girerse diri kalır.",
+    "Sos girince başından ayrılma; bal 2 dakikadan sonra yanmaya başlar. Fazla koyulaştıysa bir kaşık su ekle.",
+    "Yemek tuzlu geldiyse suçlu soyadır. Bir iki kaşık su ekleyip bir kez kaynat; bir dahakine sosa daha çok su koy.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

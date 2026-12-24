@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer sumaklı tavuk dürüm",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 22,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -41,12 +41,19 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Tavuğu ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 12 dakika pişir. Yarısında sepeti bir kez salla.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Sebzeyi doğra: {kabak} kabağı yıka, soyma, boyuna ikiye böl, 1 cm kalınlığında yarım ay kes. {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kareler doğra. İkisini kâğıt havluya yayıp kurula; kabak zaten suludur, üstündeki su kızarmayı geciktirir.",
+    "Tavuğu küp doğra: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu bula: Bir kapta {zeytinyagi:6} zeytinyağını, {limon-suyu} limon suyunu, {sumak:1} sumağı, {kuru-nane} kuru naneyi, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi karıştır. Tavuğu ekle, her küp sumak rengini alana kadar çevir. Bekletme gerekmez; limonlu göğsü dolapta en çok 30 dakika tut.",
+    "Sebzeyi yağla: Kabağı ve biberi {zeytinyagi:5} zeytinyağıyla ayrı bir kapta karıştır. Tuzunu sona bırak; tuzlanan kabak suyunu sepete salar.",
+    "Birlikte pişir: Tavuğu sepete aralıklı diz, sebzeyi aralarına tek sıra yay. Üçü de aynı sürede piştiği için birlikte girer. 200 derecede 6 dakika pişir, küpleri çevir, sebzeyi salla, 5–6 dakika daha pişir. Kabağın yüzü benekli kahverengi, biberin kenarı kararmış olmalı.",
+    "Kontrol et, dinlendir: En iri tavuk küpünü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Hepsini geniş bir tabağa yay, {tuz:0.5} tuz ve {sumak:1} sumak serp, 2 dakika beklet. Buharı çıkan sebze lavaşı ıslatmaz.",
+    "Lavaşı ısıt: Et dinlenirken airfryer'ı kapat. {lavas} lavaşı dörde katlayıp içine koy, sepeti yerine sür ve 1 dakika beklet. Cihazı çalıştırma; hafif lavaşı fan savurur, sıcak hava da kurutup kırılgan yapar.",
+    "Doldur ve sar: Lavaşı tahtaya ser. Malzemeyi ortasına, iki yandan üçer parmak boş kalacak biçimde uzunlamasına diz. Alt ucu içe katla, bir yanı malzemenin üstüne sıkıca çek, sonuna kadar yuvarla. Birleşen yeri alta koy, 1 dakika beklet, ortadan çapraz kes."
+  ],
+  "puf": [
+    "Kabağı 1 cm'den ince kesersen tavuk pişene kadar buruşup kaybolur, dürümde ağza gelmez.",
+    "Sebze sulandıysa sepet doluydu. Tavuğu al, sebzeyi 200 derecede 2 dakika daha tut, sonra sar.",
+    "Küpler dürümde büyük geliyorsa piştikten sonra ikiye böl. Çiğken küçük doğrarsan göğüs eti kurur.",
+    "Saklama: Tavuğu ve sebzeyi lavaşsız, kapaklı kapta dolapta 3 gün tut. Kuru tavada orta ateşte 3 dakikada ısınır; lavaşı yiyeceğin an sar."
   ]
 }

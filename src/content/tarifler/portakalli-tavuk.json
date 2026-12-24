@@ -1,9 +1,11 @@
 {
   "ad": "Portakallı tavuk",
-  "ozet": "Tatlı ekşi.",
+  "ozet": "Portakal, soya ve bal soslu, tatlı ekşi.",
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 2,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,13 +33,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Portakalın suyunu sık. Portakal suyu, soya, bal ve nişastayı topak kalmayana kadar karıştır.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay. 3 dakika oynatma, çevir, toplam 9 dakika kızart.",
-    "Bir parçayı kes: içi bembeyaz olmalı.",
-    "Sosu dök, sürekli çevirerek 3 dakika, parlak ve koyu olana kadar pişir.",
-    "Pilavla ye; istersen portakal kabuğu rendele."
+    "Portakalı sık: {portakal} portakalı ılık suyla ovarak yıka, kurula. Kabuğunun yalnız turuncu kısmından bir çay kaşığı kadar ince rendele, ayır; beyaz kısım acıdır. Sonra ikiye kesip suyunu sık, çekirdeğini süz. Orta boy bir portakaldan bir çay bardağına yakın su çıkar.",
+    "Sosu karıştır: Portakal suyuna {soya-sosu} soya sosunu, {bal} balı ve {nisasta} nişastayı ekle. Çatalla 30 saniye çırp; dipte beyaz topak kalmasın. Karışım soğukken yapılır, sıcakta nişasta hemen topaklanır.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik küpler doğra. Portakal suyunda bekletme; asit etin yüzünü yumuşatır, tavada kızarmaz. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar. Yağ dalgalanıp tavada akıcılaşınca tavuğu koy.",
+    "Tavuğu kızart: Küpleri tek sıra yay, 3 dakika hiç oynatma. Altı altın rengi olup tavadan kendiliğinden kalkınca çevir, 4–5 dakika daha, öteki yüzleri de renk alana kadar pişir. Tavada su birikirse sosu dökmeden önce uçur.",
+    "İçini kontrol et: En iri küpü kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha çevir. Sos girdikten sonra tavuk yalnız kaplanır, pişmesi burada bitmeli.",
+    "Sosla parlat: Ateşi ortaya indir, sosu bir kez daha karıştırıp dök. 1–2 dakika sürekli çevir. Nişasta kaynayınca sos saydamlaşır ve koyulur; kaşığın izi bir an açık kalınca ocağı kapat. Daha uzun kaynarsa portakalın kokusu uçar, bal dibe tutar.",
+    "Tabağa al: Rendelenmiş kabuğu serp, bir kez çevir. İki tabağa böl, tavadaki sosun hepsini üstüne dök. Tadına bak; soya sosu tuzludur, tuz istemez. Sos soğudukça koyulaşır, hemen ye."
   ],
-  "alet": "tava",
-  "bulasik": 2
+  "puf": [
+    "Hazır kutu portakal suyu kullanma, içindeki şeker sosu ağırlaştırır. Taze sıkılmış suyun ekşisi balı dengeler.",
+    "Sos çok sıvı kaldıysa tavuğu tabağa al ki kurumasın, sosu tek başına 1–2 dakika daha kaynat. Çok koyulursa 2 kaşık su kat.",
+    "Kabuğu sosla birlikte kaynatma, acılaşır. Ocak kapanınca eklenen kabuk kokusunu tabağa taşır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, karıştırarak, dumanı tütene kadar ısıt."
+  ]
 }

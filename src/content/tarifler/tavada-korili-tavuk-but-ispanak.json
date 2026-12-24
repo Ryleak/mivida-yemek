@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Butları orta ateşte tek sıra yay, 4 dakika dokunma. Sonra iki dakikada bir çevirerek 13 dakikaya tamamla. En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini kes, sararmış yapraklarını at. Büyük bir kapta bol suya bastır, çalkala, yaprakları suyun üstünden al; kum dipte kalır. Suyu yenile, dipte kum görünmeyene kadar yinele. Süzgeçte silkele, iri doğra.",
+    "Budu hazırla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan pişirmeden hemen önce al, yıkama. Kâğıt havluyla kurula, iri yağ parçalarını ayır, 4 cm'lik parçalara böl. Kullandığın tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Köriyle kapla: Cam ya da çelik bir kapta {zeytinyagi:6} zeytinyağını, {kori} köriyi, {zerdecal} zerdeçalı, {limon-suyu:3} limon suyunu ve {tuz:1.5} tuzu karıştır. Butları at, her yanı sarı bir macunla kaplanana kadar çevir. Hemen pişirebilirsin; vaktin varsa üstü kapalı, dolapta 30 dakika tut.",
+    "Budu kızart: 26 cm'lik yapışmaz tavayı boş olarak orta ateşte 2 dakika ısıt. Butları aralıklı yay, 4 dakika dokunma. Çevir, 2 dakikada bir döndürerek 8 dakika daha pişir. Dışı koyu altın, kenarları hafif çıtır olmalı.",
+    "Pişti mi, bak: En kalın parçayı ortadan böl. Et beyaz-kahverengi olmalı, pembe yer kalmamalı, suyu berrak akmalı (74 °C). Baharatın sarısı seni yanıltmasın, kesiğin tam ortasına bak. Hazırsa tabağa al.",
+    "Ispanağı söndür: Ateşi orta-yükseğe çıkar, {zeytinyagi:2} zeytinyağını ve ıspanağı koy. Kapağı kapatma, 2–3 dakika maşayla altını üstüne getir. Yapraklar sönüp hacmi avuç içi kadar kalınca, tavanın dibindeki su kaybolunca {tuz:0.5} tuzu at.",
+    "Limonla bitir: Budu suyuyla geri koy, 1 dakika çevir; ıspanak dipteki köriyi toplar. Ocağı kapat, {limon-suyu:5} limon suyunu gezdir. Ispanağı tabağa yay, butları üstüne koy."
+  ],
+  "puf": [
+    "Limonun çoğu sonda girer, çünkü asit ısıda uzun kalınca ıspanağın yeşili haki renge döner.",
+    "Ispanak sulu kaldıysa tavanın kenarına çek, eğ ve biriken suyu 1 dakika kaynatarak uçur. Kapağı kapatırsan daha çok sulanır.",
+    "Köri acı kokmaya başladıysa ateş yüksektir. Hemen bir kaşık su at, ateşi kıs.",
+    "Saklama: Ispanaklı yemeği 2 saat içinde dolaba koy, ertesi güne kadar bitir. Bir kez, dumanı tütene kadar ısıt."
   ]
 }

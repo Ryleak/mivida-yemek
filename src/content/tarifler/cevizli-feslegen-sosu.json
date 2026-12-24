@@ -1,9 +1,10 @@
 {
   "ad": "Cevizli fesleğen sosu",
-  "ozet": "Makarnaya, tavuğa, ekmeğe: evde pesto.",
+  "ozet": "Ceviz ve parmesanla, rondoda ev yapımı pesto.",
   "sure": 10,
   "porsiyon": 8,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Fesleğeni yıkayıp tamamen kurut. Islak kalırsa sos sulanır ve kararır.",
-    "Ceviz, parmesan ve sarımsağı rondoda kısa kısa çalıştırıp kırıntı yap.",
-    "Fesleğeni ve limon suyunu ekle. Yağı ince ince dökerek 20-30 saniye daha çek; uzun çekersen ısınıp acılaşır.",
-    "Kavanoza al, üstünü ince bir kat yağla ört. Buzdolabında 4 gün durur ya da buz kalıbında dondurulur. Bir porsiyon bir yemek kaşığı."
+    "Fesleğeni yıka: {feslegen} fesleğenin yapraklarını kopar, kalın sapını at. Yaprakları soğuk suda bir kez çalkala, temiz bir beze tek kat yay. Üstüne ikinci bir bez kapatıp hafifçe bastır. Islak yaprak sosu sulandırır ve çabuk karartır.",
+    "Kuruları çek: Fesleğen kururken {ceviz} cevizi, {parmesan} parmesanı ve soyulmuş {sarimsak} sarımsağı rondoya koy; parmesan parçaysa önce 1 cm'lik parçalara böl. 1 saniyelik 8–10 basışla kum gibi ince kırıntı yap. Uzun çekersen ceviz yağlanıp macunlaşır.",
+    "Fesleğeni ekle: Yaprakları, {limon-suyu} limon suyunu ve {tuz:1} tuzu koy. 5–6 kısa basışla yaprakları iri iri parçala. Yapraklar kenara yapışırsa durdur, spatulayla ortaya it. Tuz az, çünkü parmesan tuzludur.",
+    "Yağı akıt: Rondo çalışırken {zeytinyagi:40} zeytinyağını ince ince dök. Toplam 20–30 saniye yeter; parlak yeşil, hafif pütürlü bir sos olur. Bıçak ısınır, uzun çekersen fesleğen kararır ve acılaşır.",
+    "Tadına bak: Kaşıkla al, kaşıktan ağır ağır düşmeli. Çok koyuysa 1 kaşık soğuk su ekle, 2 saniye çek. Tuzunu ancak bundan sonra düzelt, peynirin tuzu geç hissedilir.",
+    "Kavanoza al: Sosu küçük, kuru ve temiz bir kavanoza doldur, kaşıkla bastırıp hava boşluklarını çıkar. {zeytinyagi:10} zeytinyağını üstüne dök, yüzeyi tamamen kapatsın. Bir porsiyon, dolu bir yemek kaşığıdır; hemen ye ya da kapağını kapatıp dolaba koy."
+  ],
+  "puf": [
+    "Sosu ateşte ısıtma. Fesleğen kararır, parmesan ip gibi uzayıp topaklanır; sıcak yemeğe ocaktan aldıktan sonra karıştır.",
+    "Acı geldiyse nedeni bayat ceviz ya da rondoyu uzun çalıştırmaktır. Cevizi rondoya koymadan önce bir tane tat.",
+    "Saklama: Dolapta 4 gün durur. İçinde çiğ sarımsak ve yağ olduğu için tezgâhta bırakma; her alıştan sonra üstünü kaşıkla düzelt, yağ yine örtsün.",
+    "Dondurmak için buz kalıbına kaşıkla böl, donunca poşete al, 3 ay içinde kullan. Bir gece önceden dolaba indir."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "domates",
@@ -35,10 +36,17 @@
     }
   ],
   "adimlar": [
-    "Domatesi, salatalığı ve biberi küçük küp doğra; hepsi aynı boyda olsun.",
-    "Soğanı ince doğra, tuzla ovup 2 dakika beklet, suyunu sık; acısı gider.",
-    "Maydanozu ince kıy.",
-    "Hepsini kaseye al. Yağ, limon ve tuzu ekle, karıştır.",
-    "Hemen ye; beklerse domates suyunu salar."
+    "Soğanı ov: {sogan} soğanı soy, yarım santimden küçük küp doğra. Bir kâsede {tuz:1} tuzla yarım dakika ov, öbür sebzeyi doğrarken beklesin. Kuru soğan serttir ve yakar; tuz suyunu çıkarır, tadını yumuşatır.",
+    "Salatalığı ve biberi doğra: {salatalik} salatalığı yıka, uçlarını kes, uzunlamasına dörde bölüp 1 cm'lik küp doğra. Kabuğu ince ve acı değilse soyma. {biber} yeşil biberin sapını ve çekirdeğini çıkar, yarım santimlik parçalara doğra; daha iri kalırsa tadı öbürlerini bastırır.",
+    "Domatesi doğra: {domates} domatesi yıka, sapının dibindeki sert kısmı çıkar, keskin bıçakla 1 cm'lik küp doğra. En son doğranır, çünkü kesildiği anda suyunu bırakmaya başlar. Tahtada biriken suyu da kâseye al, sosun parçasıdır.",
+    "Maydanozu kıy: {maydanoz} maydanozu yıka, kâğıt havluyla kurula. Kalın saplarını kes, yaprağını ve ince sapını toplayıp ince kıy. Bıçağı bir iki kez geçirmek yeter; çok kıyılan maydanoz ezilir, tahtayı yeşile boyar.",
+    "Soğanı sık: Tuzla bekleyen soğanı avucuna al, suyunu sıkıp at. Bir parça tat; hâlâ yakıyorsa soğuk sudan geçirip yeniden sık.",
+    "Sosla ve ye: Hepsini geniş bir kâseye al. {limon} limonu üstüne sık, çekirdeğini düşürme. {zeytinyagi} zeytinyağını ve {tuz:2} tuzu ekle. Kaşıkla alttan üste 4–5 kez çevir, tuzuna bak. İki tabağa suyuyla birlikte paylaştır ve hemen ye."
+  ],
+  "puf": [
+    "Hepsinin 1 cm'ye yakın olması boşuna değil: kaşığa her sebzeden birlikte gelsin diye. Domates daha iri kalırsa salata yalnız domates tadar.",
+    "En sık hata erken tuzlamaktır. Tuzlu salata 10 dakikada kendi suyunda yüzer; sosu sofraya otururken kat.",
+    "Sulandıysa dökme, bir kaşıkla fazlasını ayır, limon ve tuzunu yeniden ölç. Tuzun çoğu o suyla gitmiştir.",
+    "Saklama: Sossuz ve domatessiz doğranmış sebze kapaklı kapta dolapta 1 gün durur. Domatesi ve sosu o anda ekle."
   ]
 }

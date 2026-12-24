@@ -1,9 +1,10 @@
 {
   "ad": "Tavuk şinitzel",
   "ozet": "Az yağda çıtır.",
-  "sure": 20,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Göğsü yatay ikiye kes, streç arasında tava diplerinin altıyla 1 cm kalınlığa kadar döv. Tuz ve karabiberle ov.",
-    "Üç tabak hazırla: un, bir tutam tuzla çırpılmış yumurta, galeta unu.",
-    "Eti sırayla una, yumurtaya, galetaya bula; galetayı avucunla bastırarak yapıştır. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
-    "Geniş tavada yağı orta ateşte ısıt; bir tutam galeta atınca cızırdamalı.",
-    "Her yüzünü 4-5 dakika, altın rengi olana kadar kızart. Ateş yüksekse dışı yanar, içi çiğ kalır.",
-    "Kâğıt havluya al. Ortasından kes: içi bembeyaz olmalı. Limonla ye."
+    "Göğsü aç: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Avucunu etin üstüne bastır, bıçağı tahtaya paralel tutup göğsü kalınlığının ortasından ikiye ayır; toplam 4 ince dilim çıkar. Kalın göğsün dışı yanarken içi çiğ kalır, bu yüzden önce inceltiyoruz.",
+    "Döverek incelt: Dilimleri iki kat streç filmin ya da pişirme kâğıdının arasına koy. Küçük bir tencerenin altıyla ortadan kenara doğru vur, her yeri 1 cm'den biraz ince olsun. {tuz:3} tuzu ve {karabiber:0.5} karabiberi iki yüzüne serpip elinle yay.",
+    "Üç tabak kur: Birinci düz tabağa {un} unu, ikincisine {yumurta} yumurtayı kır, üçüncüsüne {galeta-unu} galeta ununu koy. Yumurtayı çatalla akı ve sarısı ayırt edilmeyene kadar çırp; topaklı kalırsa kaplama yer yer açılır.",
+    "Kapla: Bir dilimi una bula, silkele; yalnız ince bir toz kalsın. Yumurtaya batır, fazlasını kabın kenarına süzdür. Galeta ununa yatır, avucunla iki yüzüne de bastır. Dört dilimi de böyle hazırla, yan yana diz. Ellerini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. {zeytinyagi:10} zeytinyağını koy, tavayı eğip tabanın her yerine yay. Bir tutam galeta unu atınca hemen cızırdıyorsa hazırdır; atar atmaz kararıyorsa ateşi kıs, 1 dakika bekle.",
+    "İlk ikisini kızart: İki dilimi yan yana koy, 3–4 dakika oynatma. Kenarı altın rengine dönünce spatulayla çevir, tavayı eğip kalan yağı altına kaydır, 3–4 dakika daha kızart. Rengi 2 dakikada koyulaşıyorsa ateşi biraz indir.",
+    "Kalanları kızart: Pişenleri kâğıt havlu serili tabağa yan yana al. Tavadaki yanık galeta kırıntılarını kâğıt havluyla sil. {zeytinyagi:10} zeytinyağını koyup 20 saniye ısıt, öteki iki dilimi aynı biçimde pişir.",
+    "Kontrol et, tabağa al: En kalın dilimi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kısık-orta ateşte yüzünü 1 dakika daha tut. {limon} limonu dilimle, yemeden hemen önce sık; önceden sıkarsan kaplama yumuşar."
+  ],
+  "puf": [
+    "Bir elinle una ve galetaya, öteki elinle yumurtaya dokun. Tek elle çalışırsan parmakların kaplanır, etin kaplaması soyulur.",
+    "Kaplama tavada ayrılıyorsa et ıslak kalmış ya da erken çevrilmiştir. Altı sertleşmeden spatulayı sokma.",
+    "Pişenleri üst üste koyma; buğu altta kalanı yumuşatır.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 3 gün içinde ye. Yağsız tavada orta ateşte her yüzünü 3 dakika ısıtınca yeniden çıtırlaşır, ortası da dumanı tütecek kadar ısınmalı."
   ]
 }

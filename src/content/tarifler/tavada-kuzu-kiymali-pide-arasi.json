@@ -1,7 +1,7 @@
 {
   "ad": "Tavada kuzu kıymalı çıtır pide",
   "ozet": "Et pidenin içinde pişer, yağı ekmeği kızartır.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu sık. Maydanozu ince kıy. Kıymayı soğan, maydanoz, kimyon, paprika ve tuzla 2 dakika yoğur.",
-    "Pideyi dört parçaya böl, her parçayı bir kenarı bitişik kalacak biçimde yatay yar. Harcı yarım santim kalınlığında, kenarlara kadar yay ve hafifçe bastır.",
-    "Yağsız tavayı orta ateşte ısıt. Pideleri koy, kapağı kapalı 4 dakika pişir, çevir, 4 dakika daha tut.",
-    "Kapağı aç, etli kenarları tavaya dik tutup toplam 2 dakika kızart. Birini kes: kıymada pembelik kalmasın.",
-    "Salatalığı rendele, yoğurt ve tuzla karıştır, sıcak pideyle ye."
+    "Soğanı ve maydanozu hazırla: {sogan} soğanı ince rendele, avcunda sıkıp suyunu at; bu su pideyi içeriden hamurlaştırır. {maydanoz} maydanozun kalın saplarını ayır, yapraklarını ince kıy.",
+    "Harcı yoğur: {kuzu-kiyma} kuzu kıymayı dolaptan çıkar. Soğan, maydanoz, {kimyon} kimyon, {tatli-paprika} tatlı paprika ve {tuz:3} tuzla 2 dakika yoğur. Fazla yoğurma, harç pideye kolay sürülecek kadar yumuşak kalsın.",
+    "Pideyi doldur: {pide} pideyi artı biçiminde kesip dört parçaya ayır. Her parçayı kesik ucundan bıçakla yatay yar, dıştaki kabuklu kenarı bitişik bırak; cep gibi açılsın. Harcı dörde böl, ceplere yarım santim kalınlığında, kenarlara kadar yay. Kapatıp avcunla hafif bastır. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: Kapağı olan 28–30 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Yağ koyma. Etin yağı eriyip pidenin gözeneklerine işleyecek, kızartan da o yağ.",
+    "Kapalı pişir: Parçaları pidenin eski yuvarlağı gibi yan yana diz. Ateşi orta-kısığa indir, kapağı kapat, 4–5 dakika pişir. Altı altın rengi olunca çevir, kapağı yine kapat, 4 dakika daha tut. Kapak buharı içeride tutar, et pide yanmadan pişer. Parçalar sığmazsa ikişer ikişer pişir, süre 10 dakika uzar.",
+    "Sosu karıştır: Pide pişerken {salatalik} salatalığı rendele, avcunda sıkıp suyunu at. {yogurt} yoğurt ve {tuz:0.5} tuzla karıştır. Yemeğe kadar dolapta tut; sıcak pideyle soğuk yoğurt birbirini dengeler.",
+    "Etli kenarı kızart: Kapağı aç, ateşi ortaya al. Parçaları maşayla dik tut, etin göründüğü kesik kenarları tavaya bastır, her kenarı yarım dakika kızart. Bir parçayı ortadan kes: kıymada pembelik kalmamalı (71 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha pişir.",
+    "Dinlendir, böl: Pideleri tahtada 2 dakika beklet, etin suyu akıp hamuru ıslatmasın. Her parçayı ikiye kes, kesik yüzü yukarı gelecek biçimde tabağa koy, yoğurdu yanında kâseyle ver."
+  ],
+  "puf": [
+    "Harcı kalın koyma. Bir santimi geçerse pide yanarken et çiğ kalır.",
+    "Pide çabuk kararıyorsa ateş yüksektir. Tavayı ocaktan bir dakika çek, kısık ateşte sürdür.",
+    "Bayat pide burada tazeden iyidir; kurumuş içi etin yağını çeker ve çıtırlaşır.",
+    "Saklama: Doldurulmuş çiğ pideyi bekletme. Pişmişi kapaklı kapta dolapta 2 gün durur; kuru tavada kısık ateşte, kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

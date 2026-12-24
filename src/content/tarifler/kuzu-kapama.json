@@ -1,9 +1,10 @@
 {
   "ad": "Kuzu kapama",
   "ozet": "Marul ve taze soğanla, bahar yemeği.",
-  "sure": 95,
+  "sure": 115,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuzu-kol",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu iri parçala, kurula. Tencerede tereyağıyla 8 dakika, iki seferde kızart.",
-    "2 su bardağı sıcak su ve tuz koy, kapağı kapat, kısık ateşte 55 dakika pişir.",
-    "Havucu dilimle, taze soğanı ve marulu iri doğra. Önce havucu 10 dakika pişir, sonra marul ve soğanı etin üstüne kapat, 12 dakika daha tut.",
-    "Unu limon suyu ve biraz soğuk suyla aç, yemeğe karıştır, 2 dakika kaynat. Dereotunu serp."
+    "Eti hazırla: {kuzu-kol} kemikli kuzu kolu kasapta 5–6 cm'lik iri parçalara böldür. Pişireceğin zaman dolaptan çıkar, yıkama; kâğıt havluyla kurula, yüzeyde kalan kemik kırıklarını sil. Üstündeki kalın yağ tabakasını kes, ince zarı bırak. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Eti kızart: 28 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 2 dakika ısıt, {tereyagi} tereyağını koy. Köpüğü sönünce etin yarısını tek sıra diz, 3 dakika oynatma, çevirip 3 dakika daha kızart, tabağa al. Öbür yarısını da öyle yap. Ateşi yükseltme; tereyağı kararır, yemeğe acı tat verir.",
+    "Kısık ateşte pişir: Etin hepsini suyuyla tencereye geri koy. {su:400} sıcak su, {tuz:9} tuz ve {karabiber:1} karabiber ekle, dibini kazı. Kaynayınca köpüğünü al, kapağı sıkıca kapat, kısık ateşte 65 dakika pişir. Yarısında parçaları ters çevir. Suyu dipte 2 cm'nin altına inerse yarım çay bardağı sıcak su kat.",
+    "Yeşillikleri hazırla: Et pişerken {marul} marulun yapraklarını ayır, bol suda iki kez yıka; kum dip tarafında birikir. Süz, elinle 6–7 cm'lik parçalara böl. {taze-sogan} taze soğanın kökünü ve dış zarını al, 4 cm boyunda kes. {havuc} havucu soyup 1 cm kalınlığında yuvarlak doğra. {dereotu} dereotunu kıy.",
+    "Havucu önce pişir: Havucu etin arasına yerleştir, kapağı kapat, 10 dakika pişir. Marulla birlikte koyarsan marul söndüğünde havuç hâlâ sert olur. Süre dolunca eti çatalla dene; kemikten ayrılmaya başlamadıysa marulu koymadan 15 dakika daha pişir.",
+    "Marulla kapat: Taze soğanı, sonra marulu etin üstüne yığ. Tencere taşacak gibi görünür; kapağı bastırarak kapat, 3 dakikada söner. Kısık-orta ateşte 12 dakika pişir, su ekleme; marul kendi suyunu bırakır. Yapraklar koyulaşıp yumuşamalı, sap kısımları ısırınca hafif diri kalmalı.",
+    "Terbiyeyi kat: Küçük kâsede {un} unu {su:50} soğuk suyla pürüzsüz olana kadar aç, {limon-suyu} limon suyunu ekle. Tencereden bir kepçe sıcak suyu kâseye karıştırarak dök. Karışımı yemeğin kenarından tencereye akıt, tencereyi sallayarak dağıt, 3 dakika hafifçe kaynat. Çiğ un tadı gider, suyu hafif koyulaşır.",
+    "Dinlendir, sun: Et kemikten çatalla itince kolayca ayrılıyor olmalı. Suyunun tadına bak, ocağı kapat, dereotunu serp, 3 dakika beklet. Tabağa önce eti, üstüne marulu ve havucu koy, suyunu gezdir."
+  ],
+  "puf": [
+    "Marulun dış, koyu yeşil yapraklarını atma. İç yapraklar erir gider, yemeğe gövdeyi dış yapraklar verir.",
+    "Yemek sulu kaldıysa terbiyeden önce kapağı açıp 5 dakika kaynat; marul beklenenden çok su bırakmış demektir.",
+    "Un topaklandıysa karışımı tencereye süzgeçten geçirerek dök. Tencerede topaklanırsa kaşığın sırtıyla kenarda ez.",
+    "Saklama: Dolapta kapaklı kapta 2–3 gün durur. Marul ikinci gün koyulaşır, bozulmuş değildir. Dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

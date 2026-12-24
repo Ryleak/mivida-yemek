@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 2 santim küp doğra, kurula, nişasta ve biraz tuza bula. Biberi aynı boy kes, taze soğanı doğra.",
-    "Tavada yağı yüksek ateşte ısıt. Tavuğu tek sıra koy, 3 dakika dokunma, çevirerek 4 dakika daha kızart.",
-    "Biberi ekle, 2 dakika çevir; diri kalsın.",
-    "Sosu ve 1 kaşık suyu dök, 1 dakika parlat. Bir parçayı böl, içi beyaz olmalı. Taze soğanla ye."
+    "Sebzeyi doğra: {kapya-biber} kapya biberi yıka, çekirdeğini ayır, 2 cm'lik kareler kes. {taze-sogan} taze soğanı ince halka doğra; beyazı bir yana, yeşili öbür yana. Beyazı tavaya girecek, yeşili en son çiğ serpilecek. Sebzeyi tavuktan önce kes ki tahta temizken işi bitsin.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla bastırarak kurula; ıslak yüzeyde nişasta hamura döner. 2 cm'lik küpler kes; bu boy 8–9 dakikada pişer. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Nişastaya bula: 28 cm'lik yapışmaz tavayı boş olarak orta ateşe koy, 2 dakika ısınsın. Bu arada geniş bir kapta {nisasta} nişastayı, {tuz:2} tuzu ve {karabiber:0.5} karabiberi karıştır. Tavuğu at, her yüzü ince beyaz bir tozla kaplanana kadar çevir, fazlasını silkele. Bulanmış tavuk bekletilmez, nişastası ıslanır.",
+    "Tavuğu kızart: Ateşi orta-yükseğe çıkar, {zeytinyagi} zeytinyağını tavaya yay; 20 saniyede dalgalanır. Tavuğu aralıklı, tek sıra diz ve 3 dakika hiç dokunma; altında açık altın rengi, kuru bir kabuk oluşur. Çevir, 3–4 dakika daha, öbür yüzleri de renk alana kadar kızart.",
+    "Biberi ekle: Kapya biberi ve soğanın beyazını tavaya at, 2 dakika sürekli çevir. Biberin kenarı parlamalı ama ısırınca kıtırdamalı.",
+    "Pişti mi, bak: Sosu dökmeden en iri parçayı ortadan kes. İçi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha çevir. Bu kontrolü şimdi yap; kırmızı sos girince içinin rengini seçemezsin.",
+    "Sosu parlat: Ateşi ortaya indir. {tatli-aci-sos} tatlı ekşi sosu ve {su:15} suyu dök, 1 dakika karıştır; sos köpürür, koyulaşıp parçalara yapışır. Ocağı hemen kapat, şekerli sos çabuk yanar. Tabağa al, soğanın yeşilini serp, kabuk yumuşamadan ye."
+  ],
+  "puf": [
+    "Tavan 28 cm'den küçükse tavuğu iki seferde kızart. Üst üste gelen parça su salar, nişasta kabuk yerine sümüksü bir kat olur.",
+    "Sos tavada macun gibi kaldıysa ocağı kapat, bir kaşık su ekleyip çevir; birkaç saniyede yeniden akıcı olur.",
+    "Acısı kullandığın sosa göre değişir. İlk seferde tadına bak, sos tuzluysa sonradan tuz ekleme.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada bir kaşık suyla dumanı tütene kadar ısıt; kabuk ilk günkü kadar çıtır olmaz."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fırında domatesli yumurta",
   "ozet": "Menemen tadında, başında durmadan.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt.",
-    "Domatesi rendele, biberi incecik doğra.",
-    "Küçük bir fırın kabında domates, biber, yağ ve tuzu karıştır. 10 dakika fırınla; suyu çekilsin, yumurta sulanmasın.",
-    "Kabı çıkar, kaşıkla üç çukur aç, yumurtaları çukurlara kır.",
-    "8 dakika daha pişir. Akı ve sarısı tamamen katılaşmalı; sallanıyorsa 2 dakika daha tut.",
-    "Pul biberi serp, 2 dakika dinlendir."
+    "Fırını çalıştır: Fırını alt-üst ayarda 220 dereceye ayarla (fanlıda 200), rafı ortaya koy ve hemen aç. Bu tarifte ısınmasını beklemeyeceksin; domates kabı fırın ısınırken girecek, suyu o sürede azalacak.",
+    "Sebzeyi hazırla: {domates} domatesi yıka, ikiye böl, kesik yüzünü rendenin iri yüzüne sürterek rendele. Kabuğu elinde kalır, at. Rendeyi süzgeçte 2 dakika tut, akan suyu dök; yoksa fırında zor koyulaşır. {biber} yeşil biberin sapını ve çekirdeğini çıkar, 2–3 mm'lik ince halkalara kes. Kalın biber yumurta pişene kadar yumuşamaz.",
+    "Kapta karıştır: 16–18 cm'lik küçük bir fırın kabına {zeytinyagi} zeytinyağını sür, kalanı kapta kalsın. Domatesi, biberi ve {tuz:1.5} tuzu koy, kaşıkla karıştır, düzle. Kap küçük olmalı; geniş kapta domates kurur, yumurta yayılıp sertleşir.",
+    "Domatesi koyulaştır: Kabı orta rafa koy, 14–16 dakika pişir; ilk dakikalarda fırın henüz ısınıyordur. Kenarlar fokurdamalı, renk koyulaşmalı. Kaşığı kabın dibinde gezdir; açtığın yol 2 saniye kapanmıyorsa kıvamı doğrudur. Hemen su doluyorsa 3 dakika daha tut, yoksa yumurta sulanır.",
+    "Yumurtayı kır: Kabı tutacakla çıkar. Kaşığın sırtıyla dibe kadar inen üç çukur aç. {yumurta} yumurtayı birer birer küçük bir kâseye kır, çukurlara kaydır. Kâse sayesinde kabuk düşerse görürsün, sarı da dağılmaz.",
+    "Yumurtayı pişir: Kabı geri koy, 7–9 dakika pişir. Ak her yerde beyaz ve mat olmalı; kabı oynatınca yalnız sarı hafifçe titremeli. Ak hâlâ saydamsa 2 dakika daha tut. Sarıyı katı istersen toplam 11 dakika pişir (71 °C).",
+    "Beklet, ye: {pul-biber} pul biberi serp, kabı ahşap bir altlığa koy, 1–2 dakika beklet. Kızgın kapta yumurta pişmeyi sürdürür, bu yüzden sarıyı akışkan seviyorsan biraz erken çıkar. Kaptan kaşıkla, dipteki domatesi de alarak ye."
+  ],
+  "puf": [
+    "Kışın domates soluk ve sulu olur. Olgun, yumuşak bir tane seç; sert ve açık renkli domates koyulaşsa da tatsız kalır.",
+    "Cam kabı kızgınken ıslak tezgâha koyma, çatlar. Altına kuru bir bez ya da tahta altlık koy.",
+    "Yumurtanın üstü kuruyup zar bağlıyorsa üst ısı serttir. Son 4 dakikada kabı folyoyla gevşekçe ört.",
+    "Domatesli tabanı bir gün önce pişirip kapalı kapta dolapta tutabilirsin. Isıtıp yumurtayı sonra kır; pişmiş yumurta bekletince sertleşir."
   ]
 }

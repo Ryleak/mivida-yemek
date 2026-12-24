@@ -1,7 +1,7 @@
 {
   "ad": "Karidesli ince patates röşti",
   "ozet": "Dışı çıtır patates röşti, dereotlu yoğurt ve karides.",
-  "sure": 23,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi ve soğanı rendele, temiz bir bezde sıkıp suyunu iyice çıkar. Ne kadar kuru olursa o kadar çıtır olur.",
-    "Yağı orta ateşte ısıt, patatesi ince bir daire halinde bastır. 6 dakika dokunma; tabak yardımıyla ters çevirip 5-6 dakika daha pişir. Yoğurdu dereotuyla çırp.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tava çok sıcakken karidesleri tek sıra diz. Bir yüzünü 2 dakika, öbürünü 1-2 dakika pişir. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Röştiyi tabağa al, karidesleri üstüne koy. Yoğurdu yanında ver ki patates yumuşamasın."
+    "Karidesi ayıkla: Donuk karidesi geceden dolapta çözdür; unuttuysan ağzı kapalı poşetle 20 dakika soğuk suda tut. {karides} ayıklanmış karidesin sırtını bıçak ucuyla hafifçe çiz, siyah damarı çek, kâğıt havluyla sil. Yıkama; iki kat havlu arasında bastırarak kurula. Üstünü kapat, tavaya girene kadar dolapta tut. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Patatesi rendele ve sık: {patates} patatesi ve {sogan} soğanı soyup rendenin iri gözünde rendele. Temiz bir beze topla, burarak suyu damla damla kalana kadar 1 dakika sık. {tuz:1.5} tuzu serpip elinle karıştır. Tuz su çektiği için bundan sonra bekletme.",
+    "Röştinin altını kızart: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy. Yağ dalgalanınca patatesi dök, 17–18 cm çapında ve 1 cm'den ince bir daire olacak biçimde bastır. 7 dakika dokunma; kenarı altın rengi olmalı, tavayı sallayınca tek parça kaymalı.",
+    "Çevir ve bitir: Röştiyi tabağa kaydır, ikinci tabakla kapatıp ters çevir. {zeytinyagi:2} zeytinyağını tavaya koy, röştiyi pişmemiş yüzünün üstüne geri kaydır. 5–6 dakika daha pişir. Çatal ortasına kolayca giriyorsa tel ızgaraya al, üstünü örtme.",
+    "Yoğurdu ve sarımsağı hazırla: İkinci yüz pişerken {dereotu} dereotunu ince kıy, {yogurt} yoğurt ve {tuz:0.5} tuzla çırp. {sarimsak} sarımsağı ince kıy. Karidesi dolaptan çıkar, {pul-biber} pul biber ve {tuz:1} tuzla karıştır. Sarımsağı ayrı tut; karidesle baştan girerse kızgın tavada yanar.",
+    "Karidesi pişir: Boşalan tavayı orta-yüksek ateşe al, 1 dakika ısıt, {zeytinyagi:4} zeytinyağını koy. Karidesleri tek sıra, aralıklı diz, 1,5–2 dakika oynatma. Altı pembeleşince çevir, sarımsağı aralarına at, 1–1,5 dakika daha pişir. Hepsi pembe ve mat, C harfi gibi kıvrık olunca ateşten çek.",
+    "Tabağa al: Karidesi tavada bekletme, sıcak taban pişirmeyi sürdürür. Röştiyi tabağa koy, karidesleri tavadaki sarımsaklı yağla birlikte üstüne dök. Dereotlu yoğurdu yanına ver, röştinin üstüne sürme."
+  ],
+  "puf": [
+    "Karides O harfi gibi kapandıysa fazla pişmiştir ve lastikleşir. İri olanları önce, küçükleri 30 saniye sonra tavaya koy.",
+    "Karides su salıp haşlanıyorsa iyi kurumamıştır. Suyu dök, tavayı yeniden ısıt, sonra devam et.",
+    "Röştiyi karidesten önce pişirmenin nedeni budur: patates tel ızgarada 5 dakika çıtır bekler, karides bir dakika bile beklemez.",
+    "Saklama: Karides kapaklı kapta dolapta 1 gün durur. Yeniden ısınınca sertleşir; soğuk yemek ya da dumanı tütene kadar kısaca çevirmek daha iyidir."
   ]
 }

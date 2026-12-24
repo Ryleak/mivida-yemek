@@ -1,9 +1,10 @@
 {
   "ad": "Et haşlama",
-  "ozet": "Limonlu, sebzeli, suyu şifa.",
-  "sure": 130,
+  "ozet": "Limonlu, sarımsaklı, sulu ve sebzeli dana incik.",
+  "sure": 145,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dana-incik",
@@ -43,9 +44,18 @@
     }
   ],
   "adimlar": [
-    "Eti tencereye koy, üstünü 3 parmak geçecek soğuk suyla doldur. Kaynayınca köpüğünü kaşıkla al.",
-    "Defne ve arpacık soğanı ekle, kapağı kapat, en kısık ateşte 90 dakika pişir. Düdüklüde 40 dakika yeter.",
-    "Patatesi, havucu, kerevizi iri doğra, tuzla ekle. 25 dakika daha pişir.",
-    "Limon suyunu ezilmiş sarımsakla karıştır, sıcak suyundan 1 kepçe kat, tencereye dök. Et kemikten ayrılmalı. Maydanozla ye."
+    "Eti soğuk suyla başlat: {dana-incik} kemikli dana inciği kasapta 4 cm kalınlığında halka kestir; bütün incik bu sürede yumuşamaz. Dolaptan çıkar, yıkama. 26 cm'lik derin tencereye tek kat koy, {su:2200} soğuk su ekle; su etin üstünü 3 cm geçsin. Soğuk suyla başlamak etin tadını suya geçirir. Elini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Köpüğünü al: Orta-yüksek ateşte, kapaksız kaynat; 12 dakika kadar sürer. Yüzeye çıkan gri köpüğü kaşıkla topla, 3–4 dakika boyunca çıktıkça al. Köpük kalırsa su bulanır. {defne} defneyi at.",
+    "Kısık ateşte pişir: Kapağı 1 cm aralık bırak, ocağın en küçük gözüne ve en kısık ateşe al. 1 saat 40 dakika pişir. Su yalnız kıpırdamalı; fokurdarsa et sertleşir, suyu bulanır. Et suyun dışında kalırsa sıcak su ekle.",
+    "Sebzeyi hazırla: Son 15 dakikada {arpacik-sogan} arpacık soğanı soy, bütün bırak. {patates} patatesi soyup 4 cm'lik parçalara böl. {havuc} havucu soyup 3 cm boyunda kes. {kereviz} kerevizin kalın kabuğunu bıçakla soy, 3 cm'lik küp doğra; açıkta kararır, onu en sona bırak.",
+    "Sebzeyi pişir: Etin çatalla ayrılmaya başladığını gör, sebzelerin hepsini ve {tuz:12} tuzu ekle. Kapağı kapat, kısık-orta ateşte 25 dakika pişir. Bıçak havuca ve kerevize dirençsiz girmeli; en geç onlar yumuşar.",
+    "Limonlu sarımsağı karıştır: {sarimsak} sarımsağı soyup ez, {limon-suyu} limon suyuyla küçük kâsede karıştır. {maydanoz} maydanozun yapraklarını ince kıy. Tencereden bir kepçe sıcak suyu kâseye kat; sarımsağın keskinliği yumuşar.",
+    "Terbiyeyi kat, bitir: Et kemikten kaşıkla sıyrılmalı; ayrılmıyorsa sebzeyi kepçeyle çıkarıp eti 15 dakika daha pişir. Olduysa limonlu karışımı ve {karabiber:1} karabiberi dök, bir kez karıştır, 1 dakika sonra ocağı kapat. Derin tabaklara eti ve sebzeyi bölüp bol suyunu koy, maydanozu serp."
+  ],
+  "puf": [
+    "Limonu kaynatma. Uzun kaynayan limon acılaşır, kokusu gider; bu yüzden ocağı kapatmadan hemen önce girer.",
+    "Düdüklüde köpüğünü aldıktan sonra kapağı kapat, düdük çıkınca kısık ateşte 40 dakika say. Sebzeyi kapağı açtıktan sonra normal pişir.",
+    "Kemiğin içindeki iliği atma. Kaşığın sapıyla itip suya karıştır, yemeğin suyu dolgunlaşır.",
+    "Saklama: Dolapta 3 gün durur. Soğuyunca üstte donan yağı kaşıkla kaldırabilirsin; dumanı tütene kadar ısıt."
   ]
 }

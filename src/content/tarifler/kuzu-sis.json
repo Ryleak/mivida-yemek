@@ -1,7 +1,7 @@
 {
   "ad": "Kuzu şiş",
   "ozet": "Tavada ya da ızgarada.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu ete sık, posasını at. Yağ, kekik ve pul biberle karıştır, 10 dakika beklet. Tuzu sonra koy.",
-    "Eti, biberi ve domatesi kısa şişlere diz. Etler birbirine hafif değsin, sıkışmasın.",
-    "Döküm ya da kalın tavayı yüksek ateşte 3 dakika ısıt. Şişleri koy, dört yüzünü de 2'şer dakika kızart.",
-    "Tuzla, 3 dakika dinlendir. Kalın parçayı kes, içi istediğin kadar pişmiş mi bak."
+    "Eti terbiyele: Kasaptan buttan, 2,5 cm'lik sinirsiz kuşbaşı iste. {sogan} soğanı ince rendele, avcunda sıkıp suyunu geniş bir kaba akıt, posasını at; posa tavada yanar. {zeytinyagi:5} zeytinyağı, {kekik} kekik ve {pul-biber} pul biberi bu suyla karıştır. {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, yıkama, terbiyeye bula. Üstünü kapat, 10 dakika dolapta beklet.",
+    "Şişleri ve sebzeyi hazırla: 20 cm'lik 6 tahta şişi soğuk suya yatır, ıslak şiş geç yanar. {biber} yeşil biberin sapını ve çekirdeğini çıkar, 3 cm'lik parçalara böl. {domates} domatesi kabuğuyla 6 dilime ayır. Biberi ve domatesi iki şişe sırayla diz.",
+    "Eti diz: Kuzuyu terbiyeden çıkar, yüzündeki fazla suyu kâğıt havluya bırak. Dört şişe paylaştır; parçalar birbirine değsin ama sıkışmasın, arada kalan yüz çiğ kalır. Tahtayı, kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik döküm ya da kalın tabanlı tavayı boşken orta-yüksek ateşte 3 dakika ısıt. Bir damla su değer değmez yuvarlanıp uçuyorsa hazırdır. Yağ ekleme, etin üstündeki yağ yeter. Pencereyi aç, duman çıkar.",
+    "Eti kızart: Et şişlerini aralıklı koy, 2 dakika dokunma. Koyu kahverengi olunca çeyrek tur çevir, dört yüzü de 2'şer dakika kızart. Toplam 8–9 dakika. En iri parçayı ortadan kes: orta pembe kalabilir, bastırınca yaylanmalı (63 °C). Çok pişmiş istersen kısık ateşte 2 dakika daha çevir. Mangalda yapıyorsan kor külle kaplanınca diz, süre aynıdır.",
+    "Dinlendir, tuzla: Şişleri tabağa al, her yanına {tuz:3.5} tuz serp, üstüne gevşekçe folyo ört. 4 dakika beklet; suyu etin içine dağılır, ısırınca tabağa akmaz.",
+    "Sebzeyi közle: Et dinlenirken tavaya {zeytinyagi:3} zeytinyağını koy. Biberli şişleri yan yatır, orta-yüksek ateşte her yüzünü 2 dakika tut. Biberin kabuğu kararıp kabarsın, domates yumuşasın ama şişten düşmesin.",
+    "Tabağa diz: Et ve sebze şişlerini yan yana koy. Etin tabakta bıraktığı suyu şişlerin üstüne gezdir. Eti şişten sıyırırken çatalın sırtıyla it, elinle tuttuğun uç sıcaktır."
+  ],
+  "puf": [
+    "Et ile domatesi aynı şişe dizme. Domates sulanıp eti haşlar, et pişene kadar da dağılır.",
+    "Tuzu terbiyeye katarsan et suyunu bırakır ve kızarmaz. Bu yüzden tuz pişince serpilir.",
+    "Vaktin varsa eti terbiyede, üstü kapalı olarak dolapta 4 saate kadar tut. Daha uzun kalırsa soğan suyu etin yüzünü ezer.",
+    "Saklama: Eti şişten çıkar, kapaklı kapta dolapta 3 gün tut. Kapaklı tavada 2 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

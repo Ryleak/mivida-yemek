@@ -1,9 +1,10 @@
 {
   "ad": "Elmalı tarçınlı yulaf",
   "ozet": "Sıcak elma kokulu.",
-  "sure": 12,
+  "sure": 13,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Elmayı yıka, çekirdeğini çıkar, kabuğuyla rendele.",
-    "Küçük tencerede elmayı tarçınla orta ateşte 2 dakika çevir; kokusu çıksın.",
-    "Yulafı ve sütü ekle, sürekli karıştırarak 5 dakika pişir.",
-    "Yulaf şişip kaşığı yavaş yavaş kaplayan kıvama gelince ocaktan al; soğudukça biraz daha koyulaşır.",
-    "Kaseye al, cevizi elinle kırıp serp."
+    "Elmayı rendele: {elma} elmayı yıka, kabuğunu soyma; kokunun çoğu oradadır. Çekirdek yatağını kesip at, elmayı rendenin iri yüzünden geçir. Suyunu sıkma, hepsi tencereye girecek. Rende havada çabuk kararır, bu yüzden bekletmeden ocağa geç.",
+    "Elmayı yumuşat: Elmayı suyuyla birlikte 16–18 cm'lik kalın tabanlı küçük tencereye koy. Orta ateşte, tahta kaşıkla karıştırarak 2 dakika çevir. Suyunu salar, rengi koyulaşır ve parçalar yarı saydam olur. Dibi kuruyorsa ateşi kıs.",
+    "Tarçını aç: {tarcin} tarçını elmanın üstüne serp, 30 saniye karıştır. Kokusu belirgin biçimde yükselince dur. Tarçın nemli elmaya tutunur; sonradan süte atılırsa topaklanıp yüzeyde yüzer.",
+    "Yulafı ve sütü ekle: {yulaf} yulafı, {sut} soğuk sütü ve {tuz:0.5} tuzu tencereye koy. Tuz tatlıyı belirginleştirir, tadı gelmez. Dibe yapışan elmayı kaşıkla kazıyıp karıştır. Orta ateşte 2–3 dakika, kenarda küçük kabarcıklar belirene kadar ısıt.",
+    "Kısık ateşte pişir: Kabarcıkları görünce ateşi kısığa al. Kapağı kapatma, kaşığı dipte sekiz çizerek gezdir ve 5 dakika pişir. Süt fokurdamasın; elma ekşidir, hızlı kaynayan süt pütürlenebilir. Yulaf taneleri şişer, sıvı koyulaşır.",
+    "Kıvamına bak: Kaşığı tencerenin dibinden geçir. Açılan yol bir saniye görünüp kapanıyorsa tamamdır; bu sırada biraz sulu durması doğrudur, beklerken koyulaşır. Yol hemen kapanıyorsa 1 dakika daha pişir. Kaşıkta top gibi duruyorsa 2 yemek kaşığı sıcak suyla aç.",
+    "Cevizle bitir: Ocağı kapat, lapayı kâseye al, 1 dakika beklet; içi ağız yakacak kadar sıcaktır. {ceviz} cevizi elinle iri parçalara kırıp üstüne serp. Cevizi en sona bırakınca lapanın içinde yumuşamaz, çıtır kalır."
+  ],
+  "puf": [
+    "Bu süre ince yulaf ezmesi içindir. İri yulaf kullanıyorsan kısık ateşte 8–10 dakika pişir; tane dişe sert geliyorsa henüz olmamıştır.",
+    "Dibi tuttuysa kazıma. Üstte kalanı hemen başka bir kaba al; yanık tat dipte kalır, karıştırırsan bütün lapaya yayılır.",
+    "Tatlı, sulu elma seç. Ekşi elmayı yumuşatma adımında 1 dakika daha tut; suyu uçtukça tadı yoğunlaşır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur ve katılaşır. Küçük tencerede birkaç kaşık suyla karıştırarak, dumanı tütene kadar ısıt."
   ]
 }

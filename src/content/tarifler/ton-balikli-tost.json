@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -23,9 +24,18 @@
     }
   ],
   "adimlar": [
-    "Ton balığını süzgeçte iyice süz; suyu kalırsa tost ıslanır.",
-    "Mısırla ve bir tutam karabiberle karıştır.",
-    "Kaşarı rendele. Bir ekmeğe kaşarın yarısını, ton balığını, kalan kaşarı koy; öbür ekmeği kapat.",
-    "Tost makinesinde 3-4 dakika ya da tavada üstüne ağır bir tencere koyarak her yüzü 2-3 dakika kızart."
+    "Konserveleri süz: {ton-baligi} ton balığını süzgece al; ağırlık süzülmüş balık içindir. Kaşığın sırtıyla bastır, damla kesilene kadar suyunu ya da yağını akıt. {misir-konserve} konserve mısırı da süz, kâğıt havluyla kurula. Tost en çok sulu iç yüzünden hamurlaşır.",
+    "İçi karıştır: Ton balığını ve mısırı küçük bir kâsede çatalla karıştır, {karabiber:0.5} karabiberi ekle. Balık 1 cm'lik parçalar hâlinde kalsın; macun gibi ezersen ekmeğin kenarından taşar. Tuz koyma, balık da peynir de tuzludur.",
+    "Peyniri ikiye böl: {kasar} kaşar peynirini rendenin iri gözünden geçir, iki eşit yığın yap. Dilim değil rende kullan; tost kızarana kadar tamamı erir. Bir yığın alta, bir yığın üste girecek ve içi ekmeğe yapıştıracak.",
+    "Tostu kur: {tam-bugday-ekmegi} tam buğday ekmeğini tezgâha koy, bir dilime peynirin yarısını yay. Üstüne ton balıklı içi, kenarlardan 1 cm boşluk bırakarak dağıt. Kalan peyniri serp, öbür dilimi kapatıp avucunla hafifçe bastır.",
+    "Tavayı ısıt: 24 cm'lik yapışmaz tavayı boşken orta ateşte 1 dakika ısıt, sonra ateşi orta-kısığa al. Yağ koyma; ekmek kuru tavada da kızarır. Ateş yüksek olursa ekmek yanar, ortadaki peynir soğuk kalır.",
+    "İlk yüzü kızart: Tostu tavaya koy, üstüne küçük, temiz bir tencere oturtup bastır. 3 dakika bekle. Kenarını spatulayla kaldır; altı altın kahverengi ve sert olmalı. Soluksa 1 dakika daha tut.",
+    "Çevir ve bitir: Tostu spatulayla alttan destekleyip çevir, tencereyi yeniden üstüne koy, 2–3 dakika daha kızart. Peynir kenardan sızmaya başladıysa hazırdır. Tahtaya al, 1 dakika bekle ki peynir toparlansın, çaprazdan kesip hemen ye."
+  ],
+  "puf": [
+    "Tost makinen varsa 3 dakika önceden ısıt, tostu 3–4 dakika bastır. İkinci yüzü çevirmen gerekmez, tavadan daha eşit kızarır.",
+    "Ekmek kızardı ama peynir erimediyse ateşi en kısığa indir, tavanın kapağını kapat ve 1 dakika bekle. İçerideki buhar peyniri eritir.",
+    "Ekmek bayat olabilir, hatta tostta taze ekmekten iyi durur. Küf görürsen yalnız o yeri kesme, ekmeğin tamamını at.",
+    "Açılmış ton balığını kutusunda bırakma. Artanı kapaklı kapta dolaba koy, 2 gün içinde bitir; hazır tost bekleyince yumuşar, saklanmaz."
   ]
 }

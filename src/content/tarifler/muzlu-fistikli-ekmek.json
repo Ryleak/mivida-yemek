@@ -1,9 +1,10 @@
 {
   "ad": "Muzlu fıstık ezmeli ekmek",
   "ozet": "Antrenman öncesi.",
-  "sure": 4,
+  "sure": 6,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -23,9 +24,16 @@
     }
   ],
   "adimlar": [
-    "Ekmeği tost makinesinde ya da kuru tavada 2 dakika kızart.",
-    "Sıcakken fıstık ezmesini sür; hafif erir, kolay yayılır.",
-    "Muzu ince halkalar kes, üstüne diz.",
-    "Tarçın serp, hemen ye."
+    "Ezmeyi gevşet: {fistik-ezmesi} fıstık ezmesini kavanozdan bir kâseye al, kaşıkla 20 saniye karıştır. Üstte yağ birikmişse önce kavanozun içinde dibe kadar karıştır; yoksa yağlı kısmı sürersin, dipte kuru ezme kalır. Dolaptan çıktıysa kâseyi sıcak suya 1 dakika oturt, yumuşasın.",
+    "Tavayı ısıt: 24–28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt. Yağ koyma; kuru tavada ekmek kıtır olur, yağ çekmez. Elini tavanın 10 cm üstünde tuttuğunda belirgin bir sıcaklık geliyorsa hazırdır. Ekmek kızartma makinen varsa bu adımı atla, orta ayarda bir kez kızart.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} tam buğday ekmeğini tavaya yan yana koy. 1–1,5 dakika hiç oynatma, altı altın rengi olunca çevir. Öteki yüzünü 1 dakika tut. Parmağınla dokununca yüzeyi kuru ve sert gelmeli; yumuşaksa muzun suyu birkaç dakikada içine geçer.",
+    "Muzu dilimle: Ekmek kızarırken {muz} muzu soy, yarım santim kalınlığında halkalar kes. Daha ince dilim ezilir, daha kalını ısırınca kayar. Muzu baştan kesip bekletme, kesik yüzü 10 dakikada kararır. Kabuğunda kahverengi benekler olan muz daha tatlıdır.",
+    "Fıstık ezmesini sür: Ekmeği tabağa al, 30 saniye beklet; buharı çıksın, altı terleyip yumuşamasın. Hâlâ sıcakken fıstık ezmesini bıçağın sırtıyla kenarlara kadar yay. Isı ezmeyi yumuşatır, ince ve eşit yayılır, muzu da yerinde tutar.",
+    "Muzu diz: Muz halkalarını tek sıra, birbirine değecek biçimde diz. Avucunla hafifçe bastır ki ezmeye tutunsun. {tarcin} tarçını parmak uçlarınla 20 cm yukarıdan serp; yakından serpilen tarçın bir yerde toplanıp acı gelir. Ekmek kıtırken, 5 dakika içinde ye."
+  ],
+  "puf": [
+    "Antrenmandan 45–60 dakika önce yersen midende ağırlık yapmaz. Hemen önce yiyeceksen yarısını ye, kalanını antrenman sonrasına bırak.",
+    "Fıstık ezmesinin etiketine bak: içinde yalnız fıstık yazan en iyisidir. Şekerlisi muzla birlikte fazla tatlı gelir.",
+    "Yanına alacaksan iki dilimi muz ortada kalacak biçimde kapat, kâğıda sar. 2 saat içinde ye; sonrasında muz sulanır, ekmek yumuşar."
   ]
 }

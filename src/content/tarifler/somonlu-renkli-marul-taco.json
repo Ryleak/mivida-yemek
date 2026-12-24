@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı somon.",
-  "sure": 25,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 9-11 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; somonu en üste koy. Elinle katlayıp ye."
+    "Lahanayı ov: {kirmizi-lahana} kırmızı lahanayı ince tel tel kıy, {limon-suyu:9} limon suyu ve {tuz:0.5} tuzla 1 dakika ov. Beklemeye bırak. Somonun yağına karşı tabaktaki asıl ekşi budur, limonu eksik koyma.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Kâğıt sonra, balıkla birlikte girecek; boş sepette fan onu kaldırıp yakar.",
+    "Somonu hazırla: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını ters yönde gezdirip kılçıkları cımbızla çek, her yanını kâğıt havluyla kurula. {zeytinyagi} zeytinyağını üstüne ve yanlarına sür, {tuz:1.5} tuzu ve {karabiber} karabiberi serp. Elini ve balığın değdiği tahtayı sıcak, köpüklü suyla yıka.",
+    "Somonu pişir: Sepete pişirme kâğıdı ser, somonu derisi alta gelecek biçimde ortasına koy. 190 derecede 8–10 dakika pişir, çevirme; altındaki deri eti kurumaktan korur. Üstü açık pembe ve mat olmalı, kenarları hafifçe kızarmalı.",
+    "Marulu ve mısırı hazırla: Somon pişerken {marul} maruldan avuç içi kadar, kıvrık 4–5 yaprak ayır; yıka ve kâğıt havluyla kurula. {misir-konserve} konserve mısırı süzgeçte durula, süzülsün.",
+    "Sosu yap: {avokado} avokadoyu çatalla ez, {yogurt} yoğurt, {limon-suyu:9} limon suyu ve {tuz:0.5} tuzla karıştır. Avokado da somon da yağlıdır; sos ağız dolduruyorsa limonu değil, bir tutam tuzu artır.",
+    "Kontrol et, parçala: En kalın yere çatalı sokup çevir; et yaprak yaprak ayrılmalı, ortası saydam olmamalı (63 °C). Koyu ve jöle gibiyse 1–2 dakika daha pişir. 2 dakika beklet, sonra eti derisinden kaşıkla ayırıp 3 cm'lik parçalara böl.",
+    "Tacoları doldur: Yapraklara ince bir kat sos sür, sıkılmış lahanayı bolca, mısırı üstüne koy. Somonu en üste yerleştir. Yaprağın iki kenarını kaldırıp katla, somon sıcakken ye."
+  ],
+  "puf": [
+    "Süre 2,5 cm kalınlık içindir. Kuyruk parçası 6–7 dakikada, 3 cm'den kalın orta parça 11–12 dakikada pişer.",
+    "Üstünde beyaz damlacıklar belirdiyse somon pişmiştir, hemen al. Bu proteindir, yenir; istersen peçeteyle silersin.",
+    "Somonun yağı sepetin altına akıp sonraki yemeğe koku verir. Hazne ılıkken sıcak, köpüklü suyla yıka, bekletme.",
+    "Saklama: Kalan somon kapaklı kapta dolapta 2 gün durur. Soğuk didikleyip avokado sosuna karıştır, yeni yapraklara doldur."
   ]
 }

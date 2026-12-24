@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "suzme-yogurt",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Süzme yoğurdu bir kasede kaşıkla pürüzsüz olana kadar çırp.",
-    "Sarımsağı ez, tuzla birlikte yoğurda kat.",
-    "Dereotunu ince kıy, naneyle ekle, karıştır.",
-    "Servis tabağına yay, kaşığın arkasıyla dalga yap, yağı gezdir.",
-    "Dolapta 15 dakika beklerse tatlar oturur."
+    "Yoğurdun suyunu dök: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, üstünde biriken suyu akıt. Kaşığı daldır; kaşık dik duruyorsa kıvamı uygundur. Yumuşaksa bir süzgece kâğıt havlu ser, yoğurdu 5 dakika üstünde beklet.",
+    "Sarımsağı macun yap: {sarimsak} sarımsağı soy, {tuz:2} tuzla birlikte tahtada bıçağın yanıyla sürterek ez. İri parça kalırsa tek lokmada yakar. Tuz da böylece mezeye eşit dağılır.",
+    "Dereotunu kıy: {dereotu} dereotunu soğuk suda çalkala, kâğıt havluyla iyice kurula. Kalın saplarını at, tüy gibi yapraklarını ince kıy. Islak ot koyu yoğurdu sulandırır, kıyarken de topak olur.",
+    "Yoğurdu çırp: Yoğurdu geniş bir kâseye al, kaşıkla 1 dakika çırp. Pütürü gitmeli, yüzeyi parlamalı. Mikser kullanma; hızlı çırpma süzme yoğurdu gevşetip akıtır.",
+    "Tadını ver: Sarımsağı ve dereotunun çoğunu yoğurda kat. {kuru-nane} kuru naneyi avucunda ovalayarak ekle, kokusu öyle açılır. 30 saniye, yeşil benekler her yere dağılana kadar karıştır, tuzuna bak.",
+    "Tabağa yay: Haydariyi düz bir tabağa al, kaşığın tersiyle 2 cm kalınlığında yay, üstünde dalgalı çukurlar aç. {zeytinyagi} zeytinyağını çukurlara gezdir, kalan dereotunu serp. Soğukken ye."
+  ],
+  "puf": [
+    "Dolapta üstü kapalı 15 dakika beklerse sarımsak ve nane yoğurda geçer, tadı oturur. Vaktin yoksa hemen de yenir.",
+    "Sarımsak bekledikçe sertleşir. Ertesi gün yiyeceksen yarısını şimdi, yarısını o gün kat.",
+    "Kıvamı kaçtıysa üstüne bir şey ekleme; süzgeçte, kâğıt havlunun üstünde dolapta 20 dakika beklet, suyu ayrılır.",
+    "Saklama: Yağı konmamış hâliyle kapaklı kapta dolapta 2 gün durur. Üstünde biriken suyu dök, bir kez karıştır, yağını o an gezdir."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Tavada tavuklu donuk sebze",
   "ozet": "Doğrama yok denecek kadar az.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -25,10 +25,17 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Geniş tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay. 3 dakika oynatma, çevir, toplam 9 dakika kızart.",
-    "Bir parçayı kes: içi bembeyaz olmalı.",
-    "Donuk sebzeyi çözdürmeden ekle, yüksek ateşte sürekli çevirerek 7 dakika pişir; suyu buharlaşsın.",
-    "Soya sosunu dök, 30 saniye çevir, ocağı kapat. Pilav ya da bulgurla ye."
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan pişireceğin an çıkar, yıkama. Kâğıt havluyla her yanını kurula, 3 cm'lik küpler doğra. {tuz:2} tuz ve {karabiber:1} karabiberle ov; sos tuzlu olduğu için bundan çok atma. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik ya da daha geniş yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:7} zeytinyağını koy, ateşi orta-yükseğe çıkar, yağı tabana yay.",
+    "Tavuğu kızart: Küpleri aralarında boşluk bırakarak tek kat diz. 3 dakika hiç dokunma, altı altın rengi olsun. Çevir, 5 dakika daha, dakikada bir döndürerek pişir. Hepsi sığmıyorsa iki seferde kızart.",
+    "Kes, tabağa al: En iri küpü ortadan ayır; içi bembeyaz, suyu berrak olmalı (74 °C). Hazırsa tavuğu temiz bir tabağa al. Sebze çok su bırakacak, tavuk içinde kalırsa haşlanıp sertleşir.",
+    "Donuk sebzeyi pişir: {karisik-sebze} karışık sebzeyi dondurucudan çıkar, çözdürmeden tavaya dök. {zeytinyagi:3} zeytinyağını gezdir, ateşi yükseğe al, kapağı kapatma. 7–8 dakika, sık sık alttan üste çevir. Tavanın dibinde su kalmamalı, en iri parça çatalla ezilmeli ve ortası dumanı tütecek kadar sıcak olmalı.",
+    "Soyayla bitir: Tavuğu biriken suyuyla geri koy, {soya-sosu} soya sosunu tavanın kenarından dök. 1 dakika çevir; sos cızırdayıp her parçaya renk verir. Ocağı kapat, tadına bak, iki derin tabağa bölüştür."
+  ],
+  "puf": [
+    "Sebzeyi önceden çözdürme. Buz tavada çabuk uçar, çözülmüş sebze ise yumuşar ve pişerken dağılır.",
+    "Sebze göle döndüyse tava dar ya da ateş zayıftır. Suyu bir kaba süz, tavayı ateşe geri koy, kızarmayı sürdür.",
+    "Soya sosunu en sonda dök. Baştan girerse suyu uçar, tuzu kalır ve dibi yakar.",
+    "Saklama: 2 saat içinde kapaklı kaplara böl, dolapta 3 gün durur. Tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

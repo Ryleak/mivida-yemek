@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kiyma",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Pırasayı boyuna yar, katlarının arasını yıka, 1 santim dilimle. Havucu ince halka kes, pirinci yıka.",
-    "Tencerede yağı ısıt. Tavuk kıymasını iri parçalar halinde 5 dakika kavur, pembeliği gitsin. Kıymanın değdiği yeri köpüklü sıcak suyla yıka.",
-    "Havucu ve pırasayı ekle, tuzla, 3 dakika çevirerek söndür.",
-    "Pirinci ve 350 ml sıcak suyu kat. Kaynayınca kıs, kapaklı 13 dakika, pirinç yumuşayana kadar pişir.",
-    "Limon suyunu karıştır, ocak kapalı 2 dakika beklet. Ilık da yenir."
+    "Pırasayı temizle: {pirasa} pırasanın kökünü ve sert koyu yeşil ucunu kes, dıştaki ilk katı at. Boyuna yarıp katların arasını akan suda aç, kum oraya gizlenir. Suyunu silkele, 1 cm kalınlığında dilimle.",
+    "Havucu ve pirinci hazırla: {havuc} havucu soy, 3 mm'lik ince halka kes; pırasayla aynı anda yumuşasın. {pirinc} pirinci su berraklaşana kadar yıka, süz. Sulu yemekte piştiği için ıslatmak gerekmez. Isıtıcıda su kaynat.",
+    "Kıymayı kavur: 24–26 cm'lik tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {tavuk-kiyma} tavuk kıymayı dolaptan o anda çıkar, tencereye yay, 2 dakika dokunma. Sonra 2 cm'lik iri parçalar kalacak biçimde böl, 3 dakika daha kızart. Kıymanın değdiği kabı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Sebzeyi söndür: Ateşi ortaya indir. Havucu ve pırasayı ekle, {tuz:5} tuzu serp. 3 dakika, pırasa parlayıp hacmi inene kadar alttan üste çevir. Kızartma; yanan pırasa acılaşır.",
+    "Pirinçle pişir: Pirinci ve {su:350} sıcak suyu ekle, bir kez karıştır. Su sebzenin üst hizasının biraz altında kalır, pırasa da su salacak. Kaynayınca ateşi kısığa al, kapağı kapat, 14 dakika pişir. Yarıda dibinden bir kez karıştır.",
+    "Kontrol et: Bir pirinç tanesi ve bir havuç ısır; ikisi de yumuşak olmalı. İri bir kıyma parçasını böl, içinde pembelik kalmasın (74 °C). Pirinç sertse 3 kaşık sıcak su kat, 3 dakika daha tut.",
+    "Limonla dinlendir: Ocağı kapat. {limon-suyu} limon suyunu ve {karabiber:0.5} karabiberi karıştır, 2 dakika kapaklı beklet; pirinç suyun fazlasını çeker. Kaşıkla yenecek kadar sulu kalmalı. Çukur tabağa suyuyla al; ılıkken de güzeldir."
+  ],
+  "puf": [
+    "Pırasayı bütün hâlde yıkama, kum katların içinde kalır ve dişe gelir. Boyuna yarmadan temizlenmez.",
+    "Kıymayı tane tane ezme. İri parçalar yumuşak pırasanın içinde etin tadını belli eder.",
+    "Limonu ocak kapanınca kat. Kaynayan limon pırasanın rengini soldurur, tadını acıtır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur, pirinç suyu çeker. Isıtırken yarım çay bardağı su kat, dumanı tütsün."
   ]
 }

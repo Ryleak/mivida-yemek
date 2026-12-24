@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fıstık ezmesi, soya, bal, sriracha, yarım misket limonunun suyu ve 5 kaşık ılık suyu pürüzsüz karıştır.",
-    "Tavuğu ince şerit kes, kurula. Havucu soyacakla şerit yap.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra 6 dakika kızart, havucu ekle, 2 dakika çevir.",
-    "Ateşi kıs, sosu dök, 1 dakika ısıt; koyulaşırsa su ekle. Tavuğun içi beyaz olmalı. Kalan limonu sık."
+    "Sosu çırp: {misket-limonu:0.5} misket limonunun suyunu bir kâseye sık. {fistik-ezmesi} fıstık ezmesini, {soya-sosu} soya sosunu, {bal} balı, {sriracha} acı sriracha sosunu ve {su:75} ılık suyu ekle. Çatalla 1 dakika çırp. İlk anda topaklanır, sonra kaşıktan ağır ağır akan bir sos olur.",
+    "Tavuğu şeritle: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Lif çizgilerini gör, onlara dik yönde 1 cm kalınlığında şeritler kes. İnce şerit hem çabuk pişer hem sosu tutar. Bekletmeden pişirebilirsin. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp kaçıyorsa {zeytinyagi} zeytinyağını koy, tavayı eğip tabana yay. Yağ dalgalanınca tavuğu ver.",
+    "Tavuğu kızart: Şeritleri tek sıra, aralıklı yay, 3 dakika dokunma. Altı altın rengi olunca çevir, 2–3 dakika daha kızart. Tuz atma; soya sosu sonradan tuzunu verecek.",
+    "Havucu şerit yap, ekle: Tavuk kızarırken {havuc} havucu soy, soyacakla boydan boya ince şeritler çek. Kalan sert ortayı bıçakla ince dilimle. Hepsini tavuğun üstüne at, 2 dakika çevir; şeritler esnesin ama ezilmesin.",
+    "Kontrol et, sosu dök: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Ateşi kısığa indir, sosu dök, 1 dakika karıştırarak yalnız ısıt. Sos tavuğu sarınca ocağı kapat. Kaşıktan akmıyorsa 1–2 kaşık sıcak suyla aç.",
+    "Limonla bitir: İki tabağa böl, tavada kalan sosu kaşıkla üstüne al. {misket-limonu:0.5} misket limonunu dilimle, yanına koy, yerken sık. Fıstık ezmesi ağırdır, bu son ekşi onu hafifletir."
+  ],
+  "puf": [
+    "Sosu yüksek ateşte bırakma. Fıstık ezmesi dakikalar içinde yağa ve tortuya ayrılır; ayrıldıysa ocaktan al, bir kaşık sıcak suyla hızlıca çırp.",
+    "Fıstık ezmesi kavanozda ayrışmışsa kullanmadan önce dibinden karıştır. Yalnız üstteki yağı alırsan sos koyulmaz.",
+    "Sriracha acıdır. Emin değilsen yarısını koy, sosu tat, kalanını sonra ekle.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğuyunca sos katılaşır; 3 kaşık suyla kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

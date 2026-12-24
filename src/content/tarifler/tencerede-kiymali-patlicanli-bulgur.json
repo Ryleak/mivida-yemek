@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı patlıcanlı bulgur pilavı",
   "ozet": "Patlıcan küçük doğranır, bulgurla yumuşar.",
-  "sure": 30,
+  "sure": 45,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -35,10 +36,17 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Patlıcanı alacalı soy, 1,5 santim küp doğra. Domatesi küçük kes, sarımsağı ez.",
-    "Geniş tencerede yağı kızdır, patlıcanı 5 dakika çevir, kenarları renk alsın.",
-    "Kıymayı ekle, ezerek 5 dakika kavur; pembesi gitsin. Sarımsağı, isotu, domatesi ve tuzu kat, 1 dakika çevir.",
-    "Bulguru ve 230 ml kaynar suyu ekle. Kaynayınca kıs, kapaklı 10 dakika pişir.",
-    "Kapağın altına temiz bez ser, ocak kapalı 5 dakika demle. Ezmeden karıştır."
+    "Domatesi ve sarımsağı hazırla: {domates} domatesi 1 cm'lik küp doğra, suyunu kapta tut. {sarimsak} sarımsağı ez. {bulgur} pilavlık bulguru süzgeçte bir kez yıkayıp süzülmeye bırak; ıslatmak gerekmez. Isıtıcıda su kaynat.",
+    "Patlıcanı doğra: {patlican} patlıcanı alacalı soy, yani boydan boya bir şerit kabuk alıp bir şerit bırak. 1,5 cm'lik küp kes. Doğrar doğramaz pişir ki kararmasın; yüzü ıslandıysa kâğıt havluyla kurula, ıslak patlıcan kızarmaz.",
+    "Patlıcanı kızart: 26–28 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:10} zeytinyağını koy, patlıcanı hemen ekleyip çevir; yağ her parçaya değsin. 6–7 dakika, kenarları kahverengileşip ortası yumuşayana kadar pişir. Yağı hemen içer, tencere kuru görünür; yağ ekleme, birazdan geri bırakır. Tabağa al.",
+    "Kıymayı kavur: Aynı tencereye {zeytinyagi:5} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda alıp ekle, ufalayarak 6 dakika çevir. Suyunu çekmeli, pembesi tamamen gitmeli (71 °C). Patlıcanı kenara almanın nedeni bu: kıymanın saldığı suda haşlanıp ezilirdi.",
+    "Domatesi ve isotu kat: Ateşi ortaya indir. Sarımsağı ve {isot} isotu ekle, 30 saniye çevir. Domatesi suyuyla, {tuz:5} tuzu ve {karabiber:1} karabiberi koy, 2–3 dakika, domates ezilmeye başlayana kadar karıştır.",
+    "Bulguru pişir: Bulguru ekle, bir kez çevir. {su:280} kaynar suyu dök, patlıcanı üstüne yay, karıştırma. Kaynayınca kapağı kapat, kısık ateşte 12 dakika pişir. Yüzeyde küçük delikler görünüp su kaybolunca tamamdır. Bulgur hâlâ sertse 3 kaşık sıcak su serp, 3 dakika daha tut.",
+    "Demle ve karıştır: Ocağı kapat. Kapağın altına temiz bir bez ya da iki kat kâğıt havlu ger, 10 dakika beklet; buharı bez emer, pilav ıslanmaz. Tahta kaşığı dipten daldırıp yukarı kaldırarak karıştır, patlıcanı ezme. Tabağa kabarık bırak, bastırma."
+  ],
+  "puf": [
+    "Patlıcan acı ve çok çekirdekliyse doğradıktan sonra tuzlu suda 10 dakika tut, sıkıp kurula. Yağı da daha az çeker.",
+    "Pilavlık, iri bulgur kullan. İnce bulgur bu suda 5 dakikada lapaya döner.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Tencerede 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, nohudu içine al. Cevizi üstüne kır."
+    "Nohudu kurut: Isıtıcıda su kaynat. {haslanmis-nohut} haşlanmış nohudu süzgeçte durula, havluya yay ve üstünden ikinci bir havluyla ovala. Soyulan kabukları at. Bu tabakta nohudun işi çıtır olmaktır; ıslak kalırsa püre gibi yumuşar.",
+    "Karnabaharı pişir: {karnabahar} karnabaharı yıkayıp küçük çiçeklere ayır, sapını yarım santim kalınlığında dilimle. Küçük tencereye koy, {su:300} kaynar su ve {tuz:2} tuz ekle, kapağı kapat. Orta ateşte 10 dakika pişir. {yogurt} yoğurdu dolaptan çıkar, soğukluğu gitsin.",
+    "Nohudu kızart: Karnabahar pişerken 24 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Nohudu tek kat yay, ateşi orta-yükseğe al, 3 dakika oynatma. Sonra 3–4 dakika sallayarak çevir. Dışı altın rengi olup tavada tıkırdayınca {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye karıştır.",
+    "Limonu ekle: Ocağı kapat, {limon-suyu} limon suyunu nohudun üstüne gezdir ve tavayı salla. Cızırdayıp hemen çekilir. Nohudu tavada bırak, üstünü kapatma; kapağın buharı çıtırlığı götürür.",
+    "Karnabaharı kurut: Çatal sapa kolayca giriyorsa karnabaharı süz, iki kez silkele. Boş tencereye geri koyup kısık ateşte 1 dakika, tencereyi sallayarak buharını uçur. Dipte ıslaklık kalmayınca ocağı kapat.",
+    "Püreyi ez: {tereyagi} tereyağını ekle, ezeceğiyle ya da çatalla 1–2 dakika ez. Yoğurdu ve {karabiber} karabiberi kat, tahta kaşıkla çırp. Kaşığı kaldırınca püre üstünde durmalı. Akıyorsa kısık ateşte 1 dakika karıştır, çok katıysa 1 kaşık sıcak su kat. Tadına bak.",
+    "Tabağa al: Püreyi tabağa yay, ortasını çukurlaştır, nohudu içine yığ. {ceviz} cevizi iri kırıp serp. Nohudu püreye gömme; üstte kaldıkça çıtır, altta kaldıkça yumuşak olur."
+  ],
+  "puf": [
+    "Nohut 7 dakikada kızarmadıysa tava kalabalık ya da nohut ıslaktır. Ateşi yükseltme, 2–3 dakika daha çevir; yüksek ateş dışını yakar.",
+    "Püre pütürlü kaldıysa karnabahar az pişmiştir. 2 kaşık sıcak su ekle, kapağı kapat, kısık ateşte 3 dakika tut ve yeniden ez.",
+    "Nohudu kuru alıyorsan geceden 10–12 saat ıslat, 60–90 dakika haşla. Bu süre tarife dahil değildir.",
+    "Saklama: Nohut ve püre dolapta ayrı kapaklı kaplarda 3 gün durur. Püreyi kısık ateşte dumanı tütene kadar ısıt, nohudu yağsız tavada 3 dakika çevir."
   ]
 }

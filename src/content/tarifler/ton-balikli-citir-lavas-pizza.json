@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde ton balığı, mozzarella ve roka.",
-  "sure": 13,
+  "sure": 14,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Ton balığını lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece al, kaşığın arkasıyla bastırıp suyunu ya da yağını akıt. Kâseye koy, {limon-suyu:5} limon suyu ve {karabiber} karabiberle, iri parçalar kalacak biçimde çatalla iki üç kez çevir. Konservede pişmiştir, yalnız ısınacak. Tuz koyma, kendi tuzu yeter.",
+    "Üst malzemeyi hazırla: {roka} rokayı yıka, kâğıt havluyla kurula. {mozzarella} mozzarellayı ince dilimle, ıslaksa kurula. {domates} domatesi rendele, kabuğunu at, süzgeçte bastırıp suyunu dök.",
+    "Tavayı ısıt: 28 cm'lik kapaklı, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bunu rokayı kurularken yap. Su damlası yuvarlanınca hazırdır.",
+    "Domatesi koyult: {zeytinyagi:2} zeytinyağını tavaya koy, domatesi ve {kekik} kekiği ekle. 1–2 dakika karıştır; suyu uçup kırmızı bir ezme kalınca ton balığının üstüne al ve bir kez karıştır. Balık böylece dağılmadan sosa tutunur. Tavayı kâğıt havluyla sil.",
+    "Lavaşı yağla ve çıtırlat: {tam-bugday-lavas} tam buğday lavaşının bir yüzüne {zeytinyagi:2} zeytinyağını parmağınla incecik sür. Yağlı yüzü alta gelecek biçimde tavaya koy, kısık-orta ateşte 2 dakika tut. Altı altın rengi olunca çevir.",
+    "Diz ve erit: Ton balıklı karışımı kızaran yüze tek kat yay, mozzarellayı dağıt. Kapağı kapat, kısık ateşte 3 dakika, peynir eriyip balık ısınana kadar tut. Kapağı aç, 1 dakika daha beklet; altı kuru ve kahverengi benekli olmalı.",
+    "Rokayla bitir: Pizzayı tahtaya al. Rokayı {limon-suyu:5} limon suyuyla karıştırıp üstüne yay, dörde kes. Hemen ye; ton balığı nemlidir, lavaşı on dakikada yumuşatır."
+  ],
+  "puf": [
+    "En sık yapılan hata balığı iyi süzmemektir. Kaşıkla bastırınca hâlâ sıvı geliyorsa kâğıt havluya alıp sık.",
+    "Çatalla ezip macuna çevirme; iri parça ağızda balık olduğunu belli eder, ince ezme kuru ve tozlu durur.",
+    "Pizza tuzsuz geldiyse tuzu rokaya at. Balık, peynir ve lavaş zaten tuzludur, baştan eklenen tuz geri alınamaz.",
+    "Açılan konserveyi kutusunda bırakma. Kapaklı cam kapta dolapta tut, 1–2 gün içinde bitir."
   ]
 }

@@ -4,6 +4,8 @@
   "sure": 25,
   "porsiyon": 3,
   "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -23,13 +25,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı rendele, suyunu avucunla sık; su kalırsa köfte dağılır.",
-    "Kıymayı soğan, galeta unu, kimyon ve tuzla 2 dakika yoğur. 15 dakika dolapta dinlendirirsen daha iyi şekil alır.",
-    "Islak elle lokma büyüklüğünde köfteler yap, hafif yassılt. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Airfryer'ı 190 derecede ısıt. Köfteleri tek sıra diz, 8 dakika pişir.",
-    "Çevir, 6 dakika daha pişir.",
-    "Birini ortadan kes: içi pembe kalmamalı. Yanına salata ya da bulgur iyi gider."
+    "Soğanı ve galetayı buluştur: {sogan} soğanı geniş bir kaba ince rendele, suyunu sıkma. {galeta-unu} galeta ununu üstüne dök, karıştır, 2 dakika beklet. Galeta soğanın suyunu emip lapa olur; köfteyi yumuşak tutan bu lapadır.",
+    "Kıymayı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar, kaba ekle. {kimyon} kimyon, {tuz:5} tuz ve {karabiber:1} karabiber serp. Avucunla bastırıp katlayarak 2–3 dakika yoğur; harç kabın kenarını bırakıp tek parça toplanınca hazırdır.",
+    "Şekil ver: Elini suyla ıslat ki harç yapışmasın. 4 cm'lik toplar yuvarla, üstlerinde çatlak kalmasın; sonra 2 cm kalınlığında bastır. Hepsi aynı kalınlıkta olsun. Vaktin varsa üstünü kapatıp dolapta 15 dakika beklet, daha sıkı durur; vaktin yoksa hemen pişir. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Kızgın sepete değen köfte hemen kabuk bağlar ve yapışmaz.",
+    "İlk yüzü pişir: Köfteleri sepete tek sıra, birbirine değmeyecek aralıkla diz. 190 derecede 7 dakika pişir. Üstleri kahverengiye dönmeli, kenarlarında yağ köpürmeli.",
+    "Çevir: Köfteleri maşayla tek tek çevir, 4–5 dakika daha pişir. Yapışan olursa zorlama, 1 dakika sonra kendiliğinden kalkar.",
+    "Kontrol et, dinlendir: En kalın köfteyi ortadan kes; içi boydan boya kahverengi, suyu berrak olmalı (71 °C). Pembeyse 2 dakika daha tut. Köfteleri tabağa al, 2 dakika beklet; hemen kesersen suyu tabağa akar."
   ],
-  "alet": "airfryer",
-  "bulasik": 1
+  "puf": [
+    "Köfte dağılıyorsa az yoğrulmuştur. Pişmemiş olanları kaba geri al, 2 dakika daha yoğur, yeniden şekil ver.",
+    "Sepetten duman çıkarsa alttaki yağ yanıyordur. Hazneyi çıkar, yağı bir kaba boşaltıp sil, kaldığın yerden sürdür.",
+    "Üç kişilik ölçüden 18 kadar köfte çıkar. Sepetine tek sıra sığmıyorsa iki seferde pişir, süreye 12 dakika ekle; üst üste binen köfte kızarmaz.",
+    "Saklama: Pişmiş köfte kapaklı kapta dolapta 3 gün durur. Çiğ köfteyi araya kâğıt koyup dondurabilirsin; donmuş hâliyle 180 derecede 15–17 dakikada pişer, ortasını keserek bak."
+  ]
 }

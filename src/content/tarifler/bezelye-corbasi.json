@@ -1,9 +1,10 @@
 {
   "ad": "Bezelye çorbası",
   "ozet": "Naneli yeşil.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 3,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bezelye",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra, tencerede yağda orta ateşte 4 dakika pembeleşene kadar çevir.",
-    "Bezelyeyi ve 700 ml sıcak suyu ekle. Kaynayınca kısık ateşte 10 dakika pişir; donuksa bile yeter.",
-    "Naneyi ekle, ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
-    "Tuzla, çok koyuysa biraz sıcak su ekle.",
-    "Kaselere al, üstüne bir kaşık yoğurt koy."
+    "Soğanı doğra: Su ısıtıcıda 4 su bardağı su kaynat. {sogan} soğanı yarım santimden küçük doğra. Bezelye dondurucuda kalsın, çözdürmen gerekmez.",
+    "Soğanı yumuşat: 3 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. 5 dakika, sık sık karıştırarak saydamlaştır. Kahverengileşiyorsa ateşi kıs; kızarmış soğan çorbanın yeşilini bozar. Bu arada {nane} taze naneyi yıka, yapraklarını ayır, sap kalmasın. {yogurt} yoğurdu dolaptan çıkarıp küçük bir kâsede çatalla pürüzsüz olana kadar çırp.",
+    "Bezelyeyi ekle: {bezelye} bezelyeyi dondurucudan çıkarıp donuk hâlde tencereye dök. {su:600} kaynar suyu ve {tuz:5} tuzu ekle. Ateşi yükselt; donuk taneler suyu soğutur, yeniden kaynaması 3 dakika sürer.",
+    "Kısa pişir: Kaynayınca ateşi ortanın altına indir, kapağı açık bırak ve 6 dakika pişir. Bir taneyi kaşıkla bastır; kabuğu ayrılıp içi ezilmeli. Rengi hâlâ canlı yeşilken ocaktan al, uzadıkça haki renge döner.",
+    "Naneyle çek: Fokurdama dursun diye 1 dakika bekle. Nane yapraklarını at. El blenderının ucunu dibe daldırıp çalıştır, 2 dakika çek; bezelyenin kabuğu serttir, kısa çekersen ağza gelir.",
+    "Kıvamını ayarla: Tencereyi kısık ateşe koy, {su:100} kaynar suyu azar azar kat. Kaşığı eğince ağır ağır akan kıvamda dur; hepsi gerekmeyebilir. 1 dakika ısıt, tuzuna bak.",
+    "Yoğurtla sun: Çorbayı üç kâseye paylaştır. Yoğurdu üçe bölüp ortalarına kaşıkla bırak, kaşığın ucuyla bir tur çevir. Yoğurt tencereye girmediği için kesilmez; sıcak çorba ile serin yoğurt birlikte yenir."
+  ],
+  "puf": [
+    "Naneyi baştan koyma. Kaynayan nane kararır, kokusu gider; ocaktan alındıktan sonra girince çorba yeşil kalır.",
+    "Kabuk parçaları rahatsız ediyorsa çorbayı ince süzgeçten kaşığın sırtıyla geçir. Süzgeçte yalnız kabuk kalana kadar bastır.",
+    "Taze bezelyeyle yaparsan pişirmeyi 10–12 dakikaya çıkar. Taze tane dondurulmuş olandan sert olur, bakmadan çekme.",
+    "Yoğurtsuz hâli kapaklı kapta dolapta 3 gün durur. Koyulaşır; sıcak suyla açıp karıştırarak kaynama noktasına getir, yoğurdu yerken ekle."
   ]
 }

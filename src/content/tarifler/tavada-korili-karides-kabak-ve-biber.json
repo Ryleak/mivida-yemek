@@ -1,7 +1,7 @@
 {
   "ad": "Tavada körili karides, kabak ve biber",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 18,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Karidesi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Karidesi tek sıra yay, altı pembeleşince çevir, 4 dakikaya tamamla. Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kabağı ve biberi ekle, yüksek ateşte 6 dakika çevir. Diri kalsın, sulanmasın.",
-    "Karidesi geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Karidesi kurula: {karides} ayıklanmış karidesi bir gece önceden dolaba alıp çözdür. Unuttuysan kapalı poşetle soğuk suya koy, 20 dakikada çözülür; bu süre tarife dahil değildir. Süz, yıkama, iki kat kâğıt havlunun arasında bastır. Sırtındaki siyah damarı bıçak ucuyla çek, pişirene kadar dolapta tut. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberin sapını ve çekirdeğini at, 3 cm'lik kare kes. {kabak} kabağı yıka, boyuna ikiye böl, 1 cm kalınlığında yarım ay dilimle. Kabağı ince kesme; kızarmadan ezilir.",
+    "Baharatı ölç: {kori} köriyi ve {zerdecal} zerdeçalı bir tabakta karıştır. {limon-suyu} limon suyunu ve {su:30} suyu ayrı ayrı ocağın yanına koy. Baharat tavada yarım dakika kalacak, o sırada bir şey arayacak vaktin olmaz.",
+    "Sebzeyi kızart: Baharatı ölçerken 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt; su damlası yuvarlansın. {zeytinyagi:4} zeytinyağını ve kapya biberi koy, 2 dakika çevir. Kabağı tek kat ekle, 3 dakika, iki yüzü benek benek kızarana kadar pişir. {tuz:1} tuz at, tabağa al. Kabağın ortası diri kalmalı.",
+    "Karidesi pişir: Aynı ateşte {zeytinyagi:4} zeytinyağını koy. Karidesleri aralıklı, tek sıra diz, {tuz:1} tuz serp. 1,5–2 dakika oynatma; altı pembeleşip kenarı matlaşınca tek tek çevir.",
+    "Köriyi yağda aç: Ateşi ortaya indir, baharatı karideslerin arasındaki yağa serp. Tavayı sallayarak 30 saniye çevir; yağ sararır, koku yükselir. Hemen suyu dök, dibi tahta kaşıkla kazı. 1 dakika içinde karidese tutunan ince bir sos olur.",
+    "Birleştir: Sebzeyi tavaya döndür, 30 saniye çevir. Karides mat pembe ve C harfi gibi kıvrıksa hazırdır; ortasında saydam gri yer varsa 30 saniye daha ver. Ocağı kapat, limon suyunu gezdir, tabağa al ve tavada kalan sosu üstüne sıyır."
+  ],
+  "puf": [
+    "Köri kuru tavada ya da kızgın ateşte hemen acılaşır. Kokusu keskinleşip rengi kahverengiye döndüyse su dökmekte geciktin demektir.",
+    "Limonu ocak kapanınca kat. Karides limonla birlikte pişerse sertleşir, köri de matlaşır.",
+    "Zerdeçal leke bırakır. Tahta kaşığı ve tezgâhı hemen yıka, açık renkli bez kullanma.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar kısaca ısıt."
   ]
 }

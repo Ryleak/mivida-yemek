@@ -1,9 +1,10 @@
 {
   "ad": "Domatesli lavaş cipsi",
   "ozet": "Fırında çıtırlaşan, baharatlı lavaş üçgenleri.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,10 +33,17 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 °C’ye ısıt. Salçayı yağ, iki kaşık su ve baharatla açıp sürülebilir bir sos yap.",
-    "Sosu lavaşların iki yüzüne fırçayla çok ince sür. Kalın sürersen yumuşak kalır.",
-    "Makasla üçgen üçgen kes, kâğıt serili tepsiye üst üste binmeden diz.",
-    "8-10 dakika pişir, 6. dakikadan sonra başından ayrılma; kenarı hızla yanar.",
-    "Tepside soğut, soğudukça sertleşir. Kapalı kapta 3 gün çıtır kalır."
+    "Fırını ısıt: İlk iş fırını aç. Alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya koy. Büyük fırın tepsisine pişirme kâğıdı ser. Isınması 10 dakika kadar sürer; sosu yapıp lavaşı kesmek bu arada biter. Yarı ılık fırına giren lavaş kızarmadan kurur, ısınmasını bekle.",
+    "Sosu karıştır: Küçük bir kâsede {domates-salcasi} salçayı, {zeytinyagi} zeytinyağını ve {su:20} suyu çatalla pürüzsüz olana kadar aç. {kirmizi-toz-biber} kırmızı toz biberi, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu ve {tuz:0.5} tuzu kat. Sos kaşıktan yavaşça akmalı; koyu kalırsa 1 tatlı kaşığı su ekle.",
+    "İnce sür: {tam-bugday-lavas} lavaşı tezgâha yay. Sosu fırçayla ya da kaşığın sırtıyla iki yüzüne de, altındaki lavaş görünecek kadar ince sür. Kalın kalan sos lavaşı ıslatır, orası çıtır olmaz. Kenarlara da değdir, kuru kenar önce yanar.",
+    "Üçgen kes: Lavaşları makasla ya da pizza bıçağıyla önce 6 cm'lik şeritlere, sonra üçgenlere böl. Parçalar eş boyda olsun ki aynı anda kızarsın. Tepsiye üst üste binmeden diz; sığmazsa ikinci tepsiyi kullan.",
+    "Pişir: Orta rafta 190 derecede 7–8 dakika pişir. 5. dakikadan sonra fırının başından ayrılma; ince lavaş bir dakikada kararır. Kenarları kahverengileşmeli, üstündeki sos mat ve kuru görünmeli. Erken kızaran parçaları maşayla al, ötekileri 1 dakika daha tut.",
+    "Tepside sertleştir: Tepsiyi çıkar, parçaları kâğıdın üstünde yaymış hâlde bırak. Sıcakken hafif eğilir, 1–2 dakikada sertleşir. Birini kır; çıt diye ayrılıyorsa hazırdır, eğiliyorsa fırına 1 dakika daha ver. Kâseye al, elle ye."
+  ],
+  "puf": [
+    "Salçanın şekeri çabuk yanar, bu yüzden fırın 190 derecenin üstüne çıkmaz. Fırının sert pişiriyorsa 180 derecede 9 dakika daha güvenlidir.",
+    "Lavaşın kalın ve yumuşaksa süre 2–3 dakika uzar. Ölçü renk değil sertliktir; ortasına dokununca esnememeli.",
+    "Salçanın tuzu markaya göre değişir. İlk tepsiden sonra tadına bak, eksikse sıcakken üstüne bir tutam tuz serp.",
+    "Saklama: Tam soğuyunca kapalı kaba koy, tezgâhta 3 gün çıtır kalır. Yumuşarsa 170 derece fırında 3 dakika tut."
   ]
 }

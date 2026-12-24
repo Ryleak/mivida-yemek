@@ -1,7 +1,7 @@
 {
   "ad": "Fırında limonlu kekikli mezgit, brokoli",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 27,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Brokoliyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Balığı ve brokoliyi tepsiye tek sıra yay; üst üste gelirse kızarmaz. 15 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti çözdür: {mezgit} mezgit filetosu donmuşsa akşamdan dolaba al; altına derin bir tabak koy, çok su bırakır. Ertesi gün yumuşak ve esnek olmalı, ortasında buz kalmamalı. Pişireceğin ana kadar dolaptan çıkarma.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Brokoliyi ayır: {brokoli} brokoliyi 3–4 cm'lik çiçeklere böl, büyükleri ortadan ikiye kes. Sapın kalın kabuğunu soy, içini yarım santim kalınlığında dilimle; sapı da yenir ve tatlıdır. Yıka, çiçek kısmını aşağı çevirip silkele, kâğıt havluyla kurula. İçinde su kalan brokoli kızarmaz, yumuşayıp dağılır.",
+    "Sosu çırp: Küçük bir kâsede {zeytinyagi:5} zeytinyağını, {limon-suyu:5} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi karıştır.",
+    "Balığı sosla: Mezgiti dolaptan çıkar, yıkama. Kâğıt havluyla iki yüzüne sıkıca bastır, havlu kuru kalana kadar değiştir. Sosu iki yüzüne sür. Bekletmen gerekmez, ince ve yumuşak etli olduğu için tadı hemen alır. Kullandığın tabağı sıcak, köpüklü suyla yıka.",
+    "Tepsiye yay: Brokoliyi tepside {zeytinyagi:6} zeytinyağı ve {tuz:1} tuzla ovarak karıştır; yağ çiçeklerin arasına girsin, kuru kalan uç yanar. Kesik yüzleri kâğıda gelecek biçimde kenarlara diz. Balığı ortaya koy, ince ucunu altına katla.",
+    "Fırınla: Tepsiyi ısınmış fırının orta rafında 13–15 dakika pişir. Sekizinci dakikada brokoliyi bir kez çevir, balığa dokunma. Brokolinin uçları koyu yeşilden kahverengiye döner, sapına çatal girer.",
+    "Kontrol et, tabağa al: Balığın en kalın yerine çatal batırıp çevir. Eti mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C); ortası camsıysa 2 dakika daha tut. Geniş spatulayla tabağa al, brokoliyi yanına koy, {limon-suyu:5} limon suyunu ikisinin üstüne gezdir."
+  ],
+  "puf": [
+    "Limonu brokoliye fırından önce dökme. Asit yeşil rengi soldurup griye çevirir.",
+    "Brokolinin uçları balıktan önce kararıyorsa üstüne küçük bir folyo ört, balık açıkta pişmeye devam etsin.",
+    "1 cm'den ince fileto 9–10 dakikada pişer. Öyleyse brokoliyi 4 dakika önce fırına ver, balığı sonra ekle.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Kapaklı tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli avokadolu Meksika dürümü",
   "ozet": "Ezilmiş fasulye, mısır, limon.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "fasulye-konserve",
@@ -43,10 +44,19 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi ve mısırı ayrı ayrı süz, durula. Fasulyeyi kimyon, acı pul biber, tuz ve limon suyunun yarısıyla çatalla kabaca ez.",
-    "Avokadoyu kalan limon suyuyla ayrı kapta ez. Domatesin çekirdekli suyunu al, küçük doğra. Marulu ince kıy.",
-    "Yumuşak tortillaları ser; önce fasulyeyi, üstüne avokadoyu sür. Kenarlarda iki parmak boşluk bırak.",
-    "Mısır, domates ve marulu ortaya bir hat halinde koy.",
-    "Yanları içe katla, alttan sıkıca sar. Birleşme yeri altta 1 dakika beklet, ortadan kes."
+    "Fasulyeyi ve mısırı süz: {fasulye-konserve} konserve fasulyeyi süzgeçte soğuk suyla, köpüğü gidene kadar durula. Bir kaba al, süzgeçte {misir-konserve} konserve mısırı durula ve orada bırak. İkisini de silkele; fazla su dürümün altından damlar.",
+    "Fasulyeyi ez: Fasulyeye {kimyon} kimyonu, {pul-biber-aci} acı pul biberi, {limon-suyu:10} limon suyunu ve {tuz:1.5} tuzu kat. Çatalla kabaca ez, üçte biri tane kalsın. Kaşıktan düşmeyen bir ezme olmalı. Çok kuruysa {su:15} su ekle.",
+    "Sebzeyi hazırla: {domates} domatesin çekirdekli suyunu kaşıkla al, etini 1 cm'lik küp doğra. {marul} marulu yıka, kâğıt havluyla kurula, yaprakları rulo yapıp yarım santimlik şeritler kes. Marul kuru olmazsa tortilla yırtılır.",
+    "Avokadoyu ez: {avokado} avokadoyu ikiye ayır, çekirdeğini kaşıkla çıkar, etini ayrı kaba al. {limon-suyu:10} limon suyu ve {tuz:0.5} tuzla ez. Fasulyeyle karıştırma, iki kat ayrı kalınca hem rengi hem tadı belli olur.",
+    "Tortillayı yumuşat: {tortilla} tortillayı ser, bir kenarını bük. Çatlamıyorsa ısıtmak gerekmez. Sertse ıslak elini üstüne gezdir, temiz bir havluyla sar ve 1 dakika beklet. Soğuk ve sert tortilla sararken ortadan yarılır.",
+    "Katları kur: Fasulyeyi tortillaların alt yarısına yay, çevrede 3 cm boşluk bırak. Avokadoyu fasulyenin üstüne sür. Mısırı, domatesi ve marulu ortaya, 6 cm genişliğinde bir hat hâlinde diz. Ezmeler altta yapıştırıcı olur, taneler yuvarlanmaz.",
+    "Sar: Sağ ve sol kenarı içeri katla, elinle tut. Alt kenarı dolgunun üstünden aşır, parmaklarınla geriye çekip sıkıştır ve sona kadar yuvarla. Dolgu taşıyorsa birazını çıkar, zorlanan tortilla yırtılır.",
+    "Beklet, kes: Dürümleri birleşme yeri altta olarak 1 dakika beklet, ezme kenarı yapıştırır. Tırtıklı bıçakla ortadan verev kes. Kesik yüzleri yukarıda tabağa koy, avokado kararmadan ye."
+  ],
+  "puf": [
+    "Tortilla küçükse dolgu sığmaz. Çapı 25 cm ve üstü olanı seç; küçükse fasulyenin kalanını tabağın kenarında kaşıkla ye.",
+    "Sıcak seviyorsan dürümü sardıktan sonra kuru yapışmaz tavada, orta ateşte, birleşme yeri altta başlayarak yüzü 1–2 dakika kızart.",
+    "Acı pul biber bekledikçe fasulyede keskinleşir. Çocuk da yiyecekse yarısını koy, kalanını kendi dürümüne serp.",
+    "Fasulye ezmesi kapaklı kapta dolapta 3 gün durur. Avokadoyu ve marulu yiyeceğin gün hazırla."
   ]
 }

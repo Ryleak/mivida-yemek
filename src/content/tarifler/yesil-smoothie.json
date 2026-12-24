@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil smoothie",
   "ozet": "Meyveli.",
-  "sure": 5,
+  "sure": 7,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "ispanak",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yaprak yaprak iki su yıka; toprak kalırsa ağızda kumlanır.",
-    "Muzu soy, elmanın çekirdeğini çıkar, ikisini parçala.",
-    "Blendere önce sütü, sonra ıspanak, muz ve elmayı koy.",
-    "40 saniye, yaprak parçası kalmayana kadar çek.",
-    "Hemen iç; beklerse rengi kararır."
+    "Ispanağı yıka: {ispanak} ıspanağın köke yakın kalın saplarını kopar. Yaprakları derin bir kap soğuk suya bastır, çalkala, 1 dakika beklet. Suyu dökme, yaprakları içinden kaldırarak al; dökersen kum geri yapışır. Temiz suyla bir kez daha yinele.",
+    "Muzu hazırla: {muz} muzu soy, dört beş parçaya böl. İçeceği tatlandıran ve koyulaştıran odur; benekli, olgun muz ıspanağın otsu tadını örter. Önceden dondurduysan çözdürmeden kullan, içecek buz gibi olur.",
+    "Yaprağı sütle çek: {sut} soğuk sütü blendera dök, ıspanağı üstüne koy. Kapağı kapat, yüksek devirde 30 saniye çalıştır. Yaprak meyveden önce girer; meyve karışımı koyulaştırınca yaprak bıçaktan kaçar. Süt düz yeşil olmalı, yaprak kırıntısı kalmamalı.",
+    "Elmayı doğra: {elma} elmayı yıka, dörde böl, çekirdek yatağını çıkar. Kabuğuyla 2 cm'lik parçalara doğra. En son doğramanın nedeni kararmasıdır.",
+    "Meyveyi ekle: Muzu ve elmayı blendera at, 40 saniye çek. Durdur, kenarı kaşıkla sıyır, 20 saniye daha çalıştır. Kaşıkla bak; elma parçası dişe geliyorsa 20 saniye daha sürdür.",
+    "Bardağa dök, iç: Kıvamı kaşıktan ağır akan bir içecek gibi olmalı. Çok koyuysa 2 yemek kaşığı soğuk su ekleyip 5 saniye çek. Büyük bir bardağa boşalt, 10 dakika içinde iç; bekledikçe parlak yeşili haki renge döner."
+  ],
+  "puf": [
+    "Ağzına kum geliyorsa ıspanak az yıkanmıştır ve sonradan düzelmez. Yıkama suyunun dibinde kum kalmayana kadar suyu değiştir.",
+    "Otsu tat baskınsa muz hamdır. İçeceği dökme; yarım olgun muz daha ekleyip yeniden çek.",
+    "Buruk, dişi kamaştıran his iri ıspanak saplarından gelir. Küçük, genç yaprak kullanırsan hiç olmaz.",
+    "Saklama: Kapaklı şişede dolapta birkaç saat durur, rengi koyulaşır ve ayrılır. Çalkalayıp iç, ertesi güne bırakma."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Yumurtaların akını temiz ve kuru bir kaba ayır, sarıları ayrı ayrı küçük kaplarda tut. Airfryer'ı 180 derecede 3 dakika ısıt.",
-    "Akı bir tutam tuzla mikserde sert köpük olana kadar 2 dakika çırp. İnce rendelenmiş parmesanı ve kıyılmış taze soğanı spatulayla yavaşça kat.",
-    "Hafif köpük sepette savrulur; bu yüzden yağlanmış, kenarlı küçük bir fırın kabına 3 öbek koy, ortalarına kaşıkla çukur aç.",
-    "3 dakika pişir, köpüğün yüzü kurusun. Sarıları çukurlara koy, 160 derecede 5 dakika daha pişir; sarısı katılaşmalı.",
-    "Ekmeği son 2 dakikada kabın yanında kızart, bulut yumurtayı üstüne al, bekletmeden ye."
+    "Yumurtayı ayır: Airfryer'ı 180 derecede boş olarak 3 dakika ısınmaya bırak. {yumurta} yumurtayı dolaptan çıkar; soğukken sarısı dağılmaz. Akları derin, kuru ve yağsız bir kâseye, her sarıyı ayrı bir bardağa al. Akın içine sarı kaçarsa kabuğun kenarıyla topla; az sarı bile köpüğü söndürür.",
+    "Malzemeyi hazırla: {parmesan} parmesanı en ince gözde rendele. {taze-sogan} taze soğanın yeşilini yarım santimden ince doğra, kâğıt havluda kurula. Sepete giren kenarlı 18–20 cm'lik bir fırın kabını {zeytinyagi} zeytinyağıyla fırçayla yağla.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} tam buğday ekmeğini sıcak sepete koy, 180 derecede 3 dakika tut, sonra tabağa al. Bunu köpüğü çırparken yap; köpük girince sepette ekmeğe yer kalmaz.",
+    "Akı köpürt: Ekmek kızarırken aklara {tuz:0.5} tuz at, mikserle yüksek devirde 2 dakika çırp. Çırpıcıyı kaldırınca ucu dik duran, parlak bir köpük olmalı. Parmesanı ve taze soğanı serp, spatulayla alttan üste 5–6 kez katla. Fazla karıştırırsan içindeki hava kaçar.",
+    "Köpüğü kurut: Köpüğü kaba üç öbek olarak koy, kaşığın sırtıyla her birinin ortasına 3 cm genişliğinde çukur aç. Kabı sepete yerleştir, 180 derecede 3 dakika pişir. Yüzü kurumalı, uçları açık sarıya dönmeli.",
+    "Sarıları ekle: Kabı eldivenle çıkar, her çukura bir sarı kaydır. Isıyı 160 dereceye indir, 4 dakika pişir; sarının üstü matlaşır, içi yumuşak kalır. Tam katı sarı için 2 dakika daha tut. Çocuğa ya da hamileye verirken katı pişir.",
+    "Ekmeğe al: Spatulayı öbeklerin altına kenardan sok, bulutları ekmeğin üstüne ve yanına taşı. Hemen ye; köpük 5 dakika içinde büzülür, altına su salar."
+  ],
+  "puf": [
+    "Köpük kabarmıyorsa kâse yağlı ya da ıslaktır. Plastik kâse yağ tutar; cam ya da çelik kullan.",
+    "Köpük öbeklerini doğrudan sepete koyma. Hafif olduğu için fan savurur, ısıtıcıya yapışan ak yanar.",
+    "Mikserin yoksa el çırpıcısıyla 5–6 dakika gerekir. Kolun yorulunca dur, devam et; kısa mola köpüğü bozmaz.",
+    "Saklanmaz. Sönmüş bulut lastik gibi olur; akı çırptıktan sonra beklemeden pişir."
   ]
 }

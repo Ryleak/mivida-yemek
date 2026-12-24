@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Konserve nohudu süz, durula. Geniş kapta çatalla kabaca ez; yarısı tane kalsın.",
-    "Kereviz sapını ve turşuyu çok küçük, taze soğanı ince doğra.",
-    "Yoğurt, hardal ve zeytinyağını nohuda kat. Sebzeleri ekleyip karıştır, tadına bakıp az tuz koy; turşu zaten tuzludur.",
-    "Karışımı ekmek dilimlerinin yarısına kalınca yay, kalan dilimleri kapat.",
-    "Hafifçe bastırıp ikiye kes. Artan nohut salatası kapalı kapta dolapta 2 gün durur."
+    "Nohudu ez: {haslanmis-nohut} haşlanmış nohudu süzgeçte soğuk suyla durula, silkele, kâğıt havluyla kurula. Geniş bir kapta çatalın tersiyle bastır; yarısı ezilsin, yarısı tane kalsın. Tamamı bütün kalırsa ekmekten yuvarlanır.",
+    "Kereviz sapını doğra: {kereviz-sapi} kereviz sapını yıka, dış yüzündeki kalın lifleri bıçağın ucuyla tutup aşağı doğru soy. Yarım santimlik küp doğra. Sandviçin kıtırlığını bu verir, daha ince kıyarsan kaybolur.",
+    "Turşuyu ve soğanı kıy: {tursu} turşuyu yarım santimden küçük doğra, kâğıt havluda sıkarak suyunu al. {taze-sogan} taze soğanı yıka, kökünü kes, beyazını ve yeşilini 3 mm'lik halkalar yap.",
+    "Sosu karıştır: Küçük bir kapta {yogurt} yoğurdu, {hardal} hardalı, {zeytinyagi} zeytinyağını ve {karabiber:0.5} karabiberi pürüzsüz olana kadar çırp. Yağ, yoğurdun sulu kalmasını önler ve nohudun kuruluğunu alır.",
+    "Salatayı birleştir: Sosu nohudun üstüne dök, sebzeleri ekle, kaşıkla alttan üste çevir. Kaşığı eğince salata yavaşça kaymalı ama akmamalı. Turşu ve hardal tuzludur; önce tadına bak, eksikse {tuz:0.5} tuz at.",
+    "Ekmeğe yay: {tam-bugday-ekmegi} tam buğday ekmeğinin yarısını tezgâha koy, salatayı 2 cm kalınlığında yay. Kenarda 1 cm boşluk bırak, bastırınca salata oraya yayılır. Kalan dilimleri kapat.",
+    "Bastır, kes: Avucunla 5 saniye hafifçe bastır. Tırtıklı bıçakla, tek seferde bastırmadan çekerek ortadan kes. Her tabağa kesik yüzü üste gelecek biçimde koy, kereviz sapı kıtırken ye."
+  ],
+  "puf": [
+    "Salata dağılıyorsa nohut az ezilmiştir. Kabın kenarında birkaç kaşığını iyice ez, geri karıştır; bağlayıcı odur.",
+    "Kereviz sapının lifini soymazsan ısırınca ip gibi uzar ve dolguyu dışarı çeker.",
+    "Yoğurdun üstünde su birikmişse kaşıklamadan önce dök. Sulu yoğurt ekmeği 10 dakikada ıslatır.",
+    "Nohut salatası kapaklı kapta dolapta 2 gün durur. Ekmeğin arasına yiyeceğin zaman koy."
   ]
 }

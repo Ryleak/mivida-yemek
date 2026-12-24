@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -23,11 +24,17 @@
     }
   ],
   "adimlar": [
-    "Loru çatalla ez, ince kıyılmış maydanoz ve bir tutam tuzla karıştır.",
-    "Harcı lavaşların yarısına kenarlarda 2 cm boşluk bırakarak yay.",
-    "Öbür yarısını üstüne katla, kenarları bastır.",
-    "Tavayı orta ateşte ısıt, yağın yarısıyla sil, gözlemeyi koy.",
-    "Her yüzü 2-3 dakika, altın rengi olana kadar pişir; kalan yağı ikinci gözlemede kullan.",
-    "Dilimle, ayranla ye."
+    "Harcı hazırla: {maydanoz} maydanozu yıka, kâğıt havluyla kurula. Kalın saplarını at, yapraklarını ince kıy. {lor} loru geniş bir kâsede çatalla ez, iri topak kalmasın. Maydanozu, {tuz:1} tuz ve {karabiber:0.5} karabiberi ekleyip karıştır. Lor paketin dibine su bıraktıysa önce o suyu süz; ıslak harç lavaşı yumuşatıp yırtar.",
+    "Lavaşı doldur: {lavas} lavaşı tezgâha ser. Harcı ikiye böl, her lavaşın yalnız bir yarısına ince ve eşit yay; kenarda 2 cm boş kalsın ki lor dışarı taşmasın. Boş yarıyı üstüne katla, avucunla hafifçe bastır. Lavaş katlanırken çatlıyorsa yüzeyine ıslak elini sür, 1 dakika bekle, yumuşar.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. {zeytinyagi:5} zeytinyağını koy, fırçayla ya da spatulanın ucuyla tabana ince yay. Yağ bir yerde göllenirse lavaş orada yanar, başka yerde soluk kalır.",
+    "İlk gözlemeyi pişir: Gözlemenin birini tavaya düz koy. 2–3 dakika pişir, arada spatulayla hafifçe bastır; her yeri tavaya değsin. Altı altın rengi ve benekli olunca geniş spatulayı katlı kenardan sokup çevir. Öteki yüzü de 2 dakika kızart. Lor erimez; ortasına dokununca sıcak geliyorsa içi ısınmıştır.",
+    "İkinciyi pişir: İlk gözlemeyi kesme tahtasına al. Ateşi orta-kısığa indir, çünkü tava artık daha sıcaktır. {zeytinyagi:5} zeytinyağını yay, ikinci gözlemeyi koy. Bu kez her yüz 1,5–2 dakikada kızarır; altını 1 dakika sonra kaldırıp kontrol et.",
+    "Dilimle: Gözlemeleri tahtada 1 dakika beklet; lor toparlanır, keserken dışarı akmaz. Keskin bıçakla her birini 3–4 üçgen dilime böl. Kişi başı bir gözleme koy, dilimleri üst üste yığmadan tabağa diz; yığılırsa buhardan yumuşar."
+  ],
+  "puf": [
+    "Harcı kalın yayma. Lavaş 2 dakikada kızarır, kalın harcın ortası o sürede soğuk kalır.",
+    "Lavaş çevrilirken yırtılırsa yırtık yeri alta getir, spatulayla 30 saniye bastır; kızarınca sertleşir ve harcı tutar.",
+    "Harcı akşamdan hazırlayıp kapaklı kapta dolapta 1 gün tutabilirsin. Lavaşı ise pişireceğin zaman doldur, bekleyen lavaş ıslanıp dağılır.",
+    "Artan gözlemeyi soğuyunca dolaba koy, ertesi gün ye. Yağsız tavada kısık ateşte her yüzünü 2 dakika ısıtınca kıtırlığı geri gelir."
   ]
 }

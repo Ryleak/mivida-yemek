@@ -1,9 +1,10 @@
 {
   "ad": "Avokadolu yumurtalı ekmek",
   "ozet": "Ezilmiş avokadoyla.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Yumurtayı kaynayan suya koy, 10 dakika haşla, soğuk suya al.",
-    "Ekmeği tost makinesinde ya da kuru tavada iki yüzü 2'şer dakika kızart.",
-    "Avokadonun içini kaşıkla al, limon, tuz ve karabiberle çatalla ez.",
-    "Ekmeğe kalın bir kat sür.",
-    "Yumurtayı soy, dilimle, üstüne diz. İstersen pul biber serp."
+    "Suyu kaynat: {su:600} suyu su ısıtıcısında kaynat, küçük bir tencereye dök, yüksek ateşe koy; 1 dakika içinde yeniden fokurdar. Su yumurtanın üstünü en az 1 cm geçmeli. Isıtıcın yoksa suyu kapağı kapalı tencerede kaynat, 3 dakika daha sürer.",
+    "Yumurtayı haşla: {yumurta} yumurtayı dolaptan çıkar, kaşığa oturtup suya yavaşça indir; elinden bırakırsan dibe çarpıp çatlar. Ateşi ortaya al, su hafif hafif kaynasın. Kapağı kapatmadan 8 dakika tut: akı katı, sarısının ortası yumuşak olur. Sarısını tam katı seviyorsan 10 dakika tut.",
+    "Avokadoyu ez: Yumurta haşlanırken avokadoyu boyuna, çekirdeğe değene kadar çepeçevre kes, iki yarıyı ters yöne çevirip ayır. {avokado} avokadonun içini kaşıkla bir kâseye al. {limon} limon suyunu (2 tatlı kaşığı), {tuz:0.5} tuzu ve {karabiber:0.2} karabiberi ekle. Çatalla ez, küçük parçalar kalsın. Limon hem tadını açar hem kararmasını geciktirir.",
+    "Ekmeği kızart: Yapışmaz tavayı yağsız olarak orta ateşte 1 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini yan yana koy, her yüzünü 2 dakika, altın rengi ve sert olana kadar kızart. Ekmek kızartma makinesi de olur. Dilimleri tabağa yatırma, birbirine yaslayıp dik beklet; altta kalan buhar kabuğu yumuşatır.",
+    "Yumurtayı soğut ve soy: Süre dolunca yumurtayı soğuk su dolu bir kâseye al, 2 dakika beklet; pişmesi durur, kabuğu zardan ayrılır. Tezgâhta hafifçe yuvarlayıp her yanını çatlat, küt ucundan başlayarak akan suyun altında soy. Kâğıt havluyla kurula, ıslak yumurta avokadonun üstünde kayar.",
+    "Ekmeğin üstünü kur: Avokadoyu iki dilime paylaştır, kaşığın sırtıyla kenarlara kadar yay. Yumurtayı ıslatılmış bıçakla dörde böl; bıçak ıslakken sarısı yapışmaz. İki parçayı bir dilime, iki parçayı ötekine, sarısı yukarı bakacak biçimde koy. Ekmek çıtırken hemen ye."
+  ],
+  "puf": [
+    "Avokadonun olgunu avucunda hafifçe sıkınca esner. Taş gibi sertse ezilmez ve acımsı olur; oda sıcaklığında 2–3 gün beklet, dolaba koyma.",
+    "Kalan yarım avokadonun çekirdeğini çıkarma. Kesik yüzünü streç filmle hava kalmayacak biçimde sar, dolapta 1 gün durur. Kararan ince katı kaşıkla sıyırınca altı yeşildir.",
+    "Kabuk akı koparıyorsa yumurta çok tazedir ya da az soğumuştur. Soğuk suda 3 dakika daha tut, soymayı suyun içinde sürdür.",
+    "Hamileler, küçük çocuklar ve yaşlılar için yumurtayı 10–11 dakika haşla, sarısında yumuşak yer kalmasın."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Mantarlı kıyma tavası",
   "ozet": "Mantar suyunu çekince asıl tadı çıkar.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı 5 mm dilimle, soğanı ince doğra, sarımsağı ez.",
-    "Tavayı yüksek ateşte ısıt, yağı ve mantarı koy. Tuz atmadan 5 dakika çevir; önce su salar, sonra kızarır. Tabağa al.",
-    "Aynı tavada kıymayı ve soğanı 6 dakika, ezerek ve ara ara bekleterek kızart.",
-    "Mantarı geri koy. Sarımsağı, kekiği, tuzu ve karabiberi ekle, 1 dakika çevirip ateşten al."
+    "Mantarı dilimle: {mantar} mantarı nemli bezle tek tek sil, sapların kuru ucunu kes. Suda bekletme; içine çektiği suyu tavada geri verir. Yarım santim kalınlığında dilimle. Daha ince dilim pişince kaybolur, kalın dilimin suyu geç uçar.",
+    "Tavayı ısıt, soğanı doğra: 28–30 cm'lik en geniş tavanı orta-yüksek ateşe koy, 2 dakika ısınsın. O sırada {sogan} soğanı soyup yarım santimden küçük küp doğra, {sarimsak} sarımsağı soyup ez, ikisini ayrı tut. Tavaya {zeytinyagi:5} zeytinyağını koy.",
+    "Mantarın suyunu uçur: Mantarı tavaya yay, tuz atma. 6–7 dakika pişir, dakikada bir karıştır. Önce cızırdar, sonra su salıp susar. Su uçup cızırtı geri gelince 1 dakika daha bekle; kenarları kahverengi, boyu yarıya inmiş olmalı. Tabağa al.",
+    "Kıymayı kızart: Aynı tavaya {zeytinyagi:3} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yayıp bastır, 3 dakika dokunma. Altı kahverengi olunca spatulayla ufala, 1 dakika daha çevir. Elini sıcak, köpüklü suyla yıka.",
+    "Soğanı ekle: Ateşi ortaya indir, soğanı kat, 3–4 dakika karıştırarak pişir. Soğanın kenarları saydamlaşmalı, suyu dipteki kahverengi tortuyu çözmeli; tortuyu kaşıkla kazı. En iri kıyma parçasını ez, içinde pembelik kalmamalı (71 °C).",
+    "Birleştir, tatlandır: Mantarı geri koy. Sarımsağı, {kekik} kekiği, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle, 1 dakika çevir. Sarımsağın kokusu çıkınca ocağı hemen kapat; uzun kalırsa yanar ve bütün tavayı acıtır.",
+    "Dinlendir, tabağa al: Tavayı ocakta kapalı ateşte 1 dakika beklet, mantar kıymanın suyunu içine çeksin. Tadına bak, tuzu eksikse şimdi tamamla. Yemek suyu az, parlak ve koyu renkli olmalı; kuru geldiyse 2 kaşık sıcak su gezdirip karıştır. Geniş tabağa al, dipte kalan tortuyu da üstüne sıyır."
+  ],
+  "puf": [
+    "Mantarı kıymayla birlikte atma. İkisi de su salar, tava göle döner, ne mantar kızarır ne kıyma.",
+    "Tavan 28 cm'den küçükse mantarı iki seferde kavur. Süre 5 dakika uzar ama mantar haşlanmaz.",
+    "Mantar kapağının altı kararmış ve yüzeyi kayganlaşmışsa bozulmuştur, kullanma. Yalnız kesik yüzünün esmerleşmesi zararsızdır.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

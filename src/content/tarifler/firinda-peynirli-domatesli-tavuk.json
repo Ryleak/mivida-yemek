@@ -33,11 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Tavuğu 4 cm'lik parçalar doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Domatesi iri doğra, sarımsağı ince kıy.",
-    "Tavuk, domates, sarımsak, kekik, yağ, tuz ve karabiberi fırın kabında karıştır, tek sıra yay.",
-    "20 dakika pişir. Peyniri üstüne ufala, 8 dakika daha pişir.",
-    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir; fanlıda 200 derece. 12–14 dakikada ısınır. 20'ye 25 cm kadar bir fırın kabı çıkar; geniş tepside domatesin suyu yanar, dar kapta tavuk üst üste biner.",
+    "Domatesi ve sarımsağı doğra: {domates} domatesi yıka, sapının dibini kes, 2 cm'lik küpler doğra; suyunu da kaba koy, sos ondan olacak. {sarimsak} sarımsağı soy, ince kıy.",
+    "Tavuğu küple: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kapta karıştır: Tavuğu, domatesi ve sarımsağı fırın kabına al. {zeytinyagi} zeytinyağı, {kekik} kekik, {tuz:2.5} tuz ve {karabiber:1} karabiberi ekle, elinle karıştırıp düzle. Tuz bilerek az, peynir de tuz verecek. Tavuklar tek sıra olsun, sarımsaklar domatesin altında kalsın; üstte kalırsa yanar. Elini sıcak, köpüklü suyla yıka.",
+    "Peynirsiz pişir: Isınan fırında 15 dakika pişir. Domates yumuşayıp suyunu salmalı, kabın kenarı fokurdamalı, tavuğun dışı beyazlamalı. Kabı çıkar, bir kez karıştır.",
+    "Peyniri ufala: {beyaz-peynir} beyaz peyniri parmaklarınla 1–2 cm'lik parçalar hâlinde üstüne dağıt. 7–8 dakika daha pişir. Beyaz peynir eriyip uzamaz; yumuşar, kenarları sararır. Baştan koyarsan kurur ve sertleşir.",
+    "Kontrol et, dinlendir: Ortadaki en kalın tavuğu kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Kabı ocağın üstünde 3 dakika beklet, sos koyulaşır. Tadına bak, tuzu ondan sonra düşün. Tavuğu sosuyla birlikte kaşıklayarak tabağa al."
+  ],
+  "puf": [
+    "Sos çok suluysa tavuğu ve peyniri tabağa al, kabı fırında 4–5 dakika daha kaynat. Göğüs etini sos koyulaşsın diye içeride tutma, kurur.",
+    "Kışlık sert domatesin suyu azdır. Kabın dibi kuruyorsa karıştırırken iki kaşık sıcak su ekle.",
+    "Peynirin çok tuzluysa ufalamadan önce 10 dakika suda beklet, kurula. Tuzunu suya bırakır.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Üstü kapalı olarak 180 derece fırında 12 dakika, dumanı tütene kadar ısıt."
   ]
 }

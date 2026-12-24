@@ -1,9 +1,10 @@
 {
   "ad": "Mercimekli bulgur pilavı",
   "ozet": "Mücedderenin yakını.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yesil-mercimek",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Yeşil mercimeği yıka, bol suda 20 dakika, yumuşamaya başlayana kadar haşla, süz.",
-    "Soğanı yarım ay doğra. Tencerede yağda orta ateşte 10 dakika, kahverengi olana kadar kavur; lezzet buradan gelir. Yarısını süslemek için ayır.",
-    "Bulguru ekle, 2 dakika çevir.",
-    "Mercimeği, 400 ml sıcak suyu ve tuzu ekle.",
-    "Kaynayınca kapağı kapat, en kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, 10 dakika demlendir. Ayırdığın soğanı üstüne koy."
+    "Mercimeği yarı haşla: {yesil-mercimek} yeşil mercimeği tepsiye yayıp taş var mı bak, süzgeçte yıka. Islatman gerekmez. Orta boy tencereye koy, {su:1000} kaynar su ekle, orta ateşte kapağı aralık 15 dakika haşla. Tane ısırınca dışı yumuşak, ortası hâlâ diri olmalı; kalanını bulgurla birlikte pişecek. Tuzu şimdi koyma, pilavın suyuna gidecek.",
+    "Soğanı doğra: Mercimek haşlanırken {sogan} soğanı soy, ortadan ikiye böl, yarım santim kalınlığında yarım ay kes. Hepsi eş kalınlıkta olsun; ince kalan dilim yanar, kalın kalan solgun kalır.",
+    "Soğanı kızart: 24 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. 12 dakika, ilk başta iki dakikada bir, renk alınca sık sık karıştır. Önce şeffaflaşır, sonra sararır, en son koyu kestane rengi olur. Pilavın bütün tadı buradan gelir, erken bırakma. Yarısını tabağa al, süslemeye kalsın.",
+    "Bulguru kavur: Mercimeği süz. {bulgur} pilavlık bulguru yıkamadan, tenceredeki yağlı soğanın üstüne dök, 1–2 dakika çevir. Taneler parlayınca ve kavruk kokusu çıkınca tamamdır; yağlanan tane sonradan birbirine yapışmaz.",
+    "Suyunu ver: Mercimeği, {su:550} kaynar suyu, {tuz:6} tuzu ve {karabiber:1} karabiberi ekle. Bir kez karıştır, dibini spatulayla kazı. Suyun tadına bak; hafif tuzlu gelmeli, bulgur tuzu içine çeker.",
+    "Kısık ateşte pişir: Kaynayınca kapağı kapat, ateşi en kısığa indir, 13 dakika pişir. Kapağı açma, karıştırma. Süre dolunca yüzünde küçük delikler görünmeli, tencereyi eğince su akmamalı. Su varsa 2 dakika daha tut.",
+    "Demle: Ocağı kapat. Tencerenin ağzına kâğıt havlu ya da temiz bez ser, kapağı üstüne kapat, 10 dakika beklet. Bez buharı emer, pilav tane tane kalır; mercimek de bu sırada yumuşamasını tamamlar.",
+    "Havalandır ve koy: Pilavı çatalla kenardan ortaya doğru kabart, kaşıkla bastırarak karıştırma. Düz tabağa yay, ayırdığın soğanı en üste dağıt."
+  ],
+  "puf": [
+    "Bulgur sert kaldıysa üstüne üç kaşık kaynar su serp, kapağı kapat, en kısık ateşte 3 dakika daha tut. Soğuk su dökersen pişmesi durur.",
+    "Soğan 12 dakikadan önce kararıyorsa ateş yüksektir. Bir kaşık su at, ateşi kıs; su dipteki tortuyu çözer, renk eşit yayılır.",
+    "Mercimeği baştan sona haşlarsan bulgurla pişerken dağılır, pilav grileşip lapalaşır. Yarı pişmiş bırakmanın nedeni budur.",
+    "Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 2 gün içinde ye. Tencerede bir iki kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

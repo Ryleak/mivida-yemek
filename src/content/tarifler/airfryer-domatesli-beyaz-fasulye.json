@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Sepete sığan, kenarı yüksek bir fırın kabı seç.",
-    "Domatesleri ikiye böl; dilimlenmiş sarımsak, kekik ve yağla kapta karıştır. 8 dakika pişir, suyunu salsın.",
-    "Fasulyeyi süz, durula. Salçayı 60 ml sıcak suyla aç, fasulyeyle birlikte domatese kat, karıştır.",
-    "Beyaz peyniri iri parçalar halinde üstüne koy. 10 dakika, kenarları fokurdayana kadar pişir.",
-    "Kabı bezle çıkar, 2 dakika beklet. Peynir tuzludur, tuzu en son tadına bakarak ekle. Ekmekle ye."
+    "Kabı seç, cihazı ısıt: Sepete girince çevresinde bir parmak boşluk kalan, kenarı 5 cm kadar yüksek, fırına dayanıklı bir kap bul. Kap sepeti tümüyle kaplarsa hava dolaşmaz, üst yüz kızarmaz. Airfryer'ı kap olmadan, boş olarak 190 derecede 3 dakika çalıştır.",
+    "Domatesi kaba koy: {cherry-domates} çeri domatesi yıka, enine ikiye böl. {sarimsak} sarımsağı soy, 2 mm inceliğinde dilimle. İkisini kapta {zeytinyagi} zeytinyağı, {kekik} kekik ve {karabiber:0.5} karabiberle karıştır. Sarımsakları domatesin altına it, üstte kalan yanar.",
+    "Domatesi pişir: Kabı sepete yerleştir, 190 derecede 8 dakika pişir. Domatesin kabuğu buruşmalı, dipte iki üç kaşık su birikmeli. Kabı çıkarmadan tahta kaşıkla domateslerin yarısını ez; sosu koyulaştıran bu ezilen yarıdır.",
+    "Fasulyeyi hazırla: Domates pişerken {fasulye-konserve} konserve kuru fasulyeyi süzgece boşalt (yazan miktar süzülmüş hâlidir), köpüğü gidene kadar musluğun sıcak suyuyla durula, süzdür. Ilık giren fasulyenin ortası daha çabuk ısınır. Konserve suyu tuzlu ve kaygandır, yemeğe katma. {domates-salcasi} domates salçasını {su:60} sıcak suyla topaksız olana kadar aç.",
+    "Birleştir: Fasulyeyi ve salçalı suyu kaba ekle, dipten yukarı iki üç kez karıştır. Fasulyeler suyun üstüne biraz çıksın ama kuru kalmasın. {beyaz-peynir} beyaz peyniri 3 cm'lik parçalara böl, üstüne dağıt ve yarısına kadar göm; tümü üstte kalırsa kurur.",
+    "Fokurdayana kadar pişir: 190 derecede 10 dakika pişir. Kenarlarda sos kabarcık çıkarmalı, peynirin uçları sararmalı, ortadaki fasulye ısıtılmış değil sıcak olmalı. Sos suluysa 2–3 dakika daha tut; kuruduysa kenarından 2 kaşık sıcak su ver.",
+    "Dinlendir, ekmeği kızart: Kabı iki kuru bezle çıkar, nemli bez elini yakar. Bir altlıkta 2 dakika beklet, sos koyulaşır. O sırada {tam-bugday-ekmegi} tam buğday ekmeğini boş sepette 2 dakika kızart. Tadına bak; peynir ve fasulye tuzludur, eksikse bir tutam tuz serp. Kaptan, ekmeği banarak ye."
+  ],
+  "puf": [
+    "Salçayı kuru koyma. Açılmadan giren salça topak kalır, üstteki kısmı da fanın altında yanar.",
+    "Kap kalınsa yemek geç ısınır; cam ve seramikte 2–3 dakika ekle, ince metal kapta 8. dakikada bak.",
+    "Peynir çok tuzluysa parçaladıktan sonra 5 dakika soğuk suda beklet, süz ve öyle koy.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ertesi gün tadı oturur. 2 kaşık suyla, ortası dumanı tütene kadar ısıt."
   ]
 }

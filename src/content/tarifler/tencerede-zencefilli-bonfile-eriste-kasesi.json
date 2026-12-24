@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "bonfile",
@@ -39,10 +40,16 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda kaynattığın 900 ml suyu et suyu tableti, dilimlenmiş zencefil ve soya sosuyla tencereye al, kapaklı kaynat.",
-    "Bonfileyi liflere dik, 2-3 milim incelikte dilimle. Tahtayı köpüklü sıcak suyla yıka, mantarı ve taze soğanı ince doğra.",
-    "Mantarı kaynayan suya at, 3 dakika pişir. Erişteyi ekle, paketteki süre kadar, yaklaşık 4 dakika tut.",
-    "Eti dilim dilim suya bırak, 1-2 dakika, kırmızılığı kalmayana kadar kaynat. Uzatırsan sertleşir.",
-    "Kâselere böl, taze soğan ve acı sosu ekle. Tablet ve soya sosu tuzludur, ayrıca tuz gerekmez."
+    "Suyu kaynat, sebzeyi kes: {su:900} suyu ısıtıcıda kaynat. O sırada {zencefil} taze zencefilin kabuğunu kaşığın kenarıyla kazı, 2 milim kalınlığında yuvarlak dilimle. {mantar} mantarı nemli bezle silip yarım santim kalınlığında dilimle. {taze-sogan} taze soğanın kökünü kes, ince halka doğra; beyazını ve yeşilini ayrı tut. Sebzeyi etten önce kes ki tahta temiz olsun.",
+    "Çorba suyunu kur: Kaynar suyu 22–24 cm'lik tencereye al. {et-suyu-tablet} et bulyonunu ufala. {soya-sosu} soya sosunu, zencefili, mantarı ve taze soğanın beyazını ekle. Kapağı kapat, orta ateşte 4–5 dakika kaynasın. Sen eti dilimlerken mantar yumuşar, zencefil kokusunu suya verir.",
+    "Eti incecik dilimle: {bonfile} bonfileyi dolaptan şimdi çıkar, kâğıt havluyla kurula; soğuk et daha ince kesilir, bekletme. Etin çizgilerine dik yönde 2–3 milim kalınlığında dilimle. Dilimleri tabağa üst üste yığmadan yay, yoksa suda birbirine yapışır. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Erişteyi pişir: Kapağı aç, ateşi orta-yükseğe getir. {pirinc-eriste} pirinç eriştesini fokurdayan suya ekle, çubukla ya da çatalla ayır. Paketteki süre kadar, yaklaşık 3–4 dakika tut. Tel ısırınca yumuşak olmalı ama kopup dağılmamalı.",
+    "Eti suya bırak: Su fokurdarken bonfileyi dilim dilim, dağıtarak bırak. 1–1,5 dakika bekle, bir kez karıştır. Dilimlerin hepsi kırmızıdan griye dönünce ocağı hemen kapat. Bu kalınlıkta et bir anda pişer; fazla kalan lastik gibi olur.",
+    "Kâselere böl: Önce erişteyi iki derin kâseye paylaştır; tencerede beklerse suyu çeker. Üstüne eti, mantarı ve sıcak suyu koy. Taze soğanın yeşilini serp, {aci-sos} acı sosu ikiye bölüp gezdir. Zencefil dilimleri yenmez, kenara al. Bulyon ve soya sosu tuzludur, ayrıca tuz atma."
+  ],
+  "puf": [
+    "Eti kesemeyecek kadar yumuşaksa buzlukta 15 dakika tut. Yüzeyi sertleşir, dilimler kâğıt gibi çıkar.",
+    "Eti kaynamayan suya koyarsan suyu bulanır, et gri ve sert kalır. Eti atmadan suyun fokurdadığını gör.",
+    "Erişteyi bekletme. Sonra yenecekse erişteyi ayrı haşlayıp ayrı sakla, suyu ve eti dolapta 2 güne kadar tut, dumanı tütene kadar ısıt."
   ]
 }

@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Karidesi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Karidesi tek sıra yay, altı pembeleşince çevir, 4 dakikaya tamamla. Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Karidesi geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Karidesi kurula: {karides} ayıklanmış karidesi bir gece önceden dolapta çözdür; unuttuysan kapalı poşetle soğuk suda 20 dakikada çözülür, bu süre tarife dahil değildir. Yıkama. Kâğıt havluya yay, üstünü de havluyla bastır. Sırtında siyah çizgi varsa bıçak ucuyla al. Ispanağı hazırlarken dolapta beklesin. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Ispanağı yıka: {ispanak} ıspanağı geniş bir kapta bol suda çalkala, yaprakları elinle suyun üstünden al; kum dipte kalır. Suyu değiştirip bir kez daha yap. Süz, havluya sarıp sık. Kalın sapları ayır, yaprakları 3 parmak eninde kes.",
+    "Tavayı kızdır: Ispanağı kurularken 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:5} zeytinyağını koy, dalgalanmasını bekle.",
+    "Karidesi kızart: Karidesleri aralıklı, tek sıra diz. {tuz:1} tuz ve {karabiber:0.5} karabiber serp, 1,5–2 dakika oynatma. Alt yüz pembeleşip kenar matlaşınca tek tek çevir, 1 dakika daha tut, tabağa al. Karides ıspanaktan önce pişer; ıspanağın suyunda haşlanmasın.",
+    "Ispanağı söndür: Aynı tavaya {zeytinyagi:3} zeytinyağını ve ıspanağı koy, ateşi yükselt. Maşayla alttan üste çevir, 1,5–2 dakikada söner. Yapraklar koyu yeşil ve parlak olunca {tuz:0.5} tuz at. Dipte su biriktiyse 30 saniye daha kaynatıp uçur.",
+    "Kekikle birleştir: Ateşi kısığa indir. Karidesi, {kekik} kekiği ve {sarimsak-tozu} sarımsak tozunu ekle, 30 saniye çevir. Karides mat pembe ve C harfi gibi kıvrık olmalı; ortasında saydam yer varsa yarım dakika daha ver.",
+    "Limonla bitir: Ocağı kapat, {limon-suyu} limon suyunu gezdir, bir kez karıştır. Ispanağı maşayla tabağa yay, karidesi üstüne koy, tavadaki limonlu suyu kaşıkla dök. Ispanak sulanmadan hemen ye."
+  ],
+  "puf": [
+    "Sarımsak tozunu karidesle baştan koyma. Toz, kızgın tavada karides pişmeden yanar ve acılaşır.",
+    "Limon ıspanağı bekledikçe karartır, bu yüzden yalnız tabağa giderken eklenir. Rengi döndüyse tadı bozulmamıştır, yenir.",
+    "Ispanak tavaya sığmıyor gibi görünür; yarısını koy, 30 saniyede söner, kalanını ekle.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün bitir. Tavada bir kez, dumanı tütene kadar ısıt; ıspanağı ikinci kez ısıtma."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt, pişirme kağıtlı tepsiyi içinde bırak. Patatesi soy, iri rendele, temiz bezle suyunu iyice sık.",
-    "Rendeyi nişasta, paprika, zeytinyağı ve tuzla karıştır.",
-    "Kızgın tepsiye 4 ince yuva yap; tabanı yarım santim, kenarı biraz yüksek olsun. 14 dakika, kenarları kızarana kadar pişir.",
-    "Her yuvaya bir yumurta kır. 6-7 dakika daha, akı tümüyle katılaşana kadar pişir.",
-    "Kıyılmış maydanozu serp, bekletmeden ye; yuvalar soğudukça yumuşar."
+    "Fırını ve tepsiyi ısıt: Fırının büyük tepsisini orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). Tepsi de içinde ısınsın; patates kızgın yüzeye değince altı hemen kızarır. Bu 10–12 dakika sürer, yuvaları bu arada hazırla.",
+    "Patatesi rendele ve sık: {patates} patatesi soy, yıka, rendenin iri yüzüyle rendele. Rendeyi temiz bir beze topla, bezi burarak su akmayana kadar 1 dakika sık. Sulu kalan rende kızarmaz, yuva yumuşak ve gri olur.",
+    "Bağla ve tatlandır: Rendeyi bir kapta {nisasta} nişasta, {tatli-paprika} tatlı paprika, {zeytinyagi} zeytinyağı ve {tuz:1.5} tuzla parmaklarınla karıştır. Nişasta patatesin tellerini birbirine tutturur, yağ kenarları çıtırlatır. Hemen kullan, bekleyen patates kararır ve su salar.",
+    "Yuva yap: Pişirme kâğıdını tezgâha ser. Rendeyi 4 eşit yığına böl, her birini 10 cm genişliğinde bastır. Tabanı yarım santim olsun, kenarı parmağınla 2 cm yükselt. Tabanda delik bırakma, yumurtanın akı oradan akar. Yuvaların arasında 3 cm boşluk kalsın.",
+    "Yuvayı kızart: Kızgın tepsiyi tutacakla çıkar, kâğıdı yuvalarla birlikte üstüne kaydır. Orta rafta 220 derecede 14–15 dakika pişir. Kenarlar koyu altın rengi ve sert olmalı, taban saydam değil mat görünmeli. Taban solgunsa 3 dakika daha tut; yumurta girince artık kızarmaz.",
+    "Yumurtayı koy: Tepsiyi çıkar. {yumurta} yumurtayı birer birer küçük kâseye kır, yuvaların ortasına kaydır. Önce sarı otursun, ak kenara kadar dolsun; fazla gelen akı kâsede bırak. 5–7 dakika daha pişir. Akın saydam yeri kalmamalı; sarıyı katı istersen 2 dakika ekle (71 °C).",
+    "Tabağa al: {maydanoz} maydanozu yıka, kurula, ince kıy ve üstlerine serp. İnce spatulayı kâğıtla yuva arasına sok, kaldırıp tabağa ikişer tane koy. Hemen ye; yumurtanın buharı 5 dakikada yuvayı yumuşatır."
+  ],
+  "puf": [
+    "Yumurtayı baştan kırmamanın nedeni süredir: patates 20 dakika ister, yumurta 6. Birlikte girerse yumurta lastik gibi olur.",
+    "Yuva dağılıyorsa patates iyi sıkılmamıştır. Pişen parçaları kâğıtta bir araya itip yumurtayı kır; ak pişerken yapıştırır.",
+    "Bezin yoksa rendeyi avuç avuç sık, sonra kâğıt havlunun arasında bastır. Rendeyi yıkama; bağlayan nişastası gider.",
+    "Boş yuvaları bir gün önce pişirip dolapta tutabilirsin. 220 derecede 4 dakika ısıt, yumurtayı sonra kır."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Lorlu cheesecake kâsesi",
-  "ozet": "Pişmeden.",
+  "ozet": "Lor, kraker ve meyve sosu; fırın istemez.",
   "sure": 10,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "lor",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Donuk meyveyi çözülmeye bırak ya da mikrodalgada 30 saniye ısıt; suyu sos olur.",
-    "Kraker poşetinin içinde merdane ya da bardakla ez.",
-    "Lor, yoğurt ve balı blenderda 30 saniye, pürüzsüz krema olana kadar çek.",
-    "Kaseye krakeri koy, üstüne kremayı dök.",
-    "Meyveyi suyuyla birlikte en üste koy. Dolapta 30 dakika beklerse daha iyi olur."
+    "Meyveyi sosa çevir: {donuk-meyve} donuk meyveyi çözdürmeden küçük, derin bir kâseye koy. Mikrodalgada yüksek ayarda 1 dakika, kenarı köpürene kadar ısıt. Çatalla yarısını ez; ezilen sosu koyulaştırır, kalanı ağza gelir. Mikrodalgan yoksa küçük tencerede orta ateşte 2–3 dakika karıştır.",
+    "Sosu soğut: Kâseyi buzdolabına koy, kalan işler bitene kadar 6–7 dakika dursun. Sıcak sos loru gevşetir, krakeri ıslatır.",
+    "Krakeri kır: {kraker} krakeri poşetine ya da temiz bir torbaya koy, ağzını kapat. Bardağın dibiyle bastırıp iri kum gibi yap. İçinde birkaç iri parça kalsın, çıtırlığı onlar verir. Yiyeceğin kâsenin dibine yay, bastırma.",
+    "Loru pürüzsüzleştir: {lor} loru dolaptan çıkar; kabında su birikmişse süz. {yogurt} yoğurt ve {bal} balla birlikte blenderda 30–40 saniye çek. Bir kez durdurup kenarları sıyır. Parmak ucunda pütür kalmamalı, karışım kaşıkta durmalı.",
+    "Kâseyi kur: Lorlu karışımı krakerin üstüne kaşıkla bırak, üstünü kaşığın sırtıyla düzle. Kraker altta görünmez olsun ki sosun suyu ona inmesin.",
+    "Meyveyi koy ve ye: Soğuyan sosu en üste dök, hemen ye; taban çıtır kalır. Taban yumuşak, dilimlenen tatlı gibi olsun istersen üstünü kapat, dolapta 30 dakika beklet. Bu bekletme zorunlu değil."
+  ],
+  "puf": [
+    "Lor markadan markaya tuzlu olabilir. Önce bir parça tat; tuzluysa süzgeçte soğuk sudan geçirip 5 dakika süz.",
+    "Blender yoksa loru ince süzgeçten kaşığın sırtıyla bastırarak geçir, sonra yoğurtla çırp. Yalnız çatalla ezilen lor pütürlü kalır.",
+    "Karışım çok koyuysa blender döndüremez. Su ekleme; durdur, dibini kaşıkla karıştır, yeniden çek.",
+    "Önceden hazırlayacaksan üç katı ayrı sakla. Lorlu karışım ve sos kapaklı kapta dolapta 1 gün durur, krakeri yerken koy."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yesil-mercimek",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Yeşil mercimeği yıka, bol suda kaynat. Kısık ateşte 20 dakika, yumuşayıp dağılmadan pişir; ara ara bir tane ezip dene.",
-    "Süz, soğuk sudan geçir, soğumaya bırak.",
-    "Biberi küçük küp, taze soğanı ve maydanozu ince doğra.",
-    "Nar ekşisi, yağ ve tuzu çırp.",
-    "Mercimek, sebze ve sosu karıştır. 10 dakika beklet; dolapta 3 gün durur."
+    "Mercimeği ayıkla: {su:1200} suyu su ısıtıcısında kaynamaya bırak. {yesil-mercimek} yeşil mercimeği geniş bir tabağa yay, taş ve kırık taneleri ayıkla. Süzgeçte, akan su berraklaşana kadar yıka. Islatmak gerekmez; ıslanan mercimek salatada dağılır.",
+    "Kaynamaya getir: Mercimeği 20–22 cm'lik tencereye koy, kaynar suyu üstüne dök; su tanelerin en az 2 cm üstünde olmalı. Yüksek ateşte yeniden fokurdayınca üstündeki köpüğü al. Isıtıcın yoksa soğuk suyla başla, 6–7 dakika daha sürer.",
+    "Diri haşla: Ateşi orta-kısığa al, kapağı aralık bırak, 20–22 dakika pişir. Su hafif kaynasın; hızlı kaynayan suda kabuklar açılır. 15. dakikada {tuz:5} tuzu at. O andan sonra 2 dakikada bir tane ez: içinde sert nokta kalmamalı, kabuğu bütün durmalı.",
+    "Sebzeyi doğra: Mercimek pişerken {kapya-biber} kapya biberi yıka, çekirdeğini çıkar, yarım santimlik küpler doğra. {taze-sogan} taze soğanın kökünü kes, beyazını ve yeşilini ince halka yap. {maydanoz} maydanozu yıka, kurula, kalın saplarını at, ince kıy. Küçük doğranan sebze mercimekle aynı kaşığa gelir.",
+    "Sosu çırp: Büyük bir kâseye {nar-eksisi} nar ekşisini, {zeytinyagi} zeytinyağını, {tuz:2} tuzu ve {karabiber:0.5} karabiberi koy. Çatalla yarım dakika, koyulaşıp tek renk olana kadar çırp. Nar ekşisi ağırdır, çırpılmazsa kâsenin dibinde kalır.",
+    "Süz ve soğut: Mercimek olur olmaz süz; sıcak suda beklerse pişmeye devam eder. Soğuk suyun altında yarım dakika, ılıyana kadar durula. Süzgeci iyice salla, 2 dakika kendi hâlinde süzülsün. Durulamak koyu haşlama suyunu da alır, salata bulanık olmaz.",
+    "Karıştır: Mercimeği sosa ekle, geniş kaşıkla alttan üste çevir. Biberi, soğanı ve maydanozu kat, 3–4 kez daha çevir. Tadına bak, yavansa bir tutam tuz at. Üç tabağa paylaştır. Hemen yenir; vaktin varsa 10 dakika beklet, taneler sosu çeker."
+  ],
+  "puf": [
+    "Kırmızı mercimekle yapma; haşlanırken püre olur. Bu salata, tanesi ayrı duran yeşil mercimek ister.",
+    "Mercimek fazla yumuşadıysa hemen soğuk suya tut ve karıştırırken kaşık yerine kâseyi çevir. Dağılan kısım sosu koyultur, salata yine yenir.",
+    "Nar ekşisinin tadı markaya göre çok değişir; kimi tatlı, kimi keskindir. Mercimeği katmadan önce sosu bir kaşıkla tat, son tuzu ona göre at.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Yemeden 15 dakika önce çıkar; soğukta zeytinyağı donuklaşır, tat kapanır."
   ]
 }

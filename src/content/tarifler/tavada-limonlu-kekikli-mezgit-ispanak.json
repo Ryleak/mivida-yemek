@@ -1,7 +1,7 @@
 {
   "ad": "Tavada limonlu kekikli mezgit, ıspanak",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Balığı bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Balığı koy, 4 dakika oynatma. Geniş spatulayla bir kez çevirip 8 dakikaya tamamla. Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Balığı geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mezgiti kurula: {mezgit} mezgit filetosu donuksa bir gece önceden dolaba al. Unuttuysan kapalı poşetle soğuk suda 30 dakikada çözülür; bu süre tarife dahil değildir. Yıkama. İki yüzüne kâğıt havlu bastır, havlu kuru kalana kadar değiştir. Kılçık varsa cımbızla çek. {tuz:1.5} tuzu ve {kekik} kekiği iki yüzüne serp, üstü kapalı dolapta tut. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Ispanağı yıka, doğra: {ispanak} ıspanağın kök dibini kes. Yaprakları bol suda iki kez çalkala, her seferinde suyun üstünden al; kum dipte kalsın. Süz, havluya sarıp sık, 3 cm eninde doğra.",
+    "Ispanağı söndür: Ispanağı doğrarken 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını ve ıspanağı koy, 2 dakika maşayla alttan üste çevir. Yapraklar sönüp koyu yeşil olunca {tuz:0.5} tuz at. Dipteki su uçunca tabağa al, üstünü kapat.",
+    "Balığı kızart: Tavayı kâğıt havluyla sil, ıslak kalırsa mezgit yapışır. Orta ateşte {zeytinyagi:5} zeytinyağını yarım dakika ısıt, yağ dalgalanınca filetoyu yatır. 3 dakika oynatma; kenarı aşağıdan yukarı beyazlaşır, altı açık altın rengi olur.",
+    "Çevir ve kontrol et: İnce, geniş spatulayla bir kez çevir, 2 dakika daha pişir. Çatalı en kalın yere bastır; et mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Camsı kaldıysa 1 dakika daha ver. Balığı ıspanağın üstüne al.",
+    "Limonlu sosu yap: Ateşi kısığa indir. Tavada kalan yağa {sarimsak-tozu} sarımsak tozunu ve {karabiber:0.5} karabiberi at, 10 saniye karıştır. Hemen {limon-suyu} limon suyunu ve {su:15} suyu dök, dibe yapışan kekikli tortuyu kazı. 20–30 saniye fokurdayınca ocağı kapat.",
+    "Tabakla: Sosu kaşıkla mezgitin ve ıspanağın üstüne gezdir. Tadına bak, tuz eksikse şimdi ekle. Balığı ıspanakla birlikte, sıcakken ye; bekledikçe ıspanak su bırakır."
+  ],
+  "puf": [
+    "Ispanağın önce pişmesinin nedeni mezgittir: balık çabuk soğur ve bekleyince kurur, ıspanak ise tabakta sıcak kalır.",
+    "Fileto çevirirken kırıldıysa parçaları ıspanağın üstünde yan yana koy, sosu üstüne dök; tadı aynıdır.",
+    "Kuyruk tarafı incedir, erken kurur. Pişirirken altına katlarsan bütün fileto aynı anda pişer.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada dumanı tütene kadar bir kez ısıt; ıspanağı ikinci kez ısıtma."
   ]
 }

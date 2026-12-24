@@ -1,9 +1,10 @@
 {
   "ad": "Kayısılı kuzu yahni",
   "ozet": "Tatlı ekşi, tarçınlı.",
-  "sure": 105,
+  "sure": 110,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuzu-kusbasi",
@@ -39,9 +40,18 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu kurula, tencerede yağla iki seferde 8 dakika kızart, kenara al.",
-    "Soğanı aynı tencerede 6 dakika yumuşat. Tarçın, zencefil ve kişnişi 30 saniye çevir.",
-    "Eti geri koy, 2,5 su bardağı sıcak su ve tuz ekle. Kısık ateşte 65 dakika pişir.",
-    "Kayısıyı ekle, 18 dakika daha, su koyulaşana kadar pişir. Bademi kuru tavada 3 dakika kavurup serp."
+    "Eti ve baharatı hazırla: {kuzu-kusbasi} kuzu kuşbaşını dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Üstündeki kalın yağ tabakasını kes, ince olanı bırak; tadı oradan gelir. {sogan} soğanı soyup yarım santim kalınlığında yarım ay doğra. {kisnis} kişniş tohumunu havanda ya da bardağın dibiyle ez, toz hâline yaklaşsın.",
+    "Kuzuyu kızart: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Etin yarısını tek sıra yay, 3 dakika oynatma, çevirip 2 dakika daha kızart ve tabağa al. Öbür yarısını da öyle yap. Hepsini birden koyarsan et su salar, kızaracağına haşlanır.",
+    "Soğanı ve baharatı çevir: Ateşi ortaya indir, soğanı tencerede kalan yağa koy. 6 dakika, yumuşayıp sararana kadar karıştır. Kişnişi, {tarcin} tarçını ve {zencefil-toz} toz zencefili ekle, yalnız 30 saniye çevir. Koku çıkınca hemen suya geç; tarçın yanarsa acılaşır.",
+    "Kısık ateşte pişir: Eti tabakta biriken suyuyla geri koy. {su:500} sıcak su ve {tuz:6} tuz ekle, dibini kazı. Kaynayınca köpüğünü al, kapağı kapat, en kısık ateşte 65 dakika pişir. Su etin yarısının altına inerse yarım çay bardağı sıcak su kat.",
+    "Bademi ve kayısıyı hazırla: Et pişerken {badem} bademi kuru küçük tavada orta ateşte 3–4 dakika, sürekli sallayarak kavur. Kokusu çıkıp benek benek kızarınca tavadan hemen tabağa al. {kuru-kayisi} kuru kayısıyı ılık suda durula, irilerini ikiye böl.",
+    "Kayısıyla koyulaştır: Kayısıyı ete kat, suyun altına bastır. Kapağı aralık bırak, kısık-orta ateşte 18 dakika pişir. Kayısı şişip yumuşar, şekeri suyu parlatıp koyultur. Son 5 dakika dibini iki kez karıştır; tatlı sos çabuk tutar.",
+    "Kontrol et, sun: Et çatalla bastırınca liflerine ayrılmalı; direniyorsa bir çay bardağı sıcak su ekleyip 15 dakika daha pişir. Sos kaşığın sırtını ince bir örtü gibi kaplamalı. Tuzuna bak, 3 dakika dinlendir. Tabağa al, kavrulmuş bademi en son serp ki çıtır kalsın."
+  ],
+  "puf": [
+    "Kayısıyı baştan koyma. Bir saatte dağılıp püre olur, sos hem çok tatlanır hem dibe yapışır.",
+    "Kuşbaşını kasaptan koldan ya da budun yağlı yerinden iste. Çok yağsız kuzu bu sürede kuru kalır.",
+    "Sos fazla koyulduysa sıcak suyla kaşık kaşık aç; fazla suluysa kapağı açıp 3–4 dakika kaynat.",
+    "Saklama: Dolapta 3 gün durur. Bademi ayrı sakla, yemeği dumanı tütene kadar kısık ateşte ısıt."
   ]
 }

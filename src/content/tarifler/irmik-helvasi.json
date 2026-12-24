@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 5,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "irmik",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Sütü ve şekeri küçük tencerede ısıt, şeker erisin; kaynamaya yakın tut.",
-    "Geniş tencerede tereyağını kısık ateşte erit. İrmiği ve bademi ekle.",
-    "Tahta kaşıkla sürekli karıştırarak 15 dakika kavur; irmik açık kahve olup kokusu çıkacak. Acele edip ateşi açarsan dibi yanar.",
-    "Ocağı kıs. Sıcak sütü tek seferde, yüzünü geri çekerek dök; çok fışkırır.",
-    "Karıştırarak suyunu çekene kadar 2 dakika pişir.",
-    "Ocağı kapat, kapağın altına kâğıt havlu koyup kapat, 10 dakika demlendir. Çatalla havalandır, ılık ye."
+    "Sütü ve şekeri ölç: {sut} sütü ve {seker} şekeri küçük bir tencereye koy, bir kez karıştır, şimdilik ocağa alma. {irmik} irmiği ve {badem} bademi de tartıp yanına koy. İrmik ocağa girince elini bırakamazsın, her şey hazır dursun.",
+    "Tereyağını erit: 24 cm'lik geniş, kalın tabanlı tencereyi kısık-orta ateşe koy. {tereyagi} tereyağını ekle, 1–2 dakikada erisin. Köpüğü sönmeye başlayınca hazırdır; kahverengileşmesini bekleme, irmikle birlikte zaten kavrulacak.",
+    "İrmiği kavur: İrmiği ve bademi ekle, tahta kaşıkla dibi sıyırarak durmadan karıştır. Kısık-orta ateşte 14–15 dakika sürer. Önce ıslak kum gibi topaklanır, sonra yağını salıp gevşer, taneler tek tek dökülür. Ateşi açma; dışı yanar, içi çiğ kalır.",
+    "Sütü ısıt: Kavurmanın 8. dakikasında sütlü tencereyi yandaki gözde orta ateşe al, arada bir karıştır. Şeker erisin, kenarda küçük kabarcıklar çıksın, kaynatma. Sıcak süt irmiği çabuk şişirir; soğuk süt taneleri hamurlaştırır.",
+    "Rengi izle: 10. dakikadan sonra renk hızlı değişir, gözünü ayırma. İrmik açık kahverengiye, badem altın sarısına gelince ve kavrulmuş kokusu mutfağa yayılınca tamamdır. Koyu kahveye dönerse helva acı olur.",
+    "Sütü dök: Büyük tencerenin altını en kısığa al. Yüzünü geri çek, eline mutfak eldiveni tak ve sıcak sütü kenardan yavaşça dök; kızgın irmik fışkırır, buhar yakar. Fışkırma dinince karıştır. 2–3 dakikada sütü çeker, kaşık çekilince dipte yol açık kalır.",
+    "Demlendir: Ocağı kapat. Tencerenin ağzına temiz bir kâğıt havlu ya da bez ser, kapağı üstüne kapat; uçlarını kapağın üstüne topla. 10 dakika beklet. Bez buharı emer, taneler şişer ve birbirinden ayrılır.",
+    "Havalandır ve sun: Kapağı aç, çatalla dipten yukarı kabart. Islatılmış bir kâseye bastırıp tabağa ters çevirebilirsin ya da kaşıkla öbek yap. Ilıkken ye, beş porsiyona böl."
+  ],
+  "puf": [
+    "Helva lapa olduysa süt fazla ya da kavurma kısadır. Kapağı açık, en kısık ateşte 2–3 dakika karıştırarak kurut, yeniden demlendir.",
+    "Sert ve kuru kaldıysa üstüne 3–4 kaşık sıcak süt gezdir, kapağı kapatıp 5 dakika daha beklet.",
+    "Badem baştan girer, çünkü irmikle aynı sürede kızarır. Bütün badem kullanıyorsan ikiye böl ki içi de kavrulsun.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Küçük tencerede kısık ateşte 1–2 kaşık sütle, çatalla kabartarak ısıt."
   ]
 }

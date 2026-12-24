@@ -1,9 +1,10 @@
 {
   "ad": "Karnabahar çorbası",
   "ozet": "Zerdeçallı.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "karnabahar",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, yıka. Soğanı ince doğra.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir. Zerdeçalı ekle, 30 saniye karıştır.",
-    "Karnabaharı ve 800 ml sıcak suyu ekle. Kaynayınca kısık ateşte 15 dakika, çatalla ezilene kadar pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
-    "Sütü ekle, tuz ve karabiberle tatlandır, ısıt ama kaynatma; süt kesilir."
+    "Karnabaharı ayır: Su ısıtıcıda 1 litre su kaynat. {karnabahar} karnabaharı 2–3 cm'lik küçük çiçeklere böl, kalın sapını ince dilimle. Süzgeçte yıka, mutfak havlusuna yayıp kurula; ıslak karnabahar tencerede kızarmaz.",
+    "Karnabaharı kızart: 4 litrelik geniş, kalın tabanlı tencereyi orta-yüksek ateşte 1–2 dakika ısıt. {zeytinyagi} zeytinyağını koy, karnabaharı yay. 4 dakikada yalnız iki kez karıştır; kesik yüzlerinde açık kahverengi lekeler çıksın. Haşlanmış karnabaharın yavan tadını bu lekeler giderir.",
+    "Soğanı ekle: Karnabahar kızarırken {sogan} soğanı küçük doğra. Ateşi ortaya indir, soğanı tencereye kat, 3 dakika, saydamlaşana kadar çevir. {zerdecal} zerdeçalı serp, 30 saniye karıştır; her parça sarıya boyanır. Zerdeçal uzun kavrulursa acılaşır.",
+    "Suyla yumuşat: {su:700} kaynar suyu ve {tuz:6} tuzu ekle, dipteki kahverengi izi kaşıkla kazı. Kaynayınca ateşi kıs, kapağı aralık bırak, 11 dakika pişir. Kapağın aralığından ağır koku çıkar, çorbada kalmaz. En kalın sap kaşıkla ezilmeli.",
+    "Uzun uzun çek: Tencereyi ocaktan al, 1 dakika bekle. El blenderının ucunu dibe daldır, 2 dakika çek. Kıvamı yalnız ezilmiş karnabahar verir; erken bırakırsan çorba taneli ve sulu durur.",
+    "Sütü ısıt: Tencereyi kısık ateşe koy. {sut} sütü ince ince dökerek karıştır, {karabiber:1} karabiberi ekle. 2 dakika, dumanı tütene kadar ısıt. Kaynatma; süt hem taşar hem pütürlenir.",
+    "Kıvamına bak, sun: Kaşığın sırtına ince bir tabaka hâlinde yapışmalı. Koyuysa 3–4 kaşık sıcak su kat. Tuzunu tat, dört kâseye paylaştır; renk açık altın sarısı olur."
+  ],
+  "puf": [
+    "Çorba sulu kaldıysa bunu süt girmeden önce düzelt: kapağı açıp 4–5 dakika kaynat, sonra yeniden çek.",
+    "Karnabaharı 15 dakikadan uzun kaynatma. Piştikçe kükürtlü kokusu artar ve süt bunu örtmez.",
+    "Zerdeçal ahşap kaşığı, açık renk bezi ve blenderın plastiğini sarartır. İşin bitince hemen köpüklü suyla yıka.",
+    "Kapaklı kapta dolapta 2 gün durur. Kısık ateşte karıştırarak ısıt, kenarı fokurdamadan ocaktan al."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-but",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz butu 2 santim parçalara kes, soğanı ince kıy. Basmati pirinci süzgeçte suyu durulana kadar yıka. Isıtıcıda su kaynat.",
-    "Tencerede yağı ısıt, tavuğu 5 dakika kızart. Çiğ tavuğun değdiği tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "Soğanı ve zerdeçalı ekle, 2 dakika çevir. Pirinci kat, 1 dakika daha kavur.",
-    "Bezelyeyi, bulyonu ve 260 ml kaynar suyu ekle. Bulyon tuzludur, tuzu az at. Kaynayınca ateşi en kısığa al, kapaklı 11 dakika pişir.",
-    "Ocağı kapat, kapağı açmadan 6 dakika demle. En iri tavuk parçasını kes, içi pembe olmamalı. Alttan üste karıştır."
+    "Pirinci yıka: Isıtıcıda su kaynat. {basmati} basmati pirinci süzgeçte, su berraklaşana kadar yıka. Üstünü geçen ılık suda, öbür malzemeyi hazırlarken 8–10 dakika beklet, sonra süz. Uzun tane böylece kırılmadan uzar.",
+    "Soğanı ve tavuğu doğra: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Ayrı tahtada 2 cm'lik parçalara böl. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 22–24 cm'lik kalın tabanlı, kapağı iyi oturan tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca tavuğu tek sıra yay, 3 dakika oynatma, çevirip 2 dakika daha kızart. But yağını salar, pirinç o yağda kavrulacak.",
+    "Soğanı ve zerdeçalı çevir: Ateşi ortaya indir, soğanı ekle, 2 dakika yumuşat. {zerdecal} zerdeçalı ve {karabiber:0.5} karabiberi at, 30 saniye karıştır. Zerdeçal yağda açılır ama çabuk yanar, başından ayrılma.",
+    "Pirinci kavur: Süzülmüş pirinci ekle, 1 dakika yavaşça çevir. Her tane sarıya boyanıp parlasın. Sert karıştırma, ıslak basmati kırılır.",
+    "Suyunu ver: {tavuk-bulyon} tavuk bulyonu {su:260} kaynar suda erit, tencereye dök. {bezelye} bezelyeyi donuk hâlde serp, {tuz:1} tuzu at, bir kez karıştır, tavukları suyun altına it. Bulyon tuzlu olduğu için tuzu daha çok koyma.",
+    "Kısık ateşte pişir: Kaynayınca ateşi en kısığa al, kapağı kapat, 11–12 dakika açmadan pişir. Sonunda su çekilmiş, yüzeyde küçük delikler açılmış olmalı. Islaksa 2 dakika daha tut.",
+    "Demle, kontrol et: Ocağı kapat, kapağı açmadan 6 dakika beklet; buhar üstteki taneleri de yumuşatır. En iri tavuk parçasını kes; içi pembesiz, suyu berrak olmalı (74 °C). Çatalla alttan üste kabart, tavuk ve bezelye her tabağa eşit düşecek biçimde böl."
+  ],
+  "puf": [
+    "Dipte ince bir kabuk oluştuysa kazıma, tencereyi 5 dakika ıslak bezin üstünde tut; kendiliğinden bırakır.",
+    "Pirinç sert kaldıysa üstüne 3 kaşık kaynar su serp, kapağı kapat, en kısık ateşte 3 dakika daha pişir.",
+    "Zerdeçal tezgâhı, tahta kaşığı ve giysiyi boyar. Döküleni hemen sil.",
+    "Saklama: 2 saat geçmeden dolaba koy, 1–2 gün içinde ye. 2 kaşık su serpip kapaklı, dumanı tütene kadar ısıt."
   ]
 }

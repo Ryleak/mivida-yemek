@@ -1,9 +1,10 @@
 {
   "ad": "Dolma biber",
-  "ozet": "Tencerede.",
-  "sure": 60,
+  "ozet": "Etli harç, salçalı su, kısık ateş.",
+  "sure": 75,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dolmalik-biber",
@@ -35,12 +36,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka, 10 dakika ılık suda beklet, süz.",
-    "Biberlerin şapkasını kes, çekirdeğini al; şapkaları at değil, kapak olarak sakla.",
-    "Soğanı ve maydanozu ince kıy. Kıyma, pirinç, soğan, maydanoz, salçanın yarısı, yağ, tuz ve karabiberi yoğur. Elini ve kabı sıcak, köpüklü suyla yıka.",
-    "Biberleri dörtte üçüne kadar doldur; pirinç şişer, tepeleme doldurursan taşar. Şapkalarını kapa.",
-    "Tencereye dik diz. Kalan salçayı 2 su bardağı sıcak suda aç, biberlerin yarısına kadar gelecek şekilde dök.",
-    "Üstüne ters bir tabak koy, kapağı kapat. Kaynayınca kısık ateşte 40 dakika pişir.",
-    "Bir biberi aç: pirinç tane tane yumuşamış, kıyma pembeliksiz olmalı. 10 dakika dinlendir."
+    "Pirinci ıslat: {pirinc} pirinci süzgeçte su berraklaşana kadar yıka. Üstünü geçecek ılık suda 15 dakika beklet, sonra süz. Islanan pirinç harcın içinde kıymayla aynı anda pişer; kuru girerse ortası sert kalır.",
+    "Biberleri aç: {dolmalik-biber} dolmalık biberi yıka. Sap tarafından kapak gibi kes, kapakları sakla. İçindeki çekirdeği ve beyaz damarı parmağınla çıkar, gövdeyi delmemeye bak; delinen biberden harcın suyu akar.",
+    "Harcı yoğur: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {maydanoz} maydanozu kıy. {kiyma} kıymayı dolaptan şimdi çıkar; soğan, maydanoz, süzülen pirinç, {domates-salcasi:8} domates salçası, {zeytinyagi} zeytinyağı, {tuz:5} tuz ve {karabiber:1} karabiberle 2 dakika yoğur. Harcı bekletmek gerekmez. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Biberleri doldur: Harcı biberlere bastırmadan koy, dörtte üçünde dur. Pirinç pişerken şişer; tepeleme dolan biber patlar ya da harcı taşırır. Kapaklarını yerine oturt.",
+    "Tencereye diz: Biberleri yan yana, dik duracakları dar bir tencereye sıkışık yerleştir. {su:400} sıcak suda {domates-salcasi:7} domates salçasını ve {tuz:2} tuzu ez. Bu suyu biberlerin arasından dök, üstlerinden değil. Su biberlerin yarısına gelmeli.",
+    "Kısık ateşte pişir: Orta ateşte 5 dakikada kaynat. Biberlerin üstüne ters bir tabak koy ki devrilmesinler, kapağı kapat. Kısık ateşte 40 dakika pişir. 25. dakikada suya bak; iki parmaktan azsa yarım çay bardağı sıcak su ekle.",
+    "Piştiğini anla: Bir biberin kapağını kaldır, ortadan harç al. Pirinç ezilecek kadar yumuşak, kıyma pembeliksiz olmalı (71 °C). Biberin yanı çatalla kolay delinmeli. Pirinç diriyse 5–8 dakika daha tut.",
+    "Dinlendir: Ocağı kapat, kapağı kapalı 10 dakika beklet; pirinç suyunu çeker, harç toparlanır ve kesince dağılmaz. Biberleri geniş kaşıkla alttan alarak tabağa koy, tencerenin sosunu üstüne gezdir."
+  ],
+  "puf": [
+    "Boş yer kalırsa biberler yana yatar. Tencere büyükse aralara buruşturulmuş pişirme kâğıdı sıkıştır, dik dururlar.",
+    "Fokur fokur kaynatma. Yüksek ateş biberin kabuğunu soyar, dibi kurur ve içteki pirinç diri kalır.",
+    "Harç artarsa misket boyunda yuvarla, biberlerin arasına bırak; aynı sürede pişer.",
+    "Saklama: Suyuyla birlikte kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, ortası da dumanı tütene kadar ısıt."
   ]
 }

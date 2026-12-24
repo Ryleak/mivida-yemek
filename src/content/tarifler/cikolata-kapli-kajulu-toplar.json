@@ -1,9 +1,10 @@
 {
   "ad": "Çikolata kaplı kajulu toplar",
   "ozet": "Dışı bitter çikolata, içi hurma ve kaju.",
-  "sure": 25,
+  "sure": 45,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -28,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Hurmaların çekirdeğini çıkar, sıcak suda 10 dakika beklet, süz.",
-    "Kajuyu rondoda kırıntı yap. Hurmayı ve kakaoyu ekle, tek parça hamur olana kadar çek.",
-    "16 küçük top yap, 10 dakika buzlukta tut; soğuk top çikolatayı daha iyi tutar.",
-    "Çikolatayı kaynayan suyun üstündeki kapta, suya değdirmeden erit. Topları çatalla batırıp fazlasını süzdür.",
-    "Kâğıda diz, hindistan cevizi serp. 20 dakika dolapta donsun. Bir porsiyon iki top."
+    "Hurmayı yumuşat: {hurma} hurmayı boyuna yar, çekirdeğini ve ucundaki sert sapı çıkar. Bir kâseye koy, üstüne {su:250} sıcak suyu dök, 5 dakika beklet. Yumuşak hurma rondoda pürüzsüz ezilir. Süz, avucunda sık, kâğıt havluyla kurula; kalan su topları cıvık yapar.",
+    "Kajuyu çek: Hurma beklerken {kaju} kajuyu rondoya (mutfak robotuna) koy. 8–10 kısa basışla iri kum gibi yap. En iri parça 3 milimetre kalsın, ısırınca dişe gelsin. Sürekli çalıştırırsan kaju yağını salar ve ezmeye döner.",
+    "Hamuru topla: {kakao} kakaoyu kajunun üstüne serp, bir kez bas. Hurmayı dört beş yere dağıtarak ekle, 1–2 dakika çek. Bir kez durdurup kenarları sıyır. Karışım bıçağın çevresinde tek parça dönmeye başlayınca dur; iki parmağınla sıkınca dağılmamalı.",
+    "Yuvarla ve soğut: Küçük bir tepsiye pişirme kâğıdı ser. Hamuru 16 eş parçaya böl, elini hafifçe ıslatıp 2,5 cm'lik toplar yuvarla. Tepsiye aralıklı diz, dondurucuda 10 dakika tut. Soğuk top hem dağılmaz hem çikolatayı üstünde çabuk dondurur.",
+    "Çikolatayı erit: Toplar soğurken küçük tencerede iki parmak suyu hafifçe kaynat, ateşi kıs. {bitter-cikolata} bitter çikolatayı 1 cm'lik parçalara kırıp ısıya dayanıklı, kuru, dar bir kâseye koy. Kâseyi tencerenin ağzına oturt, dibi suya değmesin. 3–4 dakika karıştır; son parçalar erimeden ocaktan al, kendi sıcağıyla erir.",
+    "Topları kapla: Topları dörder dörder çıkar. Birini çikolataya bırak, kaşıkla üstünü ört, çatalla alttan al. Çatalı kâsenin kenarına iki kez vur, fazlası aksın. Kâğıda koy ve hemen üstüne {hindistan-cevizi-rende} hindistan cevizi rendesinden bir tutam serp; çikolata soğuk topta yarım dakikada donar, sonra rende tutmaz.",
+    "Sertleştir ve sun: Tepsiyi buzdolabında 10 dakika tut. Kaplama matlaşıp parmağa bulaşmıyorsa olmuştur. Topları kâğıttan kaldır, altındaki ince taşan kenarı kır. Bir porsiyon iki toptur; dolaptan çıkarıp 5 dakika beklersen içi daha yumuşak olur."
+  ],
+  "puf": [
+    "Çikolataya tek damla su karışırsa pütürlenip taşlaşır. Kâse, kaşık ve toplar kuru olsun, buharın kâseye girmesine izin verme.",
+    "Çikolata sona doğru azalır ve daldırmak zorlaşır. Kalan topları kâseyi eğip kaşıkla üstlerine dökerek kapla.",
+    "Hamur dağılıyorsa hurma kurudur; 1 tatlı kaşığı ılık su ekle, 10 saniye daha çek. Ele yapışıyorsa 10 dakika dolapta tut.",
+    "Saklama: Kapaklı kapta, katların arasına kâğıt koyarak dolapta 1 hafta, dondurucuda 2 ay durur."
   ]
 }

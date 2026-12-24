@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 5 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Köfteleri ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst ayarda 220 dereceye aç (fanlıda 200). Isınması 12–15 dakika sürer. Tepsiye pişirme kâğıdı ser; köfteden akan salçalı yağ tepside yanıp yapışır.",
+    "Karnabaharı hazırla: {karnabahar} karnabaharı yıka, 3 cm'lik çiçeklere ayır, kalın sapları 1 cm dilimle. Kâğıt havluyla saplarının arasına kadar kurula. Tepside {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla elinle ov; yağ değmeyen çiçek kızarmadan kurur.",
+    "Önce karnabahar: Çiçekleri aralıklı yay, ısınan fırında 10 dakika pişir. Kenarları saydamlaşır, sapı hâlâ serttir. Köfteyle birlikte girerse köfte kuruduğunda bile yumuşamaz.",
+    "Köfteyi yoğur: Bu arada {yagsiz-kiyma} yağsız kıymayı dolaptan çıkar. {kimyon} kimyonu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi ekle, 2 dakika yoğur; harç eline yapışıp tek parça olunca hazırdır. Elini ıslat, 1,5 cm kalınlığında 5 yassı köfte yap. Ortalarına başparmağınla hafif çukur aç, pişerken top gibi şişmesinler.",
+    "Acılı sosu sür: Küçük kapta {biber-salcasi} biber salçasını, {pul-biber} pul biberi, {zeytinyagi:5} zeytinyağını ve {su:15} suyu ez. Köftelerin iki yüzüne kaşığın sırtıyla ince sür. Bekletmen gerekmez. Kıymaya değen kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Köfteleri ekle: Tepsiyi çıkar, karnabaharı çevirip kenarlara it. Köfteleri ortaya, aralarında 2 cm boşlukla koy; kapta kalan sosu karnabahara gezdir. 7 dakika pişir, köfteleri spatulayla çevir, 5–6 dakika daha pişir. Sos koyu kırmızı ve mat, karnabaharın uçları kahverengi olmalı.",
+    "Kontrol et, tabağa al: Bir köfteyi ortadan kes; içinde pembelik kalmamalı, suyu berrak olmalı (71 °C). Salçanın kırmızısı kenarda kalır, sen tam ortaya bak. Pembeyse 2 dakika daha tut. 2 dakika beklet; karnabaharı tabağa yay, köfteleri üstüne koy, tepsinin acılı yağını gezdir."
+  ],
+  "puf": [
+    "Yağsız kıyma çabuk kurur. Köfteyi 1,5 cm'den ince yapma, içi kahverengiye dönünce bekletmeden fırından al.",
+    "Köfte dağılıyorsa kısa yoğrulmuştur. Şekil verilmiş köfteleri üstü kapalı olarak dolapta 10 dakika tut, soğuyunca toparlanır.",
+    "Acıyı azaltmak istersen pul biberi yarıya indir, sosun çoğunu da köfte yerine karnabahara sür; sebzede acı daha az duyulur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

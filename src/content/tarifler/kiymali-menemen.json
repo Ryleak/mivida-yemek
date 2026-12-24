@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı menemen",
   "ozet": "Tek tavada akşam yemeği.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Biberi ince doğra, domatesi rendele.",
-    "Tavada yağı ısıt, kıymayı yüksek ateşte 4 dakika kavur. Biberi ekle, 2 dakika daha çevir.",
-    "Domatesi ve tuzu koy, 4 dakika, suyu azalana kadar pişir.",
-    "Yumurtaları kır, sarısını dağıt, hafifçe karıştır. 2-3 dakika, yumurta tutana kadar pişir, pul biberi serp."
+    "Biberi doğra, tavayı ısıt: {biber} yeşil biberin sapını ve çekirdeğini ayır, yarım santim genişliğinde halka kes. Bu sırada 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy.",
+    "Kıymayı kavur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yay, ateşi orta-yükseğe al. 2 dakika dokunma, sonra ufalayarak 2 dakika daha çevir. Pembe yer kalmasın, saldığı su uçsun. Yumurta kısa kalacağı için kıyma şimdi tam pişmeli. Elini sıcak, köpüklü suyla yıka.",
+    "Biberi yumuşat: Biberi ve {tuz:3} tuzu ekle, ateşi ortaya indir, 2 dakika çevir. Biberin rengi parlaklaşsın, kokusu çıksın. Bu arada {domates} domatesleri ikiye kes, kesik yüzünden rendele; kabuk elinde kalır, onu at.",
+    "Domatesi koyulaştır: Rendelenmiş domatesi dök, ateşi yeniden orta-yükseğe çıkar, 5 dakika açıkta kaynat. Kaşığı dipte gezdir; açılan yol birkaç saniye kapanmıyorsa kıvamı gelmiştir. Sulu domatese kırılan yumurta tutmaz, suyun içinde dağılır.",
+    "Yumurtayı kır: Ateşi kısık-ortaya indir. {yumurta} yumurtayı önce bir kâseye kır, kabuk kaçmadığını gör, tavaya aralıklı bırak. Çatalla sarılarını dağıt, beyazla iki üç kez kabaca karıştır. Fazla çırparsan beyazı ve sarısı ayrı ayrı seçilmez, dokusu düzleşir.",
+    "Tuttur ve al: 2–3 dakika pişir, dipten yavaşça sıyırarak iki kez çevir. Beyazda saydam, akışkan yer kalmamalı, üstü yine de nemli ve parlak durmalı (71 °C). Ocağı hemen kapat; tava sıcak olduğu için yumurta pişmeyi sürdürür. {pul-biber} pul biberi serp, 1 dakika içinde tavasıyla sofraya koy."
+  ],
+  "puf": [
+    "En sık hata aceleyle yumurta kırmaktır. Domatesin suyu uçmadan giren yumurta sulanır; geç kalmaktan çok erken kırmaktan kork.",
+    "Yumurta kuruduysa ateşten al, 1–2 kaşık sıcak su gezdir ve bir kez karıştır. Kıvamı biraz geri gelir.",
+    "Kışın domates soluksa 1 dakika daha kaynat, tadı yoğunlaşsın. Tuzu en sonda bir kez daha tat.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur, yumurta bekledikçe sertleşir. Kısık ateşte 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

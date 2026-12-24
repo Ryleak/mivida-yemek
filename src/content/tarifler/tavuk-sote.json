@@ -1,9 +1,11 @@
 {
   "ad": "Tavuk sote",
   "ozet": "Biberli klasik.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 3 cm'lik küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Soğanı yarım ay, biberleri şerit, domatesi küp doğra.",
-    "Tavada yağı yüksek ateşte ısıt, tavuğu tek sıra yay. 3 dakika oynatma, çevir, 4 dakika daha kızart.",
-    "Soğan ve biberleri ekle, 4 dakika çevir.",
-    "Domatesi, tuz ve karabiberi ekle, 8 dakika pişir.",
-    "Bir tavuk parçasını kes: içi bembeyaz olmalı. Pilavla ye."
+    "Sebzeleri doğra: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {kapya-biber} kapya biberin ve {biber} yeşil biberin çekirdeklerini çıkar, parmak kalınlığında şerit yap. {domates} domatesi soyup 1 cm'lik küp doğra, akan suyunu da kapta tut. Üçünü ayrı beklet; tavaya sırayla girecekler.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula; ıslak et kızarmaz, haşlanır. Liflere dik yönde 3 cm'lik eş küpler doğra. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:10} zeytinyağını koy. Yağ 20–30 saniyede dalgalanır; duman çıkarsa tavayı ateşten çekip biraz beklet.",
+    "Tavuğu kızart: Küpleri tek sıra, aralıklı yay ve 3 dakika oynatma; altı kızaran parça kendiliğinden kalkar. Çevir, 3 dakika daha kızart. Tabağa al; ortası henüz çiğdir, sosun içinde tamamlanacak.",
+    "Soğanı ve biberi çevir: Ateşi ortaya indir, aynı tavaya {zeytinyagi:5} zeytinyağını ve soğanı koy. 3 dakika, kenarları şeffaflaşana kadar karıştır. Biberleri ekle, 4 dakika daha çevir; bükülsün ama diri kalsın.",
+    "Domatesle sos yap: Domatesi suyuyla ekle, tahta kaşıkla tavanın dibindeki kahverengi tortuyu kazı. Kapak açık, 4 dakika, domates ezilip koyulaşana kadar pişir. Tavuğu tabakta biriken suyuyla geri koy, {tuz:4} tuzu ve {karabiber:1} karabiberi at. Kapağı kapatıp kısık-orta ateşte 5 dakika pişir.",
+    "Kontrol et, dinlendir: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Sos suluysa kapağı açıp 1–2 dakika kaynat. Ocağı kapat, kapağı kapalı 3 dakika beklet, tavuğu ve sebzeyi sosuyla tabağa al."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Tavayı doldurma. Küpler birbirine değerse su salar, beyaz ve lastik gibi kalır; tava küçükse iki seferde kızart.",
+    "Tavuk su saldıysa ateşi yükselt, su çekilene kadar karıştırmadan bekle; kızarma ondan sonra başlar.",
+    "Domates ekşiyse sosu 2 dakika fazla pişir. Uzun kaynayan domates tatlanır, şekere gerek kalmaz.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
+  ]
 }

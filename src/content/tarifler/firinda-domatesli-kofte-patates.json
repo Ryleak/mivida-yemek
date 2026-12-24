@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 10 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Köfteleri ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Patatesi doğra: {patates} patatesi soy, yıka, 1,5 cm'lik küpler doğra. Soğuk su dolu kapta 5 dakika beklet; dışındaki nişasta gider, küpler birbirine yapışmaz ve kabuk bağlar.",
+    "Fırını ısıt: Patates sudayken fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), 10 dakika ısınsın. Rafı ortaya tak, tepsiye pişirme kâğıdı ser.",
+    "Önce patatesi pişir: Patatesi süz, temiz bir bezle ya da kâğıt havluyla kupkuru yap. {zeytinyagi:7} zeytinyağı, {tuz:1} tuz ve {karabiber:0.5} karabiberle harmanla. Tepsiye tek sıra yay, 15 dakika pişir. Patates köftenin iki katı sürede pişer, bu yüzden önce girer.",
+    "Harcı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar. {domates-salcasi:4} domates salçasını, {kekik} kekiği, {tuz:1.5} tuzu, {karabiber:0.5} karabiberi ve {su:15} soğuk suyu ekle. 2–3 dakika, salçanın rengi her yere eşit dağılıp harç yapışkan olana kadar yoğur.",
+    "Köfteleri yap ve sosla: Elini ıslat, 1,5 cm kalınlığında 5 yassı köfte yap, ortalarına hafif çukur bas. {domates-salcasi:8} domates salçasını {zeytinyagi:4} zeytinyağı ve {su:15} suyla pürüzsüz olana kadar ez, köftelerin her yanına sür. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Tepsiyi çıkar, patatesleri spatulayla çevirip bir yana topla. Köfteleri boş yere aralıklı diz. 8 dakika pişir, köfteleri çevir, 7–8 dakika daha pişir. Sos köftenin üstünde koyulaşıp parlak bir tabaka olur.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan kes; salçanın kırmızısına aldanma, etin kendisi kahverengi olmalı, çiğ pembelik görülmemeli (71 °C). Patates çatalla kolayca delinmeli. Olmadıysa 3 dakika daha tut. 2 dakika dinlendir, köfteleri patatesin yanına al."
+  ],
+  "puf": [
+    "Patatesin çıtır olması kurutmaya bağlıdır. Islak girerse ilk 10 dakika kendi buğusunda haşlanır, rengi açık kalır.",
+    "Salça kararmaya başlarsa üstüne gevşekçe folyo ört, süreyi kısaltma. İnce sürülen salça kolay yanar; suyla açmanın nedeni budur.",
+    "Patates hâlâ sertse köfteleri tabağa alıp üstünü ört, patatesi tek başına 5 dakika daha pişir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. 180 derece fırında 8–10 dakikada ısıt; mikrodalgada patates yumuşar."
   ]
 }

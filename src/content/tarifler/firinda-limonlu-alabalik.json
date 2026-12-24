@@ -1,7 +1,7 @@
 {
   "ad": "Fırında limonlu alabalık",
   "ozet": "Limon ve dereotuyla kâğıtta pişen alabalık.",
-  "sure": 30,
+  "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 °C’ye ısıt. Patatesi yarım parmak kalınlığında dilimle, yağın yarısıyla karıştırıp kâğıt serili tepsiye yay ve hemen fırına ver.",
-    "Balığı kurula, kılçığını elinle yokla. Kalan yağ, ezilmiş sarımsak ve karabiberle ov.",
-    "Patates 12 dakika piştikten sonra balığı yanına koy, üstüne limon dilimlerini ve dereotunun yarısını diz.",
-    "12-14 dakika daha pişir. Et çatalla pul pul ayrılmalı, en kalın yeri 63 °C olmalı.",
-    "Kalan dereotunu serp, tepsideki suyu balığın üstüne gezdir."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Geniş tepsiye pişirme kâğıdı ser; balığın derisi kâğıda yapışmadan kalkar. Isınması 8–10 dakika sürer, bu arada patatesi doğra.",
+    "Patatesi dilimle: {patates} patatesi yıka, soy, yarım santim kalınlığında yuvarlak dilimle. Kâğıt havluyla kurula. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:2} tuzla karıştır, tepsinin yarısına tek kat yay. Kalın kesersen balık piştiğinde patates hâlâ sert olur.",
+    "Patatesi önden pişir: Tepsiyi orta rafa ver, 12 dakika pişir. Patates balıktan iki kat uzun sürer, bu yüzden önce girer. Kenarları kurumaya, bıçak ucu yarıya kadar girmeye başlamalı.",
+    "Balığı hazırla: Patates pişerken {alabalik} alabalığı dolaptan çıkar, yıkama; temizlenmiş, açılmış fileto olsun. Kâğıt havluyla iki yüzünü kurula. Parmağını etin ortasında gezdir, eline gelen kılçığı cımbızla çek. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ov ve üstünü hazırla: {sarimsak} sarımsağı ez, {zeytinyagi:5} zeytinyağı, {tuz:2} tuz ve {karabiber} karabiberle karıştır, balığın etli yüzüne sür. {limon} limonu ince yuvarlak dilimle, çekirdeklerini at; çekirdek fırında acı verir. {dereotu} dereotunu kıy, yarısını ayır.",
+    "Balığı tepsiye koy: Tepsiyi çıkar, patatesleri çevirip kenara topla. Balığı boş yere derisi altta koy, limon dilimlerini ve dereotunun yarısını üstüne diz. Orta rafta 10–12 dakika pişir. Deri altta kalınca eti alttan gelen sert ısıdan korur, çevirmek gerekmez.",
+    "Piştiğine bak: En kalın yere çatalı batırıp hafifçe çevir. Et mat ve açık renk olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası cam gibi saydamsa 2 dakika daha tut. Kenardan beyaz pıhtılar taşıyorsa fazla pişiyor, hemen çıkar.",
+    "Tabağa al: Balığı 1–2 dakika tepside bırak. Spatulayı etle derinin arasına sok, eti kaldır; deri kâğıtta kalır. Patatesi yanına koy, tepsideki limonlu suyu üstlerine gezdir, ayırdığın dereotunu serp."
+  ],
+  "puf": [
+    "Bütün, içi temizlenmiş alabalık aldıysan limonun ve dereotunun yarısını karnına koy, süreyi 16–18 dakikaya çıkar. Sırtındaki en kalın yere bak.",
+    "Balığı limon suyuna yatırıp bekletme. Asit eti dıştan pişirir, fırında kurur ve ufalanır; limon dilimi bu yüzden pişerken üstünde durur.",
+    "Balık bitti ama patates sertse balığı tabağa alıp üstünü gevşekçe ört, patatesi 5 dakika daha fırında tut.",
+    "Balığı aldığın gün pişir. Artanı dolapta kapaklı kapta 1 gün durur, soğuk olarak patatesle yenir."
   ]
 }

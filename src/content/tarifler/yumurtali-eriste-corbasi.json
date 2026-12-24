@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "eriste",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Zencefili rendele.",
-    "700 ml suyu zencefil ve soya sosuyla kaynat.",
-    "Karışık sebzeyi ve erişteyi ekle, 8 dakika, erişte yumuşayana kadar pişir.",
-    "Yumurtaları bir kasede çırp.",
-    "Çorba kaynarken yumurtayı ince ince dök, çatalla yavaşça karıştır; şeritler oluşur.",
-    "4 dakika daha kaynat, yumurta tamamen pişsin. Tadına bak, gerekirse tuz ekle."
+    "Suyu ve zencefili hazırla: Su ısıtıcıda 1 litre su kaynat. {zencefil} zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. Lifleri rendede kalırsa sıyırıp al, çorbaya tel gibi karışır. Yumurta sonraya kadar dolapta kalsın.",
+    "Çorba suyunu kur: 3 litrelik tencereye {su:800} kaynar suyu, zencefili ve {soya-sosu:15} soya sosunu koy, yüksek ateşte fokurdat. Ayrıca kaynatıp bekleme; zencefil sebzeyle birlikte pişerken yumuşar, kokusu suya geçer.",
+    "Sebzeyi ve erişteyi pişir: {karisik-sebze} karışık sebzeyi dondurucudan çıkarıp donuk hâlde ekle. 2 dakika sonra su yeniden kaynayınca {eriste} erişteyi kat ve ilk yarım dakika karıştır, birbirine yapışmasın. Orta ateşte 7–8 dakika pişir. Erişte yumuşak, sebze hafif diri olmalı.",
+    "Yumurtayı çırp: Erişte pişerken {yumurta} yumurtayı dolaptan çıkar, ağzı olan bir kaba kır. Çatalla yarım dakika çırp; akı ve sarısı tek renk olsun ama köpürmesin. Köpüren yumurta şerit değil, sünger gibi parça olur.",
+    "Şeritleri dök: Çorba fokurdarken kaşıkla bir yöne çevirip suyu döndür. Yumurtayı çatalın dişlerinden süzerek yüksekten, ip gibi ince dök. 15 saniye hiç dokunma; yumurta suyun üstünde şerit hâlinde katılaşır.",
+    "Yumurtayı tamamla: Bir kez yavaşça karıştır, 1–2 dakika daha kaynat. Şeritlerde akışkan yer kalmamalı, çorbanın suyu yeniden berraklaşmalı. Su bulanık ve sarıysa yumurta henüz pişmemiştir, 1 dakika daha tut.",
+    "Tadını ayarla: Ocağı kapat, {soya-sosu:5} soya sosunu ve {tuz:1} tuzu kat, karıştır, tadına bak. Soya sosunun markası tuzu çok değiştirir, tuzu ancak tattıktan sonra artır. Eriştesi ve suyu eşit düşecek biçimde iki derin kâseye paylaştır, hemen ye."
+  ],
+  "puf": [
+    "Yumurtayı durgun suya dökersen dibe çöker ve tek parça topaklanır. Suyun hem fokurdaması hem dönmesi gerekir.",
+    "Yumurtayı döker dökmez karıştırma. Şeritler oluşmadan dağılır, çorba bulanık ve pütürlü olur.",
+    "Yumurtalı ev eriştesi 7–8 dakikada, ince kesilmişi 5 dakikada pişer. Paketteki süreye bak ve 1 dakika erken tat.",
+    "Beklerse erişte suyu çeker. Artanı kapaklı kapta dolapta 1 gün tut, bir bardak sıcak suyla açıp ortası da dumanı tütene kadar ısıt."
   ]
 }

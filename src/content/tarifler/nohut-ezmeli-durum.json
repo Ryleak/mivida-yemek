@@ -1,9 +1,10 @@
 {
   "ad": "Nohut ezmeli dürüm",
-  "ozet": "Tahinli ezme, çıtır havuç, tek lokma.",
-  "sure": 8,
+  "ozet": "Tahinli nohut ezmesi, çıtır havuç, ocak gerekmez.",
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -24,13 +25,24 @@
     {
       "urun": "havuc",
       "miktar": 60
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Haşlanmış nohudu yıka, süz. İki kaşık içme suyuyla çatalla ez.",
-    "Tahini az suyla aç. Nohutla yumuşak ama akmayan kıvama gelene kadar karıştır.",
-    "Marulu iyice kurut, havucu rendele.",
-    "Lavaşa önce ezmeyi ince sür. Yaprakları ve havucu yerleştir.",
-    "İki ucu kapatıp sar. Kalan ezmeyi ayrı kapta soğuk sakla."
+    "Nohudu süz: {haslanmis-nohut} haşlanmış nohudu süzgece dök, köpüğü bitene kadar soğuk suyla durula, suyunu akıt. Nohut sert geliyorsa kâseye alıp üstüne kaynar su dök, 2 dakika beklet, süz. Ilık nohut çatalla çok daha kolay ezilir.",
+    "Yeşilliği hazırla: {marul} marulu yaprak yaprak yıka, kâğıt havluyla iki yüzünü de kurula. Ortadaki kalın damarı bıçakla incelt, yoksa dürüm oradan kırılır. {havuc} havucu soy, rendenin iri yüzünde rendele. Marul ıslak kalırsa lavaş yumuşayıp yırtılır.",
+    "Tahini aç: Geniş bir kâsede {tahin} tahini, {limon-suyu} limon suyunu ve {tuz:1} tuzu karıştır. Önce katılaşır, bu beklenen şeydir. {su:30} ılık suyu iki seferde ekleyip çırp; rengi açılır, pürüzsüz ve akıcı bir sos olur.",
+    "Nohudu ez: Nohudu tahinin üstüne koy. Çatalın sırtıyla 2–3 dakika bastırarak ez. Çoğu ezilsin, arada birkaç parça kalsın. Ezme kaşıktan akmamalı ama bıçakla rahat yayılmalı. Kuruysa 1 kaşık su kat; sulandıysa bütün kalan nohutları da ez, koyulaşır.",
+    "Lavaşı doldur: {tam-bugday-lavas} tam buğday lavaşı tezgâha ser. Ezmeyi ortasına, kenarlardan 3 cm boşluk bırakarak yay. Üstüne önce marulu, sonra havucu, sana yakın yarıya diz. Ezme altta kalınca hem yapıştırır hem de marulu tutar.",
+    "Sar ve kes: İki yan kenarı içe katla. Sana yakın ucu dolgunun üstüne kapat, parmaklarınla içeriyi sıkıştırarak ileri doğru yuvarla. Kapanan yeri alta getir, 1 dakika beklet; ezme lavaşı yapıştırır. Ortadan verev kes. Sığmayan ezmeyi tabağın yanına koy."
+  ],
+  "puf": [
+    "Lavaş kuruysa katlanırken çatlar. Üstüne birkaç damla su serp, kuru tavada orta ateşte her yüzünü 15 saniye ısıt, sıcakken sar.",
+    "Tahin kavanozda bekleyince yağı üste çıkar. Almadan önce dibine kadar karıştır, yoksa ya yağ ya katı tortu alırsın.",
+    "Yanında götüreceksen marulu ezmenin üstüne değil, havuçla birlikte ayrı kapta taşı; dürümü yiyeceğin yerde sar.",
+    "Saklama: Ezme kapaklı kapta dolapta 3 gün durur ve koyulaşır; 1 kaşık suyla yeniden aç. Sarılmış dürüm bekletilmez."
   ]
 }

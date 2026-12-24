@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Domatesin sulu çekirdeğini ayır, etini küçük doğra. Biberi ve maydanozu ince kıy.",
-    "Çökeleği zeytinyağıyla çatalla ez; kuru kalırsa domatesin suyundan bir kaşık kat.",
-    "Domates, biber ve maydanozu çökeleğe ekle. Pastırma ve çökelek tuzludur, tuz ekleme.",
-    "Lavaşları ser, karışımı kenarda iki parmak boşluk bırakarak yay. Pastırma dilimlerini üstüne tek kat diz.",
-    "Yanlarını içe katla, sıkı sar, ortadan verev kes ve bekletmeden ye."
+    "Domatesi ayır: {domates} domatesi yıka, ikiye böl. Sulu çekirdeğini kaşıkla küçük bir kaba al, sonra harcı yumuşatmaya yarayacak. Etini 1 cm'lik küp doğra, kâğıt havluya yay.",
+    "Biberi ve maydanozu kıy: {biber} yeşil biberi yıka, kurula, çekirdeğini çıkar, yarım santimden küçük doğra. {maydanoz} maydanozun kalın saplarını at, yapraklarını ince kıy. Çiğ yenecekleri için ince kıyılmaları gerekir.",
+    "Çökeleği yumuşat: {cokelek} çökeleği kapta {zeytinyagi} zeytinyağıyla çatalla ez. Hâlâ ufalanıyorsa ayırdığın domates suyundan bir kaşık kat. Kaşığın tersiyle sürülecek kadar yumuşak ama akmayan bir ezme olmalı.",
+    "Harcı karıştır: Domatesi, biberi, maydanozu ve {karabiber:0.3} karabiberi çökeleğe ekle, çatalla çevir. Tuz atma; çökelek de pastırma da tuzludur. Domates bekledikçe su bırakır, harcı yapınca hemen sarmaya geç.",
+    "Pastırmayı ayır: {pastirma} pastırmayı dolaptan şimdi çıkar. Kurutularak olgunlaştırılmış bir ettir, pişirmeden yenir. Dilimleri tek tek ayır. Kenarındaki çemen kalınsa bıçakla sıyır; kalın çemen öteki tatları bastırır.",
+    "Dürümü doldur: {lavas} lavaşı ser. Kenarı çatlıyorsa ıslak elini gezdir, havluyla örtüp 1 dakika beklet. Harcı alt yarıya ince yay, çevrede 3 cm boşluk bırak. Pastırmayı harcın üstüne tek kat diz; üst üste gelirse zor ısırılır.",
+    "Sar, kes: Yanları içeri katla, alttan başlayıp her turda geriye çekerek sıkı sar. Birleşme yeri altta 1 dakika dursun, sonra ortasından verev kes. Lavaş ıslanmadan, bekletmeden ye."
+  ],
+  "puf": [
+    "Pastırmayı kâğıt inceliğinde kestir. Kalın dilim ısırınca kopmaz, bütün hâlinde dürümden çıkar.",
+    "Dilimler birbirine yapıştıysa 5 dakika tezgâhta beklet; yağı yumuşar ve yırtılmadan ayrılır. Hamile ya da küçük çocuk yiyecekse pastırmayı kuru, sıcak tavada dumanı tütene kadar çevir; çiğ kürlenmiş ettir.",
+    "Harç sulandıysa süzgeçte 1 dakika beklet, sonra sar. Suyunu lavaşa bırakırsan dürüm alttan açılır.",
+    "Hazır dürümü saklama. Artan harcı kapaklı kapta dolapta 1 gün, pastırmayı paketinde sıkıca kapalı tut."
   ]
 }

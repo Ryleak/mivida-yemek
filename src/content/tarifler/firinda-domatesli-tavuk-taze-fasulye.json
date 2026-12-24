@@ -1,7 +1,7 @@
 {
   "ad": "Fırında domatesli tavuk, taze fasulye",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 40,
+  "sure": 37,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 5 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Fasulyeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 15 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Suyu ve fırını aç: Orta boy tencerede {su:1000} suyu kapağı kapalı, yüksek ateşte kaynamaya bırak. Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), raf ortada olsun. Tepsiye pişirme kâğıdı ser.",
+    "Fasulyeyi ayıkla: {taze-fasulye} taze fasulyeyi yıka. İki ucunu kes, keserken yanından ip gibi kılçık gelirse boydan boya çekip at. 4–5 cm'lik parçalara böl.",
+    "Fasulyeyi haşla: Kaynayan suya {tuz:8} tuzu ve fasulyeyi at, orta-yüksek ateşte, kapağı açık 8 dakika haşla. Çiğ fasulye mideye dokunur, yalnız fırında da kabuğu kart kalır. Çatal batmalı ama fasulye dağılmamalı. Süz, 2 dakika buharı çıksın, kâğıt havluyla kurula.",
+    "Tavuğu doğra: Fasulye haşlanırken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosla kapla: Bir kapta {domates-salcasi} domates salçası, {zeytinyagi:7} zeytinyağı, {kekik} kekik, {karabiber} karabiber, {tuz:1} tuz ve {su:15} suyu pürüzsüz olana kadar ez. Tavuğu bula; beklemesi gerekmez.",
+    "Birlikte pişir: Tavuğu tepsinin bir yanına aralıklı diz. Fasulyeyi {zeytinyagi:4} zeytinyağıyla karıştırıp öbür yanına ince bir kat yay; tuzunu haşlama suyundan aldı. 9 dakika pişir, tavuğu çevir, fasulyeyi karıştır. 7–8 dakika daha pişir. Fasulyenin kabuğu buruşup yer yer kahverengileşmeli.",
+    "Kontrol et ve karıştır: En kalın tavuk küpünü böl; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. 2 dakika beklet, sonra fasulyeyi tavuğun yanındaki salçalı yağa bulayarak birlikte tabağa al."
+  ],
+  "puf": [
+    "Fasulyenin kalınlığı süreyi değiştirir. İnce ve yuvarlak fasulyeye 6 dakika, yassı ve kalın olana 10 dakika haşlama yeter.",
+    "Haşlamayı uzatıp yumuşacık yaparsan fırında kurur ve deri gibi olur. Tencereden diri çıkar, fırın tamamlar.",
+    "Salça tavuğun üstünde topak kaldıysa orası yanar. Dizerken kaşığın tersiyle yayıp incelt.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Kapaklı tavada bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

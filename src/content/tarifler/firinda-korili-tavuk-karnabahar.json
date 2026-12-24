@@ -1,7 +1,7 @@
 {
   "ad": "Fırında körili tavuk, karnabahar",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 37,
+  "sure": 40,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Köri, zerdeçal, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 5 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Tavuğu ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), raf ortada olsun. Tepsiye pişirme kâğıdı ser. Isınması 10–12 dakika sürer, karnabaharı bu arada hazırla.",
+    "Karnabaharı hazırla: {karnabahar} karnabaharı 3 cm'lik çiçeklere ayır, yıka, süzgeçte silkele. Kâğıt havluya ters koyup bastırarak kurula. İri çiçekleri ortadan böl; düz yüz tepsiye değdiği yerden kızarır.",
+    "Sarı yağı karıştır: Büyük bir cam kapta {kori} köri, {zerdecal} zerdeçal, {zeytinyagi} zeytinyağı ve {tuz:2.5} tuzu karıştır. Karnabaharı at, bu yağın yarısı çiçeklere geçene kadar 1 dakika çevir. Çiçekleri çıkarıp tepsiye düz yüzleri alta gelecek biçimde diz; yağın kalanı kapta tavuğu bekler.",
+    "Karnabaharı öne al: Isınan fırında karnabaharı 10 dakika tek başına pişir. Göğüs eti çabuk pişer; birlikte girselerdi karnabaharın sapı sert kalırdı.",
+    "Tavuğu bula: Bu sırada {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. 3 cm'lik eş küpler doğra. Kaptaki sarı yağa {limon-suyu} limon suyunu ekle, tavuğu at, kapta yağ kalmayana kadar çevir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Tepsiyi çıkar, karnabaharı çevirip kenarlara aç, tavukları ortaya aralıklı diz. 8 dakika pişir, tavuğu çevir, 7–8 dakika daha pişir. Çiçeklerin uçları kahverengi, tavuğun köşeleri altın rengi olmalı.",
+    "İçine bak: En iri tavuk küpünü kes. Dışı köriden sarıdır, içi ise bembeyaz ve suyu berrak olmalı (74 °C). Karnabaharın sapına bıçak kolayca girmeli. Değilse 2 dakika daha tut. 2 dakika dinlendir, karnabaharı alta, tavuğu üste koyarak tabağa al."
+  ],
+  "puf": [
+    "Limon suyu yalnız tavuğa girer. Karnabahara koyarsan çiçekler ıslanır, kızarmak yerine buğulanır.",
+    "Kızarmayan karnabaharın en sık nedeni sıkışık tepsidir. Çiçeklerin arasında bir parmak boşluk olsun.",
+    "Küpler 2 cm'den küçükse ikinci pişirmeyi 10 dakikaya indir. Göğüs eti birkaç dakikada kurur, erken kontrol et.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Kapaklı tavada kısık ateşte bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

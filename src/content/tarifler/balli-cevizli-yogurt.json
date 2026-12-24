@@ -4,6 +4,7 @@
   "sure": 3,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yogurt",
@@ -19,9 +20,16 @@
     }
   ],
   "adimlar": [
-    "Yoğurdu kaseye al, bir kaşıkla 10 saniye çırp; pürüzsüz olur.",
-    "Cevizi elinle iri parçala. Vaktin varsa kuru tavada 2 dakika kavur; kokusu çıkar.",
-    "Cevizi serp, balı ince ince gezdir.",
-    "İstersen bir tutam tarçın ekle, hemen ye."
+    "Cevizi parçala: {ceviz} cevizi elinle 1 cm'lik parçalara böl. Bıçakla kıyarsan toz olur, yoğurda karışıp kaybolur. Bir parçanın tadına bak; acıysa ya da boya gibi kokuyorsa yağı bozulmuştur, o paketi kullanma.",
+    "Yoğurdu çırp: {yogurt} yoğurdu dolaptan çıkarıp bir kâseye al. Üstünde biriken su varsa dökme, içine kat; tadı oradadır. Kaşıkla 20 saniye hızlıca çevir, pütürü gidip parlak ve akıcı bir kıvam alsın.",
+    "Üstünü düzle: Kaşığın sırtıyla yoğurdun ortasını hafifçe çukurlaştır, kenarlar biraz yüksek kalsın. Bal düz yüzeyde kenara akar ve tabağın dibinde kalır, çukurda ise her kaşığa gelir.",
+    "Cevizi ve balı ekle: Cevizin üçte ikisini çukura serp. {bal} balı kaşığın ucundan ince bir iplik gibi, cevizin üstüne gezdir. Kalan cevizi en üste koy. Bal kaşıktan akmıyorsa kaşığı 10 saniye sıcak suya tut, kurula ve öyle al.",
+    "Karıştırmadan ye: Kaşığı dibe kadar daldır; her lokmada soğuk yoğurt, bal ve ceviz birlikte gelsin. Baştan karıştırırsan bal yoğurdu sulandırır, ceviz de birkaç dakikada yumuşar."
+  ],
+  "puf": [
+    "Vaktin varsa cevizi kuru tavada orta-kısık ateşte 2–3 dakika çevir, tadı belirginleşir. Kokusu çıkınca hemen tabağa al, sıcak tavada kalırsa yanar.",
+    "Bal şekerlenmişse bozulmamıştır. Kavanozu ılık suda 10 dakika tut, yeniden akar. Kaynar su kokusunu götürür.",
+    "Bir yaşından küçük bebeğe bal verilmez; içindeki bakteri sporları bebekte ağır hastalık yapabilir.",
+    "Yanına alacaksan yoğurdu bir kapta, balla cevizi ayrı kapta soğuk taşı ve yemeden hemen önce birleştir."
   ]
 }

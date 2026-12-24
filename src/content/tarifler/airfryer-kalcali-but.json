@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Butları çok iyi kurula, kalın yerine kemiğe kadar iki kesik at. Baharat, kabartma tozu ve tuzla ov, yağı sür.",
-    "Airfryer'ı 180 derecede 3 dakika ısıt. Butları derisi altta koy, 17 dakika pişir.",
-    "Çevir, 14 dakika daha pişir. Son 3 dakikada 200 dereceye çıkar, deri çıtırlaşsın.",
-    "Kemiğe kadar kes: et beyaz, su berrak olmalı. Pembeyse 5 dakika daha tut."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 180 derecede 4 dakika çalıştır, butları bu sırada hazırla. Isı bilerek düşüktür; kalçalı but kalındır, 200 derecede derisi yanarken kemiğinin dibi çiğ kalır.",
+    "Butları kurula, kes: {tavuk-kalcali-but} kalçalı budu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla derisini, altını ve kıvrım yerlerini kurula. Uyluğun en kalın yerine, derinin üstünden kemiğe değene kadar 3 cm arayla iki kesik at. Isı kemiğe buradan ulaşır. Derinin kenarından sarkan yağı kes, sepette tüter.",
+    "Baharatla ov: Küçük bir kapta {kabartma-tozu} kabartma tozunu, {tatli-paprika} tatlı paprikayı, {sarimsak-tozu} sarımsak tozunu, {kekik} kekiği ve {tuz:5} tuzu karıştır. Butların her yanına ve kesiklerin içine sür, sonra {zeytinyagi} zeytinyağını elinle derinin üstüne yay; yağ baharatı tutar, fan savurmaz. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Derisi altta pişir: Butları sepete derisi altta, yan yana ve birbirine değmeden koy. 180 derecede 17 dakika pişir. Bu sürede et ısınır, derinin altındaki yağ erir ve sepetin altına akar.",
+    "Çevir: Butları kemiğinden maşayla tutup çevir, derisi üste gelsin. 180 derecede 12 dakika daha pişir. Deri gerilmiş ve kızıl altın rengi olmalı, kesiklerin arası açılıp içindeki et beyazlaşmalı.",
+    "Deriyi çıtırlat: Isıyı 200 dereceye çıkar, 3 dakika daha pişir. Paprika bu sıcaklıkta çabuk kararır, ikinci dakikada bir bak. Deri kabarcıklı ve dokununca sert olmalı.",
+    "Kontrol et, dinlendir: Kesiklerden birini kemiğe kadar aç; et beyaz ya da açık kahverengi, akan su berrak olmalı (74 °C, kemiğe değmeden ölç). Pembeyse 180 derecede 5 dakika daha tut. Butları derisi üstte olarak tabağa al, üstünü örtmeden 3 dakika dinlendir; suyu ete çekilir, deri gevrek kalır. Kişi başına bir but koy, sepette biriken yağı değil etin tabağa bıraktığı suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Kalçalı but 80 dereceyi geçince de kurumaz, tersine kemiğinden kolay ayrılır. Kararsız kalırsan 5 dakika uzatmaktan çekinme.",
+    "İki but sepette üst üste biniyorsa eklem yerinden ikiye ayır. Eklemi parmağınla bul, bıçağı kemiğe değil oraya bastır; parçalar 5 dakika erken pişer.",
+    "Sepetten duman çıkarsa altta biriken yağ yanıyordur. Cihazı durdur, hazneyi boşaltıp kâğıt havluyla sil, kaldığın yerden sürdür.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 10 dakikada, kemiğin dibi de dumanı tütene kadar ısıt. Soğuk eti didikleyip kullanmak da olur."
   ]
 }

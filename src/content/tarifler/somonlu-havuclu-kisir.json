@@ -1,7 +1,7 @@
 {
   "ad": "Somonlu havuçlu kısır",
   "ozet": "Salçalı, nar ekşili havuçlu kısırın üstünde somon.",
-  "sure": 24,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, somonu üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Bulguru ıslat: Su kaynat. Derin kâseye {domates-salcasi} domates salçasını koy, {su:15} kaynar suyla ezip aç. {su:60} kaynar suyu ve {tuz:1} tuzu ekle. {ince-bulgur} ince bulguru yıkamadan içine dök, bir kez karıştır, üstünü tabakla kapat. 10–12 dakika beklet, arada açma.",
+    "Sebzeleri doğra: {havuc} havucu yıka, soy, rendenin ince gözüyle rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, ince kıy. Tahta balıktan önce sebzeye girsin.",
+    "Somonu hazırla: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin üstünde gezdir, ucu gelen kılçıkları cımbızla eğimi yönünde çek. Her yanını, özellikle derisini kâğıt havluyla kurula. {tuz:1} tuz ve {karabiber} karabiberi serp. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:1} zeytinyağını damlat, kâğıt havluyla tabana ince bir kat yay. Bu kadarı yeter; somonun derisi bir dakika içinde kendi yağını bırakır.",
+    "Somonu pişir: Filetoyu derisi altta koy, 5 dakika oynatma. Yandan bak: açık pembe renk yarıyı geçip üst kenara yaklaşınca spatulayla bir kez çevir. 2–3 dakika daha tut. En kalın yerini çatalla arala; yaprak yaprak ayrılmalı, ortası mat pembe olmalı (63 °C). Koyu ve parlaksa 1 dakika daha ver.",
+    "Kısırı tatlandır: Somon pişerken bulguru çatalla kabart; sertse bir kaşık sıcak su serpip 3 dakika daha kapat. {nar-eksisi} nar ekşisini, {limon-suyu:5} limon suyunu, {zeytinyagi:2} zeytinyağını ve havucu ekle, 1 dakika karıştır. Kapağını kapatma, ılısın.",
+    "Somonu dinlendir: Somonu tabağa al, {limon-suyu:5} limon suyunu gezdir, 2 dakika beklet. İçindeki ısı ortasını tamamlar, suyu da kesince akmaz. Tavadaki yağı kısıra dökme; ağır ve balık kokulu olur.",
+    "Tabağa kur: Ilıyan kısıra salatalığı ve maydanozu kat, tadına bakıp tuzunu düzelt. Tabağa yay, somonu bütün ya da iri iki parça hâlinde üstüne koy. Deri çıtırsa üstte bırak, yumuşaksa altından spatulayla sıyırıp at."
+  ],
+  "puf": [
+    "Somon yağlı, kısır ekşidir; ikisini bu denge bir arada tutar. Nar ekşisi tatlıysa kısırın limonunu eksiltme.",
+    "Kenarlardan beyaz topaklar çıkıyorsa ateş fazladır. Kıs, balığı hemen çevir, kalan süreyi 1 dakika azalt.",
+    "2 cm'den ince filetoda derili yüze 3–4 dakika, öteki yüze 1–2 dakika yeter. Kalın parçada süreyi derili yüzde uzat.",
+    "Saklama: Kısır dolapta 2 gün, somon 1 gün durur, ayrı kapaklı kaplarda. Somonu soğuk ufalayıp kısıra katmak ısıtmaktan iyidir."
   ]
 }

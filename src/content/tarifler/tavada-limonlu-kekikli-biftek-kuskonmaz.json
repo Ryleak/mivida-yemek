@@ -1,7 +1,7 @@
 {
   "ad": "Tavada limonlu kekikli biftek, kuşkonmaz",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,19 @@
     }
   ],
   "adimlar": [
-    "Eti pişirmeden 20 dakika önce dolaptan çıkar, kurula, liflerine dik yönde ince şeritler kes. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Kuşkonmazın dibindeki odunsu kısmı kır, gerisini ikiye böl.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Eti bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Eti tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 5 dakikaya tamamla. Şeritlerin dışı kahverengi, içi pişmiş olunca hemen al; beklerse sertleşir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Kuşkonmazı ekle, 6 dakika, rengi parlak yeşile dönene kadar çevir.",
-    "Eti geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Eti hazırla: {biftek} bifteği tek dilim hâlinde, pişirmeden yarım saat önce dolaptan çıkar, üstü kapalı tezgâhta beklet. Vaktin yoksa hemen başla, her yüzü yarım dakika fazla tut. Yıkama; kâğıt havluyla kurula. İki yüzüne {zeytinyagi:4} zeytinyağını sür, {kekik} kekiği avucunda ovarak ve {tuz:1.5} tuzu serp. Süreler 2 cm kalınlık içindir. Elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 26 cm'lik kalın tabanlı tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Yağ etin üstünde olduğu için tavaya ayrıca yağ koyma.",
+    "Eti kızart: Bifteği koy, 3 dakika oynatma. Altı kahverengi olup kolayca kalkınca çevir, 3 dakika daha pişir.",
+    "Kuşkonmazı hazırla: Et kızarırken {kuskonmaz} kuşkonmazı yıka, kurula. Her dalı iki ucundan tutup bük; odunsu dip kendiliğinden kırılır, o parçayı at. Kalanı 5 cm'lik boylara kes. Kalın dalların alt yarısını soyacakla incecik soy, yoksa ucu pişerken dibi sert kalır.",
+    "Limonlu suyu karıştır: Bir bardakta {limon-suyu} limon suyunu, {sarimsak-tozu} sarımsak tozunu ve {su:15} suyu karıştır. Bunu ete baştan sürme; ıslak et kızarmaz, sarımsak tozu da kızgın tavada yanar.",
+    "Eti dinlendir: En kalın yeri 63 °C olunca ortası pembe kalır; bastırınca yumuşak ama yaylanır. Eti temiz bir tahtaya al, kuşkonmaz pişene kadar dinlensin ki suyu içinde kalsın.",
+    "Kuşkonmazı pişir: Aynı tavayı orta ateşe al, {zeytinyagi:4} zeytinyağını ve kuşkonmazı koy, {tuz:0.5} tuz serp. 5–6 dakika arada bir çevir; rengi parlak yeşile dönsün, yüzü yer yer kızarsın. Bıçağın ucu dibine hafif dirençle giriyorsa pişmiştir. Dallar kalınsa kapağı 2 dakika kapat.",
+    "Limonla bitir: Ocağı kapat, limonlu suyu tavaya dök, dipteki kekikli tortuyu kazıyarak yarım dakika çevir. Kuşkonmazı tabağa al. Eti liflerine dik yönde yarım santim kalınlığında dilimle, üstüne diz. Tavadaki limonlu suyu ve etin bıraktığı suyu gezdir, {karabiber:0.5} karabiber çek."
+  ],
+  "puf": [
+    "Limon ateşte uzun kalırsa kokusu kaçar ve kuşkonmazın yeşilini soldurur. Bu yüzden ocak kapandıktan sonra girer.",
+    "Kuşkonmaz söndüyse fazla pişmiştir, geri dönüşü yoktur. Bir parçayı dördüncü dakikada ısır, dişe gelirken durdur.",
+    "Kekiği yüzeye bastırırsan tavaya dökülüp yanmaz. Dökülen yaprak siyahlaştıysa kuşkonmazdan önce sil.",
+    "Saklama: Eti ve kuşkonmazı kapaklı kapta dolapta 3 gün tut. Kuşkonmaz soğuk da yenir; eti dilimleyip dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde nohut.",
-  "sure": 11,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdir, karıştırıp beş dakika beklet; tadı içine işler.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve nohudu ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi aç, tavayı ısıt: 26 cm'lik tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bu sırada {kapya-biber} kapya biberi yıka, kurula, boyuna ikiye böl; sapını, çekirdeğini ve beyaz damarını çıkar. Avucunla bastırıp düzleştir ki derisi tavaya boydan boya değsin. Derili yüzüne {zeytinyagi:2} zeytinyağını sür.",
+    "Biberi tavada közle: Biberleri derisi altta olarak tavaya koy, spatulayla bastır. 6 dakika bu yüzde tut; deri kabarmalı, yer yer kararmalı. Ters çevir, 30 saniye de etli yüzünü tut. Bir kâseye al, üstünü tabakla kapat; 3–4 dakikada buhar kabuğu gevşetir.",
+    "Nohudu ve sosu hazırla: Biber tavadayken {haslanmis-nohut} haşlanmış nohudu süzgece dök, köpüğü bitene kadar soğuk suyla durula, kâğıt havluyla kurula. {sarimsak} sarımsağı ezip {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır; koyulaşınca {su:10} ılık suyu ekleyip akıcı olana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Nohudu kavur: Biberden boşalan tavaya {zeytinyagi:3} zeytinyağını ve nohudu koy. Orta-yüksek ateşte 3 dakika, tavayı ara ara sallayarak kavur; taneler ısınır, kabuğu yer yer kızarıp çatlar. {kimyon} kimyonu ve {tuz:0.5} tuzu serp, 20 saniye çevir, ocağı kapat.",
+    "Limonla ez: {limon-suyu:10} limon suyunu sıcak nohudun üstüne dök, cızırtı kesilince üçte birini çatalla tavanın içinde ez. Ezilen kısım bütün taneleri tutar, dürümü ısırınca nohutlar yuvarlanıp dökülmez. Tadına bak; tuz yalnız burada ayarlanır.",
+    "Biberi soy, lavaşı sar: Biberin gevşeyen kabuğunu çekip al, inatçı yerleri bırak, yenir. 1 cm'lik şeritler kes. {tam-bugday-lavas} lavaşı boş tavada her yüzü 15 saniye ısıt. Sosu ortasına sür; marulu, biberi ve nohudu bir çizgi hâlinde diz. Alt kenarı içe katla, sıkıca yuvarla, ikiye böl. Nohut sıcakken ye."
+  ],
+  "puf": [
+    "Gazlı ocağın ve 5 dakika fazla vaktin varsa biberi bütün olarak alevde 8 dakika çevirerek közle; is kokusu tavada bu kadar çıkmaz.",
+    "Nohudu ıslak bırakırsan tavada patlar, yağ sıçratır ve kızarmaz. Kurularken soyulan kabukları da at.",
+    "Kuru nohut kullanacaksan geceden bol suda ıslat, 60–90 dakika haşla. İki parmağının arasında kolayca ezilince tamamdır.",
+    "Saklama: Kavrulmuş nohut kapaklı kapta dolapta 3 gün durur, soğuyunca çıtırlığı gider. Tavada 2 dakika çevirince yeniden toparlanır."
   ]
 }

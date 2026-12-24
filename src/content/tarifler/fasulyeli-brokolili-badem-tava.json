@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli brokolili badem tava",
   "ozet": "Sarımsaklı, limonlu brokoli ve kızarmış bademle fasulye.",
-  "sure": 20,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Fasulyeyi brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Fasulyeyi süz: {fasulye-konserve} konserve fasulyeyi süzgece dök, köpüğü bitene kadar soğuk suyla durula. Kâğıt havluya yayıp kurumaya bırak. Kurumayan fasulye tavada kabuk bağlamaz, ezilir.",
+    "Sebzeyi hazırla: {brokoli} brokoliyi yıkayıp 3 cm'lik çiçeklere ayır, sapını soyup yarım santim kalınlığında dilimle. {sarimsak} sarımsağı incecik kıy.",
+    "Bademi kavur: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşe koy, {badem} bademi kuru tavada 3 dakika sallayarak ısıt. Tava da bu arada kızar. Badem kokunca tahtaya al, soğuyunca iri doğra.",
+    "Fasulyeyi kızart: Tavaya {zeytinyagi:3} zeytinyağını koy, fasulyeyi tek sıra yay. 2 dakika dokunma, sonra spatulayla alttan alarak 2 dakika daha çevir. Kabukları yer yer kızarınca {kimyon} kimyonu at, 30 saniye çevir ve tabağa al. Burada çıkıyor, çünkü brokolinin buharında kalırsa lapa olur.",
+    "Brokoliyi pişir: Boş tavaya brokoliyi, {su:60} sıcak suyu ve {tuz:1} tuzu koy. Kapağı kapat, orta-yüksek ateşte 4 dakika tut. Sapına bıçak batır, hafif dirençle girsin. Kapağı aç, suyu bitene kadar 1–2 dakika bekle.",
+    "Sarımsakla kızart: {zeytinyagi:2} zeytinyağını ve sarımsağı ekle, orta ateşte 1 dakika karıştır. Sarımsak sarıya dönünce {pul-biber} pul biberi at, 10 saniye çevir. Fasulyeyi geri koy, spatulayla iki üç kez alttan üste çevir, 1 dakika ısıt.",
+    "Limonla ve ye: Ocağı kapat, {limon-suyu} limon suyunu gezdir. Tadına bak; konserve fasulye tuzluysa başka tuz istemez. Tabağa yay, bademi üstüne serp ve badem çıtırken ye."
+  ],
+  "puf": [
+    "Tava küçükse fasulyeyi iki seferde kızart. Üst üste gelen taneler birbirinin buharında yumuşar, karıştırınca dağılır.",
+    "Fasulye dağıldıysa brokoliye karıştırma. Çatalla ez, limonla açıp tabağın altına yay, sebzeyi üstüne koy.",
+    "Badem kavrulurken başından ayrılma. Rengi değişmeye başladıktan sonra yarım dakikada yanar.",
+    "Kapaklı kapta dolapta 2–3 gün durur. Tavada iki kaşık suyla, dumanı tütene kadar ısıt; bademi en son koy."
   ]
 }

@@ -3,6 +3,8 @@
   "ozet": "Az malzemeyle sıcak çorba.",
   "sure": 30,
   "porsiyon": 1,
+  "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kirmizi-mercimek",
@@ -18,12 +20,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği su berraklaşana kadar yıka.",
-    "Soğanı ince doğra, küçük tencerede yağda orta ateşte 4 dakika çevir.",
-    "Mercimeği ve 3 su bardağı sıcak suyu ekle. Kaynayınca köpüğünü al.",
-    "Kısık ateşte 20 dakika, mercimek dağılana kadar pişir.",
-    "El blenderıyla ya da çırpma teliyle pürüzsüz yap, tuzla; çok koyuysa sıcak su ekle.",
-    "Limon sıkıp ye; istersen pul biberli yağ gezdir."
+    "Mercimeği yıka: Su ısıtıcıda 3 su bardağı su kaynat. {kirmizi-mercimek} kırmızı mercimeği ince telli süzgece koy, soğuk suyun altında elinle çevirerek su berraklaşana kadar yıka. Islatma; kırmızı mercimek kabuksuzdur, 20 dakikada dağılır.",
+    "Soğanı doğra: {sogan} soğanı soy, yarım santimden küçük doğra. Bir kişilik çorbada tadı soğanın kızarması verir, bu yüzden iri bırakma; iri parça kızarmadan yumuşar.",
+    "Soğanı kızart: 1,5–2 litrelik küçük, kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. İlk 3 dakika arada bir, sonra sık sık karıştırarak 6 dakika çevir. Soğan altın rengi olmalı; koyu kahverengiye dönen parça çorbayı acılaştırır.",
+    "Suyu ekle: Mercimeği soğana kat, yağa bulansın diye yarım dakika çevir. {su:500} kaynar suyu dök. Kaynayınca yüzeye çıkan beyaz köpüğü kaşıkla al. Tencere küçük olduğu için başından ayrılma, köpük birden yükselir.",
+    "Kısık ateşte pişir: Ateşi en kısığa yakın ayarla, kapağı bir parmak aralık bırak, 18 dakika pişir. Üç dört kez dibini karıştır. Taneler dağılıp su sarı bir bulamaca döndüğünde hazırdır; tane seçiliyorsa 3–4 dakika daha tut.",
+    "Pürüzsüz yap: Ocağı kapat, fokurdama dinsin. {tuz:3} tuzu ve {karabiber:0.5} karabiberi ekle. Çorba sığ kaldığı için el blenderı sıçratabilir; dar ve derin bir kaba aktarıp ucu dibe değerken 30 saniye çek. Blender yoksa çırpma teliyle 1 dakika hızlı çırp.",
+    "Kıvamını ayarla: Kaşıktan ince bir şerit gibi akmalı. Koyuysa {su:50} kaynar suyu azar azar kat, suluysa kapağı açık 2–3 dakika kaynat. Tadına bak, kâseye al ve 2 dakika bekleyip iç; ağzını yakmayacak ısıya iner."
   ],
-  "ogun": "corba"
+  "puf": [
+    "Soğanı acele kızartma. Yüksek ateşte dışı yanar, içi çiğ kalır; 6 dakikalık orta ateş üç malzemeyle dolgun bir tat verir.",
+    "Mercimek dibe tuttuysa kazıma. Üstteki çorbayı başka tencereye aktar, yanık tat dipte kalsın.",
+    "Tuzu pişince ekle; az su çabuk buharlaşır, baştan konan tuz fazla gelir.",
+    "Üç dört kişilik yapıp kapaklı kapta dolapta 3 gün saklayabilirsin. Soğuyunca katılaşır; yarım bardak sıcak suyla açıp karıştırarak kaynama noktasına getir."
+  ]
 }

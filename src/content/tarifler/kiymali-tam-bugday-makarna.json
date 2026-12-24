@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı tam buğday makarna",
   "ozet": "Antrenman günü makarnası.",
-  "sure": 22,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -32,10 +33,17 @@
     }
   ],
   "adimlar": [
-    "Bir buçuk litre suyu kaynat, tuzla, makarnayı at. Pakette yazandan 1 dakika erken süz; bir çay bardağı suyunu ayır.",
-    "Bu sırada tavayı kızdır, kıymayı ufalayarak 6 dakika, pembelik kalmayana kadar kavur.",
-    "Yağı, ezilmiş sarımsağı ve kekiği ekle, 30 saniye çevir.",
-    "Domates sosunu dök, kısık ateşte 5 dakika koyulaştır.",
-    "Makarnayı ve ayırdığın sudan 3 kaşığı sosa kat, 1 dakika çevir; sos makarnaya yapışır."
+    "Suyu kaynat: Geniş tencereye {su:1000} su koy, yüksek ateşte kapağı kapalı kaynat; ısıtıcıda kaynatıp dökersen 3–4 dakika kazanırsın. Su fokurdayınca {tuz:10} tuzu at. Tuzun çoğu suyla birlikte gider, makarnanın içine yalnız tadı işler.",
+    "Makarnayı haşla: {tam-bugday-makarna} tam buğday makarnayı kaynar suya at, ilk dakika karıştır ki yapışmasın. Pakette yazan süreden 1 dakika erken alacaksın, çoğunda bu 8–9 dakikadır. Isırınca ortası hafif diri olmalı. Süzmeden önce yarım su bardağı haşlama suyunu bardağa ayır.",
+    "Kıymayı kızart: Makarna haşlanırken 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. {yagsiz-kiyma} yağsız kıymayı dolaptan çıkar, tavaya yayıp bastır, ateşi orta-yükseğe al. 2 dakika dokunma, sonra ufalayarak 3 dakika daha kavur. Pembe yer kalmamalı (71 °C), su uçmalı. Elini sıcak, köpüklü suyla yıka.",
+    "Sarımsağı ve kekiği kokula: Ateşi ortaya indir, kıymayı kenara it. Boşluğa {zeytinyagi} zeytinyağını, ezilmiş {sarimsak} sarımsağı ve {kekik} kekiği koy. 30 saniye karıştır; kokusu çıkınca, sarımsak kararmadan sosu dök.",
+    "Sosu koyulaştır: {domates-sosu} domates sosunu ve {karabiber:0.5} karabiberi ekle, hepsini karıştır. Kısık-orta ateşte 4 dakika pişir. Sos ağır ağır fokurdamalı, kaşıktan akarken iz bırakmalı. Makarna hazır değilse ocağı kapat, sos bekleyebilir.",
+    "Makarnayı sosta tamamla: Süzülen makarnayı tavaya kat, ayırdığın sudan 3 kaşık ekle, orta ateşte 1 dakika karıştır. Nişastalı su sosu makarnaya yapıştırır. Kuru görünürse 2 kaşık daha ekle. Tadına bak; hazır sos tuzlu olabilir, tuzu ancak ondan sonra düşün. Derin tabağa al, dipte kalan sosu üstüne sıyır."
+  ],
+  "puf": [
+    "Makarnayı süzdükten sonra soğuk sudan geçirme. Yüzündeki nişasta gider, sos tutunamaz, dibe akar.",
+    "Tam buğday makarna beyazından serttir ama birden dağılır. Paketin süresinden 2 dakika önce tatmaya başla.",
+    "Haşlama suyunu ayırmayı unuttuysan sıcak su kullan, tavada yarım dakika fazla karıştır.",
+    "Saklama: Kapaklı kapta, 2 saat geçmeden dolaba koy, 2 gün içinde ye. Tavada 3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

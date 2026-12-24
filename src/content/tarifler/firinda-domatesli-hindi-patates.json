@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 10 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Hindiyi ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya koy; 12–15 dakikada ısınır. Tepsiye pişirme kâğıdı ser.",
+    "Patatesi doğra: {patates} patatesi soy, 1,5 cm'lik küpler doğra. Daha iri kesersen hindi piştiğinde ortası çiğ kalır. Süzgeçte soğuk suyla 20 saniye çalkala, yüzündeki nişasta gitsin; temiz bir bezle kupkuru olana kadar kurula.",
+    "Patatesi önden pişir: Patatesi tepside {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır, düz yüzleri tepsiye değecek biçimde tek sıra yay. Isınan fırında 15 dakika pişir. Altları sararmaya başlar, ortası hâlâ sert olur.",
+    "Hindiyi hazırla: Patates fırındayken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Çizgilerine dik yönde parmak kalınlığında (1,5 cm) şeritler kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Salçalı sosa bula: {domates-salcasi} domates salçasını {zeytinyagi:5} zeytinyağı ve {su:15} suyla ez; topak kalırsa fırında yanık nokta olur. {kekik} kekiği, {karabiber} karabiberi ve {tuz:1} tuzu kat. Hindiyi sosa at, ince bir tabaka kaplasın. Hemen pişirebilirsin, bekletmek şart değil.",
+    "Birlikte pişir: Tepsiyi çıkar, patatesleri spatulayla çevir ve kenarlara yay. Hindiyi ortaya, şeritler birbirine değmeden diz. 7 dakika pişir, hindiyi çevir, 6 dakika daha pişir. Patates altın rengi, sos mat ve koyu kırmızı olmalı.",
+    "Kontrol et, dinlendir: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Bir patatese çatal batır, ucu kolayca girip çıkmalı. Hindi olduysa ama patates sertse hindiyi tabağa alıp ört, patatesi 5 dakika daha pişir. Hindiyi 2 dakika beklet, patatesin yanına koy."
+  ],
+  "puf": [
+    "Patates tepsiye yapışıyorsa altı daha kızarmamıştır. Zorlama, 2 dakika sonra spatulayla yeniden dene, kendiliğinden bırakır.",
+    "Salçayı patatese sürme. Şekeri 25 dakikada yanar; hindinin üstünde yalnız 13 dakika kaldığı için kararmaz.",
+    "Kekiği parmaklarının arasında ovup koy; kuru kekik kokusunu ezilince verir.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Patatesi 200 derece fırında 8 dakika ısıt, hindiyi son 4 dakikada ekle ki kurumasın; onun da dumanı tütmeli."
   ]
 }

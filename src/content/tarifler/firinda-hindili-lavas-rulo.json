@@ -1,7 +1,7 @@
 {
   "ad": "Hindili pırasalı lavaş rulo",
   "ozet": "Yufka açmadan börek tadı.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Pırasayı ince halka doğra, bol suda yıkayıp süz. Hindiyi yarım santimlik kısa şeritlere kes; tahtayı sıcak köpüklü suyla yıka.",
-    "Tavada yağın yarısıyla pırasayı 3 dakika çevir. Hindiyi ve tuzu ekle, 5 dakika, pembesi ve suyu kalmayana kadar pişir.",
-    "Ateşten al, labneyi ve muskatı karıştır. Harcı lavaşlara yay, sıkıca sar, her ruloyu üçe böl.",
-    "Yumurtayı kalan yağla çırp. Ruloların altına ve üstüne sür, çörek otunu serp.",
-    "Kağıtlı tepside 10-12 dakika pişir. Üstü altın renkte, yumurta tamamen pişmiş olmalı."
+    "Pırasayı yıka, doğra: Fırını alt-üst ayarda 210 dereceye aç (fanlıda 190), rafı ortaya al. {pirasa} pırasayı boyuna yar, akan suyun altında yaprak aralarını yıka. Yarım santim kalınlığında kes, kâğıt havluyla bastırarak kurula; ıslak pırasa lavaşı deler.",
+    "Hindiyi ince kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Yarım santim kalınlığında, 3 cm boyunda ince şeritler kes. Uzun şerit ruloyu dilimlerken dışarı çekilir. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Pırasayı yumuşat: 28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. Pırasayı at, 3 dakika çevir. Rengi parlak yeşile döner ve hacmi yarıya iner; kahverengileşmesin, acılaşır.",
+    "Hindiyi pişir: Ateşi orta-yükseğe çıkar. Hindiyi pırasanın arasına yay, {tuz:2.5} tuz serp. 5 dakika, sık sık çevirerek pişir. En kalın şeridi böl; içi beyaz olmalı (74 °C). Tavanın dibinde su varsa uçana kadar 1 dakika daha çevir.",
+    "Harcı bağla: Tavayı ateşten al, harcı geniş bir tabağa yay, 2 dakika ılısın. {labne} labneyi ve {muskat} muskatı kat, karıştır. Kızgın harç labneyi sulandırır, lavaş da yumuşayıp yırtılır.",
+    "Ruloları sar: {lavas} lavaşı tezgâha aç. Harcı ikiye bölüp yakın kenara 5 cm genişliğinde bir şerit hâlinde yay, yanlardan 2 cm boş bırak. Yanları içe katla, sıkıca yuvarla. Tepsiye pişirme kâğıdı ser, ruloları birleşme yeri alta gelecek biçimde koy.",
+    "Yumurtayı sür: {yumurta} yumurtayı {zeytinyagi:5} zeytinyağıyla çatalla çırp. Fırçayla ruloların önce altına, sonra üstüne ve yanlarına sür; alta sürülen kısım ruloyu yapıştırır. {corek-otu} çörek otunu üstüne serp.",
+    "Fırınla, dilimle: Orta rafta 10–11 dakika pişir. Üstü parlak altın rengi olmalı, tırnağınla vurunca kuru ses gelmeli; ıslak yumurta kalmamalı. Tahtada 2 dakika beklet, testere ağızlı bıçakla her ruloyu üçe böl. Adam başı üç dilim düşer."
+  ],
+  "puf": [
+    "Lavaş kuruysa sararken çatlar. Üstüne ıslak elini gezdir, temiz bir bezin altında 1 dakika beklet, sonra sar.",
+    "Ruloyu fırına girmeden dilimleme. Bütün pişen rulonun harcı içeride kalır, labne kâğıda akmaz.",
+    "Altı yumuşak kaldıysa ruloları ters çevir, 3 dakika daha tut. Isıyı yükseltme, çörek otu yanıp acılaşır.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. 180 derece fırında 8–10 dakika, dumanı tütene kadar ısıt; mikrodalgada lavaş ıslanıp lastikleşir."
   ]
 }

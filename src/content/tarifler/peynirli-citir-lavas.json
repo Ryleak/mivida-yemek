@@ -4,6 +4,7 @@
   "sure": 8,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Beyaz peyniri ufala, kaşarı rendele, maydanozu ince kıy, karıştır.",
-    "Lavaşın yarısına yay, öbür yarısını üstüne katla.",
-    "Kuru tavayı kısık-orta ateşte ısıt, lavaşı koy, üstüne spatulayla bastır.",
-    "Her yüzü 2'şer dakika, kızarıp peynir eriyene kadar pişir.",
-    "Üçgen kes, sıcak ye."
+    "İçini hazırla: {beyaz-peynir} beyaz peyniri kâğıt havluyla kurula, bir kâsede çatalla 1 cm'den küçük parçalara ufala. {kasar} kaşarı iri rendele, üstüne kat. Islak peynir lavaşı içten yumuşatır; suyunu şimdi almazsan çıtır olmaz.",
+    "Maydanozu kıy: {maydanoz} maydanozu yıka, iyice kurula, kalın saplarını ayır, yapraklarını ince kıy. {karabiber:0.5} karabiberle birlikte peynirlere ekle, çatalla karıştır. Tuz koyma, beyaz peynirin ve kaşarın tuzu yeter.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı yağsız olarak kısık-orta ateşe koy, 2 dakika ısıt. Lavaşın köşesini değdir; 10 saniyede hafifçe sertleşiyorsa hazırdır, hemen kararıyorsa ateşi kıs. Lavaşı bu arada doldur.",
+    "Lavaşı doldur: {lavas} lavaşı tezgâha ser, katlayınca tavaya sığacak boyda olsun; büyükse kenarından kırpıp içine koy. Peynirli karışımı yarısına, kenardan 1,5 cm içeride kalacak biçimde ince ve eşit yay. Boş yarıyı kapat, avcunla bastırıp havasını çıkar.",
+    "İlk yüzü kızart: Lavaşı tavaya koy, geniş spatulayla her yerine 10 saniye bastır. 2 dakika kısık-orta ateşte tut, ara sıra yeniden bastır. Kabaran yer tavadan uzaklaşır ve soluk kalır. Altı altın benekli ve sert olunca çevir.",
+    "Öteki yüzü kızart: Kapalı kenarı aşağıda tutarak spatulayla çevir, iç dökülmez. 1,5–2 dakika daha bastırarak kızart. Kenardan eriyen kaşar görünmeli. Lavaş kızardı ama kaşar erimediyse ateşi en kısığa al, 1 dakika daha beklet.",
+    "Beklet ve kes: Lavaşı kesme tahtasına ya da tel ızgaraya al, yarım dakika dur. Kaşar tutunur, buhar kaçar. Keskin bıçakla ya da makasla dört üçgene kes. Üst üste dizme, alttaki yumuşar; çıtırken hemen ye."
+  ],
+  "puf": [
+    "Tavaya yağ koyma. Lavaş çok incedir, yağı emip ağırlaşır; kuru tavada daha gevrek olur.",
+    "İçi kalın yayma. Bir parmak kalınlığında peynir ısınana kadar lavaş yanar; 3–4 mm yeter.",
+    "Lavaş kuruyup katlarken kırılıyorsa yüzüne ıslak elinle dokun, 1 dakika bekle. Tavada önce bu nem uçar, sonra kızarır.",
+    "Yumuşadıysa kuru tavada kısık ateşte her yüzünü 1 dakika tut, yeniden gevrekleşir. Doldurulmuş lavaşı pişirmeden bekletme, içi ıslanıp yırtılır."
   ]
 }

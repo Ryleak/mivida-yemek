@@ -1,7 +1,7 @@
 {
   "ad": "Hindi fümeli, lor toplu kahvaltı tabağı",
   "ozet": "Otlu lor topları ve hindi ruloları.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "ocaksiz",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Loru çatalla ez. İnce kıyılmış dereotunun yarısıyla karıştır; lor dağılıyorsa birkaç damla su kat.",
-    "Islak elle sekiz küçük top yap. Dördünü pul bibere, dördünü kalan dereotuna bula.",
-    "Hindi füme dilimlerini gevşek rulo yap. Domatesi ve salatalığı kalın dilimle.",
-    "İki tabağa hindi rulolarını, lor toplarını, sebzeleri ve zeytini paylaştır.",
-    "Çavdar ekmeğini dilimle, yanına koy. Hindi füme ve zeytin tuzlu olduğu için sebzelere tuz gerekmez."
+    "Dereotunu kıy: {dereotu:4} dereotu lorun içine, {dereotu:4} dereotu topların dışına girecek. Hepsini yıka, kâğıt havluyla kurula, kalın saplarını ayır ve çok ince kıy. Islak ot topların dışına topak topak yapışır. İkiye ayır.",
+    "Loru yoğur: {lor} loru dolaptan çıkar, bir kâsede çatalla 1 dakika ez. Dereotunun yarısını ekle, karıştır. Avucunda sık; tek parça kalıyorsa hazırdır. Dağılıyorsa {su:5} su ekleyip yeniden ez. Lor tuzsuzsa bir tutam tuz at, tuzluysa atma.",
+    "Top yap: Harcı kâsenin içinde kaşıkla sekiz eş parçaya ayır. Elini ıslat, her parçayı önce avucunda sık, sonra bastırmadan yuvarla. 3 cm çapında toplar olur. Kuru elle yuvarlarsan lor eline yapışır, top çatlar.",
+    "Dışını kapla: {pul-biber} pul biberi bir tabağa, kalan dereotunu başka bir tabağa yay. Dört topu dereotunda yuvarla. Öteki dört topu pul biberde yalnız bir kez çevir; kalın kaplanırsa acısı loru bastırır. Fümeyi ve sebzeyi hazırlarken dolapta tut, sıkılaşsınlar.",
+    "Sebzeleri dilimle: {domates} domatesi yıka, sapının göbeğini çıkar, 1 cm kalınlığında dilimle. {salatalik} salatalığı yıka, yarım santimlik halkalar kes. Kâğıt havlunun üstünde 2 dakika dursunlar, ekmek ıslanmasın.",
+    "Fümeyi sar: {hindi-fume} hindi fümeyi dolaptan şimdi çıkar. Pişmiş üründür, soğuk yenir. Her dilimi kısa kenarından gevşekçe yuvarla, birleşme yerini alta getir. Sıkı sarma, gevşek rulo ağızda daha yumuşak gelir.",
+    "Tabağı kur: Tabakların bir yanına hindi rulolarını, ortasına kişi başı ikisi otlu ikisi biberli dört lor topunu, çevresine sebzeleri ve {zeytin} zeytini koy. {cavdar-ekmegi} çavdar ekmeğini dilimleyip kenara diz. Sebzelere tuz atma, füme ve zeytin tuzludur. Lor topunu ekmeğe ezip üstüne domates koyarak ye."
+  ],
+  "puf": [
+    "Toplar dağılıyorsa lor kuru ya da az ezilmiştir. 1 tatlı kaşığı su daha ekle, çatalla yeniden ez; kremleşen lor kendini tutar.",
+    "Lor çok suluysa top yayılır. Önce süzgeçte 10 dakika beklet ya da kâğıt havluya sarıp hafifçe sık.",
+    "Topları akşamdan yapabilirsin: kapaklı kapta, tek sıra, dolapta 1 gün durur. Sabah yalnız sebzeyi kesip tabağı kurarsın.",
+    "Açılmış hindi fümeyi sıkıca kapatıp dolapta tut, 2–3 gün içinde bitir. Yüzeyi yapışkanlaştıysa ya da ekşi kokuyorsa at."
   ]
 }

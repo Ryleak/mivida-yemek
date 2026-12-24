@@ -1,9 +1,10 @@
 {
   "ad": "Havuçlu mercimek çorbası",
   "ozet": "Kavurmadan, tek tencere.",
-  "sure": 25,
+  "sure": 27,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kirmizi-mercimek",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği su berraklaşana kadar yıka.",
-    "Soğanı ve havucu küçük doğra. Tencerede yağda orta ateşte 5 dakika çevir.",
-    "Kimyonu ekle, 30 saniye kokusu çıkana kadar karıştır.",
-    "Mercimeği ve 1 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte 20 dakika, mercimek dağılana kadar pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek. Tuzla, çok koyuysa sıcak su ekle.",
-    "Limon sıkıp ye; istersen pul biberli yağ gezdir."
+    "Suyu ve sebzeyi hazırla: Su ısıtıcıda 1,3 litre su kaynat. O sırada {havuc} havucu soy, uzunlamasına ikiye böl, yarım santimden ince yarım ay kes. {sogan} soğanı irice doğra. Sonunda hepsi ezilecek, biçimi değil inceliği önemli: kalın havuç mercimekten 10 dakika geç yumuşar.",
+    "Mercimeği yıka: {kirmizi-mercimek} kırmızı mercimeği ince telli süzgece koy, soğuk suyun altında elinle karıştırarak su berraklaşana kadar yıka. Islatmak gerekmez. Yıkamazsan nişastası köpürüp tencereyi taşırır.",
+    "Kimyonu yağda aç: 3 litrelik kalın tabanlı tencerede {zeytinyagi} zeytinyağını orta ateşte 1 dakika ısıt. {kimyon} kimyonu at, 20–30 saniye karıştır. Kokusu yükselir yükselmez sonraki adıma geç, kimyon çabuk yanar.",
+    "Hepsini tencereye al: Mercimeği, havucu ve soğanı koy, {su:1200} kaynar suyu üstüne dök. Soğanı ayrıca kavurmana gerek yok. Ateşi yükselt; 2 dakikada kaynar. Üstte toplanan beyaz köpüğü kaşıkla al.",
+    "Kısık ateşte pişir: Ateşi kıs, kapağı bir parmak aralık bırak. 16–18 dakika hafifçe fokurdasın, iki üç kez dibini karıştır. Mercimek dağılmış olmalı, havuç kaşığın kenarıyla bastırınca ezilmeli. Havuç diriyse 3–4 dakika daha tut.",
+    "Pürüzsüzleştir: Ocağı kapat, fokurdama dursun. El blenderının ucunu dibe kadar daldır, sonra çalıştır; ucu yüzeye çıkarsa sıcak çorba sıçrar. 1 dakika çek. {tuz:8} tuzu ekle, karıştır.",
+    "Kıvamını ayarla: Çorba kaşıktan ince bir ip gibi akmalı. Koyuysa {su:100} kaynar suyu azar azar kat, suluysa kapağı açık 3–4 dakika daha kaynat. Tadına bak, 1 dakika dinlendirip dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Tuzu sona bırak: baştan tuzlanan çorba kaynadıkça koyulaşır ve tuzu fazla gelir.",
+    "Blender yoksa çorbayı ince süzgeçten kaşığın sırtıyla bastırarak geçir. Çırpma teliyle ezersen taneli kalır, o da olur.",
+    "Mercimek dibe çöker ve tutar. Dibi tuttuysa kazıma; üstteki çorbayı başka tencereye aktar, yanık tadı geçmez.",
+    "Dolapta kapaklı kapta 3 gün durur ve muhallebi gibi koyulaşır. Yarım bardak sıcak suyla açıp karıştırarak kaynama noktasına getir."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Hindili pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle hindi.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; hindiyi ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı ov: Eldiven tak, {pancar} pancarı soy, rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla karıştırıp kâsede beklet. Hindi pişene kadar geçen 10–12 dakikada yumuşar ve kendi sosunu bırakır.",
+    "Rokayı ve elmayı hazırla: {roka} rokayı yıka, kâğıt havluda kurut. {elma} elmayı kabuğuyla kibrit çöpü gibi ince çubuklara kes. {ceviz} cevizi iri kır. Çiğ ete dokunmadan önce bunları bitir ki tahtayı arada yıkamak zorunda kalma.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında, parmak boyunda şeritler kes. Hepsi eş kalınlıkta olsun; hindi çok yağsızdır, ince uçlar kalınlar pişerken kurur.",
+    "Yağla ov: Şeritleri bir kapta {zeytinyagi:2} zeytinyağı, {kekik} kekik ve {tuz:1.5} tuzla ov. Bekletmen gerekmez, tava ısınana kadar geçen süre yeter. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24–26 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 1–2 dakika ısıt. Bir damla su cızırdayınca {zeytinyagi:4} zeytinyağını koy, tabana yay. Yağ 20 saniyede dalgalanır; duman çıkarsa tavayı ateşten çek.",
+    "Hindiyi pişir: Şeritleri aralıklı diz, 3 dakika oynatma. Altları altın rengi olunca tek tek çevir, 2–3 dakika daha pişir. En kalın şeridi ortadan kes: içi bembeyaz, akan suyu berrak olmalı (74 °C). Pembelik varsa 1 dakika daha tut, fazlası etin suyunu bitirir.",
+    "Toz biberi ekle: Ocağı kapat. {kirmizi-toz-biber} kırmızı toz biberi serp, tavanın kalan sıcağında 20–30 saniye çevir; yağ kızarır, her parçayı kaplar. Hindiyi tabağa al, 2 dakika beklet.",
+    "Kâseyi kur: Rokayı ve pancarı kâsenin iki yarısına koy. Hindiyi ortaya al, tavada kalan kırmızı yağı rokanın üstüne gezdir. Elmayı ve cevizi serp. Yerken karıştır; ılık et, serin pancarla birlikte gelsin."
+  ],
+  "puf": [
+    "Hindi göğsü tavuktan daha yağsızdır ve 1 dakikada kurur. İlk parça pişti görününce hepsini kontrol et, ince olanları önce al.",
+    "Et tavada beyazlayıp kızarmıyorsa ya ıslaktır ya da tava doludur. Yarısını çıkar, suyu çekilsin, sonra geri koy.",
+    "Kuruyan hindi nar ekşili pancarla kurtulur. İnce dilimleyip pancarın suyuna karıştır, 2 dakika bekletip öyle ye.",
+    "Saklama: Hindi ayrı kapta dolapta 3 gün durur. Soğuk da yenir; ısıtacaksan ılık bırakma, dumanı tütene kadar ısıt."
   ]
 }

@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Kapya biberi çok ince kıy, suyunu avucunda iyice sık.",
-    "İki kıymayı biber, isot, pul biber ve tuzla 3 dakika, yapışkan olana kadar yoğur.",
-    "Islak elle 6 yassı uzun şiş biçimi ver, tel ızgaraya diz, altına tepsi koy.",
-    "6 dakika pişir, çevir, 6 dakika daha tut. Kesince içi pembe olmamalı.",
-    "Soğanı ince dilimle, sumak ve maydanozla ov. Lavaşı fırında 1 dakika ısıt, şişleri soğanla içine koy."
+    "Fırını ısıt: Fırını alt-üst ayarda 230 dereceye getir (fanlıda 210), 12 dakika ısınsın. Rafı ortanın bir üstüne tak. Geniş tepsiye {su:100} su koy, tel ızgarayı üstüne oturt; damlayan yağ suya düşer, yanıp duman çıkarmaz.",
+    "Biberin suyunu sık: {kapya-biber} kapya biberi yıka, çekirdeklerini al. Bıçakla 2 milimetrelik parçalara kıy ya da robotta çek. Avucuna al, damla gelmeyene kadar sık. Sulu biber harcı gevşetir, şişler fırında dağılır.",
+    "Harcı yoğur: {kuzu-kiyma} kuzu kıymayı ve {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar; soğukken yağı erimez, harç daha iyi tutar. Biberi, {isot} isotu, {pul-biber-aci} acı pul biberi ve {tuz:4} tuzu ekle. Avucunla bastırarak 3–4 dakika yoğur. Harç yapışkanlaşıp kaptan tek parça ayrılınca hazırdır.",
+    "Şiş biçimi ver: Harcı 6 eşit parçaya böl. Elini soğuk suyla ıslat, her parçayı 12 cm uzunluğunda, 3 cm eninde, 1,5 cm kalınlığında yassı bir şiş yap. Üstüne parmağınla enine birkaç oluk bas; fırında kabarmaz. Tel ızgaraya aralıklı diz. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Şişleri pişir: Tepsiyi üstündeki telle birlikte fırına ver, 7 dakika pişir. Üstleri renk alır, şişler telden kendiliğinden ayrılır; yapışıyorsa 1 dakika daha bekle. Maşayla çevir, 5–6 dakika daha pişir. İki yüzde de koyu kahverengi benekler olmalı.",
+    "Sumaklı soğanı yap: Şişler pişerken {sogan} soğanı kâğıt inceliğinde yarım ay doğra. {tuz:0.5} tuzla 30 saniye ov, acı suyunu avucunda sık. {maydanoz} maydanozu yıkayıp kurula, ince kıy. İkisini {sumak} sumakla karıştır.",
+    "Kontrol et, sar: Bir şişi ortadan kes; içinde pembelik kalmamalı, suyu berrak akmalı (71 °C). Pembeyse 2 dakika daha tut. Şişleri tabağa al, 2 dakika dinlensin. Bu sırada fırını kapat, {lavas} lavaşı sıcak rafa 1 dakika koy; yalnız yumuşasın, kıtırlaşırsa katlarken kırılır. Şişleri ve soğanı lavaşlara paylaştırıp sar."
+  ],
+  "puf": [
+    "Kuzu kıymanın yağı şişin suyunu tutar. İki kıymayı da yağsız alırsan şiş kurur ve ufalanır.",
+    "Çubuk gerekmez. Metal şişin varsa harcı onun üstüne sıvayabilirsin; metal ısıyı içeri taşır, bu yüzden pişip pişmediğine 2 dakika erken bak.",
+    "Harç elinde dağılıyorsa biberin suyu kalmıştır. Üstünü kapatıp dolapta 15 dakika beklet, sonra 1 dakika daha yoğur.",
+    "Saklama: Pişen şişler kapaklı kapta dolapta 3 gün durur. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt. Soğanı ayrı kapta tut; suyunu salıp eti ıslatır."
   ]
 }

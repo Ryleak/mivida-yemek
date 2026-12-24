@@ -1,7 +1,7 @@
 {
   "ad": "Fırın ızgarasında kekikli pirzola",
   "ozet": "Patatessiz, çabuk olanı.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırının ızgarasını en yüksek ayarda ısıt. Pirzolaları kurula, yağ, ezilmiş sarımsak, kekik ve tuzla ov.",
-    "Pirzolaları, domates dilimlerini ve çarlistonu tel ızgaraya diz, altına tepsi koy.",
-    "Üstten ikinci rafta 5 dakika pişir, çevir, 4-5 dakika daha tut. İyi pişmiş istersen 2 dakika ekle.",
-    "Limon suyunu sık, 3 dakika dinlendirip ye."
+    "Eti çıkar: {pirzola} pirzolayı pişirmeden 20–30 dakika önce dolaptan çıkar. Kâğıt havluyla kurula, kemik kenarında kalan talaşı sil. Kenardaki yağ şeridine 2 cm arayla çizik at; çizilmeyen yağ büzülüp pirzolayı kıvırır.",
+    "Izgarayı ısıt: Tel ızgarayı üstten ikinci rafa, altına kenarlı bir tepsi koy; tepsiye {su:200} su dök. Damlayan yağ suya düşer, tütmez. Fırının ızgara ayarını (yalnız üst ısıtıcı) en yükseğe aç, 10 dakika ısıt. Izgara ayarı yoksa alt-üst 250 derecede çalıştır, her yüze 1–2 dakika ekle.",
+    "Pirzolayı ov: {sarimsak} sarımsağı ez, {zeytinyagi:4} zeytinyağı, {kekik} kekik, {tuz:4} tuz ve {karabiber:1} karabiberle karıştır. Pirzolaların iki yüzüne sür. Sarımsağın iri parçası kalmasın, ızgara altında yanıp acılaşır.",
+    "Sebzeyi hazırla: {domates} domatesi yıka, kurula, 1,5 cm kalınlığında dilimle; ince dilim telden düşer. {carliston} çarliston biberi yıka, kurula, bütün bırak, çatalla iki yerinden del ki patlamasın. İkisine de {zeytinyagi:2} zeytinyağını sür, {tuz:1} tuz serp.",
+    "Tele diz: Tel ızgarayı eldivenle çıkar. Pirzolaları ortaya, aralarında 1 cm boşlukla diz; ısı en çok ortada olur. Domatesi ve biberi kenarlara koy. Teli tepsinin üstündeki yerine sür.",
+    "İlk yüzü pişir: 5 dakika pişir. Yağ şeridi kabarıp kızarır, etin yüzü kahverengileşir. Isıtıcıya çok yakınsa ve kenarı kararıyorsa bir raf aşağı al.",
+    "Çevir, tamamla: Pirzolaları ve biberleri maşayla çevir, domatese dokunma, dağılır. 4–5 dakika daha tut; ortası pembe olur. İyi pişmiş için 2 dakika ekle. En kalın yer kemikten uzakta 63 °C olmalı, bastırınca et yaylanmalı.",
+    "Limonla, dinlendir: Pirzolaları tabağa al, {limon-suyu} limon suyunu üstüne gezdir, 3 dakika beklet. Limon salınan suyla karışıp sos olur. Domatesi ve biberi yanına koy, tabaktaki suyu kaşıkla etin üstüne dök."
+  ],
+  "puf": [
+    "Limonu pişmeden önce sürme. Asit etin yüzünü ağartır, ıslattığı için de kızarmayı geciktirir.",
+    "Pirzolalar farklı kalınlıktaysa kalınları ortaya, inceleri kenara diz ve inceleri 1–2 dakika önce al.",
+    "Tepsideki suyu sakın boş bırakma. Kuzu yağı kızgın metale damlarsa mutfak dumanla dolar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada 1 kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

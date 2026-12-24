@@ -29,11 +29,18 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla iki yüzüne bastırarak kurula.",
-    "Patatesi parmak doğra, soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Patatesi yağın yarısı ve tuzla harmanla, 195 derecede 14 dakika pişir, yarısında salla.",
-    "Balığı kalan yağla ov, galeta unu, toz biber ve tuz karışımına bula.",
-    "Patatesin yanına ekle, 11 dakika daha pişir; balığı çevirme.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyorsa hazır. Limonla ye."
+    "Patatesi doğra: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. {patates} patatesi soy, 1 cm kalınlığında çubuklar kes. Soğuk suda bir iki kez çalkala, süz, temiz bir bezle kurula. Kalın ve ince çubuk karışırsa inceler yanarken kalınlar sert kalır.",
+    "Patatesi önden pişir: Çubukları {zeytinyagi:5} zeytinyağı ve {tuz:3} tuzla karıştır, sepete yay. 200 derecede 14 dakika pişir. 5. ve 10. dakikada sepeti sertçe salla ki alttakiler üste çıksın. Süre bitince kenarları sararmış, içi yumuşamış olmalı.",
+    "Mezgiti hazırla: Bu sırada {mezgit} mezgit filetosunu dolaptan çıkar, yıkama. Donuksa bir gece önceden dolapta çözdür. İki yüzünü kâğıt havluyla kurula, avuç içi kadar parçalara böl. {tuz:3} tuzu serp ve 2 dakika bırak; yüzeyi hafif nemlenir, kaplama bu neme tutunur.",
+    "Kaplamayı karıştır: Geniş bir tabakta {galeta-unu} galeta ununu, {kirmizi-toz-biber} kırmızı toz biberi ve {zeytinyagi:5} zeytinyağını parmaklarınla ov. Islak kum gibi olmalı. Yağı galetanın içine katınca hem kızarır hem fanda uçmaz.",
+    "Balığı kapla: Her parçayı galetaya yatır, üstüne avucunla bastır. Çoğu üst yüzde ve yanlarda kalsın; alt yüz sepette zaten yumuşar. Tabağı, tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "Balığı pişir, patatesi geri koy: Patatesi bir tabağa al; ikisi birden tek kat sığmaz, üst üste gelen balık haşlanır. Isıyı 190 dereceye indir, balığı kaplamalı yüzü üstte, tek kat diz. 7 dakika pişir, çevirme. Patatesi balığın çevresine dağıt, 3 dakika daha pişir; hem ısınır hem kenarı yeniden çıtırlaşır.",
+    "Kontrol et, tabağa al: Kaplama altın rengi ve kuru olmalı. En kalın parçayı çatalla arala; mat beyaz, yaprak yaprak ayrılıyorsa hazırdır (63 °C). Değilse 2 dakika daha tut. Balığı geniş spatulayla al, 1 dakika bekle ki kaplama otursun, patatesle ye."
+  ],
+  "puf": [
+    "Kaplama dökülüyorsa balık fazla ıslaktı ya da bastırılmadı. Başka bağlayıcı gerekmez; tuzun çıkardığı nem yapıştırıcı yerine geçer.",
+    "Kaplamalı balığı pişmeden bekletme. Galeta nemi çeker, hamur gibi olur; son dakikada kapla.",
+    "Patatesi sepette yarıdan yükseğe yığma. Yığılan patates sallansa da ortada haşlanır; çoksa iki seferde pişir.",
+    "Saklama: Artanı kapaklı kapta dolapta 2 gün tut. 180 derecede 5 dakikada kaplaması yeniden kurur, mikrodalgada yumuşar."
   ]
 }

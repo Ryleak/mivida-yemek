@@ -1,9 +1,10 @@
 {
   "ad": "Karabuğday patlağı barı",
-  "ozet": "Pişmeyen bar.",
-  "sure": 20,
+  "ozet": "Pişmeyen bar; dolapta 1 saat sertleşir.",
+  "sure": 15,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "karabugday-patlagi",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Küçük bir kalıba ya da kaba pişirme kâğıdı ser.",
-    "Bal ve fıstık ezmesini küçük tencerede kısık ateşte, karıştırarak 1-2 dakika akışkan olana kadar ısıt; kaynatma.",
-    "Ocaktan al. Patlakları elinle ufalayıp ekle, kuru üzümü kat, karıştır.",
-    "Kalıba dök, kaşığın arkasıyla sıkıca bastır; sıkı bastırırsan dağılmaz.",
-    "Dolapta 1 saat sertleştir, 6 bar halinde kes. Dolapta kapalı kapta 1 hafta durur."
+    "Kalıbı hazırla: Barlar kesilmeden önce dolapta 1 saat sertleşir, yemekten en az 1 saat 15 dakika önce başla. Yaklaşık 20 x 10 cm'lik dikdörtgen bir kalıba ya da saklama kabına pişirme kâğıdı ser. Kâğıdın uçları iki yandan taşsın; barı o uçlardan tutup çıkaracaksın.",
+    "Patlağı ufala: {karabugday-patlagi} karabuğday patlağını geniş bir kâsede elinle 1–2 cm'lik parçalara kır. Toz hâline getirme, çıtırlık gider. Dipte biriken ince toz sorun değil, balı tutar. {kuru-uzum} kuru üzümün yapışan tanelerini ayırıp kâseye ekle.",
+    "Bal karışımını ısıt: {bal} balı ve {fistik-ezmesi} fıstık ezmesini küçük tencereye koy. Kısık ateşte 1–2 dakika, kaşıkla karıştır. Tek renk, parlak ve kaşıktan ip gibi akan bir sos olunca ocaktan al. Kaynatma; bal sertleşir, bar dişe yapışır.",
+    "Hemen karıştır: Sıcak sosu patlağın üstüne gezdir. Kaşıkla dipten üste 1 dakika çevir, sos değmemiş kuru parça kalmasın. Sos soğudukça katılaşır, bu işi bekletme. Koyulaştıysa tencereyi 20 saniye yeniden ısıt.",
+    "Sıkıca bastır: Karışımı kalıba boşalt, önce köşelere it. Üstüne pişirme kâğıdı koy, düz tabanlı bir bardakla bütün gücünle bastır. Kalınlığı 2 cm'e inmeli, arada boşluk görünmemeli. Bar bu baskıyla bir arada durur; gevşek bırakılan bar kesilirken dağılır.",
+    "Dolapta sertleştir: Kalıbın üstünü kapat, buzdolabında 1 saat tut. Parmağınla bastırınca çökmüyorsa hazırdır. Acelen varsa dondurucuda 25 dakika da olur.",
+    "Kes ve sun: Kâğıdın uçlarından çekip bloğu tahtaya al. Keskin, ağır bir bıçağı testere gibi sürtmeden tek hareketle yukarıdan bastır, 6 bara böl. Bıçak yapışırsa sıcak suya tutup kurula. Dolaptan çıkınca hemen ye, sıcak yerde yumuşar."
+  ],
+  "puf": [
+    "Bar dağılıyorsa gevşek bastırılmıştır. Parçaları kalıba geri koy, avucunla ılıt, yeniden sıkıştırıp 30 dakika daha soğut.",
+    "Fıstık ezmesinin kavanozunu önce dipten karıştır. Yalnız üstteki yağı alırsan bar yağlı olur ve tutmaz.",
+    "İçinde bal ve fıstık var: bir yaşından küçük bebeğe ve fıstık alerjisi olana verilmez.",
+    "Saklama: Aralarına kâğıt koyup kapaklı kapta dolapta 1 hafta tut. Açıkta kalan patlak nem çeker, çıtırlığını yitirir."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Mezgitli renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı mezgit.",
-  "sure": 25,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "airfryer",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Balığı pişirme kâğıdı serili sepete koy, 180 °C’de 8-10 dakika pişir. Çevirme, dağılır. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; mezgidi en üste koy. Elinle katlayıp ye."
+    "Mezgidi kurula: {mezgit} mezgit filetosu donuksa geceden dolaba indir, süzgeçli kapta çözülsün; bu süre tarife girmez. Yıkama. İki kat kâğıt havlunun arasında bastır, havlu ıslanınca yenisiyle yinele. Kılçık varsa çek, 3–4 cm genişliğinde parmak dilimler kes ve dolapta tut.",
+    "Lahanayı yumuşat: Elini, bıçağı ve tahtayı sıcak, köpüklü suyla yıka. {kirmizi-lahana} kırmızı lahanayı tel tel kıy, {limon-suyu:9} limon suyu ve {tuz:0.5} tuzla 1 dakika ovup beklet. Mezgit yumuşak bir balıktır, tacoya çıtırı lahana verecek; bu yüzden onu fazla ezme.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Sıcak sepete giren ıslak balık bile hemen kabuk bağlamaya başlar; soğuk sepette suyunu salıp haşlanır.",
+    "Balığı baharatla: Dilimleri bir tabakta {zeytinyagi} zeytinyağıyla kapla, {tuz:1.5} tuzu ve {karabiber} karabiberi serp. Yağı parmak uçlarınla yay, hiçbir yüzü kuru kalmasın; kuru kalan yer pişerken sertleşir. Elini yıka.",
+    "Mezgidi pişir: Sepete pişirme kâğıdı koy, dilimleri aralıklı diz ki kâğıt da uçmasın. 190 derecede 7–9 dakika, çevirmeden pişir. Üstü matlaşıp kenarları açık altın rengi olur. Bir dilimi ortadan ayır; saydam yer kalmamalı, eti yaprak yaprak açılmalı (63 °C).",
+    "Marulu ve mısırı hazırla: Balık pişerken {marul} marulun kıvrık iç yapraklarından 4–5 tane ayır, yıka, kâğıt havluda iki yüzünü de kurula. {misir-konserve} konserve mısırı durula, süz.",
+    "Sosu karıştır: {avokado} avokadoyu ez, {yogurt} yoğurdu, {limon-suyu:9} limon suyunu ve {tuz:0.5} tuzu ekle, kaşıkla çırp. Koyu kalsın; mezgit de su bırakacağı için ince sos yaprağın dibinden damlar.",
+    "Tacoları doldur: Balığı sepetten kâğıdıyla birlikte çek, 1 dakika beklet; altında su biriktiyse dök. Yapraklara sosu sür, sıkılmış lahanayı ve mısırı koy, her birine bir iki dilim mezgit yatır. Katlayıp hemen ye."
+  ],
+  "puf": [
+    "Mezgit sepetten sulu çıkıyorsa iyi kurulanmamıştır. Kâğıdı değiştir, 200 derecede 2 dakika daha tut, yüzeyi kurur.",
+    "Dilimleri maşayla tutma, kırılır. Altına ince bir spatula sok ya da kâğıdı tabağa kaydır.",
+    "Çözülen mezgidi yeniden dondurma. O gün pişiremeyeceksen paketi hiç açmadan dondurucuda bırak.",
+    "Saklama: Kalan balık kapaklı kapta dolapta 1 gün durur. Airfryer'da 180 derecede 3–4 dakikada, dumanı tütene kadar ısınır."
   ]
 }

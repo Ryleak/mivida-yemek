@@ -1,7 +1,7 @@
 {
   "ad": "Limonlu tereyağlı ince tavuk",
-  "ozet": "Dövülmüş göğüs, dört dakikada pişer.",
-  "sure": 14,
+  "ozet": "Dövülmüş göğüs, limonlu tereyağı sosuyla.",
+  "sure": 18,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Göğsü yatay ikiye böl, streç arasında yarım santime kadar döv. Kurula, tuzla, incecik una bula.",
-    "Tavada yağı yüksek ateşte ısıt, tavukları her yüzü 2-3 dakika kızart, tabağa al. Kesince içi beyaz olmalı.",
-    "Ateşi kıs, tereyağını ve ezilmiş sarımsağı 30 saniye çevir. Limon suyu ve 3 kaşık su ekle, dibini kazı.",
-    "Tavuğu geri koy, 1 dakika sosla çevir, maydanoz serp."
+    "Göğsü ikiye aç: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Göğsü tahtaya yatır, elini üstüne düz koy, bıçağı tahtaya paralel tutup kalınlığını ikiye böl. Dört ince parça elde edeceksin.",
+    "Döv: Parçaları iki kat streç arasına koy. Küçük bir tencerenin tabanıyla ortadan kenara vur, yarım santim kalınlığa indir. Sert değil, kısa kısa vur; et yırtılırsa ince yer kurur.",
+    "Tuzla, una bula: Parçaları yeniden kurula, iki yüzüne {tuz:3} tuzu serp. {un} unu geniş bir tabağa yay, eti bastırıp çevir, sonra kenarından tutup silkele. İnce bir toz tabakası yeter; fazlası tavada yanar. Unlu et beklemez, hamurlaşır. Tahtayı ve elini sıcak, köpüklü suyla yıka.",
+    "İlk ikisini kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını yay, ateşi orta-yükseğe çıkar. İki parçayı koy, 2 dakika dokunma. Altı altın rengi olunca çevir, 1–2 dakika daha pişir, tabağa al.",
+    "Öbür ikisini kızart: {zeytinyagi:3} zeytinyağını yay, kalan iki parçayı aynı biçimde pişir. Bu arada {sarimsak} sarımsağı ez, {maydanoz} maydanozu ince kıy. En kalın parçayı kes; içi beyaz, suyu berrak olmalı (74 °C). İnce et hızlı pişer, 1 dakika fazlası bile kurutur.",
+    "Limonlu sosu yap: Ateşi kısığa indir. {tereyagi} tereyağını erit, sarımsağı ekle, 30 saniye çevir; sararmasın. {limon-suyu} limon suyunu ve {su:45} sıcak suyu dök, dibe yapışan unlu tortuyu tahta kaşıkla kazı. 1 dakika kaynat, un sosu hafifçe koyulaştırır.",
+    "Tavuğu sosla çevir: Tavuğu tabakta biriken suyuyla geri koy, 1 dakika, iki yüzünü de sosa bulayarak ısıt. Sos ince ama parlak olmalı; çok koyuysa 1–2 kaşık sıcak su kat. Tadına bak, tuzu eksikse bir tutam at.",
+    "Tabağa al: Her tabağa iki parça koy, sosu kaşıkla üstüne gezdir, maydanozu serp. İnce et çabuk soğur, bekletmeden ye."
+  ],
+  "puf": [
+    "Dört parçayı birden sığdırmaya çalışma. Üst üste binen unlu et buharda kalır, kaplaması soyulur.",
+    "Tereyağını kızartmada kullanma, yüksek ateşte kararır. Yalnız sosa girince limonun ekşisini yumuşatır.",
+    "Sos ayrılıp yağı üstte yüzerse ocaktan al, 1 kaşık soğuk su ekleyip tavayı salla; yeniden birleşir.",
+    "Saklama: Kapaklı kapta sosuyla dolapta 3 gün durur. Kısık ateşte 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kahvaltı tabağı",
   "ozet": "Klasik serpme.",
-  "sure": 10,
+  "sure": 14,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "beyaz-peynir",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Yumurtayı kaynayan suya koy, 10 dakika haşla, soğuk suya al.",
-    "Bu arada domatesi ve salatalığı dilimle.",
-    "Ekmeği tost makinesinde ya da kuru tavada 2 dakika kızart.",
-    "Yumurtayı soy, ikiye böl, tuz ve karabiber serp.",
-    "Peynir, zeytin, sebze, yumurta ve ekmeği tabağa diz."
+    "Suyu kaynat: Su ısıtıcıda {su:700} su kaynat, küçük bir tencereye boşalt ve yüksek ateşe koy; hemen yeniden fokurdar. {beyaz-peynir} beyaz peyniri ve {zeytin} zeytini dolaptan çıkar. Yumurta haşlanırken soğukları geçer, tadı daha belirgin olur.",
+    "Yumurtayı haşla: {yumurta} yumurtayı dolaptan çıkar, kaşıkla suyun dibine yavaşça bırak; yukarıdan atarsan çatlar. Ateşi ortaya al, sayacı kur. 8 dakikada akı sert, sarısının ortası yumuşak olur. Tam katı istersen 10–11 dakika tut. Küçük çocuk, hamile ya da yaşlı yiyecekse katı haşla.",
+    "Sebzeyi dilimle: Bu sırada {domates} domatesi ve {salatalik} salatalığı yıka, kurula. Domatesin sap yerini çıkar, 1 cm kalınlığında yarım ay kes. Salatalığın uçlarını at, tadına bak; acıysa kabuğunu soy. Yarım santimlik yuvarlaklar yap. Tuzlama, tabakta su bırakır.",
+    "Peyniri hazırla: Beyaz peyniri 1 cm kalınlığında dilimle. Çok tuzluysa soğuk suda 5 dakika beklet, çıkarıp kâğıt havluyla kurula. Zeytini süzgeçte bir kez durula, süzülsün; salamurası ekmeği ıslatmasın.",
+    "Yumurtayı soğut: Süre dolunca yumurtayı kevgirle al, soğuk su dolu kâseye koy, 2 dakika beklet. Soğuk su pişmeyi durdurur; bırakmazsan sarı katılaşır, çevresi yeşile döner. Kabuk da zardan ayrılır.",
+    "Ekmeği kızart: Yumurta soğurken {tam-bugday-ekmegi} tam buğday ekmeğini kuru bir tavada, orta ateşte her yüzü 1 dakika kızart ya da ekmek kızartma makinesine koy. Dışı çıtırdasın, içi yumuşak kalsın. En sona bırak; önceden kızaran ekmek tabağa gelene kadar sertleşir.",
+    "Soy ve diz: Yumurtanın geniş ucunu tezgâha vur, akan suyun altında soy, boyuna ikiye böl. {tuz:0.3} tuz ve {karabiber:0.2} karabiber serp. Domatesi ve salatalığı tabağın bir yanına, peyniri ve zeytini öbür yanına koy. Yumurtayı ortaya, sıcak ekmeği kenara yerleştir; domatesin suyu ekmeğe değmesin."
+  ],
+  "puf": [
+    "Yumurta suda çatladıysa bırak pişsin. Suya bir çay kaşığı tuz atarsan sızan ak hemen katılaşır, içi boşalmaz.",
+    "Çok taze yumurtanın kabuğu zor soyulur. Birkaç günlük olanını haşlamaya ayır, soyarken geniş uçtaki hava boşluğundan başla.",
+    "Peynir de zeytin de tuzludur; tabağa ayrıca tuz serpme. Yumurtanın bir tutam tuzu bütün tabağa yeter.",
+    "Birkaç günlük yumurtayı birden haşlayabilirsin. Kabuğuyla dolapta 2 gün durur, sabahları tabak 5 dakikada hazırlanır."
   ]
 }

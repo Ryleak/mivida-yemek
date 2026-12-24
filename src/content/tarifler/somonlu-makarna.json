@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "somon",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; bir çay bardağı suyunu ayır, süz.",
-    "Somonun derisini ve kılçıklarını al, 2 cm'lik küpler doğra.",
-    "Tavayı orta-yüksek ateşte ısıt, birkaç damla yağla somonu 6 dakika, her yanı mat olana kadar çevir.",
-    "Krema, limon suyu, tuz ve 2 kaşık haşlama suyunu ekle, 1 dakika hafif kaynat.",
-    "Makarnayı ekle, karıştır. Dereotunu kıyıp serp, hemen ye."
+    "Suyu kaynat: {su:1600} suyu ısıtıcıda kaynatıp büyük tencereye al, kapağını kapatıp yüksek ateşte fokurdamaya bırak. {dereotu} dereotunun kalın saplarını at, yapraklarını kıy. {krema} kremayı dolaptan çıkar; ılıyan krema sosta daha kolay açılır.",
+    "Somonu hazırla: {somon} somonu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Derisi altta kalacak biçimde yatır, bıçağı deriyle etin arasına yatık sok, deriyi çekerek ayır. Parmağını etin ortasında gezdir, eline gelen kılçığı cımbızla çek. 2 cm'lik küp doğra; irisinin ortası bu sürede çiğ kalır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Makarnayı haşla: Fokurdayan suya {tuz:16} tuzu ve {makarna} makarnayı at, ilk dakika karıştır. Paketteki süreden 1 dakika erken al. Süzmeden önce yarım su bardağı haşlama suyunu ayır; kremayı açacak olan budur.",
+    "Somonu pişir: Makarnanın bitmesine 7 dakika kala 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Yağ koyma, somonun kendi yağı yeter. Küpleri aralıklı diz, {tuz:1} tuz serp, 2 dakika dokunma. Altı altın rengi olunca çevir, 1,5–2 dakika daha pişir. Dışı mat, çatalla yaprak yaprak ayrılır olmalı (63 °C). Tabağa al.",
+    "Sosu kur: Ateşi kısığa indir. Kremayı ve ayırdığın sudan 4 kaşığı tavaya dök, dipteki tortuyu kazı. 1 dakika, kenarlarında küçük kabarcıklar çıkana kadar karıştır; fokurdatma. {karabiber:1} karabiberi ekle.",
+    "Makarnayı kat: Süzülen makarnayı sosa koy, orta ateşte 1 dakika çevir. Sos makarnaya yapışmalı, dipte göl gibi durmamalı. Koyuysa birer kaşık haşlama suyu ekle; suluysa yarım dakika daha çevir.",
+    "Limonla bitir: Ocağı kapat. {limon-suyu} limon suyunu ve dereotunu ekle, karıştır. Somonu üstüne koy, kaşıkla alttan bir iki kez kaldır; hızlı karıştırırsan küpler ufalanır. Hemen iki tabağa böl, krema bekledikçe katılaşır."
+  ],
+  "puf": [
+    "Limon suyunu ocak kapanmadan koyma. Kaynayan kremaya giren ekşi, sosu kesip pütürlü yapar.",
+    "Küplerden beyaz, pıhtı gibi bir şey sızıyorsa somon fazla pişiyordur. Zararsızdır ama hemen tabağa al, yoksa kurur.",
+    "Derisini ayırmak zor geldiyse somonu derisi altta bütün pişir, sonra çatalla iri parçalara böl; deri tavada kalır.",
+    "Saklama: Dolapta 1 gün durur. Kısık ateşte birkaç kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

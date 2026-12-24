@@ -1,9 +1,10 @@
 {
   "ad": "Nohutlu semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve nohut.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Nohudu üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Makarnayı başlat: {su:600} suyu ısıtıcıda kaynat, tencereye al, {tuz:6} tuzla yeniden fokurdat. {tam-bugday-makarna} tam buğday makarnayı ekle, 1 dakika karıştır. Kapağı açık, ateşi orta-yüksek tut; paketteki süre kadar, yaklaşık 9–10 dakika pişecek.",
+    "Nohudu süz: {haslanmis-nohut} haşlanmış nohudu süzgece dök, soğuk suyla köpüğü bitene kadar durula, silkele. Kuru nohuttan yapacaksan akşamdan ıslatıp önceden haşlaman gerekir; burada kutudan çıkan pişmiş nohut kullanılıyor.",
+    "Üçte birini ez: Nohudu geniş kaba al, yaklaşık üçte birini çatalın sırtıyla kabaca ez. Ezilen kısım yoğurda karışıp sosu koyultur, bütün taneler de makarnadan kayıp dibe inmez. {zeytinyagi} zeytinyağı, {limon-suyu} limon suyu, {kimyon} kimyon ve {tuz:0.5} tuzu ekleyip karıştır.",
+    "Yeşillikle domatesi hazırla: {semizotu} semizotunun kalın saplarını ayır; yaprakları soğuk suya bastırıp çalkala, kum kalmayana kadar suyunu iki üç kez değiştir. Kâğıt havluyla kurula. {domates} domatesi nohut iriliğinde, 1 cm'lik küp doğra.",
+    "Yoğurdu ekle: {yogurt} yoğurdu ve {tuz:0.5} tuzu nohudun kabına koy, {feslegen} fesleğeni elinle koparıp at. Kaşıkla, ezik nohut yoğurda dağılana kadar karıştır. Koyu bir sos olmalı; katı kaldıysa bir kaşık soğuk su kat.",
+    "Süz, soğut: Makarnayı tat, ortası yumuşadıysa süz. Soğuk suyun altında 30 saniye elinle karıştır; ılık kalan makarna nohutlu sosu emer, tabak kupkuru olur. Süzgeci birkaç kez silkele.",
+    "Harmanla: Makarnayı sosa ekle, dipten yukarı 5–6 kez çevir ki ezik nohut her yanına bulaşsın. Domatesi ve semizotunu kat, iki kez çevirip dur. Tadına bak, tabağa yay ve semizotu suyunu salmadan ye."
+  ],
+  "puf": [
+    "Nohut sert geldiyse ezmeden önce makarnanın son 3 dakikasında aynı suya at, birlikte süz; yumuşar.",
+    "Sos çok koyulduysa ezik nohut fazladır. Soğuk suyu kaşık kaşık ekle; bir seferde dökersen yoğurt ayrılır.",
+    "Nohudun ince kabukları ağzına geliyorsa durularken taneleri avucunda hafifçe ov, kabuklar suyun üstüne çıkar.",
+    "Götürmeye en uygun hâli: nohutlu sos ve makarna bir kapta, semizotuyla domates ayrı kapta. Dolapta 1 gün durur."
   ]
 }

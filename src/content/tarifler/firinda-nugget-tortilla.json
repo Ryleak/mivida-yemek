@@ -1,7 +1,7 @@
 {
   "ad": "Fırın nuggetlı tortilla dürüm",
   "ozet": "Dondurucudan dürüme, tava kirlenmez.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt; ince kaplama böyle çıtır kalır. Nuggetları çözdürmeden kağıtlı tepsiye aralıklı diz.",
-    "12-14 dakika pişir, yarısında çevir. Paketteki süre daha uzunsa ona uy. Birini böl: içi beyaz ve buharı çıkacak kadar sıcak olmalı.",
-    "O sırada marulu kıy, domatesi ve turşuyu ince dilimle. Yoğurdu hardalla karıştır. Nugget ve turşu tuzludur, tuz atma.",
-    "Tortillalara rendelenmiş cheddarı serp, fırında 1 dakika yumuşat. Sosu sür, sebzeyi ve nuggetları diz, sıkıca sar."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Yağ gerekmez, nuggetın kaplamasında yağ vardır.",
+    "Nuggetları diz: Fırın ısınmadan dondurucudan çıkarma. Isınınca {tavuk-nugget} tavuk nuggetı çözdürmeden, aralarında 1 cm boşlukla tepsiye diz. Çözülen nuggetın kaplaması ıslanır, tepside kalır. Donmuş ürün buzdolabında bekletilmez, dondurucudan doğrudan fırına girer.",
+    "Pişir ve çevir: 7 dakika pişir, her birini maşayla çevir, 6–7 dakika daha pişir. Kaplama koyu altın rengi olmalı, maşayla vurunca kuru ses vermeli. Paketinde daha uzun süre yazıyorsa ona uy.",
+    "Sebzeyi hazırla: Nugget pişerken {marul} marulu yıka, kâğıt havluyla kupkuru yap, 1 cm'lik şeritler kes. {domates} domatesi yarım santim kalınlığında dilimle, çekirdekli suyunu süz. {tursu} turşuyu ince dilimle. Islak sebze dürümü alttan yırtar.",
+    "Sosu ve peyniri hazırla: {yogurt} yoğurt ve {hardal} hardalı bir kâsede çırp. {cheddar} cheddarı rendele. Nugget, turşu, peynir ve hardal tuzlu olduğu için hiçbir yere tuz koyma.",
+    "Nuggetı kontrol et: En kalın nuggetı ortadan böl; içi beyaz olmalı, buharı tütmeli (74 °C). Ortası soğuk ya da pembeyse 3 dakika daha pişir. Nuggetları tepsinin bir yanına topla.",
+    "Tortillayı yumuşat: {tortilla} tortillayı fırın teline ser, cheddarı ortalarına serp, 1 dakika ısıt. Peynir erimeye başlayınca çıkar; daha uzun kalırsa tortilla kurur, sararken kırılır.",
+    "Doldur ve sar: Yoğurtlu sosu peynirin üstüne sür. Marulu, domatesi, turşuyu, en üste nuggetları orta çizgiye diz, kenarlarda 3 cm boş bırak. İki yanı içe katla, önündeki kenarı dolgunun üstüne çekip sıkıca yuvarla. Birleşme yeri altta kalacak biçimde 1 dakika beklet, ortadan çapraz kes."
+  ],
+  "puf": [
+    "Nugget yumuşak kaldıysa tepsi kalabalıktır. İkiye böl ya da son 2 dakikada tepsiyi üst rafa al.",
+    "Tortilla sararken kırılıyorsa soğumuştur. Nemli kâğıt havluya sarıp 20 saniye mikrodalgada ya da kuru tavada ısıt.",
+    "Dolguyu çoğaltıp dürümü patlatma. Sığmayan sebzeyi yanında ye.",
+    "Saklama: Sarılmış dürüm bekletilmez, kaplama yumuşar. Artan nuggetı dolapta kapalı kapta 2 gün tut, fırında dumanı tütene kadar ısıtıp taze sar."
   ]
 }

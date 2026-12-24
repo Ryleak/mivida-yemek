@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Mısırı süz, durula, suyu iyice aksın. Kırmızı soğanı çok ince doğra, limon suyunun yarısında 5 dakika beklet; acısı yumuşar.",
-    "Cherry domatesleri dörde böl, hindi fümeyi küçük kareler halinde kes.",
-    "Süzme yoğurdu kimyon, kalan limon suyu ve bir kaşık suyla akıcı olana kadar çırp.",
-    "Avokadoyu en son kes, kararmasın. Mısır, domates, soğan ve hindiyle iki kaseye bölüştür.",
-    "Yoğurtlu sosu üstünden gezdir. Tadına bak, hindi füme tuzlu olduğundan tuzu gerekirse ekle."
+    "Soğanı yumuşat: {kirmizi-sogan} kırmızı soğanı soy, yarım santimden küçük doğra. Küçük bir kapta {limon-suyu:10} limon suyu ve {tuz:0.5} tuzla karıştır, öbür işler bitene kadar tezgâhta 5 dakika beklet. Limon soğanın acısını alır, rengini de parlak pembeye çevirir.",
+    "Mısırı süz: {misir-konserve} konserve mısırı süzgece dök, soğuk suyla durula ve silkele. Süzgeci bir kabın üstünde bırak, sen doğrarken suyu aksın. Islak mısır yoğurtlu sosu sulandırır.",
+    "Domatesi ve hindiyi kes: {cherry-domates} cherry domatesleri yıka, kurula, dörde böl. {hindi-fume} hindi fümeyi dolaptan şimdi çıkar; pişmiş üründür, ısıtmadan yenir. Dilimleri üst üste koyup 2 cm'lik kareler kes, parmağınla birbirinden ayır.",
+    "Sosu çırp: {suzme-yogurt} süzme yoğurdu, {kimyon} kimyonu, {limon-suyu:10} limon suyunu ve {su:15} suyu çatalla 30 saniye çırp. Kaşıktan yavaşça akmalı. Koyu kaldıysa bir tatlı kaşığı su daha ekle. Hindi füme tuzlu olduğu için sosa tuz koyma.",
+    "Avokadoyu kes: {avokado} avokadoyu en sona bırak, havayla kararır. Uzunlamasına çekirdeğe kadar kes, iki yarıyı ters yöne çevirip ayır. Çekirdeği kaşıkla çıkar. Etini kabuğunun içinde 2 cm'lik kareler olacak biçimde çiz, kaşıkla sıyır.",
+    "Kâseleri kur: Mısırı iki kâsenin dibine yay. Domatesi, hindiyi ve avokadoyu üstüne yan yana diz. Soğanı limonlu suyuyla birlikte gezdir; bu su avokadoyu da korur.",
+    "Sosla, ye: Yoğurtlu sosu üstünden ince ince dök. Önce bir lokma tat, tuz gerekiyorsa o zaman ekle. Yerken dipteki mısırı yukarı getirerek karıştır, bekletmeden ye."
+  ],
+  "puf": [
+    "Avokadonun sap dibine başparmağınla bas; hafifçe çöküyorsa olgundur. Sert olanı kâğıda sarıp tezgâhta 2–3 gün beklet, o gün kullanma.",
+    "Hepsini baştan karıştırma. Avokado ezilir, sos griye döner; kâsede ayrı duran malzeme hem diri hem temiz tatlı kalır.",
+    "Yanında götüreceksen sosu ayrı küçük kapta, kâseyi soğuk çantada taşı. Avokadoyu yiyeceğin yerde kes.",
+    "Avokadosuz ve sossuz hâli kapaklı kapta dolapta 1 gün durur."
   ]
 }

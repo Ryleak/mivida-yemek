@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "ince-bulgur",
@@ -39,11 +40,19 @@
     }
   ],
   "adimlar": [
-    "İnce bulguru geniş bir kaba al. 1 su bardağı kaynar suyu dök, üstünü kapat, 15 dakika şişmeye bırak.",
-    "Tavada yağın yarısını ısıt, salçayı 1 dakika kokusu çıkana kadar çevir.",
-    "Salçayı sıcak bulgura dök, 3 dakika elinle yoğur; salça her taneye işlesin.",
-    "Domatesi çok küçük küp, taze soğanı ve maydanozu ince kıy.",
-    "Bulgur ılıyınca sebzeyi, nar ekşisini, limonu, kalan yağı ve tuzu ekle, karıştır.",
-    "Tadına bak, ekşi ya da tuz ekle. Marul yaprağıyla ye."
+    "Bulguru ıslat: {ince-bulgur} ince bulguru geniş, derin bir kaba koy, yıkama; yıkanan ince bulgur hamurlaşır. {tuz:4} tuzu serp, karıştır. {su:250} kaynar suyu her yerine gezdirerek dök, bir kez karıştır. Üstünü tabakla kapat, tezgâhta 12–15 dakika beklet. Ocağa konmaz, kendi buharında şişer.",
+    "Sebzeyi yıka, kıy: Bulgur beklerken {taze-sogan} taze soğanın kökünü ve kurumuş ucunu kes. {maydanoz} maydanozu iki kez yıka. İkisini kâğıt havluyla kurula; ıslak yeşillik kısırı çamur gibi yapar. Soğanı 3 milimetrelik halkalar kes, maydanozun kalın saplarını atıp yapraklarını ince kıy.",
+    "Domatesi doğra: {domates} domatesi yıka, ikiye böl, çekirdekli sulu kısmını kaşıkla al. Etini yarım santimlik küp doğra, süzgeçte beklet. {limon} limonun suyunu bir bardağa sık. {nar-eksisi} nar ekşisini üstüne ekleyip karıştır, ekşisi her yere eşit gitsin.",
+    "Salçayı kavur: 20–24 cm'lik küçük tavayı orta ateşte 1 dakika ısıt, {zeytinyagi:15} zeytinyağını koy. Yağ ısınınca {domates-salcasi} domates salçasını ekle, kaşıkla ezerek 1–2 dakika çevir. Rengi koyulaşıp kokusu değişince ocağı kapat. Çiğ salça kısırda metalik ve buruk tat bırakır.",
+    "Bulguru kontrol et: Kabın kapağını aç, bir tutam bulgur ısır; yumuşak ama tane tane olmalı. İçi sertse {su:30} kaynar su serpip 5 dakika daha kapat. Dipte su kaldıysa kapağı açık 3 dakika beklet. Çatalla havalandırıp topaklarını aç.",
+    "Salçayla yoğur: Kavrulan salçayı yağıyla bulgura dök. Önce kaşıkla karıştır, elini yakmayacak kadar ılıyınca 2–3 dakika avucunla hafifçe bastırıp çevir. Her tane kızarmalı, beyaz yer kalmamalı. Çok sıkarsan tane ezilir, kısır hamurlaşır.",
+    "Yeşilliği kat: Bulguru kapta yay, 5 dakika ılıt; sıcak bulgur maydanozu karartır. Limonlu nar ekşisini ve {zeytinyagi:10} zeytinyağını gezdir, karıştır. Domatesi, taze soğanı ve maydanozu ekle, dipten yukarı 6–7 kez çevir.",
+    "Tadını ayarla: Bir kaşık tat. Bulgur beklerken tuzu ve ekşiyi çeker, bu yüzden ilk tadım hafif baskın gelmeli. Kuruysa bir iki kaşık ılık su serp, sulu görünüyorsa 5 dakika beklet, bulgur çeker. Geniş tabağa gevşekçe yay, bastırma; oda sıcaklığında ye."
+  ],
+  "puf": [
+    "Suyu fazla koyma. Domatesin ve limonun suyu sonradan girer; baştan ıslak bulgur bir daha tane tane olmaz.",
+    "Paketin üstünde köftelik ya da ince yazmalı. Pilavlık bulgur kaynar suyla şişmez, içi sert kalır.",
+    "Bir gün önceden yapacaksan domatesi ve maydanozu yiyeceğin gün kat. Domatesli kısır birkaç saatte sulanır.",
+    "Kapaklı kapta dolapta 2 gün durur. Yemeden 15 dakika önce çıkar, çatalla kabart, kuruduysa bir kaşık su serp."
   ]
 }

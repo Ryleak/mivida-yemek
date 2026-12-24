@@ -1,9 +1,10 @@
 {
   "ad": "Çilekli muz dondurması",
-  "ozet": "Donuk çilekle, ferah ve pembe.",
-  "sure": 7,
+  "ozet": "Donuk çilekli, ferah ve pembe. Muz önceden 5 saat donar.",
+  "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -20,9 +21,18 @@
     }
   ],
   "adimlar": [
-    "Muzu dilimleyip en az 5 saat önceden dondur. Çilek zaten donuk olsun.",
-    "Muzu ve çileği rondoya koy, 2-3 dakika beklet.",
-    "Yoğurdu ekle, kısa basışlarla çek. Kenarları sıyırarak pürüzsüz olana kadar iki dakika sürdür.",
-    "Yumuşak istersen hemen ye. Top top almak istersen kapaklı kapta bir saat daha dondur."
+    "Muzu önceden dondur: Bu işi en az 5 saat önce, en iyisi bir gece önce yap. Kabuğu benekli, olgun muz seç; tatlılığın çoğu ondan gelir. {muz} muzu soy, 1 cm'lik dilimle, yağlı kâğıt serili tabağa birbirine değmeden diz. Dondurucuda taş gibi olana kadar tut.",
+    "Kâseleri soğut: Yiyeceğin kâseleri dondurucuya koy. Dondurma yumuşak olacağı için ılık kâsede kenarından hemen erir.",
+    "Meyveyi dinlendir: Muz dilimlerini ve {donuk-cilek} donuk çileği rondoya (mutfak robotuna) koy, 3 dakika beklet. Çileği yıkama, tamamen de çözdürme; dışı buğulansın, içi donuk kalsın. Çok iri çilek varsa bu sürenin sonunda büyük bıçakla ikiye böl.",
+    "Kırıntı yap: Kapağı kapat, birer saniyelik 10–12 kısa basışla parçala. Karışım iri, pembe kum gibi görünür. Doğrudan sürekli çalıştırma; bütün çilek bıçağın altına sıkışır.",
+    "Yoğurtla çek: {yogurt} soğuk yoğurdu ekle, 1 dakika çalıştır. Durdur, kenarları ve dibi spatulayla sıyır, 1 dakika daha çek. Kırıntı önce topaklanır, sonra tek parça hâlinde dönmeye başlar.",
+    "Tam zamanında dur: Kaşığı daldır; karışım pürüzsüz ve kaşıkta dik duruyorsa olmuştur. Çekmeyi hemen bırak, dönen bıçak ısınıp eritir.",
+    "Soğuk kâseye al: Kâselere paylaştır, bekletmeden ye. Top top almak istersen kapaklı kapta 1 saat daha dondur, kaşığı her topta sıcak suya batır."
+  ],
+  "puf": [
+    "Bıçak boşa dönüyorsa sıvı ekleme. Durdur, karışımı kaşıkla aşağı bastır, 1 dakika bekle ve yeniden çalıştır.",
+    "Çorba gibi olduysa meyve fazla çözülmüştür. Yayvan bir kaba dök, 40 dakika dondur, çatalla karıştırıp ye.",
+    "Yoğurdun az olması bilerektir: rengi açar, ekşiliği dengeler. Artırırsan su oranı yükselir, dondurma buzlanır.",
+    "Saklama: Dondurucuda 1 hafta durur ama sertleşir; yemeden 10 dakika önce dolaba al. Donuk muz dilimleri torbada 2 ay bekler."
   ]
 }

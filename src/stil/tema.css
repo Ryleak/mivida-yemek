@@ -275,10 +275,24 @@ h2 {
 .malzeme li:last-child {
   border-bottom: 0;
 }
+.malzeme .miktar {
+  display: grid;
+  justify-items: end;
+  text-align: right;
+}
 .adimlar {
   padding-left: 22px;
   display: grid;
   gap: 8px;
+}
+.yapilis {
+  gap: var(--ara);
+}
+.yapilis h3 {
+  margin: 0;
+}
+.yapilis p {
+  margin: 2px 0 0;
 }
 .cipler {
   display: flex;

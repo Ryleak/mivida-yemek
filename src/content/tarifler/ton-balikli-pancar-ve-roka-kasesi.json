@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle ton balığı.",
-  "sure": 10,
+  "sure": 11,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "ocaksiz",
@@ -45,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; ton balığını ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Pancarı ov: Eldiven tak ya da elini ince bir poşete sok, pancar eli boyar. {pancar} pancarı soy, rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisini ekle, yarım dakika ov ve kâsede beklet. Buna tuz koyma; ton balığı bütün kâseye yetecek kadar tuzludur.",
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece boşalt, kaşığın tersiyle bastırıp suyunu ya da yağını akıt. Çatalla 2 cm'lik parçalara ayır; ezersen salatada kaybolur. Konserve ton pişmiştir, ısıtman gerekmez.",
+    "Tonu tatlandır: Bir kapta {zeytinyagi} zeytinyağını, {limon-suyu:7} limon suyunu ve {karabiber} karabiberi çatalla çırp. Tonu ekle, parçaları kırmadan bir iki kez alttan üste çevir. Öbürlerini hazırlarken 5 dakika beklesin; kuru et sosu çeker.",
+    "Rokayı kurut: {roka} rokayı soğuk suda çalkala, kalın saplarını kopar, kâğıt havluya sarıp suyunu al. Yapraklar kuru olmazsa ton sosu tutunmaz, kâsenin dibine akar.",
+    "Elmayı kes: {elma} elmanın çekirdekli yerini çıkar, kabuğuyla ince dilimle, dilimleri kibrit çöpü gibi çubuk kes. {limon-suyu:3} limon suyuyla karıştır. {ceviz} cevizi elinle iri kır.",
+    "Kâseyi kur: Rokayı kâsenin yarısına, pancarı suyuyla öteki yarısına koy. Tonu ortaya al, kabında kalan sosu rokaya gezdir. Elmayı ve cevizi serp. Önce tadına bak, tuz ancak bundan sonra ve bir tutam gerekir. Karıştırıp hemen ye."
+  ],
+  "puf": [
+    "Ton suda da yağda da konserve olabilir. Yağda olanı çok iyi süz; yoksa kâse ağırlaşır ve nar ekşisinin tadı kapanır.",
+    "Ton kuru geldiyse sorun balıkta değil, süzmededir. Bastırıp suyunu aldıktan sonra sosla mutlaka 5 dakika beklet.",
+    "İşe götüreceksen pancarı, tonu ve rokayı üç ayrı kaba koy, yanında soğuk tut. Karışık taşınan kâse öğlene kadar pembe ve sulu olur.",
+    "Saklama: Açılan tonu kutusunda bırakma, kapaklı kapta dolapta 2 gün durur. Soslanmış roka saklanmaz."
   ]
 }

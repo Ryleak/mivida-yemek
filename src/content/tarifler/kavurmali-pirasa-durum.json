@@ -1,7 +1,7 @@
 {
   "ad": "Kavurmalı pırasa dürümü",
   "ozet": "Tatlı pırasa, tuzlu kavurma, limon.",
-  "sure": 22,
+  "sure": 24,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Pırasayı boyuna yar, katlarının arasını akan suda yıka, yarım santim doğra. Havucu ince şerit kes.",
-    "Kavurmanın yağından 1 kaşığı tavada erit. Pırasayı ve havucu orta ateşte 3 dakika çevir.",
-    "50 ml su ekle, kapağı kapalı 7 dakika, pırasa yumuşayana kadar pişir.",
-    "Kavurmayı parçala, pul biberle tavaya kat. Kapaksız 4 dakika, su kalmayıp et iyice ısınana kadar çevir.",
-    "Limon suyunu sık. Kavurma tuzludur, tatmadan tuz atma. Lavaşlara böl, sıkıca sar."
+    "Pırasayı temizle: {pirasa} pırasanın saçaklı ucunu ve sert, koyu yeşil yapraklarını kes. Boydan boya ortadan yar, katlarını aralayıp akan suyun altında yıka; toprak hep katların arasında kalır. Silkele, yarım santim kalınlığında doğra.",
+    "Havucu ve eti hazırla: {havuc} havucu soy, uzunlamasına ince dilimle, sonra 5 cm boyunda ince çubuklar kes. Kalın havuç pırasa yumuşayınca hâlâ sert olur. {kavurma:15} kavurma yağını donmuş beyaz bölümden kaşıkla ayır, kalan {kavurma:195} kavurmayı elinle küçük lokmalara böl.",
+    "Yağda çevir: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşte 1 dakika ısıt, ayırdığın yağı erit. Yağ şeffaflaşınca pırasayı ve havucu ekle. 3 dakika karıştır; pırasa parlayıp hacmi inmeye başlasın, kızarmasın.",
+    "Kapaklı yumuşat: {su:50} sıcak suyu tavanın kenarından dök, kapağı kapat, ateşi kısığa al. 7 dakika pişir, yarısında bir kez karıştır. Pırasa kaşıkla bastırınca eziliyor, havuç çatalla deliniyorsa olmuştur. Tava erken kuruduysa 2 yemek kaşığı daha su kat.",
+    "Kavurmayla suyunu çektir: Kapağı aç, ateşi ortaya getir. Kavurmayı ve {pul-biber} pul biberi ekle, 4 dakika çevir. Tabanda su kalmayacak, etin ortası da dumanı tütecek kadar ısınacak. Sulu harç lavaşı deler, bu adımı kısaltma.",
+    "Limonu ekle, lavaşı yumuşat: Ocağı kapat, {limon-suyu} limon suyunu gezdirip bir kez karıştır. Tadına bak; kavurma tuzludur, tuz ancak şimdi gerekirse girer. {lavas} lavaşı katlayıp harcın üstüne ser, 1 dakika beklet. Buhar yumuşatır, sararken yırtılmaz.",
+    "Sıkıca sar: Lavaşları tezgâha aç, harcı alt yarılarına 4 cm eninde bir şerit hâlinde paylaştır. İki yandan 3 cm içeri katla, alttan başlayıp bastırarak yuvarla. Birleşme yeri altta kalsın, 1 dakika öyle dursun. Ortadan eğik kes, sıcakken ye."
+  ],
+  "puf": [
+    "Pırasayı yüksek ateşte kavurma. Kenarı esmerleşen pırasa acılaşır, tatlılığı kısık ateşte ve kapak altında çıkar.",
+    "Limonu ocak kapandıktan sonra sık. Kaynayan limon suyunun ekşisi kalır, kokusu uçar.",
+    "Harç sulu kaldıysa lavaşa koymadan önce ateşi yükseltip 1–2 dakika daha çevir, kaşığı çekince taban kuru görünsün.",
+    "Saklama: Harcı lavaşsız, kapaklı kapta dolapta 3 gün tut. Tavada dumanı tütene kadar ısıtıp taze sar; sarılmış dürüm dolapta hamurlaşır."
   ]
 }

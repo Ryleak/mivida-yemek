@@ -1,7 +1,7 @@
 {
   "ad": "Tavada hardallı hindi, mantar",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Mantarı ekle, yüksek ateşte 6 dakika, suyunu salıp çekene kadar çevir.",
-    "Hindiyi geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye."
+    "Mantarı temizle: {mantar} mantarı nemli bezle tek tek sil, sapının kuru ucunu kes. Suda bekletme; mantar suyu içer, tavada kızarmak yerine haşlanır. Büyükleri dörde, küçükleri ikiye böl. Parçalar 2 cm kadar olsun, pişince yarıya yakın küçülür.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında şeritler kes, {tuz:1.5} tuzla bula. Beklemesi gerekmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu çırp: 28 cm'lik tavayı orta-yüksek ateşe koy, 2 dakika ısınsın. O sırada küçük bir kapta {hardal} hardalı, {bal} balı, {karabiber} karabiberi ve {su:45} suyu pürüzsüz olana kadar çırp. Sos en son girecek; bal kızgın tavada erken girerse yanar.",
+    "Hindiyi kızart: Isınan tavaya {zeytinyagi:3} zeytinyağını koy. Yağ dalgalanınca şeritleri tek sıra yay, 3 dakika hiç oynatma. Altı altın rengi olunca çevir, 2 dakika daha pişir, tabağa al. İçi tam pişmedi; sosta tamamlanacak.",
+    "Mantarı kavur: Aynı tavaya {zeytinyagi:3} zeytinyağını ve mantarı koy, tek kat yay, ateş orta-yüksekte kalsın. 6–7 dakika pişir, arada bir karıştır. Önce su salar ve cızırtı kesilir; su uçup cızırtı geri gelince mantar kızarmaya başlar. Kenarları kahverengi olunca {tuz:0.5} tuzu at.",
+    "Sosla parlat: Ateşi ortaya indir, hindiyi biriken suyuyla geri koy, hardallı sosu dök. 1–2 dakika karıştır, dipteki kahverengi tortuyu kaşıkla kazı. Sos parlamalı, kaşığın sırtını ince bir kat kaplamalı.",
+    "Kontrol et, tabağa al: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut. Sos koyulaşıp dibe yapıştıysa 1 kaşık suyla aç. Mantarı alta, hindiyi üste al, tavada kalan sosu gezdir."
+  ],
+  "puf": [
+    "Mantarı tuzla başlatma. Tuz suyunu hemen dışarı çeker, tava göle döner; mantar kızarana kadar et soğur.",
+    "Hardal uzun kaynarsa keskinliğini yitirir, sos da pütürlenir. Bu yüzden son iki dakikada girer.",
+    "Tavan 28 cm'den küçükse mantarı iki seferde kavur. Üst üste binen mantar kendi suyunda haşlanır, rengi gri kalır.",
+    "Saklama: Kapaklı kapta, 2 saat geçmeden dolaba koy, 3 gün içinde ye. Kısık ateşte 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

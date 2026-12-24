@@ -1,7 +1,7 @@
 {
   "ad": "Tavada acılı biftek, domates ve biber, ekmek",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Eti pişirmeden 20 dakika önce dolaptan çıkar, kurula, liflerine dik yönde ince şeritler kes. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Eti bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Eti tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 5 dakikaya tamamla. Şeritlerin dışı kahverengi, içi pişmiş olunca hemen al; beklerse sertleşir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Eti geri koy, birlikte 1 dakika ısıt.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Eti şeritle: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar, yıkama. Liflerine dik yönde yarım santim kalınlığında şeritler kes, kâğıt havluyla kurula. Üstü kapalı bir tabakta tezgâhta beklet; vaktin yoksa hemen pişir, ince şerit çabuk ısınır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: 26 cm'lik tavayı orta ateşte 2 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya koy, her yüzünü 1–2 dakika, altın rengi olana kadar kızart. Tabağa al. Kızaran ekmek yemeğin suyunu dağılmadan çeker, tava da et için ısınmış olur.",
+    "Sebzeyi doğra: Ekmek kızarırken {biber} yeşil biberin çekirdeğini çıkar, 2 cm'lik parçalara böl. {domates} domatesi soy, 1 cm'lik küp doğra ve suyuyla bir kâsede tut. {biber-salcasi} biber salçasını, {pul-biber} pul biberi ve {kimyon} kimyonu küçük bir kâseye koy; hepsi birlikte girecek.",
+    "Eti mühürle: Ateşi orta-yüksek yap, {zeytinyagi:4} zeytinyağını koy, dalgalanmasını bekle. Şeritleri tek sıra yay, 2 dakika oynatma. Altı kahverengi olunca çevir, 1 dakika daha pişir, tabağa al. Baharat ve salça henüz girmedi; kızgın tavada yanarlardı.",
+    "Biberi ve salçayı kavur: Ateşi ortaya indir, {zeytinyagi:4} zeytinyağını ve biberi koy, 3 dakika çevir; kabuğu yer yer kızarsın. Salçalı baharatı ekle, 1 dakika karıştır. Salça yağa karışıp koyu kırmızı olunca çiğ kokusu gider.",
+    "Domatesi pişir: Domatesi suyuyla, {su:30} sıcak suyu ve {tuz:2} tuzu ekle. Tavanın dibini kazı, kapak kapatmadan 5 dakika pişir. Domates ezilip sos kaşığın üstünde kalacak kadar koyulaşsın. Hâlâ suluysa 1–2 dakika daha kaynat; dibi tutuyorsa 1 kaşık su kat.",
+    "Eti birleştir: Eti biriken suyuyla sosa koy, 1 dakika karıştırarak ısıt. En kalın şeridi kes; içi pişmiş, kendisi yumuşak olmalı (63 °C). Ocağı kapat, 1 dakika tavada beklet. Tabağa al, kızarmış ekmeği yanına koy ve sosa banarak ye."
+  ],
+  "puf": [
+    "Et sosun içinde 1 dakikadan uzun kalmasın. İnce şerit kaynadıkça sertleşir.",
+    "Acısı fazla geldiyse 2 kaşık sıcak su ekleyip 1 dakika daha kaynat; sos açılır, acı yayılır. Salçanın kendisi de acıysa pul biberin yarısını sona bırak, tadına bakıp ekle.",
+    "Ekmeği baştan kızartınca tava yıkama gerektirmez. Kırıntı kaldıysa et girmeden sil, kırıntı yanıp siyah benek yapar.",
+    "Saklama: Eti sosuyla kapaklı kapta dolapta 3 gün tut, orta ateşte dumanı tütene kadar ısıt. Ekmeği yemeden hemen önce kızart."
   ]
 }

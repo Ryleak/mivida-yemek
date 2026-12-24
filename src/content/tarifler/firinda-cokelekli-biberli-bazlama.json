@@ -1,7 +1,7 @@
 {
   "ad": "Fırında çökelekli biberli bazlama",
   "ozet": "Hatay'ın biberli ekmeğinden ilhamla.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "firin",
@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Soğanı rendele, suyunu avucunda sık.",
-    "Çökeleği, biber salçasını, soğanı, kekiği ve yağı çatalla sürülecek kıvama gelene kadar ez. Salça ve çökelek tuzludur, tuz ekleme.",
-    "Bazlamaları tepside boş olarak 1 dakika ısıt, çıkarıp ters çevir.",
-    "Harcı bazlamaların kenarına kadar yay; açıkta kalan hamur yanar. Susamı serp.",
-    "Orta rafta 5-6 dakika, üstü kuruyup kenarları kızarana kadar pişir. Dörde kesip sıcak ye."
+    "Izgarayı aç: Rafı ortaya koy, fırını ızgara ayarına, yani yalnız üst ısıtıcıya al ve en yüksek dereceye getir. 5 dakikada kızarır, harcı o arada hazırlarsın. Izgara ayarın yoksa alt-üst 230 dereceyi (fanlıda 210) tam ısıt, 10–12 dakika sürer; harçlı bazlamayı 8–9 dakika pişir. Yemek o zaman 22 dakikayı bulur.",
+    "Soğanı rendele: {sogan} soğanı soy, rendenin ince yüzünde geniş bir kaba rendele, suyunu da kapta bırak. Bu su kuru çökeleği yumuşatır. Bıçakla doğranan soğan bu kısa sürede pişmez, dişe çiğ gelir.",
+    "Harcı ez: Soğanın üstüne {cokelek} çökeleği, {biber-salcasi} biber salçasını, {kekik} kekiği ve {zeytinyagi} zeytinyağını koy. Çatalla 2 dakika, tek renk ve sürülebilir olana kadar ez. Ufalanıyorsa {su:15} su kat. Çökelek ve salça tuzlu olduğu için tuz ekleme.",
+    "Altını kızart: {bazlama} bazlamayı çıplak tepsiye yan yana koy, orta rafta 1–2 dakika tut. Üstü hafif renk alınca tepsiyi eldivenle çıkar ve bazlamaları ters çevir. Kızaran yüz altta kalır, harcın yağını ve suyunu geçirmez.",
+    "Harcı yay: Harcı ikiye böl, kaşığın tersiyle yarım santim kalınlığında, kenarın son noktasına kadar yay. Açıkta kalan hamur ızgarada önce kararır. {susam} susamı üstüne serp, düşmesin diye elinle hafifçe bastır.",
+    "Pişir: Tepsiyi orta rafa geri koy, 5–6 dakika pişir. Harcın yüzü matlaşıp kurumalı, yer yer koyu kırmızı benekler çıkmalı, susam altın rengi olmalı. 4. dakikadan sonra fırının önünden ayrılma; salça kızarmadan yanığa çabuk geçer.",
+    "Kes, ye: Bazlamaları kesme tahtasına al, 1 dakika beklet; harç toparlanır ve bıçağa yapışmaz. Her birini dörde böl, harçlı yüzü üstte kalacak biçimde tabağa diz. Sıcakken ye, soğudukça hamuru sertleşir."
+  ],
+  "puf": [
+    "Salçalı yüz karardı ama içi soğuksa tepsi üst ısıtıcıya çok yakındır. Bir sıra indir, 2 dakika daha tut.",
+    "Çökeleğin ve biber salçasının tuzu markaya göre değişir. İkisini de karıştırmadan önce tat; çökelek çok tuzluysa suda bir kez durula, avucunda iyice sık.",
+    "Bazlama bayatsa üstüne ıslak elini gezdir, sonra ısıt; ızgarada kırılmadan yumuşar.",
+    "Harcı akşamdan karıştırıp kapaklı kapta dolapta 1 gün tutabilirsin. Pişmiş bazlamayı ise bekletme, ertesi gün lastikleşir."
   ]
 }

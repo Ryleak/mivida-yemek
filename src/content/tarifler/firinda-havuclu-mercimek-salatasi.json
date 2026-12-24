@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "haslanmis-mercimek",
@@ -43,10 +44,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 225 dereceye ısıt. Havucu 1 santim kalınlıkta, 5 santim uzunlukta çubuk kes.",
-    "Kimyon, yağın yarısı ve tuzla karıştırıp tepsiye tek kat yay. 17 dakika pişir, yarısında çevir.",
-    "Mercimeği süz, durula. Mercimeği ve iri kırılmış fındığı tepsiye ekle, 4 dakika daha ısıt.",
-    "Portakalı soy, dilimle. Akan suyunu hardal, elma sirkesi ve kalan yağla çırp.",
-    "Tepsiyi 2 dakika soğut. Roka, portakal ve sosla karıştır, ılık ye."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 220 dereceye ayarla (fanlıda 200). 10 dakikada ısınır, havucu o arada kes. Geniş tepsiye pişirme kâğıdı ser.",
+    "Havucu kes: {havuc} havucu yıka, soy, uçlarını at. 5 cm'lik parçalara, sonra 1 cm kalınlığında çubuklara böl. Kalınlıkları eşit olsun; ince çubuk yanarken kalın olanın içi sert kalır. Kâğıt havluyla kurula.",
+    "Baharatla, yay: Havucu tepside {zeytinyagi:6} zeytinyağı, {kimyon} kimyon ve {tuz:1.5} tuzla elinle karıştır, her çubuk parlasın. Birbirine değmeden tek kat yay. Sıkışık havuç kızarmaz, kendi buğusunda haşlanır.",
+    "Havucu pişir: Orta rafta 14 dakika pişir, 7. dakikada spatulayla çevir. Kenarları kahverengileşmeye başlamalı, çatal batınca ortası hâlâ biraz direnmeli; son dakikaları mercimekle tamamlayacak.",
+    "Mercimeği hazırla: Havuç fırındayken {haslanmis-mercimek} haşlanmış mercimeği süzgece dök, köpüğü gidene kadar soğuk suyla durula. Süzgeci silkele, 5 dakika süzülsün; ıslak kalırsa sos sulanır. {findik} fındığı bıçağın yanıyla bastırıp iri kır.",
+    "Sosu çırp: {portakal} portakalın kabuğunu ve beyaz zarını bıçakla soy; beyaz kısım acıdır. Geniş salata kabının üstünde yarım santimlik dilimlere kes, akan suyu kapta toplansın. Dilimleri ayır. Suya {hardal} hardalı, {elma-sirkesi} elma sirkesini, {zeytinyagi:6} zeytinyağını ve {tuz:0.5} tuzu koy, koyulaşana kadar çatalla çırp.",
+    "Mercimeği ısıt: Mercimeği ve fındığı tepsideki havucun arasına yay, 4 dakika daha fırına ver. Mercimek ılınıp kurumalı, fındık kokmalı ve hafif renk almalı. Havuç artık çatala direnmemeli.",
+    "Ilıkken karıştır: Tepsiyi çıkar, 2 dakika beklet; kızgın havuç rokayı anında soldurur. {roka} rokayı yıka, kurula. Tepsidekileri sosun içine aktar ve karıştır, ılık mercimek sosu çeker. Rokayı ve portakalı en son ekle, iki kez altüst edip hemen ye."
+  ],
+  "puf": [
+    "Fındığı baştan koyma. Havuçla birlikte 18 dakika kalan fındık kararır ve bütün salataya acı tat verir.",
+    "Mercimeği fırında 4 dakikadan uzun tutma, kabuğu sertleşir. Tane çok yumuşaksa fırına hiç koymadan, durulanmış hâliyle sosa kat.",
+    "Sos ekşi geldiyse portakal ekşidir. Dilimlerden birini sosun içine sıkıp ez, tadı yumuşar.",
+    "Saklama: Rokasız hâli kapaklı kapta dolapta 3 gün durur. Rokayı yiyeceğin zaman kat, buzdolabından çıkınca 15 dakika bekletip ye."
   ]
 }

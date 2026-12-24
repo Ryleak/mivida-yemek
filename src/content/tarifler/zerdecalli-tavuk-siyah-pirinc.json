@@ -1,9 +1,11 @@
 {
   "ad": "Zerdeçallı tavuk, siyah pirinç",
-  "ozet": "Fırında baharatlı tavuk ve kıtır kokulu siyah pirinç.",
+  "ozet": "Zerdeçallı tavuk küpleri, diri taneli siyah pirinç.",
   "sure": 40,
   "porsiyon": 1,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 2,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -24,16 +26,25 @@
     {
       "urun": "limon",
       "miktar": 15
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
     }
   ],
   "adimlar": [
-    "Siyah pirinci yıka, üç katı suyla 30-35 dakika yumuşayana kadar haşla, suyunu süz.",
-    "Fırını 200 dereceye ısıt.",
-    "Tavuğu 3 cm'lik küpler doğra; zerdeçal, kimyon, limon suyu ve tuzla karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Pişirme kâğıdı serili tepsiye tek sıra yay, 18-20 dakika pişir.",
-    "En kalın parçayı kes: içi bembeyaz olmalı.",
-    "Pirinçle kaseye al; yeşillik eklersen tam öğün olur."
+    "Pirinci ocağa koy: Önce fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), rafı ortaya al. {siyah-pirinc} siyah pirinci süzgeçte soğuk suyla, akan su açılana kadar yıka; mor renk akması doğaldır. Küçük bir tencerede {su:700} sıcak su ve {tuz:3} tuzla yüksek ateşte kaynat, pirinci at.",
+    "Pirinci haşla: Kaynayınca ateşi kısık-ortaya indir, kapağı aralık bırak. 30 dakika, ara sıra karıştırarak pişir. Su pirincin üstünde kalmalı; azalırsa sıcak su ekle. Siyah pirincin kabuğu serttir, beyaz pirinç gibi 12 dakikada yumuşamaz.",
+    "Tavuğu doğra: Pirinç pişerken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik eş küpler doğra. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Zerdeçalla bula: Cam ya da çelik bir kapta {zeytinyagi} zeytinyağını, {zerdecal} zerdeçalı, {kimyon} kimyonu ve {tuz:1.5} tuzu karıştır. {limon} limonun suyunu üstüne sık, çekirdeğini ayır. Tavuğu at, beyaz yeri kalmayana kadar çevir. Bekletmen gerekmez, hemen fırına girebilir.",
+    "Tavuğu fırınla: Küçük tepsiye pişirme kâğıdı ser, küpleri aralarında 1 cm boşlukla tek sıra diz. Isınmış fırının orta rafında 8 dakika pişir, küpleri çevir, 6–7 dakika daha pişir. Kenarları koyu sarı ve kuru görünmeli.",
+    "Tavuğu kontrol et: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Zerdeçal dışını sarıya boyar, renge değil içine bak. Pembeyse 2 dakika daha tut. Tepside 2–3 dakika beklet.",
+    "Pirinci süz, tabakla: 30. dakikada birkaç tane tat; kabuğu hafif direnmeli, içi yumuşak olmalı. Sertse 5 dakika daha haşla. Süz, tencereye geri koy, kapağı kapalı 2 dakika beklet; kalan nemi çeker. Kâseye al, tavuğu üstüne diz, tepsideki sarı suyu gezdir."
   ],
-  "alet": "firin",
-  "bulasik": 2
+  "puf": [
+    "Pirinci akşamdan soğuk suda, dolapta ıslatırsan haşlama 20 dakikaya iner. O gün tavuğu pirinçten önce hazırla.",
+    "Pirinç süzüldükten sonra lapa gibiyse geniş tabağa yay, 3 dakika buharı çıksın; taneler ayrılır.",
+    "Zerdeçal tahta kaşığı, plastik kabı ve parmağını boyar. Tavuğu metal kaşıkla karıştır, kabı hemen yıka.",
+    "Saklama: Tavuğu ve pirinci ayrı kapaklı kaplarda, 1 saat içinde dolaba koy. Pirinci 1–2 gün, tavuğu 3 gün içinde, dumanı tütene kadar ısıtıp ye."
+  ]
 }

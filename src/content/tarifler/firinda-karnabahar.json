@@ -4,6 +4,7 @@
   "sure": 35,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "karnabahar",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka, iyice kurula.",
-    "Yağ, toz biber ve tuzla harmanla, pişirme kâğıdı serili tepsiye tek sıra yay.",
-    "25 dakika pişir, yarısında çevir. Kenarları kızarıp çatalla kolay delinince hazır.",
-    "Bu arada sarımsağı ezip yoğurt ve tuzla karıştır.",
-    "Karnabaharı tabağa al, yoğurdu yanına koy."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. En geniş tepsine pişirme kâğıdı ser. Karnabahar çok yer kaplar; küçük tepside üst üste gelir ve haşlanmış gibi olur.",
+    "Çiçeklere ayır: {karnabahar} karnabaharın yapraklarını kopar, dibini kes. 3 cm'lik çiçeklere ayır, iri olanları ortadan ikiye böl; düz kesilen yüz tepsiye oturur ve en iyi orası kızarır. Kalın sapı atma, 1 cm kalınlığında dilimle.",
+    "Yıka ve kurula: Çiçekleri soğuk suda çalkala, süzgeçte silkele. Temiz bir bezin üstüne başları aşağı koy, sonra bastırıp kurula. Çiçeklerin arasında saklanan su fırında buhar olur, kızarmayı engeller.",
+    "Baharatla: Geniş kâsede karnabaharı {zeytinyagi} zeytinyağıyla karıştır, her yeri parlasın. {kirmizi-toz-biber} kırmızı toz biberi, {tuz:5} tuzu ve {karabiber:1} karabiberi serp, rengi eşit dağılana kadar elinle çevir. Toz biber yağa bulanmazsa kuru kalıp yanar.",
+    "Fırınla: Çiçekleri düz yüzleri aşağıda, tek kat diz. Orta rafta 24–26 dakika pişir. 15. dakikada spatulayla çevir; daha erken çevirirsen altı renk almaz.",
+    "Sarımsaklı yoğurdu yap: Bu arada {sarimsak} sarımsağı {tuz:1} tuzla ez, macun olsun. {yogurt} yoğurda kat, çırp, dolapta beklet. 15–20 dakika bekleyen sarımsağın keskinliği yoğurda yayılır, ağızda tek başına kalmaz.",
+    "Kontrol et, tabağa al: Kenarlar koyu kahverengi olmalı, çatal en kalın sapa kolay girmeli ama çiçek dağılmamalı. Sertse 4 dakika daha tut. Yoğurdu geniş tabağa yay, karnabaharı üstüne sıcak sıcak koy; ya da yoğurdu yanına al, karnabahar kıtır kalsın."
+  ],
+  "puf": [
+    "Yumuşadı ama kızarmadıysa tepsi kalabalıktır. Yarısını al, kalanı 4 dakika üst rafta tut, sonra değiştir.",
+    "Kahverengi kenar yanık değildir; karnabaharın tatlı, kavruk tadı oradan gelir. Siyahlaşan küçük kırıntıları ayır.",
+    "Kırmızı toz biber fırında koyulaşır. Rengi kararıyorsa dereceyi 200'e indir, süreyi 5 dakika uzat.",
+    "Dolapta yoğurtsuz 3 gün durur. 200 derecelik fırında 7 dakika ısıt; mikrodalgada yumuşar ve kokusu artar."
   ]
 }

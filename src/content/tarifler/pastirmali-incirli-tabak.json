@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "pastirma",
@@ -35,10 +36,16 @@
     }
   ],
   "adimlar": [
-    "İncirleri nazikçe yıka, kurula, sapını kesip dörde böl. Rokayı yıka, suyunu iyice süz.",
-    "Pastırma dilimlerini elinle iri parçalara ayır. Çemeni ağır geliyorsa kenarını bıçakla sıyır.",
-    "Rokayı iki tabağa yay. İncirleri ve pastırmayı aralıklı yerleştir.",
-    "Beyaz peyniri ufala, cevizi iri kır, üstlerine dağıt.",
-    "Zeytinyağı ile nar ekşisini karıştırıp gezdir. Pastırma ve peynir tuzludur, tuz ekleme."
+    "Rokayı yıka: {roka} rokayı geniş bir kapta soğuk suya bas, kum dibe çöksün, yaprakları elinle üstten al. Temiz bir beze yayıp sarıver, bastırarak kurula. Kalın, sert sapları kopar. Bu tabakta sos çok ince; ıslak yaprakta hiç kalmaz.",
+    "İnciri hazırla: {incir} taze inciri akan suyun altında elinle hafifçe sil, kâğıt havluyla kurula. İnce kabuk yenir, soyma. Sapının sert ucunu kes, inciri yukarıdan aşağı dörde böl. Avucunda yumuşak ama dağılmayan incir hazırdır; sapından beyaz, yapışkan bir özsu akıyorsa hamdır, dili yakar.",
+    "Pastırmayı ayır: {pastirma} pastırmayı dolaptan şimdi çıkar. Pişirmek gerekmez, kurutulmuş ettir ve çiğ yenir. Dilimleri birbirinden ayır, her birini elinle iki üç parçaya böl. Çemen sana ağır geliyorsa kenardaki kalın tabakayı bıçağın sırtıyla sıyır.",
+    "Peyniri ve cevizi böl: {beyaz-peynir} beyaz peynirin suyunu süz, parmaklarınla 1 cm'lik parçalara ufala. {ceviz} cevizi avucunda sıkıp iri kır; toz olursa rokanın arasında kaybolur.",
+    "Sosu karıştır: {zeytinyagi} zeytinyağını ve {nar-eksisi} nar ekşisini küçük bir kâsede çatalla 20 saniye çırp, koyu ve parlak olsun. Tuz koyma; pastırma da peynir de tuzludur.",
+    "Tabağı kur: Rokayı iki geniş tabağa yay. Önce pastırmayı kıvırarak, sonra incirleri kesik yüzü üste gelecek biçimde aralıklı yerleştir. Peyniri ve cevizi boşluklara dağıt. Sosu kaşıkla ince ince gezdir, hemen sofraya koy; roka nar ekşisinde birkaç dakikada söner."
+  ],
+  "puf": [
+    "Her çatala bir parça incir ve bir parça pastırma gelsin. Tuzlu etin sertliğini incirin tatlılığı yumuşatır, tabağın bütün işi budur.",
+    "İncir çok yumuşaksa bıçakla kesme, ezilir. Sap ucundan elinle ikiye ayır, içi görünsün.",
+    "Önceden hazırlayacaksan sosu ve inciri ayrı tut. Kesilen incir dolapta en çok 3–4 saat dayanır, sonra sulanır; soslu tabak saklanmaz."
   ]
 }

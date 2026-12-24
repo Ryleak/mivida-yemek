@@ -33,13 +33,19 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Patatesi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 16 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Balığı ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortanın bir üstüne koy. 10 dakikada ısınır; patatesi bu sürede hazırla. Kenarlı tepsiye pişirme kâğıdı ser.",
+    "Patatesi doğra: {patates} patatesi soy, 1,5 cm'lik eş küpler doğra. Soğuk suda 5 dakika beklet; yüzündeki nişasta akar, küpler birbirine yapışmaz. Süz, temiz bir bezle ovarak kurula. Islak patates kızarmaz, yumuşak ve soluk kalır.",
+    "Patatesi önden pişir: Patatesi tepside {zeytinyagi:6} zeytinyağı ve {tuz:1} tuz ile karıştır, küpler birbirine değmeden yay. 20 dakika pişir, 10. dakikada spatulayla çevir. Altı altın rengi olur, bıçak ortasına az bir dirençle girer.",
+    "Dereotlu sosu yap: Patates pişerken {dereotu} dereotunu yıka, kurula, ince kıy. {sarimsak} sarımsağı ez. Bir kapta {zeytinyagi:5} zeytinyağı, {limon-suyu:5} limon suyu, {tuz:2} tuz ve {karabiber:1} karabiberle karıştır. Tezgâhta bekleyebilir.",
+    "Mezgidi kurula: Patatesin son 3 dakikasında {mezgit} mezgit filetoyu dolaptan çıkar; donmuşsa bir gece önce dolapta çözdür. Yıkama. Kâğıt havluyla iki yüzüne bastır, havlu ıslanıyorsa yenisiyle yinele. Kılçık kalmış mı parmağınla yokla. Sosu iki yüzüne sür, bekletmeden pişir.",
+    "Balığı ekle: Tepsiyi çıkar, patatesleri kenarlara topla. Mezgidi ortadaki boşluğa koy, ince ucunu altına katla. Balığı patatesin üstüne koyma; suyu patatese akar, çıtırlığı bozar. 10–12 dakika pişir, balığı çevirme.",
+    "Kontrol et: Çatalı balığın en kalın yerine batırıp çevir; et mat beyaz olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası camsıysa 2 dakika daha tut. Patates henüz kızarmadıysa balığı tabağa al, patatesi 3–4 dakika daha fırında bırak.",
+    "Tabağa al: Balığı geniş spatulayla tek parça kaldır, patatesi yanına koy. {limon-suyu:5} limon suyunu balığın üstüne gezdir. Patatesin tadına bak, gerekiyorsa bir tutam tuz serp; sıcakken daha iyi tutunur."
+  ],
+  "puf": [
+    "Limonun yarısını sona bırakmanın nedeni var: fırında kokusu uçar, sonradan eklenen yarısı balığı canlandırır.",
+    "Küpler 2 cm'den büyükse 20 dakikada içi sert kalır. Balığı koymadan önce bir küpü mutlaka tat, sertse 5 dakika daha bekle.",
+    "Mezgit dağıldıysa fazla pişmiştir. Parçaları patatesle karıştırıp kalan sosla ye, bir dahakine 2 dakika önce bak.",
+    "Saklama: Balık ve patates ayrı kaplarda dolapta 1 gün durur. 200 derece fırında patates 8, balık 5 dakikada dumanı tütecek kadar ısınır."
   ]
 }

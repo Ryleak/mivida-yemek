@@ -4,6 +4,8 @@
   "sure": 20,
   "porsiyon": 1,
   "ogun": "salata",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -35,12 +37,17 @@
     }
   ],
   "adimlar": [
-    "Tavuğu streç arasında 1,5 cm kalınlığa döv, tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Yapışmaz tavayı orta ateşte ısıt, tavuğu yağsız koy, iki yüzünü 6'şar dakika pişir.",
-    "En kalın yerini kes: içi bembeyaz olmalı. 3 dakika dinlendir, dilimle.",
-    "Marul, salatalık ve domatesi doğra; limon, sumak ve tuzla harmanla.",
-    "Kaseye salatayı, üstüne tavuğu koy. Karabuğday patlağını en son serp ki yumuşamasın."
+    "Limonlu sosu kur: {limon} limonun suyunu yiyeceğin kâsenin dibine sık, çekirdeği düşerse al. {sumak} sumağı ve {tuz:0.5} tuz ekle, kaşıkla karıştır ve beklet. Sumak birkaç dakikada ıslanıp rengini ve ekşisini bırakır; kuru serpilirse ağızda kum gibi kalır.",
+    "Tavuğu incelt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla iki yüzünü bastırarak kurula. Streç filmin altında, ağır bir bardağın tabanıyla 1,5 cm kalınlığa kadar döv. Bu tarifte yağ yok; ıslak ya da eğri büğrü et yağsız tavaya yapışır.",
+    "Baharatla: Tavuğun iki yüzüne {tuz:1} tuz ve {karabiber:0.5} karabiber serpip elinle bastır. Bekletmeye gerek yok. Çiğ tavuğun değdiği tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka, streci hemen çöpe at.",
+    "Yağsız pişir: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, bir damla su cızırdayıp yuvarlansın. Tavuğu koy ve 5–6 dakika hiç oynatma. Erken çekersen yüzeyi tavada kalır; altı kızarınca kendiliğinden ayrılır. Çevir, öteki yüzünü 5 dakika pişir.",
+    "Sebzeyi doğra: Tavuk pişerken {marul} marulu yaprak yaprak yıka, bezle kurula, 2 cm genişliğinde şerit kes. {salatalik} salatalığı ve {domates} domatesi yıka, 1,5 cm'lik küp doğra. Küçük doğranan sebze her kaşığa patlakla birlikte gelir.",
+    "Kontrol et, dinlendir: Tavuğun en kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse kapağı kapatıp kısık ateşte 2 dakika daha tut. Temiz tahtada 3 dakika beklet, sonra liflerine dik yönde 1 cm'lik dilimler kes.",
+    "Kâseyi kur: Marulu, salatalığı ve domatesi limonlu sosun üstüne koy, dipten yukarı çevirip harmanla. Tavuğu üstüne diz. {karabugday-patlagi} karabuğday patlağını en son serp. Patlak 3–4 dakikada nem çekip yumuşar; hepsi sığmazsa yarısını yanında tut, yedikçe ekle."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Patlağın kıtırlığı bu kâsenin yarısıdır. Yumuşamışsa kuru tavada kısık ateşte 2 dakika çevir, soğuyunca yeniden sertleşir.",
+    "Yağ olmadığı için tavuk çabuk kurur. Süreyi uzatmak yerine kesip bak; içi beyazladıysa hemen ocaktan al.",
+    "Soğuk yiyeceksen tavuğu ve sebzeyi ayrı kaplarda dolaba koy, patlağı kuru bir torbada taşı. Tavuk 3 gün, doğranmış sebze 1 gün durur."
+  ]
 }

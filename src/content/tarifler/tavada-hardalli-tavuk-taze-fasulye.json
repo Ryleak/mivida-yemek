@@ -1,7 +1,7 @@
 {
   "ad": "Tavada hardallı tavuk, taze fasulye",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 30,
+  "sure": 27,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Hardal, bal, karabiber, bir tutam tuz ve bir kaşık suyu çırp. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Haşlanmış fasulyeyi ekle, 5 dakika, kenarları kızarana kadar çevir.",
-    "Tavuğu geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Tabağa al, sıcak ye."
+    "Suyu koy, fasulyeyi ayıkla: Orta boy bir tencerede {su:1000} suyu {tuz:5} tuzla yüksek ateşe koy. Kaynayana kadar {taze-fasulye} taze fasulyeyi yıka, iki ucunu kes, yanında ip gibi kılçık varsa çekip at. 4 cm boyunda böl.",
+    "Fasulyeyi haşla: Fasulyeyi fokurdayan suya at, kapağı açık 8–10 dakika haşla. Bir tane çıkarıp ısır; diş geçmeli, gıcırdamamalı. Çiğ fasulye mideyi bozar, bu adımı kısaltma. Süz ve süzgeçte bırak, buharı kalan ıslaklığı alır.",
+    "Tavuğu doğra: Fasulye haşlanırken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar. Yıkamadan, kâğıt havluyla kurula, 3 cm'lik küpler kes. {tuz:1} tuzla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu çırp: Küçük bir kapta {hardal} hardalı, {bal} balı, {karabiber} karabiberi ve {su:30} suyu pürüzsüz olana kadar karıştır. Kenarda dursun; bal yanmasın diye tavaya en son girecek.",
+    "Tavuğu kızart: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını yay, ateşi orta-yükseğe çıkar. Tavuğu tek sıra koy, 3 dakika oynatma. Çevir, 4–5 dakika daha pişir. En iri küpü kes; içi beyaz, suyu berrak olmalı (74 °C). Tabağa al.",
+    "Fasulyeyi kızart: Süzülmüş fasulyeyi aynı tavaya yay. Orta-yüksek ateşte 4 dakika, dakikada bir çevir. Kabuğu yer yer buruşup kahverengi benek almalı; tavada kalan yağ buna yeter.",
+    "Sosla ve ye: Tavuğu geri koy, ateşi kısık-ortaya indir, sosu dök. 1 dakika çevir; sos köpürüp fasulyeye parlak bir kat gibi yapışınca ocağı kapat. Hepsini derin tabağa al, tavada kalan sosu kaşıkla üstüne sıyır."
+  ],
+  "puf": [
+    "Hardal uzun kaynarsa keskinliğini yitirir, bal da dibe yapışır. Sos girdikten sonra tavanın başından ayrılma.",
+    "Fasulyeyi tavaya ıslak atarsan yağ sıçrar ve kızarmaz. Süzgeçte buharı bitene kadar tut.",
+    "Sos çabuk koyulaştıysa bir kaşık su ekle, ocağı kapat ve çevir. Yeniden akışkan olur.",
+    "Saklama: Dolapta, kapaklı kapta 3 gün durur. Kısık ateşte bir kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

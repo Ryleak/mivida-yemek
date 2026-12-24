@@ -1,7 +1,7 @@
 {
   "ad": "Fırında tavuk ciğeri, kapya ve soğan",
   "ozet": "Yağ sıçramaz, nar ekşisiyle parlar.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Fırını içinde tepsiyle 230 dereceye ısıt. Biberi ve soğanı ince şerit kes, yağın yarısı ve tuzla kızgın tepsiye yay, 6 dakika pişir.",
-    "Ciğerin sinirini ve yeşil lekeli yerini ayır, irilerini 3 santime böl. Yıkama, kağıt havluyla kurula. Kimyon, pul biber ve kalan yağla ov.",
-    "Ciğeri sebzenin üstüne tek kat koy. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka. 9-10 dakika pişir, yarısında çevir.",
-    "En iri parçayı kes: ortası pembe ya da kanlı kalmamalı, gerekirse 2 dakika daha tut. Tuzu şimdi at.",
-    "Nar ekşisini gezdir, kıyılmış maydanozu serp. Lavaşı fırında 1 dakika ısıtıp yanında ye."
+    "Fırını tepsiyle ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 230 dereceye getir (fanlıda 210). 13 dakika kadar sürer. Ciğer ancak yüksek ısıda, kızgın tepside kızarır; ılık tepside suyunu salıp grileşir.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberi yıka, çekirdeklerini çıkar, 1 cm eninde şerit kes. {kirmizi-sogan} kırmızı soğanı soy, yarım santim kalınlığında yarım ay doğra. {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla karıştır. {maydanoz} maydanozu yıka, kurula, kıyıp kenara koy.",
+    "Sebzeyi önden pişir: Kızgın tepsiyi eldivenle çıkar, sebzeyi yay, orta rafta 7 dakika pişir. Soğanın kenarı şeffaflaşır, biber yumuşamaya başlar.",
+    "Ciğeri ayıkla: Bu sırada {tavuk-cigeri} tavuk ciğerini dolaptan çıkar, yıkama. Beyaz sinirlerini ve yağlarını bıçak ucuyla kes. Yeşil ya da sarı lekeli yeri at; öd değmiştir, acıdır. 3 cm'lik eş parçalara böl, kâğıt havluyla her yanını kurula.",
+    "Baharatla: Ciğeri {zeytinyagi:6} zeytinyağı, {kimyon} kimyon ve {pul-biber} pul biberle nazikçe karıştır. Tuzu şimdi koyma; ciğerin suyunu çeker, sertleştirir. Bekletme, hemen fırına girecek. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ciğeri pişir: Tepsiyi çıkar, ciğerleri sebzenin üstüne birbirine değmeden koy. 5 dakika pişir, maşayla çevir, 4–5 dakika daha pişir. Dışı koyu kahverengi ve kuru görünmeli, bastırınca yumuşak değil hafif yaylı olmalı.",
+    "Kontrol et: En iri parçayı ortadan kes; içi açık kahverengi olmalı, pembelik ve kanlı su kalmamalı (74 °C). Kalmışsa 2 dakika daha tut. {tuz:2.5} tuzu şimdi serp, karıştır.",
+    "Lavaşla sun: Fırını kapat, {lavas} lavaşı tel rafta 1 dakika ısıt; fazlası kurutup kırar. {nar-eksisi} nar ekşisini ciğerin üstüne gezdir, maydanozu serp. Lavaşı ikiye böl, ciğeri ve sebzeyi içine sar ya da yanında ye."
+  ],
+  "puf": [
+    "Ciğer pişince beklemez; dakikalar geçtikçe sertleşir ve kurur. Lavaşı ve maydanozu önceden hazır et, çıkınca hemen ye.",
+    "Kokusu ağır geliyorsa sorun çoğu zaman tazelik ve öddür. Rengi canlı, parlak, ekşi kokmayan ciğer al; lekeli yerini cömertçe kes.",
+    "Nar ekşisini fırına koyma. Şekeri 230 derecede yanar; sıcak ciğere sonradan gezdirince zaten parlar.",
+    "Saklama: En geç 2 saat içinde dolaba koy, 2 gün içinde ye. Tavada 1 kaşık suyla kapağı kapalı ısıt, dumanı tütünce al."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Zeytinyağlı taze fasulye",
-  "ozet": "Soğuk servis.",
-  "sure": 40,
+  "ozet": "Domatesli, ılık ya da soğuk yenir.",
+  "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "taze-fasulye",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Fasulyenin uçlarını ve yan liflerini çek, ikiye kır, yıka.",
-    "Soğanı yarım ay doğra, domatesi rendele.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
-    "Fasulyeyi ekle, 5 dakika çevir; rengi canlansın.",
-    "Domates, tuz ve yarım su bardağı sıcak suyu ekle.",
-    "Kapağı kapalı, kısık ateşte 30 dakika, fasulye yumuşayıp rengi koyulaşana kadar pişir. Tencerede soğut, ılık ya da soğuk ye."
+    "Fasulyeyi ayıkla: {taze-fasulye} taze fasulyeyi yıka. İki ucunu kes, ucu keserken yandan aşağı çek; kılçık ip gibi gelirse öbür yandan da çek. Uzunları ikiye böl. Kılçığı kalan fasulye ne kadar pişerse pişsin ağızda lif bırakır. Bu iş 8–10 dakika sürer.",
+    "Soğanı yumuşat: {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes. 24–26 cm'lik geniş, kalın tabanlı tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını ve soğanı koy, 4 dakika, ara sıra karıştır. Soğan şeffaflaşsın ama sararmasın; zeytinyağlıda kavruk tat istenmez.",
+    "Domatesi rendele: Soğan yumuşarken {domates} domatesi ortadan kes, rendenin iri yüzünde kabuğuna kadar rendele, elinde kalan kabuğu at. Suyunu dökme, fasulye onunla pişecek. Isıtıcıda biraz su kaynat.",
+    "Fasulyeyi çevir: Fasulyeyi ekle, 4–5 dakika, alttan üste çevir. Rengi canlı yeşile döner ve parlar. Yağla kaplanan fasulye uzun pişmede dağılmaz.",
+    "Domatesi ve suyu ekle: Domatesi üstüne yay, {su:100} sıcak suyu kenardan dök. {tuz:5} tuzu serp, karıştırmadan kaynat. Su fasulyenin yarısına bile gelmez; doğrusu budur, zeytinyağlı kendi buharında pişer.",
+    "Kısık ateşte pişir: Kapağı sıkıca kapat, kısık ateşte 30–35 dakika pişir. 20. dakikada tencereyi iki kulpundan tutup salla ve suyuna bak; dibi kurumuşsa yarım çay bardağı sıcak su kat. Kaşıkla karıştırma, fasulye kırılır.",
+    "Piştiğini anla: Bir fasulye al, çatalla ortasından bastır. Direnmeden bölünmeli, yerken gıcırdamamalı; rengi canlı yeşilden mat, koyu yeşile dönmüş olmalı. Dişe geliyorsa 5 dakika daha tut. Dipte birkaç kaşık yağlı, koyu su kalmalı; çoksa kapağı açıp 2 dakika kaynat.",
+    "Tencerede ılıt: Ocağı kapat, kapağı kapalı 10 dakika beklet; fasulye suyunu geri çeker. Servis tabağına al, dibindeki yağlı suyu üstüne gezdir. Bu hâliyle ılık yenir. Soğuk seversen oda sıcaklığına inince dolaba koy, 2 saat sonra hazırdır."
+  ],
+  "puf": [
+    "Fasulyeyi kırıp dene: çıt diye kırılıyorsa tazedir. Bükülüyorsa bayattır, 10–15 dakika fazla ister ve liflenir.",
+    "Suyu baştan çok koyarsan fasulye haşlanır, yağı ve domatesi tatsız bir suda kalır. Azalınca eklemek her zaman daha kolaydır.",
+    "Yeşil kalsın diye erken alma. Zeytinyağlı fasulyenin tadı, rengi koyulaşıp tam yumuşayınca oturur.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün daha lezzetlidir. Yemeden 15 dakika önce çıkar; donan yağ çözülsün."
   ]
 }

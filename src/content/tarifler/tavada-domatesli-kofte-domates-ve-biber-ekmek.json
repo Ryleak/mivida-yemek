@@ -1,7 +1,7 @@
 {
   "ad": "Tavada domatesli köfte, domates ve biber, ekmek",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 24,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,19 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Köfteleri bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Köfteleri diz, 4 dakika dokunma, çevir. İki yüzü kızarınca ateşi kıs, 10 dakikaya tamamla. Bir köfteyi ortadan kes: içinde pembelik kalmamalı. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Köfteleri geri koy, birlikte 1 dakika ısıt.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Sebzeyi doğra: {domates} domatesi soy, 1 cm'lik küp doğra, akan suyunu kâsede tut. {biber} yeşil biberin sapını ve çekirdeğini çıkar, 3 cm boyunda parçalara böl. Sebzeyi etten önce doğra ki tahtayı arada yıkaman gerekmesin.",
+    "Harcı yoğur: {yagsiz-kiyma} kıymayı dolaptan çıkar. {kekik} kekiği avcunda ufalayıp üstüne at, {karabiber} karabiber, {tuz:1.5} tuz ve {su:15} soğuk suyu ekle. 2 dakika yoğur; harç kâsenin dibini temiz bırakınca tamamdır.",
+    "Köfteleri yap: Islak elle 5 eş parça ayır. 1,5 cm kalınlığında yassılt, kenarlarındaki çatlakları parmağınla kapat, ortalarına hafifçe bastır. Tabağa koy. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya koy, her yüzünü 1 dakika, çizgi çizgi kızarana kadar tut. Tabağın kenarına al. Tava köfteye de hazır oldu.",
+    "Köfteleri kızart: Tavaya {zeytinyagi:3} zeytinyağını yay. Köfteleri aralıklı diz, orta ateşte 4 dakika dokunma. Altı kahverengi olunca çevir, 4 dakika daha pişir ve temiz bir tabağa al. İçi sosta tamamlanacak.",
+    "Biberi ve salçayı kavur: Tavayı yıkama. {zeytinyagi:5} zeytinyağını ve biberi koy, 2 dakika, kabuğu yer yer kabarana kadar çevir. {domates-salcasi} domates salçasını ekle, 1 dakika ez ve karıştır; rengi koyulaşıp çiğ kokusu gider.",
+    "Sosu pişir: Domatesi suyuyla, {tuz:0.5} tuzu ve {su:30} sıcak suyu ekle. Dipteki tortuyu tahta kaşıkla kazı. Kapaksız, orta ateşte 4 dakika pişir; domates ezilip sos kaşığın sırtında kalınca koyulaşmıştır.",
+    "Köfteyi sosa al: Köfteleri biriken suyuyla sosa yerleştir, kapağı kapat, kısık ateşte 2 dakika pişir. Birini böl: içinde pembelik kalmamalı (71 °C). Sos çok koyulaştıysa 1–2 kaşık sıcak su kat. Çukur tabağa al, ekmeği sosa banarak ye."
+  ],
+  "puf": [
+    "Domates sosu ancak kaynayınca tatlanır. Ekşiyse kapaksız 2 dakika daha pişir; suyu uçtukça ekşiliği yumuşar.",
+    "Köfteyi sosun içinde uzun süre kaynatma; yağsız kıyma sertleşir. İki dakika içini tamamlamaya yeter.",
+    "Kışın domates sulu ve soluksa salçayı bir dakika fazla kavur, renk ve tat oradan gelir.",
+    "Saklama: Köfteyi sosuyla kapaklı kapta dolapta 3 gün tut. Kapaklı tavada 2 kaşık suyla, dumanı tütene kadar ısıt; ekmeği o gün kızart."
   ]
 }

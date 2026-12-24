@@ -1,7 +1,7 @@
 {
   "ad": "Tavada limonlu kekikli levrek, ıspanak",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 19,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Levreği bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Levreği derisi alta gelecek biçimde koy, ilk dakika spatulayla hafifçe bastır. 5 dakika sonra çevirip 8 dakikaya tamamla. Çatalla ayrılıyor ve eti mat beyazsa hazırdır. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Levreği geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Levreği kurula: {levrek} levrek filetosunu dolaptan şimdi çıkar, yıkama. Kılçığını parmağınla yokla, cımbızla çek. Derisine enine iki sığ çizik at ki tavada büzülmesin. Önce deriyi, sonra eti kâğıt havluyla bastırarak kurula, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Tavaya girene kadar üstü kapalı dolapta tut. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ispanağı yıka: {ispanak} ıspanağı bol suda çalkala, yaprakları suyun üstünden al, suyu değiştirip yinele. Süz, havluyla sıkıp kurula, iri doğra. Körpe sapları atma, ince kıyıp yaprağa kat.",
+    "Deriyi kızart: Ispanağı kurularken 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koy. Yağ dalgalanınca levreği derisi alta gelecek biçimde yatır, 30 saniye spatulayla düz bastır. Sonra 3 dakika oynatma; et kenardan ortaya beyazlaşır, deri altın rengi olup tavayı bırakır.",
+    "Limonlu yağı çırp: Balık oynatmadan pişerken {limon-suyu} limon suyunu, {kekik} kekiği ve {zeytinyagi:3} zeytinyağını bir fincanda çatalla çırp. Balığa sürme; ıslanan deri çıtırlaşmaz, limon da eti ağartır.",
+    "Çevir, dinlendir: Filetoyu bir kez çevir, 1–2 dakika daha pişir. En kalın yere çatal bastır; mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Tabağa derisi üstte al ve üstünü örtme, buhar deriyi yumuşatır.",
+    "Ispanağı söndür: Aynı tavaya {zeytinyagi:2} zeytinyağını ve ıspanağı koy, ateşi orta-yükseğe çıkar. 2 dakika maşayla çevir; yapraklar sönüp koyulaşınca {sarimsak-tozu} sarımsak tozunu ve {tuz:0.5} tuzu at, 15 saniye daha karıştır. Su biriktiyse ıspanağı kenara çekip suyu uçur.",
+    "Tabakla: Ispanağı tabağın ortasına yay, levreği derisi yukarı bakacak biçimde üstüne koy. Limonlu yağı bir kez daha çırp, ıspanağa ve balığın kenarına dök, derinin üstüne dökme. Deri çıtırken ye."
+  ],
+  "puf": [
+    "Fileto tavaya konunca kıvrılıyorsa korkma, ilk yarım dakika bastırman yeter. Bastırmazsan ortası tavaya değmez, çiğ kalır.",
+    "Balık bekledikçe soğur, bu yüzden ıspanağı yıkanmış ve doğranmış olarak ocağın yanında tut. Ara yalnız 2 dakika sürsün.",
+    "Kekiği tavaya atma. Kuru kekik kızgın yağda kararır; limonlu yağda beklerse kokusu yumuşayıp açılır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Tavada kapağı kapalı, dumanı tütene kadar bir kez ısıt; deri çıtırlığını yitirir."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer dana şinitzel",
   "ozet": "Kızartma yağı yok.",
-  "sure": 20,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Eti streç arasında yarım santime döv, kurula, tuzla.",
-    "Galeta ununu yağla parmak ucunda ov; yağ eşit dağılır, kaplama airfryer'da da kızarır.",
-    "Eti una, çırpılmış yumurtaya, galetaya bula. Airfryer'ı 200 derecede 3 dakika ısıt.",
-    "5 dakika pişir, çevir, 4 dakika daha, kaplama altın rengi olana kadar pişir. Limonlu rokayla ye."
+    "Eti incelt: {biftek} bifteği dolaptan çıkar, kâğıt havluyla kurula. Avuç içi büyüklüğünde parçalara böl, iki kat streç film arasına koy. Et döveceği ya da kalın tabanlı bardakla ortadan kenara doğru vurup 7–8 milim kalınlığa indir. Kalınlık her yerde aynı olsun, yoksa ince kenar yanar.",
+    "Tuzla: Etlerin iki yüzünü tekrar kurula, {tuz:2.5} tuz ve {karabiber:0.5} karabiber serp. Tahtayı, dövecek aletini ve elini sıcak, köpüklü suyla yıka.",
+    "Galetayı yağla ov: Geniş bir tabakta {galeta-unu} galeta ununu {zeytinyagi} zeytinyağıyla parmak uçlarınla 1 dakika ov. Islak kuma benzemeli, topak kalmamalı. Airfryer'da kızartma yağı olmadığı için kabuğa rengini bu yağ verir.",
+    "Üç tabak kur: Bir tabağa {un} unu yay. Derin bir tabağa {yumurta} yumurtayı kır, çatalla 30 saniye çırp. Yanına yağlı galetayı koy. Airfryer'ı boş olarak 200 derecede 3 dakika çalıştırmaya başla.",
+    "Eti kapla: Eti önce una bula, fazlasını silkele. Sonra yumurtaya batır, damlasını süzdür. En son galetaya yatır, avucunla bastır, çevirip yine bastır. Un yumurtayı, yumurta galetayı tutar; birini atlarsan kabuk pişerken soyulur.",
+    "Pişir ve çevir: Etleri sepete tek kat, üst üste gelmeden diz. 200 derecede 5 dakika pişir. Spatulayla altından girip çevir, 3–4 dakika daha pişir. İki yüz de altın rengi olmalı, spatulayla dokununca kuru ses gelmeli.",
+    "Kontrol et, servis et: Bir parçayı kes; ince et olduğu için içi boydan boya pişmiş olmalı, kırmızı yer kalmamalı (63 °C'nin üstü). {roka} rokayı yıkayıp kurula, tabağa yay, şinitzeli yanına koy. {limon} limonu dilimleyip yanında ver, yerken sık; önceden sıkarsan kabuk yumuşar."
+  ],
+  "puf": [
+    "Kabukta beyaz kuru lekeler kaldıysa galeta orada yağsızdır. Üstüne parmağınla bir damla yağ sür, 1 dakika daha pişir.",
+    "Kaplanmış eti tezgâhta bekletme. Un ıslanır, kabuk hamurlaşıp etten ayrılır; kapladığın gibi pişir.",
+    "İki kişilik et 25 cm'lik sepete tek kat sığar. Sepetin küçükse iki seferde pişir, süreye 9 dakika ekle. İlk partiyi tel ızgarada beklet; tabakta altı buğulanır.",
+    "Saklama: Dolapta 2 gün durur. Airfryer'da 180 derecede 4 dakikada kabuğu yeniden çıtırlaşır; mikrodalga kabuğu ıslatır."
   ]
 }

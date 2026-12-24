@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli kabak spagetti",
   "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve yeşil mercimek.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Zeytinyağı ve kimyonla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Mercimeği üstüne koyup bekletmeden ye."
+    "Mercimeği süz: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgeçte soğuk suyla durula, suyu berrak akınca dur. Süzgeci silkele, taneleri kâğıt havluya yay. Kendin haşlayacaksan 25–30 dakika önce başla, taneler dişe gelirken süz.",
+    "Kabağı şerit yap: {kabak} kabağı yıka, uçlarını kes. Soyacağı kabuğuyla birlikte boydan boya çek, geniş ve ince şeritler çıkar. Çekirdekli göbeği yarım santimlik küçük küpler doğra; mercimekle aynı boya yaklaşsın, onunla pişecek. Şeritleri kâğıt havluya ser.",
+    "Çekirdekle sosu yap: 28 cm'lik yapışmaz tavada {kabak-cekirdegi} kabak çekirdeğini yağsız, orta ateşte 2 dakika, kabarana kadar kavur. {feslegen} fesleğen yaprağı ve {sarimsak} sarımsakla havanda döv ya da ince kıy. {yogurt} yoğurt ve {tuz:1} tuzla karıştır.",
+    "Göbeği kızart: Tavaya {zeytinyagi} zeytinyağını koy, orta-yüksek ateşte yağ dalgalanınca kabak küplerini at. 2 dakika, bir yüzü sararana kadar çevir. Küpler suyunu burada bırakır, mercimeği ıslatmaz.",
+    "Mercimeği ısıt: Mercimeği ekle, ateşi ortaya indir, 3 dakika tavayı sallayarak çevir. Taneler matlaşıp birbirinden ayrılınca {kimyon} kimyonu ve {tuz:0.5} tuzu at, 30 saniye sonra ocağı kapat. {limon-suyu} limon suyunu gezdir, bir tabağa al ve üstünü ört.",
+    "Şeritleri çevir: Tavayı kâğıt havluyla sil, yüksek ateşte yarım dakika ısıt. Şeritleri yağsız ve tuzsuz koy, maşayla 2 dakika çevir. Uçları kıvrılıp rengi parlayınca al; yumuşamasını beklersen tabakta erir.",
+    "Sosla karıştır, tabağa al: Tavayı ocaktan al, 1 dakika bekle, birikmiş su varsa dök. Sosu ekleyip şeritlere sar. Kabağı tabağa yay, mercimeği ortasına koy. Yerken alttan üste karıştır; ekşi mercimek yoğurtlu kabağı açar. Bekletmeden ye."
+  ],
+  "puf": [
+    "Mercimek tavada kuruyup sertleştiyse fazla çevrilmiştir. 1 kaşık su serp, kapağı 1 dakika kapat, yumuşar.",
+    "Limonu sosa değil mercimeğe vermenin nedeni var: mercimeğin ağır tadını ekşi keser, yoğurt da daha az sulanır.",
+    "Sosu rondoda yapacaksan yoğurdu da içine kat. Bu kadar az çekirdek tek başına bıçağa değmeden kenara savrulur.",
+    "Saklama: Mercimek kapaklı kapta dolapta 3 gün durur, soğuk da yenir. Kabağı taze pişir, soslu hâliyle saklanmaz."
   ]
 }

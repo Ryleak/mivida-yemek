@@ -4,6 +4,7 @@
   "sure": 14,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -24,11 +25,18 @@
     }
   ],
   "adimlar": [
-    "Biberi enine, 2 cm kalınlığında halkalar kes, çekirdeklerini al.",
-    "Sepete pişirme kâğıdı ser, kenarlarını yukarı kıvır ki yumurta akmasın. Halkaları diz.",
-    "180 derecede 3 dakika önden pişir; biber yumuşar.",
-    "Yumurtaları bardakta çırp, tuzla, halkaların içine paylaştır.",
-    "180 derecede 6-7 dakika, ortası tamamen katılaşana kadar pişir.",
-    "Pul biber ve maydanoz serp."
+    "Biberi halka kes: Airfryer'ı 180 derecede boş olarak 3 dakika ısınmaya bırak. {kapya-biber} kapya biberi yıka, kurula. En geniş yerinden 2 cm kalınlığında 5–6 halka kes; ince halkadan yumurta taşar. İçindeki çekirdeği ve beyaz damarları parmağınla it. Sivri uçta kalanı küçük doğra.",
+    "Kâğıdı hazırla: Pişirme kâğıdını sepetin tabanından 3 cm büyük kes, kenarlarını yukarı kıvır, tepsi gibi olsun. Halkaları tezgâhta kâğıdın üstüne diz; dik değil, düz otursun. Doğradığın uçları da kenara koy.",
+    "Biberi önden pişir: Kâğıdı halkalarla birlikte sıcak sepete indir; biberin ağırlığı kâğıdı tutar. 180 derecede 3 dakika pişir. Biber yumuşayıp kâğıda oturur, altındaki boşluk kapanır. Çiğ biberle başlarsan yumurta pişer, biber sert kalır.",
+    "Yumurtayı çırp: Bu arada {yumurta} yumurtayı dolaptan çıkar, bardağa kır, {tuz:1} tuzla 20 saniye çırp. {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Halkanın dibini kapat: Sepeti çek, her halkanın içine birer kaşık yumurta dök, 1 dakika pişir. Dipte ince bir kat tutar ve tıkaç olur. Yumurtanın hepsini birden dökersen halkanın altından kâğıda akar.",
+    "Doldur ve pişir: Kalan yumurtayı halkalara paylaştır, kenarın biraz altında bırak; kabarır. 180 derecede 5–6 dakika pişir. Ortası kabarmış ve mat olmalı, bıçağı batırınca akışkan yumurta çıkmamalı. Islaksa 1 dakika daha tut.",
+    "Tabağa al: Kâğıdı iki ucundan tutup tahtaya kaydır, 1 dakika beklet; yumurta bibere tutunur. Halkaları ince spatulayla altından kaldır, tabağa diz. {pul-biber} pul biberi ve maydanozu üstlerine serp."
+  ],
+  "puf": [
+    "Kâğıda biraz yumurta sızması olağandır. Pişince ince bir yaprak olur, halkanın altına kıvırıp ye.",
+    "Yuvarlak ve etli biber seç. Eğri biberin halkası kâğıda tam oturmaz, yumurtanın yarısı dışarı kaçar.",
+    "Boş kâğıdı ısınan sepete önceden koyma. Fan onu ısıtıcıya kaldırır, kâğıt tutuşabilir.",
+    "Saklama: Dolapta kapaklı kapta 1 gün durur. 160 derecede 3 dakika, ortası da ısınana kadar tut."
   ]
 }

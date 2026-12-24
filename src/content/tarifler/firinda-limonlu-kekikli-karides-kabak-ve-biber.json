@@ -37,13 +37,19 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 11 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Karidesi ekle, üst üste gelmesin. 9 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Tabağa al, sıcak ye."
+    "Karidesi çözdür: {karides} karides ayıklanmış olsun: kabuğu, başı ve sırtındaki siyah damar alınmış. Donmuşsa bir gece önceden dolaba, süzgeçle bir kâsenin üstüne koy; eriyen suyu altta kalsın. Unuttuysan ağzı kapalı poşetle soğuk suda 20 dakikada çözülür. Fırına girene kadar dolapta dursun.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. En geniş tepsine pişirme kâğıdı ser; karides de sebze de tek sıra durmalı.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, boyuna ikiye böl, 1 cm kalınlığında yarım aylar kes. {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kareler doğra. Kâğıt havluyla kurula, tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştırıp aralıklı yay.",
+    "Sebzeyi önce pişir: Tepsiyi ısınmış fırının orta rafına ver, 12 dakika pişir. Kabağın altı yer yer sararmalı, biberin kenarı büzülmeli. Karides bunun yarısı kadar sürede piştiği için sonradan girecek.",
+    "Karidesi kurula: Sebzenin bitmesine 4 dakika kala karidesi dolaptan çıkar. Yıkama; kâğıt havlunun arasına yay, üstten bastırıp suyunu al. Islak karides tepside kendi suyunda haşlanır, sertleşir.",
+    "Karidesi baharatla: Bir kâsede {zeytinyagi:6} zeytinyağı, {limon-suyu} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz ve {karabiber:0.5} karabiberi çırp. Karidesi içinde çevir, hemen kullan. Limonda bekleyen karides dıştan pişmiş gibi beyazlar, fırında lastikleşir.",
+    "Fırına ekle: Tepsiyi çıkar, sebzeyi çevirip kenarlara it. Karidesi ortaya tek sıra diz, kâsede kalan sosu üstüne dök. Orta rafta 6–8 dakika pişir, dördüncü dakikada maşayla bir kez çevir. Kâseyi ve maşayı sıcak, köpüklü suyla yıka.",
+    "Kontrol et, tabağa al: Karides griden pembeye dönmüş, eti matlaşmış ve C harfi gibi kıvrılmışsa hazırdır. Birini ortadan kes, saydam yer kalmasın; kaldıysa 1 dakika daha ver. Tepside bekletme, sıcak kâğıt pişirmeyi sürdürür. Sebzeyle birlikte tabağa al, dipteki limonlu yağı üstüne gezdir."
+  ],
+  "puf": [
+    "Uçları birleşip halka olan karides fazla pişmiştir ve geri dönüşü yoktur. Emin değilsen tepsiyi 1 dakika erken çıkar.",
+    "Karideslerin boyu farklıysa irileri kenara, küçükleri ortaya koy; tepsinin kenarı daha sıcaktır.",
+    "Kekiği avcunda ovarak at. Kuru kekik ovulunca kokusunu bırakır, bütün hâlde yalnız dişe gelir.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Yeniden ısıtınca sertleştiği için kapaklı tavada, kısık ateşte yalnız dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Parmak köfte ve piyaz",
   "ozet": "Köfteci usulü, piyazı konserveden.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -49,9 +49,18 @@
     }
   ],
   "adimlar": [
-    "Soğanın üçte ikisini rendele, suyunu sık. Kıyma, rendelenmiş soğan, galeta unu, kimyon, karbonat ve tuzu 4 dakika yoğur.",
-    "Islak elle 12 parmak köfte yap, 5 dakika dolapta beklet; dağılmaz.",
-    "Fasulyeyi durula. Domates, kıyılmış maydanoz, ince doğranmış kalan soğan, sirke, yağın yarısı ve tuzla karıştır.",
-    "Tavada kalan yağı orta-yüksek ateşte ısıt, köfteleri çevirerek 9-10 dakika kızart. İçi pembe kalmasın, piyazla ye."
+    "Harcı yoğur: {sogan:60} soğanı rendenin ince yüzüyle rendele, avcunda sıkıp suyunu at; sulu soğan köfteyi dağıtır. {kiyma} kıymayı dolaptan çıkar. Geniş bir kapta soğan, {galeta-unu} galeta unu, {kimyon} kimyon, {karbonat} karbonat ve {tuz:3} tuzla 4 dakika yoğur. Harç kabın kenarından toparlanıp eline hafif yapışınca olmuştur.",
+    "Köfteleri şekillendir: Elini soğuk suyla ıslat. Harcı 12 eşit parçaya böl, her birini 2 cm kalınlığında, 9 cm boyunda çubuk yap. Uçları sivri kalmasın, ince uç önce yanar. Tabağa diz, üstünü kapat, piyaz bitene kadar dolapta tut; soğuyan köfte tavada şeklini korur. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Piyazın soğanını ov: {sogan:30} soğanı kâğıt inceliğinde yarım ay kes. Bir kâsede {tuz:1} tuz ve {sirke} sirkeyle yarım dakika ov. Yumuşayıp parlayınca keskinliği gitmiştir.",
+    "Piyazı karıştır: {fasulye-konserve} konserve fasulyeyi süzgece dök, köpüğü bitene kadar soğuk suyla durula, süz. {domates} domatesi 1 cm'lik küp doğra, {maydanoz} maydanozu kıy. Hepsini soğanın kâsesine al, {zeytinyagi:5} zeytinyağını gezdir. Kaşıkla alttan üste çevir, fasulyeyi ezme. Köfteler pişerken tezgâhta beklesin, tadı fasulyeye geçer.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:5} zeytinyağını koy, tavayı eğerek tabana yay. Yağ dalgalanınca köfteleri dolaptan çıkar.",
+    "Köfteleri kızart: Köfteleri aralarında yarım santim kalacak biçimde diz, orta ateşte 3 dakika oynatma; altı kahverengi olunca kolayca döner. Sonra 2 dakikada bir çeyrek tur çevir, dört yanı da kızarsın. Toplam 10–11 dakika sürer. Dışı erken kararırsa ateşi biraz kıs.",
+    "Kontrol et, tabağa al: En kalın köfteyi ortadan böl; içinde pembelik kalmamalı, suyu berrak akmalı (71 °C). Pembeyse 2 dakika daha çevir. Köfteleri tabakta 2 dakika dinlendir, suyu içinde kalsın. Piyazın tuzuna bak, yanına koy."
+  ],
+  "puf": [
+    "Karbonat köfteyi kabartır ve yumuşak tutar. Listedekinden fazlası sabun gibi bir tat bırakır.",
+    "Vaktin varsa yoğrulmuş harcı üstü kapalı olarak dolapta 2 saat beklet; köfteci köftesinin dokusu buradan gelir. Beklemeden de olur.",
+    "Köfte tavada çatlıyorsa harç az yoğrulmuştur. Kalan köfteleri avcunda yeniden sıkıp yuvarla, öyle pişir.",
+    "Saklama: Köfte kapaklı kapta dolapta 3 gün, piyaz ayrı kapta 1 gün durur. Köfteyi kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

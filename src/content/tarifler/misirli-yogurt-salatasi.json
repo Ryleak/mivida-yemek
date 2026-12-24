@@ -1,9 +1,10 @@
 {
   "ad": "Mısırlı yoğurt salatası",
   "ozet": "Karıştır, ye.",
-  "sure": 5,
+  "sure": 8,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "misir-konserve",
@@ -23,9 +24,15 @@
     }
   ],
   "adimlar": [
-    "Mısırı süz, salatalığı küçük küp doğra, dereotunu kıy.",
-    "Yoğurdu bir tutam tuzla çırp.",
-    "Mısır, salatalık ve dereotunu yoğurda kat.",
-    "Dolapta 10 dakika serinlet, ye."
+    "Mısırı süz: {misir-konserve} konserve mısırı süzgece dök (yazan miktar süzülmüş hâlidir), soğuk suyla 20–30 saniye durula. Süzgeci birkaç kez silkele, lavabonun üstünde bırak. Süzülmeyen mısır yoğurdu sulandırır ve salataya teneke tadı verir.",
+    "Salatalığı doğra: {salatalik} salatalığı yıka, kurula. Kabuğu inceyse soyma, kalın ve acıysa soy. Boyuna dörde böl, ortadaki sulu çekirdeği kaşığın ucuyla sıyır. Kalanı mısır tanesinden az iri, 1 cm'lik küpler hâlinde doğra; her kaşığa ikisi birden gelsin.",
+    "Dereotunu kıy: {dereotu} dereotunu yıka, kâğıt havluya bastırarak kurula. Kalın saplarını kopar, ince yapraklarını bıçakla kıy. Islak dereotu bıçağa yapışır, ezilip kararır.",
+    "Yoğurdu çırp: {yogurt} yoğurdu dolaptan çıkarıp geniş bir kâseye al, {tuz:1} tuzu ekle. Kaşıkla 30 saniye, topak kalmayana ve yüzeyi parlayana kadar çırp. Kaşıktan ağır ağır akmalı; çok katıysa {su:15} soğuk su ile aç. Su gerekmiyorsa hiç koyma, sebze zaten sulanır.",
+    "Karıştır, soğuk ye: Mısırı, salatalığı ve dereotunu yoğurda kat, kaşıkla dipten üste birkaç kez çevir. Tadına bak; mısır tatlı olduğu için tuz az gelirse bir tutam daha at. İki küçük kâseye böl. Yoğurt dolaptan çıktığı için soğuktur, bekletmeden yiyebilirsin."
+  ],
+  "puf": [
+    "En sık hata mısırı ıslak katmaktır. Salata sulandıysa üstte biriken suyu kaşıkla al, karıştırma.",
+    "Vaktin varsa üstünü kapatıp dolapta 10 dakika beklet; dereotunun kokusu yoğurda geçer. Bu bekletme zorunlu değildir.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Salatalık su bırakır; yemeden önce suyunu süz, yeniden karıştır."
   ]
 }

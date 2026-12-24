@@ -4,6 +4,7 @@
   "sure": 8,
   "porsiyon": 4,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "ceviz",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Ekmeğin kabuğunu ayır, içini 2 kaşık suyla ıslatıp sık.",
-    "Cevizi robotta 10 saniye çek.",
-    "Ekmeği, biber salçasını, ezilmiş sarımsağı, kimyonu ve yağın çoğunu ekle, 15 saniye daha çek.",
-    "Tadına bak, gerekirse tuz ekle. Kaba al, kalan yağı üstüne gezdir.",
-    "Dolapta kapalı kapta 4 gün durur; bir gece bekleyince tadı oturur."
+    "Ekmeği ıslat: {ekmek} ekmeğin sert kabuğunu ayır, içini lokma lokma kopar. Üstüne {su:30} suyu gezdir, 1 dakika beklet, avucunda hafifçe sık. Bayat ekmek daha iyidir; taze ekmek sakız gibi yapışır. Ekmek salçayı ve yağı bir arada tutar.",
+    "Sarımsağı ez: {sarimsak} sarımsağı soy, bıçağın yanıyla bastır, ince kıy. Bütün atarsan robotta bir köşede kalır, tek lokmada çok sert gelir.",
+    "Cevizi kır: {ceviz} cevizi robota koy, 1 saniyelik 6–7 basışla parçala. Taneler 2–3 milim kalmalı. Sürekli çalıştırırsan ceviz yağını salar, macuna döner ve ağızda dişe gelen bir şey kalmaz.",
+    "Salçayla birleştir: Ekmeği, sarımsağı, {biber-salcasi} biber salçasını, {kimyon} kimyonu ve {zeytinyagi:25} zeytinyağını ekle. 10–15 saniye çek, arada durup kenarları spatulayla sıyır. Koyu kırmızı, sürülebilen ama pütürlü bir ezme olmalı.",
+    "Kıvamına ve tuzuna bak: Kaşığın ucuyla tat. Salça tuzlu olduğu için tarifte tuz yok; yalnız yavansa bir tutam ekle. Kaşıktan düşmeyecek kadar sertse 1 kaşık su kat, 3 saniye daha çek.",
+    "Kaba al: Acukayı küçük bir kâseye yay, kaşığın tersiyle üstünde çukurlar aç. {zeytinyagi:5} zeytinyağını gezdir; yüzeyi kurumaz, parlak durur. Hemen ye ya da üstünü kapatıp dolaba koy."
+  ],
+  "puf": [
+    "Cevizi önce tat. Acılaşmış, bayat kokan ceviz bütün acukayı bozar, hiçbir baharat örtmez.",
+    "Robotun yoksa cevizi bıçakla kıy, öbürlerini çatalla ezip karıştır. Daha iri taneli olur, tadı değişmez.",
+    "Fazla tuzlu ya da acı geldiyse salçadandır. Bir sonraki sefer tatlı biber salçası al; bu seferlik 1 lokma ıslak ekmek içi ekleyip çek.",
+    "Saklama: Kapaklı cam kapta dolapta 4 gün durur, ertesi gün tadı oturur. İçinde çiğ sarımsak ve yağ var, tezgâhta bırakma."
   ]
 }

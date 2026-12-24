@@ -16,25 +16,25 @@
         }
       ],
       "secim": "Sade derisiz göğüs seç. Hazır marinasyonda süt, soğan ve baharat karışımı olabilir. Donmuşsa önce buzdolabında çözdür.",
-      "hazirlik": "Eti yıkama. Ayrı tahtada yaklaşık 2 cm eşit parçalar kes. Kâğıt havluyla yüzeyi kurula. Et için ayrılan yağı ince tabaka halinde sür. Elleri ve temas yüzeylerini yıka.",
+      "hazirlik": "Tavuğu küp doğra: {tavuk-gogsu:160} tavuk göğsünü dolaptan pişirmeden hemen önce çıkar, yıkama; sıçrayan su mikrop yayar. Kâğıt havluyla her yanını kurula, ıslak et kızarmaz, haşlanır. Liflerine dik yönde 2 cm'lik küpler kes; eş boy parçalar aynı anda pişer. Bir kâsede {zeytinyagi:5} zeytinyağı, {tuz:1} tuz ve {karabiber:0.5} karabiberle karıştır, her küp parlasın. Bekletmen gerekmez. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Tavayı orta-yüksek ateşte ısıt. Parçaları aralıklı diz. İlk 2 dakika elleme, sonra çevir. Orta ateşte 5–9 dakika daha pişir, en kalın parçaları ölç."
+          "metin": "Tavada kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Ateşi orta-yükseğe al, küpleri tek sıra ve aralıklı diz. Yağ etin üstünde, tavaya ayrıca koyma. 3 dakika hiç oynatma; altı altın rengi olunca kendiliğinden kalkar. Sonra 4–6 dakika, arada çevirerek öteki yüzlerini kızart. Su salarsa ateşi yükselt, suyunu çekene kadar bekle."
         },
         {
           "alet": "airfryer",
           "sure": 19,
-          "metin": "Cihazın kılavuzuna göre 190 °C ayarla. Tabanı kapatmadan tek kat diz. 5. dakikada çevir, 9. dakikadan sonra sıcaklığı kontrol et. Gerekiyorsa kısa aralarla devam et."
+          "metin": "Airfryer'da kızart: Airfryer'ı 200 derecede 3 dakika boş çalıştır. Küpleri sepete tek kat, birbirine değdirmeden diz; üst üste gelen yer soluk ve ıslak kalır. 5. dakikada sepeti çek, parçaları maşayla çevir. Toplam 9–11 dakika pişir. Kenarlar altın rengi, yüzey kuru görünmeli."
         },
         {
           "alet": "firin",
           "sure": 29,
-          "metin": "Fırını 200 °C alt üst ısıt. Geniş tepsiye diz. 8. dakikada çevir. 14–20 dakika aralığında iç sıcaklığı ölç."
+          "metin": "Fırında pişir: Fırını alt-üst ayarda 200 dereceye getir, 10–15 dakika ısınsın; fanlıysa 180 derece yeter. Beklerken küpleri dolapta tut. Pişirme kâğıdı serili tepsiye aralıklı yay, orta rafa ver. 8. dakikada çevir. Toplam 14–18 dakikada kenarlar hafif kızarır. Fırında renk tavadaki kadar koyulaşmaz; koyulaşsın diye uzatırsan tavuk kurur."
         }
       ],
-      "pisti": "En kalın birkaç parçada iç sıcaklık 74 °C olsun. Termometreyi yandan merkeze sok. Çiğ etin durduğu tabağa geri koyma."
+      "pisti": "Tavuğun piştiğini gör: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı, termometre 74 °C göstermeli. Pembelik varsa 2 dakika daha pişir ve yeniden bak. Küpleri çiğken durdukları kâseye geri koyma, temiz bir tabağa al. Üstünü gevşekçe kapatıp 2 dakika dinlendir; suyu etin içinde kalır."
     },
     {
       "id": "hindi-gogsu",
@@ -52,25 +52,25 @@
         }
       ],
       "secim": "Sade derisiz göğüs seç. Hazır marinasyonda süt, soğan ve baharat karışımı olabilir. Donmuşsa önce buzdolabında çözdür.",
-      "hazirlik": "Eti yıkama. Ayrı tahtada yaklaşık 2 cm eşit parçalar kes. Kâğıt havluyla yüzeyi kurula. Et için ayrılan yağı ince tabaka halinde sür. Elleri ve temas yüzeylerini yıka.",
+      "hazirlik": "Hindiyi lokmalık kes: {hindi-gogsu:160} hindi göğsünü dolaptan son anda çıkar, yıkamadan kâğıt havluyla kurula. Lifleri uzun ve sıkıdır; çizgilerin yönünü bul, bıçağı onlara dik tutarak 2 cm kalınlığında lokmalar kes. Yanlış yönde kesilen hindi sakız gibi çiğnenir. {zeytinyagi:5} zeytinyağı, {tuz:1} tuz ve {karabiber:0.5} karabiberle ovala; bu ince yağ katı yağsız etin kurumasını geciktirir. Çiğ etin değdiği tahta ve bıçağı sıcak, köpüklü suyla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Tavayı orta-yüksek ateşte ısıt. Parçaları aralıklı diz. İlk 2 dakika elleme, sonra çevir. Orta ateşte 5–9 dakika daha pişir, en kalın parçaları ölç."
+          "metin": "Tavada mühürle: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt, su damlası üstünde yuvarlansın. Ateşi orta-yükseğe getir, hindiyi aralıklı diz; yağı üstünde olduğu için tavaya yağ koyma. İlk 3 dakika elleme, altı kızarsın. Çevir, ateşi ortaya indir ve 4–5 dakika daha, iki kez karıştırarak pişir. Hindi tavuktan çabuk kurur; 7. dakikada bir parçayı kesip bakmaya başla."
         },
         {
           "alet": "airfryer",
           "sure": 19,
-          "metin": "Cihazın kılavuzuna göre 190 °C ayarla. Tabanı kapatmadan tek kat diz. 5. dakikada çevir, 9. dakikadan sonra sıcaklığı kontrol et. Gerekiyorsa kısa aralarla devam et."
+          "metin": "Airfryer'da pişir: Airfryer'ı 190 derecede 3 dakika boş ısıt. Lokmaları sepete aralarından hava geçecek biçimde tek kat yerleştir. 5. dakikada her birini çevir. 9. dakikada en kalın parçaya bak, gerekirse 1–2 dakika daha ver. Uçlar hafif kahverengi, ortası dolgun kalmalı; büzüşmeye başladıysa süre geçmiştir."
         },
         {
           "alet": "firin",
           "sure": 29,
-          "metin": "Fırını 200 °C alt üst ısıt. Geniş tepsiye diz. 8. dakikada çevir. 14–20 dakika aralığında iç sıcaklığı ölç."
+          "metin": "Fırına ver: Fırını 200 derecede, alt-üst ayarda 10–15 dakika önceden ısıt; fanlı ayarda 180 derece kullan. Fırın ısınana kadar hindi dolapta beklesin. Kâğıt serili tepsiye tek kat yay ve orta rafa sür. 8 dakika sonra çevir, 13. dakikadan başlayarak kontrol et; çoğu fırında 14–17 dakika sürer. Rengi açık kalır, bu eksik piştiğini göstermez."
         }
       ],
-      "pisti": "En kalın birkaç parçada iç sıcaklık 74 °C olsun. Termometreyi yandan merkeze sok. Çiğ etin durduğu tabağa geri koyma."
+      "pisti": "Hindiyi kontrol et, dinlendir: Termometreyi en kalın lokmaya yandan sok; ortası 74 °C olmalı. Termometren yoksa ikiye kes, içinde pembe yer kalmamalı ve suyu berrak akmalı. Hazır değilse 1–2 dakika daha pişir. Temiz bir tabağa al, üstünü kapat, 3 dakika beklet. Hemen kesersen suyu akar, zaten yağsız olan et kuru kalır."
     },
     {
       "id": "yagsiz-kiyma",
@@ -88,25 +88,25 @@
         }
       ],
       "secim": "Dana kıyma seç. Yağ yüzdesi değiştikçe enerji değişir. Kasaptan soğansız ve baharatsız iste.",
-      "hazirlik": "Soğuk kıymayı fazla sıkıştırmadan eşit, yaklaşık 1,5 cm kalınlığında küçük yassı köfteler yap. Yağı yüzeye ince sür.",
+      "hazirlik": "Köfteleri biçimlendir: {yagsiz-kiyma:160} yağsız kıymayı pişireceğin ana kadar dolapta tut; soğuk kıyma ele yapışmaz. {tuz:1} tuz ve {karabiber:0.5} karabiberi üstüne serp, yalnız karışana kadar 20–30 saniye yoğur; fazla yoğrulan yağsız kıyma lastik gibi olur. Dörde böl, 1,5 cm kalınlığında yassı köfteler yap, ortalarına parmağınla hafif çukur bas ki kabarmasın. {zeytinyagi:3} zeytinyağını iki yüze sür. Ellerini sabunla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Orta ateşte tavaya diz, bastırma. 4 dakika sonra ters çevir. 4–6 dakika daha pişirip merkezleri kontrol et."
+          "metin": "Köfteyi tavada pişir: 24 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Köfteleri aralıklı diz; yağları üstünde, tavaya ekleme. 4–5 dakika dokunma, altında koyu kahverengi kabuk oluşunca spatulayla çevir. Öteki yüzü de 4–5 dakika pişir. Spatulayla üstüne bastırma; akan su kıymanın tek nemidir. Dışı hızlı kararıyorsa ateşi orta-kısığa al."
         },
         {
           "alet": "airfryer",
           "sure": 18,
-          "metin": "Sepete aralıklı diz. 185 °C’de 6 dakika sonra çevir. 10. dakikadan itibaren termometreyle kontrol et."
+          "metin": "Köfteyi airfryer'a ver: Airfryer'ı 190 derecede 3 dakika boş çalıştır. Köfteleri sepete aralarında bir parmak boşlukla diz, üst üste koyma. 6. dakikada çevir. Toplam 9–11 dakika sonra üstü kahverengi, kenarı sıkı olur. Yağsız kıyma az duman çıkarır ama çabuk kurur; 9. dakikada ilk kontrolü yap."
         },
         {
           "alet": "firin",
           "sure": 30,
-          "metin": "Önceden ısıtılmış 200 °C fırında geniş tepsi kullan. 9 dakika sonra çevir, 15. dakikadan itibaren ölç."
+          "metin": "Köfteyi fırında pişir: Fırını alt-üst ayarda 200 dereceye getir, 10–15 dakika ısıt; fanlıda 180 derece kullan. Fırın ısınırken köfteler dolapta dursun. Pişirme kâğıdı serili tepsiye aralıklı diz ve orta rafa koy. 9. dakikada çevir, toplam 15–18 dakika pişir. Üstü mat kahverengi olur, altında açık renkli su birikebilir; bu etin suyudur."
         }
       ],
-      "pisti": "Köftelerin merkezinde en az 71 °C ölç. Dürüm ve salata için temiz bir spatulayla küçük parçalara ayırabilirsin."
+      "pisti": "Köftenin içine bak: Bir köfteyi ortadan böl; hiç pembelik kalmamalı, termometre 71 °C göstermeli. Kıyma bütün et gibi değildir, ortası pembe bırakılmaz. Pembeyse 2 dakika daha pişir. Temiz bir tabağa al, 2 dakika dinlendir. Küçük parça isteyen yemekte temiz bir spatulayla lokmalara böl."
     },
     {
       "id": "dana-antrikot",
@@ -124,25 +124,25 @@
         }
       ],
       "secim": "Damar içi yağı belirgin olabilir. Daha hafif olsun istersen yağsız bir kesim seç.",
-      "hazirlik": "Bütün, yaklaşık 2 cm kalınlığında kemiksiz dilimi kurula. Yüzeyini az yağla kapla. Çiğ ete değen maşa ve tabağı pişmiş et için tekrar kullanma.",
+      "hazirlik": "Antrikotu hazırla: {dana-antrikot:150} antrikotu tek parça bırak; kalınlığı 2 cm kadar olsun. Vaktin varsa pişirmeden 20–30 dakika önce dolaptan çıkar, üstü kapalı beklet. Yoksa hemen pişir, her yüze yarım dakika ekle. Kâğıt havluyla iki yüzünü bastırarak kurula. Kenardaki yağ şeridini 2 cm arayla çiz, et kıvrılmasın. {zeytinyagi:3} zeytinyağını sür, {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Ellerini yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 17,
-          "metin": "Kalın tabanlı tavayı orta-yüksek ateşte ısıt. Eti 2–3 dakika oynatmadan tut, çevirip diğer yüzünü pişir. Isıyı azaltıp yan taraftan merkeze ölç."
+          "metin": "Antrikotu tavada mühürle: Kalın tabanlı 24 cm'lik tavayı orta-yüksek ateşte 3 dakika ısıt; yapışmaz tavada orta ateşte 2 dakika yeter. Antrikotu koy ve 3–4 dakika oynatma, altında koyu kahverengi kabuk oluşsun. Maşayla çevir, öteki yüzünü de 3–4 dakika pişir. Yağlı kenarını tavaya dik tutup 30 saniye erit. Yağı duman çıkarırsa ateşi ortaya indir."
         },
         {
           "alet": "airfryer",
           "sure": 21,
-          "metin": "Cihaz uygunsa 195 °C’ye getir. Dilimi düz yerleştir. 4 dakika sonra çevir ve 7. dakikadan itibaren merkezini ölç."
+          "metin": "Antrikotu airfryer'da pişir: Airfryer'ı 200 derecede 5 dakika boş ısıt; sepet kızgın olmazsa et kabuk tutmaz. Dilimi ortaya düz koy. 4. dakikada çevir, 8. dakikada en kalın yerini ölç, gerekirse 1–2 dakika daha ver. Damar yağı sepetin altına damlar; duman çıkarsa sepeti boşaltıp sil ve devam et."
         },
         {
           "alet": "firin",
           "sure": 30,
-          "metin": "210 °C ön ısıtılmış fırında kenarlı tepsiye yerleştir. 6 dakika sonra çevir, 10. dakikadan itibaren sık ölç."
+          "metin": "Antrikotu fırında pişir: Kenarlı tepsiyi boşken orta rafa koy, fırını alt-üst ayarda 210 derecede 15 dakika ısıt; fanlıda 190 derece kullan. Eti kızgın tepsiye bırak, cızırdamalı. 6. dakikada çevir. 10. dakikadan sonra 2 dakikada bir ölç; 2 cm'lik dilim 11–14 dakikada hazır olur. Kabuğu tavadaki kadar koyu olmaz."
         }
       ],
-      "pisti": "Merkez 63 °C’ye ulaştıktan sonra temiz tabakta en az 3 dakika dinlendir. Liflere dik ince kes. Kıyma için bu sıcaklığı kullanma."
+      "pisti": "Antrikotu dinlendir, dilimle: Termometreyi yandan ortasına sok; 63 °C olmalı. Termometren yoksa parmağınla bastır, et yaylanıp geri gelmeli, kesince ortası açık pembe olabilir. Çiğ ete değmemiş temiz bir tabağa al, üstünü gevşekçe kapat ve en az 3 dakika dokunma; suyu içine dağılır. Sonra liflere dik, yarım santim kalınlığında dilimle. Biriken suyu dilimlerin üstüne dök."
     },
     {
       "id": "bonfile",
@@ -160,25 +160,25 @@
         }
       ],
       "secim": "Ortası ve ucu benzer kalınlıkta bir dilim iste. Fazla pişirmeyi önlemek için erken ölç.",
-      "hazirlik": "Bütün, yaklaşık 2 cm kalınlığında kemiksiz dilimi kurula. Yüzeyini az yağla kapla. Çiğ ete değen maşa ve tabağı pişmiş et için tekrar kullanma.",
+      "hazirlik": "Bonfileyi hazırla: {bonfile:160} bonfileyi bütün bırak. 2 cm'den kalınsa avucunla hafifçe bastır, her yeri eş kalınlıkta olsun. Vaktin varsa 20–30 dakika önce dolaptan çıkarıp üstü kapalı beklet; yoksa hemen pişir ve süreye 1 dakika ekle. Zarı kaldıysa bıçak ucuyla sıyır, çiğnenmez. Kâğıt havluyla kurula. İçinde yağ az olduğu için {zeytinyagi:3} zeytinyağını her yüzüne sür. {tuz:1} tuz ve {karabiber:0.5} karabiber serp, ellerini yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 17,
-          "metin": "Kalın tabanlı tavayı orta-yüksek ateşte ısıt. Eti 2–3 dakika oynatmadan tut, çevirip diğer yüzünü pişir. Isıyı azaltıp yan taraftan merkeze ölç."
+          "metin": "Bonfileyi tavada pişir: Kalın tabanlı 24 cm'lik tavayı orta-yüksek ateşte 3 dakika ısıt; yapışmaz tavada orta ateşte 2 dakika yeter. Eti koy, 3 dakika kıpırdatma. Çevir, 3 dakika daha pişir. Maşayla yan kenarlarını da 20 saniye tavaya değdir. Ateşi ortaya indir, gerekirse 1 dakika daha tut. Bonfile yumuşaktır ama yağsızdır; fazladan 2 dakika onu kurutur."
         },
         {
           "alet": "airfryer",
           "sure": 21,
-          "metin": "Cihaz uygunsa 195 °C’ye getir. Dilimi düz yerleştir. 4 dakika sonra çevir ve 7. dakikadan itibaren merkezini ölç."
+          "metin": "Bonfileyi airfryer'a koy: Airfryer'ı 200 derecede 5 dakika boş çalıştır. Bonfileyi sepetin ortasına yerleştir, çevresi açık kalsın. 4. dakikada maşayla çevir. 7. dakikada ilk ölçümü yap; 2 cm'lik dilim çoğu cihazda 8–9 dakikada olur. Dışı ince bir kabuk bağlar, tavadaki gibi koyu olmaz."
         },
         {
           "alet": "firin",
           "sure": 30,
-          "metin": "210 °C ön ısıtılmış fırında kenarlı tepsiye yerleştir. 6 dakika sonra çevir, 10. dakikadan itibaren sık ölç."
+          "metin": "Bonfileyi fırına ver: Fırını alt-üst ayarda 210 dereceye getir, küçük kenarlı tepsiyi de içinde 15 dakika ısıt; fanlıda 190 derece kullan. Eti sıcak tepsiye koyup orta rafa sür. 5. dakikada çevir, 9. dakikadan sonra sık sık ölç. 10–13 dakika arasında hazır olur. Fırından çıkınca ısısı birkaç derece daha yükselir, bekleyip fazla pişirme."
         }
       ],
-      "pisti": "Merkez 63 °C’ye ulaştıktan sonra temiz tabakta en az 3 dakika dinlendir. Liflere dik ince kes. Kıyma için bu sıcaklığı kullanma."
+      "pisti": "Bonfileyi ölç, dinlendir: En kalın yerin ortası 63 °C olunca al. Termometren yoksa parmağınla bastır; çiğken hamur gibi çöken et şimdi yay gibi geri gelir, ortası pembe kalabilir. Temiz bir tabakta, üstü gevşekçe kapalı en az 3 dakika beklet; kesince suyu tahtaya akmaz. Keskin bıçakla 1 cm'lik dilimler kes."
     },
     {
       "id": "biftek",
@@ -196,25 +196,25 @@
         }
       ],
       "secim": "Kasabına hızlı pişirmeye uygun, sinirleri temizlenmiş bütün parça iste.",
-      "hazirlik": "Bütün, yaklaşık 2 cm kalınlığında kemiksiz dilimi kurula. Yüzeyini az yağla kapla. Çiğ ete değen maşa ve tabağı pişmiş et için tekrar kullanma.",
+      "hazirlik": "Bifteği hazırla: {biftek:160} bifteği tek parça bırak. Vaktin varsa pişirmeden 20–30 dakika önce dolaptan çıkar, üstü kapalı dursun; yoksa hemen pişir, her yüze yarım dakika ekle. Kenarındaki beyaz siniri iki üç yerinden çiz, tavada büzülüp kalkmasın. Kâğıt havluyla kurula, {zeytinyagi:3} zeytinyağıyla ovala. {tuz:1} tuz ve {karabiber:0.5} karabiberi pişirmeden hemen önce serp; tuz beklerse su çeker, yüzey ıslanır. Ellerini yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 17,
-          "metin": "Kalın tabanlı tavayı orta-yüksek ateşte ısıt. Eti 2–3 dakika oynatmadan tut, çevirip diğer yüzünü pişir. Isıyı azaltıp yan taraftan merkeze ölç."
+          "metin": "Bifteği tavada kızart: Kalın tabanlı 28 cm'lik tavayı orta-yüksek ateşte 3 dakika ısıt; yapışmaz tavayı orta ateşte 2 dakikadan uzun boş tutma. Bifteği serip spatulayla 10 saniye bastır, her yeri tavaya değsin. 2 cm'lik dilimin iki yüzünü 3–4'er dakika pişir, arada kaldırıp bakma. 1 cm'lik ince dilimde yüz başına 1,5–2 dakika yeter."
         },
         {
           "alet": "airfryer",
           "sure": 21,
-          "metin": "Cihaz uygunsa 195 °C’ye getir. Dilimi düz yerleştir. 4 dakika sonra çevir ve 7. dakikadan itibaren merkezini ölç."
+          "metin": "Bifteği airfryer'da pişir: Airfryer'ı 200 derecede 5 dakika boş ısıt. Bifteği katlamadan, sepete düz yatır. 4. dakikada çevir. 2 cm'lik dilim 8–10 dakikada hazır olur, 8. dakikada ölç. 1 cm'den inceyse toplam 5–6 dakika yeter; içinde yağ damarı bulunmadığı için uzayan her dakika eti sertleştirir."
         },
         {
           "alet": "firin",
           "sure": 30,
-          "metin": "210 °C ön ısıtılmış fırında kenarlı tepsiye yerleştir. 6 dakika sonra çevir, 10. dakikadan itibaren sık ölç."
+          "metin": "Bifteği fırında pişir: Fırını alt-üst ayarda 210 dereceye getir, tepsi içindeyken 15 dakika ısıt; fanlıda 190 derece kullan. Bifteği kızgın tepsiye düz yay, orta rafa koy. 6. dakikada çevir. 10. dakikada ölçmeye başla, 2 cm'lik dilim 11–14 dakikada pişer. Üstü gri kahverengi görünür; renk için bekletme, dereceye güven."
         }
       ],
-      "pisti": "Merkez 63 °C’ye ulaştıktan sonra temiz tabakta en az 3 dakika dinlendir. Liflere dik ince kes. Kıyma için bu sıcaklığı kullanma."
+      "pisti": "Bifteği dinlendir, ince kes: Ortası 63 °C olmalı; termometre yoksa bastırınca yaylanmalı ve kestiğin yerden kırmızı değil açık pembe su çıkmalı. Temiz bir tabağa al, üstünü gevşekçe ört, en az 3 dakika bırak. Etin çizgilerine bak, bıçağı onlara dik tutup yarım santimden ince dilimler kes. Biftek sıkı liflidir; lif yönünde kesersen çiğnemesi zorlaşır."
     },
     {
       "id": "somon",
@@ -232,25 +232,25 @@
         }
       ],
       "secim": "Kılçığı alınmış fileto seç. Yağlı bir balık. Ek yağ ve sosu hafif tut.",
-      "hazirlik": "Filetoyu buzdolabında çözdür. Ayrı tahtada kurula. Kılçık kontrolü yap. Balığa ayrılan yağı iki yüze ince sür.",
+      "hazirlik": "Somonu hazırla: {somon:160} somonu pişireceğin ana kadar dolapta tut. Donmuşsa bir gece önceden, kapalı kapta dolapta çözdür. Yıkama; parmağını etin üstünde gezdir, takılan kılçıkları cımbızla çek. Kâğıt havluyla iki yüzünü, en çok da derisini kurula; ıslak deri tavaya yapışır. {zeytinyagi:4} zeytinyağını her yanına sür, {tuz:1} tuz ve {karabiber:0.5} karabiberi etli yüzüne serp. Tahtayı sıcak, köpüklü suyla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Yapışmaz tavayı orta ateşte ısıt. Varsa derili yüz alta gelsin. 3–5 dakika sonra geniş spatulayla çevir. 2–4 dakika sonra kontrol et."
+          "metin": "Somonu tavada pişir: 24 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Somonu derili yüzü altta koy, ilk 15 saniye spatulayla hafifçe bastır ki deri kıvrılmasın. 4–5 dakika elleme; yandan bakınca açık pembe renk yarıdan yukarı çıkmış olmalı. Geniş spatulayla çevir, 2–3 dakika daha pişir. Somon kendi yağını salar, tavaya yağ ekleme."
         },
         {
           "alet": "airfryer",
           "sure": 17,
-          "metin": "Filetoyu 180 °C’de tek kat pişir. İnce filetoda 6, kalın filetoda 9. dakikada ölçmeye başla. Dağılmaması için gereksiz çevirme."
+          "metin": "Somonu airfryer'da pişir: Airfryer'ı 190 derecede 3 dakika boş çalıştır. Somonu derili yüzü altta, sepetin ortasına koy; çevirmen gerekmez. 2 cm'lik parça 8–9, 3 cm'lik parça 10–11 dakikada pişer. Üstü hafif kızarır, yanlarında beyaz benekler çıkabilir; bu balığın proteinidir, zararsızdır."
         },
         {
           "alet": "firin",
           "sure": 25,
-          "metin": "Fırını 200 °C ısıt. Filetoyu küçük bir fırın kabına koy. 10. dakikadan itibaren kalınlığına göre kontrol et."
+          "metin": "Somonu fırında pişir: Fırını alt-üst ayarda 200 derecede 10 dakika önceden ısıt; fanlıda 180 derece kullan. Somonu, derisi altta, pişirme kâğıdı serili küçük bir fırın kabına koy ve orta rafa ver. Çevirme. 2 cm'lik parça 12, 3 cm'lik parça 14–15 dakika ister. Üstü matlaşıp kenarından yağı görünmeye başlayınca kontrol et."
         }
       ],
-      "pisti": "En kalın yerinde 63 °C ölç. Kılçığı yeniden kontrol et ve servis için iri parçalara ayır."
+      "pisti": "Somonun ortasına bak: En kalın yere çatal sokup hafifçe çevir; et mat pembe görünmeli, yaprak yaprak ayrılmalı, termometre 63 °C göstermeli. Ortası koyu ve camsıysa 1–2 dakika daha pişir. Temiz bir tabağa al, 2 dakika beklet. Deriyi altından spatulayla sıyır, eti iri parçalara ayır, bu sırada kalan kılçık var mı bir daha bak."
     },
     {
       "id": "levrek",
@@ -268,25 +268,25 @@
         }
       ],
       "secim": "Kılçığı alınmış fileto seç. İnce uçlarını altına kıvırarak daha eşit pişir.",
-      "hazirlik": "Filetoyu buzdolabında çözdür. Ayrı tahtada kurula. Kılçık kontrolü yap. Balığa ayrılan yağı iki yüze ince sür.",
+      "hazirlik": "Levreği kurula, yağla: {levrek:180} levrek filetosunu pişirene kadar dolapta tut, donmuşsa geceden dolapta çözdür. Yıkama. Orta çizgi boyunca parmağını gezdirip kalan kılçıkları cımbızla çek. Derisini kâğıt havluyla kurula, keskin bıçakla 2 cm arayla iki üç sığ çizik at; ince fileto böylece tavada bükülmez. {zeytinyagi:4} zeytinyağını iki yüze sür, {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Tahtayı köpüklü sıcak suyla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Yapışmaz tavayı orta ateşte ısıt. Varsa derili yüz alta gelsin. 3–5 dakika sonra geniş spatulayla çevir. 2–4 dakika sonra kontrol et."
+          "metin": "Levreği derisinden kızart: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Filetoyu derili yüzü altta yatır, 20 saniye spatulayla bastır. 4–5 dakika hiç oynatma; deri çıtırlaşınca tavadan kendiliğinden ayrılır, erken kaldırırsan yırtılır. Geniş spatulayla çevir, etli yüzü yalnız 1–2 dakika pişir. Kuyruk ucu inceyse altına kıvır."
         },
         {
           "alet": "airfryer",
           "sure": 17,
-          "metin": "Filetoyu 180 °C’de tek kat pişir. İnce filetoda 6, kalın filetoda 9. dakikada ölçmeye başla. Dağılmaması için gereksiz çevirme."
+          "metin": "Levreği airfryer'a ver: Airfryer'ı 190 derecede 3 dakika boş ısıt. Filetoyu derisi üstte, tek kat koy; sığmazsa ikiye böl, üst üste bindirme. Çevirmeden 7–9 dakika pişir. Levrek ince olduğu için 7. dakikada bak. Deri gerilip yer yer kızarmış, etin kenarı beyazlamış olmalı."
         },
         {
           "alet": "firin",
           "sure": 25,
-          "metin": "Fırını 200 °C ısıt. Filetoyu küçük bir fırın kabına koy. 10. dakikadan itibaren kalınlığına göre kontrol et."
+          "metin": "Levreği fırında pişir: Fırını alt-üst ayarda 200 dereceye getir, 10 dakika ısıt; fanlıda 180 derece kullan. Filetoyu derisi altta, pişirme kâğıdı serili küçük tepsiye yatır, ince ucunu altına katla. Orta rafta çevirmeden 10–12 dakika pişir. Et saydamlığını yitirip beyazlaşınca çıkar; tepside bekletirsen kendi sıcaklığıyla kurumaya devam eder."
         }
       ],
-      "pisti": "En kalın yerinde 63 °C ölç. Kılçığı yeniden kontrol et ve servis için iri parçalara ayır."
+      "pisti": "Levreği kontrol et: En kalın yerine çatal batırıp çevir; et bembeyaz ve mat olmalı, yaprak yaprak ayrılmalı, termometre 63 °C göstermeli. Camsı bir şerit kaldıysa 1 dakika daha pişir. Temiz tabağa derisi üstte al ki çıtır kalsın. 1 dakika sonra iri parçalara böl, kılçık kalmış mı parmağınla yokla."
     },
     {
       "id": "mezgit",
@@ -304,25 +304,25 @@
         }
       ],
       "secim": "Kılçığı alınmış fileto seç. İnce uçlarını altına kıvırarak daha eşit pişir.",
-      "hazirlik": "Filetoyu buzdolabında çözdür. Ayrı tahtada kurula. Kılçık kontrolü yap. Balığa ayrılan yağı iki yüze ince sür.",
+      "hazirlik": "Mezgitin suyunu al: {mezgit:180} mezgit donmuşsa bir gece önceden, süzgeçli ya da derin bir kapta dolapta çözdür; tezgâhta çözdürme. Çözülünce çok su bırakır: yıkamadan kâğıt havlu arasına koy, avucunla hafifçe bastır, havlu kuru kalana kadar yenile. Kılçığını yokla. {zeytinyagi:4} zeytinyağını iki yüze sür, {tuz:1} tuz ve {karabiber:0.5} karabiberi son anda serp. Değdiği yerleri sıcak, köpüklü suyla yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 15,
-          "metin": "Yapışmaz tavayı orta ateşte ısıt. Varsa derili yüz alta gelsin. 3–5 dakika sonra geniş spatulayla çevir. 2–4 dakika sonra kontrol et."
+          "metin": "Mezgiti tavada pişir: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika boş ısıt. Filetoları aralıklı koy, 3–4 dakika dokunma; kenarları beyazlayıp altı hafif sararsın. Mezgit dağılgandır: altına geniş spatulayı bütünüyle sok, öteki elinle destekleyip bir kez çevir. 2–3 dakika daha pişir. Tavada su birikirse ateşi yükseltip uçur, yoksa balık haşlanır."
         },
         {
           "alet": "airfryer",
           "sure": 17,
-          "metin": "Filetoyu 180 °C’de tek kat pişir. İnce filetoda 6, kalın filetoda 9. dakikada ölçmeye başla. Dağılmaması için gereksiz çevirme."
+          "metin": "Mezgiti airfryer'da pişir: Airfryer'ı 190 derecede 3 dakika boş çalıştır. Sepete delikli pişirme kâğıdı ser, filetoları üstüne tek kat koy; kâğıtsız sepete yapışıp kopar. İnce uçları altına kıvır. Çevirmeden 8–10 dakika pişir. Üstü kuru ve mat, kenarları hafif sarı olunca hazırdır."
         },
         {
           "alet": "firin",
           "sure": 25,
-          "metin": "Fırını 200 °C ısıt. Filetoyu küçük bir fırın kabına koy. 10. dakikadan itibaren kalınlığına göre kontrol et."
+          "metin": "Mezgiti fırında pişir: Fırını alt-üst ayarda 200 derecede 10 dakika ısıt; fanlıda 180 derece kullan. Filetoları pişirme kâğıdı serili tepsiye aralıklı diz, ince uçları altına katla ve orta rafa koy. Çevirmeden 12–14 dakika pişir. Tepside beyaz su birikirse kâğıdın kenarından süz; balık suyunda beklerse yumuşayıp dağılır."
         }
       ],
-      "pisti": "En kalın yerinde 63 °C ölç. Kılçığı yeniden kontrol et ve servis için iri parçalara ayır."
+      "pisti": "Mezgitin piştiğini gör: En kalın yere çatal değdir; et kar gibi beyaz ve mat olmalı, bastırmadan yaprak yaprak ayrılmalı, termometre 63 °C göstermeli. Ortası saydam ve jöle gibiyse 1–2 dakika daha pişir. Spatulayla temiz bir tabağa aktar, 1 dakika beklet. İri parçalara böl; karıştırırsan ufalanır."
     },
     {
       "id": "karides",
@@ -340,25 +340,25 @@
         }
       ],
       "secim": "Çiğ, ayıklanmış, benzer irilikte karides seç. Kabuklu deniz ürünü alerjisinde kullanma.",
-      "hazirlik": "Buzdolabında çözdür. Kabuğu ve bağırsak hattı temizlenmiş karidesi süzüp kurula. Yağı karideslere dağıt.",
+      "hazirlik": "Karidesi temizle, kurula: {karides:180} karidesi dolapta geceden çözdür; acelen varsa ağzı kapalı poşette soğuk suda 20–30 dakika tut. Kabuğu varsa soy. Sırtındaki koyu çizgi bağırsaktır: bıçak ucuyla sığ bir kesik açıp çek. Süz, kâğıt havluyla kurula; ıslak karides kızarmadan su salar. {zeytinyagi:5} zeytinyağı, {tuz:1} tuz ve {karabiber:0.5} karabiberle karıştır, pişene kadar dolapta tut. Ellerini yıka.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 10,
-          "metin": "Isınmış tavada karidesleri tek sıra diz. 1–2 dakika sonra çevir. İkinci yüzü de pişirip merkezini kontrol et."
+          "metin": "Karidesi tavada çevir: 28 cm'lik tavayı orta ateşte 2 dakika boş ısıt, sonra ateşi orta-yükseğe al. Karidesleri tek sıra, dokunmayacak biçimde diz. 1,5–2 dakika bekle; alt yarısı pembeleşince tek tek çevir. Öteki yüzü de 1,5–2 dakika pişir. Tavan küçükse iki seferde yap; üst üste binen karides kendi suyunda haşlanır."
         },
         {
           "alet": "airfryer",
           "sure": 13,
-          "metin": "Tek kat diz, 185 °C’de 3 dakika pişir. Sepeti salla, 2 dakika sonra kontrol et."
+          "metin": "Karidesi airfryer'da pişir: Airfryer'ı 200 derecede 3 dakika boş ısıt. Karidesleri sepete tek kat yay. 3. dakikada sepeti salla, toplam 5–7 dakika pişir. Küçük boy 5, iri boy 7 dakika ister. Renk her yanda pembeye dönünce hemen çıkar; sıcak sepette beklerse sertleşir."
         },
         {
           "alet": "firin",
           "sure": 21,
-          "metin": "200 °C’de önceden ısıtılmış fırında geniş tepside pişir. 6. dakikadan itibaren kontrol et."
+          "metin": "Karidesi fırında pişir: Fırını alt-üst ayarda 200 dereceye getir, 10 dakika ısıt; fanlıda 180 derece kullan. Bu sırada karides dolapta beklesin. Pişirme kâğıdı serili tepsiye tek kat yay, orta rafa sür. 4. dakikada çevir, toplam 7–9 dakika pişir. Tepside pembe su birikmesi olağandır; süzüp karidesi al."
         }
       ],
-      "pisti": "Kalın kısmı tamamen opak, sedef beyazı ve sıkı olana kadar pişir. Çiğ deniz ürünüyle temas eden ekipmanı değiştir."
+      "pisti": "Karidesin kıvrımına bak: C harfi gibi kıvrıldıysa ve kalın yeri kesilince mat beyaz görünüyorsa pişmiştir. Düz ve grimsi olan çiğdir, 30 saniye daha tut. Sıkışıp halka gibi kapandıysa fazla pişmiş ve sertleşmiştir. Hemen sıcak yüzeyden temiz bir tabağa al, üstünü gevşekçe kapat; karides dinlenme istemez."
     },
     {
       "id": "ton-baligi",
@@ -372,15 +372,15 @@
         }
       ],
       "secim": "Suda, sade ve düşük tuzlu olanı ara. Net kutu yerine süzme ağırlığa bak. Yağlı ürünün enerjisi farklıdır. Balık türlerini dönüşümlü seç.",
-      "hazirlik": "Hasarsız kutudan yenmeye hazır balığı süzüp tart. Çatalla ufak parçalara ayır. Soslu ürün kullanma.",
+      "hazirlik": "Ton balığını süz: Kutunun şişkin ya da ezik olmadığına bak. {ton-baligi:120} ton balığını ince süzgece al, kaşığın tersiyle hafifçe bastırıp suyunu akıt; sulu kalırsa tabağı ıslatır. Bu ölçü süzülmüş ağırlıktır. Çatalla iri lokmalara ayır, ezip macun yapma. {karabiber:0.5} karabiber serp. Tuz ekleme, konserve zaten tuzludur.",
       "yontemler": [
         {
           "alet": "ocaksiz",
           "sure": 3,
-          "metin": "Tabağın diğer bileşenleri hazır olduğunda balığı ezmeden üzerine yerleştir. Sosu son aşamada ekle."
+          "metin": "Pişirmeden beklet: Kutudaki balık pişmiştir, ocağa ya da fırına girmez; yeniden ısınırsa kurur ve kokusu ağırlaşır. Süzdüğün balığı kapaklı bir kâsede, tabağın geri kalanı bitene kadar dolapta tut. Sıcak bir şeyin üstüne gidecekse 5 dakika önce çıkar; oda sıcaklığına yaklaşır, yemeği soğutmaz."
         }
       ],
-      "pisti": "Yenmeye hazır konserve için yeniden pişirme gerekmez. Kutuyu cihazın içine koyma. Açılınca bekletmeden kullan veya artanı temiz kapta soğuğa al."
+      "pisti": "Tadına bak, artanı sakla: Balık sıkı, kokusu temiz olmalı; ekşi ya da metal kokuyorsa yeme. Suyu biriktiyse bir kez daha süz. Kutuda artan varsa orada bırakma, kapaklı cam kaba aktar, hemen dolaba koy ve 2 gün içinde bitir. Tabağa en son ve karıştırmadan konur, parçaları bütün kalır."
     },
     {
       "id": "yumurta",
@@ -402,25 +402,25 @@
         }
       ],
       "secim": "Pastörize sade yumurta akı seç. Bu karışımın ölçüsü bir tam yumurta ve tartılmış ilave aktır.",
-      "hazirlik": "Yumurtayı küçük ayrı kaba kır. Ölçülü akla çırp. Yağı pişirme yüzeyine ince sür.",
+      "hazirlik": "Yumurtayı çırp: {yumurta:1} yumurtayı önce küçük bir kâseye kır, kabuk düştüyse büyük kabuk parçasıyla al. {yumurta-beyazi:150} yumurta beyazını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Çatalla 30 saniye, sarısı bütünüyle dağılana kadar çırp; köpürtmen gerekmez. {zeytinyagi:4} zeytinyağını pişireceğin tavanın ya da kabın tabanına ve kenarına sür; beyazı bol karışım yağsız yüzeye yapışır.",
       "yontemler": [
         {
           "alet": "tava",
           "sure": 10,
-          "metin": "Küçük yapışmaz tavaya dök. Orta-kısık ateşte kenarlar tutunca spatulayla içeri al, kapak kapat. 5–7 dakika sonra kontrol et."
+          "metin": "Tavada omlet yap: Yağladığın 20 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt; bir damla karışım değince hemen beyazlamalı. Karışımı dök, ateşi orta-kısığa indir. Kenarı tuttukça spatulayla içe çek, sıvı kısmı boşalan yere aksın; 2 dakika sürer. Kapağı kapat, 3–4 dakika, üstünde akışkan yer kalmayana kadar pişir. Altı kararıyorsa ateşi kıs."
         },
         {
           "alet": "airfryer",
           "sure": 18,
-          "metin": "Üreticinin izin verdiği küçük ısıya dayanıklı ve sığ bir kap kullan. Sıvıyı sepete dökme. 165 °C’de 10. dakikadan sonra kontrol et."
+          "metin": "Airfryer'da kapta pişir: Airfryer'ı 160 derecede 3 dakika boş çalıştır. Karışımı yağladığın, ısıya dayanıklı 15 cm'lik kaba dök; delikli sepete dökülmez. Kabı sepete koy, 10–13 dakika pişir. Kenar kabarıp ortası sallanmaz olunca hazırdır. Üstü erken kızarırsa folyoyla kapat, folyoyu kabın kenarına sıkıştır ki uçmasın."
         },
         {
           "alet": "firin",
           "sure": 27,
-          "metin": "Fırına uygun sığ kalıba dök, önceden ısıtılmış 180 °C fırında 12. dakikadan itibaren kontrol et."
+          "metin": "Fırında kalıpta pişir: Fırını alt-üst ayarda 180 derecede 10 dakika önceden ısıt; fanlıda 160 derece kullan. Karışımı yağladığın 15–18 cm'lik sığ fırın kabına dök, orta rafa koy. 14–17 dakika pişir, ilk 12 dakika kapağı açma; sönüp ortası çöker. Kenarı hafif sararmış, ortası jöle gibi değil katı olmalı."
         }
       ],
-      "pisti": "Yumurtalı karışımın içi en az 71 °C olmalı. Ortası akışkan kalmasın. Biraz bekletip şerit kes."
+      "pisti": "Yumurtayı kontrol et, kes: Ortasına bıçak batır; temiz çıkmalı, akışkan yer kalmamalı, termometre 71 °C göstermeli. Islaksa kapağı kapalı ya da aynı alette 1–2 dakika daha pişir. Tahtaya kaydır, 2 dakika beklet; sıcakken kesilirse su bırakır. Rulo yapıp 2 cm eninde şeritler ya da kare lokmalar kes."
     },
     {
       "id": "haslanmis-mercimek",
@@ -434,30 +434,30 @@
         }
       ],
       "secim": "Salata ve dürümde tane kalan yeşil mercimek seç. Ölçü haşlanmış ve süzülmüş. Kurudan hazırlıyorsan ayıkla, yıka ve pakete göre tamamen yumuşayana kadar haşla. Bu ek süre hesaba katılmadı.",
-      "hazirlik": "Sade, tamamen pişmiş ürünü süzüp porsiyonunu tart. Altına kâğıt havlu koyarak fazla suyunu al.",
+      "hazirlik": "Mercimeği süz: {haslanmis-mercimek:200} haşlanmış yeşil mercimeği süzgece al, soğuk suyun altında köpük kalmayana kadar durula. 2 dakika süzülsün, sonra altına kâğıt havlu bastırıp fazla suyunu al. Taneler bütün ve yumuşak olmalı; parmağınla ezilmiyorsa kaynar suda 5–10 dakika daha haşla. Tuzsuz haşlandıysa {tuz:1} tuz serp, konserveyse tuz koyma. {karabiber:0.5} karabiberle karıştır.",
       "yontemler": [
         {
           "alet": "ocaksiz",
           "sure": 3,
-          "metin": "Yenmeye hazır taneleri tabana al. Daha kremamsı doku için üçte birini çatalla ezip kalanını ekle."
+          "metin": "Mercimeği soğuk hazırla: Mercimek pişmiştir, ısıtmadan yenir. Üçte birini ayrı kâsede çatalla ez, sonra bütün tanelerle karıştır; ezilen kısım taneleri birbirine bağlar, lokmadan dökülmezler. Tabak kurulana kadar oda sıcaklığında dursun. Dolaptan yeni çıktıysa 10 dakika önce tezgâha al, buz gibiyken tadı kapalı kalır."
         },
         {
           "alet": "tava",
           "sure": 9,
-          "metin": "Tavaya iki kaşık suyla koy. Kapağı kapalı olarak ısıt, sonra kapağı açıp nazikçe karıştır. Taneler kuruysa biraz daha su ver."
+          "metin": "Mercimeği tavada ısıt: 24 cm'lik tavaya mercimeği ve {su:30} suyu koy. Kapağı kapat, orta ateşte 3 dakika buharla ısıt. Kapağı aç, tahta kaşıkla alttan üste nazikçe çevirerek 2 dakika daha tut. Suyu çekilsin ama taneler parlak kalsın. Sert karıştırırsan yeşil mercimek dağılıp püreye döner."
         },
         {
           "alet": "airfryer",
           "sure": 15,
-          "metin": "Cihaza uygun sığ kapta iki kaşık su ile 170 °C’de ısıt. Taneleri doğrudan sepete atma. 5. dakikada karıştır, gerekirse su ekle."
+          "metin": "Mercimeği airfryer'da ısıt: Airfryer'ı 170 derecede 3 dakika boş çalıştır. Mercimeği ısıya dayanıklı sığ bir kaba yay, {su:30} su gezdir; taneleri çıplak sepete koyma, deliklerden düşer. Kabı sepete yerleştir, 8–10 dakika ısıt. 5. dakikada karıştır; üstte kalan taneler sıcak havada kuruyup sertleşir."
         },
         {
           "alet": "firin",
           "sure": 23,
-          "metin": "Önceden ısıtılmış 185 °C fırında sığ bir fırın kabına al. İki kaşık su ekle. 8 dakika sonra karıştır ve sıcaklığını kontrol et."
+          "metin": "Mercimeği fırında ısıt: Fırını alt-üst ayarda 185 derecede 10 dakika önceden ısıt; fanlıda 165 derece kullan. Mercimeği sığ fırın kabına yay, {su:30} su ekle, üstünü folyoyla kapat. Orta rafta 10–12 dakika ısıt, 6. dakikada bir kez karıştır. Folyo buharı tutar; açık ısıtırsan kabukları kurur."
         }
       ],
-      "pisti": "Süre yenmeye hazır ürünle hesaplandı. Önceki günden kalan sıcak yemek bileşenlerini yeniden ısıtıyorsan 74 °C’ye getir."
+      "pisti": "Mercimeğin tadına bak: Isıttıysan ortasından dumanı tütmeli, dolapta beklemiş mercimekte termometre 74 °C göstermeli; ısıtmadıysan böyle hazırdır. Dibinde su kaldıysa süz, yoksa tabağı sulandırır. Kuru ve dağınıksa bir iki kaşığını ezip geri karıştır. Artanı kapaklı kapta dolaba koy, 3 gün içinde ye."
     },
     {
       "id": "haslanmis-nohut",
@@ -471,30 +471,30 @@
         }
       ],
       "secim": "Sade haşlanmış nohut seç, süz ve durula. Ezme için dış kabuğu gevşeyenleri kullan.",
-      "hazirlik": "Sade, tamamen pişmiş ürünü süzüp porsiyonunu tart. Altına kâğıt havlu koyarak fazla suyunu al.",
+      "hazirlik": "Nohudu süz, ayıkla: {haslanmis-nohut:190} haşlanmış nohudu süzgeçte soğuk suyla durula, 2 dakika süzdür. Temiz bir bezin arasında hafifçe yuvarla; hem kurur hem gevşek kabukları ayrılır, onları at. Parmaklarının arasında kolayca eziliyorsa pişmiştir. Tuzsuz haşlandıysa {tuz:1} tuz ekle; konserveyse tuzu bırak, içinde vardır. {karabiber:0.5} karabiberi de serpip karıştır.",
       "yontemler": [
         {
           "alet": "ocaksiz",
           "sure": 3,
-          "metin": "Yenmeye hazır taneleri tabana al. Daha kremamsı doku için üçte birini çatalla ezip kalanını ekle."
+          "metin": "Nohudu soğuk hazırla: Haşlanmış nohut ısıtmadan yenir. Üçte birini kâsede çatalın sırtıyla ez, kalan bütün tanelerle karıştır; ezme taneleri tutar, tabakta yuvarlanıp dağılmazlar. Ezilmiyorsa {su:10} su ekleyip yeniden dene. Kullanana kadar üstü kapalı, oda sıcaklığında beklet."
         },
         {
           "alet": "tava",
           "sure": 9,
-          "metin": "Tavaya iki kaşık suyla koy. Kapağı kapalı olarak ısıt, sonra kapağı açıp nazikçe karıştır. Taneler kuruysa biraz daha su ver."
+          "metin": "Nohudu tavada ısıt: 24 cm'lik tavaya nohudu ve {su:30} suyu koy, kapağı kapat, orta ateşte 3 dakika tut. Buhar taneleri içine kadar ısıtır. Kapağı aç, 2–3 dakika daha tavayı sallayarak suyunu uçur. Taneler kuru ve mat görününce al; susuz tavada uzun kalan nohut taş gibi sertleşir."
         },
         {
           "alet": "airfryer",
           "sure": 15,
-          "metin": "Cihaza uygun sığ kapta iki kaşık su ile 170 °C’de ısıt. Taneleri doğrudan sepete atma. 5. dakikada karıştır, gerekirse su ekle."
+          "metin": "Nohudu airfryer'da ısıt: Airfryer'ı 170 derecede 3 dakika boş ısıt. Nohudu ısıya dayanıklı sığ kaba tek kat yay, {su:30} su ekle. 8–10 dakika ısıt, 5. dakikada kabı çekip karıştır. Su çekildiyse ve üst taneler çatlamaya başladıysa süre dolmuştur; daha çok kalırsa kabukları sertleşir."
         },
         {
           "alet": "firin",
           "sure": 23,
-          "metin": "Önceden ısıtılmış 185 °C fırında sığ bir fırın kabına al. İki kaşık su ekle. 8 dakika sonra karıştır ve sıcaklığını kontrol et."
+          "metin": "Nohudu fırında ısıt: Fırını alt-üst ayarda 185 dereceye getir, 10 dakika ısınsın; fanlıda 165 derece yeter. Nohudu sığ fırın kabına koy, {su:30} suyu gezdir, folyoyla ört ve orta rafa ver. 10–12 dakikada ısınır, 6. dakikada karıştır. Folyoyu açınca buhar çıkmalı; çıkmıyorsa 3 dakika daha tut."
         }
       ],
-      "pisti": "Süre yenmeye hazır ürünle hesaplandı. Önceki günden kalan sıcak yemek bileşenlerini yeniden ısıtıyorsan 74 °C’ye getir."
+      "pisti": "Nohudu son kez yokla: Bir tane ye; içi yumuşak ve pürüzsüz olmalı, ağızda toz gibi dağılmamalı. Isıttıysan dumanı tütmeli, dolaptan çıkan nohutta ortası 74 °C olmalı; ısıtmadıysan olduğu gibi kullan. Kabın dibinde kalan suyu süz. Artan nohut kapaklı kapta, dolapta 3 gün durur."
     },
     {
       "id": "fasulye-konserve",
@@ -508,30 +508,30 @@
         }
       ],
       "secim": "Önceden tam pişmiş sade konserve beyaz fasulye seç. Kuru veya çiğ fasulye bu kısa tarife uygun değil.",
-      "hazirlik": "Sade, tamamen pişmiş ürünü süzüp porsiyonunu tart. Altına kâğıt havlu koyarak fazla suyunu al.",
+      "hazirlik": "Fasulyeyi durula: {fasulye-konserve:190} konserve kuru fasulyeyi süzgece boşalt, soğuk suyu hafif açıp kaygan suyu gidene kadar durula; tuzunun bir kısmı da böyle akar. Taneler yumuşaktır, avuçlayıp ovma, kabukları soyulur. 3 dakika süzülsün, altını kâğıt havluyla kurula. {karabiber:0.5} karabiber serp, kâseyi sallayarak dağıt. Tuz ekleme, konservede vardır.",
       "yontemler": [
         {
           "alet": "ocaksiz",
           "sure": 3,
-          "metin": "Yenmeye hazır taneleri tabana al. Daha kremamsı doku için üçte birini çatalla ezip kalanını ekle."
+          "metin": "Fasulyeyi soğuk hazırla: Konserve fasulye pişmiştir, ısıtman gerekmez. Dörtte birini çatalla ez, geri kalanını bütün bırak ve kaşığın kenarıyla iki üç kez alttan çevirerek karıştır. Ezilen kısım krema gibi bağlar. Sık karıştırırsan hepsi püreye döner. Tabak hazır olana kadar üstü kapalı beklet."
         },
         {
           "alet": "tava",
           "sure": 9,
-          "metin": "Tavaya iki kaşık suyla koy. Kapağı kapalı olarak ısıt, sonra kapağı açıp nazikçe karıştır. Taneler kuruysa biraz daha su ver."
+          "metin": "Fasulyeyi tavada ısıt: 24 cm'lik tavaya fasulyeyi ve {su:30} suyu al. Kapağı kapat, orta-kısık ateşte 4 dakika ısıt; yüksek ateşte dışı patlar, içi soğuk kalır. Kapağı açıp 1–2 dakika daha tut. Kaşıkla karıştırmak yerine tavayı sapından salla, taneler bütün kalır."
         },
         {
           "alet": "airfryer",
           "sure": 15,
-          "metin": "Cihaza uygun sığ kapta iki kaşık su ile 170 °C’de ısıt. Taneleri doğrudan sepete atma. 5. dakikada karıştır, gerekirse su ekle."
+          "metin": "Fasulyeyi airfryer'da ısıt: Airfryer'ı 170 derecede 3 dakika boş çalıştır. Fasulyeyi ısıya dayanıklı küçük bir kaba koy, {su:30} su ekle ve üstünü folyoyla sıkıca ört ki ince kabukları kurumasın. 8–10 dakika ısıt, 5. dakikada folyoyu açıp bir kez alttan üste çevir. Kenardan küçük kabarcıklar çıkınca hazırdır."
         },
         {
           "alet": "firin",
           "sure": 23,
-          "metin": "Önceden ısıtılmış 185 °C fırında sığ bir fırın kabına al. İki kaşık su ekle. 8 dakika sonra karıştır ve sıcaklığını kontrol et."
+          "metin": "Fasulyeyi fırında ısıt: Fırını alt-üst ayarda 185 derecede 10 dakika önceden ısıt; fanlıda 165 derece kullan. Fasulyeyi küçük fırın kabına koy, {su:30} su ekle, folyoyla kapat. Orta rafta 10–12 dakika tut, yarısında kabı eğip suyunu tanelerin üstünde gezdir. Kenardaki su kaynamaya başlayınca al."
         }
       ],
-      "pisti": "Süre yenmeye hazır ürünle hesaplandı. Önceki günden kalan sıcak yemek bileşenlerini yeniden ısıtıyorsan 74 °C’ye getir."
+      "pisti": "Fasulyenin kıvamına bak: Taneler bütün, içi krema gibi olmalı. Isıttıysan ortası da dumanlı olmalı (74 °C), ısıtmadıysan böyle kullan. Suluysa kapaksız 1 dakika daha tut ya da süz. Açılan kutuda artan fasulyeyi bırakma; cam kaba aktar, dolapta 3 gün içinde bitir."
     },
     {
       "id": "edamame",
@@ -545,30 +545,30 @@
         }
       ],
       "secim": "Soya alerjisinde kullanma. İçi ayrılmış ve tam pişmiş edamame ile başla. Donmuşsa paket talimatına göre önce pişir. Kabuğu yenmez.",
-      "hazirlik": "Sade, tamamen pişmiş ürünü süzüp porsiyonunu tart. Altına kâğıt havlu koyarak fazla suyunu al.",
+      "hazirlik": "Edamameyi hazırla: {edamame:170} edamame ayıklanmış ve pişmiş olmalı; sert dış kabuğu yenmez. Donmuş çiğ aldıysan önce paketinde yazan süre kadar kaynar suda pişir (çoğunda 4–5 dakika), süz, soğuk suya tut; bu iş tarifin süresinde yoktur. Kâğıt havluyla kurula. {tuz:1} tuz ve {karabiber:0.5} karabiberle karıştır; tuzlu paketse tuz koyma. Edamame soyadır, alerjisi olan yememeli.",
       "yontemler": [
         {
           "alet": "ocaksiz",
           "sure": 3,
-          "metin": "Yenmeye hazır taneleri tabana al. Daha kremamsı doku için üçte birini çatalla ezip kalanını ekle."
+          "metin": "Edamameyi soğuk hazırla: Pişmiş edamame ısıtmadan yenir, diri ve hafif tatlıdır. Dörtte birini bıçakla iri kıy, bütün tanelerle karıştır; kıyılan kısım tuzu tutar, çatala da daha kolay gelir. Çatalla ezmeye çalışma, taneleri sıkıdır ve kayar. Tabak kurulana kadar üstü kapalı beklet."
         },
         {
           "alet": "tava",
           "sure": 9,
-          "metin": "Tavaya iki kaşık suyla koy. Kapağı kapalı olarak ısıt, sonra kapağı açıp nazikçe karıştır. Taneler kuruysa biraz daha su ver."
+          "metin": "Edamameyi tavada ısıt: 24 cm'lik tavaya edamameyi ve {su:30} suyu koy, kapağı kapat, orta ateşte 2–3 dakika ısıt. Kapağı aç, ateşi orta-yükseğe al ve 2 dakika çevirerek suyunu uçur; bazı tanelerde kahverengi benekler oluşsun. Parlak yeşili soluk haki renge dönerse fazla kalmıştır."
         },
         {
           "alet": "airfryer",
           "sure": 15,
-          "metin": "Cihaza uygun sığ kapta iki kaşık su ile 170 °C’de ısıt. Taneleri doğrudan sepete atma. 5. dakikada karıştır, gerekirse su ekle."
+          "metin": "Edamameyi airfryer'da ısıt: Airfryer'ı 170 derecede 3 dakika boş çalıştır. Taneleri ısıya dayanıklı sığ kaba tek kat yay, {su:30} su serp. 7–9 dakika ısıt, 5. dakikada karıştır. Su çekilmiş, taneler parlak yeşil ve sıcak olmalı. Kabuk buruşmaya başladıysa hemen çıkar."
         },
         {
           "alet": "firin",
           "sure": 23,
-          "metin": "Önceden ısıtılmış 185 °C fırında sığ bir fırın kabına al. İki kaşık su ekle. 8 dakika sonra karıştır ve sıcaklığını kontrol et."
+          "metin": "Edamameyi fırında ısıt: Fırını alt-üst ayarda 185 dereceye getirip 10 dakika ısıt; fanlıda 165 derece kullan. Edamameyi küçük fırın kabına yay, {su:30} su ekle, folyoyla ört. Orta rafa koy, 9–11 dakika ısıt, yarısında karıştır. Folyo yeşil rengi ve nemi korur; açık kalan taneler sararır."
         }
       ],
-      "pisti": "Süre yenmeye hazır ürünle hesaplandı. Önceki günden kalan sıcak yemek bileşenlerini yeniden ısıtıyorsan 74 °C’ye getir."
+      "pisti": "Edamamenin diriliğine bak: Bir tane ısır; dışı hafif direnmeli, içi yumuşak olmalı. Çiğ, otsu bir tat geliyorsa {su:30} suyla kapağı kapalı 2–3 dakika daha pişir. Isıttığın edamamenin ortası dumanlı, dolapta beklemişse 74 °C olmalı. Kalan suyu süz. Artanı kapaklı kapta, dolapta 3 gün sakla."
     }
   ],
   "tabak": [
@@ -592,10 +592,10 @@
         }
       ],
       "hazirlik": [
-        "Marulu yıkayıp iyice kurut. Salatalığı uzunlamasına dörde bölüp küp kes. Havucu soyacakla şeritlere ayır."
+        "Salata sebzelerini hazırla: {marul:90} marulun yapraklarını ayır, bol soğuk suda iki kez yıka. Salata kurutucuda ya da temiz bezle kurut; ıslak yaprakta sos tutunmaz, dibe akar. Elinle 4–5 cm'lik parçalara kopar. {salatalik:100} salatalığı uzunlamasına dörde böl, 1 cm'lik küp kes. {havuc:60} havucu soy, soyacağı boydan boya çekerek ince şeritler çıkar. Üstünü kapatıp dolaba koy; ana malzeme hazırlanırken soğuk ve çıtır kalırlar."
       ],
       "bitir": [
-        "Yaprakları altta, havucu ortada tut. Ilınmış ana malzemeyi üstüne yay. Sosu yemeden hemen önce gezdir. İşe götürüyorsan sos ayrı kalsın."
+        "Salatayı kur: Marulu ve salatalığı geniş bir kâsede {tuz:0.5} tuzla karıştır; tuzu daha erken atarsan salatalık sulanır. Tabağa yay, havuç şeritlerini ortada tepele. Ana malzeme sıcaksa 2–3 dakika ılınsın, yoksa altındaki marul pörsür. Üstüne paylaştır, bıraktığı suyu gezdir. Sos seçtiysen yemeden hemen önce dök. İşe götürüyorsan sosu ayrı kapta taşı, yerken karıştır."
       ]
     },
     {
@@ -618,10 +618,10 @@
         }
       ],
       "hazirlik": [
-        "Lahanayı incecik kıy. Temiz ellerle 1 dakika hafifçe ovarak yumuşat. Elmayı kabuklu çubuklar halinde en son kes."
+        "Lahanayı kıy, yumuşat: {kirmizi-lahana:100} kırmızı lahananın kalın beyaz damarını kesip at, kalanını 2 mm'lik incecik şeritler halinde kıy. Geniş kâsede {tuz:0.5} tuzla 1 dakika, avucunda sıkarak ov; rengi koyulaşır, hacmi azalır, sertliği gider. {salatalik:80} salatalığı uzunlamasına ikiye böl, sulu çekirdek kısmını kaşıkla sıyır, yarım santimlik yarım ay kes ve ayrı tut. Lahana, ana malzeme hazırlanana kadar kendi suyunda yumuşamaya devam eder."
       ],
       "bitir": [
-        "Salatalığın sulu çekirdek kısmını ayır. Lahana ve elmayı karıştır. Ana malzemeyi ortasına koyup sosu ince şerit halinde ekle."
+        "Elmayı ekle, tabağı kur: {elma:80} elmayı en son kes, beklerse kararır: yıka, kabuğunu soyma, göbeğini çıkar, kibrit çöpü kalınlığında çubuklar yap. Lahananın dibinde biriken mor suyu süz. Elmayı ve salatalığı lahanayla karıştır, tadına bak. Tabağın ortasında çukur açıp ana malzemeyi oraya koy. Sos seçtiysen ince şerit halinde gezdir. Lahananın boyası açık renkli lokmaları morartır, tabakta yeniden karıştırma."
       ]
     },
     {
@@ -644,17 +644,18 @@
         }
       ],
       "hazirlik": [
-        "Dış marul yapraklarını bütün bırak. İçleri ince kıy. Mısırı süzüp durula, havucu iri rendele."
+        "Kayıkları ve içini hazırla: {marul:120} maruldan avuç içi büyüklüğünde 4–5 dış yaprağı yırtmadan ayır, kalan iç yaprakları incecik kıy. Hepsini soğuk suda yıkayıp temiz bezle kurula; ıslak yaprak elinden kayar. {misir-konserve:75} konserve mısırı süzgeçte durula, 2 dakika süzdür. {havuc:60} havucu soy, rendenin iri yüzünden geçir. Bütün yaprakları dolapta tut, soğuk marul kolay kırılmaz."
       ],
       "bitir": [
-        "Ana malzemeyi küçük lokmalara ayır. İç yaprak, havuç, mısır ve sosla harmanla. Dış yapraklara paylaştır, kalanını ayrı kâsede sun."
+        "İç harcı karıştır: Ana malzemeyi 1–2 cm'lik lokmalara ayır; iri parça yaprağı yırtar. Kıyılmış marul, mısır, havuç ve ana malzemeyi kâsede alttan üste iki üç kez çevir. Sos seçtiysen şimdi ekle, her lokmaya bulaşsın. Tuz koyma, konserve mısırda vardır; tadına baktıktan sonra karar ver.",
+        "Yapraklara doldur: Bütün yaprakları çukur yüzü yukarı, yan yana diz ki birbirini tutsunlar. Her birine 2–3 yemek kaşığı harç koy, kenarda bir parmak boşluk bırak. Artan harcı küçük kâsede yanına al, yedikçe doldur. Elinle, yaprağı iki yandan kapatarak ye. Dolu bekletme; 15 dakikada marul yumuşar, harç suyunu bırakır."
       ]
     },
     {
       "id": "avokadolu-semizotu",
       "ad": "Avokadolu semizotu",
       "tur": "Salata",
-      "sure": 7,
+      "sure": 10,
       "malzemeler": [
         {
           "urun": "semizotu",
@@ -670,10 +671,11 @@
         }
       ],
       "hazirlik": [
-        "Semizotunun sert saplarını ayır, bol suyla yıka ve kurut. Salatalığı yarım ay kes. Yumuşak avokadoyu küp çıkar."
+        "Semizotunu ayıkla: {semizotu:100} semizotunun kalın alt saplarını kes, yapraklı uçlarını 4–5 cm'lik dallara ayır. Toprağı çoktur: geniş kapta suya bastır, 2 dakika beklet, elinle yukarı alıp suyu değiştir, dipte kum kalmayana kadar yinele. Salata kurutucuda ya da bezle kurut. {salatalik:90} salatalığı uzunlamasına ikiye bölüp yarım santimlik yarım ay kes. İkisini de dolapta beklet."
       ],
       "bitir": [
-        "Yaprakları ve salatalığı tabakta topla. Ana malzemeyi ekle. Avokadoyu ezmeden en son koy."
+        "Avokadoyu son anda kes: {avokado:50} avokado sapının dibinden bastırınca hafifçe esnemeli; taş gibiyse olmamıştır. Çevresinden kesip çevir, çekirdeğini kaşıkla çıkar. Kabuğun içindeyken 1,5 cm'lik kareler çiz, kaşıkla sıyırıp al. Kalan yarıyı çekirdeğiyle, üstü sıkıca sarılı dolaba koy; 1 gün dayanır.",
+        "Tabağı topla: Semizotu ve salatalığı {tuz:0.5} tuzla karıştırıp tabağa yay. Ana malzeme çok sıcaksa 2 dakika ılınsın, sonra üstüne paylaştır. Avokadoyu en son, karıştırmadan aralara koy; ezilirse salata bulanık ve ağır olur. Sos seçtiysen avokadonun üstüne değil yaprakların üstüne gezdir. Semizotu tuzla çabuk sulanır, hemen ye."
       ]
     },
     {
@@ -696,10 +698,10 @@
         }
       ],
       "hazirlik": [
-        "Rokanın kalın saplarını ayır. Marulu lokmalık kopar. Sertçe bir armudu ince dilimleyip çekirdeğini çıkar."
+        "Yeşillikleri yıka, kurut: {roka:70} rokanın kalın saplarını ve sararmış yapraklarını ayır. {marul:70} marulu 4 cm'lik parçalara kopar. İkisini birlikte bol soğuk suda yıka, elinle yukarı al ki kum dipte kalsın. Salata kurutucuda ya da temiz bezin arasında kurut. Marul, rokanın acılığını yumuşatır. Geniş bir kâseye koy, ana malzeme hazırlanırken üstünü nemli kâğıt havluyla örtüp dolapta tut."
       ],
       "bitir": [
-        "Ilık veya soğuk ana malzemeyi yeşilliklerin üzerine al. Armut dilimlerini kenara diz, sosla hemen servis et."
+        "Armudu dilimle, tabağı kur: {armut:90} armut sertçe olmalı, yumuşağı dilimlenirken ezilir. Yıka, dörde böl, çekirdek yatağını al, kabuğuyla yarım santimlik dilimler kes. Yeşillikleri {tuz:0.5} tuzla karıştırıp tabağa yay. Ana malzemeyi ılıkken ortaya koy, dumanı tüten sıcaklık rokayı 1 dakikada söndürür. Armudu kenara yelpaze gibi diz. Sos seçtiysen üstüne gezdir ve bekletmeden ye; armut 10 dakikada kararmaya başlar."
       ]
     },
     {
@@ -722,10 +724,11 @@
         }
       ],
       "hazirlik": [
-        "Kabak ve havucu soyacakla uzun şeritler yap. Tavada yağla önce havucu 2 dakika çevir, sonra kabağı ekle."
+        "Şeritleri çıkar: {kabak:200} kabağı ve {havuc:80} havucu yıka, havucu soy. Soyacağı boydan boya bastırarak çekip uzun, ince şeritler al. Kabağı çevire çevire soy, ortadaki yumuşak çekirdekli kısma gelince dur; o kısım tavada su salar. Havuçla kabağı ayrı kâselere koy, havuç daha geç yumuşar. Kabağı tuzlama ve pişirmeye başlama; bu tabak en son 5 dakikada pişer."
       ],
       "bitir": [
-        "Kabak parlak ve hâlâ diri iken 2–3 dakikada al. Üzerine ana malzemeyi koy. Sosu ekle, bekletmeden ye."
+        "Şeritleri tavada çevir: Ana malzeme üstü kapalı beklerken 28 cm'lik tavayı orta ateşte 2 dakika ısıt; aynı tavayı kullanacaksan önce kâğıt havluyla sil. Ateşi orta-yükseğe al, {zeytinyagi:4} zeytinyağını koy, dalgalanınca havucu ekle, 2 dakika maşayla çevir. Kabağı at, kapak kapatmadan 2 dakika daha çevir. Kabak parlayıp bükülür ama diri kalır. Tavada su birikirse ateşi yükselt, uçsun.",
+        "Tuzla, tabağa al: Ocağı kapat, {tuz:0.5} tuzu şimdi serp; tuz erken girerse kabak suyunu tavaya bırakır. Şeritleri maşayla kaldırıp fazla suyunu tavada bırakarak tabağa yuva gibi sar. Ana malzemeyi ortasına yerleştir. Sos seçtiysen üstüne gezdir. Şeritler 5 dakika içinde yumuşayıp sulanır, bekletmeden ye."
       ],
       "kap": "tava"
     },
@@ -733,7 +736,7 @@
       "id": "mantar-ve-ispanak-sote",
       "ad": "Mantar ve ıspanak sote",
       "tur": "Sebze",
-      "sure": 12,
+      "sure": 15,
       "malzemeler": [
         {
           "urun": "mantar",
@@ -749,10 +752,11 @@
         }
       ],
       "hazirlik": [
-        "Mantarları temizleyip kalın dilimle. Isınan geniş tavaya tek kat bırak. Suyunu salar ve çekerken 4–6 dakika bekle."
+        "Mantarı ve ıspanağı ayıkla: {mantar:170} mantarı nemli bezle sil, suda bekletme; sünger gibi su çeker. Sap ucunu kes, 1 cm'lik kalın dilimle. {ispanak:120} ıspanağın köklerini ayır, geniş kapta üç kez su değiştirerek yıka, her seferinde elinle yukarı al ki kum dipte kalsın. Süz, bezle kurula, iri parçalara böl.",
+        "Mantarı kızart: 28 cm'lik geniş tavayı orta ateşte 2 dakika ısıt, sonra ateşi orta-yükseğe al. Mantarı yağsız, tek kat yay, 2 dakika elleme. Önce suyunu salar, sonra çeker; 5–6 dakika, arada karıştırarak tavada su kalmayana ve kenarlar kahverengi olana kadar pişir. Ocağı kapat. Ana malzemeyi de tavada pişireceksen mantarı bir kâseye al, tavayı boşalt."
       ],
       "bitir": [
-        "Yağı ve iyice yıkanmış ıspanağı ekle. Yapraklar sönünce ateşi kapat. Ana malzemeyi üzerine al, sosu kenarda sun."
+        "Ispanağı söndür, tabağı kur: Mantarı tavada orta ateşte 1 dakika ısıt, {zeytinyagi:4} zeytinyağını ekle. Ispanağı iki seferde at; ilk avuç sönünce ikincisini koy. Kapaksız 1–2 dakika çevir, yapraklar yumuşasın ama rengi parlak kalsın. {tuz:1} tuzla karıştır. Suyu kaldıysa ateşi yükseltip uçur. Tabağa yay, ana malzemeyi üstüne koy. Sos seçtiysen kenara dök."
       ],
       "kap": "tava"
     },
@@ -760,7 +764,7 @@
       "id": "karnabahar-kuskusu",
       "ad": "Karnabahar kuskusu",
       "tur": "Sebze",
-      "sure": 12,
+      "sure": 15,
       "malzemeler": [
         {
           "urun": "karnabahar",
@@ -776,10 +780,11 @@
         }
       ],
       "hazirlik": [
-        "Karnabaharı iri rendele. Püreye çevirmeden küçük taneler elde et. Havuç rendesini yağda 2 dakika çevir."
+        "Karnabaharı rendele: {karnabahar:220} karnabaharı yıka, çok iyi kurula; ıslak karnabahar tavada lapa olur. Çiçekleri sapından tutup rendenin iri yüzüne sürt, 3–4 mm'lik taneler çıksın. Robot kullanıyorsan 1 saniyelik kısa basışlarla çek, püreye dönmeden dur. Kalın sapı ince kıy. {havuc:60} havucu soyup iri rendele, ayrı kâsede tut.",
+        "Kuskusu tavada kavur: 28 cm'lik geniş tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:5} zeytinyağını koy. Havucu 2 dakika, yağ turuncuya dönene kadar çevir. Karnabaharı ekle, tavaya yay, kapağı açık 5–6 dakika, dakikada bir karıştırarak kavur. Taneler ayrı ayrı durmalı, ısırınca hafif diri kalmalı. Kapak kapatma, buhar ezip yapıştırır. Ocağı kapat; tava ana malzemeye gerekecekse kuskusu kâseye al."
       ],
       "bitir": [
-        "Karnabaharı ekleyip kapağı açık 5–7 dakika çevir. Taneler yumuşayınca tabağa yay. Ana malzeme ve sosu yerleştir."
+        "Isıt, tabağa yay: Kuskusu tavada orta ateşte 1 dakika çevirip yeniden ısıt, {tuz:1} tuzu şimdi ekle; baştan tuzlansaydı su salardı. Tadına bak, hâlâ sertse 1 dakika daha tut. Tabağa kaşığın sırtıyla yay, ortasını çukurlaştır. Ana malzemeyi ve suyunu ortaya koy, taneler bu suyu çeker. Sos seçtiysen en üste gezdir."
       ],
       "kap": "tava"
     },
@@ -787,7 +792,7 @@
       "id": "brokolili-mantar-sote",
       "ad": "Brokolili mantar sote",
       "tur": "Sebze",
-      "sure": 13,
+      "sure": 16,
       "malzemeler": [
         {
           "urun": "brokoli",
@@ -803,10 +808,11 @@
         }
       ],
       "hazirlik": [
-        "Brokoliyi küçük çiçeklere böl. Üç kaşık suyla tavada kapaklı 4 dakika yumuşat. Kalan suyu uçur."
+        "Brokoliyi ve mantarı doğra: {brokoli:180} brokoliyi 3 cm'lik çiçeklere böl, büyükleri sapından ikiye yar. Kalın sapın dış kabuğunu soy, yarım santimlik dilimler kes. Hepsini yıka, süz. {mantar:100} mantarı nemli bezle silip dörde böl. Mantarı suda yıkarsan kızarmaz, kaynar.",
+        "Brokoliyi buharda yumuşat: 28 cm'lik kapaklı tavaya brokoliyi ve {su:45} suyu koy. Kapağı kapat, orta ateşte 4 dakika pişir. Kapağı aç, 1 dakika daha tutup suyu uçur. Rengi parlak yeşil olmalı, sapına çatal hafif dirençle girmeli; tavada mantarla biraz daha yumuşayacak. Bir tabağa yayarak al, üst üste yığarsan kendi buharında haki renge döner. Şimdi ana malzemeye geç."
       ],
       "bitir": [
-        "Yağ ve dilimlenmiş mantarı ekleyip 5 dakika daha sotele. Sapı çatalla kontrol et. Üzerine ana malzemeyi ve sosu ekle."
+        "Mantarla kızart, tabağa al: 28 cm'lik tavayı sil, orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy, ateşi orta-yükseğe al. Mantarı tek kat yay, 2 dakika elleme, 2 dakika da çevir; kenarları kahverengi olsun. Brokoliyi ekle, 1–2 dakika birlikte çevir, uçları hafif kızarsın. {tuz:1} tuz serp. Tabağa yay, ana malzemeyi üstüne koy. Sos seçtiysen yemeden hemen önce gezdir."
       ],
       "kap": "tava"
     },
@@ -814,7 +820,7 @@
       "id": "kabak-sandal",
       "ad": "Kabak sandal",
       "tur": "Sebze",
-      "sure": 23,
+      "sure": 26,
       "malzemeler": [
         {
           "urun": "kabak",
@@ -830,10 +836,12 @@
         }
       ],
       "hazirlik": [
-        "Kabağı uzunlamasına ikiye kes, ortasını kaşıkla al ve içini ince kıy. Dışına yağ sür. Fırında 200 °C veya uygun airfryer kabında 180 °C’de yaklaşık 12 dakika ön pişir. Tavada ise kesik yüzü aşağıda üç kaşık suyla kapağı kapalı yumuşat."
+        "Kabağı oy: {kabak:300} kabağı yıka, sapını kes, uzunlamasına ikiye böl. Ortasını kaşıkla sıyır, kenarda 1 cm et kalsın; daha ince oyarsan pişerken çöker. Çıkan içi ince kıy, avucunda sıkıp suyunu at. {zeytinyagi:3} zeytinyağını sandalların içine ve dışına sür, içlerine {tuz:0.5} tuz serp. {tam-bugday-ekmegi:30} tam buğday ekmeğini elinle ufala, iri kırıntı olsun.",
+        "Sandalları ön pişir: Fırında alt-üst ayar, önceden ısıtılmış 200 derece, orta raf, oyuk yukarı 15–18 dakika. Airfryer'da 3 dakika boş ısıtılmış sepette, 190 derecede oyuk yukarı 10–12 dakika. Tavada 28 cm'lik tava, orta ateş: oyuk aşağı 3 dakika kızart, çevir, {su:45} su ekle, kapaklı kısık ateşte 8–10 dakika pişir. Hepsinde bıçak ucu kolay girmeli, kenar ayakta durmalı. Sandalları tabağa al; ana malzeme aynı alette sonra pişer."
       ],
       "bitir": [
-        "İç kısmı ve ufalanmış ekmeği yumuşayana kadar aynı alette ayrıca pişir. Pişmiş ana malzemeyle birleştir. Sandallara doldur, sıcak servis et. Taşan harcı yanına al."
+        "İç harcı pişir: Kabağın içini, ekmek kırıntısını ve {zeytinyagi:2} zeytinyağını karıştır. Tavada orta ateşte 4–5 dakika çevir. Fırında küçük bir kapta 200 derecede 7–8 dakika tut. Airfryer'da ısıya dayanıklı kapta 180 derecede 5–6 dakika pişir, yarısında karıştır. Suyu çekilmeli, kırıntı yer yer kızarmalı; ıslak kalan harç sandalı yumuşatır.",
+        "Sandalları doldur: Ana malzemeyi 1 cm'lik lokmalara ayır, iç harçla karıştır, tadına bak. Oyuklara kaşıkla bastırmadan, hafif tepeli doldur. Sandallar soğuduysa dolu halde aynı alette 2 dakika tut; tavada kapağı kapat. Spatulayla altından tutup tabağa geçir. Taşan harcı yanına koy. Sos seçtiysen üstüne ince gezdir."
       ],
       "kap": "isi"
     },
@@ -857,10 +865,11 @@
         }
       ],
       "hazirlik": [
-        "Patlıcanı uzunlamasına ikiye böl, kabuğa inmeden baklava çiz. Yağı sür. 200 °C fırında veya 185 °C airfryer’da 18 dakika sonra kontrol et. Tavada tercih edersen küçük küp kes, az suyla kapağı kapalı pişir."
+        "Patlıcanı çiz, yağla: {patlican:260} patlıcanı yıka, uzunlamasına ikiye böl. Etli yüzüne bıçakla 2 cm arayla baklava çiz, kabuğa kadar inme; tekne delinirse iç akar. {zeytinyagi:6} zeytinyağını etli yüze fırçayla yedir, {tuz:0.5} tuz serp. Yalnız tava kullanacaksan tekne yapma, içi çiğ kalır: 2 cm'lik küp doğra, yağ ve tuzla karıştır.",
+        "Patlıcanı yumuşat: Fırında alt-üst ayar, önceden ısıtılmış 200 derece, orta raf, etli yüz yukarı 25–30 dakika. Airfryer'da 3 dakika boş ısıtılmış sepette, 190 derecede 18–22 dakika. Tavada 28 cm'lik tava, orta ateş: küpleri 4 dakika kızart, {su:60} su ekle, kapağı kapat, kısık ateşte 10–12 dakika pişir. Hepsinde et krema gibi ezilmeli; süngersi ve beyazsa 4 dakika daha tut. Son 10 dakikasında ana malzemeyi hazırla, aynı alete patlıcandan sonra koy."
       ],
       "bitir": [
-        "İçi tamamen yumuşayana kadar devam et. Etli kısmı çatalla kabart, pişmiş ana malzemeyi ve kıydığın maydanozu ekle. Sosla tamamla."
+        "Tekneleri doldur: {maydanoz:8} maydanozu yıka, kurula, saplarıyla ince kıy. Teknelerin etini kabuktan ayırmadan çatalla kabart, ortasını bastırıp yer aç. Ana malzemeyi lokmalık parçalayıp maydanozun yarısıyla oyuklara koy. Tavada küp pişirdiysen hepsini tavada 1 dakika karıştır. Soğuduysa aynı alette 2–3 dakika ısıt. Sos seçtiysen gezdir, kalan maydanozu serp. Kabuğu yenir, sert gelirse etini kaşıkla sıyır."
       ],
       "kap": "isi"
     },
@@ -880,10 +889,11 @@
         }
       ],
       "hazirlik": [
-        "Patatesi 2 cm küp doğra. Soğuk suyla başla, kaynadıktan sonra çatal rahat girene kadar haşla. Birkaç kaşık haşlama suyunu ayır."
+        "Patatesi haşla: {patates:260} patatesi soy, 2 cm'lik eşit küpler doğra, nişastası gitsin diye bir kez durula. 18 cm'lik tencereye koy, {su:600} soğuk su ekle; kaynar suya atarsan dışı dağılır, içi sert kalır. Yüksek ateşte kaynat, sonra ortaya indir ve kapağı aralık 10–12 dakika pişir. Çatal hiç zorlanmadan girince hazırdır. Bu sürede ana malzemeyi hazırla. Erken olursa ocağı kapat, sudan çıkarmadan en çok 5 dakika beklet."
       ],
       "bitir": [
-        "Patatesi süz, çatalla ez. Yağ ve birer kaşık su ekleyerek yumuşat. Üstüne ana malzemeyi yerleştir, seçtiğin sosla tamamla."
+        "Ez, kıvamını ayarla: Yarım çay bardağı haşlama suyunu ayır, patatesi süz. Tencereye geri koy, kısık ateşte 1 dakika sallayarak kurut; ıslak patates cıvık ezme olur. Çatalla ya da patates ezeceğiyle ez, {zeytinyagi:5} zeytinyağını ve {tuz:1} tuzu ekle. Haşlama suyunu kaşık kaşık kat, kaşıktan ağır ağır düşen kıvama getir. Blender kullanma, yapışkan olur.",
+        "Tabağa yay: Ezmeyi tabağın ortasına koy, kaşığın sırtıyla yayıp ortasını çukurlaştır. Ana malzemeyi çukura yerleştir, bıraktığı suyu üstüne dök. Sos seçtiysen kenardan gezdir. Ezme beklerken katılaştıysa kalan sıcak haşlama suyundan bir kaşık ekleyip karıştır; soğuyunca yumuşamaz, hemen ye."
       ],
       "kap": "tencere"
     },
@@ -891,7 +901,7 @@
       "id": "citir-patates-dilimleri",
       "ad": "Çıtır patates dilimleri",
       "tur": "Sıcak tabak",
-      "sure": 25,
+      "sure": 28,
       "malzemeler": [
         {
           "urun": "patates",
@@ -907,10 +917,11 @@
         }
       ],
       "hazirlik": [
-        "Patatesi 1 cm elma dilimi kes, iyice kurula. Yağ ve kekikle harmanla. Tek sıra yay. Airfryer’da 190 °C, fırında 210 °C veya kapaklı tavada orta ateş kullan."
+        "Patatesi dilimle, kurula: {patates:250} patatesi fırçayla yıka, soyma. Uzunlamasına böl, sırtı 1 cm kalınlığında elma dilimi kes; hepsi eş olsun. Soğuk suda durula, bezle bastırarak kurula; yüzeyde kalan nişasta ve su çıtırlığı engeller. Kâsede {zeytinyagi:6} zeytinyağı, {kekik:1} kekik ve {tuz:1} tuzla, her dilim parlayana kadar karıştır.",
+        "Dilimleri pişir: Fırında alt-üst ayar, önceden ısıtılmış 210 derece, orta raf, kâğıtlı tepside tek kat 28–32 dakika; 15. dakikada çevir. Airfryer'da 3 dakika boş ısıtılmış sepette, 200 derecede 16–20 dakika; iki kez salla. Tavada 28 cm'lik tava, orta ateş: kapaklı 10 dakika, 5. dakikada çevir, sonra kapaksız 6–8 dakika kızart. Dışı altın rengi olmalı, içine çatal kolay girmeli. Tabağa yay, üstünü kapatma; ana malzeme aynı alette sonra pişer."
       ],
       "bitir": [
-        "10 dakika sonra çevir. İçine çatal girene kadar pişir, koyu kahveye döndürme. Fırında gerekirse 10–15 dk daha ayır. Sıcak ana malzemeyi yanında, sosu ayrı sun."
+        "Yeniden çıtırlat, tabağa al: Dilimler beklerken yumuşar. Ana malzeme pişip kenara alınınca aynı alete tek kat geri koy: fırın ve airfryer 200 derecede 3 dakika, tava orta-yüksek ateşte kapaksız 2 dakika. Koyu kahverengiye dönmeden çıkar, yanan patates acıdır. Dilimleri tabağın bir yanına diz, ana malzemeyi öbür yana koy ki suyu patatesi ıslatmasın. Sos seçtiysen küçük kâsede yanına ver, batırarak ye."
       ],
       "kap": "isi"
     },
@@ -934,10 +945,11 @@
         }
       ],
       "hazirlik": [
-        "Havucu küçük, tatlı patatesi biraz iri doğra. Yağla karıştırıp tek kat diz. 200 °C fırında, 180 °C airfryer’da veya tavada birkaç kaşık suyla kapaklı pişir."
+        "Kök sebzeleri doğra: {tatli-patates:210} tatlı patatesi soy, 2 cm'lik küp doğra. {havuc:90} havucu soy, 1 cm kalınlığında dilimle; daha sert olduğu için küçük kesilir, böylece birlikte pişerler. Yıka, bezle kurula. Kâsede {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır, kuru köşe kalmasın.",
+        "Sebzeleri pişir: Fırında alt-üst ayar, önceden ısıtılmış 200 derece, orta raf, kâğıtlı tepside tek kat 25–28 dakika. Airfryer'da 3 dakika boş ısıtılmış sepette, 190 derecede 15–18 dakika. İkisinde de yarı sürede çevir. Tavada 28 cm'lik tava, orta ateş: 4 dakika kızart, {su:60} su ekle, kapaklı kısık ateşte 10–12 dakika pişir. Tatlı patates şekerlidir, kenarı çabuk koyulaşır. Çatal havuca da kolay girince tabağa al, alete ana malzemeyi koy."
       ],
       "bitir": [
-        "12 dakika sonra altüst et. Ortası tamamen yumuşayana kadar sürdür. Yarısını çatalla ezip yarısını küp bırak. Ana malzeme ve sosla tabakla."
+        "Yarısını ez, tabağı kur: Sebzelerin yarısını çatalla ez, koyuysa {su:15} sıcak su ekleyip aç. Kalan yarısını bütün bırak; altta yumuşak, üstte ısırılacak parçalar olur. Soğuduysa bütün parçaları aynı alette 2 dakika ısıt. Ezmeyi tabağa yay, bütün parçaları ve ana malzemeyi üstüne yerleştir. Tadı tatlıya yakındır, tuzunu şimdi kontrol et. Sos seçtiysen en üste gezdir."
       ],
       "kap": "isi"
     },
@@ -945,7 +957,7 @@
       "id": "havuclu-bulgur-pilavi",
       "ad": "Havuçlu bulgur pilavı",
       "tur": "Tahıl",
-      "sure": 22,
+      "sure": 26,
       "malzemeler": [
         {
           "urun": "bulgur",
@@ -961,10 +973,11 @@
         }
       ],
       "hazirlik": [
-        "Rendelenmiş havucu tencerede yağla 2 dakika çevir. Pilavlık bulguru ilave et, yaklaşık iki kat hacim sıcak su veya paketteki miktarı ekle."
+        "Havucu çevir, bulguru kat: {havuc:70} havucu soyup iri rendele. {bulgur:65} bulgur pilavlık, iri taneli olmalı; süzgeçte durula, süz. 16–18 cm'lik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi:4} zeytinyağını ve havucu koy, 2 dakika çevir, yağ turuncuya dönsün. Bulguru ekle, 1 dakika daha çevir; taneler yağlanırsa pilav tane tane olur.",
+        "Pilavı pişir: {su:180} sıcak suyu ve {tuz:1} tuzu ekle, bir kez karıştır, kaynasın. Kapağı kapat, en kısık ateşte 12 dakika, açıp karıştırmadan pişir. Yüzeyde küçük delikler oluşup su kalmayınca ocağı kapat. Kapakla tencere arasına temiz bez ya da kâğıt havlu koy, 10 dakika demle; bez buharı çeker. Pilav pişip demlenirken ana malzemeyi hazırla, ikisi birlikte biter."
       ],
       "bitir": [
-        "Kısık ateşte suyu çektir. 5 dakika dinlendir, çatalla havalandır. Ana malzemeyi pilavın üstünde sun, sosu son anda ekle."
+        "Pilavı havalandır: Bezini al, çatalla kenardan ortaya doğru kabart; kaşıkla bastırırsan ezilir. Taneler hâlâ sertse {su:15} sıcak su serp, kapaklı 3 dakika en kısık ateşte tut. Pilavı tabağa yay, ana malzemeyi suyuyla birlikte üstüne koy. Sos seçtiysen yerken ekle; önceden dökülen sosu bulgur emer, tabak kuru kalır."
       ],
       "kap": "tencere"
     },
@@ -988,10 +1001,11 @@
         }
       ],
       "hazirlik": [
-        "Karabuğdayı yıka. Tencereye paket oranında suyla koy. Kabakları 1 cm doğra. Tahıl yumuşamaya yaklaşınca son 5 dakika kabağı ekle."
+        "Karabuğdayı ocağa koy: {karabugday:65} karabuğdayı süzgeçte su berraklaşana kadar durula. 16–18 cm'lik tencereye {su:200} sıcak su ve {tuz:1} tuzla koy, kaynat, kapağını kapatıp kısık ateşte 8 dakika pişir. {kabak:130} kabağı yıka, soymadan 1 cm'lik küp doğra. Karabuğday pişerken ana malzemenin hazırlığına başla, ama saat kur; kabak 8. dakikada girecek.",
+        "Kabağı üstüne ekle: 8. dakikada kabakları karabuğdayın üstüne yay, karıştırma. Kapağı kapat, 5–6 dakika daha pişir; kabak buharda yumuşar, dağılmaz. Su erken biterse {su:30} sıcak su ekle. Taneler çatlayıp yumuşayınca, dipte su kalmayınca ocağı kapat. Kapağı kapalı 5 dakika beklet; bu sırada ana malzemenin pişmesini tamamla."
       ],
       "bitir": [
-        "Suyunu çektir, yağla karıştır. Taneleri ezmeden kâseye al. Ana malzemeyi ortada, sosu çevresinde sun."
+        "Kâseyi kur: {zeytinyagi:4} zeytinyağını karabuğdayın üstüne gezdir, çatalla alttan üste iki üç kez çevir. Yağ taneleri ayırır; çok karıştırırsan karabuğday lapalaşır. Derin kâseye al, ortasını aç, ana malzemeyi oraya yerleştir. Tadına bak, tuzunu tamamla. Sos seçtiysen kenardan çevresine gezdir, her kaşıkta karabuğday, kabak ve ana malzeme birlikte gelsin."
       ],
       "kap": "tencere"
     },
@@ -999,7 +1013,7 @@
       "id": "ilik-kinoali-roka",
       "ad": "Ilık kinoalı roka",
       "tur": "Salata",
-      "sure": 22,
+      "sure": 26,
       "malzemeler": [
         {
           "urun": "kinoa",
@@ -1015,10 +1029,11 @@
         }
       ],
       "hazirlik": [
-        "Kinoayı ince süzgeçte iyice durula. Paket oranında suyla pişir. Taneler açılınca ocaktan alıp kapağı kapalı 5 dakika beklet."
+        "Kinoayı pişir: {kinoa:55} kinoayı ince süzgeçte, elinle ovalayarak 1 dakika durula; dışındaki acı tabaka köpürerek gider. 16 cm'lik tencerede {su:160} su ve {tuz:0.5} tuzla kaynat, kapağı kapat, kısık ateşte 13–15 dakika pişir. Taneler saydamlaşıp çevresinde beyaz halka çıkınca hazırdır. Ocağı kapat, kapaklı 5 dakika beklet. Kinoa pişerken ana malzemeyi hazırla.",
+        "Roka ve salatalığı doğra: {roka:60} rokanın kalın saplarını at, bol suda yıka, kurula, iri kes. {salatalik:90} salatalığı 1 cm'lik küp doğra. İkisini kinoadan ayrı, dolapta tut. Kinoanın kapağını açıp çatalla kabart, geniş bir tabağa yay ve 5 dakika ılıt; buharı çıkmazsa roka değer değmez söner."
       ],
       "bitir": [
-        "Ilınan kinoaya küp salatalığı ve rokayı karıştır. Sıcak ana malzemenin buharı çıkınca ekle. Sosu döküp hemen servis et."
+        "Ilık salatayı karıştır: Elini kinoanın üstüne tut; ılıksa ve dumanı yoksa tamamdır. Salatalığı ve rokayı ekle, alttan üste iki kez çevir. Tadına bak. Ana malzeme çok sıcaksa 2 dakika bekle, sonra üstüne paylaştır. Sos seçtiysen yemeden hemen önce dök. Kinoa suyu çektiği için salata bekledikçe kurur, roka da pörsür; aynı öğünde bitir."
       ],
       "kap": "tencere"
     },
@@ -1042,10 +1057,11 @@
         }
       ],
       "hazirlik": [
-        "Makarnayı kaynar suda paket süresine göre haşla. Son dakika yıkanmış doğranmış ıspanağı suya ekle. Bir fincan makarna suyu ayır."
+        "Suyu kaynat, ıspanağı yıka: 20 cm'lik derin tencerede {su:1000} suyu kapağı kapalı, yüksek ateşte kaynat; 7–8 dakika sürer. {ispanak:100} ıspanağın köklerini kes, geniş kapta üç kez su değiştirerek yıka, her seferinde elinle yukarı al ki kum dipte kalsın. 2 parmak eninde doğra, süzgeçte beklet. Su kaynayana kadar ana malzemenin hazırlığını da bitirebilirsin.",
+        "Makarnayı haşla: Kaynayan suya {tuz:10} tuz ve {tam-bugday-makarna:75} tam buğday makarnayı at, ilk dakikada iki kez karıştır, yapışmasın. Kapaksız, paketinde yazandan 1 dakika az haşla (çoğunda 8–9 dakika). Son 1 dakikada ıspanağı suya bastır. Yarım çay bardağı haşlama suyunu ayır, süz. Tencereye geri koyup {zeytinyagi:4} zeytinyağıyla karıştır, kapağı kapat; yağ, ana malzemeyi beklerken yapışmasını önler."
       ],
       "bitir": [
-        "Süzdüğün makarnayı yağ ve iki kaşık makarna suyuyla tencerede çevir. Ana malzemeyi ekle. Ateşten alıp sosu karıştır."
+        "Makarnayı toparla: Ana malzeme hazır olunca tencereyi orta ateşe al, ayırdığın haşlama suyundan 2–3 yemek kaşığı ekle, 1 dakika çevir. Su azalıp makarnayı parlak bir tabaka gibi sarınca ana malzemeyi kat, bir iki kez karıştır, ateşten al. Kuruysa bir kaşık daha haşlama suyu ver, suluysa yarım dakika daha tut. Sos seçtiysen ocak kapandıktan sonra ekle ve tabağa al."
       ],
       "kap": "tencere"
     },
@@ -1069,10 +1085,12 @@
         }
       ],
       "hazirlik": [
-        "Makarnayı haşlarken son 4 dakikada minik brokoli çiçeklerini ekle. İkisi de yumuşadığında süz. Biraz suyunu sakla."
+        "Suyu kaynat, brokoliyi böl: 20 cm'lik derin tencerede {su:1000} suyu kapaklı, yüksek ateşte kaynat; 7–8 dakika sürer. {brokoli:130} brokoliyi yıka, 2 cm'lik minik çiçeklere ayır; küçük olursa makarnayla aynı anda yumuşar. Sapının kalın kabuğunu soyup ince dilimle. Beklerken ana malzemeyi doğrayıp hazır et.",
+        "Makarnayla brokoliyi haşla: Kaynayan suya {tuz:10} tuzu ve {tam-bugday-makarna:70} tam buğday makarnayı at, ilk dakikada karıştır. Paketinde yazandan 1 dakika az, çoğunda 8–9 dakika haşla. Son 4 dakikada brokoliyi ekle; sapına çatal girmeli, rengi parlak kalmalı. Yarım su bardağı haşlama suyunu ayır, hepsini süz. Süzgeçte bırak, üstünü kapakla ört. Haşlanırken ana malzemeyi de pişirmeye başla."
       ],
       "bitir": [
-        "Brokolinin yarısını yağ ve az haşlama suyu ile ezerek sos tabanı yap. Makarnaya karıştır. Kalan çiçekler ve ana malzemeyle birleştir."
+        "Brokoliden sos yap: Brokolinin yarısını boş tencereye al, {zeytinyagi:4} zeytinyağını ve ayırdığın haşlama suyundan 3 yemek kaşığını ekle. Kısık ateşte çatalla 1 dakika ez; yeşil, pütürlü bir sos olur. Sert kalan sap ezilmiyorsa bıçakla kıyıp geri koy. Haşlama suyundaki nişasta yağı bağlar, çeşme suyu aynı işi görmez.",
+        "Makarnayı sosa kat: Makarnayı tencereye koy, orta ateşte 1 dakika, sos her yanını kaplayana kadar çevir. Koyulaşırsa haşlama suyundan kaşık kaşık ekle. Kalan brokoli çiçeklerini ve ana malzemeyi kat, ezmeden bir iki kez karıştır. Tadına bak, tuzu haşlama suyundan gelir. Tabağa al, sos seçtiysen üstüne gezdir."
       ],
       "kap": "tencere"
     },
@@ -1096,10 +1114,11 @@
         }
       ],
       "hazirlik": [
-        "Küçük şekilli makarnayı paket süresinde haşla, süz. Temiz geniş kaba alıp hızla soğut. Salatalığı küçük küp kes, mısırı durula."
+        "Makarnayı haşla: 20 cm'lik derin tencerede {su:1000} suyu yüksek ateşte kaynat. {tam-bugday-makarna:70} tam buğday makarnayı at; burgu ya da kalem gibi küçük şekilli olsun, sosu tutar. Tuz atma, konserve mısırın tuzu salataya yeter. İlk dakikada karıştır, kapaksız, paketindeki süre kadar haşla (çoğunda 9–10 dakika). Soğuyunca sertleşeceği için erken alma. Haşlanırken ana malzemeyi hazırla.",
+        "Soğut, sebzeyi doğra: Makarnayı süz, soğuk suyun altında 30 saniye karıştırarak soğut; soğuk salatada durulamak taneleri birbirinden ayırır. Süzgeci iki üç kez silkele, geniş kâseye yay. {salatalik:100} salatalığı 1 cm'lik küp kes. {misir-konserve:50} konserve mısırı durula, süz. Makarnada su kalırsa sos sulanır, kâğıt havluyla kurula."
       ],
       "bitir": [
-        "Sosu makarnaya yedir. Salatalık, mısır ve ana malzemeyi ekle. Hemen ye veya soğuk sakla."
+        "Salatayı karıştır: Sos seçtiysen önce onu makarnaya yedir; çıplak makarna sosu, sulu sebzeden daha iyi tutar. Salatalığı, mısırı ve lokmalık parçalanmış ana malzemeyi ekle, alttan üste çevir. Tadına bak. Ana malzeme sıcaksa 5 dakika ılıt, sonra kat. Hemen ye ya da kapaklı kapta en geç 2 saat içinde dolaba koy, ertesi gün bitir. Dolapta kuruyan salatayı bir kaşık suyla aç."
       ],
       "kap": "tencere"
     },
@@ -1107,7 +1126,7 @@
       "id": "ince-lavas-durum",
       "ad": "İnce lavaş dürüm",
       "tur": "Dürüm",
-      "sure": 6,
+      "sure": 8,
       "malzemeler": [
         {
           "urun": "tam-bugday-lavas",
@@ -1123,10 +1142,11 @@
         }
       ],
       "hazirlik": [
-        "Bir tam buğday lavaşını aç. Yaprakları yıkayıp iyice kurut. Havucu ince rendele. Lavaşın alt ve yan kenarlarında ikişer parmak boşluk bırak."
+        "Dürümün içini hazırla: {marul:50} marulu yıka, temiz bezle iyice kurula, parmak eninde şeritler doğra; ıslak marul lavaşı yırtar. {havuc:60} havucu soyup ince rendele, {tuz:0.5} tuzla karıştır, avucunda sıkıp suyunu bırak. İkisini ayrı tut. Lavaşı paketinden en son çıkar; açıkta 5 dakika kalan lavaş kurur, sararken çatlar."
       ],
       "bitir": [
-        "Marulun üzerine ana malzemeyi, havucu ve sosun yarısını koy. Fazla harcı yanında sun. Altı içe katla, iki yanı birleştir. Ortadan çapraz kes."
+        "Lavaşı aç, içini diz: {tam-bugday-lavas:1} tam buğday lavaşını tahtaya ser. Bükünce çatlıyorsa üstüne birkaç damla su serp, nemli kâğıt havlu altında 2 dakika beklet, yumuşar. Altta ve yanlarda ikişer parmak boş bırak. Marulu ortaya uzunlamasına yay, üstüne havucu, sonra lokmalık doğranmış ana malzemeyi koy. Sos seçtiysen yalnız yarısını ince çizgi halinde sür.",
+        "Sar, kes: Alt kenarı harcın üstüne katla, bir yanını sıkıca kapat, parmaklarınla harcı içeri çekerek öteki yana doğru yuvarla. Birleşme yeri altta kalacak biçimde 1 dakika beklet, kendi kendine tutar. Sığmayan harcı yanına al; zorlarsan patlar. Ortadan çapraz kes, kalan sosu batırarak ye. Yanında götüreceksen kâğıda sıkı sar."
       ]
     },
     {
@@ -1149,17 +1169,18 @@
         }
       ],
       "hazirlik": [
-        "İki dilim ekmeğin üzerine çatalla ezilmiş avokadoyu ince yay. Rokaları yıkayıp iyice kurut. Saplarını ince kıy."
+        "Rokayı ve ekmeği hazırla: {roka:40} rokayı yıka, bezle kurula; sapını ince kıy, yaprağını bütün bırak. {tam-bugday-ekmegi:80} tam buğday ekmeğini iki dilim olarak tahtaya koy. Ekmek kızartma makinen varsa dilimleri hafif kızart ve ayakta soğut; üst üste konan sıcak ekmek nemlenir. Makinen yoksa böyle kullan. Avokadoyu şimdi açma, kararır."
       ],
       "bitir": [
-        "Ana malzemeyi iki ekmeğe paylaştır. Rokayı ekle. Kalan sosu küçük kapta sun. Yanında taşıyacaksan ekmekleri servis anında birleştir."
+        "Avokadoyu ez, sür: {avokado:45} avokado olgun olmalı, bastırınca hafifçe esner. İkiye kesip çekirdeğini çıkar, etini kaşıkla al. {tuz:0.5} tuzla birlikte çatalla ez, küçük topaklar kalabilir. Kıyılmış roka sapını karıştır. İki dilime kenarına kadar sür; avokado ekmeğin ıslanmasını önleyen bir tabaka olur.",
+        "Üstünü diz: Rokayı avokadoya hafifçe bastır, yapışsın. Ana malzemenin suyunu süz, yarım santimlik parçalara ayır ve iki dilime eşit paylaştır; iri parça ısırınca kayar. Sos seçtiysen üstüne çay kaşığıyla ince gezdir, artanı yanına koy. Çatal bıçakla ya da iki elinle ye. Yanında taşıyacaksan ekmeği, avokadoyu ve üstünü ayrı götür, yerken birleştir."
       ]
     },
     {
       "id": "hizli-cepli-lavas",
       "ad": "Hızlı cepli lavaş",
       "tur": "Dürüm",
-      "sure": 7,
+      "sure": 9,
       "malzemeler": [
         {
           "urun": "tam-bugday-lavas",
@@ -1175,17 +1196,18 @@
         }
       ],
       "hazirlik": [
-        "Lahanayı ince kıyıp elinle ov, salatalığı ince çubuk yap. Lavaşı yarıya kesip iki parçayı külah biçiminde kıvır."
+        "Cebin sebzesini hazırla: {kirmizi-lahana:60} kırmızı lahananın kalın damarını at, 2 mm'lik şeritler kıy. {tuz:0.5} tuzla 1 dakika sıkarak ov; yumuşar, cebi delmez. Çıkan mor suyu dök. {salatalik:60} salatalığın sulu çekirdeğini kaşıkla al, kalanını 5 cm boyunda ince çubuklar kes, kâğıt havluyla kurula. İkisini ayrı kâselerde tut."
       ],
       "bitir": [
-        "İçlerini küçük doğranmış ana malzeme ve sebzelerle doldur. Sosu yemeden önce koy. Dökülenleri yanında salata olarak servis et."
+        "Cepleri kıvır: {tam-bugday-lavas:1} tam buğday lavaşını paketinden şimdi çıkar, tam ortadan ikiye kes. Her yarım dairenin düz kenarının ortasını tut, iki köşeyi üst üste getirip külah yap. Birleşen kenarı ıslak parmağınla bastır, yapışır. Kuruyup çatlıyorsa nemli kâğıt havlu altında 1 dakika beklet, sonra kıvır.",
+        "Cepleri doldur: Ana malzemeyi 1–2 cm'lik lokmalara ayır, suyunu süz. Külahın dibine önce lahana koy; damlayan suyu o tutar. Sonra ana malzemeyi, en üste salatalığı yerleştir. Üstten iki parmak boş kalsın. Sos seçtiysen ısırmadan hemen önce ağzından dök. Sığmayan sebze ve ana malzemeyi yanına salata gibi koy. Bardağa dik oturtursan açılmaz."
       ]
     },
     {
       "id": "mantar-dolgulu-sicak-ekmek",
       "ad": "Mantar dolgulu sıcak ekmek",
       "tur": "Sandviç",
-      "sure": 14,
+      "sure": 17,
       "malzemeler": [
         {
           "urun": "tam-bugday-ekmegi",
@@ -1201,10 +1223,11 @@
         }
       ],
       "hazirlik": [
-        "Mantarı küçük doğra, geniş tavada yağla suyunu çektir. Hazır olunca kenara al. Ekmeklerin iki yüzünü aynı tavada kısa süre kızart."
+        "Mantarı suyunu çekene kadar pişir: {mantar:130} mantarı nemli bezle sil, 1 cm'den küçük küpler doğra. 28 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy, ateşi orta-yükseğe alıp mantarı yay. 2 dakika elleme, sonra 5–6 dakika karıştırarak pişir. Tavada su kalmamalı, parçalar kahverengi ve küçülmüş olmalı; sulu mantar ekmeği hamur eder. {tuz:0.5} tuz serpip kâseye al.",
+        "Ekmeği kızart: {tam-bugday-ekmegi:90} tam buğday ekmeğini iki kalın dilim yap. Aynı tavayı silmeden orta ateşe al, dilimleri koy; mantardan kalan yağı çeker. Her yüzünü 1–2 dakika, altın rengi olana kadar kızart. Tabakta yan yana, dik ya da aralıklı beklet; üst üste konursa terleyip yumuşar. Tava boşaldı, şimdi ana malzemeye geçebilirsin."
       ],
       "bitir": [
-        "Mantarı ekmeklerin üzerine ince yay. Ana malzemeyi ve sosu paylaştır. Islak harcı bekletmeden servis et."
+        "Ekmeği doldur: Mantarı tavada 1 dakika çevirip ısıt. Ekmek soğuduysa her yüzünü 30 saniye yeniden tavaya değdir. Mantarı dilimlerin üstüne kenara kadar yay, hafifçe bastır. Ana malzemeyi lokmalık ayırıp iki dilime paylaştır; üstte dengede durmayanı yanına koy. Sos seçtiysen ince gezdir. Harç sıcak ve nemlidir, 5 dakika içinde ye; ekmeğin altı çıtır kalır."
       ],
       "kap": "tava"
     },
@@ -1232,10 +1255,12 @@
         }
       ],
       "hazirlik": [
-        "Patates, havuç ve kabağı küçük doğra. Kişi başına yaklaşık 300 ml içme suyunda kaynat, sonra kısık ateşte çatal rahat girene kadar pişir."
+        "Sebzeleri küçük doğra: {patates:130} patatesi ve {havuc:70} havucu soy, {kabak:100} kabağı soymadan yıka. Patatesi ve kabağı 1 cm'lik küp, havucu yarım santimlik küp kes; havuç en geç pişendir, küçük olursa ötekilere yetişir. Patatesi durulama, nişastası çorbayı koyulaştırır. Kabağı ayrı tut, sonra girecek.",
+        "Çorbayı pişir: 18 cm'lik tencereye patatesi, havucu ve {su:350} sıcak suyu koy, yüksek ateşte kaynat. {tuz:1} tuzu at, ateşi kısığa indir, kapağı aralık 8 dakika pişir. Kabağı ekle, 6–7 dakika daha pişir. Çatal patatese de havuca da zorlanmadan girince ocağı kapat, kapağı kapat; çorba 15 dakika sıcak kalır. Pişerken ana malzemeyi hazırla."
       ],
       "bitir": [
-        "Sebzelerin yarısını çatalla ez. Yağı karıştır. Pişmiş ana malzemeyi lokmalara ayırıp sıcak kâseye yerleştir. Üzerine çorbayı dök. Sosu yanında ver."
+        "Kıvamını ayarla: Tenceredeki sebzelerin yarısını çatalın sırtıyla kenara bastırıp ez, karıştır; su hafifçe koyulaşır. {zeytinyagi:4} zeytinyağını ekle, kısık ateşte 1 dakika daha ısıt. Çok koyuysa {su:50} sıcak su kat, suluysa kapaksız 2 dakika kaynat. Tadına bak, tuzunu tamamla.",
+        "Kâseye al: Ana malzemeyi 1–2 cm'lik lokmalara ayır, derin kâsenin dibine koy. Sıcak çorbayı üstüne dök; ana malzeme tencerede kaynamadığı için sertleşmez, dağılmaz. 1 dakika bekle, ısısı dengelensin. Sos seçtiysen kâsenin ortasına bir kaşık bırak, kalanını yanına koy. Artan çorbayı ana malzemeyle birlikte 2 saat içinde dolaba kaldır, ertesi gün dumanı tütene kadar ısıt."
       ],
       "kap": "tencere"
     },
@@ -1243,7 +1268,7 @@
       "id": "citir-lavas-pizza",
       "ad": "Çıtır lavaş pizza",
       "tur": "Sıcak tabak",
-      "sure": 10,
+      "sure": 17,
       "malzemeler": [
         {
           "urun": "tam-bugday-lavas",
@@ -1267,11 +1292,11 @@
         }
       ],
       "hazirlik": [
-        "İnce dilimlenmiş mantarı az yağda geniş tavada suyunu çekene kadar sotele. Yıkanmış ıspanağı ekle. Yapraklar sönünce temiz tabağa al."
+        "Mantarı ve ıspanağı pişir: {mantar:80} mantarı nemli bezle silip yarım santimlik dilimle. {ispanak:70} ıspanağı üç su yıka, kurula, iri doğra. 28 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını ve mantarı koy, orta-yüksek ateşte 4–5 dakika suyunu çekene kadar çevir. Ispanağı ekle, 1 dakika, sönene kadar karıştır, {tuz:0.5} tuz serp. Süzgece al; suyu süzülmezse lavaş çıtırlaşmaz. Tavayı sil, ana malzemeyi hazırla."
       ],
       "bitir": [
-        "Kuru tavaya lavaşı koy. Üstüne mantar ve ıspanağı ince kat halinde yay.",
-        "Ana malzemeyi küçük parçalar halinde üstüne dağıt. Kekik serp, kapağı kapat. Altı çıtır olana kadar kısık ateşte 2–3 dakika tut. Dörde kesip sıcak servis et."
+        "Lavaşın üstünü döşe: 28 cm'lik tava soğuk ve kuru olsun, yağ koyma. {tam-bugday-lavas:1} tam buğday lavaşını tavaya ser; taşan kenarı içe kıvır, pizza kenarı gibi durur. Mantarla ıspanağı ince bir kat yay, ortaya yığma. Ana malzemeyi 1–2 cm'lik parçalara ayırıp aralara dağıt, {kekik:1} kekiği avucunda ovalayarak serp.",
+        "Altını çıtırlat, dilimle: Kapağı kapat, orta-kısık ateşte 3–4 dakika tut; kapak üstünü ısıtır. Spatulayla kenarı kaldırıp bak, altı kahverengi benekli olmalı. Kapağı aç, 1 dakika daha bekle, nemi uçsun. Yanık kokusu gelirse ateşi hemen kıs, ince lavaş saniyeler içinde kararır. Tahtaya kaydır, dörde kes. Sos seçtiysen yerken gezdir; önceden dökersen yumuşar."
       ],
       "kap": "tava"
     },
@@ -1279,7 +1304,7 @@
       "id": "havuclu-kisir",
       "ad": "Havuçlu kısır",
       "tur": "Salata",
-      "sure": 9,
+      "sure": 17,
       "malzemeler": [
         {
           "urun": "ince-bulgur",
@@ -1303,19 +1328,19 @@
         }
       ],
       "hazirlik": [
-        "Isıya dayanıklı kâseye ince bulguru koy, ürünün önerdiği kadar kaynar suyla üzerini ört. Ağzını kapatıp tamamen yumuşayana kadar dinlendir. İri pilavlık bulgur bu kısa yönteme uygun değil.",
-        "Salatalığı küp doğra. Havucu rendele, yıkayıp kuruttuğun maydanozu ince kıy."
+        "Bulguru demle: {ince-bulgur:60} ince bulguru ısıya dayanıklı kâseye koy, {tuz:1} tuzu karıştır. {su:90} kaynar suyu her yerine gezdirerek dök, karıştırmadan ağzını tabakla kapat. 12–15 dakika beklet; suyu bütünüyle çeker, taneler şişer. Pilavlık iri bulgur bu yöntemle yumuşamaz, paketinde köftelik ya da ince yazmalı. Bulgur demlenirken sebzeleri doğra, ana malzemeyi hazırla.",
+        "Sebzeleri ve maydanozu doğra: {havuc:70} havucu soyup rendenin ince yüzünden geçir. {salatalik:70} salatalığın sulu çekirdeğini kaşıkla al, kalanını yarım santimlik küp kes. {maydanoz:12} maydanozu yıka, bezle kurula, ince saplarıyla kıy; ıslak kıyılan maydanoz ezilip topak olur. Salatalığı ayrı tut, en son girecek."
       ],
       "bitir": [
-        "Bulguru havalandır, sıcakken zeytinyağını karıştır. Sebze ve maydanozu ekle.",
-        "Ana malzemeyi tabakta şerit halinde üzerine ekle. Soğuk taşıyacaksan hızlı soğut ve soğuk zinciri koru."
+        "Kısırı karıştır: Bulgurdan bir tane ısır; ortası sertse {su:15} kaynar su serpip 3 dakika daha kapat. Çatalla kabart. Ilıkken {zeytinyagi:5} zeytinyağını ve havucu ekle, 1 dakika elinle ya da kaşıkla yoğurur gibi karıştır; sıcaklık havucun rengini ve tadını bulgura geçirir. Maydanozu ve salatalığı kat, bir iki kez çevir, tuzunu tat.",
+        "Tabağa al, sakla: Kısırı tabağa yay, ana malzemeyi ortasına şerit halinde diz. Sos seçtiysen ana malzemenin üstüne gezdir; kısırın içine karıştırırsan taneler yapışır. Oda sıcaklığında ya da soğuk yenir. Götüreceksen ana malzemeyi önce soğut, kısırla ayrı kaplara koy, en geç 2 saat içinde dolaba kaldır. Ertesi gün bitir."
       ]
     },
     {
       "id": "susamli-lahana-kavurmasi",
       "ad": "Susamlı lahana kavurması",
       "tur": "Sebze",
-      "sure": 10,
+      "sure": 15,
       "malzemeler": [
         {
           "urun": "lahana",
@@ -1335,11 +1360,12 @@
         }
       ],
       "hazirlik": [
-        "Lahananın sert damarını ayırıp ince doğra. Havucu kibrit çöpü gibi kes. Susamı kuru tavada hafifçe kokusu çıkana kadar çevirip ayır."
+        "Lahanayı ve havucu kes: {lahana:160} lahananın kalın damarını çıkar, yarım santim eninde şeritler doğra. {havuc:60} havucu soy, önce ince uzun dilimle, sonra kibrit çöpü gibi kes. Yıkadıysan bezle kurula; ıslak lahana kavrulmaz, haşlanır. İkisini ayrı tut, havuç tavaya önce girer.",
+        "Susamı kavur: {susam:8} susamı 28 cm'lik kuru tavaya yay, orta-kısık ateşte 2 dakika, tavayı durmadan sallayarak kavur. Hoş bir koku gelip taneler açık altın rengi olunca hemen küçük bir kâseye boşalt; sıcak tavada kalırsa 20 saniyede yanıp acılaşır. Tavayı sil, ana malzemeyi hazırla. Lahana en son kavrulacak, diri kalması buna bağlı."
       ],
       "bitir": [
-        "Havucu az yağda 2 dakika çevir. Lahanayı ekle, iki kaşık suyla kısık ateşte yumuşat. Kapağı açıp kalan suyu uçur.",
-        "Ana malzemeyi ve susamı ilave et. Sıcak tavada kısa karıştırıp servis et."
+        "Lahanayı kavur: 28 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy, havucu 2 dakika çevir. Lahanayı ekle, 1 dakika karıştır. {su:30} suyu dök, kapağı kapat, orta ateşte 3 dakika yumuşat. Kapağı aç, ateşi yükselt, 1 dakika çevirip suyu uçur. Lahana bükülmeli ama ısırınca hafif çıtırdamalı.",
+        "Susamla bitir: {tuz:1} tuzu serp, karıştır, tadına bak. Ana malzemeyi tavaya kat, ocak kapalıyken yarım dakika çevir; amaç ısınması, yeniden pişerse kurur. Kolay dağılan bir ana malzeme seçtiysen tavaya koyma, tabakta üstüne yerleştir. Tabağa al, susamı en üste serp ki çıtır kalsın. Sos seçtiysen yanına koy."
       ],
       "kap": "tava"
     },
@@ -1347,7 +1373,7 @@
       "id": "bezelye-ezmeli-tost",
       "ad": "Bezelye ezmeli tost",
       "tur": "Sandviç",
-      "sure": 9,
+      "sure": 13,
       "malzemeler": [
         {
           "urun": "tam-bugday-ekmegi",
@@ -1367,11 +1393,11 @@
         }
       ],
       "hazirlik": [
-        "Konserve bezelyeyi süz, durula. Dereotunu kıy. Bezelyeyi yağ ve bir kaşık içme suyuyla çatalla ezerek kalın bir sürme hazırla."
+        "Bezelye ezmesini yap: {bezelye-konserve:100} konserve bezelyeyi süzgeçte durula, 2 dakika süzdür. {dereotu:7} dereotunu yıka, kurula, kalın sapını at, kalanını ince kıy. Bezelyeyi, {zeytinyagi:3} zeytinyağını ve {su:10} suyu kâsede çatalla ez. Kaşıkta duran, pütürlü bir ezme olmalı; akıyorsa süzgeçte 2 dakika tut. Dereotunu kat. Tuz koyma, konservede vardır. Üstünü kapat, ana malzemeyi hazırla."
       ],
       "bitir": [
-        "İki dilim ekmeğin iç yüzlerine ezmeyi paylaştır. Ana malzemeyi ortasına yerleştir. Kalın gelirse kalanını tabağa ayır.",
-        "Tavada her iki yüze hafifçe bastır. Yüzey gevrekleşince al ve çapraz kes."
+        "Tostu doldur: {tam-bugday-ekmegi:80} tam buğday ekmeğinin iki dilimini tahtaya yan yana koy. Ezmeyi iki dilimin iç yüzüne, kenardan yarım santim boş bırakarak sür; ezme ana malzemeyi yerinde tutan yapıştırıcıdır. Ana malzemenin suyunu süz, 1 cm kalınlığında tek kat diz ve öteki dilimi kapat. Kalın gelen kısmı ayır, yanında yersin.",
+        "Tavada bastırarak kızart: 24 cm'lik tavayı orta ateşte 2 dakika yağsız ısıt. Tostu koy, üstüne küçük bir tencere kapağıyla hafifçe bastır, 2–3 dakika kızart. Altı altın rengi ve sert olunca geniş spatulayla çevir, elinle üst dilimi tut, 2 dakika daha pişir. Çok bastırırsan ezme kenardan taşar. 1 dakika tahtada dinlendir, çapraz kes. Sos seçtiysen yanında ver."
       ],
       "kap": "tava"
     },
@@ -1379,7 +1405,7 @@
       "id": "brokolili-badem-tava",
       "ad": "Brokolili badem tava",
       "tur": "Sebze",
-      "sure": 11,
+      "sure": 14,
       "malzemeler": [
         {
           "urun": "brokoli",
@@ -1395,11 +1421,12 @@
         }
       ],
       "hazirlik": [
-        "Brokoliyi küçük çiçeklere ayır. Saplarının dışını ince soyup dilimle. Çiğ bademi iri doğra, kuru tavada hafifçe kavur ve kenara al."
+        "Brokoliyi ayır: {brokoli:170} brokoliyi yıka, 3 cm'lik çiçeklere böl. Sapını atma: dış kabuğunu soy, yarım santimlik dilim kes. Kalın saplı çiçeğin sapına bir çizik at, buhar içine girsin. Süzgeçte beklet, pişirmeye ana malzemeden sonra başla; brokoli bekledikçe parlak yeşilini yitirir.",
+        "Bademi kavur: {badem:16} bademi bıçakla iri parçala, her biri üçe dörde bölünsün. 28 cm'lik kuru tavada orta-kısık ateşte 2–3 dakika, sürekli çevirerek kavur. Kesik yüzleri açık kahverengi olup kokusu çıkınca hemen kâseye al; ince kırıntılar önce yanar. Kavrulan badem hem daha çıtır hem daha tatlıdır. Tavayı kâğıt havluyla sil."
       ],
       "bitir": [
-        "Tavaya brokoli ve üç kaşık su koy. Kapağı kapalı 4 dakika pişir, sapları kontrol et. Yağı ekleyip suyu uçur.",
-        "Ana malzeme ve bademi ekleyip çevir. Hâlâ diri kalan kalın saplara gerekirse ek pişirme süresi tanı."
+        "Brokoliyi pişir: 28 cm'lik tavaya brokoliyi ve {su:45} suyu koy, kapağı kapat, orta ateşte 4 dakika buharda pişir. Sapına çatal batır; hafif dirençle girmeli, girmiyorsa 1 dakika daha kapat. Kapağı aç, su uçsun. {zeytinyagi:4} zeytinyağını ekle, ateşi orta-yükseğe al, 2 dakika elleme; altları yer yer kızarsın. {tuz:1} tuz serp, bir kez çevir.",
+        "Bademle birleştir: Ana malzemeyi tavaya ekle, ocağı kapat, yarım dakika çevirip brokoliyle ısınmasını sağla. Kolay dağılıyorsa tavaya koyma, tabakta brokolinin üstüne yerleştir. Tabağa al, bademi en son serp; tavada buharda kalan badem yumuşar. Sos seçtiysen brokolinin çiçek kısmına gezdir, orada tutunur."
       ],
       "kap": "tava"
     },
@@ -1407,7 +1434,7 @@
       "id": "semizotlu-soguk-makarna",
       "ad": "Semizotlu soğuk makarna",
       "tur": "Makarna",
-      "sure": 10,
+      "sure": 20,
       "malzemeler": [
         {
           "urun": "tam-bugday-makarna",
@@ -1431,11 +1458,12 @@
         }
       ],
       "hazirlik": [
-        "İki ocak gözün varsa makarnaya önce başla. Su kaynayınca kısa süreli ince makarnayı paket zamanına göre pişir. Aynı anda ana malzemeyi ayrı ekipmanda hazırla. Tek ocakta toplam süre uzar."
+        "Suyu koy, yeşillikleri yıka: 20 cm'lik derin tencerede {su:1000} suyu kapaklı, yüksek ateşte kaynat; 7–8 dakika sürer. Bu sırada {semizotu:80} semizotunun kalın saplarını at, su dibinde kum kalmayana kadar yıka, bezle kurula, 3 cm'lik dallara ayır. {salatalik:60} salatalığı yarım santimlik yarım ay kes. {feslegen:6} fesleğen yapraklarını yıka, kurula, bütün bırak; şimdi doğrarsan kararır.",
+        "Makarnayı haşla, soğut: Kaynayan suya {tuz:10} tuz ve {tam-bugday-makarna:65} tam buğday makarnayı at, ilk dakikada karıştır. Paketindeki süre kadar haşla (çoğunda 9–10 dakika), diri bırakma; soğuyunca sertleşir. Süz, soğuk suyun altında 30 saniye çevir, süzgeci silkele. {zeytinyagi:4} zeytinyağıyla karıştırıp geniş kaba yay. İkinci ocağın varsa haşlanırken ana malzemeyi pişir, tek ocakta makarnadan sonra başla."
       ],
       "bitir": [
-        "Makarnayı süz, temiz geniş kapta buharını çıkar. Yıkanmış semizotu, doğranmış salatalık, fesleğen ve yağı karıştır.",
-        "Ana malzemeyi ekle. Hemen ye veya sığ bir kapta hızla soğutup buzdolabına kaldır."
+        "Makarnayı ve yeşilliği karıştır: Fesleğeni elinle iri parçala. Makarnaya salatalığı, semizotunu ve fesleğeni ekle, iki kaşıkla alttan üste üç dört kez çevir; semizotu narindir, uzun karıştırınca ezilir. Tadına bak. Makarna birbirine yapıştıysa bir kaşık soğuk suyla açılır. Ana malzeme sıcaksa ayrı tabakta 3–4 dakika ılıt.",
+        "Ana malzemeyle tamamla: Ana malzemeyi lokmalık ayır, makarnanın üstüne yerleştir. Sos seçtiysen makarnaya karıştır, ana malzemenin üstüne de bir kaşık bırak. Hemen ye. Saklayacaksan yeşillikleri katmadan, sığ kapaklı kapta en geç 2 saat içinde dolaba koy; yeşillik ve salatalık yerken eklenir. Ertesi gün bitir."
       ],
       "kap": "tencere"
     },
@@ -1463,18 +1491,18 @@
         }
       ],
       "hazirlik": [
-        "Büyük marul yapraklarını koparmadan yıkayıp kurut. Kırmızı lahanayı ince kıyıp elinle yumuşat. Mısırı süz."
+        "Yaprakları ve sebzeyi hazırla: {marul:120} maruldan avuç içi büyüklüğünde 5–6 yaprağı dibinden kesip yırtmadan ayır, soğuk suda yıka, bezle kurula, dolaba koy. Küçük göbek kısmını ince kıy. {kirmizi-lahana:70} kırmızı lahanayı 2 mm'lik şeritler halinde kes, 1 dakika avucunda sıkarak ov, yumuşasın. {misir-konserve:45} konserve mısırı durula, süz. Tuz koyma, mısırın kendi tuzu var. Lahana, mısır ve kıyılmış marulu karıştır."
       ],
       "bitir": [
-        "Avokadoyu ezip yaprakların ortasına kaşıkla sür. Lahana ve mısırı karıştırarak paylaştır.",
-        "Ana malzemeyi yapraklara böl. Alt uçları içe kıvır, tabakta kalan fazlalığı yanında servis et."
+        "Avokadoyu ez, sür: {avokado:45} avokadoyu ikiye kes, çekirdeğini çıkar, etini kaşıkla al. Çatalla ez; tam pürüzsüz olması gerekmez. Yaprakları tahtaya çukur yüzü yukarı diz, her birinin ortasına bir tatlı kaşığı kadar avokado sür. Hem tat verir hem üstündeki sebzeyi yerinde tutar. Avokado sertse ezilmez, ince dilimleyip yaprağa yatır.",
+        "Tacoları doldur: Her yaprağa önce lahanalı karışımdan bir yemek kaşığı, üstüne 1–2 cm'lik lokmalara ayrılmış ana malzeme koy. Sos seçtiysen en üste birer çay kaşığı damlat. Yaprağın alt ucunu içe kıvır, iki yanını kapatıp elinde tut. Üçten fazla dolu yaprak bekletme, marul çöker. Artan sebze ve ana malzemeyi yanına koy, yedikçe doldur."
       ]
     },
     {
       "id": "pancar-ve-roka-kasesi",
       "ad": "Pancar ve roka kâsesi",
       "tur": "Salata",
-      "sure": 7,
+      "sure": 9,
       "malzemeler": [
         {
           "urun": "pancar",
@@ -1494,18 +1522,18 @@
         }
       ],
       "hazirlik": [
-        "Pancarı yıka, soy ve çok ince rendele. Bu tarifte taze çiğ pancar var. Rokayı yıka, iyice kurut. Cevizi iri kır."
+        "Pancarı rendele: {pancar:90} pancar çiğ yenecek. Fırçayla yıka, soy, rendenin en ince yüzünden geçir; iri rende çiğ pancarı sert bırakır. Boyası çıkar: eldiven tak ya da ellerini hemen yıka, tahtaya pişirme kâğıdı ser. {tuz:0.5} tuzla karıştır, kapalı kapta beklet; ana malzeme hazırlanırken yumuşar.",
+        "Rokayı ve cevizi hazırla: {roka:70} rokanın kalın saplarını kes, bol suda yıka, elinle yukarı alıp süz, bezle kurula. {ceviz:12} cevizi elinle iri kır; ağzına alıp dene, acı ya da boya gibi kokuyorsa bayattır, kullanma. {tam-bugday-ekmegi:50} tam buğday ekmeğini 1,5 cm'lik küp doğra. Makinen varsa dilimi önce kızart, küpler kâsede daha geç yumuşar."
       ],
       "bitir": [
-        "Rokayı yay. Pancarı yanda topla, tabağa ceviz serp. Ana malzemeyi pancara değdirmeden yerleştir.",
-        "Ekmeği küçük küp doğra. Hemen yemeyeceksen rengi ve diriliği korumak için bileşenleri ayrı sakla."
+        "Kâseyi bölüm bölüm kur: Rokayı derin kâseye yay. Pancarın biriken suyunu süz, bir yana topla. Ana malzemeyi öbür yana koy; değerse pancar onu pembeye boyar. Ekmek küplerini boş kalan yere, cevizi en üste serp. Sos seçtiysen rokanın üstüne gezdir. Yerken karıştır. Hemen yemeyeceksen pancarı, ekmeği ve rokayı ayrı kaplarda dolaba koy, ertesi gün birleştir."
       ]
     },
     {
       "id": "kabak-spagetti",
       "ad": "Kabak spagetti",
       "tur": "Sebze",
-      "sure": 9,
+      "sure": 13,
       "malzemeler": [
         {
           "urun": "kabak",
@@ -1525,12 +1553,12 @@
         }
       ],
       "hazirlik": [
-        "Kabağı yıka, uzun ince şeritler çıkar. Çok sulu çekirdeklere geldiğinde dur. Çekirdekli kısmı ayrı bir çorbada kullan.",
-        "Fesleğeni tuzsuz iç kabak çekirdeği, bir kaşık su ve yağla havanda ez."
+        "Kabağı şerit yap: {kabak:240} kabağı yıka, uçlarını kes, soyma. Jülyen soyacakla ya da soyacakla boydan boya çek, geniş şeritleri bıçakla 3–4 mm eninde uzun ipler kes. Çevirerek soy, çekirdekli yumuşak göbeğe gelince bırak; orası su salar. Göbeği küçük küp doğrayıp ayrı tut, tavaya birlikte girer. Şeritleri kâğıt havlunun üstüne yay, tuzlama.",
+        "Yeşil ezmeyi döv: {feslegen:10} fesleğen yapraklarını yıka, tam kurut. {kabak-cekirdegi:14} kabak çekirdeği tuzsuz ve kabuksuz olsun. Önce çekirdeği havanda iri kum gibi olana kadar döv, sonra fesleğeni ekleyip ez. {zeytinyagi:4} zeytinyağını ve {su:15} suyu kat, kaşıktan ağır akan bir ezme olsun. Havanın yoksa hepsini bıçakla incecik kıy, kâsede ez. Üstünü kapat, ana malzemeye geç."
       ],
       "bitir": [
-        "Kabak şeritlerini geniş ve sıcak tavada maşa ile 2–3 dakika çevir. Tencere gibi üstünü kapatma.",
-        "Ateşten al, yeşil ezmeyle harmanla. Üstüne ana malzemeyi paylaştır."
+        "Kabağı kısa çevir: 28 cm'lik geniş tavayı orta ateşte 2 dakika ısıt; ana malzemenin tavasıysa önce sil. Ateşi orta-yükseğe al. Kabak iplerini ve göbek küplerini yağsız at, maşayla 2–3 dakika çevir. Kapak kapatma, buhar kabağı sulu ve gevşek yapar. İpler bükülüp parlayınca, daha diriyken ocağı kapat. Tavada su biriktiyse eğip dök.",
+        "Ezmeyle harmanla: Tava ateşten alınmışken yeşil ezmeyi ve {tuz:0.5} tuzu kat, maşayla kaldırıp bırakarak karıştır. Ateş üstünde katarsan fesleğen kararır, tadı acılaşır. Kabağı maşayla döndürerek tabağa al, ana malzemeyi üstüne paylaştır. Sos seçtiysen azını gezdir, ezme zaten tat verir. 5 dakikada sulanmaya başlar, hemen ye."
       ],
       "kap": "tava"
     },
@@ -1538,7 +1566,7 @@
       "id": "ince-patates-rosti",
       "ad": "İnce patates röşti",
       "tur": "Sıcak tabak",
-      "sure": 13,
+      "sure": 20,
       "malzemeler": [
         {
           "urun": "patates",
@@ -1554,11 +1582,11 @@
         }
       ],
       "hazirlik": [
-        "Patatesi soyup rendele. Temiz bezle suyunu sık. Geniş yapışmaz tavaya yağın yarısını koy, patatesi iki ince daire şeklinde bastır."
+        "Patatesi rendele, suyunu sık: {patates:180} patatesi soy, rendenin iri yüzünden geçir. Yıkama; nişastası röştiyi bir arada tutan tek şeydir. Temiz bir beze koy, burup sık, damlama bitene kadar sürdür. {tuz:1} tuzla karıştır ve hemen pişir; bekleyen rende hem kararır hem yeniden su bırakır. {dereotu:5} dereotunu yıka, kurula, ince kıyıp kenara ayır.",
+        "Röştiyi kızart: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını yay. Patatesten yarım santim kalınlığında iki daire yapıp spatulayla bastır. 5–6 dakika elleme; kenarı kahverengi olunca altı tutmuştur. Geniş spatulayla çevir, kenardan {zeytinyagi:3} zeytinyağını ver, 5 dakika daha pişir. Ortasını kes, çiğ ve sert yer kalmamalı. Tel ızgaraya al, altı terlemesin. Tava ana malzemeye boşaldı."
       ],
       "bitir": [
-        "Altı pişince spatula yardımıyla çevir, kalan yağla öteki yüzü de pişir. Ortası çiğ kalmamalı. Dışı altın sarısıyken kontrol et.",
-        "Üzerine ana malzemeyi ve kıyılmış dereotunu yerleştir. Patates yumuşamasın diye sıcak servis et."
+        "Isıtıp gevret, tabağı kur: Röştileri 28 cm'lik kuru tavada orta-yüksek ateşte her yüzü 1 dakika ısıt; kaşıkla vurunca tık diye ses vermeli. Tabağa al, ana malzemeyi suyunu süzerek üstüne koy; sulu konursa kabuk yumuşar. Dereotunu serp. Sos seçtiysen üstüne değil yanına dök. Çıtırlığı en çok 5–6 dakika sürer, kurar kurmaz ye."
       ],
       "kap": "tava"
     },
@@ -1586,18 +1614,18 @@
         }
       ],
       "hazirlik": [
-        "Hazır sade közlenmiş kapya kullan. İçinde sirke, soğan veya baharat karışımı varsa yerine yıkanmış tatlı kapyayı ince şerit doğra. Közleme süresi hesaba katılmadı."
+        "Biberi ve marulu hazırla: {kapya-biber:85} kapya biber közlenmiş ve soyulmuş olmalı. Hazırsa süz, kurula, parmak eninde şerit kes. Közlenmemişse ocak ateşinde 8–10 dakika çevirerek kabuğunu karart, kapalı kapta 10 dakika terlet, soy; bu 20 dakika tarifin süresinde yoktur. Vaktin yoksa çiğ biberi 3 mm'lik şerit doğra, dürüm daha çıtır olur. {marul:45} marulu yıka, kurula, iri doğra."
       ],
       "bitir": [
-        "Tahini birer kaşık suyla aç. Lavaşa ince sür. Kuru marulu ve iyice süzülmüş biberi ekle.",
-        "Ana malzemeyi ince bir sıra halinde yerleştir. Alt kısmı katla ve sıkı sar. Susam içerir."
+        "Tahini aç, lavaşa sür: {tahin:10} tahini küçük kâsede {su:10} suyla karıştır; önce topaklaşır, sonra pürüzsüz bir krem olur. Katıysa birkaç damla daha su ver. {tuz:0.5} tuzu kat. {tam-bugday-lavas:1} tam buğday lavaşını tahtaya ser; sertse nemli kâğıt havlu altında 2 dakika beklet. Tahini ince sür, kenarda iki parmak boş bırak. Tahin susamdan yapılır; susam alerjisi olan yememeli.",
+        "Dürümü sar: Marulu tahinin üstüne yay, biberi kâğıt havluyla bir kez daha kurulayıp diz. Ana malzemeyi lokmalık ayır, ortaya ince bir sıra koy. Sos seçtiysen azını sür, tahin zaten kremsidir. Alt ucu içe katla, bir yandan başlayıp sıkarak yuvarla. Birleşme yeri altta 1 dakika beklet, tahin yapıştırır. Ortadan çapraz kes; sulu biber kaldıysa hemen ye, alttan ıslanır."
       ]
     },
     {
       "id": "karnabahar-puresi",
       "ad": "Karnabahar püresi",
       "tur": "Sıcak tabak",
-      "sure": 12,
+      "sure": 19,
       "malzemeler": [
         {
           "urun": "karnabahar",
@@ -1613,11 +1641,11 @@
         }
       ],
       "hazirlik": [
-        "Küçük karnabahar çiçeklerini az kaynar suda kapağı kapalı pişirmeye başla. Kalın sapları ince doğra. Ana malzemeyi ayrı ekipmanda eş zamanlı yap."
+        "Karnabaharı pişir: {karnabahar:200} karnabaharı yıka, 3 cm'lik çiçeklere böl, kalın sapı yarım santimlik doğra ki birlikte yumuşasın. 18 cm'lik tencerede {su:250} suyu kaynat, karnabaharı koy, kapağı kapat, orta ateşte 10–12 dakika pişir. Su sebzeyi örtmez, buhar pişirir; böylece püre sulu olmaz. Çatalın yanıyla bastırınca ezilmeli, diri kalırsa püre pütürlü olur. Pişerken ana malzemeyi ayrı ocakta ya da alette hazırla."
       ],
       "bitir": [
-        "Çatal zorlanmadan girdiğinde süz. Biraz pişirme suyu ve yağı kademeli ekleyerek ez. Pürüzsüz istersen el blenderı kullan.",
-        "Püreyi tabakta kaşık sırtıyla yay. Ana malzemeyi ekle ve üzerine ceviz kır."
+        "Püreyi ez: Yarım çay bardağı pişirme suyunu ayır, karnabaharı süz. Tencereye geri koy, kısık ateşte 1 dakika sallayıp nemini uçur. {zeytinyagi:5} zeytinyağını ve {tuz:1} tuzu ekle, çatalla ya da ezecekle ez. El blenderıyla 30 saniyede pürüzsüz olur. Pişirme suyunu birer kaşık ekle; kaşıktan ağır düşen kıvamda dur, karnabahar sonradan da su bırakır.",
+        "Tabağı kur, ceviz serp: Püreyi tabağın ortasına koy, kaşığın sırtıyla çevire çevire yay, ortası çukur kalsın. Soğuduysa önce tencerede 1 dakika ısıt. Ana malzemeyi suyunu süzerek çukura yerleştir. {ceviz:10} cevizi elinle kırıp en son serp; püreye karışırsa yumuşar ve boz bir renk verir. Sos seçtiysen kenarından gezdir."
       ],
       "kap": "tencere"
     },
@@ -1645,18 +1673,18 @@
         }
       ],
       "hazirlik": [
-        "Salatalığı kabuğuyla ince uzun kes, havucu rendele. Bademleri iri doğra. Elmayı kararmaması için en son doğra."
+        "Salatalığı ve havucu kes: {salatalik:100} salatalığı yıka, soyma. Uzunlamasına dörde böl, sulu çekirdeğini sıyır, 5 cm boyunda ince çubuklar kes. {havuc:50} havucu soyup iri rendele. {badem:12} bademi bıçakla iri kıy. Salatalık ve havucu üstü kapalı dolaba koy, bademi tezgâhta kuru bırak; dolapta nem çeker."
       ],
       "bitir": [
-        "Elma ve sebzeyi yüksek bir kâsede karıştır. Ilınmış ana malzemeyi üzerine yerleştir.",
-        "Bademi tam servis öncesi serpiştir. Meyve salatası değil, tuzlu tabağın çıtır eşlikçisi gibi kullan."
+        "Elmayı kes, karıştır: {elma:90} elmayı yıka, kabuğuyla dörde böl, göbeğini al, salatalıkla aynı boyda çubuklar kes. Ekşi ve sert elma en uygunudur, kumlu olan dağılır. Hemen salatalık, havuç ve {tuz:0.5} tuzla karıştır; tuz elmanın tadını açar, sebzenin suyu da yüzeyini ıslatıp kararmayı geciktirir.",
+        "Ana malzemeyle tamamla: Salatayı tabağa gevşek bir tepe gibi koy. Ana malzeme sıcaksa 3 dakika ılıt; sıcak konursa elma pişmiş gibi yumuşar. Üstüne ya da yanına yerleştir. Bademi en son serp. Sos seçtiysen ana malzemenin üstüne dök, çubuklar çıtır kalsın. Bu tuzlu bir salatadır, meyve tabağı gibi ayrı yeme; her çatala ikisinden de al."
       ]
     },
     {
       "id": "misirli-sicak-yulaf",
       "ad": "Mısırlı sıcak yulaf",
       "tur": "Tahıl",
-      "sure": 9,
+      "sure": 11,
       "malzemeler": [
         {
           "urun": "yulaf",
@@ -1676,11 +1704,11 @@
         }
       ],
       "hazirlik": [
-        "Yulafı kişi başına yaklaşık 170 ml içme suyuyla küçük tencerede orta ateşte karıştırarak kaynat. Mısırı süzüp ıspanağı ince doğra."
+        "Mısırı ve ıspanağı hazırla: {misir-konserve:60} konserve mısırı durula, süz. {ispanak:65} ıspanağın kökünü kes, üç kez su değiştirerek yıka, kurula, 1 cm eninde doğra. {yulaf:50} yulaf ezmesini 16 cm'lik tencereye koy, ama suyunu ekleme ve ocağı açma. Yulaf bekledikçe katılaşır, bu yüzden ana malzeme hazır olunca 6 dakikada pişecek. Şimdi ana malzemeye geç."
       ],
       "bitir": [
-        "Koyulaşmaya başlayınca mısır ve ıspanağı ekle. Yapraklar yumuşayıp karışım sıcak olana kadar karıştır. Kıvamı suyla aç.",
-        "Yağı gezdir. Pişmiş ana malzemeyi yulafın üzerine koy. Bu tabak tatlı değil, tuzlu lapa kıvamında."
+        "Yulafı pişir: Yulafın üstüne {su:200} sıcak suyu dök, orta ateşte karıştırarak kaynat. Ateşi kısığa indir, 3 dakika, dibini sıyırarak pişir. Mısırı ve ıspanağı ekle, 1–2 dakika daha karıştır; ıspanak söner, yulaf kaşıkta yavaş akan bir lapa olur. Çok koyuysa {su:30} sıcak su ekle, suluysa 1 dakika daha tut. Tuzu mısırdan gelir, önce tadına bak.",
+        "Kâseye al: Ocağı kapat, {zeytinyagi:3} zeytinyağını karıştır; yağ yulafın yapışkanlığını alır, parlaklık verir. Derin kâseye boşalt, ana malzemeyi lokmalık ayırıp üstüne koy. Bu tuzlu bir kâsedir, pilav yerine geçer. Sos seçtiysen ortasına gezdir. 5 dakika içinde ye; katılaşırsa bir kaşık sıcak suyla karıştırıp aç."
       ],
       "kap": "tencere"
     },
@@ -1688,7 +1716,7 @@
       "id": "kitir-lavasli-kase",
       "ad": "Kıtır lavaşlı kase",
       "tur": "Dürüm",
-      "sure": 9,
+      "sure": 11,
       "malzemeler": [
         {
           "urun": "tam-bugday-lavas",
@@ -1712,11 +1740,12 @@
         }
       ],
       "hazirlik": [
-        "Lavaşı küçük üçgenler halinde kes. İnce bir kat yağ sür. Kuru tavada veya 190 °C fırında kısa aralıklarla kontrol ederek hafifçe kızart. İnce parçaları airfryer fanına açık bırakma."
+        "Lavaşı kes, yağla: {tam-bugday-lavas:1} tam buğday lavaşını 4–5 cm'lik üçgenler kes. {zeytinyagi:3} zeytinyağını avucuna alıp parçaları ovalayarak iki yüzüne yedir, {tuz:0.5} tuz serp. İnce bir parlaklık yeter; yağ göllenirse orası yumuşak kalır. Sırayla kızartman gerekecekse iki parti yap, üst üste binen üçgen gevremez.",
+        "Üçgenleri kızart: Fırında alt-üst ayar, önceden ısıtılmış 190 derece, orta raf, kâğıtlı tepside tek kat 5–7 dakika. Airfryer'da 3 dakika boş ısıtılmış sepette, 170 derecede 3–4 dakika; üstlerine cihazın ızgarasını koy, hafif lavaş uçup ısıtıcıya değmesin. Tavada 28 cm'lik kuru tava, orta-kısık ateş, her yüzü 1–2 dakika. Açık kahverengi olunca al, soğurken sertleşir. Aleti ana malzemeye bırak."
       ],
       "bitir": [
-        "Salatalığı ve marulu doğra, havucu rendele. Derin kâsede karıştır. Ana malzemeyi üstüne yerleştir.",
-        "Kızarmış üçgenleri servis anında kenarlara sapla. Bu tarifte lavaş dürüm yerine gevrek taban olarak kullanılır."
+        "Sebzeyi doğra: {marul:70} marulu yıka, bezle kurula, 3 cm'lik parçalara kopar. {salatalik:75} salatalığı uzunlamasına dörde bölüp 1 cm'lik küp kes. {havuc:60} havucu soyup iri rendele. Üçünü derin kâsede elinle karıştır. Bu işi ana malzeme pişerken de bitirebilirsin; o zaman kâseyi dolaba koy, tuz atma.",
+        "Kâseyi kur: Ana malzemeyi lokmalık ayır, 2 dakika ılıt, sebzenin üstüne yerleştir. Sos seçtiysen sebzeye gezdir ve karıştır. Üçgenleri en son, yarısını kenara dik sapla, yarısını elinle iri kırıp üstüne serp. Lavaş sosa değince 3–4 dakikada yumuşar; hepsini birden koymak yerine yedikçe ekle. Artan üçgen kapalı kavanozda 2 gün gevrek kalır."
       ],
       "kap": "isi"
     },
@@ -1724,7 +1753,7 @@
       "id": "havuclu-bulgur-corbasi",
       "ad": "Havuçlu bulgur çorbası",
       "tur": "Çorba",
-      "sure": 12,
+      "sure": 17,
       "malzemeler": [
         {
           "urun": "havuc",
@@ -1744,11 +1773,12 @@
         }
       ],
       "hazirlik": [
-        "Havuç ve kabağı iri rendele. Tencerede kişi başı 350 ml kaynar su ve sebzeyi orta ateşte pişirmeye başla. İnce bulguru ekle. Ana malzemeyi ayrı ekipmanda hazırla."
+        "Sebzeyi rendele: {havuc:90} havucu soy, {kabak:140} kabağı soymadan yıka, ikisini de rendenin iri yüzünden geçir ama ayrı tut. Kabağın suyunu sıkma, çorbaya tat verir. {dereotu:5} dereotunu yıka, kurula, ince kıy ve ayır. Rendelenen sebze dakikalar içinde pişer, bu yüzden küp doğramaktan hızlıdır.",
+        "Çorbayı kaynat: 18 cm'lik tencerede {su:400} sıcak suyu, havucu ve {tuz:1} tuzu kaynat, kısık-orta ateşte 3 dakika pişir. {ince-bulgur:30} ince bulguru serperek, karıştırarak ekle; bir yere dökersen topaklanır. Kabağı da kat. Kapağı aralık, kısık ateşte 8–10 dakika, 2 dakikada bir karıştırarak pişir. Bulgur şişip dibe yapışmaya meyillidir. Pişerken ana malzemeyi başka bir ocakta ya da alette hazırla."
       ],
       "bitir": [
-        "Bulgur ve havuç yumuşayana kadar ara sıra karıştır. Çok koyulaşırsa sıcak su ekle.",
-        "Ana malzemeyi küçük lokmalarla kâseye alıp üstüne sıcak çorbayı dök. Taze dereotuyla bitir."
+        "Kıvamına bak: Bir kaşık al; bulgur yumuşak, havuç diri olmayacak kadar pişmiş, çorba kaşığı hafifçe kaplayan kıvamda olmalı. Bulgur bekledikçe su çeker: koyulaştıysa {su:60} sıcak su ekle, 1 dakika kaynat. Suluysa kapaksız 2–3 dakika daha pişir. Tadına bak, tuzunu tamamla, ocağı kapat.",
+        "Kâseye al, dereotu serp: Ana malzemeyi 1–2 cm'lik lokmalara ayır, derin kâsenin dibine yay, sıcak çorbayı üstüne dök. Ana malzemeyi tencerede kaynatma, sertleşir ya da dağılır. Dereotunu en son serp; kaynarsa rengi sararır, kokusu uçar. Sos seçtiysen üstüne bir kaşık bırak. Artanı 2 saat içinde dolaba koy, ertesi gün su ekleyip dumanı tütene kadar ısıt."
       ],
       "kap": "tencere"
     }
@@ -1767,7 +1797,7 @@
           "miktar": 3
         }
       ],
-      "adim": "Dereotunu yıkayıp iyice kurut. İnce kıy, yağ ve bir tatlı kaşığı suyla çırp. Yemeğin üstüne en son ekle."
+      "adim": "Dereotlu sosu çırp: {dereotu:6} dereotunu yıka, bezle kurula; ıslak dereotu bıçağın altında ezilir. Kalın sapını at, tüylü kısmı ince kıy. Küçük kâsede {zeytinyagi:3} zeytinyağı ve {su:5} suyla çatalla 20 saniye çırp, su ve yağ kısa süre birleşip bulanıklaşır. Sos azdır, tat vermek içindir. Beklerse ayrılır, dökmeden önce yeniden çırp. Isıtma; dereotu sıcakta sararır."
     },
     {
       "id": "tahinli",
@@ -1782,7 +1812,7 @@
           "miktar": 6
         }
       ],
-      "adim": "Tahine birer kaşık soğuk su ekleyip kaşıkla aç. Koyulaşıp yeniden akışkanlaştığında kıyılmış maydanozu karıştır. Susam içerir."
+      "adim": "Tahinli sosu aç: {tahin:14} tahini kavanozda karıştırdıktan sonra kâseye al. {su:20} soğuk suyu iki seferde ekle, her seferinde kaşıkla karıştır. Önce kesilmiş gibi topaklaşır, korkma; su ekledikçe rengi açılır, pürüzsüz akar. Hâlâ katıysa birkaç damla daha su ver. {maydanoz:6} maydanozu yıka, kurula, ince kıy, karıştır. Beklerken koyulaşır, bir damla suyla yine açılır. Tahin susamdan yapılır; susam alerjisi olan yememeli."
     },
     {
       "id": "ceviz-ve-feslegen",
@@ -1801,7 +1831,7 @@
           "miktar": 2
         }
       ],
-      "adim": "Cevizi küçük parçalara döv. Fesleğeni ince kes, yağ ve çok az suyla ez. Peynirsiz yeşil sos olarak servis et."
+      "adim": "Cevizli yeşil sosu ez: {ceviz:12} cevizi havanda ya da bıçakla küçük kırıntı olana kadar döv; bayat ceviz bütün sosu acıtır, önce bir parça tat. {feslegen:8} fesleğeni yıka, tam kurula, ince kıy ve cevize ekleyip 30 saniye ez. {zeytinyagi:2} zeytinyağını ve {su:10} suyu karıştır, kaşıkta duran pütürlü bir sos olur. Fesleğen havada kararır; son dakikada yap, üstü kapalı tut."
     },
     {
       "id": "zeytin-ezmeli",
@@ -1816,7 +1846,7 @@
           "miktar": 6
         }
       ],
-      "adim": "Çekirdeksiz sade zeytini durula. Bıçakla ince kıy. Kıyılmış maydanozla ez. Tuz eklemeden önce tadına bak."
+      "adim": "Zeytin ezmesini kıy: {zeytin:25} zeytini durula, tuzunun fazlası gitsin. Çekirdeklileri bıçağın yanıyla bastırıp çekirdeğini çıkar. {maydanoz:6} maydanozu yıka, kurula, zeytinle birlikte tahtada incecik kıy; bıçağı ileri geri gezdirdikçe macun kıvamına yaklaşır. Kâseye al, sürülemeyecek kadar katıysa {su:5} su karıştır. Tuz koyma, zeytinde yeterli tuz vardır. Bir çay kaşığı kadar koyup tadına bak, sonra artır."
     },
     {
       "id": "susam-ve-zencefil",
@@ -1835,7 +1865,7 @@
           "miktar": 2
         }
       ],
-      "adim": "Taze zencefili ince rendele. Susamı hafif ezerek yağla karıştır."
+      "adim": "Susamlı zencefil sosu karıştır: {susam:8} susam çiğse küçük kuru tavada, orta-kısık ateşte 2 dakika sallayarak açık altın rengi yap; kavrulmuş aldıysan böyle kullan. Havanda ya da kaşığın sırtıyla yarısını ez, tadı ortaya çıkar. {zencefil:2} taze zencefili kaşık kenarıyla soy, ince rendele. İkisini {zeytinyagi:2} zeytinyağı ve {su:5} suyla karıştır. Zencefil keskindir, sosu bir yere yığmadan ince dağıt."
     },
     {
       "id": "kabak-cekirdekli",
@@ -1850,7 +1880,7 @@
           "miktar": 4
         }
       ],
-      "adim": "Tuzsuz iç kabak çekirdeğini irice döv. Yıkanmış dereotunu ince kıyıp karıştır. Çıtırlık için en son serp."
+      "adim": "Çekirdekli serpmeyi döv: {kabak-cekirdegi:12} kabak çekirdeği kabuksuz ve tuzsuz olmalı. Havanda ya da bez arasında merdaneyle, taneler üçe dörde bölünene kadar döv; toz olursa çıtırlığı gider. {dereotu:4} dereotunu yıka, bezle tam kurula, ince kıy ve çekirdekle karıştır. Bu ıslak bir sos değil, kuru bir serpmedir: içine su katma, yemeğin en üstüne son anda serp. Nemli yerde 10 dakikada yumuşar."
     },
     {
       "id": "havuc-soslu",
@@ -1865,7 +1895,7 @@
           "miktar": 8
         }
       ],
-      "adim": "Havucu ince rendele. Tahini bir miktar suyla açıp havucu karıştır. Kıvam için suyu azar azar ekle. Susam içerir."
+      "adim": "Havuçlu sosu karıştır: {havuc:50} havucu soy, rendenin en ince yüzünden geçir; iri rende sosu salataya çevirir. {tahin:8} tahini kâsede {su:20} soğuk suyla, topakları açılıp krem gibi akana kadar karıştır. Havucu bıraktığı suyla birlikte ekle, 30 saniye çevir. 2 dakika sonra kıvamına bak: havuç su salar, sos kendiliğinden gevşer. Hâlâ katıysa bir tatlı kaşığı su daha ver. Tahin susamdan yapılır; susam alerjisi olan yememeli."
     },
     {
       "id": "bademli-yesil-sos",
@@ -1884,7 +1914,7 @@
           "miktar": 2
         }
       ],
-      "adim": "Sade bademi havanda döv. Maydanoz, yağ ve bir kaşık suyla karıştır. Doku kalması için tamamen püre yapma."
+      "adim": "Bademli yeşil sosu döv: {badem:12} bademi havanda iri kum tanesi gibi olana kadar döv; havanın yoksa bıçakla çok ince kıy. {maydanoz:8} maydanozu yıka, kurula, kalın saplarını ayır, yapraklarını ince kıy ve bademe ekle. {zeytinyagi:2} zeytinyağını ve {su:15} suyu kat, 30 saniye ezerek karıştır. Pütürlü kalsın, tam püre olursa ağırlaşır. Badem suyu çeker; 10 dakika beklerse bir tatlı kaşığı suyla aç."
     }
   ]
 }

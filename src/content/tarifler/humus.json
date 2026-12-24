@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 4,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Vaktin varsa kabuklarını parmaklarınla sıyır; humus daha pürüzsüz olur.",
-    "Robota nohut, tahin, limon suyu, sarımsak, kimyon ve tuzu koy.",
-    "Çekerken 3-4 kaşık buzlu suyu azar azar ekle; 2-3 dakika, krema gibi olana kadar çek.",
-    "Tadına bak, gerekirse limon ya da tuz ekle.",
-    "Tabağa yay, kaşıkla ortasına çukur aç, yağı gezdir. Dolapta 4 gün durur."
+    "Nohudu durula: {haslanmis-nohut} haşlanmış nohudu süzgece boşalt (yazan miktar süzülmüş hâlidir), köpüğü gidene kadar sıcak suyla durula. Ilık nohut soğuğundan daha kolay ezilir. Suyunu sallayarak akıt; 5–6 taneyi üstüne koymak için ayır.",
+    "Kabuğunu sıyır: Nohudu temiz bir bezin arasında 1 dakika hafifçe ov, ayrılan kabukları topla ve at. Hepsinin çıkması gerekmez. Kabuk robotta tam ezilmez, humusu pütürlü yapar; vaktin yoksa bu işi atla.",
+    "Tahini çırp: Mutfak robotuna {tahin} tahini koy. {limon} limonu sık, çekirdeğini ayır, suyunu tahinin üstüne ekle. 1 dakika çek; karışım önce katılaşır, sonra rengi açılır. Tahin böyle havalanırsa humus hafif olur.",
+    "Tadını ver: {sarimsak} sarımsağı soyup dilimle, {kimyon} kimyonu ve {tuz:3} tuzu robota ekle. 20 saniye çek, kenarlara sıçrayanı spatulayla aşağı sıyır. Sarımsak nohuttan önce ezilirse ağza parça gelmez.",
+    "Nohudu çek: Nohudu ekle, 1 dakika çalıştır; kaba bir macun olur. Robot çalışırken {su:60} buzlu suyu kaşık kaşık dök, 2 dakika daha çek. Kaşıktan ağır ağır düşen, pürüzsüz bir kıvam ararsın. Hâlâ sertse 1–2 kaşık daha soğuk su kat.",
+    "Tadına bak: Parmağının arasında ez; pütür varsa 1 dakika daha çek. Tuzunu bu anda ölç, konserve nohut tuzlu olabilir. Sulu kaldıysa korkma, 10 dakika dolapta durunca toparlar.",
+    "Tabağa yay: Humusu geniş bir tabağa al, kaşığın tersiyle ortadan dışa doğru çevirerek yay, ortası çukur kalsın. {zeytinyagi} zeytinyağını çukura gezdir, ayırdığın nohutları üstüne bırak. Oda sıcaklığında ye."
+  ],
+  "puf": [
+    "Suyun buzlu olması önemlidir. Robotun bıçağı karışımı ısıtır; soğuk su tahini açık renkli ve kabarık tutar.",
+    "En sık hata robotu erken durdurmaktır. Humus 1 dakikada olmuş görünür, asıl pürüzsüzlüğü 3–4 dakikada bulur.",
+    "Tahin kavanozunun dibine yağı ve posası ayrı çöker. Ölçmeden önce dibinden karıştır, yoksa humus ya yağlı ya kuru olur.",
+    "Saklama: Kapaklı kapta, dolapta 3 gün durur. Koyulaşırsa 1 kaşık suyla karıştır; tezgâhta 2 saatten çok bırakma."
   ]
 }

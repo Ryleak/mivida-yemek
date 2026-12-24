@@ -1,7 +1,7 @@
 {
   "ad": "Fesleğenli tavuk kıyma",
   "ozet": "Çabuk pişer, üstüne yumurta.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Sarımsağı ve biberi ince kıy, fesleğenin yapraklarını ayır.",
-    "Tavada yağın yarısını yüksek ateşte ısıt. Sarımsağı ve biberi 30 saniye çevir, tavuk kıymayı ekle, ezerek 6 dakika pişir; pembe yer kalmasın.",
-    "Soya sosunu ve balı dök, 1 dakika çevir. Ateşi kapat, fesleğeni karıştır; ısıyla pörsür. Tabağa al.",
-    "Kalan yağda yumurtaları 3 dakika pişir, kıymanın üstüne koy."
+    "Yeşillikleri hazırla: {feslegen} taze fesleğeni yıka, kâğıt havluya yatırıp kurula, yapraklarını saptan ayır. Yaprakları kesme, bütün girecek; kesilen fesleğen kararır. {biber} yeşil biberi çekirdeğinden ayır, yarım santimden küçük doğra. {sarimsak} sarımsağı bıçakla kıy.",
+    "Sosu karıştır, tavayı ısıt: {soya-sosu} soya sosunu, {bal} balı ve {su:15} suyu bir fincanda bal eriyene kadar karıştır. Bu sırada 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt.",
+    "Sarımsağı ve biberi çevir: Tavaya {zeytinyagi:5} zeytinyağını koy, sarımsağı ve biberi at. 30 saniye karıştır; koku çıkar, sarımsak sararmaya başlamadan kıyma girmeli. Kararan sarımsak yemeği acılaştırır.",
+    "Kıymayı kavur: {tavuk-kiyma} tavuk kıymasını dolaptan o anda çıkar, tavaya al ve ateşi orta-yükseğe çıkar. Tahta kaşıkla 1 cm'den küçük parçalara böl, 6–7 dakika kavur. Önce su salar; su uçup kıyma cızırdamaya, yer yer kızarmaya başlayınca pişmeye yakındır. İçinde hiç pembelik kalmamalı (74 °C).",
+    "Sosu ve fesleğeni kat: Sosu dök, 1 dakika çevir; kıyma koyu ve parlak olsun, dipte su kalmasın. Ocağı kapat, fesleğeni at, 20 saniye karıştır. Yaprak yalnız kalan ısıyla pörsür, kokusu uçmaz. Kıymayı iki tabağa böl. Tuz ekleme, soya sosu yeterli tuzu veriyor.",
+    "Yumurtayı pişir: Tavayı kâğıt havluyla sil, orta ateşe koy, {zeytinyagi:5} zeytinyağını yay. {yumurta} yumurtayı aralıklı kır. 2–3 dakika, beyazı tamamen donup kenarı dantel gibi olana kadar pişir. Küçük çocuk ya da gebe yiyecekse sarısı akışkan kalmasın; kapağı kapat, 2 dakika daha tut.",
+    "Tabakta birleştir: Her kıymanın üstüne spatulayla bir yumurta koy. Sarıyı çatalla böl, kıymaya karıştırarak ye; soyalı kıymanın tuzunu yumuşatır ve sos gibi sarar."
+  ],
+  "puf": [
+    "Kıyma topak topak piştiyse çatalın sırtıyla ez. Tavuk kıyması ilk iki dakikada bölünmezse sertleşip öyle kalır.",
+    "Fesleğeni ocak açıkken atma. Yarım dakikada siyahlaşır ve kokusu kaybolur.",
+    "Biberin acısı çekirdek yatağındadır. Acı seviyorsan beyaz damarını bırak, sevmiyorsan hepsini kazı.",
+    "Saklama: Kıyma yumurtasız olarak kapaklı kapta dolapta 3 gün durur. Dumanı tütene kadar ısıt, yumurtayı yerken taze pişir."
   ]
 }

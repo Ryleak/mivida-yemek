@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı nohut tavası",
   "ozet": "Konserve nohutla doyuran tava.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, durula. Soğanı ince doğra, domatesi rendele.",
-    "Tavayı yüksek ateşte ısıt, yağı koy. Kıymayı ve soğanı 6 dakika, renk alana kadar kavur.",
-    "Salçayı ve kimyonu ekle, 1 dakika çevir. Domatesi ve nohudu koy, tuzla.",
-    "Orta ateşte 5 dakika, sos nohudu sarana kadar pişir. Maydanozu serpip ye."
+    "Soğanı doğra, tavayı ısıt: {sogan} soğanı soy, yarım santimden küçük küp doğra. Bitirmene yakın 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca hazırdır.",
+    "Kıymayı kızart: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yayıp bastır, 3 dakika dokunma. Altı kahverengi olunca spatulayla ufala. Elini sıcak, köpüklü suyla yıka. Kıymayı soğandan önce koymanın nedeni budur: soğanın suyu kıymanın kızarmasını engeller.",
+    "Soğanı yumuşat: Soğanı ekle, ateşi ortaya indir, 4 dakika, dakikada bir karıştırarak pişir. Kenarları saydamlaşmalı, kıymada pembe yer kalmamalı.",
+    "Nohudu ve domatesi hazırla: Soğan pişerken {haslanmis-nohut} haşlanmış nohudu süzgece dök, akan suyun altında köpüğü bitene kadar durula, süz. Konserve suyu tuzlu ve yapışkandır, yemeğe girmez. {domates} domatesi ikiye bölüp rendele, kabuğunu at.",
+    "Salçayı kavur: Tavanın ortasını aç, {domates-salcasi} domates salçasını ve {kimyon} kimyonu oraya koy. 1 dakika ez, rengi koyulaşıp çiğ kokusu gidince kıymayla karıştır.",
+    "Nohutla kaynat: Domatesi, nohudu, {su:60} sıcak suyu ve {tuz:2.5} tuzu ekle. Kaynayınca orta ateşte 5 dakika açıkta pişir, iki kez karıştır. 2–3 kaşık nohudu kaşığın sırtıyla tavanın kenarında ez; ezilen nohut sosu kendiliğinden koyulaştırır. Bu arada {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Kontrol et, maydanozla bitir: En iri kıyma parçasını ez, içinde pembelik olmamalı (71 °C). Sos nohuda tutunuyor, dipte su gezmiyorsa hazırdır. Suluysa 1 dakika daha kaynat. Ocağı kapat, maydanozu serp, bir kez karıştır; ateşte kalırsa kararır. Sosuyla birlikte derin tabağa al."
+  ],
+  "puf": [
+    "Konserve nohut zaten pişmiştir. 5 dakika yalnız tat alması içindir; uzun kaynarsa kabuğu soyulur, dağılır.",
+    "Sos sulu kaldıysa birkaç nohut daha ez ve 1 dakika kaynat. Salça ekleyerek koyultma, yemek ekşir.",
+    "Evde haşladığın nohudu kullanacaksan önceden tuzlanmış mı diye tat, tuzu ona göre azalt.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Beklerken koyulaşır; 3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

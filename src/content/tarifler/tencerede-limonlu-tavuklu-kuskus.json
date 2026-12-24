@@ -1,9 +1,10 @@
 {
   "ad": "Limonlu tavuklu kuskus, kabak",
-  "ozet": "Kuskus ocak kapalıyken demlenir.",
+  "ozet": "Kuskus kâsede demlenirken tavuk ve kabak kızarır.",
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Kabağı yarım santim küp doğra, tavuğu ayrı tahtada 1 santim ince şeritlere kes.",
-    "Yağı geniş tencerede yüksek ateşte ısıt. Tavuğu tek kat yay, 4 dakika çevirerek kızart. Tahtayı ve bıçağı sıcak köpüklü suyla yıka.",
-    "Kabağı, naneyi ve tuzu ekle, 2 dakika çevir. En kalın şeridi kes, içi pembe kalmasın.",
-    "Kuskusu ve 150 ml kaynar suyu dök, bir kez karıştır. Ocağı kapat, kapağı ört, 4 dakika beklet.",
-    "Limon suyunu gezdir, çatalla kabart, hemen ye."
+    "Kabağı doğra: Isıtıcıda su kaynat. {kabak} kabağı yıka, kabuğunu soyma, iki ucunu kes. Yarım santimlik küp doğra; bu boy 3 dakikada pişer, irisi çiğ kalır. Kâğıt havluyla yüzünü kurula.",
+    "Kuskusu demle: {kuskus} kuskusu ısıya dayanıklı, geniş bir kâseye koy, {tuz:1} tuz at. {su:160} kaynar suyu dök, bir kez karıştır, üstünü tabakla kapat. Tezgâhta en az 5 dakika, tavuk pişene kadar beklesin; taneler suyu çekip kabarır.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, ayrı tahtada liflere dik, 1 cm kalınlığında ince şerit doğra. {tuz:2.5} tuz ve {karabiber:0.5} karabiberle ov. Bekletmen gerekmez.",
+    "Tencereyi ısıt: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt. O sırada tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. {zeytinyagi} zeytinyağını koy; dalgalanınca hazırdır.",
+    "Tavuğu kızart: Şeritleri tek sıra yay, 2 dakika oynatma. Altı altın rengi olunca çevir, 2 dakika daha kızart. Tencere geniş değilse şeritler üst üste gelir, su salar; o zaman ateşi yükseltip suyu uçur.",
+    "Kabağı ekle: Kabağı ve {tuz:0.5} tuzu kat, 2–3 dakika çevir; kenarları saydamlaşsın, ortası diri kalsın. En kalın şeridi böl; ortası beyaz, suyu berrak olmalı (74 °C). {kuru-nane} kuru naneyi at, 20 saniye karıştır, kokusu çıkınca ocağı kapat.",
+    "Kuskusla buluştur: Kuskusu çatalla, topaklarını ayırarak kabart. Dişe sert geliyorsa 2 kaşık kaynar su serpip 2 dakika daha kapat. Tencereye dök, {limon-suyu} limon suyunu gezdir, dipteki kahverengi tortuyu kazıyarak alttan üste karıştır. Tabağa tümsek yap, tavuğu ve kabağı üste çıkar, sıcakken ye."
+  ],
+  "puf": [
+    "Bu süre, taneleri 1–2 mm olan ve kaynar suda bekleyerek yumuşayan ince kuskus içindir. İri, yuvarlak taneli kuskus kaynatılarak pişer, bu ölçüyle sert kalır.",
+    "Kabağı baştan koyarsan suyunu salar, tavuk kızarmaz ve kuskus lapa olur. Önce tavuk, sonra kabak.",
+    "Limonu ocak kapandıktan sonra ver. Kaynayan limonun kokusu uçar, nanenin rengi de kararır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. 2 kaşık su serpip kapaklı, dumanı tütene kadar ısıt."
   ]
 }

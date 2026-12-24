@@ -1,9 +1,10 @@
 {
   "ad": "Kavurmalı nohutlu ıspanak",
   "ozet": "Hazır kavurma, konserve nohut, tek tencere.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kavurma",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı bol suda birkaç kez yıka, süz, iri doğra. Soğanı ince dilimle. Nohudu süz, durula.",
-    "Kavurmayı tencerede orta ateşte 2 dakika çöz, fazla yağını kaşıkla al.",
-    "Soğanı ekle, 3 dakika çevir. Nohudu ve pul biberi kat, 2 dakika ısıt.",
-    "Ispanağı avuç avuç at, 3 dakika, sönüp suyunu çekene kadar karıştır.",
-    "Limon suyunu sık. Kavurma tuzludur, tatmadan tuz ekleme."
+    "Kavurmayı erimeye bırak: {kavurma} kavurmayı dolaptan çıkar, 2 cm'lik lokmalara ayır. 26 cm'lik geniş tencereye koy, kısık ateşi yak. Sen ıspanağı yıkarken 5–6 dakika dursun, bir iki kez karıştır. Etin çevresindeki beyaz donmuş yağ çözülüp şeffaflaşır. Et zaten pişmiştir; yüksek ateşte kızartırsan sertleşir.",
+    "Ispanağı yıka: Kavurma erirken {ispanak} ıspanağın köklerini kes. Yaprakları derin bir kapta bol soğuk suya bas, çalkala, elinle yukarı al; suyu üstüne dökersen kum geri gelir. Suyu değiştirip iki kez daha yap. Süzgeçte silkele, 3 cm genişliğinde doğra.",
+    "Soğanı ve nohudu hazırla: {sogan} soğanı soy, yarım santim kalınlığında yarım ay kes. {haslanmis-nohut} haşlanmış nohudu süz, köpüğü bitene kadar durula, süzgeci salla.",
+    "Yağı ayarla, soğanı çevir: Tencerede 1 yemek kaşığı kadar yağ kalsın, fazlasını kaşıkla bir kâseye al. Ateşi ortaya getir, soğanı ekle, 3–4 dakika karıştır. Kenarları şeffaflaşıp etin rengini alınca yeterlidir.",
+    "Nohudu ısıt: {pul-biber} pul biberi serp, 15 saniye karıştır; yağ kızarır. Nohudu hemen ekle, 2 dakika çevir. Pul biber tek başına yağda uzun kalırsa kararıp acılaşır. Nohudun ve etin dumanı tütmeli.",
+    "Ispanağı söndür: Ateşi orta-yükseğe al. Ispanağı üç seferde, avuç avuç at; biri sönünce ötekini koy. Toplam 3 dakika, kapağı açık karıştır. Yaprak yumuşayıp koyu yeşil kalmalı, dibindeki su uçmalı.",
+    "Limonla bitir: Ocağı kapat, {limon-suyu} limon suyunu gezdir, bir kez karıştır. Ekşi, kavurmanın yağını hafifletir. Önce tadına bak; kavurma ve konserve nohut tuzludur, çoğu zaman tuz gerekmez. Derin tabağa et üstte kalacak biçimde al, yağı donmadan ye."
+  ],
+  "puf": [
+    "Ispanak göl gibi su saldıysa malzemeyi kenara çek, ateşi yükselt, suyu ortada 1 dakika kaynat. Kapağı kapatırsan su hiç gitmez.",
+    "Ayırdığın kavurma yağını atma. Kapaklı kapta dolapta 1 hafta durur, soğan çevirirken kullanılır.",
+    "Vaktin darsa yıkanmış, paketli ıspanak al ve bir su daha çalkala; yemek 11–12 dakikada biter.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kısık ateşte, etin ortası da dumanı tütene kadar bir kez ısıt."
   ]
 }

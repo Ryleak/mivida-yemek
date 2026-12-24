@@ -1,7 +1,7 @@
 {
   "ad": "Fırında lorlu omlet rulo",
   "ozet": "İnce pişer, rulo olur, dilimlenir.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "firin",
@@ -33,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Küçük tepsiye pişirme kağıdı ser, kenarları tepsinin dışına taşmasın, yağla.",
-    "Yumurtaları az tuzla çırp. Kapya biberi çok küçük doğra, yarısını yumurtaya kat. Tepsiye 1 santimi geçmeyecek kadar ince yay.",
-    "Orta rafta 5-6 dakika pişir. Ortasına dokununca akmamalı, tamamen katılaşmış olmalı.",
-    "Loru, rendelenmiş kaşarı, dereotunu ve kalan biberi karıştır, sıcak omletin üstüne yay.",
-    "Kağıttan ayırarak rulo yap, 1 dakika bekletip kalın dilimlere kes."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 200 dereceye ayarla (fanlıda 180). Isınması 10 dakika sürer; bu sırada tepsiyi ve yumurtayı hazırlayacaksın. Soğuk fırına giren yumurta geç katılaşır, kurur ve sararken çatlar.",
+    "Tepsiyi yağla: 25x30 cm'lik kenarlı bir tepsiye pişirme kâğıdı ser. Tepsin büyükse kâğıdın dört kenarını 2 cm yukarı katla, köşelerini sıkıca kıvır; yumurta bu çerçevenin içinde kalır. {zeytinyagi} zeytinyağını tabana ve kenarlara parmağınla sür. Kuru kalan yer yapışır, rulo oradan yırtılır.",
+    "Biberi doğra: {kapya-biber} kapya biberi yıka, çekirdeğini çıkar, kurula ve yarım santimden küçük küp doğra; iri parça ruloyu deler. {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kaba kır, {tuz:1.5} tuz ve {karabiber:0.5} karabiber at. Akı ile sarısı karışana kadar çatalla 30 saniye çırp, köpürtme. Doğradığın biberin yarısını kat.",
+    "İnce yay, pişir: Karışımı kâğıdın ortasına dök, tepsiyi eğerek her yere yarım santimden ince yay. Orta rafta 8–9 dakika pişir. Tepsiyi sallayınca ortası dalgalanmamalı, dokununca parmağına ıslak yumurta gelmemeli. Üstü sarı ve mat kalır, kızarmasını bekleme.",
+    "Harcı karıştır: Yumurta fırındayken {lor} loru çatalla ez. {kasar} kaşarı ince rendele, dereotu ve kalan biberle birlikte lora kat. {su:15} su ekle, sürülecek kıvama gelene kadar karıştır. Lorun zaten yumuşaksa suyu koyma.",
+    "Sıcakken sar: Omleti kâğıdıyla tezgâha çek, 1 dakika buharı çıksın. Harcı ince yay, sana uzak kısa kenarda 2 cm boşluk bırak. Yakın kısa kenardan başla; kâğıdı yukarı kaldırdıkça omlet kendi üstüne döner, kâğıdı da geriye doğru soy. Birleşme yeri altta kalsın.",
+    "Dilimle: Ruloyu 1 dakika öylece beklet; kaşar erir ve katları birbirine tutturur. Tırtıklı bıçakla, bastırmadan 3 cm'lik dilimler kes. Kesik yüzleri üste gelecek biçimde iki tabağa bölüştür, ılıkken ye."
+  ],
+  "puf": [
+    "Rulo çatladıysa omlet fazla pişmiş ya da soğumuştur. Çatlak yeri alta çevir, kâğıda sarıp 2 dakika beklet; biçimini toplar.",
+    "Ortası hâlâ akışkansa sarma. Tepsiyi 2 dakika daha fırına ver; ıslak omlet içeride pişmez, harcı da sulandırır.",
+    "Köpürtülen yumurta fırında kabarır, çıkınca söner ve delikli kalır. Pürüzsüz bir tabaka için yavaş çırp.",
+    "Saklama: Soğuyunca dilimlemeden kâğıdına sar, dolapta 1 gün tut. Soğuk dilimlenince daha düzgün kesilir ve soğuk da yenir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Dalyan köfte",
   "ozet": "Fırında dilimlik kıyma rulosu.",
-  "sure": 55,
+  "sure": 65,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt. 2 yumurtayı 9 dakika haşla, soy. Havucu küçük küp doğrayıp bezelyeyle 5 dakika haşla, süz.",
-    "Kıyma, rendelenmiş soğan, galeta unu, kalan yumurta, tuz ve karabiberi 3 dakika yoğur.",
-    "Pişirme kâğıdında 25x20 santim aç. Üstüne sebzeyi yay, haşlanmış yumurtaları ortaya diz, kâğıttan destek alıp sıkıca sar.",
-    "Salçayı 3 kaşık suyla aç, üstüne sür. 35 dakika pişir.",
-    "Ortasına bıçak sok: çıkan su berrak olmalı, pembe olmamalı. 10 dakika dinlendir, sonra dilimle."
+    "Yumurtayı haşla: Fırını alt-üst ayarda 200 dereceye aç (fanlıda 180), rafı ortaya al. Küçük tencerede {su:1000} suyu kaynat, {yumurta:2} yumurtayı kaşıkla bırak, 10 dakika haşla. Soğuk suda 2 dakika beklet, soy, boyuna ikiye böl. Sarısı katı olsun; akışkan sarı ruloda dağılır.",
+    "Havucu ve bezelyeyi haşla: Yumurta kaynarken {havuc} havucu soy, yarım santimlik küpler doğra. İkinci bir tencerede {su:500} suyu {tuz:3} tuzla kaynat. Havucu ve {bezelye} donuk bezelyeyi at, 5 dakika haşla. Süz, kâğıt havluya yayıp kurula; ıslak sebze köfteyi içeriden ayırır.",
+    "Harcı yoğur: Yumurta haşlanırken harcı yap. {sogan} soğanı rendele, suyunu avucunda sık ve at. {kiyma} kıymayı dolaptan o anda çıkar. Soğanı, {galeta-unu} galeta ununu, kalan {yumurta:1} yumurtayı, {tuz:5} tuzu ve {karabiber:1} karabiberi ekle. 3–4 dakika, harç kaba yapışmayı bırakıp tek parça, yapışkan bir hamur olana kadar yoğur. Az yoğrulan rulo dilimlenirken dağılır.",
+    "Harcı aç: Pişirme kâğıdını tezgâha ser. Harcı üstüne koy, ıslak elle bastırarak 30x20 cm'lik, 1 cm kalınlığında dikdörtgen yap. Köşeleri de aynı kalınlıkta olsun. Çatlak görürsen parmağınla kapat, sebze oradan çıkar.",
+    "Sebzeyi diz, sar: Sebzeyi harcın üstüne yay, uzun kenarlarda 2 cm boşluk bırak, elinle hafifçe göm. Yarım yumurtaları sana yakın uzun kenarın 5 cm içine uç uca sırala. Kâğıdı kaldırarak harcı yumurtanın üstüne devir, sıkarak sonuna kadar sar. Uçlarını ve birleşme yerini çimdikleyip kapat.",
+    "Salçayı sür: Ruloyu kâğıdıyla tepsiye al, birleşme yeri altta kalsın. {domates-salcasi} domates salçasını {su:45} suyla aç, yarısını fırçayla üstüne ve yanlarına sür. Elini, kabı ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Fırınla: Orta rafta 20 dakika pişir. Kalan salçalı suyu üstüne sür, 15 dakika daha pişir. Üstü koyu kırmızı ve parlak, tepsideki su berrak olmalı. Salça erken kararırsa üstüne folyoyu gevşek ört.",
+    "Kontrol et, dinlendir: Bıçağı rulonun ortasına batır, ucu etin içinde kalsın; çıkan su berrak olmalı, pembe olmamalı (71 °C). Pembeyse 5 dakika daha tut. Tepside 8–10 dakika beklet; sıcakken kesersen dağılır. Keskin bıçakla 2 cm'lik dilimler kes, tepsinin suyunu gezdirip dört tabağa böl."
+  ],
+  "puf": [
+    "Rulo pişerken üstü yarılıyorsa sıkı sarılmamış ya da harç kalın kalmıştır. Yarığa salçalı su sür, tadı değişmez.",
+    "Dilimlerin düzgün çıkması için bıçağı her kesişte ıslak bezle sil ve testere gibi ileri geri çek, bastırma.",
+    "Yağlı kıyma tepsiye çok yağ bırakır. Dinlenirken bu yağın üstünü kaşıkla al, altındaki salçalı su sostur.",
+    "Saklama: Dilimlemeden kapaklı kaba koy, dolapta 2 gün durur. Soğuk dilimle, tavada bir kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

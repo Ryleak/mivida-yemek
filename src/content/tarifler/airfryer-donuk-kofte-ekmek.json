@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede 2 dakika ısıt. Donuk köfteleri tek sıra koy.",
-    "11 dakika pişir, yarısında çevir. Birini böl: ortası buhar çıkaracak kadar sıcak, pembesiz olmalı.",
-    "Soğanı ince doğra, sumakla ov, domatesi dilimle. Ekmeği son 1 dakikada sepette ısıt.",
-    "Ekmeğe yoğurdu sür, köfte, soğan, domates ve yeşilliği doldur."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Köfteyi buzdolabının dondurucusundan sepet ısınınca çıkar, çözdürme; yarı çözülmüş köfte su salar ve ortasından kırılır.",
+    "Köfteleri diz: {donuk-kofte} donuk köfteleri birbirine yapışmışsa bıçağın sırtıyla ayır, üstündeki buz parçalarını silkele. Sepete tek sıra, aralıklı koy. Yağ sürmen gerekmez, köftenin kendi yağı yeter.",
+    "Pişir ve çevir: 200 derecede 6 dakika pişir, maşayla çevir, 5–6 dakika daha pişir. Paketin üstünde daha uzun bir süre yazıyorsa onu tut; köftenin kalınlığı markadan markaya değişir.",
+    "Soğanı ov: Köfte pişerken {kirmizi-sogan} kırmızı soğanı kâğıt inceliğinde yarım ay doğra. {sumak} sumak ve {tuz:0.5} tuzla parmaklarının arasında 30 saniye ov; yumuşar, keskinliği gider. {domates} domatesi yarım santim kalınlığında dilimle. {yesillik} yeşilliği yıka, kâğıt havluyla kurula.",
+    "Köfteyi kontrol et: Bir köfteyi ortadan kes; ortasından duman çıkmalı, pembe ya da soğuk yer kalmamalı (71 °C). Kalmışsa 2 dakika daha tut. Köfteleri tabağa al.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} tam buğday ekmeğini boş kalan sıcak sepete koy, 200 derecede 1 dakika tut; bu sırada köfteyi kesip bakarsın. Yüzü kuruyup hafif çıtırlaşsın; fazla kalırsa ısırınca dağılır.",
+    "Ekmeği doldur: {yogurt} yoğurdu ekmeğin iç yüzlerine ince sür; köfte kuru gelmez. Altına yeşilliği, üstüne köfteyi, domatesi ve soğanı diz. Kapat, avucunla hafifçe bastır, ikiye böl ve hemen ye."
+  ],
+  "puf": [
+    "Çiğ donuk köftenin dışı içinden önce kızarır. Rengine bakıp çıkarma, mutlaka birini ortadan keserek kontrol et.",
+    "Dışı koyulaştı ama ortası soğuksa ısıyı 170 dereceye indir, 3–4 dakika daha pişir.",
+    "Hazır köfte tuzludur. Bu yüzden yalnız soğana bir tutam tuz atılır, domatesi tuzlama.",
+    "Pişen köfteyi yeniden dondurma. Artanı kapaklı kapta dolaba koy, 2 gün içinde dumanı tütene kadar ısıtıp ye."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 60,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "patlican",
@@ -28,14 +29,30 @@
     {
       "urun": "zeytinyagi",
       "miktar": 20
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Patlıcanları alacalı soy, tuzlu suda 15 dakika beklet, kurula; acısı gider.",
-    "Yağın yarısını patlıcanlara sür, tepside 25 dakika, yumuşayıp kızarana kadar pişir.",
-    "Bu arada soğanı ve biberi ince doğra, domatesin yarısını rendele, yarısını halka doğra.",
-    "Kalan yağda kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur. Soğan ve biberi ekle, 4 dakika çevir. Rendelenmiş domates, tuz ve karabiberi ekle, 3 dakika pişir.",
-    "Patlıcanları ortadan boyuna yar, kaşıkla aç, kıymayı doldur. Üstüne domates halkası koy, dibe yarım su bardağı su ekle.",
-    "Fırını 180 dereceye indir, 20 dakika daha pişir."
+    "Patlıcanı hazırla: {patlican} patlıcanı yıka, sapını bırak, yalnız dikenli yeşil kısmını kes. Kabuğunu bir şerit soy, bir şerit bırak; kalan kabuk patlıcanı pişince bir arada tutar. Geniş kapta {su:1500} soğuk su ve {tuz:15} tuzu karıştır, patlıcanları üstlerine tabak kapatarak 10 dakika bastır. Kararmaz, acısı varsa çıkar, yağı da daha az emer.",
+    "Fırını ısıt: Patlıcan sudayken fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya tak. Kenarlı bir fırın tepsisi hazırla; sos sonradan içine dökülecek, düz tepsi olmaz.",
+    "Patlıcanı pişir: Patlıcanları sudan al, sık, kâğıt havluyla kupkuru yap. Karnına boyuna, iki ucunda 2 cm bırakarak yarıya kadar inen bir kesik at. Her yanına {zeytinyagi:14} zeytinyağını sür, kesik yanı üste gelecek biçimde diz. 25 dakika pişir; yarısında yan çevir. Kabuğu buruşmalı, parmakla bastırınca içi çökmeli.",
+    "Harcı kavur: Bu arada {sogan} soğanı ve {biber:30} yeşil biberi yemeklik, yani yarım santimden küçük doğra. 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:6} zeytinyağını ve dolaptan yeni çıkan {kiyma} kıymayı koy. Ufalayarak 5–6 dakika, pembelik kalmayana kadar kavur. Soğanı ve biberi ekle, orta ateşte 4 dakika yumuşat.",
+    "Harcı domatesle bağla: {sarimsak} sarımsağı ezip ekle, 30 saniye çevir. {domates:100} domatesi rendeleyip {tuz:3} tuz ve {karabiber:1} karabiberle kat, 3–4 dakika pişir. Harç nemli kalmalı ama tavada su yüzmemeli.",
+    "Karnını doldur: Tepsiyi çıkar. Kesiği iki kaşıkla yana doğru aç, içini kaşığın tersiyle bastırıp yer yap, dibini delme. Harcı paylaştırıp doldur. {domates:100} domatesi halka, {biber:30} yeşil biberi boyuna şerit kes, üstlerine koy.",
+    "Soslu pişir: {domates-salcasi} domates salçasını {su:150} sıcak suyla aç, tepsinin dibine dök. Fırını 200 dereceye indir, 15 dakika daha pişir. Üstteki domates büzülmeli, sos kenarlarda fokurdamalı.",
+    "Kontrol et, dinlendir: Patlıcanın sap dibine çatal batır; en sert yeri orasıdır, orası da ezilmeli. Sertse üstünü folyoyla kapatıp 5–8 dakika daha pişir. Harcın ortası dumanı tütecek kadar sıcak olmalı (71 °C). 5 dakika beklet, iki spatulayla alttan tutarak tabağa al, sosunu gezdir."
+  ],
+  "puf": [
+    "İnce uzun değil, orta boy ve eş kalınlıkta patlıcan seç. Boyları farklıysa biri dağılırken öteki sert kalır.",
+    "Patlıcan ilk pişirmede yumuşamalı. Harç girdikten sonra ısı içine zor ulaşır, sert patlıcan sosun içinde de sert kalır.",
+    "Harcı doldururken patlıcan delinirse kabuklu şeridi alta getir; o şerit torba gibi tutar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, ertesi gün tadı oturur. Tepside üstü kapalı, 180 derecede 15 dakika ısıt."
   ]
 }

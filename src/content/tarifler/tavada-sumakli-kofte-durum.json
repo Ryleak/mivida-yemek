@@ -37,12 +37,19 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Lahanayı incecik şeritler kes, bir tutam tuzla 1 dakika ovala; çabuk yumuşar.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Köfteleri bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Köfteleri diz, 4 dakika dokunma, çevir. İki yüzü kızarınca ateşi kıs, 10 dakikaya tamamla. Bir köfteyi ortadan kes: içinde pembelik kalmamalı. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Lahanayı ekle, yüksek ateşte 7 dakika, kenarları kızarana kadar çevir.",
-    "Köfteleri geri koy, birlikte 1 dakika ısıt.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Lahanayı ov: {lahana} lahananın kalın damarını çıkar, yarım santimden ince şeritler kes, yıka ve kurula. Bir kapta {tuz:0.5} tuzla 1 dakika ov. Şeritler hafif ıslanıp bükülünce tavada hem çabuk yumuşar hem yanmadan kızarır.",
+    "Harcı yoğur: {yagsiz-kiyma} kıymayı dolaptan çıkar. {sumak:1} sumak, {kuru-nane} kuru nane, {tuz:1.5} tuz, {karabiber:0.5} karabiber ve {su:15} soğuk suyla 2 dakika yoğur. Harç parmağına hafif yapışınca bırak.",
+    "Uzun köfte yap: Elini ıslat, harcı 3 parçaya böl. Her birini 12 cm boyunda, 3 cm eninde, 1,5 cm kalınlığında yassı çubuk yap. Yuvarlak köfte dürümden kayar, uzun köfte her lokmaya denk gelir. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, tavayı eğerek yay.",
+    "Köfteleri kızart: Köfteleri yan yana, aralıklı diz. Orta ateşte 4–5 dakika dokunma; altı kahverengi olunca uzun spatulayla çevir, 4–5 dakika daha pişir. Birini ortadan kes: pembelik kalmamalı (71 °C). Tabağa al.",
+    "Lahanayı kızart: Tavaya {zeytinyagi:5} zeytinyağını koy, ateşi orta-yükseğe al. Lahanayı yay, 1,5–2 dakika dokunma, çevir. 5–6 dakikada kenarları kahverengi benekli, ortası yumuşak olur. Ocağı kapat, {limon-suyu} limon suyunu ve {sumak:1} sumağı karıştır, ayrı bir kâseye al.",
+    "Lavaşı ısıt: Tavayı kâğıt havluyla sil, orta ateşe koy. {lavas} lavaşı her yüzü 10–15 saniye tut; sıcakken bükülür, fazla kalırsa kuruyup kırılır. Hemen tahtaya al.",
+    "Sar: Lahanayı lavaşın alt yarısına, kenarlardan 3 cm boşluk bırakarak ince yay. Köfteleri üstüne uç uca değil yan yana diz. Alt kenarı köftenin üstüne kapat, iki yanı içe katla, sıkarak yuvarla. Kapanış yerini tavaya getirip yarım dakika bastır; dürüm açılmadan durur. İkiye kesip ye."
+  ],
+  "puf": [
+    "Lahana sulu kaldıysa dürüm alttan yırtılır. Sarmadan önce ateşi açıp suyunu bir dakika uçur.",
+    "Sumağın yarısı sona kalır. Uzun kavrulan sumak ekşiliğini yitirir, rengi de kararır.",
+    "Kuru lavaş ısınırken çatlıyorsa üstüne ıslak elinle birkaç damla su serp, on saniye bekle.",
+    "Saklama: Sarılı dürüm ıslanır, bekletme. Köfte ve lahana ayrı kaplarda dolapta 3 gün durur; tavada dumanı tütene kadar ısıtıp o an sar."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Chia puding",
-  "ozet": "Geceden hazır.",
+  "ozet": "Akşamdan karılır, dolapta en az 4 saat bekler.",
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "chia",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Chiayı süt ve balla bir kavanozda karıştır.",
-    "10 dakika beklet, sonra bir daha iyice karıştır; dibe çöken tohumlar topaklanmasın.",
-    "Kapağını kapat, dolapta en az 4 saat ya da bir gece beklet.",
-    "Kıvamı puding gibi olmalı; çok koyuysa birkaç kaşık süt ekle.",
-    "Kiviyi soy, küp doğra, üstüne koy."
+    "Akşamdan başla: Bu puding dolapta en az 4 saat, en iyisi bir gece bekler; yatmadan önce 10 dakikan yeter. İki su bardağı kadar alan, kapağı sıkı kapanan bir kavanoz seç. Tam dolmasın ki içinde rahat karıştırabilesin.",
+    "Balı sütte aç: Kavanoza {bal} balı ve {sut:50} soğuk sütü koy, kaşıkla yarım dakika karıştır. Bal soğuk sütün tamamında zor çözülür, dibe yapışır; önce az sütle açılırsa her yere eşit dağılır.",
+    "Chiayı kat: {sut:150} sütü ekle, {chia} chia tohumunu serperek dök. Kapağı kapat, 20 saniye kuvvetlice çalkala. Kenarda ya da dipte kuru tohum kaldıysa kaşıkla sıyırıp sütün içine it.",
+    "İkinci kez karıştır: Kavanozu tezgâhta 5 dakika beklet. Tohumlar su çekip jelleşmeye başlar ve dibe çöker. Çatalla dibinden yukarı 1 dakika karıştır, topakları kavanozun kenarında ez. Pudingin pürüzsüz olması bu ikinci karıştırmaya bağlı.",
+    "Dolapta beklet: Kapağı kapat, buzdolabına koy, en az 4 saat dokunma. Kaşığı daldırıp kaldırdığında puding kaşıkta duruyor, sıvı ayrılmıyorsa olmuştur. Hâlâ akıyorsa 1 saat daha beklet.",
+    "Kiviyle tabağa al: Sabah pudingi bir kez karıştır; kaşık zor dönüyorsa 1–2 kaşık soğuk su kat. {kivi} kivinin iki ucunu kes, kabuğunu soy, 1 cm'lik küp doğra. Yiyeceğin anda pudingin üstüne koy, kavanozdan kaşıkla ye."
+  ],
+  "puf": [
+    "Kiviyi akşamdan koyma. Çiğ kivideki enzim sütün proteinini parçalar; puding sabaha sulanır ve acılaşır.",
+    "Kuru topak kaldıysa ikinci karıştırma atlanmıştır. Topakları çatalla ez, 30 dakika daha dolapta tut.",
+    "Bekletmeden yeme. Kuru chia suyu boğazda ve midede çeker, şişer; tohumun önce kavanozda jelleşmesi gerekir.",
+    "Saklama: Meyvesiz puding kapalı kavanozda, dolapta 3 gün durur. Bal olduğu için 1 yaşından küçük bebeğe verme."
   ]
 }

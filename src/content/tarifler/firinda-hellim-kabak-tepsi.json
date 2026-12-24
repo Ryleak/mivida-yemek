@@ -1,7 +1,7 @@
 {
   "ad": "Hellimli kabak ve biber tepsisi",
   "ozet": "Limon ve nane tuzunu dengeler.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kabağı 1 santimlik yarım ay, kapya biberi ve soğanı 2 santimlik parça doğra.",
-    "Sebzeyi zeytinyağı ve kuru nanenin yarısıyla geniş tepsiye tek kat yay, 10 dakika pişir. Hellim çok tuzludur, tuz atma.",
-    "Hellimi 1 santim kalınlıkta dilimle, kurula, sebzenin üstüne diz.",
-    "9-10 dakika daha, peynirin kenarları kızarana kadar pişir. Lavaşı son 1 dakikada ısıt.",
-    "Limon suyunu ve kalan naneyi gezdir. Hellimi soğutma, sertleşir; lavaşla hemen ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli ortanın bir üstündeki rafa tak. 10 dakika kadar sürer, sebzeyi bu arada doğra. Geniş, kenarlı bir tepsi çıkar; sebze üst üste binerse kızarmaz, haşlanır.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, kurula, boyuna ikiye böl, 1 cm kalınlığında yarım ay kes. {kapya-biber} kapya biberin çekirdeğini çıkar, 2–3 cm'lik kare yap. {kirmizi-sogan} kırmızı soğanı parmak kalınlığında dilimle, katlarını birbirinden ayır.",
+    "Yağla ve yay: Sebzeyi tepside {zeytinyagi} zeytinyağı, {kuru-nane:1} kuru nane ve {karabiber:0.5} karabiberle elinle karıştır, her parça parlasın. Tek kat yay, kabağın kesik yüzü tepsiye baksın. Tuz atma; hellimin tuzu hepsine yeter.",
+    "Önce sebzeyi pişir: Tepsiyi fırına ver, 10 dakika pişir. Kabağın kenarı yarı saydam olmalı, soğanın uçları renk almaya başlamalı. Hellim daha çabuk kızardığı için sonradan girer.",
+    "Hellimi dilimle: Bu sırada {hellim} hellimi dolaptan çıkar, 1 cm kalınlığında dilimle. İnce kesersen kurur ve sertleşir. Dilimlerin iki yüzünü kâğıt havluyla kurula; paketinin suyu üstünde kalırsa peynir renk almaz.",
+    "Birlikte kızart: Tepsiyi çıkar, sebzeyi bir kez çevir, hellimi üstüne aralıklı diz. 9–10 dakika daha pişir. Peynirin kenarları altın rengi, bastırınca ortası yumuşak olmalı. {lavas} lavaşı son 1 dakikada tepsinin üstüne ser, yalnız ısınsın.",
+    "Limonla bitir: {limon-suyu} limon suyunu ve {kuru-nane:1} kuru naneyi sıcak tepsiye gezdir, bir kez karıştır. Lavaşı ikiye böl, tabaklara koy, sebzeyi ve hellimi üstüne paylaştır. Hellim soğudukça lastikleşir, beklemeden ye."
+  ],
+  "puf": [
+    "Hellim markadan markaya çok değişir. Bir ucunu tat; ağzını yakacak kadar tuzluysa dilimleri 10 dakika ılık suda tut, sonra kurula.",
+    "Hellim ısınınca akmaz, biçimini korur. Erimesini bekleyip fırında uzun tutma; kurur ve gıcırdar.",
+    "Tepside su biriktiyse sebze sıkışık kalmıştır. Hellimi koymadan önce suyu dök, sebzeyi yay ve 3 dakika fazla tut.",
+    "Artanı dolapta 2 gün durur. Kuru tavada kısık ateşte ısıt; hellim yeniden yumuşar."
   ]
 }

@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Tavuğu ve karnabaharı sepete tek sıra yay; üst üste gelirse kızarmaz. 13 dakika pişir. Yarısında sepeti bir kez salla.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Karnabaharı ayır: {karnabahar} karnabaharı yıka, 3 cm'lik çiçeklere ayır. İri çiçekleri sapından ikiye kes; düz yüzleri sepete değince daha çok kızarır. Kâğıt havluya yayıp üstüne bastır, araları kuru kalsın.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Tavuğu bu arada hazırlayacaksın.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra; bundan küçüğü karnabahar pişene kadar kurur. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Acılı salçaya bula: Geniş bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:6} zeytinyağını, {pul-biber} pul biberi, {kimyon} kimyonu, {tuz:1.5} tuzu ve {su:10} suyu ez. Tavuğu at, küplerin her yüzü kırmızıya boyanana kadar çevir. Hemen pişebilir; vaktin varsa airfryer'ı açmadan önce bulayıp üstü kapalı, dolapta 30 dakika beklet.",
+    "Karnabaharı yağla: Tavuğu sepete dizmek üzere tabağa al. Kapta kalan salçanın üstüne karnabaharı, {zeytinyagi:5} zeytinyağını ve {tuz:1} tuzu koy, elinle karıştır. Yağ çiçeklerin ucuna da değsin, kuru uç kömürleşir.",
+    "Birlikte pişir: Karnabaharı sepete yay, tavukları aralarına birbirine değmeyecek biçimde yerleştir. 200 derecede 7 dakika pişir. Sepeti çek, tavukları çevir, karnabaharı salla, 5–6 dakika daha pişir. Tavuğun kenarı koyu kırmızı, çiçeklerin ucu kahverengi olmalı.",
+    "Kontrol et, beklet: En iri küpü ortadan kes; içi bembeyaz, akan suyu berrak olmalı (74 °C). Karnabaharın sapına bıçak batır, hafif bir dirençle girmeli. Sert kaldıysa tavuğu al, karnabaharı 2–3 dakika daha tut. Tabakta 2 dakika beklet, sonra ye."
+  ],
+  "puf": [
+    "Karnabahar kabına salçalı tavuk suyu bulaşır; bu yüzden karnabaharı çiğ tatma, tuzunu pişince ayarla.",
+    "Sepet üst üste doluyorsa iki seferde pişir. Sıkışan karnabahar terler, yumuşar ve lahana gibi kokar.",
+    "Tavuk beklediğinden önce hazır olduysa çıkar, üstünü kapat. Göğüs eti sepette bekledikçe kurur, karnabahar beklemekten zarar görmez.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 4–5 dakikada, dumanı tütene kadar ısıt."
   ]
 }

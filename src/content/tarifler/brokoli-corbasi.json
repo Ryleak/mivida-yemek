@@ -1,9 +1,10 @@
 {
   "ad": "Brokoli çorbası",
   "ozet": "Süzmeden kremsi.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "brokoli",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra, patatesi küçük küp doğra, brokoliyi çiçeklere ayır; sapını soyup doğrarsan o da girer.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir.",
-    "Patates ve brokoliyi ekle, 2 dakika çevir.",
-    "800 ml sıcak suyu ekle. Kaynayınca kısık ateşte patates çatalla ezilene kadar 15 dakika pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
-    "Sütü ekle, ısıt ama kaynatma; süt kesilir. Tuz ve karabiberle ye."
+    "Soğanı ocağa koy: Su ısıtıcıda 1 litre su kaynat. {sogan} soğanı küçük doğra. 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. Ateşi kısık-ortaya indir; sen sebzeyi hazırlarken 5–6 dakika yumuşasın, iki üç kez karıştır. Kızartma, çorbanın rengi açık kalsın.",
+    "Sebzeyi hazırla: Soğan yumuşarken {patates} patatesi soyup 1 cm'lik küp doğra. {brokoli} brokoliyi 3 cm'lik çiçeklere ayır, soğuk suda çalkalayıp süz. Sapının sert kabuğunu soy, içini 1 cm'lik parçalara böl; atma, çorbaya tat verir. Çiçekleri ayrı kapta tut.",
+    "Patatesi ve sapı pişir: Patatesi ve brokoli saplarını ekle, {su:700} kaynar suyu dök, {tuz:6} tuzu at. Kaynayınca ateşi kıs, kapağı kapat, 7 dakika pişir. Bunlar çiçekten geç yumuşar, önce girmelerinin nedeni bu. Kıvamı da patates verecek.",
+    "Çiçekleri ekle: Brokoli çiçeklerini tencereye bastır, suya değmeyen kısımlar buharda pişer. Kapağı aralık bırak, 6 dakika daha pişir. Bıçağın ucu patatese ve sapa dirençsiz girmeli, brokoli hâlâ yeşil olmalı. Soluk haki renge döndüyse fazla pişmiştir.",
+    "Pürüzsüz çek: Tencereyi ocaktan al, 1 dakika bekle. El blenderının ucunu dibe kadar daldırıp çalıştır, 2 dakika çek. Tencereyi arada karıştır, sap parçaları kenara kaçar. Süzgeçten geçirmen gerekmez.",
+    "Sütü kat: Tencereyi kısık ateşe geri koy. {sut} sütü ince ince dökerken karıştır, {karabiber:1} karabiberi ekle. 2 dakika, dumanı tütene kadar ısıt ama fokurdatma; kaynayan süt kabarıp taşar, çorba da pütürlenir.",
+    "Kıvamını ayarla: Kaşığın sırtına yapışıp yavaşça süzülen bir kıvam ara. Koyuysa {su:100} kaynar suyu azar azar kat; patatesin cinsine göre hepsi gerekmeyebilir. Tuzuna bak, dört kâseye paylaştırıp sıcakken iç."
+  ],
+  "puf": [
+    "Brokoliyi uzun kaynatma. 10 dakikayı geçince rengi solar, kükürt gibi ağır bir koku çıkar ve çorbaya siner.",
+    "Çok sulu olduysa süt koymadan önce kapağı açık 3–4 dakika kaynat. Süt girdikten sonra kaynatarak koyultamazsın.",
+    "Sıcak çorbayı kapalı sürahili blenderda çekeceksen üçte birinden fazla doldurma, kapağın ağzını bezle arala; buhar kapağı fırlatır.",
+    "Kapaklı kapta dolapta 2 gün durur. Kısık ateşte karıştırarak ısıt, kenarı fokurdamaya başlayınca ocaktan al."
   ]
 }

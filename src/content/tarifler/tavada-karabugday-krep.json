@@ -22,13 +22,26 @@
     {
       "urun": "zeytinyagi",
       "miktar": 5
+    },
+    {
+      "urun": "domates",
+      "miktar": 80
     }
   ],
   "adimlar": [
-    "Karabuğdayı blenderda toz gibi olana kadar çek.",
-    "Yumurta, yumurta beyazı, 60 ml su ve bir tutam tuzu ekleyip 30 saniye daha çek. 5 dakika beklet, koyulaşsın.",
-    "Yapışmaz tavayı orta ateşte ısıt, kâğıt havluyla yağla.",
-    "Karışımın yarısını dök, tavayı çevirerek yay. Üstü matlaşınca, yaklaşık 2 dakikada çevir, 1-2 dakika daha pişir.",
-    "Kalanını da böyle pişir. İçine dilim domates koyup sar."
+    "Karabuğdayı öğüt: {karabugday} karabuğdayı tabağa yay, taş ya da kabuk varsa ayıkla. Kuru blendera koy, 40–50 saniye, arada kabı sallayarak çek. Parmağının arasında ince ve pudramsı olmalı, iri kırık kalırsa krep dişine gelir. Kapağı açmadan 15 saniye bekle, tozu insin.",
+    "Hamuru çek: {yumurta} yumurtayı, {yumurta-beyazi} yumurta beyazını, {su:60} soğuk suyu ve {tuz:1} tuzu ekle. 20 saniye çek, kenarda kalan tozu kaşıkla sıyır, 10 saniye daha çalıştır. Hamur başta su gibi akar, bu doğrudur.",
+    "Dinlendir: Blenderın kabında, tezgâhta 5 dakika beklet. Karabuğday suyu çeker, hamur kaşığın sırtını ince bir tabaka hâlinde kaplar. Beklemeyen hamur tavada yırtılır. Bu sırada {domates} domatesi yıka, yarım santimden ince dilimle, kâğıt havluya diz ki suyu krepi ıslatmasın.",
+    "Tavayı ısıt: 26–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, kâğıt havluyla tabana ve kenara yay. Bir damla hamur hemen tutup kenarı kuruyorsa hazırdır.",
+    "İlk krepi dök: Hamuru kaşıkla dipten karıştır, karabuğday çöker. Yarısını ortaya dök, tavayı kaldırıp bileğinle çevirerek yay. 2–2,5 dakika dokunma. Üstünde delikler açılacak, yüzeyi matlaşacak, kenarı tavadan ayrılacak.",
+    "Çevir: Spatulayla kenarı çepeçevre gevşet, altına ortaya kadar girip çevir. Altı açık kahverengi benekli olmalı. Öteki yüzü 1–1,5 dakika pişir; bastırınca ıslak iz bırakmasın. Tabağa al.",
+    "İkinciyi pişir: {zeytinyagi:2} zeytinyağını aynı kâğıt havluyla tavaya sür. Kalan hamuru karıştırıp dök, aynı biçimde pişir. Hamur bu arada koyulaşıp yayılmıyorsa bir yemek kaşığı su ekle ve karıştır.",
+    "Doldur ve sar: Domatesi kreplerin yarısına tek sıra diz, {tuz:0.5} tuz ve {karabiber:0.5} karabiber serp. Krep sıcak ve esnekken sık bir rulo yap; soğuyan krep kıvrılırken çatlar. Birleşme yeri altta kalacak biçimde tabağa koy, ortadan kesip ye."
+  ],
+  "puf": [
+    "Krep yırtılıyorsa ya hamur az beklemiştir ya da erken çeviriyorsundur. Üstündeki ıslak parlaklık bitmeden spatulayı sokma.",
+    "İlk krep tavanın ısısını gösterir. Altı 1 dakikada kahverengileştiyse ateşi bir kademe kıs, 3 dakikada hâlâ solgunsa aç.",
+    "Kavrulmuş karabuğday koyu renkli ve isli kokuludur, çiğ olan yeşilimsi ve daha yumuşak tatlıdır. İkisi de olur; ilk kez deniyorsan çiğ olanı seç.",
+    "Saklama: Dolgusuz krepleri soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Kuru tavada her yüzü 30 saniye ısıt, yeniden esner; domatesi o an kes."
   ]
 }

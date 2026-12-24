@@ -33,10 +33,18 @@
     }
   ],
   "adimlar": [
-    "Şinitzeli paketten çıkar, dolapta duruyorsa kurula; donuksa çözdürme. Mozzarellayı ince dilimle, rokayı yıka.",
-    "Tavada yağı orta ateşte ısıt. Şinitzeli koy, her yüzünü 4-5 dakika kızart; donuk üründe paketteki süreye uy.",
-    "En kalın yerinden kes: içi buharlı sıcak olsun, pembe kalmasın, suyu berrak aksın.",
-    "Domates sosunu şinitzelin üstüne değil çevresine dök, kuru fesleğeni sosa at. Mozzarellayı şinitzelin üstüne koy.",
-    "Kapağı kapat, kısık ateşte 2 dakika, peynir eriyene kadar tut. Rokayla ye. Hazır ürün tuzludur, tuz ekleme."
+    "Peyniri ve rokayı hazırla: {mozzarella} mozzarellayı dolaptan çıkar, suyunu süz, yarım santim kalınlığında dilimle ve kâğıt havluya yatır; ıslak peynir kaplamayı yumuşatır. {roka} rokayı soğuk suda yıka, bezle kurula, kalın saplarını kopar.",
+    "Şinitzeli çıkar: {tavuk-sinitzel} tavuk şinitzeli tavaya koyacağın anda dondurucudan çıkar. Çözdürme; çözülen kaplama ıslanır, tavaya yapışıp soyulur. Çözülmüş aldıysan pişirene kadar dolapta tut, üstündeki nemi kâğıt havluyla hafifçe al. Çiğ olabilir, dokunduktan sonra elini yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz, kapaklı tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tavayı çevirerek bütün tabana yay. Kaplamadan bir kırıntı at; hemen cızırdarsa yağ hazırdır, kararırsa ateşi biraz kıs.",
+    "Şinitzeli kızart: Şinitzelleri aralıklı yatır, 4–5 dakika oynatma. Altı koyu altın rengi olunca maşayla çevir, öteki yüzü de 4–5 dakika kızart. Paketteki süre daha uzunsa ona uy. Kaplama erken koyulaşırsa ateşi orta-kısığa indir, içi yetişsin.",
+    "İçini kontrol et: En kalın şinitzeli ortasından kes; dumanı tütmeli, eti beyaz, suyu berrak olmalı (74 °C). Pembe ya da soğuk yer varsa kısık ateşte her yüzünü 2 dakika daha pişir. Sosu bundan sonra koy, çünkü sosla birlikte kızarma biter.",
+    "Sosu çevresine dök: {domates-sosu} domates sosunu şinitzellerin üstüne değil, tavadaki boşluklara dök. {kuru-feslegen} kuru fesleğeni sosa at. Orta ateşte 1 dakika, sos kenardan kabarcık çıkarana kadar ısıt. Üst yüz kuru kaldığı için çıtır kalır.",
+    "Peyniri erit: Mozzarellayı şinitzellerin üstüne yatır. Kapağı kapat, kısık ateşte 2 dakika tut; peynir yayılıp kenarından sarkmaya başlayınca aç. Uzun tutarsan buhar kaplamayı yumuşatır.",
+    "Tabağa al: Sosu kaşıkla tabaklara yay, şinitzeli geniş spatulayla sosun üstüne koy. Rokayı yanına ya da peynirin üstüne bırak. Hazır şinitzel ve sos tuzludur, tuz ekleme. Çıtırken, bekletmeden ye."
+  ],
+  "puf": [
+    "Sos çok koyuysa 2 kaşık sıcak su kat. Kuru sos kapağın altında dibe yapışır, şinitzelin altını da yakar.",
+    "Şinitzeli sık sık çevirme. Kaplama ilk dakikalarda gevşektir; altı kızarmadan kaldırırsan tavada kalır.",
+    "Saklama: Şinitzeli sossuz sakla, kapaklı kapta dolapta 3 gün durur. Kuru tavada kısık ateşte, ortası dumanı tütene kadar ısıt; sosu ayrı ısıt."
   ]
 }

@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra. Ciğerin damarlarını ayır, yıkamadan kurula, eş boyda parçalara böl. Tahtayı ve elini sıcak köpüklü suyla yıka.",
-    "Tavada tereyağıyla soğanı orta ateşte 5 dakika yumuşat.",
-    "Ciğeri ve kekiği ekle, 7 dakika çevirerek pişir. Parçaları kes: hiçbirinin içi pembe kalmasın, suyu berrak aksın.",
-    "3 dakika ılıt. Labne, tuz ve karabiberle robottan geçir; pürüzlü sevenler çatalla ezsin.",
-    "Ekmeği silinmiş tavada kızart. Ezmeyi kalın sür, doğranmış turşuyla ye. Artanı kapalı kapta dolaba koy, ertesi gün bitir."
+    "Soğanı kıy: {sogan} soğanı soy, yarım santimden küçük küpler doğra. {tursu} turşuyu süz, küçük parçalara böl, bir kenara koy. {labne} labneyi dolaptan çıkar ki sıcak ciğere buz gibi girmesin.",
+    "Soğanı yumuşat: 26 cm'lik yapışmaz tavayı orta ateşte 1 dakika ısıt, {tereyagi:5} tereyağını erit. Köpüğü inince soğanı at. 5 dakika, sık sık karıştır; şeffaf ve yumuşak olsun, kararmasın. Yanık soğan ezmeyi acı yapar.",
+    "Ciğeri temizle: Soğan pişerken {tavuk-cigeri} tavuk ciğerini dolaptan al, yıkama. Beyaz damarları, yağları ve yeşil lekeli yerleri kes; damar ezmede pütür olarak kalır. 3 cm'lik parçalara böl, kâğıt havluyla kurula. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Ciğeri pişir: Soğanı kenara it, {tereyagi:5} tereyağını ve ciğeri koy. Orta ateşte 3 dakika dokunma, çevir, {kekik} kekiği serp, 3–4 dakika daha pişir. En iri parçayı kes; içi açık kahverengi olmalı, pembelik kalmamalı, suyu berrak akmalı (74 °C).",
+    "Tortuyu çöz, ılıt: {su:45} suyu dök, yarım dakika tavanın dibini kazı. Hepsini suyuyla geniş bir tabağa yay ve 4 dakika beklet. Çok sıcakken eklenen labne kesilir, pütürlü durur.",
+    "Ekmeği kızart: Ciğer ılırken tavayı kâğıt havluyla sil, orta ateşe koy. {tam-bugday-ekmegi} tam buğday ekmeğini yağsız, her yüzü 1–2 dakika kızart. Kenarı sert, ortası hafif esnek kalsın; yumuşak dilim ezmenin altında çöker.",
+    "Ez ve sür: Ciğeri, soğanı ve tavadan çıkan suyu labne, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle mutfak robotuna koy. 1 dakika çek, arada kenarları sıyır. Robotun yoksa çatalla ez, biraz pürüzlü olur. Ekmeklere kalın sür, turşuyu üstüne diz, ekmek çıtırken ye."
+  ],
+  "puf": [
+    "Ezme katı kaldıysa robota kaşık kaşık su ekle. Dolapta tereyağı donduğu için kıvamı kendiliğinden koyulaşır.",
+    "Ciğer fazla pişerse ezme kumlu ve kuru olur. Pembelik gittiği an tavadan al.",
+    "Turşu tuzludur; ezmenin tuzunu turşuyla birlikte bir lokma tadıp öyle artır.",
+    "Saklama: Ezmeyi kapaklı kapta, üstünü düzleyip dolaba koy, ertesi gün bitir. Ekmeğe önceden sürme, yumuşar."
   ]
 }

@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Hellimi 2 santimlik küpler doğra, kurula. Nohudu süz, durula. Soğanı ince kıy, sarımsağı ez.",
-    "Tavayı orta ateşte yağsız ısıt, hellimi 4 dakika, birkaç yüzü kızarana kadar çevir, tabağa al.",
-    "Aynı tavada yağla soğanı 3 dakika yumuşat. Sarımsağı ve füme paprikayı ekle, yarım dakika çevir.",
-    "Domates konservesini ve nohudu kat, 6 dakika, sos koyulana kadar pişir.",
-    "Hellimi üstüne koy, 1 dakika ısıt, fesleğeni yaprak yaprak serp. Hellim tuzludur, sosa tuz ekleme."
+    "Hellimi kes: {hellim} hellimi paketinden çıkar, suyunu dök, 2 cm'lik küp doğra. Kâğıt havluyla her yanını kurula; ıslak hellim su salar ve kızarmadan sertleşir.",
+    "Hellimi kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, yağ koyma. Küpleri aralıklı diz, 2 dakika oynatma. Altı kahverengi benek tutunca çevir, 2–3 dakika daha iki üç yüzünü kızart. Tabağa al. Hellim erimez, biçimini korur.",
+    "Kalanını hazırla: Hellim kızarırken {sogan} soğanı yarım santimden küçük küpler hâlinde doğra. {sarimsak} sarımsağı ez. {haslanmis-nohut} haşlanmış nohudu süzgece al, akan suda köpüğü bitene kadar durula ve süzdür; konserve suyu sosu tuzlu ve yapışkan yapar.",
+    "Soğanı yumuşat: Aynı tavaya {zeytinyagi} zeytinyağını ve soğanı koy, orta ateşte 4 dakika, kenarları saydamlaşana kadar karıştır. Sarımsağı ve {fume-paprika} füme paprikayı ekle, 20–30 saniye çevir. Toz kırmızı biber türleri çabuk yanar; koku çıkınca sıradaki adıma geç.",
+    "Sosu pişir: {domates-konserve} doğranmış domates konservesini, nohudu, {su:50} sıcak suyu ve {karabiber:0.5} karabiberi ekle, tavanın dibini tahta kaşıkla kazı. Kapağı açık, 6 dakika, hafif fokurdayarak pişir. Kaşığı dipten çekince iz bir an açık kalıyorsa kıvamı tamamdır.",
+    "Nohudu ez, tadına bak: Nohudun dörtte birini kaşığın sırtıyla tavanın kenarında ez; nişastası sosu koyulaştırır. Tuz ekleme, hellim sosa tuzunu verecek. Sos çok koyulaştıysa 2 kaşık sıcak su kat, suluysa 1–2 dakika daha kaynat.",
+    "Hellimi ekle, tabakla: Hellimi sosun üstüne diz, karıştırmadan 1 dakika ısıt; içine gömersen kızarmış yüzü yumuşar. Ocağı kapat, {feslegen} fesleğeni elinle iri koparıp serp. İki çukur tabağa böl, hellim soğuyup sertleşmeden ye."
+  ],
+  "puf": [
+    "Hellim çok tuzluysa küp doğradıktan sonra 10 dakika soğuk suda beklet, sonra kurula. Bu isteğe bağlıdır, süreye dahil değildir.",
+    "Fesleğeni bıçakla ince kıyma ve pişirme; kararır, kokusu gider. Sıcak yemeğin üstüne elle koparılınca kokusu açılır.",
+    "Domates ekşi gelirse sosu 3 dakika daha kısık ateşte pişir. Soğanı baştan sabırla yumuşatmak da ekşiliği dengeler.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, dumanı tütene kadar ısıt; hellim ısınınca yeniden yumuşar."
   ]
 }

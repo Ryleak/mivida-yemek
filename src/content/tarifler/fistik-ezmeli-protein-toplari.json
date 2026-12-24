@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 5,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Yulafı robotta 10 saniye çek.",
-    "Fıstık ezmesi, protein tozu ve balı ekle, kaşıkla ya da elinle karıştır.",
-    "Avucunda sıktığında dağılmıyorsa kıvam tamam; dağılıyorsa 1 kaşık su ekle.",
-    "Lokma büyüklüğünde toplar yuvarla; on top çıkar.",
-    "Kapaklı kaba diz, dolapta 30 dakika sertleştir. Dolapta 5 gün durur."
+    "Yulafı ufala: {yulaf} yulafı rondoya (mutfak robotuna) koy, birer saniyelik 8–10 basışla çek. İri kum gibi olsun, içinde birkaç bütün parça kalsın. Tamamen toza çevirirsen toplar macun gibi yapışır.",
+    "Tozu karıştır: Yulafı geniş bir kaba al, {whey} protein tozunu ekle. Topaklarını parmağınla ezerek kuru kuru karıştır. Toz ıslak malzemeye tek başına girerse içinde beyaz topak kalır.",
+    "Islakları ekle: {fistik-ezmesi} fıstık ezmesini, {bal} balı ve {su:30} suyu koy. Önce kaşıkla 1 dakika karıştır, sonra elinle 1 dakika yoğur. Başta dağınık ve kuru görünür; elinin ısısıyla fıstık ezmesi yumuşar, hamur toparlanır.",
+    "Kıvamı dene: Hamuru 4 dakika beklet, yulaf suyu çeksin. Bir parçayı avucunda sık. Çatlamadan tek parça kalıyorsa hazırdır. Dağılıyorsa {su:15} suyu tatlı kaşığıyla azar azar ekle, her seferinde yoğurup yeniden dene. Tutuyorsa bu suyu hiç koyma.",
+    "Eş parçalara böl: Hamuru tahtada uzun bir rulo yap. Bıçakla ortadan ikiye, her yarıyı da beş eş parçaya böl; ölçmeden on eş top çıkar. Kişi başına iki top düşer.",
+    "Yuvarla: Elini hafif ıslat. Her parçayı önce avucunda üç dört kez sık, sonra iki avucunun arasında 10 saniye yuvarla. Sıkmadan yuvarlanan topun içi boş kalır, ısırınca dağılır. Toplar 3 cm çapında olur.",
+    "Ye ya da sertleştir: Toplar hemen yenir, yumuşak bir kurabiye hamuru gibidir. Çantaya koyacaksan kapaklı kaba tek sıra diz, dolapta 30 dakika tut; bal ve fıstık ezmesi soğuyunca toplar şeklini korur."
+  ],
+  "puf": [
+    "Su miktarını protein tozunun markası değiştirir; bitkisel toz daha çok su ister. Bu yüzden suyun hepsi baştan konmaz.",
+    "Hamur ele yapışıyorsa su fazla gelmiştir. Dolapta 10 dakika tut; yulaf çektikçe toparlanır.",
+    "Bal içerdiği için 1 yaşından küçük bebeğe verilmez. Fıstık alerjisi olana da uygun değildir.",
+    "Saklama: Kapaklı kapta dolapta 5 gün, dondurucuda 1 ay durur. Çantada birkaç saat dayanır; sıcak arabada bırakma, yumuşayıp birbirine yapışır."
   ]
 }

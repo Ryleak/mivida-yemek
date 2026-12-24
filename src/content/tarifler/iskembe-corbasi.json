@@ -1,9 +1,10 @@
 {
   "ad": "İşkembe çorbası",
   "ozet": "Sarımsaklı, sirkeli.",
-  "sure": 150,
+  "sure": 165,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "iskembe",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Temizlenmiş işkembeyi iyice yıka, soğuk suyla kaynat, ilk suyunu dök.",
-    "2 litre temiz suyla kısık ateşte 2 saat, çatal kolay batana kadar pişir. Düdüklüde 50 dakika yeter. Küçük doğra, suyunu sakla.",
-    "Unu ve yumurtayı 1 çay bardağı soğuk suyla çırp, sıcak suyundan azar azar katıp ılıt, tencereye ince ince dök.",
-    "İşkembeyi ve tuzu ekle, 10 dakika hafif kaynat.",
-    "Tereyağında pul biberi 30 saniye kızdırıp gezdir. Ezilmiş sarımsak ve sirkeyi yanında ver."
+    "İlk suyunu at: {iskembe} işkembeyi kasaptan temizlenmiş al, pişireceğin güne kadar dolapta tut. Çiğken yıkama, su her yana sıçrar. 5 litrelik tencereye koy, {su:1500} soğuk suyu dök, yüksek ateşte kaynat. 5 dakika fokurdat, suyunu dök. İşkembeyi ve tencereyi sıcak suyla durula; ağır koku bu suyla gider.",
+    "Yumuşayana kadar haşla: İşkembeyi tencereye geri koy, {su:2500} sıcak suyu ekle. Kaynayınca ateşi kıs, kapağı aralık bırak, 2 saat hafifçe fokurdat. Yarım saatte bir bak; su işkembenin üstünü örtmeli, azaldıysa sıcak su ekle. Bir buçuk saatten sonra çatalla dene; dirençsiz giriyorsa hazırdır. İki saatin sonunda hâlâ lastik gibiyse 20–30 dakika daha tut.",
+    "Doğra, suyu ölç: İşkembeyi kevgirle tahtaya al, 5 dakika ılınsın, 1 cm'lik kare doğra. Tenceredeki suyu ölç; {su:1400} su kalmış olmalı. Eksikse sıcak suyla tamamla, fazlaysa kapağı açık kaynat. İşkembeyi suya geri koy, kısık ateşte sıcak tut.",
+    "Terbiyeyi çırp: Derin bir kâsede {un} unu, {yumurta} yumurtayı ve {su:100} soğuk suyu çırpma teliyle topaksız olana kadar karıştır. Tencereden bir kepçe sıcak suyu ince ince dökerken çırpmayı sürdür, ardından ikinci kepçeyi kat. Kâse elini ısıtacak kadar ılınmalı.",
+    "Çorbayı bağla: Ateşi en kısığa al. Terbiyeyi tencereye ip gibi ince dökerken öbür elinle hep karıştır. {tuz:8} tuzu ekle. Ateşi ortaya getir, ilk fokurtuya kadar karıştırmayı bırakma. Sonra 8 dakika hafifçe kaynat; un pişer, yumurta tam ısınır, çorba kaşığın sırtını kaplar.",
+    "Sarımsaklı sirkeyi hazırla: Çorba kaynarken {sarimsak} sarımsağı {tuz:1} tuzla havanda ya da bıçağın yanıyla ezip macun yap. {sirke} sirkeyle küçük bir kâsede karıştır. Ezilmiş sarımsak sirkede 5 dakika durunca keskinliği yumuşar.",
+    "Biberli yağı yap: Küçük tavada {tereyagi} tereyağını orta ateşte erit, köpüğü sönünce ocaktan al. {pul-biber} pul biberi at, 10 saniye çevir; yağ kızarır, biber yanmaz.",
+    "Kâselere paylaştır: İşkembe dibe çöker, kepçeyi dipten kaldırarak dört kâseye böl. Biberli yağı üstlerine gezdir. Sarımsaklı sirkeyi sofraya koy; herkes önce bir tatlı kaşığı katıp tadına baksın, sonra artırsın."
+  ],
+  "puf": [
+    "Tuzu haşlama suyuna koyma; işkembe geç yumuşar, su azaldıkça çorba da tuzlu olur.",
+    "Düdüklüde haşlama 40–50 dakika sürer. İçine 7–8 su bardağı su koy, buhar kendiliğinden bitmeden kapağı zorlama. Böylece çorba iki saatten kısa sürede sofraya gelir.",
+    "Terbiye kesilip ipliklenirse el blenderını çalıştırma, işkembe de parçalanır. İşkembeyi kevgirle al, suyu süzgeçten geçir, işkembeyi geri koy.",
+    "Haşlama işini bir gün önce yapabilirsin: işkembeyi suyuyla kapaklı kapta dolaba koy. Bitmiş çorba 2 gün durur; kısık ateşte karıştırarak dumanı tütene kadar ısıt."
   ]
 }

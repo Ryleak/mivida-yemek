@@ -26,7 +26,7 @@ import SekilSec from './SekilSec';
 import SureSec from './SureSec';
 import Tabak from './Tabak';
 import { geriDon } from './useAdres';
-import Yapilis from './Yapilis';
+import Yapilis, { Malzemeler } from './Yapilis';
 
 const SUZGECLER = {
   evde: 'Evde var',
@@ -389,18 +389,13 @@ function TarifPenceresi({
           +
         </button>
       </div>
-      <ul class="malzeme">
-        {malzemeler.map((m, i) => (
-          <li key={i}>
-            <span>
-              {m.ad}
-              {yok.some((y) => y.ad === m.ad) && <small class="kotu"> eksik</small>}
-            </span>
-            <b>{miktarYaz(m.miktar, m.birim)}</b>
-          </li>
-        ))}
-      </ul>
-      <Yapilis t={t} />
+      <Malzemeler
+        t={t}
+        ekran={malzemeler}
+        kat={kat}
+        durumu={(m) => yok.some((y) => y.ad === m.ad) && <small class="kotu"> eksik</small>}
+      />
+      <Yapilis t={t} ekran={malzemeler} kat={kat} />
       <div class="ikili">
         <button
           type="button"

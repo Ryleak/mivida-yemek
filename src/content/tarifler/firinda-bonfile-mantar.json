@@ -1,7 +1,7 @@
 {
   "ad": "Fırında bonfile ve mantar",
   "ozet": "Önce tavada kızarır, fırında biter.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Eti dolaptan çıkar, kurula, tuzla. Fırını 200 dereceye ısıt. Mantarı ikiye böl, yağ ve tuzla tepside 8 dakika pişir.",
-    "Tavayı yüksek ateşte 2 dakika ısıt. 3-4 santimlik bonfile dilimlerinin her yüzünü 2 dakika kızart.",
-    "Eti mantarın yanına koy, üstüne tereyağı, ezilmiş sarımsak ve biberiyeyi bırak.",
-    "Orta pişmiş için 5-6 dakika, iyi pişmiş için 9-10 dakika tut. 5 dakika dinlendir, tepsideki yağı gezdir."
+    "Eti çıkar: {bonfile} bonfileyi pişirmeden 20–30 dakika önce dolaptan çıkar. Parça bütünse 3 cm kalınlığında dilimle. Kâğıt havluyla her yanını kurula; kuru yüzey tavada hemen kabuk tutar.",
+    "Fırını ısıt, mantarı hazırla: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy; 10 dakikada ısınır. {mantar} mantarı nemli kâğıt havluyla sil, suda bekletme; sünger gibi su çeker. Sapının ucunu kes, ikiye böl, irileri dörde böl.",
+    "Mantarı önden pişir: Mantarı kenarlı tepside {zeytinyagi:4} zeytinyağı ve {tuz:2} tuz ile karıştır, kesik yüzleri alta gelecek biçimde yay. Orta rafta 10 dakika pişir. Önce su salar, sonra kenarları kızarmaya başlar.",
+    "Tavayı kızdır: Mantarın son 4 dakikasında, varsa döküm ya da çelik 24 cm'lik tavayı yüksek ateşte 2 dakika boş ısıt. Yapışmaz tava kullanıyorsan orta ateşte ısıt, eti koyunca ateşi yükselt. Etin yüzlerine {zeytinyagi:2} zeytinyağını, {tuz:3} tuz ve {karabiber:1} karabiberi sür.",
+    "Eti kızart: Dilimleri aralıklı koy, her yüzünü 2 dakika, hiç oynatmadan kızart; altı koyu kahverengi olunca kendiliğinden kalkar. Yan yüzlerini de maşayla tutup 20'şer saniye değdir. İçi henüz çiğdir, fırında tamamlanacak.",
+    "Fırında tamamla: {sarimsak} sarımsağı ez. Tepsiyi çıkar, mantarı karıştırıp kenara it, eti ortaya koy. Üstüne {tereyagi} tereyağını, sarımsağı ve {biberiye} biberiyeyi paylaştır. Ortası pembe olsun dersen 5–6 dakika, iyi pişmiş için 9–10 dakika tut. En kalın yer 63 °C olmalı.",
+    "Dinlendir: Eti tahtaya al, 4 dakika beklet; suyu etin içinde kalır, pişme de biraz sürer. Bu sırada tepsideki tereyağını ve mantarı karıştır. Mantar suluysa tepsiyi 2–3 dakika daha fırında tut.",
+    "Tabağa al: Mantarı iki tabağa paylaştır, bonfileyi üstüne koy. Tepside kalan sarımsaklı tereyağını ve tahtadaki et suyunu gezdir. Tuzuna kesince bak, gerekiyorsa bir tutam ekle."
+  ],
+  "puf": [
+    "Sarımsağı ve tereyağını tavaya koyma; o ateşte ikisi de yanar, acılaşır. Fırının ısısında yavaşça erir, eti yağlar.",
+    "Bonfile yağsızdır, iyi pişmiş hâli çabuk kurur. Pembe sevmiyorsan dilimi 2 cm kalınlığa indir, fırında 5–6 dakika tut.",
+    "Termometren yoksa bir dilimi yandan kes. İçi mor ve soğuksa 2 dakika daha ver; kesilen dilimi kendi tabağına koy.",
+    "Saklama: Artan et ve mantar kapaklı kapta dolapta 3 gün durur. Et kurumasın diye ince dilimle, mantarla birlikte tavada kısa süre ısıt."
   ]
 }

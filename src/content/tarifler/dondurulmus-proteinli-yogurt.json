@@ -1,9 +1,10 @@
 {
   "ad": "Dondurulmuş proteinli yoğurt",
-  "ozet": "Muzlu, kaşıkla yenen dondurma.",
-  "sure": 10,
+  "ozet": "Muzlu, kaşıkla yenen dondurma. 5 saat donar.",
+  "sure": 15,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,10 +25,19 @@
     }
   ],
   "adimlar": [
-    "Muzu limon suyuyla pürüzsüz ez, kararmaz.",
-    "Protein tozunu iki kaşık yoğurtla topaksız karıştır, sonra kalan yoğurdu ve muzu ekle.",
-    "Yayvan, kapaklı bir kaba dök. Buzlukta toplam 2-3 saat tut; bu bekleme süreye dahil değil.",
-    "İlk iki saatte her yarım saatte bir çatalla kazıyıp karıştır, buz kristali kalmasın.",
-    "Taş gibi donduysa yemeden 10 dakika önce dışarı al. Bir hafta içinde bitir."
+    "Akşamdan başla: Karışım önceki akşam hazırlanır, gece donar, yemeden önce rondoda (mutfak robotunda) çekilir. Yaklaşık 20 x 15 cm'lik, kapaklı bir kap bul; karışım içinde 2–3 cm kalınlıkta dursun. Kaba yağlı kâğıt ser, uçları kenardan taşsın; donan kalıbı o uçlardan çekip çıkaracaksın.",
+    "Muzu ez: {muz} olgun muzu soy, derin bir kapta {limon-suyu} limon suyuyla birlikte çatalla ez. Limon kararmasını önler. Parça bırakma; iri muz parçası donunca buz gibi sertleşir.",
+    "Protein tozunu aç: Ayrı bir kâsede {suzme-yogurt:250} süzme yoğurdun üstüne {whey} protein tozunu üç seferde serp, çırpma teliyle her seferinde pürüzsüz olana kadar karıştır. Hepsini birden dökersen topaklanır, topak dondurmada kum gibi gelir.",
+    "Birleştir: {suzme-yogurt:150} süzme yoğurdu ve ezilmiş muzu ekle, 1 dakika çırp. Tadı muzdan ve protein tozundan gelir, donunca azalır; bu yüzden muzun kabuğu benekli olsun.",
+    "Dondur: Karışımı kaba dök, üstünü kaşıkla düzle, kapağını kapat. Dondurucuda düz duracak biçimde en az 5 saat, en iyisi bir gece tut. Bu bekleme tarifin süresine katılmadı.",
+    "Küp kes: Kâğıdın uçlarından çekip kalıbı çıkar, tahtaya koy. Bıçak girmiyorsa 5 dakika bekle. 3 cm'lik küplere kes, rondoya al. Kenarları parlamaya başlayana kadar 3 dakika daha beklet; tam donuk küp motoru zorlar.",
+    "Rondoda çek: 10 kısa basışla kırıntıya çevir, sonra 2 dakika çalıştır; arada iki kez durdurup kenarları sıyır. Önce kuru kum gibi dağılır, ardından birden toplanıp parlar. Kaşıkta dik duran, pürüzsüz bir kıvam alınca dur. Rondon küçükse iki seferde çek.",
+    "Paylaştır: Kâselere al ve hemen ye; 5 dakika sonra kenarından erimeye başlar. Az kişiysen yalnız yiyeceğin kadar küpü çek, kalanı kabıyla dondurucuya geri koy."
+  ],
+  "puf": [
+    "Rondon yoksa ilk 2 saatte her yarım saatte bir karışımı çatalla kazıyıp karıştır; 2,5–3 saatte kaşıkla yenecek kıvama gelir, yalnız pütürü biraz daha çoktur.",
+    "Yağsız süzme yoğurt daha sert ve buzlu donar. Tam yağlısı aynı sürede daha yumuşak çıkar.",
+    "Çekilirken hep kırıntı kalıyorsa hâlâ çok soğuktur. Sıvı ekleme; 2 dakika bekle, yeniden çalıştır.",
+    "Saklama: Donuk küpler kapaklı kapta 2 hafta iyi kalır. Eriyen kısmı yeniden dondurma, hem buzlanır hem güvenli olmaz."
   ]
 }

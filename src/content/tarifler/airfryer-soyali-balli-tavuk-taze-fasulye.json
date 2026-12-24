@@ -37,13 +37,19 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Tavuğu sepete tek sıra yay, 4 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Fasulyeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 8 dakika daha pişir.",
-    "En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Suyu kaynat, fasulyeyi ayıkla: Orta boy tencerede {su:1000} suyu {tuz:5} tuzla yüksek ateşte kaynat. {taze-fasulye} taze fasulyeyi yıka, uçlarını kır, kılçığını çek, çatala gelecek boyda 4 cm'lik parçalara böl.",
+    "Fasulyeyi haşla: Fasulyeyi kaynayan suya at, kapağı açık olarak orta-yüksek ateşte 8 dakika haşla. Bir tane ısır; yumuşak ama biçimi sağlam olmalı. Sepette geçireceği süre çiğ fasulyeye yetmez, bu adımı atlama.",
+    "Tavuğu küp doğra: Fasulye haşlanırken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İki sos hazırla: {zencefil} zencefili soyup ince rendele; {soya-sosu:8} soya sosu ve {zeytinyagi:4} zeytinyağıyla karıştırıp tavuğu bununla bula. Ayrı bir fincanda {bal} balı {soya-sosu:7} soya sosuyla aç, sona sakla. İkisine de tuz koyma. Tavuğu bekletmen gerekmez; soya göğüs etini uzun beklemede sertleştirir.",
+    "Fasulyeyi kurula: Fasulyeyi süz, soğuk suyun altından geçirip kâğıt havluyla kurula, {zeytinyagi:5} zeytinyağıyla karıştır. Bu sırada airfryer'ı boş olarak 200 derecede 3 dakika çalıştır.",
+    "Pişir: Tavuğu sepete aralıklı, tek sıra diz, 3 dakika pişir. Küpleri çevir, fasulyeyi aralara yay, 5 dakika daha pişir. Fasulyenin kabuğu buruşmaya, tavuğun kenarı kahverengileşmeye başlar.",
+    "Balla sırla: Sepeti çek, ballı sosu kaşıkla tavukların üstüne gezdir. 2–3 dakika daha pişir; sos kabarcıklanıp parlayınca hemen çıkar, 200 derecede bal 1 dakikada kararır.",
+    "Kontrol et, susamla: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ısıyı 180 dereceye indirip 2 dakika daha tut. Fasulyeyi ve tavuğu tabağa al, {susam} susamı sos yapışkanken serp, 2 dakika beklet ve ye."
+  ],
+  "puf": [
+    "Susamı sepete atma, fan uçurur. Kavrulmuş tadı istersen kuru tavada kısık ateşte 2 dakika, rengi dönene kadar çevirip serp.",
+    "Bal katılaşmışsa kabını 5 dakika ılık suda tut. Kaynar suya koyma, yüksek ısı balın kokusunu götürür.",
+    "Fasulyeyi soğuk sudan geçirmek pişmeyi durdurur ve yeşil rengini korur; atlarsan sepette pörsür.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğuk da yenir; ısıtacaksan tavada kısık ateşte, dumanı tütene kadar çevir."
   ]
 }

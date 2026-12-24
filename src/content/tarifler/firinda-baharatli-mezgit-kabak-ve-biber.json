@@ -1,7 +1,7 @@
 {
   "ad": "Fırında baharatlı mezgit, kabak ve biber",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 32,
+  "sure": 30,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -37,13 +37,19 @@
     }
   ],
   "adimlar": [
-    "Mezgit donmuşsa dolapta çözdür. Kâğıt havluyla iki yüzüne bastırarak kurula; ıslak balık kızarmaz, haşlanır.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Balığı bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 6 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Balığı ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. 10 dakika sürer. Kenarlı tepsiye pişirme kâğıdı ser; mezgit ince etlidir, çıplak tepsiye yapışıp dağılır.",
+    "Sebzeyi doğra: {kabak} kabağı yıka, boyuna ikiye böl, 1 cm kalınlığında yarım ay doğra. {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kareler kes. İkisini de kâğıt havluyla kurula. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:1} tuz ile karıştır, tek kat yay.",
+    "Sebzeyi önden pişir: Orta rafta 10 dakika pişir. Kabağın yüzü nemini kaybeder, kenarı saydamlaşır. Kabak balıkla aynı anda girerse balık olduğunda hâlâ çiğ ve sulu kalır.",
+    "Balığı kurula: {mezgit} mezgit filetoyu dolaptan şimdi çıkar; donmuşsa bir gece önce dolapta çözdür. Yıkama. İki yüzüne kâğıt havluyla bastır, mezgit çok su tutar. Parmağını üstünde gezdir, kılçık gelirse cımbızla çek. Tahtayı sıcak, köpüklü suyla yıka.",
+    "Baharatı sür: {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu, {tuz:2} tuzu ve {zeytinyagi:6} zeytinyağını karıştırıp macun yap. Balığın iki yüzüne elinle nazikçe sür. Bekletmeden pişirebilirsin; tuzlu balık uzun durursa su bırakır.",
+    "Balığı pişir: Tepsiyi çıkar, sebzeyi karıştırıp kenarlara it. Mezgidi ortaya, ince kuyruk ucunu altına katlayarak koy; ucu böylece kurumaz. 9–11 dakika pişir. Çevirme, dağılır; üstü kızıl ve kuru görünür.",
+    "Kontrol et: En kalın yerine çatal batırıp hafifçe çevir; et mat beyaz olmalı ve yaprak yaprak ayrılmalı (63 °C). Ortası camsıysa 2 dakika daha tut. Kabak çatalla kolayca delinmeli.",
+    "Tabağa al: Balığın altına geniş bir spatula sokup tek seferde kaldır. Sebzeyi yanına koy, kâğıtta kalan baharatlı yağı ikisinin üstüne gezdir. Balık çabuk soğur, bekletmeden ye."
+  ],
+  "puf": [
+    "Bütün ve kılçıklı mezgit aldıysan 4–5 dakika fazla tut. Omurga yanındaki et saydam kalmamalı.",
+    "Toz biberi kuru serpersen fırında yanar, acılaşır. Yağla macun yapmak hem yakmaz hem balığa yapıştırır.",
+    "Kabağın çekirdekli ortası çok suluysa kaşıkla sıyır; tepsi sulanmaz, sebze kızarır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. 180 derece fırında 6 dakika, dumanı tütene kadar ısıt; mikrodalga balığı kurutur."
   ]
 }

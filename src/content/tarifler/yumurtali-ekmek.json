@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "ekmek",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Ekmeği 2 cm kalınlığında dilimle; bayat ekmek daha iyi tutar.",
-    "Yumurta, süt ve bir tutam tuzu derin tabakta çırp.",
-    "Ekmekleri her yüzü 5'er saniye batır; uzun tutarsan dağılır.",
-    "Tavada yağı orta ateşte ısıt, ekmekleri koy.",
-    "Her yüzü 2-3 dakika, altın rengi olana ve yumurta tamamen pişene kadar kızart. Kâğıt havluya al."
+    "Ekmeği dilimle: {ekmek} ekmeği 1,5–2 cm kalınlığında dilimle. İnce dilim yumurtayı çekince elinde kopar, kalın dilimin ortası kuru kalır. Ekmek tazeyse dilimleri tezgâha yay, öteki işler bitene kadar yüzü kurusun; kuru yüz yumurtayı daha iyi tutar.",
+    "Karışımı çırp: {yumurta} yumurtayı dilimlerin yatık sığacağı kenarlı bir tabağa kır. {sut} sütü ve {tuz:1} tuzu ekle, çatalla 30 saniye çırp. Yumurtanın beyazı ip ip kalmasın; o ipler ekmeğe tutunmaz, tavada ayrı pişip yanar.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:5} zeytinyağını koy, tavayı eğip bütün tabana yay. Karışımdan bir damla düşür; hemen cızırdayıp beyazlaşınca tava hazırdır. Yanına kâğıt havlu serili bir tabak koy.",
+    "İlk dilimleri batır: Dört dilimi tek tek karışıma yatır, her yüzünü 5 saniye tut. Kaldır, fazlası 2–3 saniye tabağa süzülsün. Taze ekmekte 3 saniye yeter, çok bayatta 10 saniyeye çık. Hepsini baştan batırıp bekletme, dilimler hamurlaşır.",
+    "Kızart: Dilimleri aralıklı diz, orta ateşte 2,5–3 dakika dokunma. Altı altın rengi olup dilim tavada kayınca çevir, öteki yüzü 2 dakika kızart. Rengi 1 dakikada koyulaşıyorsa ateşi orta-kısığa indir, içi de pişsin.",
+    "İkinci partiyi pişir: Pişenleri kâğıt havluya al. Tavaya {zeytinyagi:5} zeytinyağını koy, 15 saniye ısınsın. Kalan dilimleri batırıp aynı biçimde kızart. Tabakta karışım arttıysa son dilimlerin üstüne kaşıkla gezdir, hemen çevir.",
+    "İçini kontrol et ve sun: Bir dilimi ortadan böl; içi yumuşak ve nemli olmalı ama akışkan yumurta görünmemeli. Görünüyorsa dilimleri kısık ateşte 1 dakika daha tut. Tabağa hafif üst üste, balık sırtı gibi diz; tam üst üste dizersen alttakiler terleyip yumuşar."
+  ],
+  "puf": [
+    "Bir iki gün beklemiş ekmek en iyisidir. Taze ekmek süngersi içiyle yumurtayı çok çeker, dışı kızarırken içi ıslak kalır.",
+    "Yağ soğukken ekmek koyma. Ekmek yağı emer, kızarmaz; tava sıcakken bu miktar yağ bütün dilimlere yeter.",
+    "Tavada yanık kırıntı birikirse partiler arasında kâğıt havluyla sil. Kırıntı sonraki dilimlere acı ve siyah benek bırakır.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Kızartma makinesinde ya da kuru tavada, içi dumanı tütene kadar ısıt."
   ]
 }

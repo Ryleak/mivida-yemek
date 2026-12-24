@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Tavuğu 2 santimlik parçalara böl, kurula. Sarımsağı dilimle.",
-    "Domatesi, sarımsağı, kekiği ve yağı fırın kabında karıştır. Tavuğu aralarına tek kat yerleştir. Zeytin ve peynir tuzludur, tuzu çok az at.",
-    "Tahta ve bıçağı sıcak köpüklü suyla yıka. Kabı 12 dakika fırında tut.",
-    "Çekirdeği çıkarılmış zeytini ve iri parçalanmış beyaz peyniri ekle, 6 dakika daha pişir. Tavuğun içi beyaz, suyu berrak olmalı.",
-    "Ekmeği son 2 dakikada tel rafta ısıt, kabın suyuna banarak ye."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200); 12 dakikada ısınır. 25x20 cm kadar, kenarı 4–5 cm yüksek bir fırın kabı seç. Kap çok genişse domatesin suyu uçar, ekmek banacak sos kalmaz.",
+    "Domatesi hazırla: {cherry-domates} cherry domatesi yıka. Yarısını ortadan ikiye böl, kalanını bütün bırak; kesikler hemen suyunu verip sos olur, bütünler ağızda patlar. {sarimsak} sarımsağı soy, 2 mm kalınlığında dilimle. Ezme; ezilen sarımsak fırında çabuk yanar, acılaşır.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'lik eş küpler doğra. {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır; zeytin ve peynir tuzludur, fazlasını koyma. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Bekletmen gerekmez.",
+    "Kapta birleştir: Domatesi, sarımsağı, {kekik} kekiği ve {zeytinyagi} zeytinyağını kapta karıştır. Tavukları aralarına tek kat yerleştir, sarımsaklar etin ve domatesin altında kalsın. Domates tavuğun üstünü örtmesin; açıkta kalan et renk alır.",
+    "Önce tavuk: Orta rafta 12 dakika pişir. Domateslerin kabuğu çatlamış, kabın dibinde pembe bir su birikmiş, tavuğun dışı beyazlamış olmalı. Bu sırada {zeytin} zeytinin çekirdeğini çıkar, {beyaz-peynir} beyaz peyniri 2 cm'lik iri parçalara böl.",
+    "Zeytin ve peyniri ekle: Kabı çıkar, tavukları bir kez çevir. Zeytini serp, peyniri üstüne aralıklı koy, karıştırma; karışırsa erir, sosu bulandırır. 6 dakika daha pişir. {tam-bugday-ekmegi} tam buğday ekmeğini son 2 dakikada kabın yanına, tel rafa koy.",
+    "Kontrol et, sun: En iri tavuk parçasını kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Peynirin köşeleri yumuşamış, biçimi bozulmamış olmalı. Kabı sofrada 2 dakika beklet; dipteki su koyulaşır. Tabağa suyuyla al, ekmeği banarak ye."
+  ],
+  "puf": [
+    "Zeytini baştan koyarsan kurur ve acılaşır. Son 6 dakika ısınması ve tuzunu sosa vermesi için yeter.",
+    "Kap çok suluysa tavuğu ve peyniri tabağa al, domatesli suyu fırında 4 dakika daha bırak. Koyulaşınca üstlerine dök.",
+    "Beyaz peynir çok tuzluysa parçaları 10 dakika soğuk suda beklet, kurula. Tuzu düşer, fırında dağılmaz.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte kapağı kapalı tavada, dumanı tütene kadar ısıt; peynir ikinci ısıtmada yumuşar."
   ]
 }

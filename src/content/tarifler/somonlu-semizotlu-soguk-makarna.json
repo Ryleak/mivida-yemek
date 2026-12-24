@@ -1,9 +1,10 @@
 {
   "ad": "Somonlu semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve somon.",
-  "sure": 25,
+  "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Somon filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 4 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Somonu üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Makarnayı ocağa koy: {su:600} suyu ısıtıcıda kaynatıp tencereye al, yüksek ateşte yeniden fokurdayınca {tuz:6} tuzu at. {tam-bugday-makarna} tam buğday makarnayı ekle, ilk 1 dakika karıştır. Kapağı açık, orta-yüksek ateşte paketin yazdığı süre kadar, genellikle 9–10 dakika pişir. Tat; ortası sert kalmasın, soğuyunca biraz daha sıkılaşacak.",
+    "Yeşilliği ve domatesi hazırla: {semizotu} semizotunun kalın saplarını ayır. Yaprakları geniş kapta soğuk suyla çalkala, elinle kaldırıp al, dibe çöken kumu dök; su temiz kalana kadar yinele. Kâğıt havluyla kurula. {domates} domatesi 1 cm'lik küp doğra.",
+    "Limonlu yoğurdu çırp: Geniş kapta {yogurt} yoğurdu, {limon-suyu:5} limon suyunu, ince kıydığın {feslegen} fesleğeni ve {tuz:0.5} tuzu 20 saniye çırp. Dolaba koy; somon yağlı balıktır, soğuk ve ekşi yoğurt onu dengeler.",
+    "Somonu kurula: {somon} somon filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin üstünde gezdir, sert bir uç takılırsa cımbızla yattığı yöne doğru çek. Derisini ve etini kâğıt havluyla kurula, {tuz:1.5} tuz ve {karabiber} karabiber serp. Limon sürme, asit çiğ eti beyazlatır. Elini ve tahtayı sıcak, köpüklü suyla yıka.",
+    "Derisinin üstünde pişir: 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Bu kadar yağ yeter, derinin kendi yağı da erir. Somonu derisi alta gelecek biçimde koy, 5 dakika oynatma. Yandan bak: açık renk alttan yukarı tırmanır, yarıyı geçince çevirme zamanıdır.",
+    "Makarnayı serinlet: Somonun derisi kızarırken makarnayı süz. Soğuk suyun altında 30 saniye karıştır, süzgeci silkele, bırak damlasın.",
+    "Çevir ve kontrol et: Somonu geniş spatulayla bir kez çevir, 2–3 dakika daha pişir. En kalın yerine çatal sok ve hafifçe bur; et mat pembe olmalı, yaprak yaprak ayrılmalı (63 °C). Ortası camsı ve koyu renkse 1 dakika daha tut. Tabakta 2 dakika dinlensin.",
+    "Tabağı kur: Makarnayı ve domatesi yoğurtla bula, semizotunu katıp iki kez çevir, çukur tabağa al. Somonu derisinden ayırarak iri lokmalara böl, üstüne diz. {limon-suyu:5} limon suyunu gezdir. Derisi çıtır olduysa kır, üstüne serp."
+  ],
+  "puf": [
+    "Somondan beyaz köpük gibi bir şey sızarsa bozulmamıştır; ısıyla çıkan proteindir. Çok sızıyorsa ateş yüksektir, biraz kıs.",
+    "Fileto 3 cm'den kalınsa derili yüzden sonra yanlarını da yarımşar dakika tavaya yasla; ortası çiğ, dışı kuru kalmaz.",
+    "Derisiz fileto aldıysan ilk yüzü 3 dakika, ikinciyi 2–3 dakika pişir. Deri yoksa et tavaya daha kolay yapışır, erken oynatma.",
+    "Artan somon kapaklı kapta dolapta 1 gün durur. Isıtınca kokusu ağırlaşır; soğuk olarak didikleyip makarnaya karıştır."
   ]
 }

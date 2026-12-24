@@ -1,7 +1,7 @@
 {
   "ad": "Fırında dana ciğeri",
   "ozet": "Kızartma kokusu yok.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını içindeki tepsiyle 230 dereceye ısıt. Ciğerin zarını çek, 1 santim şeritlere kes, kurula.",
-    "Unu ve pul biberi karıştır, ciğeri bula, fazlasını silkele. Yağla karıştır.",
-    "Kızgın tepsiye tek kat yay, 5 dakika pişir, çevir, 4-5 dakika daha tut. Ortası pembe kalmasın ama uzatma, sertleşir. Tuzu şimdi at.",
-    "Soğanı ince dilimle, sumak ve maydanozla ov. Lavaşla birlikte ye."
+    "Tepsiyi kızdır: Geniş metal tepsiyi ortanın bir üstündeki rafa koy, fırını alt-üst ayarda 230 dereceye getir (fanlıda 210). Tepsiyle birlikte 12 dakikada ısınır. Ciğer soğuk tepsiye konursa su salar, unu hamur olur.",
+    "Soğanı hazırla: Tahta temizken önce bunu yap. {sogan} soğanı ince yarım ay doğra, {tuz:1} tuz ile elinle ov, 2 dakika beklet; acısı yumuşar. {maydanoz} maydanozu yıka, kurula, kıy. Soğana maydanozu ve {sumak} sumağı karıştır, kenara koy.",
+    "Ciğeri temizle: {dana-cigeri} dana ciğerini dolaptan şimdi çıkar, yıkama. Üstündeki ince zarın bir ucunu bıçakla kaldırıp çek, kalın damarları kes. 1 cm kalınlığında, parmak uzunluğunda şeritler doğra. Kâğıt havluyla iyi kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Unla: Geniş bir tabakta {un} unu ve {pul-biber} pul biberi karıştır. Ciğeri azar azar bula, süzgeçte silkeleyip fazla unu düşür. Üstüne {zeytinyagi:10} zeytinyağını gezdir, elinle hafifçe karıştır. Bekletme; un ıslanır, kabuk olmaz.",
+    "İlk yüzü pişir: Kızgın tepsiyi eldivenle çıkar, {zeytinyagi:5} zeytinyağını dibine yay. Şeritleri birbirine değmeden diz, cızırdamalı. Aynı rafta 5 dakika pişir; altı kahverengi ve kuru olur, tepsiden kolay ayrılır.",
+    "Çevir, tamamla: Şeritleri maşayla çevir, 4 dakika daha pişir. {lavas} lavaşı folyoya sarıp aynı anda alt rafa koy, yumuşayıp ısınsın. En kalın şeridi kes; içi boz kahverengi olmalı, kan sızmamalı (71 °C). Pembeyse 1 dakika daha tut.",
+    "Tuzla: Ciğeri fırından çıkınca {tuz:3} tuz ile tuzla. Tuzu başta atarsan ciğer suyunu bırakır ve sertleşir. Tepside en çok 1 dakika beklet; sıcak tepsi pişirmeyi sürdürür.",
+    "Tabağa al: Lavaşı ikiye böl, tabaklara ser. Ciğeri üstüne, sumaklı soğanı yanına koy. Lavaştan koparıp içine ciğer ve soğan koyarak hemen ye; ciğer soğudukça sertleşir."
+  ],
+  "puf": [
+    "Ciğerin en sık hatası fazla pişirmedir. Bir iki dakika fazlası onu lastik gibi yapar; süreyi tut, bir şeridi keserek bak.",
+    "Taze ciğer parlak, koyu kırmızı ve kokusuzdur. Aldığın gün ya da ertesi gün pişir, dolabın en soğuk yerinde kapalı tut.",
+    "Tepsin küçükse iki seferde pişir. Üst üste gelen şeritler kızarmaz, birbirine yapışır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur ama yeniden ısınınca sertleşir. Yiyeceğin kadar pişirmek en iyisidir."
   ]
 }

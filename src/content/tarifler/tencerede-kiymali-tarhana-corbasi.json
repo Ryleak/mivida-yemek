@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Tarhanayı 200 ml ılık suyla karıştır, sen kıymayı kavururken beklesin. Sarımsağı ez.",
-    "Kıymayı tencerede yağsız 6 dakika, tane tane olup pembesi gidene kadar kavur. Sarımsağı ve salçayı ekle, 1 dakika çevir.",
-    "600 ml suyu dök. Islanan tarhanayı çırparak azar azar kat.",
-    "Orta ateşte, kaynayana kadar sürekli karıştır. Kısıp 10 dakika daha pişir, dibini ara ara sıyır.",
-    "Tereyağını küçük kapta erit, naneyi atıp hemen ateşten al, çorbaya gezdir. Tarhana tuzlu olabilir, tuzu sonda tadarak ekle."
+    "Tarhanayı ıslat: {tarhana} tarhanayı bir kâseye koy, {su:200} ılık suyu dök, kaşıkla karıştır. Su elini yakmasın; kaynar su tarhananın dışını pişirip içi kuru topaklar yapar. Kıymayı kavururken 8–10 dakika beklesin. İri taneli ev tarhanasıysa parmağınla ezip aç.",
+    "Sarımsağı ez, tencereyi ısıt: {sarimsak} sarımsağı soy, bıçağın yanıyla ezip ince kıy. 3 litrelik kalın tabanlı tencereyi orta-yüksek ateşte 1–2 dakika ısıt. Yağ koyma. Yağsız kıyma ilk dakikalarda kendi suyunu salar, o su yapışmayı önler.",
+    "Kıymayı kavur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, sıcak tencerenin dibine yay. 2 dakika dokunma, sonra tahta kaşıkla ezerek ufala. 4–5 dakika daha kavur; suyu çekilsin, taneler ayrılsın, pembe yer kalmasın (71 °C). Dip tutarsa bir kaşık su dök, kazı.",
+    "Sarımsağı ve salçayı ekle: Ateşi ortaya indir. Sarımsağı ve {domates-salcasi} domates salçasını koy, 1 dakika ezerek çevir. Salça kıymaya yayılıp koyu kırmızıya dönsün. Sarımsak esmerleşirse acılaşır, kokusu çıkınca suya geç.",
+    "Tarhanayı kat: Tencereye {su:600} ılık suyu dök, dibini kazı. Islanan tarhanayı bir kez daha karıştır, çırpma telini tencerede döndürürken ince ince akıt. Kâsenin dibinde ezilmemiş parça kaldıysa süzgeçten bastırarak geçir.",
+    "Kaynayana kadar karıştır: Orta ateşte 5–6 dakika, kaşığı dipten ayırmadan karıştır. Tarhana ısınırken dibe çöker, bırakırsan hem yapışır hem topaklanır. Kaynamaya yakın çorba birden koyulaşır, yüzeyde ağır kabarcıklar patlar.",
+    "Kısık ateşte pişir: Ateşi kıs, kapağı aralık bırak, 10 dakika pişir. İki dakikada bir dibini sıyır. Mayalı ekşi koku yumuşayınca ve kaşıktan akan çorba parlak görününce olmuştur. Çok koyuysa yarım çay bardağı sıcak su ekle.",
+    "Naneli yağı dök: Çorbanın son 2 dakikasında küçük tavada {tereyagi} tereyağını orta ateşte 1 dakika erit. Köpürünce {kuru-nane} kuru naneyi ekle, 5–6 saniye çevir, hemen ocaktan al. Tarhana çoğu zaman tuzludur; önce tat, eksikse {tuz:1} tuz at. Çorbayı iki kâseye paylaştır, yağı üstlerine gezdir."
+  ],
+  "puf": [
+    "Çorba topaklandıysa ocaktan al, çırpma teliyle tencerenin kenarına bastırarak ez. Blender kullanma, kıyma da ezilir.",
+    "Kuru nane kızgın yağda saniyeler içinde kararır ve acı verir. Yeşil rengi dururken tavayı çek.",
+    "Tarhananın acısı, ekşisi ve tuzu yapana göre değişir. Yeni aldığın tarhanada çorbayı tuzsuz pişir, ayarı sonda yap.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ve katılaşır. Kısık ateşte sıcak su ekleyip karıştırarak fokurdayana kadar ısıt."
   ]
 }

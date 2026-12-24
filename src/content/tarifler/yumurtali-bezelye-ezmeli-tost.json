@@ -1,7 +1,7 @@
 {
   "ad": "Yumurtalı bezelye ezmeli tost",
   "ozet": "Naneli bezelye ezmesi sürülmüş kızarmış ekmekte yumurta.",
-  "sure": 19,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Yumurtaları, yumurta beyazını ve karabiberi çatalla köpürene kadar çırp.",
-    "Yapışmaz tavayı orta-kısık ateşte yağla. Karışımı dök, kenarı tutunca içeri doğru topla ve kapağı kapatıp 3-4 dakika pişir. Ortasında akışkan yer kalmayınca al, iki dakika bekletip parmak kalınlığında şeritler kes.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, yumurta şeritlerini üstüne diz. Açık ya da kapalı servis et."
+    "Ezmeyi yap: {bezelye-konserve} konserve bezelyeyi süz, soğuk suyla durula, kâğıt havluyla kurula. Kâsede {yogurt} yoğurt, {kuru-nane} kuru nane, {limon-suyu} limon suyu ve {tuz:0.5} tuzla çatalla ez. Taneleri yarım yarım kalsın; yumuşak yumurtanın yanında dişe gelen şey odur.",
+    "Ekmeği kızart: 24–26 cm'lik, kapağı olan yapışmaz tavayı orta ateşte 1 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya koy, her yüzünü 2 dakika kızart, dik dayayıp beklet. Yumurta beklerken lastikleştiği için ekmek önce bitiyor.",
+    "Yumurtayı çırp: Ekmek kızarırken {yumurta} yumurtayı kır, {yumurta-beyazi} yumurta beyazını, {karabiber} karabiberi ve {tuz:1} tuzu ekle. Çatalla 30 saniye, beyaz iplik kalmayana kadar çırp. Beyaz iplik kalırsa omlette kuru, beyaz şeritler olur.",
+    "Tavaya dök: Ateşi kısık-ortaya indir, tava 1 dakika soğusun. {zeytinyagi} zeytinyağını yay, yumurtayı dök. Kenarı tutunca spatulayla ortaya doğru it, tavayı eğ; akışkan kısım boşalan yere aksın. Bunu 1 dakika boyunca üç dört kez yap.",
+    "Kapakla pişir: Kapağı kapat, 2–3 dakika tut. Üstü parlak ama akmaz olmalı, tavayı sallayınca tek parça kaymalı (71 °C). Ortada sıvı varsa kapağı kapatıp 1 dakika daha bekle; ateşi yükseltme, altı yanar, üstü çiğ kalır.",
+    "Katla ve böl: Omleti spatulayla ortadan ikiye kes. Her yarımı ekmek dilimi boyuna gelecek biçimde kendi üstüne katla, ocağı kapalı tavada 30 saniye beklet.",
+    "Tostu kur: Ezmeyi ekmeklere kalın sür, katladığın yumurtaları üstüne yerleştir. Açık tost olarak hemen ye. Kapatacaksan ikinci dilimin de ezmeli yüzünü yumurtaya getir, hafifçe bastırıp ortadan kes."
+  ],
+  "puf": [
+    "Omletin altı kahverengi ve kuru olduysa ateş yüksektir. Yumurta kısık ateşte yumuşak kalır; bir dakika uzun sürmesi sorun değildir.",
+    "Yumurta beyazını şişeden alıyorsan önce çalkala. Yumurtadan ayırıyorsan artan sarıları kapaklı kapta dolapta 1 gün tutabilirsin.",
+    "Yumurta tavaya yapışıyorsa tava ya kuru ya çiziktir. Kapağı kapatıp ocaktan al, 1 dakika bekle; buhar altını çözer.",
+    "Bu tost bekletilmez. Yalnız ezmeyi önceden yapabilirsin; dolapta kapaklı kapta 2 gün durur."
   ]
 }

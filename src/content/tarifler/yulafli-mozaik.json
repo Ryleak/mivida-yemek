@@ -1,9 +1,10 @@
 {
   "ad": "Yulaflı mozaik",
-  "ozet": "Bisküvi ve margarin olmadan, dolapta donan pasta.",
+  "ozet": "Bisküvisiz, margarinsiz kakaolu pasta. 2 saat donar.",
   "sure": 20,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -36,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Sütü ısıt, yulafın yarısının üstüne döküp 10 dakika beklet. Kalan yulafı kuru tavada 3 dakika kavur, çıtır parçalar bunlar olacak.",
-    "Muzu ez; kakao, fıstık ezmesi ve balla karıştır. Yumuşamış yulafı ekle.",
-    "Kavrulmuş yulafı ve iri kırılmış cevizi en son kat.",
-    "Streç filme alıp üçgen ya da rulo biçiminde sıkıca sar. Buzlukta 2 saat tut; bu bekleme süreye dahil değil.",
-    "Dilimlemeden önce 5 dakika dışarıda bırak. Buzlukta iki hafta durur."
+    "Zamanı ayarla: Yapması 20 dakika sürer ama dilimlenmesi için buzlukta 2 saat donması gerekir. Akşam yiyeceksen öğleden sonra hazırla. Buzlukta 25 cm uzunluğunda düz bir yer aç; eğri donan rulo düzgün kesilmez.",
+    "Yulafı kavur: 26 cm'lik tavayı orta ateşte 1 dakika ısıt, {yulaf:60} yulafı yağsız koy. 3–4 dakika durmadan karıştır; kokusu çıkıp rengi bir ton koyulaşsın. Hemen geniş bir tabağa al. Mozaiğin çıtır parçaları bunlar olacak.",
+    "Cevizi ve muzu hazırla: {ceviz} cevizi elinle 1 cm'lik parçalara böl, kavrulmuş yulafın yanına koy. {muz} muzu geniş bir kapta çatalla ez, iri topak kalmasın. {fistik-ezmesi} fıstık ezmesini ve {bal} balı muza katıp pürüzsüz olana kadar karıştır.",
+    "Sütlü yulafı pişir: Boş tavaya {sut} sütü, {yulaf:60} yulafı ve {kakao} kakaoyu koy, topakları kaşıkla ez. Orta-kısık ateşte 2–3 dakika karıştır. Kaşığı çekince tavanın dibinde iz kalan koyu bir macun olunca ocağı kapat.",
+    "Ilıt ve birleştir: Macunu tavada 5 dakika beklet, parmağını yakmayacak kadar ılısın. Muzlu karışımın içine alıp 1 dakika karıştır. En son kavrulmuş yulafı ve cevizi kat, üç dört kez çevirip bırak; çok karıştırırsan yulaf yumuşar, çıtırlığı kaybolur.",
+    "Rulo sar: Tezgâha 40 cm boyunda streç film ser. Karışımı ortasına 20 cm uzunluğunda bir şerit hâlinde dök. Filmi üstüne kapat, elinle bastırarak 5 cm kalınlığında rulo yap. Filmin iki ucunu ters yönlere burup sıkıştır; arada hava kalırsa dilim orada kırılır.",
+    "Dondur: Ruloyu düz bir tabakta buzluğa koy, 2 saat dokunma. Parmağınla bastırınca iz bırakmıyorsa kesilir. Vaktin yoksa kesme, karışımı kâselere bölüp kaşıkla ye; tadı aynı, yalnız biçimi yoktur.",
+    "Dilimle: Ruloyu çıkar, 5 dakika tezgâhta beklet. Bıçağı sıcak suya tutup kurula, 12 dilime kes ve filmi dilimlerden soy. Kişi başı iki dilim ver. Kalanı hemen buzluğa koy, muzlu macun oda sıcağında yumuşar."
+  ],
+  "puf": [
+    "Yulafın bir yarısı sütle pişip hamuru bağlar, öteki yarısı kuru kavrulup çıtır parçaları verir. İkisini karıştırırsan mozaik değil, düz bir macun olur.",
+    "Macun sıcakken cevizi ve kavrulmuş yulafı katma; buharı ikisini de yumuşatır.",
+    "Muz ne kadar olgunsa tatlı o kadar tatlı olur. Kabuğu sarı ve sertse karışım burukluk verir.",
+    "Saklama: Dilimleri aralarına yağlı kâğıt koyup kapaklı kapta buzlukta 2 hafta tut. Yemeden 5–10 dakika önce çıkar."
   ]
 }

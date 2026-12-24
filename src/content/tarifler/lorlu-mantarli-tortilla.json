@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı ince dilimle, taze soğanı kıy, kaşarı rendele.",
-    "Tavada yağla mantarı yüksek ateşte 5 dakika, suyu tamamen uçana kadar kavur. Az tuz ve kekik at, bir kaba al.",
-    "Mantarı lor, kaşar ve taze soğanla karıştır. Harcı tortillaların yarısına yay, öbür yarısını üstüne katla.",
-    "Tavayı sil, orta ateşte ısıt. İkisini yan yana koy, her yüzünü 2 dakika, çıtırlaşana kadar kızart.",
-    "1 dakika bekletip üçgen kes; hemen kesilirse lor dışarı akar."
+    "Mantarı dilimle: {mantar} mantarı nemli havluyla sil, suya sokma. 3 milim kalınlığında dilimle. Sen dilimlerken 28 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su yuvarlanınca hazırdır.",
+    "Mantarı kavur: {zeytinyagi} zeytinyağını ve mantarı tavaya koy, tek kat yay. 5–6 dakika, dakikada bir çevirerek pişir. Mantar önce suyunu salar; su bütünüyle uçup kenarlar kahverengileşince {kekik} kekiği ve {tuz:1} tuzu at. Harcın kuru kalması bu adıma bağlıdır.",
+    "Peynirleri hazırla: Mantar kavrulurken {lor} loru süzgece koyup kaşıkla bastır, suyu aksın. {kasar} kaşarı iri rendele. {taze-sogan} taze soğanın kökünü kes, beyazıyla yeşilini ince halka doğra.",
+    "Harcı karıştır: Mantarı bir kâseye al, 1 dakika dağıtarak ılıt. Loru, kaşarı, taze soğanı ve {karabiber:0.5} karabiberi ekle, çatalla karıştır. Kaşar tuzludur, tatmadan tuz ekleme.",
+    "Doldur, katla: {tortilla} tortillayı tezgâha ser. Harcı her birinin yalnız bir yarısına, kenarda bir parmak boşluk bırakarak eşit kalınlıkta yay. Boş yarıyı üstüne kapat, avcunla hafifçe bastır.",
+    "Kızart: Tavayı kâğıt havluyla sil, orta ateşe al, yağ koyma. Katlamaları düz kenarları birbirine bakacak biçimde yan yana diz. 2 dakika spatulayla ara ara bastır; altı altın rengi benekli ve sert olunca geniş spatulayla açık kenarından değil katlı kenarından çevir. Öteki yüzü de 1,5–2 dakika kızart.",
+    "Beklet, kes: Tahtaya al, 1 dakika beklet; erimiş kaşar harcı tutar, hemen kesersen lor dışarı akar. Keskin bıçakla bastırarak üçer parçaya kes. Dışı çıtırken ye; üst üste koyma, buhar yumuşatır."
+  ],
+  "puf": [
+    "Mantar tavada suyu bitmeden alınırsa tortilla içten ıslanır ve yırtılır. Tava kuruyana kadar bekle.",
+    "Ateşi yükseltme. Tortilla bir dakikada kararır, içindeki kaşar ise soğuk kalır; dışı erken kızardıysa ateşi kısıp kapağı 1 dakika ört.",
+    "İkisi tavaya birlikte sığmıyorsa tek tek kızart. İlkini tel ızgaranın üstünde tut, tabakta altı terler.",
+    "Saklama: Pişmiş katlama kapaklı kapta dolapta 1–2 gün durur. Yağsız tavada kısık ateşte, ortası da sıcak olana kadar çevirerek ısıt."
   ]
 }

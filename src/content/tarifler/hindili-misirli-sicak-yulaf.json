@@ -1,9 +1,10 @@
 {
   "ad": "Hindili mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve hindi.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Hindi göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, hindiyi üstüne ekle ve sıcak ye."
+    "Sebzeyi hazırla: Yulafa sıcak su gerekecek, su ısıtıcıyı doldurup çalıştır. {ispanak} ıspanağı bol suda iki kez yıka, kalın saplarını at, silkeleyip iki parmak eninde doğra. {misir-konserve} konserve mısırı süz ve durula. {parmesan} parmesanı ince rendele. Hepsi ocağın yanında hazır dursun; yulaf pişerken elin boş kalmayacak.",
+    "Hindiyi incelt: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Tek parça bırak ama kalınlığı 1,5 cm olsun; kalınsa bıçağı yatay tutup ikiye aç. {zeytinyagi} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla iki yüzünü ov. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hindiyi pişir: 24–28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Hindiyi koy; yağı üstünde, tavaya ayrıca koyma. 4–5 dakika oynatma, kenarı beyazlayıp altı kızarınca çevir. İkinci yüzü de 4–5 dakika pişir. Ateş ortayı geçmesin, toz biber yanar.",
+    "Yulafı aynı anda başlat: Hindiyi çevirdiğin anda küçük tencereye {yulaf} yulaf ezmesini ve {su:200} sıcak suyu koy. Orta ateşte 5 dakika, tahta kaşıkla dibini sıyırarak pişir. Lapa koyulaşıp ağır ağır fokurdamalı.",
+    "Hindiyi dinlendir: En kalın yerini kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 1–2 dakika daha tut. Tabağa al, 3 dakika beklet. Hemen dilimlersen suyu tahtaya akar, et kuru kalır.",
+    "Lapayı tamamla: Et dinlenirken mısırı ve ıspanağı lapaya kat, 1–2 dakika, yapraklar sönene kadar çevir. Tencereyi ocaktan al, parmesanı, {karabiber} karabiberi ve {tuz:0.5} tuzu karıştır. Çok koyuysa {su:50} sıcak su ekle.",
+    "Dilimle, kâseye al: Hindiyi liflerine dik yönde yarım santim kalınlığında dilimle. Lapayı kâseye yay, dilimleri üstüne yelpaze gibi diz. Tabakta biriken kırmızı suyu da gezdir ve bekletmeden ye."
+  ],
+  "puf": [
+    "Hindiyi küp değil tek parça pişirmek, yağsız etin suyunu içinde tutar. Aceleyse 2 cm'lik küp doğra; 7–8 dakikada pişer ama daha çabuk kurur.",
+    "Hindi kuruduysa ince dilimle ve lapaya karıştır. Parmesanlı lapa eti nemlendirir.",
+    "Lapa hindiden önce hazır olursa kapağını kapatıp ocaktan al. Katılaşır; yerken birkaç kaşık sıcak suyla karıştırınca açılır.",
+    "Artan hindi 3 gün, lapa 1–2 gün, ayrı kapaklı kaplarda dolapta durur. İkisini de dumanı tütene kadar ısıt."
   ]
 }

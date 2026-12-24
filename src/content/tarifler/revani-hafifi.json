@@ -1,9 +1,10 @@
 {
   "ad": "Revani hafifi",
   "ozet": "Yoğurtlu.",
-  "sure": 45,
+  "sure": 60,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "irmik",
@@ -26,16 +27,28 @@
       "miktar": 120
     },
     {
+      "urun": "aycicek-yagi",
+      "miktar": 5
+    },
+    {
       "urun": "kabartma-tozu",
       "miktar": 8
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, kare kabı yağla.",
-    "Şurup için 1 su bardağı su ve şekerin 50 gramını 5 dakika kaynat, soğumaya bırak; sıcak tatlıya soğuk şurup gider.",
-    "Yumurta ve kalan şekeri mikserle 4 dakika, köpürene kadar çırp.",
-    "Yoğurdu ekle, çırp. İrmik, un ve kabartma tozunu ekle, spatulayla karıştır.",
-    "Kaba dök, 30 dakika, üstü kızarıp kürdan temiz çıkana kadar pişir.",
-    "Fırından çıkar çıkmaz dilimle, soğuk şurubu kaşıkla gezdir. 1 saat çeksin, sonra ye."
+    "Şerbeti kaynat: Küçük bir tencereye {su:200} su ve {seker:50} şekeri koy, orta ateşte karıştırarak erit. Kaynayınca ateşi kıs, 5 dakika kapaksız kaynat. Hafifçe koyulaşır ama su gibi akar. Geniş bir kâseye dök, tezgâhta soğusun; revani pişene kadar oda sıcaklığına iner.",
+    "Fırını ve kabı hazırla: Şerbet kaynarken fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya koy. 20x20 cm'lik fırın kabının dibini ve kenarlarını {aycicek-yagi} ayçiçek yağıyla yağla. Kelepçeli kalıp kullanma, şerbet sızar.",
+    "İrmiği ıslat: Bir kapta {irmik} irmiği ve {yogurt} yoğurdu karıştır, kenarda beklet. İrmik yoğurdun suyunu çekip şişer. Kuru girerse revanide dişe gelen sert taneler kalır.",
+    "Yumurtayı köpürt: Geniş bir kapta {yumurta} yumurtayı ve {seker:70} şekeri mikserin yüksek devrinde 4 dakika çırp. Rengi açılmalı, hacmi iki katına çıkmalı. Revaniyi kabartan en çok bu köpüktür; söndürmeden hemen sonraki adıma geç.",
+    "Hamuru kat: İrmikli karışımı köpüğe ekle, spatulayla birkaç kez çevir. {un} un ile {kabartma-tozu} kabartma tozunu üstüne ele, dipten yukarı çevirerek kuru yer kalmayana kadar karıştır. Hamur koyu ama dökülebilir olmalı. Beklemeden kaba dök, irmik dibe çökmesin.",
+    "Pişir: Orta rafta 180 derecede 25–28 dakika pişir. İlk 20 dakika kapağı açma. Üstü her yerinde koyu altın rengi olmalı, kenarı kaptan ayrılmalı. Ortasına batırdığın kürdan kuru çıkmalı; hamur geliyorsa 4 dakika daha tut. Az pişen yer şerbeti çekmez, lapa olur.",
+    "Kes ve şerbetle: Revaniyi çıkarınca kabın içinde 12 kareye böl, bıçak dibe değsin. Soğuk şerbeti kepçeyle, kenardan ortaya doğru ağır ağır gezdir. Önce üstte göl gibi durur, 2–3 dakikada çekilir. Hepsini bir yere dökme, orası dağılır.",
+    "Çeksin, tabağa al: Kabın üstünü açık bırakıp tezgâhta 20 dakika beklet. Bir dilimin altına bak; dibine kadar nemliyse hazırdır. Kenarından spatulayla gir, kişi başı iki kareyi biçimini bozmadan al. Vaktin varsa dolapta 2 saat daha dinlendir, tadı oturur."
+  ],
+  "puf": [
+    "Kural şudur: tatlı sıcak, şerbet soğuk. İkisi de sıcak olursa revani hamurlaşır, ikisi de soğuksa şerbet üstte kalır.",
+    "Bu şerbet alışılmıştan az şekerlidir, o yüzden su gibi akar. Koyulaşsın diye uzun kaynatma; azalır ve revaninin dibine yetmez.",
+    "20 dakika sonra kabın dibinde şerbet duruyorsa kabı hafif eğ, birikeni kaşıkla üstüne geri dök.",
+    "Saklama: Üstü kapalı olarak dolapta 3 gün durur. Bekledikçe nemi eşitlenir, ikinci gün daha iyidir."
   ]
 }

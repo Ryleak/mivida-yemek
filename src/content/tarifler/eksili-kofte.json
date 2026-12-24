@@ -1,9 +1,10 @@
 {
   "ad": "Ekşili köfte",
   "ozet": "Terbiyeli, sulu köfte.",
-  "sure": 45,
+  "sure": 55,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka, süz. Kıyma, pirinç, maydanozun yarısı, tuz ve karabiberi 2 dakika yoğur. Fındıktan büyük toplar yap.",
-    "Patatesi ve havucu küp doğra. 1,2 litre suyu tuzla kaynat, sebzeyi ve köfteleri at.",
-    "Kısık ateşte kapağı aralık 25 dakika pişir. Bir köfteyi böl: pirinç yumuşamış, et pembeliğini kaybetmiş olmalı.",
-    "Yumurta, limon suyu ve unu pürüzsüz çırp. Tencereden 1 kepçe sıcak suyu azar azar katıp ılıt, sonra karıştırarak yemeğe dök.",
-    "Kaynatmadan 3 dakika ısıt, koyulaşınca al. Kalan maydanozla ye."
+    "Köfte harcını yoğur: {pirinc} pirinci süzgeçte yıka, süz; uzun süre suda pişeceği için ıslatmak gerekmez. {maydanoz:5} maydanozu ince kıy. {kiyma} kıymayı dolaptan çıkar; pirinç, kıyılan maydanoz, {tuz:4} tuz ve {karabiber:1} karabiberle 3 dakika yoğur. Harç ele yapışan, sıkı bir macun olunca suda dağılmaz.",
+    "Köfteleri yuvarla: Elini ıslat, harçtan küçük parçalar koparıp 2,5 cm'lik toplar yap; 45 kadar çıkar. Bir tepsiye diz, sebzeyi doğrayana kadar dolapta tut; soğuyan köfte biçimini korur. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Suyu koy, sebzeyi doğra: Geniş tencerede {su:1200} suyu {tuz:5} tuzla, kapağı kapalı, yüksek ateşe koy. O ısınırken {havuc} havucu 1 cm'lik, {patates} patatesi 2 cm'lik küp doğra. Patatesi soğuk suda tut ki kararmasın. Havuç sert olduğu için küçük kesilir ve tencereye önce girer.",
+    "Köfteleri suya bırak: Su fokurdayınca havucu at, köfteleri dolaptan alıp kaşıkla tek tek bırak. Hepsini birden dökersen birbirine yapışır. Su yeniden kaynayana kadar karıştırma; dışı tutmamış köfte kaşık değince dağılır.",
+    "Kısık ateşte pişir: Yüzeyde toplanan gri köpüğü kaşıkla al. Ateşi kısığa indir, kapağı aralık bırak, 10 dakika pişir. Süzülen patatesi ekle, 15 dakika daha pişir. Su hafifçe kıpırdamalı; fokurdarsa patates ezilir, köfte açılır.",
+    "Köfteyi kontrol et: Bir köfteyi ikiye böl. Pirinç yumuşamış, etin pembeliği tamamen gitmiş olmalı (71 °C). Patates çatalla kolay delinmeli. Pirinç diriyse 5 dakika daha tut, sonra terbiyeye geç.",
+    "Terbiyeyi ılıt: {yumurta} yumurtayı, {limon-suyu} limon suyunu ve {un} unu derin bir kapta topak kalmayana kadar çırp. Tencereden 2 kepçe sıcak yemek suyunu ip gibi akıtarak kat, bir yandan çırp. Yumurta yavaş ısındığı için pıhtılaşmaz.",
+    "Yemeği bağla: Ocağı en kısığa al. Ilıyan terbiyeyi ince ince tencereye dök, kaşığı dipte yavaşça gezdir. 3–4 dakika ısıt; su kaşığın arkasını ince bir tabaka gibi kaplayınca ve kenarda ilk küçük kabarcıklar çıkınca ocağı kapat. Kaynatma.",
+    "Dinlendir ve servis et: 3 dakika kapağı aralık beklet, bu arada biraz daha koyulaşır. Tuzuna ve ekşisine bak. {maydanoz:5} maydanozu kıyıp üstüne serp, derin tabağa köfte, sebze ve bol suyuyla koy."
+  ],
+  "puf": [
+    "Terbiye kesilirse sebebi ya soğuk terbiyenin kaynar suya dökülmesi ya da yemeğin sonradan kaynamasıdır. Pütürlendiyse suyunu ince süzgeçten geçirip köftelerin üstüne geri dök.",
+    "Koyu olduysa birkaç kaşık sıcak su kat. Sulu kaldıysa kısık ateşte 2 dakika daha karıştır, un ısındıkça koyulaştırır.",
+    "Saklama: Dolapta 2 gün durur. Isıtırken kısık ateşte karıştır, dumanı tütsün ama fokurdamasın; yoksa yumurta ayrılır."
   ]
 }

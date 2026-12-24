@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lor",
@@ -16,13 +17,25 @@
     {
       "urun": "yulaf",
       "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
     }
   ],
   "adimlar": [
-    "Lor, yumurta, yulaf ve bir tutam tuzu blenderda 30 saniye, pürüzsüz olana kadar çek.",
-    "5 dakika dinlendir; yulaf şişer, hamur koyulaşır.",
-    "Yapışmaz tavayı kısık ateşte ısıt, birkaç damla yağla sil.",
-    "Kaşıkla avuç içi büyüklüğünde yuvarlaklar dök.",
-    "Altı kızarıp üstü matlaşınca, 2-3 dakika, çevir. Öbür yüzünü 2 dakika pişir; içi tamamen pişmeli."
+    "Hamuru çek: {yulaf} yulafı blendera koy, 15 saniye çekip toz hâline getir. {lor} loru, {yumurta} yumurtayı ve {tuz:0.5} tuzu ekle. 30 saniye daha çek, kenarları kaşıkla sıyır, 10 saniye daha çalıştır. İçinde lor tanesi kalmamalı; topak kalan yer tavada yırtılır.",
+    "Hamuru dinlendir: Blenderın kabında, tezgâhta 4 dakika beklet. Yulaf suyu çeker, hamur kaşıktan ağır ağır akacak kadar koyulaşır. Kaşıktan hiç akmıyorsa {su:15} su ekleyip karıştır; koyulaşmayıp akıyorsa 2 dakika daha bekle.",
+    "Tavayı ısıt: Hamur dinlenirken 28 cm'lik yapışmaz tavayı kısık-orta ateşte 2 dakika boş ısıt. {zeytinyagi:2} zeytinyağını koy, kâğıt havluyla bütün tabana ince yay. Bir damla su hafifçe cızırdıyorsa hazırdır; su sıçrayarak uçuyorsa tava fazla sıcaktır, yarım dakika ateşten çek.",
+    "İlk partiyi dök: Her pankek için 2 yemek kaşığı hamur dök, kaşığın sırtıyla 8 cm'lik yuvarlak yap. Dört tane sığar; aralarında 2 cm boşluk bırak ki spatula girsin. 2–3 dakika dokunma. Kenarları mat ve kuru görünecek, üstünde küçük kabarcıklar açılacak.",
+    "Çevir ve pişir: Spatulayı bütünüyle altına sok, bileğinle tek harekette çevir. Altı altın rengi olmalı; açık renkse ateş çok kısıktır, bir kademe aç. Öteki yüzü 1,5–2 dakika pişir. Üstüne bastırma, lorlu hamur ezilince yoğunlaşır.",
+    "Kalanı pişir: Pişenleri tabağa al. Tavaya {zeytinyagi:1} zeytinyağını aynı kâğıt havluyla sür, kalan hamuru aynı biçimde pişir. Tava artık daha sıcak olduğu için ikinci parti yarım dakika erken kızarır, altını erken kontrol et.",
+    "İçini kontrol et: En kalın pankekin ortasına parmağınla bastır; yaylanıp geri gelmeli. Emin değilsen birini ortadan böl, içinde ıslak hamur ya da akışkan yumurta kalmamalı. Islaksa hepsini ocağı kapattığın sıcak tavada, kapak altında 1 dakika tut. Üst üste dizip sıcakken ye."
+  ],
+  "puf": [
+    "En sık hata yüksek ateştir. Lor ve yumurta çabuk kararır, içi çiğ kalır; pankek 2 dakikadan önce kahverengileşiyorsa ateşi kıs.",
+    "Pankekleri 8 cm'den büyük yapma. Bu hamur gevşektir, büyük parça çevirirken ortadan kopar. Kopan parçayı birleştirip bastır, yumurta yeniden tutturur.",
+    "Blender yoksa loru süzgeçten bastırarak geçir, yulafı elinde ufala ve çatalla çırp. Hamuru 10 dakika beklet, dokusu daha taneli olur.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Kuru tavada kısık ateşte her yüzü 1 dakika ısıt, içi dumanı tütecek kadar ısınsın."
   ]
 }

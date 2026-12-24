@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 5,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kuru üzümü sıcak suda 5 dakika yumuşat, süz.",
-    "Üzüm, yulafın yarısı, fıstık ezmesi, süt ve tarçını rondoda yapışkan bir hamur olana kadar çek.",
-    "Kalan yulafı elinle yedir. Çok yapışıyorsa bir kaşık yulaf daha, dağılıyorsa bir kaşık süt ekle.",
-    "10 top yap, hindistan cevizine bula. Yarım saat dolapta sertleşsin; bir porsiyon iki top. Bir hafta durur."
+    "Üzümü yumuşat: {kuru-uzum} kuru üzümü süzgeçte durula, sapı kalanları ayıkla. Bir kâseye al, üstüne {su:200} sıcak su dök ve 5 dakika beklet. Yumuşayan üzüm rondoda ezilip hamuru birbirine bağlar; kuru üzüm bütün kalır.",
+    "Kuruları ayır: Üzüm beklerken {yulaf:60} yulafı {tarcin} tarçınla rondoya (mutfak robotuna) koy, 10 saniye çek. {yulaf:60} yulafı da geniş bir kaba ayır. Çekilen yarısı hamuru tutar, bütün kalan yarısı ısırınca dişe gelir.",
+    "Hamuru çek: Üzümü süz, avucunda sıkıp suyunu akıt. Üzümü, {fistik-ezmesi} fıstık ezmesini ve {sut} sütü rondoya ekle. 1 dakika çek, kenarları sıyır, 30 saniye daha çek. Koyu, yapışkan ve üzüm kabuğu benekli bir macun olmalı.",
+    "Yulafı yedir: Macunu bütün yulafın üstüne al, elinle 1 dakika yoğur. 3 dakika beklet; yulaf sütü çeker, hamur sertleşir. Bir parçayı avucunda sık, çatlamadan tek parça kalıyorsa hazırdır.",
+    "Top yap: Hamuru tahtada on eş parçaya böl. Elini hafif ıslat, her parçayı önce sık, sonra iki avucunun arasında yuvarla. 3 cm çapında, yüzeyi düzgün toplar olmalı.",
+    "Rendeye bula: {hindistan-cevizi-rende} hindistan cevizi rendesini düz bir tabağa yay. Topları elin hâlâ nemliyken içinde yuvarla ve hafif bastır; kuruyan yüzeye rende tutunmaz.",
+    "Ye ya da soğut: Hemen yiyebilirsin, ortası yumuşak olur. Daha sıkı istersen kapaklı kapta dolapta 30 dakika tut. Bir porsiyon iki toptur."
+  ],
+  "puf": [
+    "Hamur ele yapışıyorsa üzüm sıkılmadan konmuştur. Kabı dolapta 10 dakika beklet; yulaf fazla suyu çeker.",
+    "Hamur çatlıyorsa 1 tatlı kaşığı süt ekle ve yoğur. Kaşıkla dökme, bir kaşığın fazlası topları cıvık yapar.",
+    "Rondon yoksa üzümü bıçakla macun gibi olana kadar kıy, her şeyi çatalla ez. Toplar daha pütürlü olur ama dağılmaz.",
+    "Saklama: İçinde süt olduğu için dışarıda bırakma. Kapaklı kapta dolapta 4 gün, dondurucuda 1 ay durur. Fıstık alerjisi olana verme."
   ]
 }

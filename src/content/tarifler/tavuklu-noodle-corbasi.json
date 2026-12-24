@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Bir tencerede 1 litre suyu dilimlenmiş zencefil, ezilmiş sarımsak ve soya sosuyla kaynat.",
-    "Tavuğu bütün koy, kısık ateşte 13 dakika pişir. En kalın yeri beyazsa çıkar, didikle.",
-    "Dilimlenmiş mantarı ve havucu suya at, 4 dakika pişir. Erişteyi ekle, 3 dakika daha tut.",
-    "Tavuğu geri koy, zencefili çıkar, tuzunu tat. Taze soğan serp."
+    "Suyu tatlandır: Orta boy tencereye {su:1000} suyu koy, yüksek ateşe al. {zencefil} zencefili kabuğuyla yıka, 3 milimetrelik dilimler kes; sonunda çıkaracağın için soymak gerekmez. {sarimsak} sarımsağı bıçağın yanıyla ez. İkisini de suya at; 5–6 dakikada kaynar.",
+    "Tavuğu incelt: Su ısınırken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama. Bıçağı tahtaya koşut tutup göğsü yatay olarak iki ince dilime ayır; kalınlığı 1,5–2 cm olsun. İnce parça ortası çiğ kalmadan, kurumadan pişer. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuğu yavaş pişir: Su kaynayınca {soya-sosu} soya sosunu ve {tuz:3} tuzu ekle, tavuğu bırak. Ateşi kıs, kapağı aralık, 9–10 dakika pişir. Su yalnız kıpırdasın; fokurdarsa göğüs sertleşir. Yüzeye çıkan köpüğü kaşıkla al.",
+    "Sebzeyi doğra: Bu sırada temiz tahtada {havuc} havucu soyup 2–3 milimetrelik halkalar kes. {mantar} mantarı nemli kâğıt havluyla sil, yarım santim dilimle. {taze-sogan} taze soğanı ayıkla, yıka, ince halka doğra, ayrı tut.",
+    "Tavuğu kontrol et: Bir dilimi en kalın yerinden kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tabağa al, 2 dakika beklet; suyu ete geri çekilir. İki çatalla kalın liflere ayır.",
+    "Sebzeyi haşla: Zencefil dilimlerini kaşıkla çıkar. Ateşi ortaya aç, havucu ve mantarı at, 4 dakika kaynat. Havuç çatalla delinsin ama ısırınca diri kalsın. Mantar suyunu bırakır, çorbanın rengini koyulaştırır.",
+    "Erişteyi pişir: {pirinc-eriste} pirinç eriştesini kır ya da olduğu gibi suya bastır, hemen karıştır. İnce olan 3 dakikada, yassı ve kalın olan 5–6 dakikada yumuşar; paketine bak. Bir tel tat, ortasında beyaz sert nokta kalmayınca olmuştur.",
+    "Birleştir ve sun: Tavuğu tencereye geri koy, 1 dakika ısıt, ocağı kapat. Tadına bak; tuzu eksikse bir tutam at. Erişteyi maşayla iki derin kâseye böl, üstüne tavuğu ve sebzeyi koy, suyunu dök, taze soğanı serp. Hemen ye, erişte suyu hızla çeker."
+  ],
+  "puf": [
+    "Erişte bekledikçe şişer ve çorba kurur. Hepsini bir öğünde yemeyeceksen erişteyi ayrı haşla, yerken kâseye koy.",
+    "Soya sosu tuzludur, markadan markaya değişir. Tuzun son ayarını hep en sonda, tadarak yap.",
+    "Erişte topak olduysa 1 kaşık sıcak çorba suyu dök, maşayla açarak ayır. Kaşıkla karıştırırsan kopar.",
+    "Saklama: Eriştesiz hâliyle kapaklı kapta dolapta 3 gün durur. Kaynama noktasına kadar ısıt, taze erişte ekle."
   ]
 }

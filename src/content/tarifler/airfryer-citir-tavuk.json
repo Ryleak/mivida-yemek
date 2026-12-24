@@ -4,6 +4,8 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 2,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Tavuğu kâğıt havluyla kurula, parmak kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Yumurtayı bir tutam tuz ve karabiberle derin tabakta çırp.",
-    "Yulafı elinle ya da robotta kabaca ez, galeta unuyla başka bir tabakta karıştır.",
-    "Şeritleri önce yumurtaya, sonra kırıntıya batır; bastırarak yapıştır.",
-    "Airfryer'ı 195 derecede 3 dakika ısıt. Şeritleri tek sıra diz, üstlerine yağı fırçayla sür.",
-    "14 dakika pişir, yarısında çevir. En kalın parçayı kes: içi bembeyaz olmalı, pembelik kalmamalı."
+    "Kırıntıyı hazırla: {yulaf} yulafı avucunda ovarak ya da robotta 3–4 kısa çalıştırmayla kabaca ez; un gibi olmasın, iri kırıntı çıtır kalır. Geniş, düz bir tabakta {galeta-unu} galeta unu ve {tuz:1} tuzla karıştır, tabağa yay.",
+    "Yumurtayı çırp: Derin bir tabağa {yumurta} yumurtayı kır, {tuz:2} tuz ve {karabiber:1} karabiber ekle. Çatalla 20 saniye, beyazı uzayıp sarkmayana kadar çırp; topak duran beyaz tavuğa tutunmaz, kırıntı orada açık kalır.",
+    "Tavuğu şerit kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla çok iyi kurula. Uzunlamasına, parmak kalınlığında, yani 2 cm eninde şeritler kes. Yumurta ıslak ete tutunmaz, kaplama pişerken soyulur; bu yüzden kestiğin yüzleri de bir kez bastırarak kurula.",
+    "Kapla: Bir elini yumurtaya, öteki elini kırıntıya ayır, parmakların hamurlanmaz. Şeridi yumurtaya batır, fazlası damlasın. Kırıntıya yatır, üstüne kırıntı at ve avucunla bastır; dört yanı kapansın. Biten şeritleri tabağa tek sıra diz. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Airfryer'ı ısıt: Son şeritleri kaplarken airfryer'ı boş olarak 195 derecede 3 dakika çalıştır. Kaplanan tavuk bu sırada tabakta dursun; yumurta kırıntıyı ıslatıp yapıştırır.",
+    "Diz, yağla: Şeritleri sepete aralarında yarım santim kalacak biçimde diz. {zeytinyagi} zeytinyağını fırçayla, sürtmeden dokundurarak üstlerine sür. Yağ değmeyen galeta unu kızarmaz, beyaz ve tozlu kalır. Sığmıyorsa iki seferde pişir.",
+    "Pişir: 195 derecede 7 dakika pişir. Şeritleri ince maşayla ya da spatulayla altından kaldırarak çevir, 4–5 dakika daha pişir. Kaplama her yanda altın rengi olmalı, dokununca sert ve kuru gelmeli.",
+    "Kontrol et, beklet: En kalın şeridi ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tabak yerine tel ızgaraya ya da kâğıt havluya tek sıra al ve 2 dakika beklet; düz tabakta altı buğulanıp yumuşar. Üst üste koymadan sun."
   ],
-  "alet": "airfryer",
-  "bulasik": 2
+  "puf": [
+    "Kaplama dökülüyorsa ya tavuk ıslaktı ya erken çevrildi. İlk 7 dakikada sepeti oynatma, kabuk o sürede sertleşir.",
+    "Üstünde beyaz kuru yer kaldıysa oraya bir damla yağ dokundur, 200 derecede 1–2 dakika daha tut.",
+    "Kaplanmış çiğ şeritleri tepside tek sıra dondurabilirsin. Çözdürmeden 190 derecede 15–16 dakika pişir, ortasını yine kesip kontrol et.",
+    "Saklama: Pişmişi kapaklı kapta dolapta 3 gün durur. Airfryer'da 180 derecede 4–5 dakikada yeniden çıtırlaşır; mikrodalgada kabuğu hamurlaşır."
+  ]
 }

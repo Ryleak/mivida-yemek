@@ -29,9 +29,16 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Kavurmanın donmuş yağını sıyır, eti lifine göre didikle.",
-    "Domatesi ve biberi ince dilimle. Kaşarı rendele.",
-    "Bazlamaların üstüne önce kaşarın yarısını, sonra kavurmayı, domatesi ve biberi diz. Kalan kaşarı serp.",
-    "8-9 dakika, kenarlar çıtır, kavurma sıcacık olana kadar pişir. Kavurma tuzludur, tuz ekleme."
+    "Fırını ızgaraya al: Orta rafa boş tepsiyi koy, fırını ızgara ayarına (yalnız üst ısıtıcı) al, 240 dereceye getir. Üst ısıtıcı 6–7 dakikada kızarır; fırının içinin tam ısınmasını bekleme. Sıcak tepsi bazlamanın altını, üst ısıtıcı peyniri kızartır. Izgara ayarın yoksa alt-üst 230 dereceyi tam ısıt; ısınması 10–12 dakika sürer, yemek 22 dakikayı bulur.",
+    "Kavurmayı didikle: {kavurma} kavurmayı dolaptan çıkar, etin çevresindeki beyaz donmuş yağı bıçağın sırtıyla sıyır. Eti lifleri boyunca 1–2 cm'lik parçalara ayır. İnce parça bu kısa sürede ortasına kadar ısınır; yağın fazlası bazlamayı ıslatır.",
+    "Sebzeyi ve kaşarı hazırla: {domates} domatesi 3–4 mm kalınlığında dilimle, çekirdekli suyunu parmağınla sıyır, dilimleri kâğıt havluyla kurula. {kapya-biber} kapya biberi çekirdeğinden ayır, ince halka kes. {kasar} kaşarı rendele.",
+    "Bazlamayı kur: {bazlama} bazlamayı tahtaya koy, kaşarın yarısını üstlerine yay. Eriyen kaşar yapıştırıcı olur, et kaymaz. Kavurmayı kenara kadar dağıt, domatesi ve biberi diz, kalan kaşarı serp. Kavurma ve kaşar tuzludur, tuz atma; {karabiber:0.5} karabiber yeter.",
+    "Kızart: Bazlamaları geniş spatulayla sıcak tepsiye kaydır. Orta rafta 6–7 dakika pişir; ızgarasız fırında 8–9 dakika ver. Kaşar köpürüp yer yer kızarmalı, kenarlar kıtırlaşmalı. Izgara çabuk yakar, son 2 dakika başından ayrılma.",
+    "Kontrol et, tabağa al: Ortadaki bir et parçasını tat; dumanı tütecek kadar sıcak olmalı. Soğuksa tepsiyi bir alt rafa indir, 2 dakika daha tut. Bazlamaları tahtada 1 dakika dinlendir, kaşar kaymasın, dörde bölüp tabaklara al."
+  ],
+  "puf": [
+    "Üstü kızardı ama altı yumuşaksa bazlamayı kuru, sıcak tavada 1 dakika tut.",
+    "Sıyırdığın kavurma yağını atma. Kapaklı küçük bir kapta dolapta 2 hafta durur, sebze kavururken bir tatlı kaşığı yeter.",
+    "Domatesi kurulamazsan suyu bazlamanın ortasına çöker. En sık hata budur."
   ]
 }

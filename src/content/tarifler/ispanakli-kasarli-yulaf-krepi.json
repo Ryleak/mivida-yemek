@@ -1,7 +1,7 @@
 {
   "ad": "Ispanaklı kaşarlı yulaf krepi",
   "ozet": "Tuzlu, kalın, unsuz bir kahvaltı.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıka, iyice kurula, ince kıy. Kaşarı rendele, domatesi dilimle.",
-    "Yulafı, sütü ve yumurtayı pürüzsüz olana kadar blenderdan geçir. Ispanağı kat, az tuzla, 5 dakika beklet; yulaf suyu çeker.",
-    "Yapışmaz tavayı orta ateşte ısıt, yağın yarısını sür. Karışımın yarısını dök, yay, 3 dakika pişir; üstü ıslak görünmesin.",
-    "Çevir, kaşarın yarısını bir yanına koy, katla, 2 dakika daha tut. İkinci krepi kalan yağla aynı biçimde yap.",
-    "İçi akışkan kalmamalı. Domatesle sıcak ye."
+    "Ispanağı hazırla: {ispanak} ıspanağın kalın saplarını kopar, yaprakları bol soğuk suda iki kez çalkala, kaldırarak al ki kum dipte kalsın. Süzgeçte silkele, temiz bezle bastırarak kurula, ince ince kıy. Çiğ girecek; ıslak ya da iri yaprak krepi yırtar.",
+    "Hamuru çek: {yulaf} yulafı blenderda 15 saniye çekip toz yap. {sut} sütü, {yumurta} yumurtayı ve {tuz:1} tuzu ekle, 30 saniye daha çek. Pürüzsüz hamuru bir kâseye boşalt, ıspanağı kaşıkla kat. Ispanağı blendera atma; hamur yeşerir, yaprağın dokusu kaybolur.",
+    "Dinlendir, içini hazırla: Hamuru tezgâhta 5 dakika beklet. Yulaf sıvıyı çeker, hamur kaşıktan ağır ağır düşer. Bu arada {kasar} kaşarı iri rendele, ikiye ayır. {domates} domatesi yıka, yarım santim kalınlığında dilimle, iki tabağa paylaştır.",
+    "Tavayı ısıt: 24–26 cm'lik kapaklı yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, kâğıt havluyla tabana yay. Bir damla hamur yavaşça cızırdayıp tutuyorsa hazırdır.",
+    "İlk krepi pişir: Hamuru karıştır, yarısını ortaya dök, kaşığın sırtıyla yarım santim kalınlığında yay. Ateşi orta-kısığa indir, 3–4 dakika dokunma. Kenarı kuruyup kalkacak, üstünün parlaklığı gidecek. Ortası hâlâ ıslaksa kapağı 30 saniye kapat.",
+    "Çevir ve doldur: Geniş spatulayı ortasına kadar sok, tek harekette çevir. Kaşarın bir payını krepin yarısına yay, boş yarıyı üstüne kapat, spatulayla hafifçe bastır. Kapağı kapat, kısık ateşte 2 dakika tut; kaşar eriyip kenardan görünsün.",
+    "İçine bak: Katlı krepin kenarını arala. Hamur mat ve toplu, kaşar akışkan olmalı; ıslak hamur ya da parlak yumurta görürsen kapağı kapatıp 1 dakika daha pişir. Tabağa, domatesin yanına al.",
+    "İkinciyi yap ve sun: Tavadaki kaşar kalıntısını kâğıt havluyla sil, {zeytinyagi:3} zeytinyağını yay. Kalan hamuru ve kaşarı aynı biçimde pişir; koyulaştıysa bir kaşık su kat. {karabiber:0.5} karabiberi domateslerin üstüne serp. Krepleri ikiye kes, kaşar sıcakken ye."
+  ],
+  "puf": [
+    "Bu krep incelmez, omlete yakın kalınlıktadır. Yüksek ateşte altı kararır, ıspanağın çevresi çiğ kalır; orta-kısığın üstüne çıkma.",
+    "Çevirmekten çekiniyorsan krepi tabağa kaydır, tavayı üstüne kapat, birlikte çevir. Kalın hamur tabakta dağılmaz.",
+    "Kaşar tuzludur, hamurun tuzunu artırma. Pişince tuzsuz geldiyse bir tutamı domateslerin üstüne serp.",
+    "Saklama: Hamur ıspanaksız olarak kapaklı kapta dolapta bir gece durur. Pişen krepi ertesi gün kuru tavada, kapak altında kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

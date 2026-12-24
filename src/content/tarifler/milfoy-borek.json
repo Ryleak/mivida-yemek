@@ -1,9 +1,10 @@
 {
   "ad": "Milföy börek",
   "ozet": "Hazır hamurla.",
-  "sure": 30,
+  "sure": 35,
   "porsiyon": 6,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "milfoy",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Milföyü buzdolabında ya da oda sıcaklığında 15 dakika çözdür; tamamen yumuşarsa yapışır.",
-    "Fırını 200 dereceye ısıt, tepsiye pişirme kâğıdı ser.",
-    "Peyniri çatalla ez, ince kıyılmış maydanozla karıştır. Yumurtayı çırp, 1 kaşığını peynire kat, kalanı ayır.",
-    "Her kareye bir kaşık peynir koy, üçgen katla, kenarları çatalla bastırıp kapat.",
-    "Üstlerine ayırdığın yumurtayı fırçayla sür.",
-    "18-20 dakika, kabarıp altın rengi olana kadar pişir. İlk 15 dakika fırın kapağını açma, söner."
+    "Milföyü çözdür: {milfoy} milföyü (8 kare) dondurucudan çıkar. Kareleri birbirine değmeden kâğıdın üstüne yay, tezgâhta 10 dakika beklet. Katlayınca çatlamayacak kadar esnemeli ama eline soğuk gelmeli. Isınıp gevşerse yağı erir, katları ayrılmaz.",
+    "Fırını ısıt: Hamur çözülürken fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. Tepsiye pişirme kâğıdı ser. Milföy tam ısınmış fırına girmeli; ılık fırında yağı akar, kabarmaz.",
+    "Harcı hazırla: {beyaz-peynir} beyaz peyniri çatalla, iri parça kalmayana kadar ez. Peynir suluysa önce kâğıt havluyla bastır. {maydanoz} maydanozu yıka, kurula, kalın saplarını at, ince kıy ve peynire kat. {yumurta} yumurtayı ayrı bir kâsede çırp, 1 yemek kaşığını peynire karıştır, kalanını ayır. Tuz ekleme, peynirin tuzu yeter.",
+    "Hamuru doldur: Harcı 8 eşit parçaya böl, her karenin ortasına bir kaşık koy. Kenarlarda 1,5 cm boşluk bırak; harç kenara taşarsa hamur kapanmaz. Bu boşluğa ayırdığın yumurtadan fırçayla ince bir çizgi sür, yapıştırıcı odur.",
+    "Katla ve kapat: Kareyi köşeden köşeye üçgen katla. Önce parmağınla harcın çevresine bastırıp havasını çıkar, sonra kenarları çatalın ucuyla sıkıca ez. Börekleri tepsiye 3 cm aralıkla diz, pişerken kabarırlar.",
+    "Üstünü sür: Kalan yumurtayı fırçayla yalnız üst yüzlere, ince sür. Yanlardaki kesik katlara akıtma; yumurta katları birbirine yapıştırır, orası kabarmaz. Her böreğin tepesine bıçak ucuyla küçük bir delik aç, buhar oradan çıksın.",
+    "Pişir: Orta rafta 200 derecede 18–20 dakika pişir. İlk 15 dakika kapağı açma, kabaran katlar söner. Üstü koyu altın rengi olmalı. Birini spatulayla kaldır, altı da kızarmış ve kuru olmalı; solgunsa tepsiyi alt rafa indir, 3 dakika daha tut.",
+    "Beklet, tabağa al: Börekleri tel ızgaraya ya da kâğıt havluya al, 3 dakika beklet. İçindeki peynir çok sıcaktır, ağzını yakar; bu sürede altı da nemini atar. Tabağa üst üste koymadan diz."
+  ],
+  "puf": [
+    "Hamur elinde yumuşayıp yapışmaya başladıysa üstüne bir şey serpme. Börekleri tepsisiyle 5–10 dakika dolaba koy, yağı sertleşsin, sonra fırına ver.",
+    "Fırında ağzı açılıp peyniri akan börek ya fazla doldurulmuş ya da çatalla az bastırılmıştır. Kare başına bir dolu yemek kaşığından çok koyma.",
+    "Pişirmeden dondurabilirsin: tepside dondur, sonra poşete al. Çözdürmeden 200 derecede 24–26 dakika pişir.",
+    "Saklama: Pişen börek dolapta 2 gün durur. 180 derece fırında 5–6 dakikada yeniden çıtırlaşır, mikrodalgada yumuşar."
   ]
 }

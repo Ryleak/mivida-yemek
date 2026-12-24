@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı ıspanak",
   "ozet": "Yoğurtla.",
-  "sure": 30,
+  "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "ispanak",
@@ -28,14 +29,25 @@
     {
       "urun": "yogurt",
       "miktar": 150
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
     }
   ],
   "adimlar": [
-    "Ispanağı yıka, iri doğra. Soğanı ince doğra. Pirinci yıka.",
-    "Tencerede kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Ispanağı ekle; çok gelir ama 2 dakikada söner. Pirinci, tuzu ve yarım su bardağı sıcak suyu ekle.",
-    "Kapağı kapat, kısık ateşte 15 dakika, pirinç yumuşayana kadar pişir.",
-    "Üstüne sarımsaklı yoğurt koyarak ye."
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini kes, sararan yaprakları ayır. Büyük bir kaba bol soğuk su doldur, ıspanağı bastırıp çalkala, elinle yukarı alarak başka kaba geçir. Suyu dök, dipte kum kalmayana kadar 3 kez tekrarla. Süz, üç parmak eninde doğra.",
+    "Kalanları hazırla: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {pirinc} pirinci süzgeçte yıka, süz; ıslatman gerekmez, ıspanağın buharında yumuşar. {yogurt} yoğurdu ve {sarimsak} sarımsağı çıkar, sarımsağı ezip {tuz:1} tuzla yoğurda çırp. Oda sıcaklığında bekleyen yoğurt yemeği soğutmaz.",
+    "Kıymayı kavur: Geniş, derin tencereyi orta-yüksek ateşte 2 dakika ısıt. {kiyma} kıymayı dolaptan o anda alıp yağ koymadan ekle; kendi yağı yeter. Kaşıkla ufalayarak 6–7 dakika çevir. Suyu uçup cızırdamaya başlayınca ve pembelik kalmayınca tamamdır (71 °C).",
+    "Soğanı ve salçayı kat: Ateşi ortaya indir, soğanı ekle, 3–4 dakika yumuşat. {domates-salcasi} domates salçasını koy, 1 dakika, rengi koyulaşana kadar ez. Pirinci serp, bir kez çevir. Pirinç altta, sıvıya değecek yerde kalmalı.",
+    "Ispanağı söndür: Ispanağı üç seferde ekle. Her seferden sonra kapağı 1 dakika kapat, sönünce alt üst edip yenisini koy. Tencere dolu görünür ama 3–4 dakikada dörtte birine iner.",
+    "Kısık ateşte pişir: {tuz:4} tuzu, {karabiber:1} karabiberi ve {su:100} sıcak suyu ekle. Kaynayınca kapağı kapat, kısık ateşte 15 dakika pişir. Ispanak da su salar, baştan çok su koyma. 10. dakikada bak; dip kuruduysa 2–3 kaşık sıcak su kat.",
+    "Kontrol et: Bir pirinç tanesini parmağınla ez; ortasında beyaz nokta kalmamalı. Ispanak yumuşak ama yeşil olmalı. Fazla sulandıysa kapağı açıp 2 dakika kaynat, tuzuna bak.",
+    "Dinlendir, yoğurtla: Ocağı kapat, kapağı kapalı 3 dakika beklet; pirinç kalan suyu toplar. Tabağa al, sarımsaklı yoğurdu üstüne gezdir."
+  ],
+  "puf": [
+    "Dişe kum gelmesinin nedeni ıspanağı süzgeçte yıkamaktır; kum yaprakta kalır. Kabın dibine çökmesi için ıspanağı sudan hep yukarı al.",
+    "Yoğurdu tencereye karıştırma, kaynar yemekte kesilir. Herkes kendi tabağına koysun.",
+    "Saklama: Hızla soğut, 2 saat içinde dolaba koy, 1–2 gün içinde ye. Yoğurtsuz sakla, yalnız yiyeceğin kadarını bir kez ısıt."
   ]
 }

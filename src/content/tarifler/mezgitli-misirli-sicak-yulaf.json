@@ -1,9 +1,10 @@
 {
   "ad": "Mezgitli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve mezgit.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, mezgidi üstüne ekle ve sıcak ye."
+    "Mezgidi çöz ve kes: {mezgit} mezgit filetosu donuksa geceden dolapta, bir tabakta çöz. Pişireceğin zaman çıkar, yıkama. Orta çizgideki kılçıkları parmağınla bulup cımbızla çek. Kâğıt havlularla sıkmadan bastırarak kurula. 5 cm'lik parçalara böl; bütün mezgit çevrilirken dağılır, küçük parça spatulaya sığar.",
+    "Sebzeyi hazırla: Balığı üstü örtülü dolaba koy; elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka. Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {ispanak} ıspanağı bol suda iki kez yıkayıp silkele, iki parmak eninde doğra. {misir-konserve} konserve mısırı süzüp durula, {parmesan} parmesanı rendele.",
+    "Lapayı pişir: Küçük tencerede {yulaf} yulaf ezmesini {su:200} sıcak suyla orta ateşe koy. 5 dakika, dibi tutmasın diye karıştırarak pişir. Koyulaşınca mısırı ve ıspanağı kat, 1–2 dakika daha çevir; ıspanak sönüp lapaya karışmalı.",
+    "Lapayı kapat: Ocağı söndür, parmesanı ve {karabiber:1} karabiberi ekleyip eriyene kadar karıştır. Kapağını ört, sıcak ocağın üstünde beklesin. Mezgidin tadı hafiftir, lapanın karabiberi ona destek olur.",
+    "Mezgidi tavaya koy: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy, 30 saniye bekle. Parçaları bir kez daha kurula, {tuz:1.5} tuz ve {karabiber:1} karabiber serp, aralıklı diz. 3 dakika oynatma; altı açık altın rengi olur.",
+    "Çevir ve bitir: Her parçanın altına spatulayı tam sok, tek hareketle çevir. 2 dakika daha pişir. En kalın parçaya çatal batır; içi bembeyaz ve mat olmalı, yaprak yaprak ayrılmalı (63 °C). Camsı yer varsa kapağı kapatıp 1 dakika daha tut.",
+    "Kâseye al: Tavayı ocaktan çek, {limon-suyu} limon suyunu parçaların üstüne gezdir. Lapayı karıştır, katıysa {su:50} sıcak suyla aç, kâseye yay. Balığı spatulayla kızaran yüzü üste gelecek biçimde yerleştir, tavadaki limonlu yağı üstüne akıt."
+  ],
+  "puf": [
+    "Mezgit yağsızdır, tavada unutulan 2 dakika onu lif lif kurutur. İnce kuyruk parçalarını ötekilerden 1 dakika önce al.",
+    "Parçalar tavaya yapıştıysa altı henüz kızarmamıştır ya da ıslak girmiştir. 1 dakika bekle, sonra spatulayı kenardan ince ince sok.",
+    "Çözülen mezgitten çok su çıkar. İlk havlu sırılsıklam olduysa ikincisini kullan; bu adımı atlarsan balık kızarmaz, buharda pişer.",
+    "Artan balık ve lapa ayrı kapaklı kaplarda dolapta 1 gün durur. Çözülmüş çiğ mezgidi yeniden dondurma, pişirip sakla."
   ]
 }

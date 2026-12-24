@@ -1,9 +1,10 @@
 {
   "ad": "Yeşil mercimekli semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve yeşil mercimek.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Haşlanmış yeşil mercimeği süz, soğuk suyla durula ve kurumaya bırak. Kendin haşladıysan dağılmadan, diri bırak.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Mercimeği üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Suyu kaynat, makarnayı at: {su:600} suyu ısıtıcıda kaynatıp tencereye dök, {tuz:6} tuzu ekle, yüksek ateşte fokurdat. {tam-bugday-makarna} tam buğday makarnayı at ve bir dakika karıştır. Ateşi orta-yükseğe al, kapaksız, paketteki süre kadar pişir; bu, 9–10 dakika demektir.",
+    "Mercimeği durula: {haslanmis-mercimek} haşlanmış yeşil mercimeği süzgeçte, akan su berraklaşana kadar durula. Koyu suyu kalırsa yoğurdu gri yapar. Süzgeci silkele, altını kâğıt havluya oturtup 2 dakika beklet. Kuru mercimek kullanacaksan önceden 25–30 dakika haşlayıp soğutman gerekir.",
+    "Mercimeği tatlandır: Mercimeği bir kaba al; {zeytinyagi} zeytinyağı, {limon-suyu} limon suyu, {kimyon} kimyon ve {tuz:0.5} tuzu gezdir. Kaşıkla ezmeden, kabı sallayarak karıştır. Makarna pişene kadar tezgâhta dursun, tane limonu çeker.",
+    "Semizotunu ayıkla: {semizotu} semizotunun yapraklarını ve ince dallarını kopar, kalın gövdesini at. Bol soğuk suda iki üç su değiştirerek yıka; kum yaprak diplerinde saklanır, parmağınla ovala. Kâğıt havluya yayıp kurula.",
+    "Yoğurtlu tabanı kur: {domates} domatesi 1 cm'lik küp doğra. Geniş kapta {yogurt} yoğurdu, elinle kopardığın {feslegen} fesleğeni ve {tuz:0.5} tuzu pürüzsüz olana kadar çırp.",
+    "Makarnayı serinlet: Bir tane ısır; ortasında sert çekirdek yoksa süz. Soğuk suyun altında yarım dakika çevir, elini soktuğunda serin gelsin. Suyunu silkeleyerek akıt.",
+    "Kat kat topla: Makarnayı yoğurda bula, domatesi ve semizotunu ekleyip iki kez çevir, çukur tabağa yay. Mercimeği limonlu yağıyla üstüne dök, karıştırmadan sofraya getir. Mercimek üstte kalınca yoğurt beyaz, taneler de diri kalır; çatalla dipten alarak ye."
+  ],
+  "puf": [
+    "Mercimek ezik çıktıysa makarnanın üstüne koyma, yoğurdun içine karıştır. Sos koyulaşır, tabak bulanık görünür ama tadı iyidir.",
+    "Bu tabağın tuzu üç yerden gelir: makarna suyu, mercimek ve yoğurt. Konserve tuzluysa mercimeğe tuz koyma.",
+    "Kimyonu çiğ kokuyor bulursan zeytinyağıyla küçük tavada kısık ateşte 20 saniye ısıt, sonra mercimeğe dök.",
+    "Saklama: Limonlu mercimek tek başına kapaklı kapta dolapta 3 gün durur ve ikinci gün daha lezzetlidir. Yoğurtlu makarnayı o gün bitir."
   ]
 }

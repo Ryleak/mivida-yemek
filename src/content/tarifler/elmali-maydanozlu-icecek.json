@@ -1,9 +1,10 @@
 {
   "ad": "Elmalı maydanozlu içecek",
   "ozet": "Yeşil, ekşi ve posalı.",
-  "sure": 5,
+  "sure": 7,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -28,9 +29,17 @@
     }
   ],
   "adimlar": [
-    "Elmanın çekirdeğini çıkar, kabuğuyla doğra. Salatalığı iri kes, maydanozun kalın saplarını ayır.",
-    "Önce maydanozu suyla blenderda çek, yaprak parçası kalmasın.",
-    "Elma ve salatalığı ekle, bir dakika çalıştır. Süzme, lifi posasında.",
-    "Limon suyunu karıştırıp hemen iç. Kan sulandırıcı kullanıyorsan maydanoz miktarını artırmadan önce hekimine sor."
+    "Maydanozu ayıkla: {maydanoz} maydanozu saplarından tutup derin bir kap soğuk suda çalkala, suyu değiştirip bir kez daha yinele. Alttaki kalın, sert sapları kes at. Yaprağa yakın ince saplar kalsın, kokunun çoğu oradadır.",
+    "Salatalığı kes: {salatalik} salatalığı yıka, iki ucunu kes, ucundan bir parça tat. Acıysa o uçtan 2 cm daha kes ve kabuğunu soy. Acı değilse kabuğuyla 2 cm'lik halkalara böl.",
+    "Elmayı doğra: {elma} elmayı yıka, kabuğunu soyma; lifin önemli bir bölümü oradadır. Dörde böl, çekirdek yatağını çıkar, 2 cm'lik parçalara doğra. İri parça bıçağın altında sıkışır.",
+    "Önce yeşili çek: {su} soğuk suyu, maydanozu ve salatalığı blendera koy. Kapağı kapat, yüksek devirde 40 saniye çalıştır. Maydanoz elmadan önce girer; elma karışımı koyulaştırınca yapraklar bıçaktan kaçar. Su yemyeşil olmalı, yaprak görünmemeli.",
+    "Elmayı ekle: Elmayı ve {limon-suyu} limon suyunu at, 1 dakika daha çalıştır. Limon hem ekşiliğini verir hem elmanın kararmasını yavaşlatır. Kaşıkla bak; dişe gelen parça varsa 20 saniye daha çek.",
+    "Süzmeden iç: Uzun bir bardağa dök. Posasını süzme, tok tutan odur. Koyu gelirse 1–2 yemek kaşığı soğuk suyla karıştır. Üstte toplanan köpüğü kaşıkla içine yedir ve hemen iç; bekledikçe yeşili kahveye döner."
+  ],
+  "puf": [
+    "Elma ekşi cinstense limon suyunun yarısını koy, tat, sonra kalanını ekle. Tatlı kırmızı elmada tamamı iyi gelir.",
+    "Soğukluğu malzemeyle ver: elmayı, salatalığı ve suyu önceden dolapta tut. Buz eridikçe içeceği sulandırır.",
+    "Kan sulandırıcı ilaç kullanıyorsan bunu her gün içmeden önce hekimine sor. Maydanozdaki K vitamini bazı ilaçların etkisini azaltabilir.",
+    "Saklama: Ağzına kadar dolu, kapaklı şişede dolapta en çok 1 gün durur. Posası dibe çöker; çalkalayıp iç."
   ]
 }

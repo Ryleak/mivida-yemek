@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -43,10 +44,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 230 dereceye ısıt. Patlıcanı 1,5 santimlik küp doğra, zeytinyağı ve tuzla karıştır, geniş tepsiye tek kat yay.",
-    "12 dakika pişir. O sırada nohudu süz, durula, kurula.",
-    "Nohudu tepsiye ekle, karıştır. 8 dakika daha, patlıcan kızarıp içi yumuşayana kadar pişir.",
-    "Tahini limon suyu, 2 kaşık su ve az tuzla akışkan olana kadar çırp. Domatesi böl, soğanı ince dilimle, maydanozu kıy.",
-    "Tepsiyi 3 dakika soğut. Hepsini karıştır, tahin sosunu ve nar ekşisini gezdir."
+    "Tepsiyle birlikte ısıt: Geniş, boş tepsiyi orta rafa koy, fırını alt-üst 230 dereceye ayarla (fanlıda 210), 10 dakika ısıt. Patlıcan kızgın tepsiye değince hemen kızarmaya başlar, yağı içine çekmez. Pişirme kâğıdı serme, çoğu kâğıt 220 derecenin üstüne dayanmaz.",
+    "Patlıcanı doğra: {patlican} patlıcanı yıka, kurula, sapını kes, kabuğunu soyma. 1,5 cm'lik küp doğra; kabuk küpü bir arada tutar. Tuzlu suda bekletmen gerekmez. Fırına girmeden hemen önce geniş kapta {zeytinyagi} zeytinyağı ve {tuz:2} tuzla çabucak karıştır.",
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süzgeçte soğuk suyla durula, silkele. Kâğıt havluya yay, üstüne de havlu bastırıp yuvarla. Islak nohut tepside patlıcanı buğular.",
+    "Patlıcanı kızart: Kızgın tepsiyi eldivenle çıkarıp ocağın üstüne koy. Patlıcanı üstüne dök, cızırdamalı; spatulayla tek kat yay. Orta rafta 10 dakika pişir. Alt yüzleri kahverengileşmeli, hacmi azalmalı.",
+    "Nohudu ekle: Tepsiyi çek, patlıcanı spatulayla çevir, nohudu aralarına yay. 7 dakika daha pişir. Bir küpü çatalla ez; içi krem gibi dağılmalı. Süngerimsi ve beyaz kaldıysa 3 dakika daha tut, az pişmiş patlıcan acı ve lastik gibidir.",
+    "Tahin sosunu çırp: Tepsi fırındayken geniş salata kabında {tahin} tahini ve {limon-suyu} limon suyunu çatalla karıştır; önce koyulaşıp topaklanır, bu doğaldır. {su:30} soğuk suyu azar azar ekleyip çırp, kaşıktan akan açık renkli bir sos olsun. {tuz:1} tuz at.",
+    "Sebzeyi hazırla: {cherry-domates} cherry domatesleri yıka, ikiye böl. {kirmizi-sogan} kırmızı soğanı kâğıt inceliğinde yarım ay kes. {maydanoz} maydanozun kalın saplarını at, kalanını iri kıy.",
+    "Karıştır, ye: Tepsiyi çıkar, 3 dakika soğut; kaynar patlıcan domatesi haşlar. Domates, soğan ve maydanozla birlikte sosun üstüne al, kaşığı dipten geçirerek üç dört kez çevir, patlıcanı ezme. {nar-eksisi} nar ekşisini üstüne gezdir, ılıkken ye."
+  ],
+  "puf": [
+    "Patlıcan yağı sünger gibi emer. Yağı üstünden gezdirmek yerine kapta, kesmeyi bitirir bitirmez karıştırırsan bütün küplere aynı miktarda bulaşır.",
+    "Sos topak kaldıysa su azdır; bir kaşık soğuk su daha ekleyip çırp. Fazla aktıysa bir dakika beklet, tahin koyulaşır.",
+    "Nar ekşisini sosa karıştırma, rengi griye döner. En üste gezdirince tatlı ekşi tadı da ayrı gelir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur ama domates sulanır. Bekleteceksen domatesi ve maydanozu yiyeceğin gün kat."
   ]
 }

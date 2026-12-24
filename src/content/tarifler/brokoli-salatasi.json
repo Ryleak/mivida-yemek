@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "brokoli",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi küçük çiçeklere ayır.",
-    "Kaynayan tuzlu suda 4 dakika haşla; parlak yeşil ve hafif diri kalsın.",
-    "Hemen buzlu ya da soğuk suya al, süz, kurula; rengi korunur.",
-    "Sarımsağı ezip yoğurt, limon ve tuzla karıştır.",
-    "Bademi kuru tavada 2 dakika kavur, iri doğra.",
-    "Brokoliyi yoğurtla harmanla, bademi üstüne serp."
+    "Suyu kaynat: {su:1500} suyun yarısını ısıtıcıda, yarısını 22 cm'lik tencerede yüksek ateşte ısıt, sonra tencerede birleştir; 4–5 dakikada kaynar. Isıtıcın yoksa hepsini kapağı kapalı tencerede kaynat, 3 dakika daha sürer. Bol su önemlidir: brokoli girince soğumaz, sebze kısa sürede ve yeşil pişer.",
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır; iri çiçeği sapından boyuna böl. Kalın sapı atma: dış kabuğunu bıçakla soy, içini yarım santimlik dilimle. Parçalar eş boyda olsun ki hepsi aynı dakikada pişsin.",
+    "Bademi kavur: {badem} bademi küçük, kuru bir tavada orta-kısık ateşte 3 dakika, sallayarak kavur. Kokusu çıkıp kabuğu çatırdayınca hemen tahtaya al; sıcak tavada beklerse acılaşır. Bıçakla iri kır.",
+    "Kısa haşla: Kaynayan suya {tuz:8} tuzu at, brokoliyi ekle, kapağı kapatma. Yüksek ateşte 3 dakika tut. Rengi parlak yeşile döner; sapına bıçak hafif dirençle girmelidir. Hâlâ sertse 1 dakika daha ver. Kapalı tencerede rengi zeytuni olur.",
+    "Soğut ve kurula: Brokoliyi delikli kepçeyle soğuk su dolu büyük bir kaba al, 1 dakika beklet; pişmesi durur, rengi sabitlenir. Süz, silkele, temiz bir bezin üstüne başları aşağı koyup kurula. Çiçeklerin arasında kalan su yoğurdu sulandırır.",
+    "Yoğurdu hazırla: {sarimsak} sarımsağı soy, {tuz:1} tuzla birlikte bıçağın yanıyla ez. Geniş bir kâsede {yogurt} yoğurtla ve {limon} limon suyuyla (1 yemek kaşığı) pürüzsüz olana kadar çırp. Kaşıktan ağır akan bir sos olmalı.",
+    "Harmanla: Kurulanmış brokoliyi yoğurda ekle, kaşıkla alttan üste 4–5 kez çevir; çiçeklerin içine sos girsin. İki tabağa paylaştır, bademi üstüne serp. Bademi önceden karıştırırsan yumuşar. Bekletmeden ye."
+  ],
+  "puf": [
+    "En sık hata fazla haşlamaktır. 5 dakikayı geçen brokoli solar, dağılır ve kükürt kokar; mutfak kokmaya başladıysa hemen sudan çıkar.",
+    "Yoğurt suluysa üstünde biriken suyu dök. Sos yine de aktıysa salatayı 5 dakika dolapta tut, bir kez çevir; soğuyunca toparlanır.",
+    "Çiğ sarımsak bekledikçe keskinleşir. Akşam yiyeceğin salataya sabahtan sarımsak koyma, sosu son anda kat.",
+    "Saklama: Haşlanıp kurulanmış brokoli kapaklı kapta dolapta 2 gün durur. Yoğurtlusu bir gün içinde yenmeli, sonra sulanır."
   ]
 }

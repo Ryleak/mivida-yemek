@@ -1,9 +1,10 @@
 {
   "ad": "Ezogelin çorbası",
   "ozet": "Naneli, koyu.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kirmizi-mercimek",
@@ -22,6 +23,10 @@
       "miktar": 80
     },
     {
+      "urun": "sarimsak",
+      "miktar": 5
+    },
+    {
       "urun": "domates-salcasi",
       "miktar": 20
     },
@@ -30,16 +35,28 @@
       "miktar": 2
     },
     {
+      "urun": "pul-biber",
+      "miktar": 2
+    },
+    {
       "urun": "tereyagi",
       "miktar": 20
     }
   ],
   "adimlar": [
-    "Mercimek, bulgur ve pirinci süzgeçte su berraklaşana kadar yıka.",
-    "Soğanı ince doğra, tencerede yağın yarısında orta ateşte 4 dakika çevir.",
-    "Salçayı ekle, 1 dakika kokusu çıkana kadar karıştır.",
-    "Tahılları ve 1,5 litre sıcak suyu ekle. Kaynayınca köpüğünü al, kısık ateşte ara ara karıştırarak 25 dakika pişir.",
-    "Mercimek dağılıp çorba koyulaşınca tuzla; çok koyuysa sıcak su ekle.",
-    "Kalan yağı küçük tavada erit, naneyi 10 saniye çevir; kararmasın. Çorbanın üstüne gezdir, limonla ye."
+    "Tahılları yıka: Su ısıtıcıyı doldurup çalıştır. {kirmizi-mercimek} kırmızı mercimeği, {bulgur} bulguru ve {pirinc} pirinci aynı ince süzgece koy. Soğuk suyun altında elinle karıştır, akan su berraklaşınca bırak süzülsün. Islatman gerekmez, üçü birlikte pişip dağılacak.",
+    "Soğanı kavur: {sogan} soğanı yarım santimden küçük doğra, {sarimsak} sarımsağı ez. 4 litrelik kalın tabanlı tencerede {tereyagi:10} tereyağını orta ateşte erit. Köpüğü sönünce soğanı koy, 5 dakika, uçları sararana kadar çevir. Sarımsağı ekle, 30 saniye daha karıştır.",
+    "Salçayı kavur: {domates-salcasi} domates salçasını soğanın yanına koy, kaşığın sırtıyla ezerek 1–2 dakika çevir. Rengi tuğlaya döner, ekşi çiğ kokusu gider. Dibi tutuyorsa ateşi kıs.",
+    "Suyu ekle: Süzülen tahılları tencereye al, bir kez çevir. {su:1500} kaynar suyu dök, dibini kazıyarak karıştır. Ateşi yükselt; kaynayınca üstte toplanan köpüğü kaşıkla al, yoksa tencere taşar.",
+    "Ağır ağır pişir: Ateşi kıs, kapağı bir parmak aralık bırak, 25 dakika hafifçe fokurdasın. 5 dakikada bir dipten karıştır; mercimek dağıldıkça dibe yapışır. Mercimek tanesi seçilmez olmalı, pirinci iki parmağınla ezince sert öz kalmamalı.",
+    "Tuzla ve kıvamına bak: {tuz:8} tuzu ekle. Kaşıktan ağır akan, tanesi ağza gelen koyu bir çorba olmalı. Fazla koyuysa {su:150} kaynar suyu azar azar kat ve bir taşım kaynat. Suluysa kapağı açık 3–4 dakika daha pişir.",
+    "Naneli yağı yap: Çorba son dakikalarındayken küçük tavada {tereyagi:10} tereyağını orta ateşte erit. Köpürünce tavayı ocaktan al, {kuru-nane} kuru naneyi ve {pul-biber} pul biberi atıp 10 saniye çevir. Yağ kızarır, nane yeşil kalır.",
+    "Birleştir: Yağı çorbaya dök, bir kez karıştır, kapağı kapalı 2 dakika beklet. Dört kâseye dipten karıştırarak paylaştır ki pirinç ve bulgur herkese düşsün."
+  ],
+  "puf": [
+    "Blender kullanma; bu çorbanın güzelliği tanesidir. Daha düz istersen çırpma teliyle tencerede yarım dakika çırp, mercimek açılır, pirinç bütün kalır.",
+    "Nane ve pul biber kızgın yağda saniyeler içinde yanıp acılaşır. Tavayı önce ocaktan alman bu yüzden; karardıysa dök, yenisini yap.",
+    "Tuzu mercimek dağıldıktan sonra koy. Baştan tuzlanan çorba kaynadıkça suyunu yitirir ve tuzu fazla gelir.",
+    "Kapaklı kapta dolapta 3 gün durur ve lapa gibi katılaşır. Her kâse için yarım bardak sıcak suyla aç, karıştırarak kaynama noktasına getir."
   ]
 }

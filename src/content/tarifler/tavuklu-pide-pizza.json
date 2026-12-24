@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu mantarlı bazlama pizza",
   "ozet": "Hamur yok, bekleme yok.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Tavuğu 1 santim küp doğra, kurula, mantarı ince dilimle.",
-    "Tavada yağla tavuğu yüksek ateşte 5 dakika, mantarı ekleyip 2 dakika daha çevir. Tavuk bu aşamada tam pişmeli, içi beyaz olmalı.",
-    "Bazlamalara domates sosunu sür, peynirin yarısını, tavuğu, mantarı, mısırı ve kalan peyniri koy.",
-    "Kekik serp, 8-9 dakika, peynir kabarana kadar pişir."
+    "Fırını ve tepsiyi ısıt: Boş tepsiyi orta rafa koy, fırını alt-üst ayarda 220 dereceye aç (fanlıda 200). Isınması 12–15 dakika sürer; üst malzemeyi bu arada hazırla. Bazlama kızgın tepsiye konunca altı çıtırlaşır, soğuk tepside hamur gibi kalır.",
+    "Mantarı ve mısırı hazırla: {mantar} mantarı nemli kâğıt havluyla sil, yıkama; mantar suyu çeker. Yarım santim kalınlığında dilimle. {misir-konserve} konserve mısırı süz, sudan geçir, kâğıt havluyla kurula. {mozzarella} mozzarellayı rendele; suda duran yumuşak türdense küçük parçalara kopar ve kâğıt havluyla bastırıp suyunu al.",
+    "Tavuğu küçük doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1,5 cm'lik küpler doğra; büyük parça bazlamanın üstünde durmaz, yerken düşer. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlanmalı. {zeytinyagi} zeytinyağını koy, 20 saniye bekle. Tavuğu tek sıra yay, 2 dakika oynatma. Altı kızarınca çevirerek 3 dakika daha pişir.",
+    "Mantarı ekle: Mantarı tavuğun yanına at, {tuz:1.5} tuz serp. Aynı ateşte 3 dakika, mantarın saldığı su uçup tavanın dibi kuruyana kadar çevir. En iri tavuk küpünü kes; içi bembeyaz olmalı (74 °C). Tavuk burada tam pişer, fırın yalnız peyniri eritir. Tavayı ateşten al.",
+    "Bazlamaları kur: {bazlama} bazlamayı pişirme kâğıdına yan yana koy. {domates-sosu} domates sosunu üstlerine eşit sür, kenarda 1 cm boşluk bırak; sos taşarsa kâğıtta yanar. Önce mozzarellanın yarısını, sonra tavuğu, mantarı ve mısırı yay. Kalan mozzarellayı üste dağıt, {kekik} kekiği parmaklarının arasında ovarak serp.",
+    "Peyniri erit: Kızgın tepsiyi fırın eldiveniyle çek, kâğıdı bazlamalarla birlikte üstüne kaydır. Orta rafta 8–9 dakika pişir. Peynir fokurdayıp yer yer açık kahverengi olmalı, bazlamanın kenarı sertleşmeli.",
+    "Dinlendir, dilimle: Tahtaya al, 2 dakika beklet; hemen kesersen peynir bıçakla birlikte kayar. Her birini dörde böl. Altı yumuşaksa bölmeden önce 2 dakika daha fırına ver."
+  ],
+  "puf": [
+    "Bazlama pizzasını en çok sulu malzeme bozar. Mantarın suyu tavada uçmalı, sos da ince sürülmeli; kalın sos bazlamayı lapa yapar.",
+    "Peynirin yarısını alta koymanın nedeni budur: eriyince tavuğu ve mısırı bazlamaya yapıştırır, dilimi kaldırınca dökülmez.",
+    "Peynir kızarmadan bazlamanın kenarı kararıyorsa tepsiyi bir üst rafa al, kenarlara küçük folyo parçaları kapat.",
+    "Saklama: Soğuyan dilimleri kapaklı kapta dolaba koy, 2 gün içinde ye. Yağsız tavada kısık ateşte, kapağı kapalı 5 dakika, dumanı tütene kadar ısıt; altı yeniden çıtırlaşır."
   ]
 }

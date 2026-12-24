@@ -1,7 +1,7 @@
 {
   "ad": "Tereyağlı antrikot",
   "ozet": "Kızgın tava, sarımsaklı tereyağı.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt havluyla iyice kurula, iki yüzünü tuzla. Islak et kızarmaz.",
-    "Kalın tabanlı tavayı en yüksek ateşte 3 dakika ısıt. Eti yağsız koy, 2,5 dakika dokunma, çevir, 2,5 dakika daha mühürle.",
-    "Ateşi ortaya indir. Tereyağını, ezilmiş sarımsağı ve kekiği at. Eriyen yağı 1 dakika kaşıkla etin üstüne gezdir.",
-    "4 dakika dinlendir, liflerine dik dilimle. Limon sıkılmış yeşillikle ye."
+    "Eti dolaptan çıkar: {dana-antrikot} antrikotu pişirmeden yarım saat önce dolaptan çıkar, üstü kapalı tezgâhta beklet. Vaktin yoksa hemen başla, her yüzü yarım dakika fazla tut. Yıkama; iki yüzünü ve yağlı kenarını kâğıt havluyla bastırarak kurula. Kenardaki yağ şeridini 2 cm arayla çiz, et tavada kıvrılmasın. Süreler 2 cm kalınlık içindir. Elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 24–26 cm'lik döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlanıp kaçsın. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. Yağ koyma, antrikotun kendi yağı yeter. Tava ısınırken {sarimsak} sarımsağı bıçağın yan yüzüyle bastırıp ez, dağıtmadan bütün bırak. Etin iki yüzüne {tuz:2} tuzu tavaya girmeden hemen önce serp.",
+    "Yağlı kenarı erit: Eti maşayla dik tut, yağlı kenarını 1 dakika tavaya bastır. Yağ şeridi altın rengi olur ve tabana ince bir yağ bırakır; et bu yağda kızaracak.",
+    "Eti mühürle: Eti yatır, 3 dakika hiç oynatma. Altında koyu kahverengi kabuk oluşup et kolayca kalkınca çevir, 2 dakika daha pişir. Duman çoğalırsa ateşi orta-yükseğe indir.",
+    "Tereyağını gezdir: Ateşi ortaya indir, {tereyagi} tereyağını, sarımsağı ve {kekik} kekiği tavanın boş yanına koy. Köpüren yağı kaşıkla etin üstüne 1 dakika gezdir. En kalın yeri 63 °C olunca ortası pembedir; bastırınca yumuşak ama yaylanır.",
+    "Dinlendir, salatayı yap: Eti tahtaya al, 4 dakika beklet; suyu içine dağılır, yağı da oturur. Bu sırada {yesillik} yeşilliği soğuk suda yıka, süz, temiz bir bezle kurula, lokmalık kopar. {limon-suyu} limon suyunu dök, karıştır, tabağın yanına koy.",
+    "Dilimle, tabağa al: Eti liflerine dik yönde 1 cm'lik dilimler kes, tabağa diz. {karabiber:0.5} karabiber çek, tavadaki tereyağını ve tahtaya akan suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Antrikotun içindeki yağ damarları orta pişince erir. Çok az pişmiş antrikotta yağ sert kalır; bu et ortası pembe olunca en iyi hâlini alır.",
+    "Eti ya pişirmeden hemen önce ya da 45 dakika önce tuzla. Arada tuz suyu yüzeye çıkarır, yüzey ıslanır ve kabuk zayıf kalır.",
+    "Tereyağı kahverengiyi geçip siyahlaştıysa tabağa dökme; eti sade ye, yanık yağ bütün tadı bozar.",
+    "Saklama: Kalan eti kapaklı kapta dolaba koy, 3 gün içinde ye. İnce dilimleyip orta ateşte dumanı tütene kadar ısıt."
   ]
 }

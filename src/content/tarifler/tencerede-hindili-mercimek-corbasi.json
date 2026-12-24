@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Mercimeği suyu berraklaşana kadar yıka. Soğanı kıy, havucu rendele. Hindiyi ayrı tahtada 1 santim küp doğra, tahtayı ve elini köpüklü sıcak suyla yıka.",
-    "Tencerede yağı ısıt, soğanı ve hindiyi 4 dakika çevir. Salçayı ve kimyonu ekle, 1 dakika kavur.",
-    "Mercimeği, havucu ve 800 ml sıcak suyu kat. Kaynayınca üstündeki köpüğü al.",
-    "Kapağı aralık bırak, orta kısık ateşte 16 dakika pişir. Mercimek ezilsin, hindinin içi pembe kalmasın.",
-    "Tuzu sonda at, çırpıcıyla hızlı karıştırıp koyulaştır. Limon suyunu ekleyip ye."
+    "Mercimeği ocağa koy: Isıtıcıda su kaynat. {kirmizi-mercimek} kırmızı mercimeği süzgeçte, akan su berraklaşana kadar yıka; ıslatmak gerekmez. Orta boy tencereye al, {su:800} kaynar suyu dök. Orta ateşte 1–2 dakikada kaynar, üstündeki köpüğü kaşıkla al.",
+    "Havucu ekle, kısık pişir: {havuc} havucu soyup rendenin iri yüzünde rendele, tencereye at. Ateşi kıs, kapağı aralık bırak, toplam 16–18 dakika pişir. Arada iki kez dibini sıyır, mercimek dibe çöküp yanar. Taneler dağılıp çorba bulanıklaşınca pişmiştir.",
+    "Hindiyi doğra: Mercimek kaynarken {sogan} soğanı yarım santimden küçük küp doğra. {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Ayrı tahtada 1 cm'lik küp doğra. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hindiyi kızart: 24 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Hindiyi tek kat yay, 2 dakika oynatma. Altı altın rengi olunca çevir, 2 dakika daha kızart. Mercimekle baştan kaynarsa hem renksiz hem kuru kalır, bu yüzden tavada kızarıyor.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı tavaya kat, 3 dakika, kenarı şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını ve {kimyon} kimyonu ekle, 1 dakika karıştır. Salçanın çiğ kokusu gidip yağ kırmızılaşınca ocaktan al.",
+    "Tavayı çorbaya aktar: Tavadakileri tencereye boşalt. Tavaya bir kepçe çorba koy, dibindeki kahverengi tortuyu kaşıkla kazı, onu da tencereye dök. {tuz:5} tuzu at, kısık ateşte 5 dakika birlikte pişir. Bir hindi küpünü kes; içi beyaz olmalı, pembelik kalmamalı (74 °C).",
+    "Çırp ve sun: Çırpma telini tencerede 30 saniye hızlıca döndür. Dağılan mercimek çorbayı blendersız koyulaştırır, hindi parçaları bütün kalır. Koyuysa birkaç kaşık sıcak su ekle. Ocağı kapat, {limon-suyu} limon suyunu kat, tadına bak, iki kâseye paylaştır."
+  ],
+  "puf": [
+    "Mercimek 18 dakikada dağılmadıysa bayattır ya da su az kıpırdıyordur. Hindiyi eklemeden önce 5 dakika daha kaynat.",
+    "Tuzu ve salçayı sona bırakmanın nedeni budur: ikisi de mercimeğin yumuşamasını geciktirir.",
+    "Hindi tavada su salıyorsa tava soğuktur ya da et ıslaktır. Ateşi yükselt, su uçana kadar karıştırma.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur, koyulaşır. Sıcak suyla açıp karıştırarak fokurdayana kadar ısıt."
   ]
 }

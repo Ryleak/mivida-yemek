@@ -4,6 +4,7 @@
   "sure": 8,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "salam",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Yenmeye hazır dana salam al, paketin üstünden denetle. Domatesi ve salatalığı ince halkalar halinde kes.",
-    "Bazlamaları yandan aç ama dibini ayırma, içi dolabilsin.",
-    "Yoğurdu ve hardalı karıştır, bazlamaların içine ince bir kat sür.",
-    "Marulu alta ser, salam dilimlerini katlayarak diz, domates ve salatalıkla doldur.",
-    "Kapatıp avucunla bastır, ikiye böl. Salam ve hardal tuzludur, sebzeye tuz serpme."
+    "Marulu yıka: {marul} marulun yapraklarını ayır, soğuk suda yıka. Kâğıt havlunun arasında bastırarak kurula, bazlamanın boyuna göre elinle böl. Kuru yaprak, bazlamanın içini domatesin suyundan korur.",
+    "Sebzeyi dilimle: {domates} domatesi ve {salatalik} salatalığı yıka, kurula. Domatesi yarım santim, salatalığı 3 mm kalınlığında halkalar kes. Domates halkalarını kâğıt havluya koy, üstüne bir kez bastır. Kalın halka ısırınca kayıp düşer.",
+    "Bazlamayı aç: {bazlama} bazlamayı tezgâha yatır, bir elinle üstünden tut. Tırtıklı bıçakla yandan gir, çevresinin dörtte üçünü yatay kes, arkada 3 cm'lik yeri kesmeden bırak. Kitap gibi açılmalı; tamamen ayrılırsa dolgu arkadan kaçar.",
+    "Sosu sür: Küçük bir kapta {yogurt} yoğurdu ve {hardal} hardalı karıştır. Bazlamaların iki iç yüzüne de kaşığın tersiyle ince yay. Bazlama kalın ve kurudur, tek yüze sürülen sos yetmez.",
+    "Salamı hazırla: {salam} salamı dolaptan şimdi çıkar, paketinde dana ya da hindi ve yenmeye hazır yazdığına bak. Isıtmak gerekmez. Dilimlerin çevresinde soyulmamış zar varsa çıkar, her dilimi ikiye katla.",
+    "Doldur: Alt yüze önce marulu ser. Katlanmış salamı yarı yarıya üst üste binecek biçimde diz, kapağın açık ucuna kadar gelsin. Üstüne domatesi, en üste salatalığı koy. {karabiber:0.3} karabiber serp; salam ve hardal tuzlu, tuz atma.",
+    "Bastır, böl: Bazlamayı kapat, iki avucunla 10 saniye bastır; kalın hamur dolguya oturur. Kesmediğin arka yer bir yarıda kalacak biçimde ortadan ikiye böl. Tabağa kesik yüzleri yukarıda koy, sebze diriyken ye."
+  ],
+  "puf": [
+    "Bazlama bir günlük ve sertse kesmeden önce kuru yapışmaz tavada, orta ateşte yüzünü 1 dakika ısıt. Sosu sürmeden önce 1 dakika soğut.",
+    "Salamı düz serersen dilimler birbirine yapışır ve sıkı bir tabaka olur. Katlanınca arada hava kalır, daha yumuşak ısırılır.",
+    "İçi taşıyorsa bazlamanın üst yarısındaki kalın hamurdan bir parça kopar; açılan çukura sebze rahatça oturur.",
+    "Yanında götüreceksen domatesi ayrı kapta taşı, bazlamayı kâğıda sar, soğuk çantada tut ve aynı gün ye."
   ]
 }

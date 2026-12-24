@@ -4,6 +4,7 @@
   "sure": 12,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "ton-baligi",
@@ -31,10 +32,16 @@
     }
   ],
   "adimlar": [
-    "Marulu yıka, iyice kurula, ince doğra.",
-    "Domatesi küp doğra, mısırı süz.",
-    "Ton balığını süzgeçte iyice süz.",
-    "Yağ, limon ve tuzu çırp, sebzeyi harmanla.",
-    "Ton balığını iri parçalar halinde üstüne koy, karabiber çek."
+    "Konserveleri süz: {ton-baligi} ton balığını süzgece boşalt (yazan miktar süzülmüş hâlidir), kaşığın tersiyle hafifçe bastır, 5 dakika süzülsün. {misir-konserve} konserve mısırı ayrı bir süzgeçte akan suda durula, o da süzülsün. Kutunun suyu salataya girerse marul söner, tat ağırlaşır.",
+    "Marulu hazırla: {marul} marulun yapraklarını ayır, bol soğuk suda çalkala, elinle sudan çıkar. Temiz bir bezin arasında kurula. Yaprakları üst üste koyup 1 cm eninde şeritler hâlinde doğra.",
+    "Domatesi doğra: {domates} domatesi yıka, sapının dibindeki sert yeri çıkar. 1,5 cm'lik küp doğra. Çok suluysa çekirdekli kısmını kaşıkla al, salatanın dibinde su birikmesin.",
+    "Sosu çırp: {limon} limonu salata kabının dibine sık, çekirdeğini al. {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle, tuz eriyene kadar karıştır. {zeytinyagi} zeytinyağını ekle, 10 saniye çırp. Tuz az, çünkü ton balığı ve mısır tuzludur.",
+    "Sebzeyi sosla: Marulu, domatesi ve mısırı kaba al, alttan üste 4–5 kez çevir. Her yaprak parlamalı, dipte göllenen sos kalmamalı.",
+    "Balığı üstüne koy: Ton balığını çatalla iri lokmalara ayır, salatanın üstüne yay; karıştırırsan ufalanır ve her şeye bulaşır. Tadına bak, sonra bekletmeden ye."
+  ],
+  "puf": [
+    "Yağda ton balığı alırsan süzdükten sonra da üstünde yağ kalır, salata daha dolgun olur. Suda olanı daha hafiftir ama daha kuru gelir.",
+    "Marul sudan sönmüş görünüyorsa buzlu suda 5 dakika beklet, yeniden kurula; canlanır.",
+    "Saklama: Açılan ton balığını kutusunda bırakma, kapaklı cam kaba al, dolapta 1–2 gün durur. Soslanmış salata ertesi güne kalmaz."
   ]
 }

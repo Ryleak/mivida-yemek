@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt. Muffin kalıbının 6 gözünü zeytinyağıyla iyice yağla.",
-    "Ispanağı yıka, kurula, ince kıy. Kapya biberi yarım santimlik küp, taze soğanı ince halka doğra.",
-    "Yumurtaları karabiberle çırp. Beyaz peyniri ufala, sebzelerle birlikte kat. Peynir tuzluysa tuz ekleme.",
-    "Karışımı gözlere dörtte üçüne kadar paylaştır. 16-18 dakika, ortası sallanmayana kadar pişir.",
-    "2 dakika beklet, kenarlarını bıçakla gevşetip çıkar. Kalanı soğuyunca kapalı kapta dolaba kaldır, iki gün içinde ye."
+    "Fırını ve kalıbı hazırla: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya koy. {zeytinyagi} zeytinyağını muffin kalıbının 6 gözüne, fırçayla dibine ve en üst kenarına kadar sür. Yumurta kabarırken kenara tırmanır, yağsız kalan yere yapışır.",
+    "Ispanağın suyunu al: {ispanak} ıspanağı bol suda iki kez yıka, kumu dibe çöksün. Kalın saplarını at, kâğıt havluyla kurula, ince kıy. {tuz:0.5} tuz serp, avucunla 30 saniye ov ve lavaboya sık. Hacmi üçte bire iner. Bunu atlarsan suyu fırında çıkar, muffinin dibi ıslak olur.",
+    "Öteki sebzeyi doğra: {kapya-biber} kapya biberin sapını ve çekirdeğini çıkar, yarım santimlik küp doğra. {taze-sogan} taze soğanı yeşiliyle birlikte ince halka kes. Biberi iri bırakma; bu sürede yumuşamaz, kesince muffini böler.",
+    "Harcı karıştır: Bir kapta ıspanağı parmaklarınla açıp topaklarını dağıt. Biberi, taze soğanı ve ufaladığın {beyaz-peynir} beyaz peyniri ekle, çatalla karıştır. Peynirin tuzu yumurtaya da yeter, başka tuz koyma.",
+    "Yumurtayı çırp: Ağzı dökmeye elverişli bir kapta {yumurta} yumurtayı {karabiber:0.5} karabiberle çatalla 30 saniye çırp. Ak ile sarı karışsın, o kadar. Köpürtürsen muffin fırında balon gibi şişer, çıkınca çöker.",
+    "Gözlere paylaştır: Önce sebzeli harcı altı göze eşit böl, sonra yumurtayı üstlerine dök. Böylece her muffine aynı miktarda sebze düşer. Üstte 1 cm boşluk bırak, yumurta kabarıp taşmasın. Çatalın ucuyla her gözü bir kez karıştır, yumurta dibe insin.",
+    "Pişir: Orta rafta 190 derecede 16–18 dakika pişir. Üstleri kabarık ve açık altın rengi olmalı. Kalıbı hafifçe salla, ortaları oynamamalı; batırdığın bıçak akışkan yumurta olmadan çıkmalı (71 °C). Ortası ıslaksa 2 dakika daha tut.",
+    "Çıkar: Kalıbı 2 dakika beklet; muffinler biraz iner ve kenardan ayrılır. İnce bir bıçağı çevresinde gezdir, kaşıkla alttan kaldır. Kişi başı üç tane koy, ılık ya da soğuk ye."
+  ],
+  "puf": [
+    "Yapışan muffin çoğu zaman sıcakken zorlanandır. 2 dakika daha bekle, bıçakla yeniden dön; buhar altını gevşetir.",
+    "Ispanağı sıktıktan sonra bekletme, yeniden su salar. Harca katmadan hemen önce avucunda bir kez daha sık.",
+    "Fırından çıkınca çökmesi hata değildir. Çok çöküp lastikleştiyse fazla pişmiştir, bir dahakine 2 dakika erken bak.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. Mikrodalgada 40–50 saniye, ortası da dumanı tütene kadar ısıt."
   ]
 }

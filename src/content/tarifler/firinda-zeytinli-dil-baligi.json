@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesleri ikiye böl, zeytinlerin çekirdeğini çıkarıp iri kıy.",
-    "Domatesi, zeytini, yağın yarısını ve kuru fesleğeni tepside karıştır, üst rafta 3 dakika pişir.",
-    "Dil balığı filetolarını kurula. 1 santimi geçmeyen parçaları domateslerin arasına tek kat yerleştir. Kalan yağı sür, çok az tuzla.",
-    "Orta rafta 5-6 dakika, çevirmeden pişir. Çatalla bastırınca lif lif ayrılmalı, ortası saydam kalmamalı.",
-    "Limon suyunu gezdir. Tepside kalan sosu ekmekle sıyır."
+    "Izgarayı yak: Fırının üst ızgarasını en yüksek ayarda, yaklaşık 250 derecede yak; sen domatesi hazırlarken 5 dakikada kızarır. Bir rafı üste, bir rafı ortaya tak. Izgaran yoksa alt-üst ayarda 220 dereceye 10 dakika önceden getir; yemek o zaman 25 dakikayı bulur. Kâğıt serme, ızgaranın altında tutuşabilir; kenarlı metal bir tepsi kullan.",
+    "Domatesi ve zeytini hazırla: {cherry-domates} çeri domatesi yıka, ortadan ikiye böl. {zeytin} zeytini bıçağın yanıyla bastır, çekirdeğini çıkar, etini iri kıy. Tepside {zeytinyagi:7} zeytinyağı ve {kuru-feslegen} kuru fesleğenle karıştır, kesik yüzleri yukarı çevir.",
+    "Domatesi önden pişir: Tepsiyi üst rafa koy, 4 dakika pişir. Domatesin kabuğu buruşur, suyu yağa karışıp sos olmaya başlar. Dil balığı domatesten çabuk piştiği için domates öne geçiyor.",
+    "Balığı kurula: Domates fırındayken {dil-baligi} dil balığı filetolarını dolaptan çıkar. Yıkama; kâğıt havluyla iki yüzüne nazikçe bastır, eti incedir, yırtılır. Batan kılçığı cımbızla çek. {zeytinyagi:7} zeytinyağını üst yüzüne sür, {tuz:2} tuzu ve {karabiber:0.5} karabiberi serp. Zeytin tuzlu, fazlasını koyma.",
+    "Balığı tepsiye koy: Tepsiyi çıkar, domatesleri kaşıkla kenara it. Filetoları ortaya tek kat yatır; ince uçları altına katla, bütün parça 1 cm kalınlığa gelsin. Balığın değdiği tabağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Pişir: Tepsiyi bu kez orta rafa ver, 5–6 dakika pişir; 220 derecelik alt-üst fırında 8–9 dakika sürer. Çevirme, spatulada parçalanır. Beşinci dakikada bak. Balığın yüzü beyazlaşır, kenarları kıvrılmadan matlaşır.",
+    "Kontrol et, ekmeği ısıt: En kalın yere çatal bastır; et mat beyaz ve yaprak yaprak ayrılıyorsa hazırdır (63 °C). Ortası saydamsa 1 dakika daha tut. Tepsiyi al, ızgarayı kapat. {ekmek} ekmeği sıcak fırının rafına 1 dakika koy, kabuğu çıtırlaşsın.",
+    "Sosuyla tabağa al: {limon-suyu} limon suyunu balığın ve domatesin üstüne gezdir. Filetoyu iki spatulayla alttan kaldır, tabağa koy, domatesi ve zeytini üstüne al. Tepsideki domatesli yağı kaşıkla dök, ekmeği bu sosa banarak ye."
+  ],
+  "puf": [
+    "Dil balığı 1 dakikada kuruyan bir balıktır. Tepsiyi biraz erken çıkarmaktan korkma, sıcak tepside pişmesi sürer.",
+    "Filetolar yarım santimden inceyse uzunlamasına ikiye katla. Tek kat kalırsa 2–3 dakikada kurur.",
+    "Donmuş dil balığı kullanacaksan bir gece önceden dolapta çözdür, suyunu iki kat havluyla al. Islak fileto tepside haşlanıp dağılır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kapaklı tavada, kendi sosuyla kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

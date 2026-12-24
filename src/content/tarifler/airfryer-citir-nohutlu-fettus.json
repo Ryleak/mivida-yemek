@@ -4,6 +4,7 @@
   "sure": 22,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -43,10 +44,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 195 derecede 3 dakika ısıt. Nohudu süz, durula, kağıt havluyla ovarak kurula; gevşeyen kabukları at.",
-    "Nohudu yağın üçte biri ve tuzla karıştır, sepete tek kat yay, 11 dakika pişir, iki kez salla.",
-    "Lavaşı 3 santimlik parçalara böl, az yağla ov. Nohudun altına karıştır; ağırlık olmazsa fan lavaşı uçurur. 3 dakika daha, lavaş kızarana kadar pişir.",
-    "Domatesi, salatalığı ve marulu iri doğra. Nane, sumak, nar ekşisi, kalan yağ ve tuzla karıştır.",
-    "Nohut ile lavaşı yemeden hemen önce ekle; erken konursa yumuşar."
+    "Nohudu kurula: Airfryer'ı 200 derecede boş olarak 3 dakika ısınmaya bırak. {haslanmis-nohut} haşlanmış nohudu süz, soğuk suyla durula. Beze yay, ikinci bir bezle üstünden ovala; ayrılan kabukları at, sepette yanar. Tane parmağına ıslak gelmemeli.",
+    "Nohudu yağla ve pişir: Nohudu kâsede {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır. Sıcak sepete tek kat yay, 200 derecede 12 dakika pişir. 5. ve 9. dakikada sepeti salla. Taneler büzülür, rengi koyulaşır, sallayınca tıkırdar.",
+    "Lavaşı hazırla: {lavas} lavaşı makasla 3 cm'lik kareler kes. Kâsede {zeytinyagi:3} zeytinyağıyla parmak uçlarınla ov, her parçaya değsin. Yağsız kalan parça kızarmadan kurur.",
+    "Sebzeyi doğra: Nohut pişerken {domates} domatesi 2 cm'lik parçalara böl, süzgeçte bırak ki suyu aksın. {salatalik} salatalığı boyuna ikiye kes, 1 cm kalınlığında yarım ay doğra. {marul} marulu yıka, beze sarıp kurula, 3 cm genişliğinde parçala. {nane} nanenin yapraklarını ayır, irilerini ikiye böl.",
+    "Lavaşı ekle: 12. dakikada sepeti çek, lavaşı koy ve sepeti salla ki nohut üstüne çıksın. Lavaş hafiftir, ağırlık olmazsa fan ısıtıcıya savurur. 200 derecede 3 dakika daha pişir. Lavaş sararıp kırılınca ses vermeli. Geniş tabağa yay; soğurken iyice sertleşir.",
+    "Sosu karıştır: Büyük salata kâsesinin dibinde {nar-eksisi} nar ekşisi, {zeytinyagi:10} zeytinyağı, {sumak} sumak ve {tuz:1} tuzu çırp. 1 dakika beklet, sumak yumuşar ve rengini bırakır.",
+    "Karıştır ve ver: Domatesi, salatalığı, marulu ve naneyi sosun üstüne koy, alttan üste üç kez çevir. Tadına bak, ekşisi azsa kâsenin dibindeki sosu kaşıkla yeniden gezdir. Nohudu ve lavaşı en son at, bir kez karıştır, iki tabağa bölüp hemen ver; 10 dakikada yumuşarlar."
+  ],
+  "puf": [
+    "Nohut çıtırlaşmadıysa ıslaktır ya da sepet doludur. Lavaşı alıp nohudu tek başına 3 dakika daha pişir.",
+    "Lavaşı nohutla baştan koyma. Üç dakikada kızarır, on beş dakikada kömürleşir.",
+    "Domatesi tuzlayıp bekletme; suyu kâsenin dibinde birikir, sosu sulandırır. Tuz yalnız sosta dursun.",
+    "Saklama: Doğranmış sebzeyi sossuz, dolapta 1 gün tut. Nohutla lavaş açık kapta tezgâhta aynı gün çıtır kalır."
   ]
 }

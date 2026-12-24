@@ -1,7 +1,7 @@
 {
   "ad": "Dana şinitzel",
   "ozet": "Dövülmüş biftek, çıtır kaplama.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Eti streç film arasında merdaneyle yarım santime kadar döv, tuzla.",
-    "Üç tabak hazırla: un, çırpılmış yumurta, galeta unu. Eti sırayla bula, fazlasını silkele, bastırma.",
-    "Yağı orta-yüksek ateşte ısıt; bir kırıntı atınca cızırdasın. Her yüzünü 2-3 dakika altın rengi olana kadar kızart.",
-    "Kâğıt havluya al, hemen tuzla. Limonla ye."
+    "Eti döv: {biftek} bifteği dolaptan çıkar, yıkama, kâğıt havluyla kurula. Dört parçaya böl. Her parçayı iki kat streç filmin arasına koy, merdaneyle ya da küçük bir tencerenin tabanıyla ortadan kenara doğru döverek 5 mm kalınlığa indir. Her yeri aynı incelikte olsun, kalın köşe çiğ kalır. İki yüzüne toplam {tuz:3} tuz serp. Tahtayı ve merdaneyi sıcak, köpüklü suyla yıka.",
+    "Üç tabağı diz: Birinci tabağa {un} unu yay. İkincisine {yumurta} yumurtayı kır, {su:15} suyla sarısı beyazına karışana kadar çırp. Üçüncüsüne {galeta-unu} galeta ununu yay. Yan yana koy; elin tavaya doğru sırayla ilerlesin.",
+    "İki parçayı bula: 28 cm'lik yapışmaz tavayı boş olarak orta ateşe koy, 2 dakika ısınsın. Bu sürede iki parçayı sırayla bula. Önce una batır, fazlasını silkele; sonra yumurtaya, akanını süzdür; en son galeta ununa yatırıp üstüne serp. Avcunla sertçe bastırma, sıkışan kaplama kabarmaz.",
+    "Yağı ısıt: Tavaya {zeytinyagi:13} zeytinyağını koy, tabana yay, yarım dakika bekle. Bir galeta kırıntısı at; hemen cızırdıyorsa hazırdır. Duruyorsa biraz daha bekle, soğuk yağ kaplamaya çekilir. Kırıntı kararıyorsa tavayı ocaktan yarım dakika çek.",
+    "İlk ikisini kızart: Ateşi orta-yükseğe al, iki parçayı yan yana koy. 2–3 dakika pişir, arada tavayı hafifçe salla ki yağ altında dolaşsın. Altı altın rengi olunca maşayla çevir, 2 dakika daha kızart. Kâğıt havlu serili tabağa al, üst üste koyma; buhar kaplamayı yumuşatır.",
+    "Kalanları kızart: İlk ikisi tavadayken öbür iki parçayı bula. Tavadaki yanık kırıntıları kâğıt havluyla al, {zeytinyagi:12} zeytinyağını koy, yarım dakika ısıt. Aynı biçimde kızart. Birini ortadan kes: et açık renkli, suyu berrak olmalı (63 °C).",
+    "Limonla ver: {limon} limonu yıka, dört dilime böl. Şinitzelleri tabaklara koy, limonu yanına ver ve yemeden hemen önce sık. Önceden sıkılan limon çıtır kabuğu bir dakikada yumuşatır."
+  ],
+  "puf": [
+    "Kaplama tavada soyuluyorsa et ıslaktı ya da un atlandı. Un, yumurtanın ete tutunmasını sağlar; ince bir toz tabakası yeter.",
+    "Dışı kararıp içi çiğ kalıyorsa et kalındır. Ateşi ortaya indir, her yüzü 1 dakika uzat.",
+    "Etin değdiği un, yumurta ve galeta ununun artanını saklama, çiğ et suyu bulaşmıştır; at.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kapaksız, kuru tavada orta ateşte her yüzü 3 dakika, ortası dumanı tütene kadar ısıt; mikrodalgada kabuğu yumuşar."
   ]
 }

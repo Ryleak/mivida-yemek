@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Lahanayı incecik şeritler kes, bir tutam tuzla 1 dakika ovala; çabuk yumuşar.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 6 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Lahanayı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 22 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 200 dereceye getir; fanlı ayar kullanıyorsan 180 yeter. Isınması 10–12 dakika sürer, hazırlığı bu arada bitireceksin. Tepsiye pişirme kâğıdı ser.",
+    "Lahanayı doğra: {lahana} lahananın dış yaprağını at, sert kökünü çıkar, 1 cm genişliğinde şeritler kes. Daha ince kesersen uçları kararır. Yıkadıysan kâğıt havluyla kurula. Bir kapta {zeytinyagi:4} zeytinyağı ve {tuz:1} tuzla 1 dakika ovala; yapraklar gevşer, fırında daha çabuk yumuşar.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kenardaki sarı yağ topaklarını kesip at, eti 4 cm'lik parçalara böl. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Acılı sosa bula: Başka bir kapta {biber-salcasi} biber salçasını, {zeytinyagi:7} zeytinyağını, {pul-biber} pul biberi, {kimyon} kimyonu, {tuz:1} tuzu ve {su:15} suyu pürüzsüz olana kadar ez. Su, salçanın fırında yanmasını geciktirir. Tavuğu at, her yanı kırmızı olana kadar çevir. Bekletmen gerekmez.",
+    "Önce tavuğu pişir: Parçaları tepsinin bir yarısına, aralarında 1 cm boşlukla tek sıra diz. Fırın ısınınca orta rafa ver, 8 dakika pişir. Lahana daha çabuk piştiği için sonra girecek.",
+    "Lahanayı ekle: Tepsiyi çıkar, tavukları maşayla çevir. Lahanayı boş yarıya yayıp ince bir kat yap. 17–18 dakika daha pişir; 10. dakikada lahanayı karıştır. Tavuğun sosu koyulaşıp ete yapışmalı, lahananın uçları kahverengileşmeli, ortası yumuşamalı.",
+    "Kes, bak, topla: En kalın but parçasını ortadan böl; içinde pembelik kalmamalı, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Tepside 2 dakika dinlendir, lahanayı tabağa yay, tavuğu üstüne koy, kâğıtta kalan kırmızı yağı gezdir."
+  ],
+  "puf": [
+    "Salça fırında kalın kalırsa yanar, acılaşır. Sos etin üstünde topak durmasın, her yanını ince bir kat sarsın.",
+    "Lahana erken kararıyorsa kâğıdın kenarından toplayıp tavuğun yanına, daha sık bir küme yap; tavuğun suyu onu nemlendirir.",
+    "Biber salçaları tuz bakımından çok değişir. Seninki tuzluysa tavuktaki tuzu koyma, sofrada tadına bakıp ekle.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada kısık ateşte, bir kaşık suyla dumanı tütene kadar ısıt."
   ]
 }

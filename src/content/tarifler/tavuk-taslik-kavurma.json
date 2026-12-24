@@ -1,9 +1,10 @@
 {
   "ad": "Tavuk taşlık kavurma",
   "ozet": "Önce haşlanır, sonra kızarır.",
-  "sure": 70,
+  "sure": 80,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-taslik",
@@ -35,9 +36,19 @@
     }
   ],
   "adimlar": [
-    "Taşlıkları yıka, sarı zarı kaldıysa çek. Üstünü geçecek suda kısık ateşte 45 dakika, çatal girecek kadar haşla.",
-    "Süz, kurula, ikiye böl. Soğanı ve biberi doğra, domatesi küp kes.",
-    "Tavada yağı yüksek ateşte ısıt, taşlıkları 5 dakika kızart. Soğanı ve biberi ekle, 5 dakika çevir.",
-    "Domates, kekik, pul biber ve tuzu koy, 5 dakika daha pişir."
+    "Taşlığı temizle: {tavuk-taslik} tavuk taşlığını dolaptan çıkar, tahtaya yay. Üstünde sarı, buruşuk zar kaldıysa ucundan tutup çek; acı ve lastik gibi olur. Yanlardaki yağlı kısımları kesip ayır. Musluk altında yıkama, sıçrar; kaynayan su temizler. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Haşlamaya koy: Taşlığı orta boy tencereye al, {su:1200} sıcak suyu ve {tuz:3} tuzu ekle, yüksek ateşte kaynat. Üste çıkan gri köpüğü kaşıkla topla, at.",
+    "Yumuşayana kadar haşla: Ateşi kısığa al, kapağı kapat, 55 dakika haşla. Su hafifçe fokurdasın ve taşlığın üstünü hep örtsün; azalırsa sıcak su ekle. Çatal en kalın yerine zorlanmadan girmeli. Bu sürede içi 74 °C'yi çoktan geçer, aradığın şey yumuşaklıktır. Sertse 10 dakika daha tut.",
+    "Sebzeyi doğra: Taşlık haşlanırken {sogan} soğanı yarım santim kalınlığında yarım ay kes. {biber} yeşil biberin çekirdeğini ayır, 1 cm'lik halka doğra. {domates} domatesi soy, 1 cm'lik küp yap. Üçünü ayrı tut.",
+    "Süz ve kurula: Taşlığı süz, 2 kaşık haşlama suyunu ayır. Her parçayı ortadan ikiye böl, kâğıt havluyla kurula. Islak taşlık yağı sıçratır ve kızarmaz.",
+    "Taşlığı kızart: 28 cm'lik tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca taşlığı kesik yüzü alta gelecek biçimde yay, 3 dakika oynatma. Kenarları kızarınca 2 dakika daha çevir.",
+    "Soğanı ve biberi kavur: Ateşi ortaya indir, soğanı ve biberi ekle. 5–6 dakika, soğan yumuşayıp kenarları sararana kadar karıştır. Tutarsa ayırdığın haşlama suyunu dök, dibi kazı.",
+    "Domatesle bitir: Domatesi, {kekik} kekiği, {pul-biber} pul biberi, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle. 5 dakika, domates ezilip suyunu çekene kadar açıkta pişir. Tuzuna bak, ocağı kapat, 2 dakika beklet. Düz tabağa yay, tavada kalan yağlı domatesi üstüne kaşıkla."
+  ],
+  "puf": [
+    "Taşlık kastır; az haşlanırsa lastik gibi kalır ve tavada yumuşamaz. Çatal rahat girmeden tavaya geçme.",
+    "Düdüklü tencerede haşlarsan buhar çıktıktan sonra 20–25 dakika yeter. Su, taşlığın iki parmak üstünde olsun.",
+    "Haşlamayı bir gün önceden yapabilirsin. Suyunun içinde, kapaklı kapta dolapta beklet; ertesi gün tavadaki iş 15 dakika sürer.",
+    "Saklama: Kavurma dolapta kapaklı kapta 3 gün durur. Isıtırken 2 kaşık su koy, dumanı tütene kadar çevir."
   ]
 }

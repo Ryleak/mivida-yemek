@@ -1,9 +1,10 @@
 {
   "ad": "Kadınbudu köfte",
   "ozet": "Yarısı kavrulmuş kıyma, dışı yumurtalı.",
-  "sure": 45,
+  "sure": 65,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -35,10 +36,20 @@
     }
   ],
   "adimlar": [
-    "Pirinci yumuşayana kadar 12 dakika haşla, süz, soğut. Soğanı ince doğra.",
-    "Kıymanın yarısını soğanla 7 dakika kavur, tabağa yayıp soğut. Sıcakken çiğ kıymaya katma.",
-    "Kavrulmuş ve çiğ kıymayı, pirinci, maydanozu, tuzu ve karabiberi 3 dakika yoğur. 12 yassı oval köfte yap.",
-    "Yumurtayı çırp. Köfteleri una, sonra yumurtaya bula.",
-    "Yağı orta ateşte ısıt, köfteleri her yüzü 4 dakika, altın rengi olana kadar kızart. İçi pembe kalmamalı. Çiğ kıymanın değdiği yeri köpüklü suyla yıka."
+    "Pirinci haşla: Küçük tencerede {su:600} suyu {tuz:3} tuzla kaynat. {pirinc} pirinci yıkayıp suya at, orta ateşte 12 dakika haşla. Tane yumuşasın ama ezilmesin; lapa pirinç harcı cıvıtır. Süz, geniş bir tabağa ince yay, soğusun.",
+    "Kıymanın yarısını kavur: Pirinç haşlanırken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Dolaptan aldığın {kiyma:225} kıymayı yağsız koy, 3 dakika ufalayarak çevir. Soğanı ekle, 5–6 dakika daha kavur; suyu uçsun, pembelik kalmasın. Öteki yarı dolapta beklesin.",
+    "Kavrulanı soğut: Soğanlı kıymayı geniş bir tabağa ince yay. 5 dakika tezgâhta buharı çıksın, sonra tabağı 5 dakika buzluğa koy. Elini değdirince soğuk gelmeli. Sıcakken çiğ kıymaya katarsan yağını eritir, harç gevşer ve köfte tavada dağılır.",
+    "Harcı yoğur: {maydanoz} maydanozu ince kıy. Dolaptan çıkardığın {kiyma:225} çiğ kıymayı geniş kaba al; kavrulmuş kıyma, pirinç, maydanoz, {tuz:5} tuz ve {karabiber:1} karabiberi ekle. 3–4 dakika yoğur; çiğ kıyma ötekileri tutan harçtır, ele yapışmaya başlayınca olmuştur.",
+    "Şekil ver, dolapta beklet: Elini ıslat, harçtan 12 eş parça al. Her birini 1,5 cm kalınlığında, uzun yassı oval yap. Tepsiye diz, üstünü ört, dolapta 10 dakika beklet; soğuyan köfte bulanırken biçimini korur. Vaktin varsa 30 dakika tut, çevirmesi daha da kolay olur. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Una ve yumurtaya bula: {un} unu düz tabağa yay, {yumurta} yumurtayı derin tabakta {tuz:1} tuzla çırp. Köfteyi önce una bula, fazlasını silkele, sonra yumurtaya batır. Bunu tava ısınırken, her köfteyi kızartmadan hemen önce yap; bekleyen un hamurlaşır.",
+    "İlk altısını kızart: Tavayı kâğıt havluyla silip orta ateşte 2 dakika ısıt, {zeytinyagi:20} zeytinyağını koy, tavayı eğip tabana yay. Bir damla yumurta hemen kabarıyorsa hazırdır; duman çıkarsa ocaktan çek. 6 köfteyi aralıklı koy, kalanı dolapta beklesin. 4 dakika oynatma. Altı altın rengi olunca iki spatulayla çevir, 4 dakika daha kızart.",
+    "Kalanını kızart: Pişenleri kâğıt havlu serili tabağa al. Tavadaki yanık yumurta kırıntılarını topla, {zeytinyagi:20} zeytinyağını koy, yarım dakika ısınınca kalan 6 köfteyi aynı biçimde kızart. Ateşi yükseltme; yumurta hemen yanar, içi çiğ kalır.",
+    "Kontrol et, dinlendir: En kalın köfteyi ortadan böl; pembe kıyma görünmemeli (71 °C). Pembelik varsa kısık ateşte 2 dakika daha tut. Köfteleri 3 dakika dinlendir ki kesince suyu akmasın, sonra üst üste koymadan tabağa diz."
+  ],
+  "puf": [
+    "Adını yumuşak dokusundan alır; bu dokuyu kavrulmuş kıymayla pirinç verir. Kıymanın hepsini çiğ koyarsan sıradan, sıkı köfte olur.",
+    "Harç dağılıyorsa ya pirinç sulu kalmıştır ya da az yoğrulmuştur. 2 dakika daha yoğur, 15 dakika dolapta tut.",
+    "Yumurta kaplaması köfteden ayrılıyorsa unun fazlası silkelenmemiştir ya da köfte erken çevrilmiştir.",
+    "Saklama: Dolapta 2–3 gün durur. Tavada kısık ateşte kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

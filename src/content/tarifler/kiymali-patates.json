@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı patates",
   "ozet": "Sulu tencere.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince, patatesi 2 cm'lik küpler doğra.",
-    "Tencerede yağı ısıt, kıymayı ekle, ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Patatesi ve tuzu ekle, 2 dakika çevir. Patatesin üstüne çıkacak kadar sıcak su ekle.",
-    "Kaynayınca kapağı kapat, kısık ateşte 25 dakika, patates çatalla kolay ezilene kadar pişir.",
-    "10 dakika dinlendir."
+    "Patatesi doğra: {patates} patatesi soy, 2 cm'lik küp kes; parçalar eş boyda olmazsa küçüğü ezilirken büyüğü çiğ kalır. Soğuk su dolu kaba at, sen kıymayı kavururken orada dursun; kararmaz. {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes.",
+    "Kıymayı kavur: Geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {kiyma} kıymayı dolaptan o anda alıp ekle, kaşığın sırtıyla ezerek 7 dakika çevir. Tencerede su kalmamalı, pembe yer görünmemeli (71 °C), kıyma yer yer kızarmalı.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı ekle, 3–4 dakika yumuşat. {domates-salcasi} domates salçasını kat, 1 dakika ezerek çevir. Yağ kırmızıya dönünce salça açılmış demektir.",
+    "Patatesi yağla buluştur: Patatesi sudan süz, kâğıt havluyla kabaca kurula ki yağ sıçramasın. Tencereye ekle, {tuz:6} tuzu ve {karabiber:1} karabiberi at, 2 dakika çevir. Her parça salçayla kaplansın; dışı hafif kavrulan patates suda dağılmaz.",
+    "Suyu ekle, kaynat: {su:500} sıcak suyu kenardan dök. Patatesin üstüne ancak çıkmalı, yüzdürmemeli. Dipte yapışan salçayı kazı, orta ateşte 3–4 dakikada kaynamaya getir.",
+    "Kısık ateşte pişir: Kapağı kapat, kısık ateşte 15–18 dakika pişir. 10. dakikada bir kez, patatesi ezmeden dipten çevir. Su patatesin yarısından aşağı indiyse yarım çay bardağı sıcak su kat.",
+    "Yumuşaklığını dene: En iri patatese çatal batır; kendi ağırlığıyla kayıp düşüyorsa pişmiştir. Çatalda asılı kalıyorsa 4–5 dakika daha tut. Suyu bol geldiyse kapağı açıp 2 dakika kaynat.",
+    "Dinlendir: Ocağı kapat, kapağı kapalı 3 dakika beklet. Patates suyun bir kısmını çeker, kalanı hafifçe koyulaşır. Tabağa önce patatesi, sonra kıymalı suyunu koy."
+  ],
+  "puf": [
+    "Koyu kıvam istiyorsan 3–4 parça patatesi tencerenin kenarında ez ve karıştır, su kendiliğinden bağlanır.",
+    "Haşlamalık, sıkı etli patates biçimini korur. Kızartmalık, unlu patates 12 dakikada dağılmaya başlar, erken bak.",
+    "Tuzlu geldiyse sıcak su ve birkaç küp patates ekleyip 10 dakika daha pişir; yalnız su eklemek tadı da seyreltir.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, buzluğa atma; donan patates sünger gibi olur. Dumanı tütene kadar ısıt."
   ]
 }

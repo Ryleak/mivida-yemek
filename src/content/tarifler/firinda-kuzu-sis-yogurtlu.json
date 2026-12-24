@@ -41,9 +41,20 @@
     }
   ],
   "adimlar": [
-    "Fırını 240 dereceye ısıt. Kuzuyu 2 santim küp doğra, sinirini ayıkla; iri kalırsa sert olur.",
-    "Eti yağ, kimyon, kekik ve tuzla ov. Biber ve soğanla sırayla şişe diz.",
-    "Şişleri tepsinin kenarlarına dayayıp havada bırak; et suyunda haşlanmaz. 8 dakika pişir.",
-    "Çevir, 7-8 dakika daha, kenarları kızarana kadar tut. Yoğurdu kıyılmış nane ve tuzla karıştırıp yanına koy."
+    "Fırını ısıt, şişi ıslat: Fırını alt-üst ayarda 240 dereceye getir (fanlıda 220), rafı ortanın bir üstüne koy. Bu sıcaklığa yaklaşık 15 dakikada çıkar. Tahta şiş kullanacaksan şimdi suya yatır, kuru tahta fırında yanar; metal şişte buna gerek yok.",
+    "Eti doğra: {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, kâğıt havluyla kurula. Beyaz sinirlerini ayıkla, eti 2 cm'lik küpler doğra. Küpler eş boyda olsun; iri kalan sert, ufak kalan kuru olur.",
+    "Eti baharatla: Eti bir kaba al, {zeytinyagi} zeytinyağı, {kimyon} kimyon, {kekik} kekik ve {tuz:4} tuz ile elinle ov. Hemen dizebilirsin, parçalar küçük olduğu için bekletmeden de tat alır. Vaktin varsa üstünü kapatıp dolapta 1–2 saat beklet.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberin sapını ve çekirdeğini çıkar, 3 cm'lik kareler kes. {kirmizi-sogan} kırmızı soğanı dörde böl, katlarını ikişer ikişer ayır. Sebze parçaları etten büyük olmasın; et tepsiden uzak kalıp kızarmaz.",
+    "Şişe diz: Dört şişe eti, biberi ve soğanı sırayla geçir. Parçalar birbirine değsin ama sıkışmasın; aralarından sıcak hava geçmezse et haşlanır. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Şişleri havada pişir: Kenarlı bir tepsinin dibine pişirme kâğıdı ser. Şişlerin iki ucunu tepsinin kenarlarına daya, et havada kalsın; kısa gelirse tepsinin üstüne fırın telini koy, şişleri tele diz. Ortanın bir üstündeki rafta 8 dakika pişir; etin üstü bozarır, kenarları kızarmaya başlar.",
+    "Çevir, tamamla: Şişleri maşayla ters çevir, 6–7 dakika daha pişir. Etin köşeleri kahverengi, biberin kenarı hafif yanık olunca hazırdır. Bir küpü kes; ortası en çok hafif pembe olmalı (63 °C). Kırmızıysa 2 dakika daha tut.",
+    "Naneli yoğurdu yap: Şişler pişerken {nane} nanenin yapraklarını ayır, yıka, kurula ve ince kıy. {yogurt} yoğurdu {tuz:1} tuz ile çırp, naneyi kat. Sofraya kadar dolapta tut.",
+    "Dinlendir, tabağa al: Şişleri tabakta 3 dakika beklet; suyu etin içine geri dağılır. Et ve sebzeyi şişten çatalla sıyır, naneli yoğurdu yanına koy."
+  ],
+  "puf": [
+    "Kuzunun but ya da sırt tarafından kesilmiş kuşbaşını iste. Kol ve gerdan bu kadar kısa sürede yumuşamaz, tencere yemeği içindir.",
+    "Et tepsinin dibinde yatarsa kendi suyunda haşlanır, gri kalır. Şişi havada tutmanın nedeni budur.",
+    "Kızarmadıysa pişirmeyi uzatma. Son 2 dakikada yalnız üst ısıtıcıyı aç ve başında bekle.",
+    "Saklama: Artan eti şişten çıkar, kapaklı kapta dolapta 3 gün tut. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Kavurmalı bulgur pilavı",
   "ozet": "Dolaptaki kavurmadan ana yemek.",
-  "sure": 25,
+  "sure": 35,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kavurma",
@@ -31,9 +32,19 @@
     }
   ],
   "adimlar": [
-    "Kavurmayı tencerede orta ateşte 3 dakika çöz, eti tabağa al, 1 kaşık yağını bırak.",
-    "Soğanı ve biberi bu yağda 4 dakika çevir. Salçayı ve rendelenmiş domatesi ekle, 2 dakika pişir.",
-    "Yıkanmış bulguru ve 2 su bardağı sıcak suyu koy, tuzunu az tut. Kapağı kapat, kısık ateşte 12 dakika, suyunu çekene kadar pişir.",
-    "Kavurmayı karıştır, ateşi kapat, 5 dakika demlendir."
+    "Kavurmayı erit: {kavurma} kavurmayı dolaptan çıkar, 2–3 cm'lik parçalara ayır. 24 cm'lik kalın tabanlı tencereye soğukken koy, orta ateşi yak, 3 dakika ısıt. Beyaz donmuş yağ çözülüp şeffaflaşınca eti tabağa al. Tencerede 1 yemek kaşığı yağ bırak, fazlasını bir kâseye ayır.",
+    "Sebzeyi hazırla: Kavurma erirken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {biber} yeşil biberin çekirdeğini çıkar, 1 cm'lik parçalara böl. {domates} domatesi rendele, elinde kalan kabuğu at. Isıtıcıda su kaynat.",
+    "Soğanı ve biberi çevir: Kavurma yağına soğanı ve biberi koy, orta ateşte 4 dakika karıştır. Soğan şeffaflaşmalı, biberin rengi parlamalı. Ayrıca yağ koyma, tencerede kalan yağ bulgura da yeter.",
+    "Salçayı ve domatesi pişir: {domates-salcasi} domates salçasını dibe yay, 1 dakika ez. Domatesi suyuyla ekle, 2 dakika kaynat. Kenarlarında kırmızı yağ kabarcıkları görününce çiğ tadı gitmiştir.",
+    "Bulguru ekle: {bulgur} pilavlık bulguru yıkamadan dök, 1 dakika çevirip sosa bula. {su:400} kaynar suyu, {tuz:2} tuzu ve {karabiber:1} karabiberi ekle, bir kez karıştır. Tuz az görünür; gerisi kavurmadan gelecek.",
+    "Eti üstüne koy, kapat: Fokurdayınca kavurma parçalarını bulgurun üstüne diz, dibe itme; altta kalan et yapışır. Kapağı kapat, en kısık ateşte 12–13 dakika pişir. Et buharla ısınır, suyu ve kokusu pilava iner. Kapağı bu sürede açma.",
+    "Suyuna bak: Pilavın yüzünde delikler açılmış olmalı. Kaşığı kenardan dibe indir; sos akıyorsa kapağı kapatıp 2 dakika daha tut. Tane sertse 3 kaşık kaynar su serp.",
+    "Demle ve karıştır: Ocağı kapat, kapağın altına kâğıt havlu ger, 10 dakika beklet. Domatesli bulgur nemli olur, havlu fazla buharı alır. Çatalla alttan üste kabart, eti parçalamadan karıştır. Tuzunu tat, geniş tabağa et üstte kalacak biçimde al."
+  ],
+  "puf": [
+    "Kavurmanın tuzu markaya göre çok değişir. Küçük bir parçayı baştan tat; çok tuzluysa bulgura hiç tuz koyma.",
+    "Yağı az bir kavurmada tencere kuru kalabilir. Soğanı 2 kaşık suyla çevir; su uçana kadar yumuşar, dibe yapışmaz.",
+    "Pilavlık bulgur kullan. İnce bulgur bu suyla ve sürede lapa olur.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. 2–3 kaşık suyla, kapaklı, etin ortası da dumanı tütene kadar ısıt."
   ]
 }

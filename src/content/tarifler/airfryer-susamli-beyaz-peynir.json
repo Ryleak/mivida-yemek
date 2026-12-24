@@ -1,9 +1,10 @@
 {
   "ad": "Airfryer susamlı beyaz peynir",
   "ozet": "Dışı kıtır, üstünde ince bal.",
-  "sure": 16,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "beyaz-peynir",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Sert beyaz peyniri 1,5 santim kalınlıkta 4 parçaya böl, kağıt havluyla kurula.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Peyniri una, çırpılmış yumurtaya, sonra susama bula; susamı elinle bastır, yoksa fan uçurur.",
-    "Sepete pişirme kağıdı ser, peynirleri aralıklı koy; ağırlıkları kağıdı tutar. Üstlerine yağ sür.",
-    "8 dakika, susam kızarana kadar pişir. Çevirme, peynir yumuşakken dağılır.",
-    "1 dakika beklet, balı gezdir, dilimlenmiş salatalıkla ye. Peynir tuzludur, tuz atma."
+    "Peyniri kes: {beyaz-peynir} beyaz peyniri dolaptan şimdi çıkar; soğukken sıkı durur, kırılmaz. Bıçağı ıslatıp 1,5 cm kalınlığında 4 eş parçaya böl. İnce kesersen pişerken yayılır. Her parçayı kâğıt havluya koy, üstünden hafifçe bastırıp suyunu al.",
+    "Airfryer'ı ısıt: 200 dereceye ayarla, boş olarak 3 dakika çalıştır. Sıcak hava susamı hemen kızartmalı; soğuk başlarsan kabuk tutmadan peynir yumuşar ve akar.",
+    "Üç tabak kur: İlk tabağa {un} unu, ikinciye {yumurta} yumurtayı kır ve çatalla 20 saniye çırp, üçüncüye {susam} susamı yay. Soldan sağa bu sırayla diz. Un yumurtayı, yumurta susamı tutar; sırayı atlarsan kaplama soyulur.",
+    "Peyniri kapla: Parçayı una bula, fazlasını silkele. Yumurtaya batır, akıt. Susama koy, her yüzünü avucunla bastır. Yan yüzleri unutma; açık kalan yerden peynir sızar. Kaplanan parçaları tabakta yan yana beklet.",
+    "Sepete yerleştir: Pişirme kâğıdını dört parçanın altına yetecek boyda kes, sıcak sepete ser ve peynirleri hemen üstüne, 2 cm arayla koy. Peynirin ağırlığı kâğıdı tutar. {zeytinyagi} zeytinyağını üstlerine fırçayla, bastırmadan değdir.",
+    "Airfryer'da kızart: 200 derecede 8 dakika pişir, çevirme; ısınan peynir yumuşaktır, spatula altında dağılır. Susam altın rengi olmalı, parmakla dokununca kabuk sert gelmeli. 6. dakikada bak; susam koyulaşmışsa o anda al, yanık susam acıdır.",
+    "Balla ver: Parçaları kâğıdıyla birlikte tahtaya çek, 1 dakika beklet; içi biraz toplanır. {salatalik} salatalığı yarım santim kalınlığında halka doğrayıp iki tabağa yay. Peyniri geniş spatulayla yanına al, {bal} balı ince ince gezdir. Peynir tuzlu olduğu için tuz atma."
+  ],
+  "puf": [
+    "Sert, dilimlenince ufalanmayan beyaz peynir seç. Yumuşak ve sulu olanı kaplamanın içinde erir, dışarı akar.",
+    "Peynir çok tuzluysa kestiğin parçaları soğuk suda, dolapta 30 dakika beklet, iyi kurula. Süreye katılmadı.",
+    "Kaplamadan yumurta artar. Kapaklı bardakta dolaba koy, en geç ertesi gün pişirerek kullan.",
+    "Saklanmaz, soğuyunca susam yumuşar. Kaplanmış çiğ parçaları dolapta en çok 2 saat tutup yemeden önce pişirebilirsin. Bal, bir yaşından küçük bebeğe verilmez."
   ]
 }

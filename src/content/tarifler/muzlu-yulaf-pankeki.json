@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "muz",
@@ -20,13 +21,25 @@
     {
       "urun": "tarcin",
       "miktar": 1
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
     }
   ],
   "adimlar": [
-    "Muzu, yumurtaları, yulafı ve tarçını blenderda 30 saniye pürüzsüz olana kadar çek.",
-    "5 dakika dinlendir; yulaf şişer.",
-    "Yapışmaz tavayı kısık-orta ateşte ısıt, birkaç damla yağla sil.",
-    "Kaşıkla küçük yuvarlaklar dök; büyük yaparsan çevirirken dağılır.",
-    "Kenarları matlaşıp altı kızarınca, 2-3 dakika, çevir. Öbür yüzünü 2 dakika pişir."
+    "Yulafı ve muzu çek: {yulaf} yulafı blendera koy, 15 saniye çekip toz yap. {muz} muzu soy, elinle dörde bölüp üstüne at. {yumurta} yumurtayı kır, {tarcin} tarçını ve {tuz:0.5} tuzu ekle. 30 saniye çek; yüzey pürüzsüz ve köpüklü olmalı. Tuz muzun tadını açar, atlama.",
+    "Hamuru dinlendir: Kapta, tezgâhta 4 dakika beklet. Yulaf muzun suyunu çeker, hamur kaşıktan kalın bir şerit gibi akar. Muz çok olgunsa hamur sulu kalabilir; o zaman 2 dakika daha beklet. Kaşıkta yığılıp akmıyorsa {su:15} su kat.",
+    "Tavayı ısıt: Hamur beklerken 28 cm'lik yapışmaz tavayı kısık-orta ateşte 2 dakika boş ısıt. {zeytinyagi:2} zeytinyağını koy, kâğıt havluyla ince yay. Bir çay kaşığı hamurla dene: 1 dakikada altı açık altın rengi oluyorsa ısı doğrudur, kahverengi oluyorsa ateşi kıs.",
+    "İlk partiyi dök: Her biri için 2 yemek kaşığı hamur dök, 8 cm'lik yuvarlak olsun. Tavaya dört tane koy, aralarında 2 cm bırak. 2–3 dakika dokunma. Kenar matlaşıp üstte açılan kabarcıklar kapanmadan kalınca çevirme zamanıdır.",
+    "Çevir: İnce spatulayı pankekin tamamının altına sok, tek harekette çevir. Muzun şekeri çabuk renk verir; altı koyu altın rengi olmalı, siyah benek görünüyorsa ateşi hemen kıs. Öteki yüzü 1,5–2 dakika pişir.",
+    "Kalanı pişir: Pişenleri tabağa al, üst üste koyma, buharda yumuşarlar. Tavaya {zeytinyagi:1} zeytinyağını aynı kâğıt havluyla sür, kalan hamuru aynı biçimde pişir. Tava kızıştığı için ikinci partinin altına 2. dakikada bak.",
+    "Kontrol et ve ye: En kalın pankekin ortasına parmağınla bas; yaylanmalı, parmak izi çukur kalmamalı. Birini böl: içi nemli ama toplu olur, ıslak hamur akmaz. Akıyorsa kapak altında kısık ateşte 1 dakika daha tut. Ilık ya da sıcak ye."
+  ],
+  "puf": [
+    "Kabuğu benekli, yumuşak muz seç. Sert muz hem tatsızdır hem blenderda topak bırakır, topak olan yer tavada yanar.",
+    "Pankek dağılıyorsa sebep çoğu zaman erken çevirmektir. Alt yüz tutmadan spatula girmez; yarım dakika daha bekle, küçük dök.",
+    "Blender yoksa muzu çatalla ez, yulafı elinde ufala, yumurtayla çırp ve 10 dakika beklet. Pankek daha taneli ama sağlam olur.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, ertesi gün ye. Kuru tavada kısık ateşte, kapak altında her yüzünü 1 dakika ısıt; yüksek ateşte muz kararır."
   ]
 }

@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Pirzolaları kurula, kalın yerlerini bıçakla hafif yar; eşit pişsin. Kekik, sarımsak tozu, toz biber ve tuzla ov.",
-    "Geniş tavayı orta-yüksek ateşte 2 dakika ısıt, yağ koyma. Etleri derili yüzü alta gelecek şekilde koy, 6 dakika dokunma.",
-    "Çevir, 5 dakika daha pişir. Yağını saldıkça fazlasını kaşıkla al.",
-    "En kalın yerini kes: içi bembeyaz, suyu berrak olmalı. Limon sık, rokayla ye."
+    "Pirzolayı düzelt: {tavuk-pirzola} tavuk pirzolayı dolaptan pişireceğin an çıkar, yıkama. İki yüzünü, özellikle derisini kâğıt havluyla bastırarak kurula; deri kuruysa çıtır olur. Et yüzünde 1,5 cm'den kalın yer varsa bıçakla yarım santim derinliğinde birkaç çizik at, her yanı aynı anda pişsin.",
+    "Deriyi tuzla: Yalnız derili yüze {tuz:2} tuz serp, elinle yay. Baharatı deriye sürme; uzun süre tavaya değen yüz odur ve kırmızı biber orada yanar. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Derisini kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 1 dakika ısıt, yağ koyma. Etleri derili yüzü alta gelecek biçimde, üst üste bindirmeden yatır. Spatulayla 20 saniye bastır ki deri büzülmesin. 6–7 dakika hiç oynatma; deri kendi yağını bırakır ve o yağda kızarır.",
+    "Et yüzünü baharatla: Deri kızarırken {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {kirmizi-toz-biber} kırmızı toz biberi ve {tuz:2} tuzu bir kasede karıştır. Tavadaki etlerin üste bakan yüzüne eşit serp. Tavada yağ birikirse fazlasını kaşıkla ısıya dayanıklı bir kaba al, lavaboya dökme.",
+    "Rokayı hazırla: Et tavadayken {roka} rokayı yıka, silkele, kâğıt havluyla kurula, kalın saplarını at ve iki tabağa yay. {limon} limonu ikiye böl, çekirdeklerini bıçağın ucuyla çıkar.",
+    "Çevir ve bitir: Derinin kenarı koyu altın olup et tavadan kendiliğinden ayrılınca maşayla çevir. Orta ateşte 3–4 dakika daha pişir. Baharat kararıyorsa ateşi kısık-ortaya indir. Üstte kalan çıtır deriyi örtme, kapak kapatırsan buhardan yumuşar.",
+    "Kontrol et, dinlendir: En kalın yeri kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2 dakika daha tut. Etleri derisi üstte olacak biçimde boş bir tabağa al, 2 dakika beklet; suyu içine dağılır. Rokanın üstüne koy, limonu yemeden hemen önce rokaya ve etin kenarına sık."
+  ],
+  "puf": [
+    "Deri tavaya yapıştıysa henüz kızarmamıştır. Zorlayıp yırtma, 1 dakika daha bekle, kendiliğinden bırakır.",
+    "Dört parça tavaya sığmıyorsa iki seferde pişir. Sıkışan et su salar, deri kızarmak yerine haşlanır.",
+    "Limonu doğrudan derinin üstüne sıkma. Islanan deri birkaç dakikada yumuşar.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Derisi alta gelecek biçimde kuru tavada, kısık ateşte dumanı tütene kadar ısıt; deri yeniden çıtırlaşır."
   ]
 }

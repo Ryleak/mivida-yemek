@@ -4,6 +4,8 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "hamsi",
@@ -27,13 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Hamsilerin başını kopar, karnını parmağınla açıp kılçığını çek, iç organları al, soğuk suda yıka, süz.",
-    "Soğanı ince halka, domatesi yarım ay doğra, tepsiye yay, tuzla.",
-    "Hamsileri balık sırtı üstte, yan yana tek sıra diz. Tuz serp, yağı gezdir.",
-    "20 dakika pişir; et opak olup kılçıktan kolay ayrılmalı.",
-    "Limon sık, sıcak ye."
+    "Hamsiyi ayıklanmış al: {hamsi} hamsiyi pişireceğin gün al, balıkçıya başını ve içini temizlet; eve gelince dolaba koy. Evde ayıklayacaksan 15 dakika ekle: başı sırt tarafından tutup karna doğru çek, iç organlar başla birlikte gelir; soğuk suda bir kez durula, hemen kurula. Kılçığı içinde kalsın, pişince kendiliğinden ayrılır.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Fırınla birlikte gelen büyük tepsiyi çıkar; hamsiler tek sıra sığmalı.",
+    "Sebzeyi doğra: {sogan} soğanı 2–3 milimlik ince halkalar kes. {domates} domatesi yarım santim kalınlığında yarım ay dilimle. Tepside {zeytinyagi:5} zeytinyağı ve {tuz:2} tuzla karıştırıp tabana yay.",
+    "Sebzeyi önden pişir: Tepsiyi fırın daha ısınırken orta rafa koy, 10 dakika tut. Soğan yumuşamalı, domates suyunu salmaya başlamalı. Hamsi çok çabuk piştiği için soğan onunla aynı anda girerse diri ve keskin kalır.",
+    "Hamsiyi kurula: Sebze fırındayken hamsiyi dolaptan çıkar. Balıkçıda temizlenen hamsiyi yeniden yıkama; karnında kan kaldıysa nemli kâğıt havluyla sil. Kâğıt havlunun üstüne yay, bir havluyla da üstten bastır; ıslak balık kızarmaz. Bir kapta {zeytinyagi:10} zeytinyağı, {tuz:4} tuz ve {karabiber:1} karabiberle elinle nazikçe bula.",
+    "Tepsiye diz: Tepsiyi çıkar. Hamsileri sebzenin üstüne sırtları yukarı gelecek biçimde, yan yana ve tek sıra diz. Üst üste binen balık kızarmaz, altta kalanı çiğ kalır. Balığın değdiği kabı sıcak, köpüklü suyla yıka.",
+    "Fırınla: Orta rafta 12–15 dakika pişir, çevirme. Sırtları gümüş renginden altın kahverengiye döner, kuyrukları çıtırlaşır, tepsinin kenarından cızırtı gelir.",
+    "Kontrol et, limonla ye: Bir hamsiyi sırtından arala; eti mat beyaz, yaprak yaprak ve kılçıktan kolayca sıyrılıyor olmalı (63 °C). Pembe iz kaldıysa 2 dakika daha tut. Hamsiyi altındaki soğanla birlikte tabağa al, {limon} limonu dilimleyip sofrada üstüne sık."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Limonu fırına girmeden sıkma. Asit balığın derisini ıslatır, kızarması gecikir; sofrada sıkılan limon daha canlı kalır.",
+    "Üstü daha çıtır olsun istersen son 2 dakika fırının üst ızgarasını aç ve başından ayrılma, bu kadar ince balık bir anda kararır.",
+    "İri hamside 15 dakika, parmak boyundaki küçük hamside 10–11 dakika yeter. Fazla kalan hamsi kurur ve kılçığa yapışır.",
+    "Saklama: En iyisi hemen yemektir. Artanı kapaklı kapta dolapta 1 gün tut, 200 derecelik fırında 4–5 dakikada ısıt."
+  ]
 }

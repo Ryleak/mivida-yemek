@@ -1,7 +1,7 @@
 {
   "ad": "Edamameli brokolili badem tava",
   "ozet": "Sarımsaklı, limonlu brokoli ve kızarmış bademle edamame.",
-  "sure": 20,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,10 +37,18 @@
     }
   ],
   "adimlar": [
-    "Brokoliyi lokmalık çiçeklere ayır, sapını soyup ince dilimle. Bademi iri doğra, sarımsağı ince kes.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Bademi kuru tavada 2 dakika kızartıp ayır. Aynı tavaya brokoliyi ve 50 ml suyu koy, kapağı kapalı 4 dakika tut; kapağı açıp sarımsakla suyu çekilene kadar çevir.",
-    "Edamameyi brokoliyle birleştir. Limon suyunu, pul biberi ve bademi ekleyip sıcak ye."
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere böl. Sapını atma: dıştaki sert, lifli kabuğu soy, içini yarım santim kalınlığında dilimle. Dilimler ince olunca çiçeklerle aynı anda pişer.",
+    "Bademi kavur: {badem} bademi 28 cm'lik kapaklı, kuru tavaya koy. Orta ateşte 3 dakika, durmadan sallayarak ısıt. Kokusu çıkıp kabuğu çatlayınca hemen tahtaya boşalt; sıcak tavada kalırsa içten yanar. Soğuyunca bıçakla iri kır.",
+    "Buharda pişir: Aynı tavaya {edamame} donmuş iç edamameyi çözdürmeden yay, üstüne brokoliyi koy. {su:80} sıcak su ve {tuz:2} tuz ekle, kapağı kapat, orta-yüksek ateşte 5 dakika pişir. Edamame altta duruyor çünkü donmuş; suya ve ateşe o yakın olmalı.",
+    "Sarımsağı doğra: Bu 5 dakikada {sarimsak} sarımsağı soy, bıçağın yanıyla ez, incecik kıy. {limon-suyu} limon suyunu bir bardakta hazır tut.",
+    "Suyunu uçur: Kapağı aç. Brokoli canlı yeşil olmalı, bıçağın ucu sapına hafif dirençle girmeli; bir edamame tanesi de ısırınca yumuşak gelmeli. Sertse 1 dakika daha kapalı tut. Sonra 1–2 dakika kapaksız bekle, tavanın dibi kurusun.",
+    "Yağda çevir: {zeytinyagi} zeytinyağını kenardan gezdir, 2 dakika oynatmadan tut; brokolinin değen yüzü kahverengileşsin. Sarımsağı ve {pul-biber} pul biberi at, 1 dakika karıştır. Sarımsak sararınca ocağı kapat, kararmasını bekleme.",
+    "Limonla, bademle bitir: Limon suyunu gezdir, bir kez çevir ve tadına bak. Düz tabağa yay, bademi en üste serp. Bademi tavaya karıştırırsan nemden yumuşar; çıtır kalsın diye en son giriyor."
+  ],
+  "puf": [
+    "Limon suyu brokolinin yeşilini 10 dakikada haki renge çevirir. Yemeden hemen önce dökmenin nedeni budur.",
+    "Tavanın dibinde su varken yağ koyma. Sıçrar, üstelik brokoli kızarmak yerine haşlanmayı sürdürür.",
+    "Paketten kabuklu edamame çıktıysa bu yöntem olmaz: 5 dakika haşla, taneleri sıkıp çıkar, sonra brokoliye kat.",
+    "Artan yemek kapaklı kapta dolapta 2–3 gün durur. Bademi ayrı sakla; tavada 2 dakika ısıtıp üstüne öyle serp."
   ]
 }

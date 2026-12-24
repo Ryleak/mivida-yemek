@@ -1,9 +1,11 @@
 {
   "ad": "Tavada kıymalı patates",
   "ozet": "Fırın istemez.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "tava",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,12 +29,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi 1 cm'lik küpler doğra, soğanı ince doğra.",
-    "Geniş tavada yağı orta ateşte ısıt, patatesi yay, kapağı kapalı 12 dakika, ara ara çevirerek pişir.",
-    "Patatesi kenara çek. Boşalan yerde kıymayı ve soğanı ufalayarak 6 dakika, pembelik kalmayana kadar kavur.",
-    "Salçayı ekle, her şeyi karıştır, tuzla.",
-    "Yarım çay bardağı su ekle, kapağı kapalı 4 dakika pişir. Patates çatalla deliniyorsa hazır."
+    "Patatesi hazırla: {patates} patatesi yıka, soy, 1 cm'lik küp doğra. Süzgeçte soğuk suyla çalkala; üstündeki nişasta giderse küpler birbirine yapışmaz. Temiz bir bezle kurula, ıslak patates yağı sıçratır. Küpler eş boyda olsun ki hepsi aynı anda yumuşasın.",
+    "Tavayı ısıt: Kapağı olan 28 cm'lik geniş, yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, tabana yay. Bir patates küpü değdiğinde cızırdıyorsa hazırdır.",
+    "Patatesi pişir: Patatesi olabildiğince tek sıra yay, {tuz:2} tuz serp, kapağı kapat. Orta ateşte 10 dakika, 3 dakikada bir alttan üste çevirerek pişir. Kapağı aç, 2 dakika daha çevir; kenarlar altın rengi olsun. Bıçağın ucu küpe kolayca girince tabağa al.",
+    "Soğanı doğra: Patates pişerken {sogan} soğanı yarım santimden küçük küpler hâlinde doğra. {domates-salcasi} domates salçasını bir kâseye ölç. Kıymayı bu sırada çıkarma, tavaya girene kadar dolapta kalsın.",
+    "Kıymayı kavur: Aynı tavayı orta-yüksek ateşe al, {kiyma} kıymayı yay. 2 dakika dokunma, sonra tahta kaşıkla ufalayarak 2–3 dakika kavur. Suyu uçup cızırdamaya başlayınca soğanı ekle, 3 dakika daha, soğan şeffaflaşana kadar çevir. Kıymada pembelik kalmamalı (71 °C).",
+    "Salçayı kavur: Ateşi ortaya indir. Salçayı, {tuz:3} tuzu ve {karabiber:1} karabiberi kıymaya ekle, 1 dakika karıştır. Salça kıymanın yağıyla parlayıp koyu kırmızı olunca çiğ tadı gitmiştir.",
+    "Birleştir: {su:60} sıcak suyu dök, dipteki tortuyu kazı. Patatesi geri koy, ezmeden bir iki kez çevir. Kapağı kapat, kısık ateşte 3 dakika tut; patates salçalı suyu çeksin.",
+    "Kıvama bak: Kapağı aç. Dipte su varsa ateşi yükseltip 1 dakika kaynat, kuruysa 2 kaşık sıcak su gezdir. En iri küpü çatalla dene, ezilmeden delinmeli. Tuzuna bak, tahta kaşıkla küpleri kırmadan tabağa al."
   ],
-  "alet": "tava",
-  "bulasik": 1
+  "puf": [
+    "Patatesi ve kıymayı birlikte pişirme. Kıymanın suyu patatesi haşlar, ne o kızarır ne öteki.",
+    "Patatesin dışı kızardı içi sertse ateş yüksektir. Ateşi kıs, 2 kaşık su at, kapağı kapatıp 3 dakika bekle.",
+    "Patatesi üç dakikadan sık çevirme. Kabuk bağlamadan çevrilen küp tavaya yapışır ve dağılır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada 2 kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
+  ]
 }

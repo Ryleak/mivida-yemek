@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Levrek filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve levreği ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula, gazlı ocağın orta-yüksek alevine koy. Maşayla ara ara çevirerek 8 dakika, kabuğu her yanda kararıp çatlayana kadar tut. Kâseye al, üstünü tabakla kapat, 5 dakika terlet. Gazlı ocağın yoksa biberi boyuna böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Sosu ve marulu hazırla: Biber közlenirken {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır. Topaklanınca durma; {su:10} ılık suyu iki seferde ekle, yoğun ama akan bir sos olana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Levreği hazırla: {levrek} levrek filetosunu dolaptan şimdi çıkar, yıkama. Parmağını etin ortasında baştan kuyruğa gezdir, eline gelen kılçıkları cımbızla ya da tırnağınla çek. İki yüzünü, özellikle derisini kâğıt havluyla kurula; ıslak deri tavaya yapışır. {tuz:1.5} tuz ve {karabiber} karabiberi iki yüzüne serp. Limonu şimdi sürme, balığı ıslatır.",
+    "Tavayı ısıt: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayınca {zeytinyagi} zeytinyağını koy, tavayı eğerek tabana yay. Yağ dalgalanınca hazırdır.",
+    "Levreği pişir: Filetoyu derisi alta gelecek biçimde koy, ilk 20 saniye spatulayla hafifçe bastır ki deri kıvrılmasın. 3–4 dakika oynatma; et kenardan ortaya doğru beyazlaşır. İnce spatulayla bir kez çevir, 1–2 dakika daha tut. Çatalla en kalın yerine dokun: eti mat beyaz olmalı, yaprak yaprak ayrılmalı (63 °C).",
+    "Limonla, parçala: Levreği tabağa al, {limon-suyu:10} limon suyunu üstüne gezdir, 1 dakika beklet. Çatalla 3–4 iri parçaya ayır; bu sırada gözden kaçan kılçığı da bulursun. Derisi çıtırsa bırak, yumuşaksa sıyırıp at.",
+    "Biberi soy, dürümü sar: Biberin kabuğunu elinle sıyır, sapını ve çekirdeğini at, 1 cm'lik şeritler kes, kâğıt havluda kurula. {tam-bugday-lavas} lavaşı silinmiş tavada her yüzü 15 saniye ısıt. Sosu ortasına sür, marulu ve biberi diz, levreği en üste koy ki ezilmesin. Alt kenarı içe katla, sıkmadan ama boşluk bırakmadan yuvarla. İkiye bölüp hemen ye."
+  ],
+  "puf": [
+    "Levrek filetosu incedir, 1 dakika fazlası kurutur. Üst yüzü neredeyse tümüyle beyazlaşınca çevir; ikinci yüz yalnız rengini almak içindir.",
+    "Balık spatulaya direniyorsa zorlama, 30 saniye daha bekle. Derisi kızarınca tavadan kendiliğinden ayrılır; erken çevrilen fileto dağılır.",
+    "Hazır közlenmiş kapya kullanırsan süz ve kurula; o zaman közleme düşer, dürüm 15 dakikada biter.",
+    "Saklama: Pişmiş levrek kapaklı kapta dolapta 1 gün durur ve soğuk sarılırsa daha az kokar. Hazır sarılmış dürümü saklama, lavaş hamurlaşır."
   ]
 }

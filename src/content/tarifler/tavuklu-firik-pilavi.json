@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu firik pilavı",
   "ozet": "İsli buğday, didiklenmiş tavuk.",
-  "sure": 50,
+  "sure": 65,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kalcali-but",
@@ -31,9 +32,21 @@
     }
   ],
   "adimlar": [
-    "Butları tuzlu suda 30 dakika haşla, didikle, suyunu sakla. Firiği üç su yıka, taşını ayıkla.",
-    "Tencerede tereyağıyla ince doğranmış soğanı 4 dakika yumuşat, firiği ekle, 2 dakika çevir.",
-    "600 mililitre sıcak tavuk suyu, karabiber ve tuz koy. Kapağı kapat, kısık ateşte 25 dakika, su çekilene kadar pişir.",
-    "10 dakika demlendir. Tavuğu üstüne koy, bademi kuru tavada kavurup serp."
+    "Tavuğu haşlamaya koy: Isıtıcıda su kaynat. {tavuk-kalcali-but} kalçalı budu dolaptan çıkar, yıkamadan orta boy tencereye koy. {su:1500} sıcak suyu ve {tuz:6} tuzu ekle, yüksek ateşte kaynat, köpüğünü kaşıkla al. Ateşi kısığa indir, kapağı kapat. Toplam 35 dakika pişecek.",
+    "Firiği ayıkla ve yıka: But pişerken {firik} firiği düz bir tepsiye yay, taş ve kararmış tane varsa ayır. Derin kapta üç kez suyla çalkala; saman ve is suyun üstüne çıkar, dök. Süzgeçte bırak, suyu aksın. Islatmak gerekmez.",
+    "Bademi ve soğanı hazırla: {badem} bademi kuru tavada, orta ateşte 3 dakika sallayarak kavur, tabağa al, iri kıy. {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes.",
+    "Soğanı yumuşat: 22–24 cm'lik kalın tabanlı ikinci tencerede {tereyagi} tereyağını orta ateşte erit. Köpürünce soğanı koy, 4 dakika, şeffaflaşana kadar çevir. Tereyağı kahverengiye dönerse ateşi kıs.",
+    "Firiği kavur: Süzülmüş firiği ekle, 2 dakika karıştır. Her tane yağlansın, isli kokusu çıksın; yağlanan tane birbirine yapışmaz.",
+    "Tavuk suyunu ekle: Tavuk 20 dakika pişince tencereden {su:700} sıcak tavuk suyunu ölç, süzgeçten geçirip firiğe dök. {karabiber} karabiberi at. Suyu tat; tuzu hafif kalıyorsa {tuz:1} tuz kat. Butlar kalan suyunda, kapağı kapalı pişmeyi sürdürsün.",
+    "Pilavı pişir: Kaynayınca ateşi en kısığa al, kapağı kapat, 25 dakika pişir. Bitmesine 3 dakika kala bak: su çekilmiş, yüzeyde küçük delikler açılmış olmalı. Tane hâlâ sertse yarım çay bardağı sıcak tavuk suyu daha gezdir.",
+    "Tavuğu didikle: Firiğe suyunu verdikten 15 dakika sonra butların 35 dakikası dolar; pilav pişerken onları çıkar. En kalın yerinden kemiğe kadar kes; suyu berrak, kemik dibi pembesiz olmalı (74 °C). 5 dakika soğut, derisini at, eti iki çatalla kalın lif lif ayır. Kemikleri tek tek ayıkla, etin üstünü kapat.",
+    "Demle: Pilavın 25 dakikası dolunca ocağı kapat. Kapağın altına temiz bir bez ya da kâğıt havlu ger, 10 dakika açmadan beklet. Bez buharı emer, pilav ıslanmaz.",
+    "Tabağa al: Pilavı çatalla alttan üste kabart, geniş tabağa yay. Tavuğu üstüne koy, bir kaşık sıcak tavuk suyuyla nemlendir, kavrulmuş bademi serp."
+  ],
+  "puf": [
+    "Firik sert bir buğdaydır, geç yumuşar. Yirmi dakikada dişe geliyorsa bozuk değildir, sıcak su ve 5 dakika daha ister.",
+    "Artan tavuk suyunu dökme. Süzüp kapaklı kapta dolapta 3 gün, buzlukta 2 ay saklarsın; çorbaya ve pilava girer.",
+    "Eti sıcakken ama elini yakmayacak kadar ılıkken didikle. Soğuyan but kemiğe yapışır, zor ayrılır.",
+    "Saklama: Pilav dolapta 2 gün durur. Isıtırken 2–3 kaşık su serp, kapağı kapat, dumanı tütene kadar kısık ateşte tut."
   ]
 }

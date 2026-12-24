@@ -1,9 +1,10 @@
 {
   "ad": "Fırında ezine, domates ve zeytin",
   "ozet": "Yumuşayan peynir ekmeğe sürülür.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "ezine",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Ezine peynirini bütün kalıp halinde küçük bir fırın kabının ortasına koy.",
-    "Cherry domatesleri ikiye böl, zeytinlerin çekirdeğini çıkar, peynirin çevresine yay.",
-    "Zeytinyağını ve kekiği gezdir. Peynir ve zeytin tuzludur, tuz ekleme.",
-    "18-20 dakika, domatesler büzüşüp peynirin kenarı kızarana kadar pişir. Ekmeği son 3 dakikada yanında ısıt.",
-    "Peyniri domatesin suyuyla kaba kaba ez, ekmeğin üstüne sür."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 210 dereceye ayarla (fanlıda 190). Isınması 10 dakika sürer, sebzeyi o arada hazırla. Bu yemek yavaş pişer; domates suyunu bırakıp koyulaşsın diye kızgın ızgara kullanılmaz.",
+    "Zeytini ayıkla: {zeytin} zeytini tezgâha koy, bıçağın yanıyla üstüne bastır; eti yarılır, çekirdeği elinle çıkar. İri parçalar kalsın, küçük kıyılırsa fırında kurur ve acılaşır.",
+    "Domatesi böl: {cherry-domates} cherry domatesleri yıka, kurula, ikiye kes. 20 cm'lik fırın kabında {zeytinyagi} zeytinyağı ve {kekik} kekikle karıştır, zeytini de kat. Peynir ve zeytin yemeği tuzlar, tuz ekleme.",
+    "Peyniri yerleştir: {ezine} ezine peynirini suyundan çıkar, kâğıt havluyla her yanını kurula. Domatesleri kenara iterek kabın ortasına bütün kalıp hâlinde koy. Domatesleri çevresine tek kat yay; peynirin üstüne çıkmasınlar ki yüzü kızarsın.",
+    "Pişir: Orta rafta 18 dakika pişir. Domatesler büzüşüp suyunu salmalı, bu su kenarda kabarcık çıkararak kaynamalı, peynirin köşeleri sararmalı. Kaşığın ucuyla peynire bas; içine kolayca giriyorsa olmuştur, sertse 3 dakika daha tut.",
+    "Ekmeği ısıt: {tam-bugday-ekmegi} tam buğday ekmeğini dilimle. Son 3 dakikada kabın yanına, rafın üstüne diz; dışı çıtırlaşır, içi yumuşak kalır. Daha uzun kalırsa kuruyup sürerken kırılır.",
+    "Ez, sür: Kabı altlığa al, 1 dakika beklet. Peyniri çatalla kaba kaba ez, domatesin suyuyla karıştır; parçalı ve ıslak bir ezme olur. Kaşıkla ekmeğe yay, her dilime domates ve zeytin düşsün. Peynir soğudukça sertleşir, sıcakken ye."
+  ],
+  "puf": [
+    "Ezine olgun ve yağlı bir peynirdir, ısınınca krem gibi yumuşar. Yumuşamıyorsa peynir yağsızdır; ezerken domates suyunu biraz daha karıştır.",
+    "Kabın dibinde çok su kaldıysa domates suludur. Peyniri tabağa al, kabı 3 dakika daha fırına ver, su koyulaşsın.",
+    "Kalıbı bölmeden pişir. Küçük parçalar bu sürede kuruyup sertleşir, bütün kalıbın içi yumuşak kalır.",
+    "Artanı kapaklı kapta dolapta 2 gün tutabilirsin. Soğuk ezme olarak yenir ya da 180 derecede 6 dakikada ısınır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "hindi-gogsu",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi süz, durula. Çarliston biberi halka doğra, domatesleri ikiye böl, sarımsağı ez.",
-    "Hindiyi ayrı tahtada, liflere dik, yarım santim şeritlere kes. Sonra tahtayı ve elini köpüklü sıcak suyla yıka.",
-    "Tencerede yağı kızdır, hindiyi tuz ve kimyonla 4 dakika çevir.",
-    "Biberi, sarımsağı ve domatesi ekle, 3 dakika kapaksız pişir; domates ezilip su bıraksın.",
-    "Fasulyeyi ve 50 ml suyu kat, 3 dakika kaynat. Hindinin içinde pembelik kalmasın. Sirkeyi son anda gezdir."
+    "Fasulyeyi süz: Isıtıcıda biraz su ısıt. {fasulye-konserve} konserve fasulyeyi süzgece dök, köpüğü gidene kadar durula, suyunu akıt; kutu suyu tuzlu ve yapışkandır. {sarimsak} sarımsağı ez. Biberi ve domatesi hindi kızarırken doğrayacaksın.",
+    "Hindiyi kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula. Ayrı tahtada, liflere dik, yarım santim kalınlığında ince şerit doğra; lifi kısa kesilen hindi yumuşak kalır. {tuz:2.5} tuz ve {kimyon} kimyonla ov, bekletme.",
+    "Tencereyi ısıt: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt. O sırada tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka. {zeytinyagi} zeytinyağını koy, dalgalanmasını bekle.",
+    "Hindiyi kızart: Şeritleri tek sıra yay, 2 dakika oynatma, çevirip 1–2 dakika daha tut. Dışı beyazlayıp yer yer kızarsın; ince olduğu için kalanını sosta tamamlar. Kimyon kararmaya başlarsa ateşi ortaya al. Bu sırada temiz tahtada {carliston} çarliston biberin sapını ve çekirdeğini ayır, 1 cm'lik halka kes; {cherry-domates} çeri domatesi ikiye böl.",
+    "Biberi ve domatesi ekle: Çarliston biberi ve sarımsağı at, 1 dakika çevir. Domatesi kat, orta ateşte 2 dakika kapaksız pişir. Domatesin kabuğu buruşup suyu çıkınca birkaçını kaşıkla ez, sosu o oluşturur.",
+    "Fasulyeyle kaynat: Fasulyeyi, {su:60} sıcak suyu ve {karabiber:0.5} karabiberi ekle. Kaynayınca 2 dakika, tencereyi sallayarak pişir; sert karıştırırsan fasulye ezilir. En kalın şeridi böl; ortası beyaz, suyu berrak olmalı (74 °C).",
+    "Sirkeyle bitir: Kaşıkla tenceredeki 8–10 fasulyeyi kenara bastırıp ez, sos koyulaşsın. Ocağı kapat, {sirke} sirkeyi gezdir, bir kez karıştır. Tuzuna bak, çukur tabağa suyuyla al, sıcak ye."
+  ],
+  "puf": [
+    "Hindi şeritleri kalın kesilirse bu sürede pişmez, uzatırsan da kurur. Kesmek zor geliyorsa eti 10 dakika buzlukta tut, bıçak daha düzgün gider.",
+    "Sirkeyi ocak açıkken koyma. Kaynayan sirkenin ekşiliği uçar, yalnız keskin kokusu kalır.",
+    "Konserve fasulye zaten pişmiştir, yalnız ısınması gerekir. Uzun kaynatırsan kabuğu soyulur, yemek bulanır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Biraz suyla, dumanı tütene kadar ısıt, sirkeyi tadıp gerekirse birkaç damla ekle."
   ]
 }

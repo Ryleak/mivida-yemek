@@ -1,9 +1,10 @@
 {
   "ad": "Etli yaprak sarma",
   "ozet": "Uzun iş, iki gün yenir.",
-  "sure": 80,
+  "sure": 130,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -43,10 +44,20 @@
     }
   ],
   "adimlar": [
-    "Yaprak salamuraysa 10 dakika sıcak suda beklet, iki kez durula. Pirinci yıka.",
-    "Kıyma, pirinç, rendelenmiş soğan, salçanın yarısı, nane, maydanoz, tuz ve karabiberi karıştır.",
-    "Yaprağın damarlı yüzü sana baksın. Bir çay kaşığı içi koy, kenarları katla, çok sıkmadan sar; pirinç şişer.",
-    "Tencerenin dibine birkaç yaprak ser, sarmaları sıkışık diz. Kalan salçayı 2 su bardağı suyla açıp limon suyuyla dök. Üstüne tabak kapat.",
-    "Kaynayınca kısık ateşte 45 dakika pişir. Bir tanesini tat: pirinç yumuşamış olmalı. Tereyağını eritip gezdir."
+    "Yaprağın tuzunu al: {asma-yapragi} asma yaprağını kavanozdan çıkar, geniş bir kaba koy. Üstünü kaynar suyla kapat, 5 dakika beklet, süz, soğuk suda iki kez durula. Bir köşesini ısır; hâlâ çok tuzluysa sıcak suyu bir kez daha tekrarla. Yaprak tazeyse bunun yerine kaynar suda 2–3 dakika haşla.",
+    "Pirinci ıslat: {pirinc} pirinci su berraklaşana kadar yıka. Üstünü geçecek ılık suda, sen harcın sebzesini hazırlarken 15 dakika beklet, süz. Yaprakların sapını bıçakla kes; sert sap hem sarmayı deler hem ağza gelir.",
+    "Harcı yoğur: {sogan} soğanı rendele, {maydanoz} maydanozu ince kıy. {kiyma} kıymayı dolaptan şimdi çıkar; soğan, maydanoz, pirinç, {domates-salcasi:10} domates salçası, {kuru-nane} kuru nane, {tuz:4} tuz ve {karabiber:1} karabiberle 2 dakika yoğur. Yaprak tuzlu olduğu için tuzu artırma. Harcı bekletmek gerekmez.",
+    "Sar: Yaprağı parlak yüzü alta, damarlı yüzü sana bakacak biçimde aç. Sap tarafına bir tatlı kaşığı harcı serçe parmağı kalınlığında yay. Sap tarafını üstüne katla, iki yanı içeri al, uca doğru yuvarla. Çok sıkma; pirinç şişince yaprak yırtılır. 50 kadar sarma çıkar. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Tencereye diz: Geniş tencerenin dibine yırtık ve küçük yaprakları ser, dip tutmasını önler. Sarmaları ucu altta kalacak biçimde yan yana, boşluksuz diz; ikinci katı ters yönde koy. Sıkışık duran sarma pişerken açılmaz.",
+    "Suyunu ekle: {su:450} sıcak suda {domates-salcasi:10} domates salçasını ez, {limon-suyu} limon suyunu kat. Tencerenin kenarından yavaşça dök. Su üst sıranın hizasına yaklaşmalı ama üstünü örtmemeli. Bu suya tuz atma, yaprak pişerken tuz bırakır.",
+    "Kısık ateşte pişir: Sarmaların üstüne ters bir tabak kapat, kapağı ört. Orta ateşte kaynat, sonra kısık ateşte 45–50 dakika pişir. 30. dakikada tencereyi hafif yana yatırıp suya bak; dipte su görünmüyorsa yarım su bardağı sıcak su ekle.",
+    "Piştiğini anla: Üst sıranın ortasından bir sarmayı kes. Yaprak dişe direnmeden kopmalı, pirinç ezilmeli, kıymada pembelik kalmamalı (71 °C). Yaprak sertse 10 dakika daha tut. Ocağı kapat, kapağı kapalı 10 dakika dinlendir; sarmalar kalan suyu çeker ve sıkılaşır.",
+    "Tereyağını gezdir: {tereyagi} tereyağını küçük tavada orta ateşte 1–2 dakika erit; köpüğü yatışıp hafif koyulaşınca ocaktan al, bir adım sonrası yanıktır. Sarmaları yassı kaşıkla alttan alıp tabağa sırala; maşa sıkınca yaprak yırtılır. Dipteki ekşi sudan 2–3 kaşık koy, tereyağını üstüne dök."
+  ],
+  "puf": [
+    "Yaprağın damarlı yüzü içte kalmalı. Pürüzlü yüz harca tutunur, parlak yüz dışta kalır ve sarma daha düzgün görünür.",
+    "Limon suyu yaprağın rengini açar ama yumuşamasını geciktirir. Çok eski ve sert yaprakta limonu son 10 dakikada kat.",
+    "Artan harcı misket gibi yuvarlayıp sarmaların arasına bırak; aynı sürede pişer.",
+    "Saklama: Suyuyla kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2–3 kaşık suyla, ortası dumanı tütene kadar ısıt. Çiğ sarma da buzlukta 2 ay bekler."
   ]
 }

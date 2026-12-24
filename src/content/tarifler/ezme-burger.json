@@ -1,7 +1,7 @@
 {
   "ad": "Ezme burger",
   "ozet": "İnce bastırılır, kenarı çıtır olur.",
-  "sure": 12,
+  "sure": 13,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,10 +37,17 @@
     }
   ],
   "adimlar": [
-    "Kıymayı yoğurmadan ikiye böl, gevşek iki top yap. Soğanı çok ince halka doğra, turşuyu dilimle.",
-    "Hamburger ekmeğini kesik yüzünden kuru tavada 1 dakika kızart, kenara al.",
-    "Tavayı en yüksek ateşte duman çıkana kadar ısıt. Topları koy, düz bir spatulayla 1 santimden ince olana kadar bastır, tuzla. 2 dakika dokunma.",
-    "Tavadan kazıyarak çevir, üstlerine cheddarı koy, 1-2 dakika daha pişir. İçinde pembelik kalmasın.",
-    "Ekmeğe hardal ve ketçap sür, etleri üst üste koy, turşu ve soğanla kapat. Çiğ etin değdiği yeri köpüklü sıcak suyla yıka."
+    "Soğanı ve turşuyu dilimle: {sogan} soğanı soy, kâğıt gibi ince halka kes; kalın soğan ince etin tadını bastırır. {tursu} turşuyu ince dilimle, kâğıt havluya koy ki suyu ekmeğe geçmesin. {cheddar} cheddarı iki parçaya ayır.",
+    "İki gevşek top yap: {kiyma} kıymayı dolaptan şimdi çıkar, ikiye böl. Sıkmadan, yoğurmadan iki yuvarlak top yap. Gevşek top kolay ezilir, kenarı dantel gibi açılıp çıtırlaşır. Elini sıcak, köpüklü suyla yıka.",
+    "Ekmeği kızart: En az 26 cm'lik döküm ya da çelik tavayı orta ateşe koy. {hamburger-ekmegi} hamburger ekmeğini aç, kesik yüzünü kuru tavada 1 dakika, altın rengi olana kadar kızart. Tabağa al.",
+    "Tavayı kızdır: Ateşi yükseğe çıkar, tavayı 2 dakika daha ısıt. Bir damla su değer değmez yuvarlanıp uçmalı. Elinde yalnız yapışmaz kaplamalı tava varsa onu yüksek ateşte boş ısıtma: orta ateşte 2 dakika ısıt, eti koyunca ateşi orta-yükseğe al. Aspiratörü aç, duman çıkacak.",
+    "Bas ve bekle: Topları aralıklı koy. Üstlerine birer parça yağlı kâğıt ört, düz spatulayla 10 saniye sıkıca bastır; yarım santim kalınlığında, 10–11 cm genişliğinde olsunlar. Kâğıdı al, {tuz:1.5} tuzu serp. 2 dakika hiç dokunma; kenarları koyu kahverengi ve çıtır olmalı.",
+    "Çevir, peyniri koy: Spatulayı tavaya yapışık sür, kabuğu dipten kazıyarak eti çevir. Her birine cheddar koy, 1 dakika daha pişir. Kenardan bak: pembe yer kalmamalı, akan su berrak olmalı (71 °C). İnce et çabuk kurur, daha uzun tutma.",
+    "Burgeri kur: Alt ekmeğe {hardal} hardalı, üst ekmeğe {ketcap} ketçabı sür. İki eti üst üste koy; aradaki peynir onları yapıştırır. Üstüne soğanı ve turşuyu diz, kapat. Tavadan çıktığı gibi ye, beklerse çıtırlığı gider."
+  ],
+  "puf": [
+    "Ezmeyi yalnız ilk 10–15 saniyede yap. Et ısındıktan sonra bastırırsan suyu akar, burger kurur.",
+    "Kabuk tavada kalıyorsa ya erken çevirdin ya spatula eğikti. Yarım dakika bekle, spatulayı düz tutup öyle kazı.",
+    "Yağsız kıyma bu burgerde çalışmaz; çıtır kenarı etin kendi yağı yapar. Orta yağlı dana kıyma al, tavaya ayrıca yağ koyma."
   ]
 }

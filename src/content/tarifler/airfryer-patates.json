@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "patates",
@@ -15,10 +16,18 @@
     }
   ],
   "adimlar": [
-    "Patatesi soy ya da iyice fırçala, serçe parmağı kalınlığında çubuklar kes.",
-    "Soğuk suda 15 dakika beklet, süz, temiz bezle iyice kurula; ıslak patates kızarmaz.",
-    "Yağ ve bir tutam tuzla harmanla.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Patatesi sepete yay; yarıdan fazla doldurma.",
-    "20 dakika pişir, 7 dakikada bir sepeti salla. Altın rengi ve dışı sertse hazır."
+    "Patatesi kes: {patates} patatesi soy ya da kabuğuyla kullanacaksan fırçayla yıka. Önce 1 cm kalınlığında dilimle, sonra dilimleri 1 cm'lik çubuklara böl. İnce uçları ayır, onlar öbürlerinden önce yanar. Çubuklar eş kalınlıkta olursa hepsi aynı anda biter.",
+    "Nişastasını yıka: Çubukları derin kâsede soğuk suya bas, elinle 30 saniye çalkala, suyu dök. Bunu bir kez daha yap; ikinci su daha berrak kalır. Yüzde kalan nişasta çubukları birbirine yapıştırır ve içi pişmeden dışını karartır.",
+    "Kurula: Süz, temiz bir mutfak bezine yay, bezi toplayıp ovala. Parmağınla dokun, nem gelmemeli. Bu adım kızarmanın yarısıdır: ıslak patatesin suyu buhara döner, dışı yumuşak kalır.",
+    "Airfryer'ı ısıt: 200 dereceye ayarla, boş olarak 3 dakika çalıştır. O sırada kâsede patatesi {zeytinyagi} zeytinyağıyla karıştır; her çubuk ince bir parlaklık almalı. Tuzu şimdi atma, patatesin suyunu dışarı çeker.",
+    "Kızartmaya başla: Çubukları sıcak sepete dağınık biçimde koy, aralarından hava geçsin. Yükseklik iki parmağı geçmesin; geçerse iki seferde pişir. 200 derecede 7 dakika pişir, sepeti çıkarıp kuvvetlice salla.",
+    "Rengini al: 6 dakika daha pişir, yeniden salla. Son 4–5 dakikada gözünü ayırma. Hazır çubuk altın rengi, dışı sert olur; ortasından kırınca içi unlu ve yumuşaktır. İçi sert kaldıysa ısıyı 180 dereceye indir, 3 dakika daha tut.",
+    "Tuzla ve ver: Patatesi geniş kâseye al, {tuz:3} tuzu hemen serp ve kâseyi silkele. Tuz sıcak ve hafif yağlı yüze tutunur, soğuyunca dökülür. Tabağa yığmadan yay ki altta kalanlar buharla yumuşamasın."
+  ],
+  "puf": [
+    "Çubuklar yumuşak kaldıysa sepet doludur ya da patates ıslaktır. Yarısını al, kalanı 3 dakika daha pişir, sonra yer değiştir.",
+    "Vaktin varsa çubukları soğuk suda, tezgâhta 30 dakika beklet; dışı daha sert olur. Süreye katılmadı, atlayabilirsin.",
+    "Dolapta duran patates kızarırken çabuk kararır ve tatlanır. Patatesi serin, karanlık dolapta sakla, buzdolabına koyma.",
+    "Pişmiş patates dolapta 2 gün durur. 200 derecede 4 dakikada yeniden sertleşir; mikrodalgada yumuşar."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı kıtır lavaşlı kâse",
   "ozet": "Dürümün kâse hali: kıtır lavaş, sumaklı yoğurt ve kıyma.",
-  "sure": 24,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Marulu, domatesi ve salatalığı lokmalık doğra. Yoğurdu sumakla çırp.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Lavaşı üçgen üçgen kes. Kuru tavada orta ateşte her yüzünü 1-2 dakika tut; soğudukça kıtırlaşır.",
-    "Sebzeyi kâseye al, kıymayı ve yoğurdu üstüne ekle. Lavaşı kenara diz, kaşık yerine kullan."
+    "Sebzeyi hazırla: {marul} marulu yıkayıp kurula, ince şeritler kes; ince marul ufak kıymayla aynı lokmaya gelir. {domates} domatesi ve {salatalik} salatalığı yıka, 1 cm'lik küp doğra. Kâseye al, tuzlama.",
+    "Yoğurdu sumakla çırp: {yogurt} yoğurdu, {sumak} sumağı ve {tuz:0.5} tuzu küçük bir kapta topak kalmayana kadar karıştır, dolaba koy. Kıyma sıcak ve baharatlı olduğu için soğuk yoğurt onu dengeler.",
+    "Lavaşı kızart: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-lavas} tam buğday lavaşı 8 üçgene kes, yağsız tavaya tek sıra yerleştir. Her yüzünü 1–2 dakika, kenarı kalkıp benekler kahverengileşene kadar tut. Tabağa üst üste gelmeden yay.",
+    "Tavayı kızdır: Kırıntıları kuru havluyla sil. Ateşi orta-yükseğe al, {zeytinyagi} zeytinyağını koy ve tavayı eğerek dibe yay. Yağ 30 saniye içinde dalgalanır. {yagsiz-kiyma} yağsız kıymayı dolaptan tam bu anda çıkar; tezgâhta ısınan kıyma hem bozulur hem su salar.",
+    "Kıymayı kızart: Kıymayı tavaya koy, spatulayla bastırıp yassı bir tabaka yap, elini sabunla yıka. 2 dakika hiç dokunma, altı kahverengi bir kabuk tutsun. Spatulanın kenarıyla nohut büyüklüğünde parçalara böl. 5–6 dakika daha, salan su uçana ve cızırtı geri gelene kadar kavur. İçinde pembe yer kalmamalı (71 °C).",
+    "Baharatla: Ateşi kıs. {kimyon} kimyonu, {karabiber} karabiberi ve {tuz:1.5} tuzu serp, 30 saniye karıştır. Kimyon yağa değince kokusunu verir, daha uzun kalırsa yanar. Bir parça tat, tuzunu ayarla.",
+    "Kâseyi kur: Kıymayı 1 dakika ocak dışında beklet, sonra sebzenin ortasına koy. Yoğurdu üstüne kaşıkla, lavaşları çevresine diz. Kıymayı lavaşla kepçeleyerek hemen ye."
+  ],
+  "puf": [
+    "Kıymayı tavaya girer girmez karıştırırsan suyunu salar, gri ve lastik gibi olur. İlk 2 dakikalık kabuk yemeğin asıl tadıdır.",
+    "Yağsız kıyma çabuk kurur. Su uçunca kavurmayı uzatma; kuruduysa 1 yemek kaşığı sıcak su koyup 20 saniye çevir.",
+    "Tuzu baştan atma: tuzlanan kıyma daha çok su bırakır ve geç kızarır. Baharat da erken girerse yanar.",
+    "Kavrulmuş kıyma soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba girer ve 3 gün durur. Tavada dumanı tütene kadar ısıt."
   ]
 }

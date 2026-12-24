@@ -1,7 +1,7 @@
 {
   "ad": "Mantarlı kremalı bonfile",
   "ozet": "Şerit bonfile, mantar sosu.",
-  "sure": 15,
+  "sure": 23,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Bonfileyi 1 santim şerit kes, kurula. Mantarı dilimle, soğanı ince doğra.",
-    "Tavayı yüksek ateşte ısıt, tereyağının yarısını koy. Eti tek sıra 2 dakika mühürle, tabağa al.",
-    "Kalan tereyağında mantarı ve soğanı 6 dakika, suyu çekilip kızarana kadar çevir. Sarımsağı 30 saniye ekle.",
-    "Kremayı ve tuzu koy, 1 dakika kaynat. Eti suyuyla geri al, 1 dakika ısıt, maydanoz serp."
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 20 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet. Vaktin yoksa beklemeden başla; şerit kesilen et çabuk ısınır.",
+    "Sebzeleri doğra: {mantar} mantarı nemli kâğıt havluyla sil, suya sokma; sünger gibi su çeker ve kızarmaz. Yarım santim kalınlığında dilimle. {sogan} soğanı yarım santimden küçük küp doğra, {sarimsak} sarımsağı ince kıy, {maydanoz} maydanozu yaprağından kıy. Her birini ayrı tut.",
+    "Mantarı kızart: Doğrama biterken 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {tereyagi:5} tereyağını ve mantarı koy, 5 dakika arada bir çevir. Mantar önce suyunu salar; su bitip kenarları kızarana kadar bekle. Soğanı ekle, 3 dakika daha, şeffaflaşana kadar çevir. Sarımsağı at, 30 saniye karıştır, hepsini tabağa al.",
+    "Eti şeritle: Mantar tavadayken bonfileyi yıkamadan, liflerine dik yönde 1 cm kalınlığında, parmak boyunda şeritler kes. Kâğıt havluyla kurula; ıslak et kızarmaz. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Eti mühürle: Boşalan tavaya {tereyagi:5} tereyağını koy, köpüğü sönmeye başlayınca şeritlerin yarısını tek sıra, aralıklı yay ve 2 dakika oynatma. Altı kahverengi olunca çevir, 1 dakika daha tutup mantarın yanına al. Kalan yarıyı aynı yağda aynı biçimde pişir. İçi hâlâ pembe olacak, sosun içinde tamamlanır.",
+    "Sosu kur: Ateşi ortaya indir. {su:30} sıcak suyu dök, tavanın dibine yapışan tortuyu tahta kaşıkla kazı. {krema} kremayı, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. 1–2 dakika hafif kaynat; kaşığı tavanın dibinde gezdirince iz bir an açık kalıyorsa kıvamı tamamdır.",
+    "Sosla birleştir: Mantarı, eti ve tabakta biriken suyu sosa kat, 1 dakika çevirerek ısıt. En kalın şeridi kes; ortası açık pembe ya da pişmiş, dokununca yaylanan et hazırdır (63 °C). Sos suluysa eti kenara çekip 1 dakika kaynat, koyuysa 1–2 kaşık sıcak su kat. Ocağı kapat, maydanozu serp, tabağa al."
+  ],
+  "puf": [
+    "Eti tek seferde doldurma. 28 cm'lik tavada bu miktar üst üste gelir, su salar ve gri kalır; iki parti yalnız 3 dakika uzatır.",
+    "Mantara tuzu baştan atma. Tuz suyunu bir anda boşaltır, mantar kızarmadan haşlanır.",
+    "Şeritler sosta uzun kaynarsa sertleşir. Sosun kıvamını et tavaya dönmeden ayarla.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte 2 kaşık suyla, dumanı tütene kadar ısıt; yüksek ateşte krema kesilir."
   ]
 }

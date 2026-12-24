@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye, tepsisi içinde ısıt. Lahanayı yarım santim şeritlere kes.",
-    "Fıstık ezmesini sriracha, soya sosu, rendelenmiş zencefil ve 2 kaşık sıcak suyla aç. Soya tuzludur, ayrıca tuz koyma. Sosun üçte birini servis için ayır.",
-    "Kemiksiz, derisiz butu 2,5 santimlik parçalara böl, kalan sosa bula. Tahtayı, bıçağı ve ellerini sıcak köpüklü suyla yıka.",
-    "Lahanayı kızgın tepsiye yay, tavuğu üstüne tek kat koy. 17-18 dakika pişir, yarısında karıştır.",
-    "But parçasını böl, içi pembe kalmasın. Misket limonunu sık, ayırdığın sosu ve kırılmış yer fıstığını ekle."
+    "Fırını tepsiyle ısıt: Geniş tepsiyi boş olarak orta rafa koy, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12–14 dakikada ısınır. Kızgın tepsiye değen lahana su salmadan kavrulmaya başlar.",
+    "Lahanayı doğra: {lahana} lahananın dış yaprağını ve sert kökünü at, yarım santim genişliğinde şeritler kes. Yıkadıysan kâğıt havluyla kurula. Yaprakları elinle ayırıp gevşet, küme kalan yer haşlanır.",
+    "Sosu aç ve böl: {zencefil} zencefili soy, ince rendele. Bir kâsede {fistik-ezmesi} fıstık ezmesi, {sriracha} sriracha, {soya-sosu} soya sosu, zencefil ve {su:30} sıcak suyu akışkan olana kadar çırp. Tuz koyma, soya sosu zaten tuzludur. Üçte birini temiz bir kâseye ayırıp kenara koy; bu kısma çiğ et değmeyecek.",
+    "Budu sosla: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2,5 cm'lik parçalara böl, kalan sosa at, her yanı kaplansın. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kızgın tepsiye yay: Tepsiyi eldivenle çıkar, fırının kapağını kapat. Üstüne en az 220 dereceye dayanan pişirme kâğıdı ser, lahanayı hemen yay; cızırdamalı. Tavukları lahananın üstüne tek kat, birbirine değmeden koy.",
+    "Pişir ve karıştır: 10 dakika pişir. Tepsiyi çıkar, tavukları çevir, alttaki lahanayı kenarlara doğru karıştır. 7–8 dakika daha tut. Sos etin üstünde koyulaşıp kızarmalı, kenardaki lahana kahverengi ve çıtır olmalı.",
+    "Kontrol et, sosla bitir: En iri but parçasını böl; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse 2–3 dakika daha pişir. {misket-limonu} misket limonunun suyunu sık, ayırdığın sosu gezdir. {yer-fistigi} yer fıstığını bıçağın yanıyla kırıp üstüne serp, lahana çıtırken ye."
+  ],
+  "puf": [
+    "Fıstık ezmesi soğuk suyla topaklanır. Sos kesilmiş gibi durursa bir kaşık daha sıcak su koyup çırp, düzelir.",
+    "Fıstıklı sos çabuk koyulaşır. Son 5 dakikada üstü siyaha dönüyorsa tepsiyi bir raf aşağı al, süreyi kısaltma.",
+    "Sriracha acıdır. Acıya alışık değilsen yarısını sosa koy, kalanını sofrada kendi tabağına ekle.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur; lahana yumuşar. Tavada, kapağı açık, dumanı tütene kadar ısıt. Ayırdığın sosu ayrı sakla."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "beyaz-peynir",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Peyniri 1,5 santim kalınlıkta iki parçaya kes, kurula.",
-    "Cherry domatesleri yağın yarısı ve kekiğin yarısıyla küçük fırın kabında karıştır, orta rafta 3 dakika pişir.",
-    "Peyniri domateslerin ortasına koy, kalan yağı ve kekiği üstüne gezdir. Peynir tuzludur, tuz ekleme.",
-    "Orta rafta 5 dakika daha, peynirin köşeleri kızarıp içi yumuşayana kadar pişir. Ekmeği son 1 dakikada yanında ısıt.",
-    "Balı çok ince gezdir, kırılmış cevizi serp. Domatesle birlikte ekmeğe sürerek ye."
+    "Izgarayı aç: Fırını ızgara ayarına, yani yalnız üst ısıtıcıya al ve en yüksek dereceye getir. Rafı üstten ikinci sıraya koy. Isınmasını beklemeyeceksin; üstteki tel birkaç dakikada kızarır. Izgara ayarın yoksa alt-üst 230 dereceyi (fanlıda 210) tam ısıt, 10–12 dakika sürer; aşağıdaki sürelere 3'er dakika ekle. Yemek o zaman yarım saati bulur.",
+    "Domatesi hazırla: {cherry-domates} cherry domatesleri yıka, kurula, ikiye böl. 20 cm'lik metal ya da ızgaraya dayanıklı seramik kapta {zeytinyagi:4} zeytinyağı ve {kekik:1} kekikle karıştır, kesik yüzlerini üste çevirip tek kat yay. Cam kap kullanma, üst ısıtıcının altında çatlayabilir.",
+    "Domatesi közle: Kabı rafa sür, 6 dakika tut. Kabukları büzüşmeli, kenarları yer yer kararmalı, kabın dibinde pembe bir su birikmeli. Bu su, peyniri ekmeğe bağlayan sostur; dökme.",
+    "Peyniri kurula: Domates fırındayken {beyaz-peynir} beyaz peyniri suyundan çıkar, 1,5 cm kalınlığında iki parça kes, her yanını kâğıt havluyla kurula. Islak peynir kızarmaz, suyunu kaba bırakır. Peynir tuzlu olduğu için bu yemeğe tuz eklenmez.",
+    "Peyniri kızart: Kabı eldivenle çıkar, domatesleri kenara it, peyniri ortaya yatır. {zeytinyagi:4} zeytinyağını ve {kekik:1} kekiği üstüne gezdir. 4–5 dakika daha tut; köşeleri altın rengi olsun, kaşığın tersiyle basınca yumuşakça çöksün. Beyaz peynir eriyip akmaz, yalnız yumuşar; akmasını bekleme.",
+    "Ekmeği ısıt: {ekmek} ekmeği 1,5 cm'lik dilimlere kes. Son 1 dakikada kabın yanına, rafın boş yerine koy. Fırının önünden ayrılma; ızgaranın altında ekmek yarım dakikada altın renginden siyaha döner.",
+    "Bitir: {ceviz} cevizi elinle iri kır, peynirin üstüne serp, {bal} balı ince ince gezdir. Kabı altlıkla sofraya koy. Peyniri çatalla ez, domatesin suyuyla karıştırıp ekmeğe sür; soğudukça sertleşir, sıcakken ye."
+  ],
+  "puf": [
+    "Peynir çok tuzluysa dilimledikten sonra soğuk suda 5 dakika beklet, sonra kurula. Bal da kalan tuzu yumuşatır.",
+    "Cevizi fırına koyma; ızgaranın altında bir dakikada yanar ve acılaşır. En sonda eklenince çıtır kalır.",
+    "Peynirin üstü kızardı ama içi sertse kabı orta rafa indir, 2 dakika daha tut. Yumuşak, yağlı bir peynir daha çabuk olur.",
+    "Artan peynirle domatesi birlikte ez, kapaklı kapta dolaba koy, 2 gün içinde soğuk sürmelik olarak ye."
   ]
 }

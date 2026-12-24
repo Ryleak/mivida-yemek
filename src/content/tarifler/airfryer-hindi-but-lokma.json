@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer hindi but lokma",
   "ozet": "Göğüsten sulu, baharatlı.",
-  "sure": 25,
+  "sure": 26,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz hindi butunu 3 santim küp doğra, kurula. Yoğurt, baharatlar, yağ ve tuzla karıştır. Biber ve soğanı iri doğra.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Eti tek sıra koy, 8 dakika pişir.",
-    "Sebzeyi ekle, salla, 9 dakika daha pişir.",
-    "En iri parçayı böl: içi beyaz, suyu berrak olmalı."
+    "Sebzeyi doğra: {kapya-biber} kapya biberin çekirdeğini çıkar, 3 cm'lik kareler kes. {sogan} soğanı dörde böl, katlarını ikişer ikişer ayır; tek kat soğan sepette yanar. İkisini {zeytinyagi:3} zeytinyağı ve {tuz:1} tuzla karıştırıp kenara al.",
+    "Budu parçala: {hindi-but} kemiksiz hindi budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. İçindeki sert beyaz kirişleri bıçağın ucuyla sıyırıp at; ne kadar pişerse pişsin yumuşamaz. Eti 3 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yoğurtla kapla: Geniş bir kapta {yogurt} yoğurdu, {kirmizi-toz-biber} kırmızı toz biberi, {kimyon} kimyonu, {zeytinyagi:3} zeytinyağını, {tuz:4} tuzu ve {karabiber:1} karabiberi karıştır. Eti ekle, ince bir katla kaplanana kadar çevir. Vaktin varsa üstü kapalı, dolapta 30 dakika beklet; yoksa hemen pişir, but kurumaz.",
+    "Airfryer'ı ısıt: Eti sosa bularken airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Sıcak sepette yoğurtlu yüz hemen kurur, yapışmaz.",
+    "Eti önden pişir: Küpleri aralarında boşluk bırakarak tek sıra diz. 190 derecede 8 dakika pişir. Yoğurt matlaşır, kenarlar turuncuya döner. But göğüsten daha sıkı bir ettir, sebzeden önce başlaması bu yüzden.",
+    "Sebzeyi ekle: Sepeti çek, küpleri maşayla çevir, biberi ve soğanı aralara dağıt. 5 dakika pişir, salla, 4–5 dakika daha pişir. Etin köşeleri koyu kızarmış, soğanın ucu kahverengi, biber yumuşamış ama biçimini koruyor olmalı.",
+    "Kontrol et, dinlendir: En iri küpü ortadan kes. But eti göğüs kadar beyaz olmaz, açık kahverengiye çalar; önemli olan pembe jöle gibi yer kalmaması ve suyun berrak akmasıdır (74 °C). Çiğse 3 dakika daha pişir. Tabağa al, 3 dakika beklet, sepetin altındaki suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Et sert çıktıysa az pişmiştir, çok değil. But göğsün tersine 3–4 dakika fazladan pişince yumuşar.",
+    "Sepetin küçükse eti iki seferde pişir. Üst üste binen yoğurtlu et birbirine yapışır, araları çiğ kalır.",
+    "Yoğurt suluysa önce üstündeki suyu dök. Sulu sos etten akar, sepetin altında yanar ve duman yapar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada iki kaşık suyla, kapağı kapalı, dumanı tütene kadar ısıt."
   ]
 }

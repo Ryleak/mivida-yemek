@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Pirzolaları kurula. Ezilmiş sarımsak, kekik, pul biber, yağ ve tuzla ov.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Pirzolaları üst üste gelmeden diz.",
-    "5 dakika pişir, çevir, 4-5 dakika daha pişir. İyi pişmiş için 2 dakika ekle.",
-    "3 dakika dinlendir, limon sık."
+    "Eti dolaptan çıkar: {pirzola} pirzolayı pişirmeden 20 dakika önce dolaptan çıkar, tabakta üstü örtülü beklet; kemiğin dibi soğuk kalırsa orası çiğ kalır. Vaktin yoksa hemen pişir, son yüze 1 dakika ekle. Süreler 2 cm kalınlık içindir.",
+    "Airfryer'ı kızdır: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Pirzola az pişen bir ettir; sepet soğuksa kızarmaya vakit bulamaz.",
+    "Baharatlı yağı ez: Bu sırada {sarimsak} sarımsağı bıçağın yanıyla ezip macun olana kadar kıy. {zeytinyagi} zeytinyağı, {kekik} kekik, {pul-biber} pul biber ve {tuz:4} tuzla karıştır. İri sarımsak parçası kalırsa 200 derecede yanıp acılaşır.",
+    "Kurula ve ov: Pirzolaları kâğıt havluyla iki yüzünden ve kenarındaki yağdan bastırarak kurula. Baharatlı yağı etli yerlerine ince sür, kemiğe sürme. Elini ve tabağı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Pirzolaları sepete tek kat diz, kemiklerin ucu ortaya, etli yanı kenara baksın; fanın sıcağı kenarda daha güçlüdür. 200 derecede 5 dakika pişir. Üstü kahverengiye dönmeli, yağı cızırdamalı.",
+    "Çevir: Kemiğinden maşayla tutup çevir, 4–5 dakika daha pişir. Kenardaki yağ altın rengi ve çıtır olmalı.",
+    "Pişmesini kontrol et: Etin ortasına, kemikten uzak bir yere bas; yaylanıyorsa orta pişmiştir, içi pembe kalır (63 °C). Gömülüyorsa 1–2 dakika daha tut. İyi pişmiş için 2 dakika ekle.",
+    "Dinlendir, limonla: Pirzolaları tabakta 3 dakika beklet; suyu etin içine çekilir. {limon} limonu dilimle, yerken üstüne sık. Limon kuzunun yağını keser, ama dinlenmeden sıkarsan kızaran yüzü ıslatır."
+  ],
+  "puf": [
+    "Pirzolalar kıvrılıp havaya kalkıyorsa kenardaki yağ şeridi büzülüyordur. Pişirmeden önce şeride 2 cm arayla çentik at.",
+    "Hepsi tek kata sığmıyorsa iki seferde pişir. Üst üste binen yüz gri kalır, yağı da erimez.",
+    "Kalem gibi ince pirzola 1 cm'dir; onu toplam 6 dakika pişir, yoksa kurur.",
+    "Artan pirzola dolapta 3 gün durur. 180 derecede 3 dakika ısıt; kuzu yağı soğukken donar, soğuk yenmez."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Muzlu kakao kreması",
   "ozet": "Şekersiz.",
-  "sure": 5,
+  "sure": 8,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "muz",
@@ -23,9 +24,17 @@
     }
   ],
   "adimlar": [
-    "Muzu soy, halkalar kes. Avokadonun içini kaşıkla al.",
-    "Muz, avokado, kakao ve sütü blendere koy.",
-    "1 dakika, pürüzsüz olana kadar çek; arada kenarları sıyır.",
-    "Kaselere al, dolapta 30 dakika soğut."
+    "Avokadoyu yokla: Sapının dibine başparmağınla hafifçe bastır. Azıcık çöküyorsa olgundur. Taş gibiyse kullanma; ne kadar çekersen çek pütürlü ve acımsı kalır. Sert avokado muzun yanında kese kâğıdında 1–2 günde olgunlaşır.",
+    "İçini çıkar: Avokadoyu boyuna, çekirdeğe değene kadar çepeçevre kes, iki yarıyı ters yöne çevirip ayır. Çekirdeği kaşıkla kaldırarak çıkar, bıçak saplama, elin kesilir. {avokado} avokadonun içini kaşıkla al, kahverengi lekeleri ayır.",
+    "Kakaoyu aç: Küçük bir kâsede {kakao} kakaoyu {sut:30} sütle kaşığın tersiyle ezerek topaksız, parlak bir macun yap. Kuru kakao blenderda kapağa uçar, kalanı da topaklanır.",
+    "Hepsini çek: {muz} muzu soyup halkalara böl. Blendera önce {sut:30} sütü, sonra muzu, avokadoyu ve kakao macununu koy. 1 dakika çalıştır, durdur, kenarları sıyır, 30 saniye daha çek. Yeşil benek kalmamalı, rengi her yerde koyu kahve olmalı.",
+    "Kıvamına bak: Kaşığı daldırıp çek; krema kaşıkta kalın dursun, iz yavaşça kapansın. Bıçak dönmeyecek kadar koyuysa 1 yemek kaşığı soğuk su ekle. Akıyorsa sorun değil, dolapta toparlanır.",
+    "Kâseye al: Kâselere paylaştır, üstünü kaşığın tersiyle düzle. Malzemen soğuksa hemen ye. Daha koyu istersen üstüne değecek biçimde streçle kapla ve dolapta 30 dakika tut; hava değen yüz kararır."
+  ],
+  "puf": [
+    "Avokado tadı geliyorsa muz hamdır ya da avokado olgunlaşmamıştır. Bir tutam tuz atıp 10 saniye çek; kakaonun tadı öne çıkar.",
+    "Kakao acı geldiyse bir dahaki sefere daha benekli muz kullan. Kakaoyu azaltmak rengi soldurur, avokadoyu belli eder.",
+    "Blenderın küçük miktarda boşa dönüyorsa el blenderı ve dar, uzun bir kap daha pürüzsüz sonuç verir.",
+    "Saklama: Üstü streçle kapalı olarak dolapta 1 gün durur. Üstü koyulaştıysa o ince katmanı kaşıkla karıştır, tadı değişmez."
   ]
 }

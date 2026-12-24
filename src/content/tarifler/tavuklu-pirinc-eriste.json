@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu pirinç eriştesi",
   "ozet": "Haşlaması üç dakika.",
-  "sure": 15,
+  "sure": 17,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -49,9 +49,18 @@
     }
   ],
   "adimlar": [
-    "Erişteyi kaynar suda paketinde yazdığı kadar, çoğu zaman 3-5 dakika tut, süz, soğuk sudan geçir.",
-    "Tavuğu ince şerit kes, kurula. Havucu ince çubuk, taze soğanı uzun doğra. Soya, limon suyu ve balı karıştır.",
-    "Yağı yüksek ateşte ısıt, tavuğu 6 dakika kızart; içi beyaz olmalı. Kenara it, yumurtayı kırıp karıştırarak pişir.",
-    "Havucu 1 dakika çevir. Erişteyi, sosu ve taze soğanı ekle, 1 dakika karıştır. Kırılmış fıstığı serp."
+    "Suyu kaynat, sebzeyi kes: {su:1200} suyu su ısıtıcısında kaynamaya bırak. {havuc} havucu soy, kibrit kalınlığında çubuklar kes. {taze-sogan} taze soğanı 3 cm'lik parçalara böl. {yer-fistigi} yer fıstığını bıçağın yanıyla bastırıp iri kır.",
+    "Erişteyi yumuşat: {pirinc-eriste} pirinç eriştesini geniş bir kâseye koy, kaynar suyu üstüne dök, tamamı suyun altında kalsın. Paketinde yazan süreden 1 dakika az tut; yazmıyorsa 6 dakika yeter. Bükülmeli ama ortası hafif diri olmalı, tavada tamamlanacak.",
+    "Sosu ve tavuğu hazırla: {soya-sosu} soya sosunu, {limon-suyu} limon suyunu ve {bal} balı küçük bir kâsede bal eriyene kadar karıştır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kurula, life dik yarım santimlik ince şeritler kes. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: Tavuğu keserken 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, yay.",
+    "Tavuğu kızart: Şeritleri tek sıra yay, 2 dakika oynatma, sonra 2–3 dakika çevir. En kalın şeridi böl; içi bembeyaz olmalı (74 °C). Bu sırada erişteyi süz, soğuk suyla çalkala; üstündeki nişasta gider, teller birbirine yapışmaz.",
+    "Havucu ve yumurtayı pişir: Havucu tavuğa kat, 1 dakika çevir. Hepsini tavanın bir yanına it, ateşi ortaya al. Boş kalan yere {yumurta} yumurtayı kır, spatulayla karıştır; 40–50 saniyede iri, katı parçalar olur. Akışkan yer kalmayınca tavuğa karıştır.",
+    "Erişteyi sosla: Erişteyi, sosu ve taze soğanı tavaya ekle. Orta-yüksek ateşte 1–2 dakika, iki kaşıkla alttan kaldırarak çevir; sos çekilmeli, teller parlak ve kahverengi olmalı. Soya sosu tuzludur, tuz atma. Tabaklara al, yer fıstığını serp, hemen ye."
+  ],
+  "puf": [
+    "Erişte tavada kırılıyorsa suda fazla kalmıştır. Suda diri bırak, son yumuşamayı sosun içinde yapsın.",
+    "Süzülen erişte beklerken topaklandıysa üstüne sıcak su gezdirip tekrar süz, çekiştirme; teller kopar.",
+    "Sosu baştan karıştırmanın nedeni hızdır: tavada bal ararken erişte dibe yapışır.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur, erişte sertleşir. Tavada 2–3 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

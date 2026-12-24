@@ -1,7 +1,7 @@
 {
   "ad": "Acılı kıymalı dürüm",
   "ozet": "Çiğ köfte baharatlı sıcak dürüm.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,17 @@
     }
   ],
   "adimlar": [
-    "Domatesi ince doğra, maydanozu kıy, yeşilliği yıkayıp kurula.",
-    "Tavayı yüksek ateşte ısıt. Kıymayı yağsız koy, 5 dakika ezerek suyunu çekip kızarana kadar kavur.",
-    "Biber salçasını, isotu, kimyonu ve tuzu ekle, 1 dakika karıştır. 2 kaşık su koy, 1 dakika daha pişir.",
-    "Lavaşı boş tavada her yüzü 20 saniye ısıt. Kıymayı, domatesi, yeşilliği ve maydanozu ortasına dizip sıkıca sar."
+    "Dürümün içini hazırla: {domates} domatesi ortadan böl, sulu çekirdeklerini kaşıkla al, etini 1 cm'lik küp doğra; sulu domates lavaşı ıslatır. {yesillik} yeşilliği ve {maydanoz} maydanozu soğuk suda çalkala, kâğıt havluyla iyice kurula. Yeşilliği iri parçala, maydanozu ince kıy.",
+    "Tavayı ısıt: Sebzenin son işini yaparken 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. {yagsiz-kiyma} yağsız kıymayı dolaptan ancak şimdi çıkar; tezgâhta bekletme.",
+    "Kıymayı kızart: Kıymayı yağsız tavaya koy, bastırarak ince bir kat yap, ateşi orta-yükseğe çıkar. 2 dakika dokunma, altı kahverengi olsun. Sonra spatulayla ufalayarak 3 dakika daha kavur. Pembe yer kalmamalı (71 °C), saldığı su uçup cızırtı geri gelmeli. Elini sıcak, köpüklü suyla yıka.",
+    "Baharatı ve salçayı kat: Ateşi ortaya indir. {biber-salcasi} biber salçasını, {isot} isotu, {kimyon} kimyonu ve {tuz:1.5} tuzu ekle. 1 dakika karıştır, salça kıymayı kızıla boyasın.",
+    "Suyla topla: {su:30} suyu dök, 1 dakika daha pişir. Kıyma nemli ve parlak kalmalı, dipte gezen su olmamalı; kuru kıyma dürümden dökülür, sulu kıyma lavaşı deler. Tadına bak, tabağa al.",
+    "Lavaşı ısıt ve sar: Tavayı kâğıt havluyla sil, {lavas} lavaşı her yüzü 15 saniye ısıt, tezgâha ser. Ortasına yeşilliği, üstüne kıymayı, domatesi ve maydanozu uzun şerit gibi diz; alttan üç parmak boş bırak. Alt ucu içe katla, yandan sıkıca yuvarla. Birleşme yeri alta gelecek biçimde 1 dakika beklet, sonra ikiye kes."
+  ],
+  "puf": [
+    "Yeşilliği lavaşla kıymanın arasına koy. Yaprak, sıcak kıymanın suyunu tutar, lavaş yırtılmaz.",
+    "İsot geç acıtır; tadına bakınca az gelirse birkaç saniye bekle, sonra karar ver.",
+    "Tava kıymayla birlikte su içinde kaldıysa ateşi yükselt ve karıştırmadan bekle. Su uçmadan kıyma kızarmaz, gri kalır.",
+    "Saklama: Yalnız kıymayı sakla; soğuyunca kapaklı kapta dolapta 3 gün durur. 1 kaşık suyla dumanı tütene kadar ısıtıp taze lavaşa sar."
   ]
 }

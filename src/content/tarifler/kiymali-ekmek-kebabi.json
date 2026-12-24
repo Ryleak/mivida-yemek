@@ -1,9 +1,10 @@
 {
   "ad": "Kıymalı ekmek kebabı",
   "ozet": "Bayat ekmek değerlensin.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -24,14 +25,29 @@
     {
       "urun": "yogurt",
       "miktar": 150
+    },
+    {
+      "urun": "domates-salcasi",
+      "miktar": 15
+    },
+    {
+      "urun": "sarimsak",
+      "miktar": 5
     }
   ],
   "adimlar": [
-    "Ekmeği 2 cm'lik küpler doğra. Kuru tavada orta ateşte 5 dakika, çevirerek çıtırlat, tabağa al.",
-    "Biberi küçük doğra, domatesi rendele.",
-    "Aynı tavada kıymayı ufalayarak 6-7 dakika, pembelik kalmayana kadar kavur.",
-    "Biberi ekle, 2 dakika çevir. Domatesi ve tuzu ekle, 8 dakika koyulaşana kadar pişir.",
-    "Yoğurdu tuz ve istersen ezilmiş sarımsakla çırp.",
-    "Ekmeğin üstüne sosu, sonra yoğurdu dök; ekmek yumuşamadan hemen ye."
+    "Yoğurdu hazırla: {sarimsak} sarımsağı soy, {tuz:1} tuzla birlikte ez. {yogurt} yoğurdu dolaptan çıkar, sarımsağı ekle, pürüzsüz olana kadar çırp. Tezgâhta dursun; buz gibi yoğurt sıcak kıymayı bir anda soğutur.",
+    "Ekmeği çıtırlat: {ekmek} bayat ekmeği 2 cm'lik küp doğra. 28 cm'lik tavayı orta ateşe koy, ekmeği kuru tavaya tek kat yay. 5–6 dakika, dakikada bir çevirerek kızart. Dışı altın rengi ve sert, içi hafif yumuşak olunca iki geniş tabağa paylaştır.",
+    "Sebzeyi doğra: Ekmek kızarırken {biber} yeşil biberin çekirdeğini ayır, 1 cm'lik parçalara kes. {domates} domatesi ikiye böl, kesik yüzünden rendele; kabuğu elinde kalır, onu at.",
+    "Kıymayı kavur: Boşalan tavada ateşi orta-yükseğe çıkar. {kiyma} kıymayı dolaptan şimdi çıkar, tavaya yayıp bastır, 3 dakika dokunma. Altı kahverengi olunca ufala, 3 dakika daha çevir. Pembe yer kalmamalı, saldığı su uçmalı. Ayrıca yağ gerekmez. Elini sıcak, köpüklü suyla yıka.",
+    "Biberi ve salçayı kat: Ateşi ortaya indir, biberi ekle, 2 dakika çevir. {domates-salcasi} domates salçasını koy, 1 dakika ezerek kavur; rengi koyulaşınca çiğ kokusu gider.",
+    "Sosu kaynat: Rendelenmiş domatesi, {su:75} sıcak suyu, {tuz:2} tuzu ve {karabiber:1} karabiberi ekle. 5 dakika açıkta kaynat. Sos biraz akıcı kalmalı; ekmek onu içecek. Kıymanın en iri parçasını ez, içi pembe olmamalı (71 °C).",
+    "Katları kur: Kıymalı sosu ekmeğin üstüne kaşıkla, suyunu da eşit dağıt. 1 dakika bekle, ekmeğin altı ıslansın, üstü çıtır kalsın. Yoğurdu en son ortasına dök, ekmek yumuşamadan hemen ye."
+  ],
+  "puf": [
+    "Ekmek taze ise küpleri tavada 2 dakika daha tut. Nemi gitmeyen ekmek sosla buluşunca hamura döner.",
+    "Sos çok koyulaştıysa 3–4 kaşık sıcak su kat. Bu yemekte kuru sos, kuru ekmek demektir.",
+    "Yoğurdu ocaktaki sosa karıştırma, kesilir. Tabakta, en üste ve oda ısısında gider.",
+    "Saklama: Kıymalı sosu ayrı kapta dolapta 3 gün tut, dumanı tütene kadar ısıt. Ekmeği ve yoğurdu yemeden hemen önce ekle; birleşmiş tabak beklemez."
   ]
 }

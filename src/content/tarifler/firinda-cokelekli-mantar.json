@@ -1,7 +1,7 @@
 {
   "ad": "Çökelek dolgulu mantar",
   "ozet": "Mantarın sapı da harca girer.",
-  "sure": 28,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "kahvalti",
   "alet": "firin",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. İri mantarları nemli bezle sil, saplarını çıkar, sapları ince kıy.",
-    "Mantar başlarını yağın yarısıyla ovala, çukur yüzleri altta tepsiye diz, 7 dakika önden pişir.",
-    "Çökeleği mantar sapı, kıyılmış ceviz, maydanoz, ezilmiş sarımsak ve pul biberle karıştır. Tadına bak, çökelek tuzluysa tuz atma.",
-    "Mantarları çevir, biriken suyu dök. Harcı doldur, kalan yağı gezdir. 10-11 dakika, üstü kızarana kadar pişir.",
-    "Ekmeği son 2 dakikada tepsinin boş yerinde kızart, mantarlarla ye."
+    "Fırını ısıt: Rafı ortaya koy, fırını alt-üst 210 dereceye ayarla (fanlıda 190). 10 dakikada ısınır; mantarı bu arada temizle. Tepsiye pişirme kâğıdı ser.",
+    "Mantarı temizle: {mantar} mantarı ıslak bir bezle tek tek sil, suya batırma; süngerimsi eti suyu çeker, fırında haşlanır. Sapları iki parmağınla sağa sola oynatıp kopar. Ucundaki kuru, kirli yeri kes, kalan sapları yarım santimden küçük kıy. Başlıkların genişliği 4 cm'den az olmasın, küçük başlık harcı tutmaz.",
+    "Önce boş pişir: Başlıkları {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla elinde ovala. Çukur yüzleri altta kalacak biçimde, aralıklı diz ve orta rafta 7 dakika pişir. Mantar suyunun çoğunu burada bırakır; bu adımı atlarsan su harcın altında birikir.",
+    "Harcı karıştır: Mantar fırındayken {ceviz} cevizi küçük kır, {maydanoz} maydanozun yapraklarını ince kıy, {sarimsak} sarımsağı ez. {cokelek} çökeleği çatalla ezip bunlarla, {pul-biber} pul biberle ve kıydığın saplarla karıştır. Avucunda sıkınca bir arada durmalı. Tadına bak; çökelek tuzluysa tuz atma.",
+    "Çevir, doldur: Tepsiyi çıkar, başlıkları maşayla ters çevir, çukurunda ve kâğıtta biriken suyu bir kaba dök. Harcı kaşıkla doldur, tepecik yap ve parmağınla bastır. {zeytinyagi:5} zeytinyağını üstlerine damlat; yağsız çökelek kızarmaz, kurur.",
+    "Kızart: Orta rafta 10–11 dakika pişir. Harcın sivri yerleri altın rengi olmalı, başlığa bıçak ucu direnmeden girmeli. Son 3 dakikada {tam-bugday-ekmegi} tam buğday ekmeğini tepsinin boş kenarına koy, iki yüzü de kurusun.",
+    "Tabağa al: Tepsiyi çıkar, 1 dakika beklet; başlıkların içi çok sıcak ve suludur, ısırınca ağzı yakar. Mantarları spatulayla al, harcı yukarıda kalsın. Kızarmış ekmekle ye, tabakta biriken mantar suyuna ekmeği batır."
+  ],
+  "puf": [
+    "Başlıklar tepside birbirine değerse buğulanır, rengi gri kalır. Tepsi küçükse iki rafa böl ve yarıda yerlerini değiştir.",
+    "Harç dağılıyorsa çökelek kurudur. Döktüğün mantar suyundan bir kaşık kat, hem tutar hem lezzet verir.",
+    "Ceviz üstte açıkta kalırsa yanar. Harcı doldururken iri parçaları içeri it.",
+    "Saklama: Soğuyunca kapaklı kapta dolapta 2 gün durur. Fırında 180 derecede 8 dakikada, ortası dumanı tütecek kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "İrmik tatlısı",
-  "ozet": "Soğuk kalıp.",
-  "sure": 25,
+  "ozet": "Sütlü soğuk kalıp; dolapta 2 saat soğur.",
+  "sure": 20,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "sut",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Bir kabı soğuk suyla ıslat, suyunu dök; tatlı yapışmaz.",
-    "Sütü ve şekeri tencerede orta ateşte, şeker erisin diye karıştırarak ısıt.",
-    "Süt buharlanmaya başlayınca irmiği yağmur gibi serperek ekle, çırpma teliyle sürekli karıştır; topaklanmasın.",
-    "Kısık ateşte 6-8 dakika, kaşığın arkasını kalın kaplayıp tencere dibinden ayrılana kadar pişir.",
-    "Vanilyayı ekle, karıştır, ıslak kaba dök.",
-    "Oda sıcaklığına gelince dolapta 2 saat soğut. Ters çevirip çıkar, kakao ya da meyveyle ye."
+    "Zamanını ayarla, kalıbı ıslat: Ocak işi 20 dakika sürer ama tatlı kesilebilmek için dolapta 2 saat soğumalı; yemekten en az 3 saat önce başla. Yaklaşık 1 litrelik bir kap ya da 4 küçük kâse seç. İçini soğuk suyla çalkala, suyunu dök, kurulama. Islak yüzey tatlının yapışmasını önler.",
+    "Sütü ısıt: {sut} sütü ve {seker} şekeri orta boy, kalın tabanlı bir tencereye koy. Orta ateşte 5–6 dakika, arada dibini karıştırarak ısıt. Şeker dibe çöker ve karıştırılmazsa yanar. Yüzeyden buhar çıkıp kenarda ilk kabarcıklar görününce süt hazırdır.",
+    "İrmiği serp: Ateşi kısık-ortaya indir. Bir elinle çırpma telini sürekli döndür, öteki elinle {irmik} irmiği 30–40 saniyede, ince ince yağdır. Hepsini birden dökersen dışı şişip içi kuru topaklar olur.",
+    "Koyulaştır: Çırpmayı bırakmadan 6–8 dakika pişir, telin ucu dibe ve köşelere değsin. İlk 3 dakika sulu görünür, sonra birden koyulaşır. Kalın kabarcıklar patlamaya başlar; sıçrarsa ateşi kıs.",
+    "Kıvamına bak: Kaşığı daldırıp kaldır. Karışım kalın bir şerit gibi düşmeli ve yüzeyde izi 2–3 saniye kalmalı. Bir parçasını üfleyip tat; irmik dişe kum gibi geliyorsa 2 dakika daha pişir. Ocağı kapat, {vanilya} vanilyayı ekle, karıştır; vanilyanın kokusu kaynarken uçar.",
+    "Kalıba dök: Karışımı bekletmeden ıslak kaba dök, dökerken bile koyulaşır. Kabı tezgâha iki kez hafifçe vur, hava kabarcıkları çıksın. Üstünü ıslak kaşığın sırtıyla düzle.",
+    "Soğut: Tezgâhta 30 dakika, elini yakmayacak kadar ılınsın. Üstünü kapat, buzdolabında 2 saat tut. Sıcakken dolaba koyarsan üstünde su birikir. Kalıbı eğince tatlı oynamıyorsa olmuştur.",
+    "Kalıptan çıkar: Kenarını ıslak bir bıçakla dolaş, üstüne düz bir tabak kapat ve birlikte ters çevir. Çıkmazsa kabın altını 10 saniye sıcak suya tut. Dört dilime böl, soğuk ye."
+  ],
+  "puf": [
+    "Topaklandıysa ocaktan al, el blenderıyla 20 saniye çek ya da ince süzgeçten bastırarak geçir, sonra kaldığın yerden pişir.",
+    "Dip tuttuysa kazıma. Üstteki karışımı başka tencereye aktar; yanık tat yalnız dipte kalır.",
+    "Tatlı soğuyunca epey katılaşır. Tencerede kesilecek kadar koyuysa fazla pişmiştir, 3–4 kaşık süt ekleyip çırp.",
+    "Saklama: Üstü kapalı olarak dolapta 3 gün durur. Dondurma, çözülünce sulanır."
   ]
 }

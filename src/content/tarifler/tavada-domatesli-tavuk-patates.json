@@ -1,7 +1,7 @@
 {
   "ad": "Tavada domatesli tavuk, patates",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 31,
+  "sure": 28,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Patatesi soy, 2 cm'lik küpler doğra. Soğuk suda 5 dakika bekletip iyice kurula; nişastası gider, çıtır olur.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Patatesi ve yarım çay bardağı suyu ekle, kapağı kapat, orta ateşte 14 dakika pişir. Son 3 dakika kapağı aç, suyu uçsun, kızarsın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Patatesi dilimle: {patates} patatesi soy, boyuna ikiye böl, 1 cm kalınlığında yarım aylar kes. Dilimler eş kalınlıkta olsun; ince uçlar yanarken kalınlar çiğ kalmasın. Soğuk sudan geçir, süzgeçte bırak.",
+    "Buğuda ön pişir: Dilimleri 26 cm'lik kapaklı, yapışmaz tavaya yay. {su:100} su ve {tuz:1} tuz ekle, kapağı kapat, orta ateşte 6–7 dakika tut. Dilim çatala direnerek saplanmalı, kırılmamalı. Bu sürede tavuğu hazırlayacaksın.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama; kâğıt havluyla kurula, 3 cm'lik küpler doğra. {tuz:1} tuz ve {karabiber} karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Patatesi kızart: Kapağı aç, dipte su kalmayana kadar 1 dakika bekle. {zeytinyagi:5} zeytinyağını dilimlerin arasına dök, ateşi orta-yükseğe çıkar. 2 dakika bir yüzünü, 2 dakika öbür yüzünü kızart; kenarları koyu altın olunca tabağa al.",
+    "Tavuğu kızart: Tava zaten kızgın. {zeytinyagi:3} zeytinyağını koy, tavuğu tek sıra yay ve 3 dakika hiç dokunma. Çevir, 4 dakika daha pişir; dışı kızarsın, içi sosla tamamlanacak.",
+    "Salçayı kavur: Ateşi ortaya indir, tavuğu kenara topla. Boş yere {domates-salcasi} domates salçasını koy, 1 dakika ezerek kavur; kokusu tatlılaşır. {kekik} kekiği ve {su:75} sıcak suyu ekle, tavanın dibini kazıyarak karıştır. 2 dakika kaynasın, sos kaşığın sırtını kaplasın.",
+    "Kontrol et, topla: En iri tavuğu kes; içi bembeyaz, akan suyu berrak olmalı (74 °C). Değilse 1–2 dakika daha kaynat. Patatesi geri koy, 1 dakika yavaşça çevir ki dilimler kırılmasın. Patatesleri tabağın altına, tavuğu ve sosu üstüne al."
+  ],
+  "puf": [
+    "Göğüs eti sosun içinde fazla kalırsa lif lif kurur. Ortası beyazlayınca ocağı kapat, patatesi beklerken pişirmeyi sürdürme.",
+    "Patates buğuda dağıldıysa suyu fazla ya da süresi uzun olmuştur. Çevirmeyi bırak, tek yüzünü kızart, spatulayla altından al.",
+    "Suyu bitip patates yapışmaya başlarsa iki kaşık su ekle ve kapağı yeniden kapat; zorla kazırsan dilim parçalanır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Sosu ısınırken koyulaşır; iki kaşık su ekleyip dumanı tütene kadar ısıt."
   ]
 }

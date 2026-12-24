@@ -1,9 +1,10 @@
 {
   "ad": "Kinoa tabule",
-  "ozet": "Bulgursuz kısır.",
-  "sure": 25,
+  "ozet": "Bol maydanozlu, limonlu, soğuk.",
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kinoa",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Kinoayı ince süzgeçte iyice yıka; yıkanmazsa acı olur.",
-    "Kinoayı 1,5 katı tuzlu suyla kaynat, kapağı kapalı kısık ateşte 12 dakika pişir. Ocağı kapat, 5 dakika demlendir, tepsiye yayıp soğut.",
-    "Maydanozu çok ince kıy; tabulenin yıldızı odur.",
-    "Domatesi ve salatalığı çok küçük küp doğra.",
-    "Kinoa, sebze, maydanoz, limon suyu, yağ ve tuzu karıştır.",
-    "10 dakika beklet, sonra ye. Dolapta 2 gün durur."
+    "Kinoayı yıka: {su:300} suyu su ısıtıcısında kaynamaya bırak. {kinoa} kinoayı ince telli süzgece koy, akan suyun altında elinle ovarak 1 dakika yıka. Su köpürmeyi bırakınca temizdir. Tanenin dışındaki kat acıdır, yıkanmazsa bütün salataya geçer. Süzgeci sallayıp suyunu akıt.",
+    "Kapağı kapalı pişir: Kinoayı 18–20 cm'lik kapaklı tencereye al, kaynar suyu ve {tuz:2} tuzu ekle. Yüksek ateşte fokurdayınca ateşi en kısığa indir, kapağı kapat, 13 dakika açmadan pişir. Kapağı her açışında buhar kaçar, üstteki taneler sert kalır.",
+    "Kontrol et ve demle: Kapağı aç: su çekilmiş, yüzeyde küçük delikler açılmış, tanelerin çevresinde ince beyaz halka belirmiş olmalı. Dipte su varsa 2 dakika daha tut. Ocağı kapat, kapağı ört, 5 dakika demle; nem tanelere eşit dağılır.",
+    "Domatesi ve salatalığı doğra: Kinoa pişerken {domates} domatesi yıka, ortadan böl, çekirdekli sulu kısmını kaşıkla al. {salatalik} salatalığı yıka. İkisini de yarım santimlik küpler doğra, süzgece koy, {tuz:1} tuzla karıştır ve altına kâse koyup beklet. Bıraktıkları suyu dök, yoksa salata dibinden sulanır.",
+    "Maydanozu kıy: {maydanoz} maydanozu yıka, temiz bir beze sarıp silkeleyerek iyice kurut. Kalın saplarını at. Demeti sıkıca toplayıp keskin bıçakla, tek yönde ince kıy. Islak ya da kör bıçakla ezilen maydanoz kararır ve lapa olur; mutfak robotu da aynısını yapar.",
+    "Kinoayı soğut: Demlenen kinoayı çatalla kabart, geniş bir tepsiye ince bir kat yay. Serin bir yerde 7 dakika beklet, arada bir kez karıştır. Elinle dokunduğunda serin gelmeli; sıcak kinoa maydanozu soldurur, domatesi yumuşatır.",
+    "Sosu çırp: {limon} limonu büyük bir kâseye sık, çekirdeğini ayır. {zeytinyagi} zeytinyağını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Çatalla yarım dakika, bulanık ve hafif koyu bir sos olana kadar çırp.",
+    "Karıştır ve ye: Kinoayı sosa koy, taneler parlayana kadar çevir. Domatesi, salatalığı ve maydanozu ekle, geniş kaşıkla 4–5 kez karıştır. Tuzuna bak. Üç tabağa paylaştır; hemen yenir, 10 dakika beklerse limon tanelere işler."
+  ],
+  "puf": [
+    "Kinoa lapa olduysa su fazla gelmiştir. Tepsiye yayıp kapağı açık bırak, 10 dakika kurut, çatalla ayır; soğudukça taneler toparlanır.",
+    "Maydanoz burada süs değil, salatanın gövdesidir. Azaltırsan geriye limonlu kinoa kalır; kalın sapları atıp ince sapları yaprakla birlikte kıyabilirsin.",
+    "Kinoayı bir gün önceden pişirebilirsin. Kapaklı kapta dolapta 2 gün durur; soğuk kinoayla salata 10 dakikada kurulur.",
+    "Saklama: Karışmış salata kapaklı kapta dolapta 2 gün durur ama ikinci gün sulanır. Dibindeki suyu süz, bir kez karıştırıp öyle ye."
   ]
 }

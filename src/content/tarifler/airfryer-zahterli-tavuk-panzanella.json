@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede ısıtmaya başla. Domatesi iri, soğanı ince doğra; sirke, yağın yarısı ve tuzla servis kabında beklet. Ekmeği 2 santimlik küp kes.",
-    "Aynı tahtada en son tavuğu, yıkamadan 2 santimlik küp doğra. Zahter, kalan yağ ve tuzla ov. Tahtayı, bıçağı ve elini sıcak köpüklü suyla yıka.",
-    "Tavuğu tek kat yay, 6 dakika pişir. Salla, ekmekleri aralarına koy, 3 dakika daha pişir.",
-    "En iri tavuk parçasını kes; içi bembeyaz, suyu berrak olmalı. Değilse 2 dakika daha tut.",
-    "Tavuğu ve ekmeği domatese kat, fesleğeni elinle koparıp ekle, hemen ye."
+    "Tavuğu doğra: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla; 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm'lik küpler kes; bu boy 9 dakikada pişer.",
+    "Zahterle ov: Tavuğu bir kapta {zeytinyagi:5} zeytinyağı, {zahter} zahter ve {tuz:2} tuzla karıştır, her küpün yüzü yeşillensin. Bekletme gerekmez. Zahter karışımının içinde tuz varsa tuzu yarıya indir.",
+    "Önce tavuk: Tavuğu sıcak sepete tek sıra yay, 200 derecede 6 dakika pişir. Bu sırada tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka; sebzeyi temiz tahtada doğrayacaksın.",
+    "Domatesi sulandır: {domates} domatesi 2 cm'lik parçalara böl, akan suyunu da servis kabına al. {kirmizi-sogan} kırmızı soğanı kâğıt inceliğinde yarım ay kes. İkisini {sirke} sirke, {zeytinyagi:10} zeytinyağı ve {tuz:1.5} tuzla karıştır, tezgâhta beklet. Tuz domatesin suyunu çıkarır, o su salatanın sosudur; sirke de soğanın acısını alır.",
+    "Ekmeği kıtırlaştır: {tam-bugday-ekmegi} tam buğday ekmeğini 2 cm'lik küpler kes. 6. dakikada sepeti çek, tavuğu salla, ekmekleri aralara koy. 3 dakika daha pişir; ekmeğin kenarı altın rengi ve sert, tavuğun köşeleri kızarmış olmalı.",
+    "Tavuğu kontrol et: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse ekmeği domatese al, tavuğu 2 dakika daha tut. Ekmek beklerse yanar, tavukla birlikte bırakma.",
+    "Harmanla, hemen ye: Tavuğu ve ekmeği sıcakken domatesin üstüne dök, iki kaşıkla alttan üste üç dört kez çevir. {feslegen} fesleğeni elinle koparıp ekle; bıçakla kesersen kararır. Yarım dakika beklet ki ekmeğin dışı sosu çeksin, içi kıtır kalsın."
+  ],
+  "puf": [
+    "Ekmeğin bir iki günlük olsun. Taze ekmek sosu görünce hamur olur; elinde taze varsa ekmeği sepette 1 dakika fazla tut.",
+    "Domates sert ve sulanmıyorsa birkaç parçasını çatalla kabın dibinde ez. Ekmeği ıslatacak su oradan gelir.",
+    "Salata kuru kaldıysa sepetin altında biriken tavuk suyunu üstüne gezdir; zahter ve tuz oradadır.",
+    "Saklama: Karışan salata beklemez. Artacaksa ekmeği ayır; tavuk dolapta 3 gün, domatesli kısım 1 gün durur."
   ]
 }

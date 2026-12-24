@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Mercimeği süz, durula, kağıt havluyla iyice kurula. Soğanı rendele, suyunu sık.",
-    "Mercimeğin üçte ikisini çatalla ez. Soğan, galeta unu, kıyılmış ceviz, salça, kimyon, maydanoz ve tuzla yoğur; kalan mercimeği kat.",
-    "Islak elle 1 santim kalınlıkta 10 yassı köfte yap. Dağılıyorsa 2 dakika beklet, galeta suyu çeker.",
-    "Pişirme kağıtlı tepsiye yağın yarısını sür, köfteleri diz, kalan zeytinyağını üstlerine sür. 18 dakika pişir, 10. dakikada spatulayla çevir.",
-    "2 dakika dinlendir, süzme yoğurtla ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), teli orta rafa tak. Tepsiye pişirme kâğıdı ser, {zeytinyagi:6} zeytinyağını fırçayla yay. Isınması 10 dakika kadar sürer, köfteyi bu arada yoğur.",
+    "Mercimeği kurut: {haslanmis-mercimek} haşlanmış mercimeği süz, soğuk suyla durula, süzgeci silkele. Kâğıt havluya yayıp üstünden bastır. Harcı tutan yalnız ezilen mercimek ve galeta unudur; mercimek ıslak kalırsa köfte elinde dağılır.",
+    "Soğanı ve cevizi hazırla: {sogan} soğanı ince rendele, avucunda sık, suyunu at. {maydanoz} maydanozu ve {ceviz} cevizi bıçakla ince kıy. İri kalan parça köfteyi yandan çatlatır.",
+    "Harcı yoğur: Mercimeğin üçte ikisini geniş kâsede çatalla macun olana kadar ez. Soğanı, maydanozu, cevizi, {galeta-unu} galeta ununu, {domates-salcasi} domates salçasını, {kimyon} kimyonu, {tuz:3} tuzu ve {karabiber:1} karabiberi ekle. 2 dakika, tek parça olana kadar yoğur. Ayırdığın bütün mercimeği en son kat, ezmeden karıştır.",
+    "Şekil ver: Elini suyla ıslat, harcı ona böl. Her parçayı avucunda sıkarak yuvarla, 1 cm kalınlığında yassılt, kenardaki çatlakları parmağınla kapat. Yağlı kâğıda aralıklı diz, üstlerine {zeytinyagi:6} zeytinyağını sür.",
+    "Pişir ve çevir: Orta rafta 16–18 dakika pişir. 10. dakikada ince bir spatulayı altına tam sokup çevir; o zamana kadar alt yüz kabuk bağlar ve köfte kırılmaz. İki yüzü koyu kahverengi ve kuru, ortası bastırınca sıkı olmalı.",
+    "Beklet, yoğurtla ver: Köfteleri tepside 2 dakika bırak; soğudukça sertleşir, sıcakken kaldırırsan ortadan ayrılır. {suzme-yogurt} süzme yoğurdu tabaklara yay, beşer köfteyi üstüne diz."
+  ],
+  "puf": [
+    "Harç dağılıyorsa mercimeğin bir kısmını daha ez ve 3 dakika beklet; galeta unu nemi çeker. Yine tutmazsa bir yemek kaşığı su kat.",
+    "Köfteleri kalın yapma. Kalın köftenin dışı kurur, ortası püre gibi yumuşak kalır.",
+    "Konserve mercimek tuzlu olabilir. Tuzu atmadan önce bir kaşık tat, tuzluysa ölçüyü yarıya indir.",
+    "Çiğ köfteleri dolapta üstü kapalı bir gün bekletebilirsin, daha da sıkılaşır. Pişmişi 3 gün durur; 200 derecelik fırında 6 dakika ısıt."
   ]
 }

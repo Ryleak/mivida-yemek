@@ -1,9 +1,10 @@
 {
   "ad": "Tencerede hindili patates",
   "ozet": "Tek tencere: hindi, patates, kapya, mantar.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,20 @@
     }
   ],
   "adimlar": [
-    "Hindiyi kuşbaşı, patatesi iri küp doğra. Biberi ve soğanı kalın dilimle, mantarı ikiye böl.",
-    "Yağı geniş tencerede yüksek ateşte ısıt, hindiyi 4 dakika karıştırarak renklendir. Soğanı ve salçayı ekleyip 2 dakika çevir.",
-    "Patatesi, kekiği ve 250 ml sıcak suyu kat. Kapağını kapat, kısık ateşte 15 dakika pişir.",
-    "Biberi ve mantarı ekle, 8-10 dakika daha tut. Patatese çatal kolay girmeli, hindinin içinde pembelik kalmamalı.",
-    "Karabiberi serp, kapağı kapalı 5 dakika dinlendir; suyu koyulaşır."
+    "Patatesi ve soğanı doğra: Isıtıcıda su kaynat. {patates} patatesi soy, 2,5 cm'lik küp kes; hepsi eş boyda olsun, yoksa küçüğü dağılırken irisi sert kalır. Rengi dönmesin diye soğuk suda beklet. {sogan} soğanı yarım santim kalınlığında yarım ay doğra.",
+    "Hindiyi hazırla: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, üstündeki beyaz zarı ayır, liflere dik 3 cm'lik kuşbaşı doğra. {tuz:4} tuzla ov. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Hindiyi iki seferde kızart: 28 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca hindinin yarısını tek sıra yay, 2 dakika oynatma, çevirip 1–2 dakika daha tut, tabağa al. Kalan yarıyı da böyle kızart. İçi çiğ kalır, sona doğru sebzenin içinde pişecek.",
+    "Biberi ve mantarı hazırla: Hindi kızarırken {kapya-biber} kapya biberin çekirdeğini ayır, 2 cm genişliğinde dilimle. {mantar} mantarı nemli kâğıt havluyla sil, ikiye böl. Bunlar çabuk pişer, tencereye sonra girecek.",
+    "Soğanı ve salçayı kavur: Ateşi ortaya indir, soğanı tencerede kalan yağa koy. 3 dakika, kenarları şeffaflaşana kadar çevir. {domates-salcasi} domates salçasını ekle, 1 dakika ez; dipteki kahverengi tortu salçayla birlikte sökülsün.",
+    "Patatesi pişir: Patatesi süz, tencereye al, {kekik} kekiği ve {tuz:3} tuzu serp, bir kez karıştır. {su:250} sıcak suyu dök; patatesin yarısına gelir, üstünü örtmesi gerekmez. Kaynayınca ateşi kısığa al, kapağı kapat, 12 dakika pişir.",
+    "Kalanını ekle: Mantarı ve kapya biberi patatesin üstüne yay, hindiyi biriken suyuyla en üste koy. Kapağı kapat, 10 dakika daha pişir. Yarıda bir kez alttan üste çevir. Mantar su salar, yeniden su eklemen gerekmez.",
+    "Kontrol et: Çatal patatesin ortasına zorlanmadan girmeli. En iri hindi parçasını kes; içi beyaz, suyu berrak olmalı (74 °C). Patates sertse hindiyi tabağa al, patatesi 4–5 dakika daha tut.",
+    "Dinlendir, tabağa al: {karabiber} karabiberi serp, ocağı kapat, kapağı kapalı 4 dakika beklet; patatesin nişastası suyu koyulaştırır. Hâlâ suluysa 2–3 patatesi kaşıkla ezip karıştır. Çukur tabağa sebzeyi, üstüne hindiyi koy, suyunu gezdir."
+  ],
+  "puf": [
+    "Hindi göğsü baştan beri kaynarsa kurur ve lif lif ayrılır. Kızartıp kenara almak, son 10 dakikada geri koymak onu yumuşak tutar.",
+    "Etin hepsini birden tencereye atarsan su salar, kızarmaz; yemeğin rengi ve tadı soluk kalır. İki sefer yalnız 3–4 dakika ekler.",
+    "Mantarı suda yıkama. Çektiği suyu tencereye bırakır, sos sulanır.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur. Biraz suyla, hindinin ortası da dumanı tütene kadar ısıt. Buzluğa koyma, patates kumlu olur."
   ]
 }

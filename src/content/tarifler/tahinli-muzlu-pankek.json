@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -32,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Susamı kuru tavada bir iki dakika çevir, altın rengi olunca tabağa al.",
-    "Muzu ez, yumurta, tahin ve tarçınla topak kalmayana kadar çırp. Tahin hamuru koyultur.",
-    "Aynı tavayı kısık ateşe al, yağı ince sür. Hamuru küçük daireler halinde dök, üstlerine susam serp.",
-    "İki dakika sonra çevir, bir dakika daha tut. Tahin çabuk yanar, ateşi yükseltme. Susam alerjisinde yapma."
+    "Susamı kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {susam} susamı kuru tavaya yay. 1,5–2 dakika sürekli karıştır. Açık altın rengi olup kokusu çıkınca hemen küçük bir tabağa boşalt; sıcak tavada bırakırsan birkaç saniyede kararır.",
+    "Muzu ez: Tavayı ateşten çek, soğusun. {muz} muzu soy, derin bir kâsede çatalla 1 dakika ez. Topak kalmasın; hamuru muz ve yumurta tutuyor, iri muz parçası pankeki o noktadan koparır.",
+    "Hamuru çırp: Muza {tahin} tahini ve {tarcin} tarçını kat, pürüzsüz olana kadar karıştır. {yumurta} yumurtayı tek tek ekle, her birinden sonra 15 saniye çırp. {tuz:0.5} tuzu at. Tahini yumurtadan önce katmanın nedeni şudur: sonra girerse topaklanır.",
+    "Tavayı yağla: Tavayı kısık-orta ateşte 1 dakika yeniden ısıt. {zeytinyagi:2} zeytinyağını koy, kâğıt havluyla tabana ince yay. Hamurdan bir damla dök; yavaşça cızırdamalı. Hemen kahverengi oluyorsa ateşi kıs, 30 saniye bekle.",
+    "İlk partiyi dök: Birer dolu yemek kaşığı hamurla 7 cm'lik altı pankek yap, aralarını 2 cm açık bırak. Susamın yarısını ıslak yüzlerine serp. Kısık-orta ateşte 2–2,5 dakika bekle; kenarı mat, ortası hafif ıslak görünmeli.",
+    "Çevir: İnce spatulayı altına tamamen sok, yavaşça çevir. Altı koyu altın rengi olmalı. Susamlı yüzü 1–1,5 dakika pişir, fazla tutma; tahin ve susam yanınca acı olur. Pişenleri tabağa yan yana al.",
+    "İkinci partiyi pişir: Tavaya {zeytinyagi:2} zeytinyağını sür. Kâsedeki hamuru bir kez karıştır, tahin dibe çöker. Kalan hamuru ve susamı aynı biçimde kullan; tava sıcak olduğu için altına 2. dakikadan önce bak.",
+    "Kontrol et, paylaştır: Bir pankeki ortadan böl. İçi nemli ama toplu olmalı, akışkan yumurta görünmemeli; görünüyorsa kapak altında, kısık ateşte 1 dakika tut. İki tabağa altışar tane koy, ılıkken ye."
+  ],
+  "puf": [
+    "Tahin kavanozda dibe çöker. Tartmadan önce kaşıkla dipten karıştır; üstte yalnız yağı alırsan hamur gevşer ve pankek dağılır.",
+    "Unsuz pankek yumuşaktır, küçük tut. 7 cm'den büyük dökersen spatulada kırılır; kırılanı tavada birleştirip bastır, yeniden tutar.",
+    "Muzun şekeri ve tahin aynı anda kızarır. Siyah benek görürsen tavayı ateşten al, kâğıt havluyla sil, kısık ateşte sürdür.",
+    "Susam ve tahin güçlü alerjendir; konuğun varsa önce sor. Kalanı kapaklı kapta dolaba koy, ertesi gün kuru tavada kısık ateşte ısıt."
   ]
 }

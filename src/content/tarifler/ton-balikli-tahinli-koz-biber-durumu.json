@@ -1,10 +1,10 @@
 {
   "ad": "Ton balıklı tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde ton balığı.",
-  "sure": 11,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
-  "alet": "ocaksiz",
+  "alet": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -45,10 +45,17 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve ton balığını ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula. Gazlı ocağı orta-yüksek aç, biberi ızgaranın üstünde aleve yatır. Maşayla sık sık çevir; ince kabuk 7–8 dakikada her yanda kararır. Gazlı ocağın yoksa boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart. Hazır közlenmiş kapyan varsa süz, kurula ve bu adımı atla.",
+    "Ton balığını süz: Biberi çevirdiğin aralarda {ton-baligi} ton balığını süzgece dök, kaşığın tersiyle bastırıp suyunu ya da yağını akıt; ıslak kalırsa lavaş delinir. Çatalla iri parçalara ayır, ezip macun yapma. {limon-suyu:10} limon suyu, {zeytinyagi} zeytinyağı ve {karabiber} karabiberle alttan üste iki üç kez çevir. Tuz koyma, konserve zaten tuzludur.",
+    "Biberi terlet: Kararan biberi kâseye al, üstünü tabakla kapat. 4 dakika yeter; kapya incedir, kabuğu çabuk bırakır.",
+    "Sosu çırp: Biber terlerken {sarimsak} sarımsağı ez. {tahin} tahin ve {limon-suyu:8} limon suyuyla karıştır, koyulaşınca {su:10} ılık suyu azar azar ekleyip açık renkli, akıcı bir sos olana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Biberi soy: Kabuğu parmağınla sıyır, sapını ve çekirdeğini at. Yıkama; üstünde kalan tek tük siyah nokta tat verir. 1 cm'lik şeritler kes, suyunu kâğıt havluya bırak.",
+    "Dürümü sar: {tam-bugday-lavas} lavaşı maşayla tutup sönük alevin üstünde ya da boş tavada her yüzü 10–15 saniye ısıt, yumuşayınca al. Sosu ortasına sür, marulu ser, biberi ve ton balığını diz. Alt kenarı 4 cm içe katla, bir yanı üstüne kapat, sıkıca yuvarla. İkiye böl ve hemen ye; ton ılık biberle yenir, ayrıca ısıtılmaz."
+  ],
+  "puf": [
+    "Kokusunu ağır bulursan ton balığını süzdükten sonra limonla 5 dakika beklet; asit balık kokusunu bastırır.",
+    "Yağda konserve kullanırsan süzdüğün yağdan bir çay kaşığı ayır ve zeytinyağının yerine onu koy, dürüm ağırlaşmaz.",
+    "Sosun tadına ton balığıyla birlikte bak. Tek başına tuzsuz gelir, konservenin tuzuyla dengelenir.",
+    "Saklama: Açılmış ton balığını tenekesinde bırakma. Kapaklı cam kapta dolapta 1–2 gün durur; dürümü yiyeceğin an sar."
   ]
 }

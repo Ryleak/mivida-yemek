@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli karnabahar püresi",
   "ozet": "Patatessiz, kremamsı karnabahar püresi ve edamame.",
-  "sure": 21,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Karnabaharı küçük çiçeklere ayır, sapını ince dilimle.",
-    "Tencerede iki parmak suyla, kapağı kapalı 9-10 dakika çok yumuşayana kadar pişir. Süzüp tencerede bir dakika buharını uçur; tereyağı, yoğurt ve karabiberle ez.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Püreyi tabağa yayıp ortasını çukurlaştır, edamameyi içine al. Cevizi üstüne kır."
+    "Karnabaharı doğra: Isıtıcıda su kaynat. {karnabahar} karnabaharı yıka, çiçeklerini ceviz büyüklüğünde ayır, sapını yarım santim kalınlığında dilimle. Sap serttir; ince kesersen çiçekle aynı anda yumuşar. {yogurt} yoğurdu dolaptan çıkar, püreyi soğutmasın.",
+    "Edamameyi haşla: Orta boy tencereye {su:500} kaynar suyu ve {tuz:3} tuzu koy. {edamame} edamameyi çözdürmeden at, orta-yüksek ateşte 4–5 dakika kaynat. Yumuşak ama diri olunca kevgirle süzgece al, suyu tencerede kalsın. Kabuklu aldıysan taneleri çıkar, kabuğu yenmez.",
+    "Karnabaharı pişir: Aynı kaynar suya karnabaharı koy. Kapağı kapat, orta ateşte 10 dakika pişir. Çatal sapa hiç zorlanmadan girmeli, çiçek bastırınca dağılmalı. Diri kalan karnabahar ezilmez, pütürlü olur; emin değilsen 2 dakika daha tut.",
+    "Edamameyi kızart: Karnabahar pişerken 24 cm'lik tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Süzülmüş edamameyi kâğıt havluyla kurulayıp tek kat yay. 3 dakika, yer yer kahverengi benek çıkana kadar çevir. {pul-biber} pul biberi at, 30 saniye sonra ocağı kapat, {limon-suyu} limon suyunu gezdir.",
+    "Suyunu uçur: Karnabaharı süz, bir kaşık haşlama suyunu ayır. Boş tencereye geri koy, kısık ateşte 1 dakika, kapaksız sallayarak kurut. Tencerenin dibi kuruyup buhar azalınca ocağı kapat. Su kalırsa püre tabakta yayılır.",
+    "Püreyi ez: {tereyagi} tereyağını sıcak karnabahara at, ezeceğiyle ya da çatalla 1–2 dakika ez. Yoğurdu ve {karabiber} karabiberi ekle, tahta kaşıkla çırpar gibi karıştır. Koyuysa ayırdığın sudan 1 kaşık kat, suluysa kısık ateşte 1 dakika daha karıştır. Tadına bak, haşlama suyu tuzluydu.",
+    "Tabağa al: Püreyi tabağa yay, kaşığın tersiyle ortasını çukurlaştır. Edamameyi tavadaki biberli yağıyla çukura dök. {ceviz} cevizi elinle iri kırıp en üste serp; püre yumuşak, edamame diri, ceviz çıtır olsun."
+  ],
+  "puf": [
+    "El blenderin varsa püre daha pürüzsüz olur. Uzun çekme; 20 saniye yeter, fazlası sulandırır.",
+    "Yoğurdu ocak yanarken koyma, kesilip pütürlenir. Tencere ateşten indikten sonra karıştır.",
+    "Karnabahar kokusu fazla pişince ağırlaşır. 12 dakikayı geçirme; geç yumuşuyorsa parçaları küçültmek daha iyi çözümdür.",
+    "Saklama: Püre ve edamame ayrı kapaklı kaplarda dolapta 3 gün durur. Püreyi kısık ateşte karıştırarak, dumanı tütene kadar ısıt; cevizi yerken ekle."
   ]
 }

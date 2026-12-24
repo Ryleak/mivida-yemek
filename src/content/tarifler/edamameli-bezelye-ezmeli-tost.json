@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Bezelyeyi süzüp durula. Yoğurt, nane ve limon suyuyla çatalla ez; biraz pütürlü kalsın.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca pul biberi ekle, 30 saniye daha karıştır.",
-    "Ekmek dilimlerini kuru tavada ya da ekmek kızartma makinesinde iki yüzü de altın rengi olana kadar kızart.",
-    "Ezmeyi sıcak ekmeğe kalın sür, edamameyi üstüne diz. Açık ya da kapalı servis et."
+    "Bezelyeyi süz: {bezelye-konserve} konserve bezelyeyi süzgece dök, soğuk suyla durula ve süzgeçte bırak. Suyu ne kadar akarsa ezme o kadar koyu olur, ekmeği ıslatmaz.",
+    "Edamameyi buharda yumuşat: {edamame} donmuş iç edamameyi çözdürmeden 26–28 cm'lik kapaklı, yapışmaz tavaya yay, {su:60} su ekle. Kapağını kapat, orta ateşte 5 dakika pişir. Bir taneyi ısır: ortası sıcak ve yumuşak olmalı. Sertse 1 dakika daha kapalı tut.",
+    "Ezmeyi hazırla: Edamame pişerken bezelyeyi kâğıt havluyla kurulayıp kâseye al. {yogurt} yoğurdu, {limon-suyu:5} limon suyunu, {kuru-nane} kuru naneyi ve {tuz:0.5} tuzu ekle. Çatalın sırtıyla bastırarak ez; yarısı pürüzsüz, yarısı taneli kalsın.",
+    "Edamameyi kızart: Tavanın kapağını aç, dipteki su uçup tava yeniden ısınana kadar yaklaşık 1 dakika bekle. Islak tavaya yağ koyarsan sıçrar. {zeytinyagi} zeytinyağını ve {tuz:1} tuzu ekle, orta-yüksek ateşte 3 dakika, tavayı arada sallayarak çevir. Tanelerin üstünde kahverengi benekler çıkmalı.",
+    "Tatlandırıp al: Ocağı kapat. {pul-biber} pul biberi ve {limon-suyu:10} limon suyunu tavaya at, kalan ısıda 30 saniye karıştır. Edamameyi bir kâseye boşalt, tavayı kâğıt havluyla sil.",
+    "Ekmeği kızart: Aynı tavayı orta ateşe al. {tam-bugday-ekmegi} tam buğday ekmeğini yağsız tavaya yan yana yatır, her yüzünü 1,5–2 dakika kızart. Kenarını kaldırıp bak; altın rengi olmalı, tırnağınla vurunca kuru ses gelmeli.",
+    "Tostu kur: Ezmeyi ikiye bölüp sıcak ekmeklerin üstüne kenarlarına kadar sür. Edamameyi üstüne dök, kaşığın sırtıyla hafifçe bastır; taneler ezmeye gömülür, ısırınca yuvarlanmaz. Açık tost olarak hemen ye. Elde yiyeceksen iki dilimi birbirinin üstüne kapat ve ortadan kes."
+  ],
+  "puf": [
+    "Kabuklu edamame aldıysan tartıyı iki katına çıkar: 5 dakika haşla, taneleri parmağınla sıkıp kabuğundan çıkar. Kabuğu yenmez.",
+    "Pul biber kızgın yağda 10–15 saniyede yanar ve acılaşır. O yüzden ocak kapandıktan sonra giriyor.",
+    "Ezme sulu kaldıysa bezelye iyi süzülmemiştir. Kâseyi 5 dakika eğik tut, kenarda biriken suyu kaşıkla al.",
+    "Ezme kapaklı kapta dolapta 2 gün durur. Ekmeği ise yiyeceğin zaman kızart; kurulmuş tost 15 dakikada yumuşar."
   ]
 }

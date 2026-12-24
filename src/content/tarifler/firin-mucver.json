@@ -1,9 +1,10 @@
 {
   "ad": "Fırın mücver",
   "ozet": "Tek kalıpta.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kabak",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt, fırın kabını yağla.",
-    "Kabağı ve havucu rendele, tuz serp, 10 dakika beklet. Avucunla ya da bezle suyunu iyice sık; mücverin sulu olmasının sebebi budur.",
-    "Dereotunu ince kıy, peyniri ufala.",
-    "Sebze, yumurta, un, peynir ve dereotunu karıştır.",
-    "Kaba dök, üstünü düzelt, yağı gezdir.",
-    "30 dakika, üstü kızarıp ortasına batırdığın kürdan temiz çıkana kadar pişir. 10 dakika dinlendir, sonra kes."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), teli orta rafa tak. 20×30 cm'lik fırın kabını {zeytinyagi:4} zeytinyağıyla dibinden kenarına kadar fırçala. Kap geniş olsun; ince yayılan mücver hem çabuk pişer hem kızarır.",
+    "Rendele ve tuzla: {kabak} kabağı yıka, uçlarını kes, soyma. {havuc} havucu soy. İkisini rendenin iri gözüyle rendele, süzgeçte {tuz:4} tuzla karıştır. 5–6 dakika beklet; tuz kabağın suyunu çeker.",
+    "Ötekileri hazırla: Beklerken {dereotu} dereotunu ince kıy. {beyaz-peynir} beyaz peyniri çatalla ufala. {yumurta} yumurtayı geniş bir kâsede {karabiber:1} karabiberle 20 saniye çırp. Peynir ve kabak tuzlu olduğu için yumurtaya ayrıca tuz atma.",
+    "Suyunu sık: Rendeyi avuç avuç ya da temiz bir bezin içinde sık. İlk avuçtan bolca su akar, damlaya dönene kadar sürdür. Bu işi yarım bırakma; mücverin ortasının çiğ ve ıslak kalmasının nedeni bu sudur.",
+    "Harcı karıştır: Sıkılmış sebzeyi, dereotunu ve peyniri yumurtaya ekle, karıştır. {un} unu en son serp, un izi kalmayana kadar 10–12 kez çevir. Harç kaşıktan ağır ağır düşmeli. Hemen fırına ver; bekleyen kabak yeniden su salar.",
+    "Yay ve pişir: Harcı kaba dök, 1,5 cm kalınlığında düzelt, üstüne {zeytinyagi:6} zeytinyağını fırçayla sür. Orta rafta 25–28 dakika pişir. Üstü altın rengi, kenarları kaptan ayrılmış olmalı.",
+    "Piştiğine bak: Tam ortaya kürdan batır; üstünde ıslak hamur kalmamalı, bastırınca yaylanmalı (71 °C). Kürdan ıslak çıkarsa 5 dakika daha tut. Üstü yeterli kızardıysa bu sırada folyo ört.",
+    "Dinlendir, kes: Kabı telin üstünde 5 dakika beklet; buharı çıkar, dilim sıkılaşır. Sekize böl, kişi başı iki dilim koy. Ilık hâli sıcağından daha lezzetlidir, soğuk da yenir."
+  ],
+  "puf": [
+    "Kestiğinde altı ıslaksa kabı en alt rafa indirip 5–6 dakika daha tut. Bir dahaki sefere rendeyi bezle sık.",
+    "İri, yaşlı kabağın ortası süngerimsi ve çekirdeklidir. Orta kısmını kaşıkla çıkar, kalanını rendele.",
+    "Unu artırma. Suyu sıkılmamış kabağı unla toparlamaya çalışırsan mücver hamur gibi ve ağır olur.",
+    "Dolapta 2 gün durur. Kuru tavada orta ateşte her yüzünü 2–3 dakika ısıt, kenarı yeniden kıtırlaşır."
   ]
 }

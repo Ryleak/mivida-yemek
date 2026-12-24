@@ -1,7 +1,7 @@
 {
   "ad": "Soğuk tavada çıtır but",
   "ozet": "Deri yavaş ısınınca çıtırlaşır.",
-  "sure": 30,
+  "sure": 40,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -29,9 +29,19 @@
     }
   ],
   "adimlar": [
-    "Butları kurula, tuzla. Derili yüzü altta, soğuk ve yağsız tavaya koy; yağ yavaşça erir, deri çıtır olur.",
-    "Orta ateşte 15 dakika dokunma. Çıkan yağın fazlasını kaşıkla al.",
-    "Çevir, sarımsak dişlerini ve kekiği ekle, kapağı aralık 12 dakika daha pişir.",
-    "Kemiğe kadar kes: et beyaz, su berrak olmalı. Limon ve yeşillikle ye."
+    "Budu hazırla: {tavuk-kalcali-but} kalçalı budu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla derisini, altını, katlanan yerlerini bastırarak kurula; ıslak deri çıtırlaşmaz. Budun iç yüzünde, but ile kalçanın birleştiği eklemin üstüne kemiğe kadar bir çizik at. En geç pişen yer orasıdır.",
+    "Tuzla: {tuz:5} tuzu ve {karabiber:1} karabiberi iki yüzüne serp, derinin altına sokma. Bekletmek gerekmez. {sarimsak} sarımsağın dişlerini soymadan bıçağın yanıyla hafifçe ez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Soğuk tavaya yatır: Ocak kapalıyken 28–30 cm'lik kalın tabanlı tavaya butları derisi altta, düz yatacak biçimde koy. Yan yana sığmıyorsa eklemden ikiye ayır; deri tavaya değmezse çıtırlaşmaz. Yağ ekleme. Tava butla birlikte yavaşça ısınınca derinin altındaki yağ erir, deri kurur ve çıtırlaşır; kızgın tavada deri büzülür, yağı içinde kalır.",
+    "Deriyi kızart: Ocağı orta ateşte aç, 15–18 dakika hiç oynatma. İlk 5 dakikada ses çıkmaz, sonra düzenli bir cızırtı başlar. Ses sertleşip yağ sıçrarsa ateşi biraz kıs. Deri koyu altın rengi olup tavadan rahat ayrılınca hazırdır; yapışıyorsa 2 dakika daha bekle.",
+    "Yağı al, çevir: Tavada biriken yağın çoğunu kaşıkla bir kâseye al, bir kaşık kadarını bırak. Butları maşayla çevir, derisi üste gelsin. Sarımsağı ve {kekik} kekiği yağın içine at; kekik derinin üstünde yanar, yağda kokusunu verir.",
+    "Kapağı aralık pişir: Ateşi orta-kısığa indir, kapağı bir parmak aralık bırakarak kapat. 15–17 dakika pişir. Kapak tam kapanırsa buhar deriyi yumuşatır, hiç kapanmazsa etin içi geç pişer. Yarısında bir kez yağdan kaşıkla etin yanlarına gezdir.",
+    "Piştiğini anla: Çizdiğin eklemi bıçak ucuyla aç; et kemikten ayrılmaya başlamalı, suyu berrak akmalı, kemik dibinde kırmızı sıvı olmamalı (74 °C). Değilse 4–5 dakika daha tut. Ocağı kapat, butları derisi üstte 3 dakika dinlendir.",
+    "Tabağı kur: But dinlenirken {yesillik} yeşilliği yıka, kurula, tabaklara yay. {limon} limonu dilimle; bir kısmını yeşilliğin üstüne sık, kalanını yanına koy. Budu yeşilliğin üstüne derisi yukarıda yerleştir, tavadaki sarımsağı da al. Deriye limon sıkma, çıtırlığı gider."
+  ],
+  "puf": [
+    "Deriyi ilk 15 dakikada kaldırıp bakma. Her kaldırışta kabuk yırtılır, tavaya yapışır.",
+    "Deri kızarmış ama iç çiğse ateş yüksektir. Ateşi kısığa al, kapağı aralık bırak ve 5'er dakika ekle; deriyi yeniden alta çevirme.",
+    "Tavadan aldığın yağı atma, süzüp kavanozda dolapta 1 hafta sakla. Lavaboya dökme, tesisatı tıkar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Derisi altta, soğuk tavada orta ateşte ısıtmaya başla; deri yeniden çıtırlaşır, içi de dumanı tütene kadar ısınır."
   ]
 }

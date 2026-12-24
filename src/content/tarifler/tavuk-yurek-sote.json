@@ -1,7 +1,7 @@
 {
   "ad": "Tavuk yürek sote",
   "ozet": "Kızgın tavada, limonla.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Yüreklerin tepesindeki yağı ve damarı kes, uzunlamasına yar, içindeki kanı yıka, iyice kurula.",
-    "Kimyon, toz biber ve yağın yarısıyla karıştır. Soğanı ve biberi iri doğra.",
-    "Tavayı yüksek ateşte ısıt, yürekleri tek sıra 4 dakika kızart, çevir, 3 dakika daha pişir.",
-    "Kalan yağla soğan ve biberi ekle, 3 dakika çevir, tuzla. Bir yüreği kes, içi pembe olmasın. Limonla ye."
+    "Yürekleri temizle: {tavuk-yurek} tavuk yüreğini dolaptan şimdi çıkar. Her birinin geniş ucundaki sarı yağı ve beyaz damar uçlarını kes. Uzunlamasına ikiye ayır, içinde koyu kan pıhtısı varsa bıçağın ucuyla al, kâğıt havluyla sil. Suya tutma; ıslak yürek tavada haşlanır, su da mikrobu lavaboya sıçratır.",
+    "Kurula ve yıkan: Bütün yarımları kâğıt havluya yay, üstlerinden de bastırarak kurula. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: {sogan} soğanı parmak kalınlığında yarım ay kes. {biber} yeşil biberin sapını ve çekirdeğini çıkar, 2 cm'lik parçalara böl. Kesimi iri tut; tavada yalnız birkaç dakika kalacaklar ve diri olmaları güzel.",
+    "Tavayı kızdır: Sebzeyi doğrarken 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika boş ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:5} zeytinyağını koy, yay.",
+    "Yürekleri kızart: Yürekleri kesik yüzleri altta, tek sıra diz. 3–4 dakika oynatma, altları koyu kahverengi olsun. Çevir, 3 dakika daha pişir. Su salarlarsa ateşi yükselt, su uçana kadar bekle.",
+    "Sebzeyi ve baharatı kat: Ateşi ortaya indir. {zeytinyagi:3} zeytinyağını, soğanı ve biberi ekle, 3 dakika çevir; soğanın kenarı şeffaflaşsın. {kimyon} kimyonu, {kirmizi-toz-biber} kırmızı toz biberi, {tuz:3} tuzu ve {karabiber:0.5} karabiberi at, 30 saniye karıştır, kokusu çıkınca dur.",
+    "Kontrol et, limonla bitir: En iri yüreği ortadan kes; içi kahverengi olmalı, pembelik ve kan kalmamalı (74 °C). Pembeyse 1–2 dakika daha çevir. Ocağı kapat, {limon} limonun yarısını tavaya sık, dipteki tortuyu kazıyıp karıştır. Tabağa al, kalan yarısını yanına koy."
+  ],
+  "puf": [
+    "Yürek kas etidir: tam piştikten sonra ateşte her fazla dakika onu sertleştirir. İçi kahverengi olduğu an ocağı kapat.",
+    "Baharatı baştan koyma. Kızgın tavada 7 dakika kalan kimyon ve toz biber yanar, yemek acılaşır.",
+    "Yürek ciğere benzemez; ağızda diri et gibi durur, tadı daha hafiftir. Çiğken ekşi kokuyorsa ya da yapış yapışsa kullanma.",
+    "Saklama: En geç 2 saat içinde kapaklı kapta dolaba koy, 2 gün içinde ye. Tavada 2 kaşık suyla, dumanı tütene kadar kısa ısıt."
   ]
 }

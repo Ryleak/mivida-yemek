@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabuksuz donuk edamameyi kaynar suda 4 dakika haşla, süz, soğuk sudan geçir, iyice kurula.",
-    "Edamame, taze soğan, nanenin yarısı, yumurta, yulaf unu ve tuzu robotta iri taneli kalacak şekilde çek. 5 dakika beklet; yulaf harcı toplar.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Islak elle 1,5 santim kalınlıkta 8 köfte yap, yağı iki yüzüne sür.",
-    "Tek kat diz, 12 dakika pişir, 7. dakikada çevir. Ortası ıslak kalmamalı.",
-    "Salatalığı rendele, suyunu sık. Süzme yoğurt, kalan nane, limon suyu ve tuzla karıştır, köftelerin yanında ye."
+    "Edamameyi haşla: {su:1000} suyu su ısıtıcıda kaynat. Bu sırada {taze-sogan} taze soğanı kökünü atıp ince halka doğra, naneyi yıkayıp kurula, yapraklarını ayır. Kaynar suyu {tuz:5} tuzla küçük bir tencereye al, yüksek ateşte fokurdat. {edamame} kabuksuz donuk edamameyi buzluktan çıkarır çıkarmaz suya at, çözdürme. Su yeniden kaynayınca 3–4 dakika haşla; bir tane alıp parmağınla bastır, kolayca ezilmeli. Süzgece al, soğuk suyun altında 30 saniye tut ki elini yakmasın ve yeşil kalsın.",
+    "Kurula: Edamameyi iki kat kâğıt havluya yay, üstüne bir kat daha koyup bastır. Islak kalırsa harç cıvır, köfte sepette yayılır. Nanenin yarısı köfteye, yarısı sosa girecek.",
+    "Harcı çek: Edamameyi, taze soğanı, {nane:4} nane yaprağını, {yumurta} yumurtayı, {yulaf-unu} yulaf ununu, {tuz:2} tuzu ve {karabiber:1} karabiberi robota koy. Birer saniyelik basışlarla 8–10 kez çek, arada kenarları kaşıkla sıyır. İçinde tırnak ucu kadar iri parçalar görünmeli. Kâseye al, sen sosu yaparken tezgâhta 3–4 dakika beklesin; yulaf unu suyu çeker, harç elle toplanır hâle gelir.",
+    "Sosu hazırla: Harç beklerken airfryer'ı 190 derecede boş olarak 3 dakika çalıştır. {salatalik} salatalığı rendele, avucunda sıkıp suyunu lavaboya akıt. {suzme-yogurt} süzme yoğurt, ince kıyılmış {nane:4} nane, {tuz:1} tuz ve {limon} limonun suyuyla karıştır. Köfteler çıkana kadar dolapta tut.",
+    "Köfteleri yap: Ellerini suyla ıslat; harç yapışmaz. Harcı 8 eş parçaya böl, her birini 1,5 cm kalınlığında, avuç içinden küçük yassı köfte yap. Kenarındaki çatlakları parmağınla kapat, çatlak pişerken büyür. {zeytinyagi} zeytinyağını fırçayla ya da parmağınla iki yüzüne sür.",
+    "Airfryer'da pişir: Köfteleri sıcak sepete tek kat, birbirine değmeden diz; sığmıyorsa iki seferde pişir, süreye 12 dakika ekle. 190 derecede 7 dakika pişir; üstü kuruyup kabuk tutar. İnce bir spatulayı altına sokup çevir, 5 dakika daha pişir. Bir köfteyi ortadan böl: içi nemli ama toplu olmalı, akışkan yumurta görünmemeli (71 °C). Islaksa 2 dakika daha tut.",
+    "Dinlendir, sosla ver: Köfteleri tabakta 2 dakika beklet; sepetten çıkınca yumuşaktır, beklerken sertleşir. Soğuk yoğurt sosunu tabağın yanına kaşıkla, köfteleri sosun üstüne değil yanına koy ki kabuğu yumuşamasın."
+  ],
+  "puf": [
+    "Harcı püre yapma. Tamamen ezilen edamame yapışkan bir hamura döner, köftenin içi ağır ve ıslak kalır.",
+    "Harç elinde dağılıyorsa kâseyi 10 dakika dolaba koy; soğuyunca yumurta ve yulaf unu daha sıkı tutar. Çok kuruysa bir kaşık su ekle.",
+    "Robotun yoksa edamameyi geniş bir kâsede çatalla ez, soğanı ve naneyi çok ince kıyıp elle yoğur.",
+    "Saklama: Köfteyi sostan ayrı, kapaklı kapta dolapta 2 gün tut. Airfryer'da 180 derecede 4 dakikada yeniden kabuklanır; sos soğuk kalsın."
   ]
 }

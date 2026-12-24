@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "patates",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi kabuğuyla yıka, üstünü geçecek kadar soğuk suda kaynat. Kısık ateşte 20 dakika, bıçak kolayca girene kadar haşla.",
-    "Süz, sıcakken kabuğunu soy, 2 cm'lik küpler doğra.",
-    "Ilıkken yağ, limon, tuz ve pul biberle karıştır; sıcak patates sosu içine çeker.",
-    "Taze soğanı ve maydanozu ince kıy, ekle.",
-    "Oda sıcaklığında ya da soğuk ye. Dolapta 2 gün durur."
+    "Patatesi ikiye böl: {patates} patatesi kabuğuyla, akan suda fırçalayarak yıka. Filizini ve yeşermiş yerini derince kesip at, acıdır ve dokunur. Her patatesi boyuna ikiye böl. Bütün patatese göre 10 dakika erken pişer, kabuk da su çekmesini büyük ölçüde önler.",
+    "Soğuk sudan başlat: Patatesi 22 cm'lik tencereye koy, {su:1200} soğuk suyu ve {tuz:10} tuzu ekle; su üstünü geçmeli. Kapağı kapat, yüksek ateşte kaynat, 8 dakika kadar sürer. İri parça kaynar suya atılırsa dışı dağılır, içi sert kalır.",
+    "Yumuşayana kadar haşla: Su fokurdayınca ateşi orta-kısığa al, kapağı aralık bırak, 14–15 dakika pişir. En kalın parçaya bıçak sok: direnmeden girmeli, parça kaldırınca bıçaktan kaymalı. Takılıyorsa 2 dakika daha tut.",
+    "Yeşilliği doğra: Patates haşlanırken {taze-sogan} taze soğanın kökünü ve solmuş yaprağını at, beyazını ve yeşilini 3 mm'lik halkalar kes. {maydanoz} maydanozu yıka, bezle kurula, kalın saplarını at, ince kıy. İkisini ayrı tabakta beklet, patatese en son girecekler.",
+    "Limonlu tuzu karıştır: {limon} limonu geniş bir kâseye sık, çekirdeğini ayır. {tuz:2} tuzu ve {pul-biber} pul biberi ekle, tuz eriyene kadar çevir. Zeytinyağını şimdi koyma; yağ patatesin yüzünü kaplarsa limon içine giremez.",
+    "Sıcakken soy ve doğra: Patatesi süz, boş tencerede 1 dakika kendi buharıyla kurusun. Parçayı temiz bir bezle tut, kabuğunu bıçağın ucuyla çekip al; sıcakken tek parça soyulur. 2 cm'lik küpler doğra, bıçağı arada ıslat ki yapışmasın.",
+    "Önce limon, sonra yağ: Sıcak küpleri limonlu tuza koy, geniş kaşıkla alttan üste 3–4 kez çevir, 1 dakika beklet; ekşi ve tuz içine çekilir. {zeytinyagi} zeytinyağını gezdir, 2 kez daha çevir. Küplerin köşesi hafif ezilip parlak bir kat oluşturur.",
+    "Yeşillikle bitir: Patatesin buharı azalınca taze soğanı ve maydanozu kat, 2–3 kez çevir; kaynar patateste rengi solar. Tuzuna bak, üç tabağa paylaştır. En iyi hâli ılıktır. Soğuk seviyorsan üstü kapalı olarak dolapta 30 dakika beklet."
+  ],
+  "puf": [
+    "Soğuk patatese sos dökmek en sık yapılan hatadır; limon yüzeyde kalır, içi yavan olur. Patates soğuduysa 2 kaşık sıcak suyla kısık ateşte ısıtıp öyle sosla.",
+    "Patates dağılmaya başladıysa karıştırmayı bırak. Kâseyi iki elinle silkeleyerek harmanla, kalan küpler bütün kalır.",
+    "Ertesi gün tadı kısılır, çünkü patates tuzu ve ekşiyi içine çeker. Yemeden önce bir tutam tuzla tazele, bir kez çevir.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 2 gün durur. Ertesi güne ayıracağın kısma taze soğan katma, kokusu ağırlaşır."
   ]
 }

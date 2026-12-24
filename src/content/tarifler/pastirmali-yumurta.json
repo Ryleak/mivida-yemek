@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "pastirma",
@@ -19,9 +20,17 @@
     }
   ],
   "adimlar": [
-    "Pastırmayı ince şeritler kes.",
-    "Tavada tereyağını kısık ateşte erit, pastırmayı 30 saniye çevir; fazla tutarsan sertleşir.",
-    "Yumurtaları pastırmanın üstüne kır. Pastırma tuzlu olduğu için tuz koyma.",
-    "Kapağı kapat, 4-5 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+    "Pastırmayı hazırla: {pastirma} pastırmayı dolaptan çıkar. Çemeni kalınsa bıçağın sırtıyla yarısını sıyır; kalın çemen tavada yapışır ve acılaşır. Dilimleri 2 cm eninde şerit kes, üst üste binenleri birbirinden ayır. Yıkama, kurulamana da gerek yok.",
+    "Yumurtaları kır: {yumurta} yumurtayı ayrı ayrı iki küçük kâseye kır. Pastırma tavada yarım dakika kalacak; o sırada kabukla uğraşırsan et kurur. Kâseden dökmek sarının dağılmasını da önler. Yumurtaya dokunduktan sonra elini sabunla yıka.",
+    "Tereyağını erit: 20 cm'lik kapaklı tavayı ya da sahanı kısık ateşte 1 dakika ısıt. {tereyagi} tereyağını koy, tavayı eğerek tabana yay. Köpürsün ama rengi değişmesin; kahverengiye dönüyorsa tavayı ateşten kaldır, 20 saniye soğut.",
+    "Pastırmayı ısıt: Şeritleri tek sıra ser, kısık ateşte 20 saniye bekle, çevir, 10–15 saniye daha tut. Rengi canlı kırmızıdan mat kırmızıya dönecek, yağlı yeri saydamlaşacak. Burada amaç kızartmak değil, yağını ve çemen kokusunu tereyağına vermektir.",
+    "Yumurtayı koy: Şeritleri tavanın geneline dağıt, yumurtaları üstlerine yavaşça bırak. Tuz koyma, pastırma ikisine de yeter. Beyazın kalın yerini çatalın ucuyla hafifçe arala ki eşit yayılsın; sarıya dokunma. Sarının üstüne {karabiber:0.5} karabiber serp.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 4–5 dakika tut. Buhar üstünü pişirir, yumurtayı çevirmen gerekmez. Beyazı tamamen beyaz ve sıkı, sarının üstü mat olmalı. Sarıya parmağınla hafifçe dokun; dalgalanıyorsa 1 dakika daha kapalı tut.",
+    "Tavadan ye: Ocağı kapat, kapağı hemen aç; kapalı kalırsa damlayan su yumurtayı ıslatır. Kenarını spatulayla gevşetip tabağa kaydır ya da sahanla ortaya koy. Soğuyunca tereyağı donar, bekletme."
+  ],
+  "puf": [
+    "Pastırma tavada bir dakikayı geçerse kösele gibi sertleşir ve tuzu öne çıkar. Sertleştiyse yumurtayı hemen kır, kapağın buharı biraz yumuşatır.",
+    "Ateş baştan sona kısık kalır. Yüksek ateşte tereyağı yanar, çemen kararır, yumurtanın altı kahverengi olurken üstü çiğ kalır.",
+    "Pastırmayı çok ince dilimlet, 1–2 mm yeter. Kalın dilim yarım dakikada ısınmaz, uzun tutunca da çiğnenmez olur."
   ]
 }

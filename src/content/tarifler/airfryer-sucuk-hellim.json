@@ -25,9 +25,17 @@
     }
   ],
   "adimlar": [
-    "Sucuğu ve hellimi yarım santim dilimle, domatesleri bütün bırak.",
-    "Airfryer'ı 190 derecede 2 dakika ısıt. Hepsini tek sıra diz.",
-    "4 dakika pişir, çevir, 3 dakika daha pişir. Hellim kızarsın, sucuk kurumadan al.",
-    "Sucuğun yağını kâğıt havluya bırak. İkisi de tuzludur, tuz ekleme. Ekmekle ye."
+    "Airfryer'ı ısıt: 190 dereceye ayarla, boş olarak 3 dakika çalıştır. Hellim sıcak sepete değer değmez kabuk tutar, sepete yapışmaz. Yağ koymana gerek yok; sucuk da hellim de kendi yağını salar.",
+    "Hellimi ve domatesi hazırla: {hellim} hellimi dolaptan çıkar, 1 cm kalınlığında dilimle. İnce dilim bu sürede kurur, lastik gibi olur. İki yüzünü kâğıt havluyla kurula. {cherry-domates} çeri domatesi yıka, kurula, her birini bıçağın ucuyla bir kez del; delinmeyen domates sepette patlar.",
+    "Sucuğu dilimle: {sucuk} sucuğu dolaptan çıkar, zarını bıçakla boydan çizip soy. Yarım santim kalınlığında halka kes. Hellimden daha çabuk piştiği için sepete sonra girecek, tabakta beklesin.",
+    "Önce hellimi pişir: Hellimi ve domatesi sepete tek kat diz, 190 derecede 3 dakika pişir. Hellimin altı sararmaya başlar, domatesin kabuğu gerilir. Maşayla hellimi çevir.",
+    "Sucuğu ve ekmeği ekle: Sucuk dilimlerini boş yerlere, {tam-bugday-ekmegi} tam buğday ekmeğini de bir kenara koy, üst üste binmesinler. 190 derecede 4 dakika pişir. Hellim altın rengi, sucuğun kenarı kıvrık, ekmek kıtır olmalı. Sucuk 4 dakikayı geçerse sertleşir, ilk onu al.",
+    "Yağını al, tabağı kur: Sucuğu kâğıt havluya koy, 30 saniyede fazla yağını bırakır. Ekmeği tabağa al, domatesleri üstünde çatalla ez; suyu ekmeğe işler. Hellimi ve sucuğu yanına diz. İkisi de tuzludur, tuz atma. Hellim soğuyunca sertleşir, ilk onu ye."
+  ],
+  "puf": [
+    "Hellim çok tuzlu geliyorsa dilimleri soğuk suda 10 dakika beklet, iyi kurula. Süreye katılmadı.",
+    "Sepetten duman çıkıyorsa sucuğun yağı altta yanıyordur. Sepeti çek, alttaki yağı kâğıt havluyla al, sürdür.",
+    "Ekmek hafifse fan kaldırır. Bir kenarını sucuk dilimiyle bastır ya da son 2 dakikada koy.",
+    "Taze yenir. Soğuyan hellimi atma; 190 derecede 2 dakikada yeniden yumuşar."
   ]
 }

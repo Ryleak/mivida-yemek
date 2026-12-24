@@ -1,7 +1,7 @@
 {
   "ad": "Tavada sumaklı tavuk, brokoli, karabuğday patlağı",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü kâğıt havluyla kurula, 3 cm'lik küpler doğra. Parçalar aynı boyda olsun ki birlikte pişsin. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Tavuğu bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Tavuğu tek sıra yay, ilk 3 dakika hiç dokunma ki altı kızarsın. Sonra çevirerek 9 dakikaya tamamla. En kalın parçayı kes: içi bembeyaz, akan su berrak olmalı. Termometren varsa 74 derece. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Brokoliyi ve 2 kaşık suyu ekle, kapağı kapat, 5 dakika buharda yumuşat. Diri kalsın.",
-    "Tavuğu geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, karabuğday patlağını yanına koy; üstüne koyarsan yumuşar."
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 3 cm'lik çiçeklere ayır. Kalın sapın sert kabuğunu bıçakla soy, içini yarım santim kalınlığında dilimle; sap da yenir ve çiçekle aynı sürede pişer.",
+    "Buharda yumuşat: Brokoliyi 26 cm'lik kapaklı, yapışmaz tavaya koy, {su:60} su ve {tuz:1} tuz ekle. Kapağı kapat, orta ateşte 4 dakika pişir. Kapağı aç, kalan suyu 1 dakikada uçur. Renk parlak yeşil, sap bıçağa hafif dirençli olmalı. Tabağa al.",
+    "Tavuğu doğra: Brokoli buhardayken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar. Yıkama, kâğıt havluyla kurula, 3 cm'lik küpler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Naneyle ov: Tavuğu bir kapta {zeytinyagi:6} zeytinyağı, {kuru-nane} kuru nane, {sumak:1} sumak ve {tuz:1.5} tuzla karıştır. Naneyi avucunda ufalayarak at, kokusu açılır. Bekletmen gerekmez, hemen tavaya geçecek.",
+    "Tavuğu pişir: Boşalan tavanın içini kâğıt havluyla kurula, orta ateşte 1 dakika ısıt. Tavuğu tek sıra yay, 3 dakika oynatma. Çevir, 5 dakika daha, arada döndürerek pişir. Ateşi yükseltme; nane yüksek ateşte kararır ve acılaşır.",
+    "Kontrol et: En iri parçayı ortadan kes. İçi bembeyaz, suyu berrak olmalı (74 °C). Sumak dışını pembeye boyar, bu çiğlik değildir; kesiğin içine bak. Eksikse 2 dakika daha çevir.",
+    "Birleştir ve ye: Brokoliyi tavaya geri koy, {zeytinyagi:2} zeytinyağını ve {limon-suyu} limon suyunu gezdir, yarım dakika çevir. Tabağa al, {sumak:1} sumağı üstüne serp. {karabugday-patlagi} karabuğday patlağını tabağın kenarına, sosa değmeyecek biçimde koy; ıslanınca çıtırlığı gider."
+  ],
+  "puf": [
+    "Sumağın yarısı sona kalır. Isıda ekşiliği azalır, son anda serpilen sumak hem parlak hem ekşi durur.",
+    "Brokoli koyu, donuk yeşile döndüyse fazla pişmiştir. Kapağı 4. dakikada aç ve hemen tavadan al.",
+    "Sumak tuzlu satılabilir. Paketinde tuz yazıyorsa tavuğa attığın tuzu yarıya indir.",
+    "Saklama: Tavuğu ve brokoliyi kapaklı kapta dolapta 3 gün tut, dumanı tütene kadar ısıt. Patlağı paketinde, ağzı kapalı beklet."
   ]
 }

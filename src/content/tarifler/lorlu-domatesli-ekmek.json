@@ -1,9 +1,10 @@
 {
   "ad": "Lorlu domatesli ekmek",
-  "ozet": "Beş dakikada.",
-  "sure": 5,
+  "ozet": "Kızarmış ekmekte kekikli lor ve domates.",
+  "sure": 7,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -27,9 +28,18 @@
     }
   ],
   "adimlar": [
-    "Ekmeği tost makinesinde ya da kuru tavada iki yüzü 2'şer dakika kızart.",
-    "Loru çatalla ezip bir tutam tuzla karıştır, ekmeğe kalın sür.",
-    "Domatesi ince dilimle, üstüne diz.",
-    "Yağı gezdir, kekiği serp, hemen ye."
+    "Tavayı ısıt: 24–28 cm'lik tavayı yağsız olarak orta ateşe koy, 1,5 dakika ısıt. Elini 10 cm üstünde tutunca sıcaklığı belirgin olmalı. Tava ısınırken loru ve domatesi hazırlarsan ekmek beklemez.",
+    "Domatesi dilimle: {domates} domatesi yıka, kurula, 3–4 mm kalınlığında dilimle. Dilimleri kâğıt havlunun üstüne yan yana diz, üstlerine bir havlu daha bastır. Sulu domates loru gevşetir ve kızarmış ekmeği birkaç dakikada yumuşatır.",
+    "Ekmeği kızart: {tam-bugday-ekmegi} ekmeği tavaya yan yana yatır, orta ateşte 2 dakika tut. Spatulayla ara sıra hafifçe bastır ki her yeri tavaya değsin. Altı kahverengi benekli olunca çevir, öteki yüzü 1,5–2 dakika kızart. Kızartma makinen varsa 2–3 dakika yeter.",
+    "Loru ez: Ekmek kızarırken {lor} loru bir kâseye koy, tadına bak; tuzsuzsa {tuz:0.5} tuz ekle. Çatalla 30 saniye ez. {zeytinyagi:2} zeytinyağını kat, bir kez daha karıştır; yağ kuru taneleri bağlar ve lor sürülür hâle gelir.",
+    "Ekmeği yarım dakika soğut: Kızaran dilimleri tabağa düz koyma, birbirine yaslayıp dik tut. Altta kalan buhar kaçar, taban çıtır kalır. Bu yarım dakika lorun ekmeğin sıcağında sulanmasını da önler.",
+    "Üstünü kur: Loru dilimlere paylaştır, bıçağın sırtıyla kenarlara kadar kalın sür; açıkta kalan kenar kurur. Domatesleri hafif üst üste bindirerek diz. {zeytinyagi:3} zeytinyağını gezdir, {kekik} kekiği avucunda ovup serp.",
+    "Hemen ye: Domatese {karabiber:0.5} karabiber serp ve bekletmeden ye. Kesmek istersen tırtıklı bıçak kullan, bastırmadan ileri geri çek; düz bıçak loru yandan taşırır."
+  ],
+  "puf": [
+    "Ekmeği kızartmadan sürme. Kızarmış yüz lorun nemini tutar; çiğ ekmek ıslanır, elinde katlanıp dökülür.",
+    "Lor çok kuruysa bir kaşık su ya da domatesten sızan suyla ez. Çok suluysa süzgeçte iki dakika beklet.",
+    "Tava çok kızgınsa ekmeğin yüzü yanar, içi soğuk kalır. Benekler siyaha dönüyorsa ateşi bir kademe kıs, yanan yeri bıçakla kazı.",
+    "Bu ekmek hazır bekletilmez. Yanında götüreceksen loru, domatesi ve ekmeği ayrı kaplara koy, yerken birleştir; loru soğukta tut."
   ]
 }

@@ -49,10 +49,19 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu 1,5 santimlik parçalara kes, tuzla. Soğanı ve domatesi küçük doğra, zencefili ve sarımsağı rendele.",
-    "Geniş tavada yağı ısıt, eti yüksek ateşte 5 dakika kızart. Soğanı ekle, orta ateşte 4 dakika çevir.",
-    "Köriyi, zencefili ve sarımsağı kat, 1 dakika kokusunu çıkar. Domatesi ve 100 ml suyu ekle, kapağı kapalı 7 dakika pişir.",
-    "Donuk bezelyeyi ekle, kapaksız 4 dakika daha pişir. Eti tat; sertse az suyla birkaç dakika uzat.",
-    "Ateşi kapat. Yoğurdu sosun bir kaşığıyla ılıtıp karıştır; böyle kesilmez. Lavaşla ye."
+    "Sosun malzemesini doğra: {sogan} soğanı yarım santimden küçük küpler hâlinde doğra. {zencefil} zencefili ve {sarimsak} sarımsağı ince rendele. {yogurt} yoğurdu bir kâsede pürüzsüz olana kadar çırp, tezgâhta bırak; dolap soğuğunda kalırsa sıcak sosta kesilir.",
+    "Kuzuyu doğra: Kasaptan but, sinirsiz kuşbaşı iste; bu yemek kısa pişer, kol ve gerdan yumuşamaz. {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, yıkama. Zarlarını al, 1,5 cm'lik parçalara böl, kâğıt havluyla kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavayı ve lavaşı ısıt: Kapağı olan 28 cm'lik geniş tavayı orta ateşte 2 dakika ısıt. {lavas} lavaşı teker teker kuru tavaya ser, her yüzünü 10 saniye tut, temiz bir beze sar. Ateşi orta-yükseğe al, {zeytinyagi:5} zeytinyağını koy.",
+    "Eti kızart: Kuzunun yarısını tek sıra yay, 2 dakika dokunma. Altı kızarınca 1–2 dakika daha çevir, tabağa al. Kalan yarıyı da böyle pişir, hepsine {tuz:3} tuz serp. Bir parçayı kes: ortası hafif pembe, suyu akmıyor olmalı (63 °C). Et tabakta dinlenirken sosu yap.",
+    "Baharatı kavur: Ateşi ortaya indir. {zeytinyagi:5} zeytinyağını ve soğanı aynı tavaya koy, 4 dakika, kenarları şeffaflaşana kadar arada bir karıştır. Bu sırada {domates} domatesi soyup 1 cm'lik küp doğra, suyunu da tut. {kori} köriyi, zencefili ve sarımsağı ekle, 30 saniye çevir. Köri kokusunu verip soğanı sarıya boyayınca bekletme, yanarsa acılaşır.",
+    "Domatesi ve bezelyeyi pişir: Domatesi suyuyla ve {su:100} sıcak suyu ekle, dipteki tortuyu kazı. Kapağı kapat, 4 dakika, domates ezilene kadar kaynat. {bezelye} bezelyeyi çözdürmeden dondurucudan çıkarıp at, {tuz:1} tuz ekle. Kapaksız 4 dakika daha pişir; bezelye yumuşar, rengi canlı kalır.",
+    "Eti sosa al: Önce sosa bak: kaşığın sırtını kaplamıyorsa 1 dakika daha kaynatıp koyulaştır. Sonra ateşi kısığa indir, kuzuyu tabaktaki suyuyla tavaya koy. 1–2 dakika, yalnız ısınana kadar çevir; fazla kaynayan but sertleşir.",
+    "Yoğurdu ılıtıp kat: Ocağı kapat, tavayı 1 dakika beklet. Sıcak sostan 3 kaşığı yoğurda kaşık kaşık karıştır, sonra yoğurdu tavaya ince ince dök ve çevir. Bir daha kaynatma. Tuzuna bak, çukur tabağa al, lavaşı sosa banarak ye."
+  ],
+  "puf": [
+    "Elindeki et kol ya da gerdansa kızarttıktan sonra sosta kapağı kapalı, kısık ateşte 60 dakika pişir; bezelyeyi son 5 dakikada koy, su azaldıkça sıcak su ekle.",
+    "Etin hepsini bir kerede tavaya atma. Su salar, gri kalır ve sosun tadı zayıf olur.",
+    "Yoğurt kesilip tane tane olduysa yemek bozulmamıştır. Ocaktan alıp 1 kaşık soğuk suyla hızla karıştır, çoğu toparlanır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kısık ateşte, kaynatmadan, karıştırarak dumanı tütene kadar ısıt."
   ]
 }

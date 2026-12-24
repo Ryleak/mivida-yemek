@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "havuc",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Havucu ve patatesi küçük küp, soğanı ince doğra, zencefili rendele.",
-    "Tencerede yağda soğanı orta ateşte 4 dakika çevir, zencefili ekle, 30 saniye çevir.",
-    "Havuç, patates, tuz ve 1 litre sıcak suyu ekle.",
-    "Kaynayınca kısık ateşte 20 dakika, havuç çatalla kolay ezilene kadar pişir.",
-    "Ocaktan al, el blenderıyla pürüzsüz olana kadar çek.",
-    "Çok koyuysa sıcak su ekle."
+    "Soğanı ocağa koy: Su ısıtıcıda 1 litreden biraz fazla su kaynat. {sogan} soğanı küçük doğra. 4 litrelik tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını ve soğanı koy. Ateşi kısık-ortaya indir; sen havucu doğrarken 6–7 dakika yumuşasın, iki üç kez karıştır. Kahverengileşirse çorbanın parlak turuncusu donuklaşır.",
+    "Havucu ince kes: Soğan yumuşarken {havuc} havucu soy, uçlarını kes, 3–4 milimetre kalınlığında yuvarlak dilimle. İnce kesmek önemli; 2 cm'lik havuç yarım saatte zor yumuşar. {patates} patatesi soyup 1 cm'lik küp doğra.",
+    "Zencefili ekle: {zencefil} zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. Ateşi ortaya getir, zencefili soğana kat, 30 saniye çevir. Zencefil yağda kokusunu açar ama dibe çabuk yapışır; başından ayrılma.",
+    "Havucu yağda çevir: Havucu ve patatesi tencereye al, 2 dakika karıştır. Havucun rengi yağa geçer, tadı koyulaşır. {su:900} kaynar suyu ve {tuz:7} tuzu ekle, dibini kaşıkla kazı.",
+    "Yumuşayana kadar pişir: Kaynayınca ateşi kıs, kapağı kapalıya yakın aralık bırak, 13–14 dakika pişir. En kalın havuç dilimini tencerenin kenarına bastır; kaşığın sırtıyla ezilmeli. Direniyorsa 4–5 dakika daha tut, yarı sert havuç blenderda taneli kalır.",
+    "Pürüzsüz çek: Tencereyi ocaktan al, 1 dakika bekle. El blenderının ucunu dibe daldırıp 2 dakika çek. Kaşığa alıp bak; turuncu nokta görünüyorsa 1 dakika daha sürdür.",
+    "Kıvamını ayarla: Çorba kaşıktan ağır akmalı, tabakta yayılmalı. Koyuysa {su:100} kaynar suyu azar azar kat; havucun suyuna göre hepsi gerekmeyebilir. {karabiber:0.5} karabiberi ekle, kısık ateşte 1 dakika ısıt, tadına bakıp dört kâseye paylaştır."
+  ],
+  "puf": [
+    "Çorba tatlı geldiyse tuzu eksiktir. Havuç doğal olarak tatlıdır; tuzu birer tutam artırıp her seferinde tat.",
+    "Zencefil keskin geldiyse çorbayı 5 dakika daha kısık ateşte pişir, yakıcılığı azalır. Daha belirgin istersen küçük bir parçayı rendeleyip en sonda kat.",
+    "Yaşlı, kalın havucun ortasındaki açık renkli öz odunsu olur. Boyuna dörde bölüp özü bıçakla sıyırırsan çorba lifli kalmaz.",
+    "Kapaklı kapta dolapta 3 gün durur, porsiyonlara bölüp 2 ay dondurabilirsin. Isıtırken suyu ayrılmış görünürse çırp, yeniden toparlanır."
   ]
 }

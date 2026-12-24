@@ -1,9 +1,10 @@
 {
   "ad": "Havuçlu yoğurt",
   "ozet": "Meze.",
-  "sure": 15,
+  "sure": 20,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "havuc",
@@ -23,10 +24,17 @@
     }
   ],
   "adimlar": [
-    "Havucu soy, rendenin iri yüzüyle rendele.",
-    "Tavada yağı orta ateşte ısıt, havucu ekle, karıştırarak 6-7 dakika yumuşayıp rengi koyulaşana kadar çevir. Hafif tuzla.",
-    "Tabağa yay, tamamen soğut; sıcak havuç yoğurdu sulandırır.",
-    "Sarımsağı ez, yoğurt ve tuzla çırp.",
-    "Havucu yoğurtla karıştır. Dolapta 3 gün durur."
+    "Havucu rendele: {havuc} havucu yıka, soyacakla soy, iki ucunu kes. Rendenin iri yüzüyle rendele; ince rende tavada ezilip püre olur. Avucunla hafifçe sık, çok su çıkıyorsa dök. Sulu havuç kavrulmaz, haşlanır.",
+    "Tavayı ısıt: 28 cm'lik geniş tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, 20 saniyede dalgalanınca havucu ekle ve tabana ince yay. Tava geniş olsun ki havucun suyu birikmeden uçsun.",
+    "Havucu kavur: Orta ateşte, kapağı açık, dakikada bir karıştırarak 7–8 dakika kavur. Önce parlar, sonra hacmi yarıya iner ve rengi koyulaşır. Bir tutam alıp ısır; yumuşamış ama hâlâ hafif diri olmalı. {tuz:1.5} tuzu bu noktada at; baştan atılan tuz havucun suyunu bir anda salar.",
+    "Soğut: Havucu geniş bir tabağa ince bir tabaka hâlinde yay. Tezgâhta 5 dakika beklet, arada bir kez çevir; elini üstüne koyunca ancak ılık gelsin. Sıcak havuç yoğurdu keser ve sulandırır. Hâlâ sıcaksa tabağı 3 dakika dolaba koy.",
+    "Yoğurdu çırp: Havuç soğurken {yogurt} yoğurdun üstündeki suyu dök. {sarimsak} sarımsağı soy, {tuz:0.5} tuzla birlikte bıçağın yanıyla ezip macun yap; parça kalırsa ağza çiğ sarımsak gelir. İkisini bir kâsede 20 saniye çırp, pürüzsüz ve kaşıkta duran bir kıvam olsun.",
+    "Karıştır: Soğuyan havucu yoğurda ekle, kaşıkla alttan üste 5–6 kez çevir; yer yer turuncu çizgiler kalabilir. Tadına bak, havucun tatlılığı tuzu saklar, gerekiyorsa bir tutam daha ekle. Çok koyuysa bir kaşık soğuk su kat.",
+    "Tabağa yay: Geniş, sığ bir tabağa al, kaşığın sırtıyla ortadan kenara doğru daireler çizerek yay. Hemen yiyebilirsin. Üstünü kapatıp dolapta yarım saat bekletirsen sarımsağın tadı yayılır ve yoğurt koyulaşır; bu bekleme isteğe bağlıdır."
+  ],
+  "puf": [
+    "Havuç kahverengileşip kenarları kuruyorsa ateş yüksektir. Ocağı kıs, bir kaşık su ekleyip dibini kazı; yanık havuç yoğurdu acılaştırır.",
+    "Sulu yoğurtla yapacaksan yoğurdu kâğıt havlu serili süzgeçte, dolapta 30 dakika süz. Meze tabakta yayılmaz, tepesi durur.",
+    "Kapaklı kapta dolapta 3 gün durur. Üstünde su birikirse dökme, karıştır; tadı o suya geçmiştir."
   ]
 }

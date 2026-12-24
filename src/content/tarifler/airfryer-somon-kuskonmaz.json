@@ -25,10 +25,18 @@
     }
   ],
   "adimlar": [
-    "Kuşkonmazın sert alt uçlarını kır; kendiliğinden kırıldığı yerden kopar.",
-    "Somonu kâğıt havluyla kurula. Somonu ve kuşkonmazı yağ, tuz ve karabiberle ov.",
-    "Hazneye pişirme kâğıdı ser, ikisini yan yana tek sıra koy; somon derisi alta gelsin.",
-    "190 derecede 11 dakika pişir.",
-    "Çatalı batır: somon katman katman ayrılıyor ve ortası pembe-mat ise hazır. Limonu sık."
+    "Kuşkonmazı ayıkla: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. {kuskonmaz} kuşkonmazı yıka, her dalı iki ucundan tutup bük. Sert dip kendiliğinden kırılır, o parçayı at. Kalanı kâğıt havluyla kurula, sepete sığmıyorsa ikiye böl.",
+    "Kuşkonmazı yağla: Dalları pişirme kâğıdının üstünde {zeytinyagi:2} zeytinyağı ve {tuz:1.5} tuzla ov. Yağ az olduğu için dökmeden, avucuna alıp sür; özellikle uçları kuru kalmasın, ince oldukları için ilk orası kavrulur.",
+    "Somonu hazırla: {somon} somonu dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula, kılçık kaldıysa cımbızla çek, iki eş parçaya böl. {zeytinyagi:3} zeytinyağı, {tuz:3} tuz ve {karabiber:0.5} karabiberi üstüne ve yanlarına sür. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Limon dilimlerini koy: {limon:20} limonu yarım santimden ince dilimle, somonların üstüne tek sıra yatır. Dilimler üstü sıcak havadan korur, suyu da yavaşça balığa iner.",
+    "Birlikte pişir: Somonları sepetin ortasına, derisi altta koy. Kuşkonmazı iki yanına tek sıra diz; balığın altında kalırsa ıslanır. 190 derecede 10–11 dakika pişir. 6. dakikada kuşkonmazı maşayla çevir, balığa dokunma.",
+    "Kontrol et: Limonu kaldır, en kalın yeri çatalla arala. Somon yaprak yaprak ayrılmalı, ortası mat pembe olmalı (63 °C). Kuşkonmaza bıçak girmeli, uçları hafif kahverengileşmeli. Kuşkonmaz önce bittiyse al, balığı 1–2 dakika daha tut.",
+    "Tabağa al: Kuşkonmazı iki tabağa yay, somonu geniş spatulayla üstüne koy. Kalan {limon:20} limonu üstüne sık ve 1–2 dakika beklet; limonlu yağ kuşkonmazın arasına iner."
+  ],
+  "puf": [
+    "İki parça eş kalınlıkta değilse ince olanı 8. dakikada çıkar. Kalınlık 1 santim artınca süre 3–4 dakika uzar.",
+    "Kuşkonmaz tazeyse dalı bükünce ses çıkararak kırılır. Kırılmadan eğiliyorsa bayattır; dibini 3–4 cm kes, kalanını soyarak kullan.",
+    "Pişen limon dilimlerinin kabuğu acıdır. Tadını sevmezsen tabakta kaldır, işini bitirmiştir.",
+    "Saklama: İkisi de kapaklı kapta dolapta 2 gün durur. Soğuk somonu çatalla ayırıp kuşkonmazla birlikte yiyebilirsin."
   ]
 }

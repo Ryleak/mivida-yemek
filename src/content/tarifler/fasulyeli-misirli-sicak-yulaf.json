@@ -1,9 +1,10 @@
 {
   "ad": "Fasulyeli mısırlı sıcak yulaf",
   "ozet": "Tatlı değil tuzlu: ıspanaklı, mısırlı yulaf lapası ve fasulye.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Ispanağı yıkayıp ince doğra, mısırı süz.",
-    "Konserve fasulyeyi süz, soğuk suyla durula ve kurumaya bırak. Köpüklü suyu gidene kadar durula; tuzu da azalır.",
-    "Üstüne limon suyu, zeytinyağı ve kimyon gezdirip karıştır. Sıcak tabanın üstünde kendiliğinden ılınır.",
-    "Yulafı 200 ml suyla küçük tencerede orta ateşte 5 dakika karıştırarak pişir. Koyulaşınca ıspanağı ve mısırı ekle, yapraklar sönene kadar 1-2 dakika çevir.",
-    "Ateşten alıp parmesanı ve karabiberi karıştır. Kâseye koy, fasulyeyi üstüne ekle ve sıcak ye."
+    "Konserveleri süz: Su ısıtıcıyı doldurup çalıştır, yulafa sıcak su gerekecek. {fasulye-konserve} konserve fasulyeyi süzgece dök, köpüğü bitene kadar soğuk suyla durula; ağırlık süzülmüş tane içindir. Kâğıt havluya al. {misir-konserve} konserve mısırı aynı süzgeçte durula, suyu akmaya bırak.",
+    "Ispanağı doğra: {ispanak} ıspanağı bol suda, dipte kum kalmayana kadar yıka. Kök ucunu ve kalın sapları kes. Yaprakları avucunla sıkıp suyunu al, 1 cm eninde doğra; ince doğranan yaprak lapanın içinde 1 dakikada söner.",
+    "Fasulyeyi ısıt: 1,5–2 litrelik kalın tabanlı küçük tencerede {zeytinyagi} zeytinyağını orta ateşte 1 dakika ısıt. Fasulyeyi koy, 3 dakika, kaşıkla değil tencereyi sallayarak çevir. Taneler parlayıp dumanı tütünce {kimyon} kimyonu ve {tuz:0.5} tuzu serp, 30 saniye daha salla.",
+    "Limonla, kenara al: Tencereyi ocaktan çek, {limon-suyu} limon suyunu fasulyeye gezdir. Fasulyeyi servis kâsesine değil küçük bir kaba al, üstünü tabakla ört. Tencereyi yıkama; dipte kalan kimyonlu yağ yulafa tat verecek.",
+    "Yulafı pişir: {yulaf} yulaf ezmesini aynı tencereye koy, orta ateşte 30 saniye çevir; yağı çeker, hafif kavruk kokar. {su:200} sıcak suyu dök. 5 dakika, dibini sıyırarak karıştır. Kabarcıklar ağır ağır patlamaya başlayınca lapa koyulaşmıştır.",
+    "Sebzeyi ve parmesanı kat: Mısırı ve ıspanağı ekle, 1–2 dakika, yapraklar sönene kadar karıştır. Ocağı kapat, rendelenmiş {parmesan} parmesanı ve {karabiber} karabiberi koy, eriyene kadar çevir. Kaşıktan düşmeyecek kadar katıysa {su:50} sıcak suyla aç.",
+    "Tadına bak, kâseye al: Tuzu eksikse {tuz:0.5} tuz ekle. Lapayı kâseye yay, sıcak fasulyeyi üstüne dök, kaptaki limonlu yağı da akıt. Fasulyeyi lapaya karıştırmadan, her kaşıkta ikisinden de alarak ye."
+  ],
+  "puf": [
+    "Fasulyeyi yulafın içinde kaynatma. Zaten yumuşaktır, karıştırdıkça dağılır ve lapayı griye çevirir.",
+    "Yulaf dibe tuttuysa kazıma, üstte kalanı başka kaba aktar. Bir daha ateşi biraz kıs ve karıştırmayı bırakma.",
+    "Limon parmesanlı lapaya değil fasulyeye konur. Asit sıcak peyniri keser, lapada pütür olur.",
+    "Artan lapa ve fasulye ayrı kapaklı kaplarda dolapta 1–2 gün durur. Lapayı birkaç kaşık suyla açıp dumanı tütene kadar ısıt."
   ]
 }

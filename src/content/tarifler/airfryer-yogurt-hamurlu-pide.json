@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Un, süzme yoğurt, kabartma tozu ve bir tutam tuzu 2 dakika yoğur. Yapışırsa elini unla.",
-    "Airfryer'ı 185 derecede 3 dakika ısıt. O sırada çökeleği kıyılmış maydanoz, ince doğranmış biber, pul biber ve yağın yarısıyla karıştır. Çökelek tuzluysa tuz atma.",
-    "Hamuru pişirme kağıdı üstünde yarım santim kalınlıkta oval aç. Harcı ortaya yay, kenarları içe kıvırıp bastır, hamura kalan yağı sür.",
-    "Kağıdın fazlasını kes ki fan kaldırmasın, pideyi kağıdıyla sepete koy.",
-    "12 dakika pişir. Altını kaldırıp bak; hamur kızarmış ve kuru olmalı, çiğ un izi kalmamalı."
+    "Hamuru yoğur: Kâsede {un:60} unu, {kabartma-tozu} kabartma tozunu ve {tuz:0.5} tuzu karıştır. {suzme-yogurt} süzme yoğurdu ekle, önce kaşıkla sonra elinle 2 dakika yoğur. Yumuşak, hafif yapışkan bir top olmalı. Mayasız olduğu için bekletme gerekmez; kabartma tozu ıslanınca çalışmaya başlar, hemen aç.",
+    "Harcı karıştır: {biber} yeşil biberin çekirdeklerini çıkar, yarım santimden küçük doğra. {maydanoz} maydanozu ince kıy. İkisini {cokelek} çökelek, {pul-biber} pul biber ve {zeytinyagi:3} zeytinyağıyla çatalla karıştır. Tadına bak: çökelek çoğu zaman tuzludur, yavansa {tuz:0.5} tuz kat.",
+    "Airfryer'ı ısıt: 185 dereceye ayarla, boş olarak 3 dakika çalıştır. Pişirme kâğıdını şimdiden içine koyma; üstünde ağırlık yokken fan onu ısıtıcıya savurur.",
+    "Hamuru aç: Tezgâha pişirme kâğıdı ser, üstüne ve avucuna {un:5} unu serp. Hamuru elinle bastırarak yarım santim kalınlığında, yaklaşık 20 cm boyunda oval aç. Sepetten küçük olduğunu ölç. Ortası incelirse yırtılır, kalınlığı her yerde aynı tut.",
+    "Pideyi doldur: Harcı ortaya, kenardan 2 cm boşluk bırakarak yay. Kenarları harcın üstüne kıvır, iki ucu parmağınla sıkıp sivrilt; sıkmazsan pişerken açılır. {zeytinyagi:3} zeytinyağını görünen hamura fırçayla sür. Kâğıdın fazlasını hamurun 1 cm dışından kes.",
+    "Airfryer'da pişir: Pideyi kâğıdıyla sıcak sepete koy, 185 derecede 9 dakika pişir. Kenarı kabarıp sararınca kâğıdı bir ucundan tutup altından al. Pideyi doğrudan sepetin üstünde 3 dakika daha tut; altı da kızarır.",
+    "Kontrol et ve kes: Spatulayla kaldırıp altına bak; kuru, yer yer kahverengi olmalı, vurunca tok ses gelmeli. Beyaz ve yumuşaksa 2 dakika daha pişir. Tahtada 1 dakika beklet, enine dört parçaya kes."
+  ],
+  "puf": [
+    "Süzme yoğurdun suyu markaya göre değişir. Hamur eline çok bulaşıyorsa 5 dakika dolapta tut, un eklemeden önce bunu dene; fazla un pideyi sertleştirir.",
+    "Çökelek suluysa süzgeçte kaşıkla bastırıp suyunu akıt. Islak harç hamurun ortasını çiğ bırakır.",
+    "Üstü erken kızarır, altı solgun kalırsa pideyi son 2 dakikada ters çevirme, harç dökülür. Isıyı 170 dereceye indirip süreyi uzat.",
+    "Saklama: Dolapta kapaklı kapta 1 gün durur. Airfryer'da 170 derecede 3–4 dakika ısıt, kabuğu yeniden sertleşir."
   ]
 }

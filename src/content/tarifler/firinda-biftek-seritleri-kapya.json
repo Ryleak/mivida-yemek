@@ -1,7 +1,7 @@
 {
   "ad": "Tepside biftek ve renkli biber",
   "ozet": "Tepsi çok sıcak olur, et sulu kalır.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Fırını içindeki tepsiyle 240 dereceye ısıt. Biberleri ve soğanı şerit kes, yağın yarısı ve tuzla karıştır.",
-    "Sebzeyi kızgın tepsiye yay, 9 dakika pişir.",
-    "Bifteği liflere dik, yarım santim şeritlere kes. Kimyon, paprika, kalan yağ ve tuzla ov.",
-    "Eti sebzenin üstüne tek kat yay, 5-6 dakika daha pişir. Uzarsa sertleşir.",
-    "Tortillayı son 1 dakikada ısıt. Misket limonunu sık, içine doldurup sar."
+    "Tepsiyi kızdır: Geniş metal tepsiyi ortanın bir üstündeki rafa koy, fırını alt-üst ayarda 240 dereceye getir (fanlıda 220). Tepsiyle birlikte 12–15 dakikada ısınır. Sıcak tepsi, sebzenin suyunu hemen uçurup kızartır.",
+    "Sebzeyi doğra: {kapya-biber} kapya biberi ve {biber} yeşil biberi yıka, sapını ve çekirdeğini çıkar, parmak kalınlığında şerit kes. {kirmizi-sogan} kırmızı soğanı 1 cm kalınlığında yarım ay doğra. Hepsini kurula, {zeytinyagi:6} zeytinyağı ve {tuz:2} tuz ile karıştır.",
+    "Sebzeyi önden pişir: Tepsiyi eldivenle çıkar, sebzeyi tek kat yay, aynı rafa geri sür. 10 dakika pişir. Biberler yumuşamaya, soğanın uçları kızarmaya başlar. Et çok çabuk piştiği için sebze önce girer.",
+    "Eti dilimle: {biftek} bifteği dolaptan şimdi çıkar; ince şerit doğranacağı için oda sıcaklığında bekletmen gerekmez, soğuk et daha düzgün kesilir. Kurula, liflere dik yönde yarım santim kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti baharatla: Şeritleri kapta {kimyon} kimyon, {fume-paprika} füme paprika, {zeytinyagi:6} zeytinyağı ve {tuz:3} tuz ile elinle karıştır. Her şerit ince bir yağ ve baharat katıyla kaplansın. Bekletmeden pişir.",
+    "Eti ekle: Tepsiyi çıkar, sebzeyi karıştır, etleri üstüne aralıklı ve tek kat yay. 5–6 dakika pişir. {tortilla} tortillayı folyoya sar, aynı anda alt rafa koy; yumuşayıp ısınır, kurumaz.",
+    "Kontrol et: En kalın şeridi kes; içi en çok hafif pembe, dışı kahverengi olmalı. Kırmızıysa 1 dakika daha tut, fazlası eti sertleştirir. Tepside su biriktiyse sebzeyi ve eti delikli kaşıkla al.",
+    "Sar: Tortillaları tabağa aç, et ve sebzeyi ortasına uzunlamasına paylaştır. {misket-limonu} misket limonunu ikiye böl, üstlerine sık. Alt kenarı içe katla, sıkıca sar, hemen ye; bekleyen dürüm yumuşayıp yırtılır."
+  ],
+  "puf": [
+    "Etin lifleri uzun çizgiler hâlinde görünür. Çizgilere dik kesersen kısa lifli, yumuşak lokma olur; boyuna kesersen sakız gibi çiğnenir.",
+    "Tepsi küçükse et üst üste gelir ve kendi suyunda haşlanır. O zaman eti ayrı bir tepside, üst rafta pişir.",
+    "Füme paprika çabuk yanar. Yağla karıştırıp etin üstüne sürmek onu korur; kızgın tepsiye tek başına serpme.",
+    "Saklama: Et ve sebze kapaklı kapta dolapta 3 gün durur. Tavada orta ateşte 2–3 dakika, dumanı tütene kadar ısıt; tortillayı sonra sar."
   ]
 }

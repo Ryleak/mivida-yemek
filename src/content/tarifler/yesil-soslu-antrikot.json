@@ -37,9 +37,19 @@
     }
   ],
   "adimlar": [
-    "Maydanozu ve sarımsağı çok ince kıy. Sirke, yağ, pul biber, kekik, tuz ve 1 kaşık suyla karıştır, beklesin.",
-    "Eti kurula, tuzla. Tavayı en yüksek ateşte 3 dakika ısıt.",
-    "Eti yağsız koy, her yüzünü 3 dakika kızart. Yağlı kenarını dik tutup 30 saniye daha pişir.",
-    "Tahtada 4 dakika dinlendir, liflerine dik dilimle, sosu üstüne gezdir."
+    "Eti dolaptan çıkar: {dana-antrikot} antrikotu iki dilim hâlinde, pişirmeden yarım saat önce dolaptan çıkar ve üstü kapalı tezgâhta beklet. Vaktin yoksa beklemeden başla, her yüzü yarım dakika fazla pişir. Süreler 2 cm kalınlığa göredir.",
+    "Eti kurula: Eti yıkama. Kâğıt havluyla bastırarak iki yüzünü ve kenarını kurula. Yağ şeridini 2 cm arayla çiz ki dilim büzülüp kubbe yapmasın. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Tavayı kızdır: 28 cm'lik döküm ya da çelik tavayı boşken yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlansın. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. Tavaya yağ koyma; antrikotun yağı eriyecek, zeytinyağı sosta tat verecek. Etin iki yüzüne {tuz:3} tuzu tavaya girmeden hemen önce serp.",
+    "Yeşil sosa başla: Tava ısınırken {maydanoz} maydanozu yıka, bezle sıkıp kurula, kalın saplarını at, yapraklarını çok ince kıy. {sarimsak} sarımsağı ezip kıy. İkisini bir kâsede {sirke} sirke, {pul-biber} pul biber, {kekik} kekik, {tuz:1} tuz ve {su:15} suyla karıştır. Yetişmezse et kızarırken bitir.",
+    "Yağlı kenardan başla: İki dilimi maşayla yan yana dik tut, yağlı kenarlarını 1 dakika tavaya bastır. Kenar altın rengi olunca tabanda ince bir yağ birikir; et bunun üstünde yapışmadan kızarır.",
+    "Eti kızart: Dilimleri birbirine değmeden yatır, 3 dakika oynatma. Koyu kahverengi kabuk tutunca çevir, 3 dakika daha pişir. En kalın yeri 63 °C olunca ortası pembe kalır; bastırınca yaylanır. Tava sıkışıksa iki dilimi ayrı ayrı pişir.",
+    "Eti dinlendir, sosu tamamla: Eti temiz bir tahtaya al, 4 dakika beklet; hemen kesersen suyu akar. Bu sırada {zeytinyagi} zeytinyağını sosa ekle, karıştır. Yağ en son girer; tuz ve sirke o ana kadar sarımsağın keskinliğini kırmış olur.",
+    "Dilimle, sosla: Eti liflerine dik yönde 1 cm'lik dilimler kes. Tahtaya akan suyu sosa kat, tadına bak; ekşi geldiyse 1 kaşık su ekle. Eti tabaklara diz, sosu ortasından bir şerit gibi gezdir, kalanı yanına koy."
+  ],
+  "puf": [
+    "Sosu pişirme, kızgın tavaya da dökme. Maydanoz kararır, sirke uçar; bu sosun canlılığı çiğ olmasındadır.",
+    "Maydanoz ıslaksa sos sulanır ve etten akar. Yıkadıktan sonra bezin içinde sıkıp kurut.",
+    "Maydanozu mutfak robotunda çekme, bıçakla kıy. Robot yaprağı ezer, sos püreye döner ve acılaşır.",
+    "Saklama: Sos kapaklı kavanozda dolapta 2 gün durur, yağı donarsa tezgâhta 10 dakika beklet. Et ayrı kapta 3 gün dayanır."
   ]
 }

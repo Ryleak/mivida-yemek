@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "elma",
@@ -23,11 +24,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt.",
-    "Elmaları yıka. Bıçak ya da çay kaşığıyla üstten oyarak çekirdek yuvasını çıkar; dibini delme, harç akar.",
-    "Cevizi kabaca doğra, tarçınla karıştır, elmalara doldur.",
-    "Elmaları küçük fırın kabına koy, dibine 3 kaşık su ekle; tabanı yanmaz.",
-    "25 dakika, kabuğu buruşup bıçak kolayca girene kadar pişir.",
-    "Balı gezdir, ılık ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. İki elmanın yarımlarını yan yana alacak küçük bir fırın kabı çıkar; kap büyük olursa dibindeki su çabuk uçar ve elmanın altı yanar.",
+    "Elmayı oy: {elma} elmayı yıka, kurula, soyma; kabuk elmayı bir arada tutar. Sapından dibine doğru ikiye böl. Çekirdek yuvasını çay kaşığıyla yuvarlak oy, 3 cm genişliğinde bir çukur olsun. Sırtından ince bir dilim al ki yarımlar kapta devrilmeden dursun; kestiğin dilimi harca doğra.",
+    "Harcı hazırla: {ceviz} cevizi bıçakla yarım santimlik parçalara böl. Toz edersen fırında kurur ve yanar. Bir kâsede ceviz, {tarcin} tarçın, {bal:8} bal ve doğradığın elma parçalarını karıştır. Bal harcı yapıştırır, ceviz çukurdan dökülmez.",
+    "Doldur: Harcı dört çukura eşit paylaştır, kaşığın sırtıyla hafifçe bastır. Yarımları kesik yüzü üstte kaba diz. Kabın dibine, elmaların yanından {su:60} sıcak suyu dök; harcın üstüne gelmesin. Bu su buhar olup elmayı yumuşatır.",
+    "Kapalı pişir: Kabın üstünü folyoyla sıkıca ört. Orta rafta 200 derecede 10 dakika pişir. Folyo buharı içeride tutar; elma kurumadan yumuşamaya başlar, ceviz de yanmaz.",
+    "Açıp kızart: Folyoyu yüzünü uzak tutarak aç, buharı sıcaktır. 10–12 dakika daha pişir. Kabuk buruşmalı, kenarlar altın rengi olmalı. Bıçağı elmanın en kalın yerine batır; dirençsiz girmeli ama yarım biçimini korumalı. Sertse 4–5 dakika daha tut.",
+    "Balla bitir: Elmaları tabaklara ikişer yarım koy. Kabın dibinde kalan tarçınlı suyu kaşıkla üstlerine gezdir, sonra {bal:7} balı akıt. 2 dakika beklet; ortası fırından çıktığında ağız yakacak kadar sıcaktır."
+  ],
+  "puf": [
+    "Ekşi ve sert elma biçimini korur. Yumuşak, unlaşmış elma dağılır; elinde o varsa açık pişirmeyi 6–7 dakikaya indir.",
+    "Balın yarısı en sona kalır, çünkü uzun süre fırında kalan bal koyulaşıp acılaşır. Bir yaşından küçük çocuğa bal verilmez.",
+    "Kabın suyu erken bittiyse kenardan 2–3 kaşık sıcak su ekle. Dip kuru kalırsa akan bal yapışır ve yanar.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. 180 derece fırında 8 dakikada ısınır; soğuk da yenir."
   ]
 }

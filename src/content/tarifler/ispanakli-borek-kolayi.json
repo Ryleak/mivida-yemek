@@ -1,9 +1,10 @@
 {
   "ad": "Ispanaklı börek kolayı",
   "ozet": "Lavaştan.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -24,14 +25,26 @@
     {
       "urun": "sut",
       "miktar": 150
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
     }
   ],
   "adimlar": [
-    "Fırını 190 dereceye ısıt, fırın kabını yağla.",
-    "Ispanağı yıka, ince doğra. Tavada kapağı kapalı 3 dakika söndür, süz, suyunu bastırarak çıkar.",
-    "Peyniri ufala, ıspanakla karıştır.",
-    "Yumurta ve sütü tuzla çırp.",
-    "Kabın dibine 1 lavaş koy, sütlü karışımdan fırçayla sür, ıspanağın üçte birini yay. Aynı şekilde katla; en üstte lavaş kalsın.",
-    "Kalan sütlü karışımı üstüne dök. 25 dakika, üstü kızarana kadar pişir. 10 dakika dinlendir, dilimle."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), teli orta rafa tak. Lavaşın sığacağı 26–28 cm'lik bir fırın kabını {zeytinyagi:3} zeytinyağıyla dibinden kenarına kadar fırçala. Yağsız yerde yumurtalı lavaş kaba yapışır.",
+    "Ispanağı yıka ve doğra: {ispanak} ıspanağın kök uçlarını kes. Geniş bir kapta bol suya bastır, çalkala, yaprakları üstten al, suyu dök; dipte kum kalmayana kadar üç kez yinele. Süzgeçte silkele, 1–2 cm genişliğinde doğra. İnce sapları da kullan.",
+    "Ispanağı söndür: 26–28 cm'lik tavayı orta ateşte 1 dakika ısıt, ıspanağı üstünde kalan suyla koy, kapağını kapat. 3–4 dakikada hacmi beşte bire iner; bir kez karıştır. Süzgece al, kaşığın tersiyle bastır, ılıyınca avucunda sık. Kalan su böreğin altını hamur yapar.",
+    "Harcı ve sosu yap: Ispanak süzülürken {beyaz-peynir} beyaz peyniri ufala. Sıkılmış ıspanağı açıp peynirle ve {karabiber:1} karabiberle karıştır. Ayrı bir kâsede {yumurta} yumurtayı, {sut} sütü, {zeytinyagi:7} zeytinyağını ve {tuz:1} tuzu tek renk olana kadar çırp. Peynir tuzludur, tuzu artırma.",
+    "Kat kat döşe: {lavas} lavaşın birini kaba ser, sosun beşte birini fırçayla kenarlarına kadar sür, harcın üçte birini yay. Aynı sırayla iki kat daha yap, dördüncü lavaşı üstüne kapat. Kaba sığmayan kenarı içeri kıvır. Lavaş kuru kalırsa fırında sertleşir, her yeri ıslanmalı.",
+    "Dilimle ve ıslat: Böreği çiğken bıçakla sekize böl, dibe kadar kes. Kalan sosu üstüne, kesik yerlere ve kenarlara gezdir. Sos aralardan iner, içi yumuşak kalır; pişince kesersen üstü kırılıp dağılır. 2 dakika beklet, lavaş sosu içsin.",
+    "Pişir: Orta rafta 24–26 dakika pişir. Üstü altın kahverengi olmalı, börek hafif kabarmalı, kenarlarda sıvı kalmamalı. Ortadaki kesiği bıçakla arala; akışkan yumurta görürsen 4 dakika daha tut (71 °C). Üstü erken kızarırsa folyoyu gevşekçe ört.",
+    "Dinlendir, tabağa al: Kabı telin üstünde 5 dakika beklet; yumurta toparlanır, katlar birbirinden kaymaz. Kesik yerlerden bıçağı bir kez daha geçir, spatulayla dibinden kaldır. Kişi başı iki dilim koy, kıtır yüzü üstte kalsın."
+  ],
+  "puf": [
+    "En sık hata, ıspanak eli yakıyor diye onu az sıkmaktır. Kestiğinde altı ıslaksa kabı alt rafa indir, 5 dakika daha tut.",
+    "Lavaş kalınsa ya da bayatsa sosu sürdükten sonra 5 dakika beklet. İyice ıslanan lavaş yufka gibi yumuşak pişer.",
+    "Akşamdan dizip üstü kapalı dolapta tutabilirsin. Sosun son kısmını fırına vermeden hemen önce dök, süreyi 5 dakika uzat.",
+    "Artanı dolapta 2 gün durur. Kapaksız tavada kısık ateşte ya da 180 derecelik fırında 8 dakika ısıt; mikrodalgada kıtırlığı gider."
   ]
 }

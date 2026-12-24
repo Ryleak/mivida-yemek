@@ -1,9 +1,10 @@
 {
   "ad": "Ton balıklı semizotlu soğuk makarna",
   "ozet": "Yoğurtlu, semizotlu soğuk makarna ve ton balığı.",
-  "sure": 13,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Makarnayı bol suda paketteki süreden bir dakika az haşla. Bu sırada semizotunun yapraklarını ayır, domatesi küp doğra.",
-    "Makarnayı süzüp soğuk sudan geçir, iyice süzdür. Yoğurdu fesleğenle çırp; makarna, semizotu ve domatesle karıştır.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Ton balığını üstüne ekle. Hemen yemeyeceksen yoğurdu ayrı kapta taşı, makarna suyunu çekmesin."
+    "Makarna suyunu kaynat: {su:600} suyu su ısıtıcısında kaynat, küçük tencereye dök, yüksek ateşte fokurdat ve {tuz:5} tuz ekle. Ton balığı tuzlu olduğu için suyun tuzu biraz az tutuldu.",
+    "Makarnayı pişir: {tam-bugday-makarna} tam buğday makarnayı at, dibe yapışmasın diye 1 dakika karıştır. Kapaksız, orta-yüksek ateşte paketteki süre kadar, yaklaşık 9–10 dakika kaynat. Soğuk yenecek makarna tam pişer, diri bırakılmaz.",
+    "Ton balığını süz: {ton-baligi} ton balığını süzgece al, kaşığın tersiyle bastır; damlayan su kesilene kadar bekle. Sulu balık yoğurdu cıvıtır. Bir kapta çatalla iri parçalara ayır, {limon-suyu} limon suyu, {zeytinyagi} zeytinyağı ve {karabiber} karabiberle ezmeden çevir. Pişmiş gelir, ısıtman gerekmez.",
+    "Semizotunu temizle: {semizotu} semizotunun kalın saplarını kes, yaprakları soğuk su dolu kaba bastır. Elinle çalkala, sudan kaldırıp süzgece al, kumlu suyu dök; iki üç kez yinele. Kâğıt havlunun arasında hafifçe bastırarak kurula.",
+    "Domatesi ve yoğurdu hazırla: {domates} domatesi 1 cm'lik küp doğra, çekirdekli suyunu tahtada bırak. Geniş kapta {yogurt} yoğurdu ince kıydığın {feslegen} fesleğenle çırp. Tuz koyma, sonunda tadına bakacaksın.",
+    "Süz ve soğut: Makarnayı süzgece dök, soğuk suyun altında 30 saniye karıştırarak serinlet. Süzgeci lavabonun kenarına birkaç kez vur, kıvrımlarda kalan su da aksın.",
+    "Katla ve servis et: Makarnayı yoğurtla bula, domatesi ve semizotunu ekleyip iki kez çevir. Ton balığını limonlu yağıyla üstüne koy, yalnız bir kez alttan üste katla; parçaları iri kalsın. Tadına bak, tuzu azsa {tuz:0.5} tuz serp. Soğuk soğuk, hemen ye."
+  ],
+  "puf": [
+    "Yağda konserve balık kullanıyorsan yağını iyi süz, sonra zeytinyağını yarıya indirebilirsin; yoksa makarna ağır gelir.",
+    "Balık kuru ve saman gibi geldiyse limonlu yağda 5 dakika daha beklet; lifleri yağı çeker, yumuşar.",
+    "Kutuyu açtıktan sonra artan balığı kutuda bırakma. Cam kapta, kapağı kapalı, dolapta 1–2 gün durur.",
+    "Götüreceksen balığı ve semizotunu ayrı koy, soğuk tut. Yoğurtlu makarna dolapta 1 gün dayanır, yerken bir kaşık suyla aç."
   ]
 }

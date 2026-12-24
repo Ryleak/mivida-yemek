@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Ciğerleri ayıkla, çok iyi kurula, un ve kimyona bula, yağla karıştır. Tuzu sona bırak.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt, ciğeri tek sıra koy.",
-    "5 dakika pişir, çevir, 4-5 dakika daha pişir. Kesince içi pembe kalmamalı.",
-    "Soğanı ince doğra, sumak ve maydanozla ov. Ciğeri tuzlayıp bununla ye."
+    "Ciğeri ayıkla: Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır; ciğer soğuk sepette kızarmadan kurur. {tavuk-cigeri} tavuk ciğerini dolaptan pişirmeden hemen önce çıkar, yıkama; ısındıkça hızla bozulur. İki lobu birleştiren beyaz siniri kes, yağını ayır. Yeşil leke görürsen çevresiyle birlikte at; öd bulaşığıdır, acıdır ve pişince geçmez.",
+    "Kurula: Parçaları kâğıt havluya tek sıra diz, üstüne ikinci havluyu koyup hafifçe bastır. Havlu kızarmayı bırakana kadar değiştir. Islak ciğerde un hamurlaşır, sepette de patlayıp sıçrar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Una bula: Geniş bir tabakta {un} unu ve {kimyon} kimyonu karıştır. Ciğerleri tek tek bula, avucunda sallayıp fazlasını silkele; ince bir toz kalsın. Tuzu şimdi koyma, ciğerin suyunu çıkarır ve sertleştirir. Üstlerine {zeytinyagi:6} zeytinyağını gezdirip elinle yay. Bekletme, un nem çekmeden pişsin.",
+    "İlk yüzü pişir: Ciğerleri sepete tek sıra, birbirine değmeden diz; sığmıyorsa iki seferde pişir. 200 derecede 5 dakika pişir. Üstü matlaşır, un yer yer altın rengi olur.",
+    "Çevir, yağla: Maşayla çevir. Üstte beyaz, kuru un kalan yerlere {zeytinyagi:4} zeytinyağını damlat; yağ görmeyen un kızarmaz, çiğ tat verir. 4–5 dakika daha pişir, dışı kahverengi ve kuru olsun.",
+    "Soğanı ov: Ciğer pişerken {kirmizi-sogan} kırmızı soğanı temiz tahtada ince yarım ay doğra. {sumak} sumak ve {tuz:1} tuzla, soğan yumuşayıp pembeleşene kadar 30 saniye ov. {maydanoz} maydanozu yıka, kurula, kıyıp soğana kat.",
+    "Kontrol et, tuzla: En kalın ciğeri ortadan kes; içi açık kahverengi olmalı, kan ya da parlak pembelik kalmamalı (74 °C). Değilse 1–2 dakika daha tut. Tabağa al, sıcakken {tuz:2.5} tuz serp, soğanı yanına koy ve bekletmeden ye; ciğer soğudukça sertleşir."
+  ],
+  "puf": [
+    "Ciğerde fark 1–2 dakikadır. Erken alırsan çiğ kalır, uzun tutarsan kum gibi dağılır; 9. dakikada bir parça kesip bak.",
+    "Küçük parçaları sepetin ön kenarına topla. Daha erken pişerler; kolayca bulup 1–2 dakika önce alırsın, kurumazlar.",
+    "Pişerken pıt pıt ses gelmesi olağandır, zarın altındaki su patlar. Kalın lobların zarına bıçak ucuyla bir delik açarsan azalır.",
+    "Çiğ ciğeri aldığın gün ya da ertesi gün pişir. Pişeni kapaklı kapta dolapta 2 gün durur; airfryer'da 170 derecede 3 dakikada ısınır."
   ]
 }

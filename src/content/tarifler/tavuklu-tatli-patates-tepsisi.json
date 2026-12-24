@@ -1,9 +1,11 @@
 {
   "ad": "Tavuklu tatlı patates tepsisi",
-  "ozet": "Hazırlığı beş dakika.",
+  "ozet": "Tatlı patates önce girer, tavuk kurumaz.",
   "sure": 40,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,13 +29,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Tatlı patatesi soy, 2 cm'lik küpler doğra, yağın yarısı, toz biber ve tuzla harmanla. Pişirme kâğıdı serili tepsiye yay, 15 dakika pişir.",
-    "Bu arada tavuğu 3 cm'lik küpler doğra, kalan yağ, toz biber ve tuzla ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Brokoliyi çiçeklere ayır.",
-    "Tavuk ve brokoliyi tepsiye ekle, karıştır, tek sıra yay. 20 dakika daha pişir.",
-    "En kalın tavuk parçasını kes: içi bembeyaz olmalı."
+    "Fırını ısıt: Rafı ortaya al, fırını alt-üst ayarda 210 dereceye aç (fanlıda 190). Isınması 12 dakika kadar sürer; tatlı patatesi bu sürede hazırla. En geniş fırın tepsisine pişirme kâğıdı ser.",
+    "Tatlı patatesi doğra: {tatli-patates} tatlı patatesi yıka, soy, 2 cm'lik küpler doğra. Kâğıt havluyla kurula. Tepside {zeytinyagi:5} zeytinyağı, {kirmizi-toz-biber:2} kırmızı toz biber ve {tuz:2} tuzla elinle karıştır. Küplerin arasında boşluk kalacak biçimde tek sıra yay.",
+    "Tatlı patatesi önden pişir: Fırın ısınınca tepsiyi orta rafa ver, 14 dakika pişir. Tatlı patates tavuktan iki kat uzun sürede yumuşar; birlikte girerlerse tavuk kurur.",
+    "Brokoliyi hazırla: Tepsi fırındayken {brokoli} brokoliyi yıka, 3–4 cm'lik çiçeklere ayır. Sapının sert kabuğunu soy, içini yarım santim dilimle. Kâğıt havluyla iyi kurula, bir kapta {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır; yağsız kalan uçlar yanar.",
+    "Tavuğu hazırla: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 3 cm'lik küpler doğra. {zeytinyagi:5} zeytinyağı, {kirmizi-toz-biber:2} kırmızı toz biber ve {tuz:3} tuzla ov. Bekletmen gerekmez. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Hepsini birleştir: Tepsiyi çıkar, patatesleri spatulayla çevirip kenarlara it. Tavuğu ortaya aralıklı diz, brokoliyi boş yerlere koy. Hiçbiri ötekinin üstüne binmesin. 14 dakika daha pişir; brokolinin uçları kahverengileşir, tavuğun kenarları kızarır.",
+    "Kontrol et, tabağa al: En iri tavuk küpünü kes; içi bembeyaz, suyu berrak olmalı (74 °C). Tatlı patatese çatal direnmeden girmeli. Tavuk pembeyse 2–3 dakika daha tut. Tepside 2 dakika beklet, kâğıtta kalan kırmızı yağı üstüne gezdirip iki tabağa böl."
   ],
-  "alet": "firin",
-  "bulasik": 1
+  "puf": [
+    "Tatlı patates çıtır olmaz, dışı karamelleşir, içi püre gibi yumuşar. Buruşuk ve ıslaksa tepsi sıkışıktır; iki tepsi kullan.",
+    "Toz biber yağla karışmadan tepside kalırsa yanıp acılaşır. Önce yağı, sonra biberi koy ve her küp boyanana kadar çevir.",
+    "Tavuk pişti ama patates hâlâ sertse tavuğu tabağa alıp üstünü ört, tepsiyi 5 dakika daha fırında tut.",
+    "Saklama: 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. 180 derece fırında 10 dakika, dumanı tütene kadar ısıt."
+  ]
 }

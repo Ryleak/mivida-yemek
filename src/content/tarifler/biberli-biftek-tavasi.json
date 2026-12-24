@@ -1,7 +1,7 @@
 {
   "ad": "Çıtır biberli biftek",
   "ozet": "Yüksek ateşte, sosu parlak.",
-  "sure": 14,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Eti liflerine dik ince şerit kes, nişasta ve soya sosunun yarısıyla karıştır. Biberleri ve soğanı şerit doğra.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağın yarısını koy. Eti tek sıra yay, 1 dakika dokunma, 1 dakika çevir, tabağa al.",
-    "Kalan yağda soğan ve biberi 3 dakika çevir; diri kalsın.",
-    "Eti, kalan soyayı, karabiberi ve 3 kaşık suyu ekle. 1 dakika, sos parlayana kadar karıştır."
+    "Sebzeyi doğra: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {kapya-biber} kapya biberin ve {biber} yeşil biberin çekirdeklerini çıkar, parmak eninde şerit yap. Kurula. Sebzeyi etten önce doğra; aynı tahtayı ete geçerken yıkaman gerekmez.",
+    "Tavayı ısıt: Doğramanın son dakikalarında 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi:4} zeytinyağını koy, tabana yay.",
+    "Biberi kızart: Ateşi yükselt, biberleri ve soğanı yay. 1,5 dakika dokunma, çevir, toplam 4 dakika pişir. Kenarları yer yer kararmalı, ısırınca çıtırdamalı. Tabağa al; sonda bir kez daha ısınacak, şimdiden yumuşamasın. Et hazır değilse tavayı ocaktan çek, boş yanmasın.",
+    "Eti doğra: Biber tavadayken {biftek} bifteği dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde yarım santim kalınlığında şerit kes; soğuk et daha düzgün kesilir. {soya-sosu:10} soya sosu ve {nisasta} nişastayla, şeritlerin üstü ince bir tabakayla kaplanana kadar karıştır. Tavaya dönmeden elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu ölç: Küçük bir kâsede {soya-sosu:10} soya sosu, {su:60} su ve {karabiber} karabiberi karıştır. Soya sosu tuzludur, ayrıca tuz koyma. Sos bir dakikada biter, kâse ocağın yanında dursun.",
+    "Eti iki partide kızart: Boşalan tavaya {zeytinyagi:3} zeytinyağını koy, ateş yüksek kalsın. Etin yarısını tek sıra yay, 1 dakika dokunma, 1 dakika çevir, biberin yanına al. {zeytinyagi:3} zeytinyağıyla kalan yarıyı da aynı biçimde pişir. Dışı kahverengi, içi hafif pembe olmalı; sosta tamamlanır.",
+    "Sosla parlat: Eti ve biberi tavaya topla, sosu kenardan dök. 1 dakika durmadan çevir; nişasta kaynayınca sos koyulaşır ve parlar. En kalın şeridi kes, çiğ kırmızılık kalmamalı (63 °C). Sos pelte gibi olduysa 2 kaşık sıcak su kat. Hemen tabağa al, biber beklerse yumuşar."
+  ],
+  "puf": [
+    "Nişasta etin suyunu içeride tutar ve sosu bağlar. Etin üstünde kuru beyaz leke kalırsa tavada topaklanır, tek tek karıştır.",
+    "Etin hepsini birden koyarsan tava soğur, et gri suda haşlanır. İki parti iki dakika uzatır, sonucu değiştirir.",
+    "Et sert geldiyse büyük olasılıkla lif boyunca kesilmiştir. Etteki çizgilere dik kes, kısa lif kolay çiğnenir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ama biber yumuşar. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

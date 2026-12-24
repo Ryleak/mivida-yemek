@@ -33,11 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı galeta unu, kimyon, karabiber ve tuzla 2 dakika yoğur; yapışkan hale gelince köfte dağılmaz.",
-    "Islak elle on eşit köfte yap, ortasına başparmakla hafif bastır; şişip top olmaz.",
-    "Elini ve kabı sıcak, köpüklü suyla yıka. Biberi iri doğra, domatesi ikiye böl.",
-    "Airfryer'ı 190 derecede ısıt. Köfteleri ve sebzeyi tek sıra diz.",
-    "14 dakika pişir, yarısında köfteleri çevir.",
-    "Bir köfteyi ortadan kes: içi kahverengi, akan su berrak olmalı."
+    "Harcı ıslat: Bir kapta {galeta-unu} galeta ununu {su:40} suyla karıştır, 1 dakika beklet. Yağsız kıymanın kendi yağı azdır; ıslak galeta suyu tutar, köfte kuru olmaz.",
+    "Kıymayı yoğur: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, kaba ekle. {kimyon} kimyon, {karabiber} karabiber ve {tuz:3.5} tuzla 2 dakika yoğur. Harç eline yapışmaya başlayınca bağlanmış demektir. Dinlendirmen gerekmez.",
+    "Köfteleri yap: Elini ıslat, kişi başı beş eş köfte çıkacak biçimde böl. Yuvarla, 2 cm kalınlığında bastır, ortasına başparmağınla sığ bir çukur yap; pişerken ortası şişer, çukur bunu düzler. Elini ve kabı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi kes: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Bu sırada {biber} yeşil biberi yıka, sapını ve çekirdeğini çıkar, 4 cm'lik parçalara böl. {domates} domatesi enine ikiye kes. İkisini de kurula, domatesin kesik yüzüne {tuz:1} tuz serp.",
+    "Sepete diz: Köfteleri tek sıra, birbirine değmeden yerleştir. Biberleri aralarına, domatesi kesik yüzü üste gelecek biçimde kenara koy. Domates ters durursa suyu sepete akar ve köfte haşlanır.",
+    "Pişir ve çevir: 190 derecede 6 dakika pişir. Köfteleri maşayla çevir, biberleri karıştır, domatese dokunma. 5–6 dakika daha pişir. Biberin kabuğu kabarıp yer yer kararmalı, domatesin üstü buruşmalı.",
+    "Kontrol et, tabağa al: Bir köfteyi ortadan kes; içinde pembelik kalmamalı, akan su berrak olmalı (71 °C). Kalmışsa sebzeyi tabağa al, köfteleri 2 dakika daha tut. Köfteyi 2 dakika dinlendir, yumuşamış domatesi çatalla ezip üstüne sos gibi koy."
+  ],
+  "puf": [
+    "Yağsız kıyma çabuk kurur. İçi pişer pişmez çıkar; 3 dakika fazlası köfteyi sertleştirir.",
+    "Biber küçük doğranırsa fan savurur ve ucu yanar. Parçalar iri kalsın, köftelerin arasına sıkışsın.",
+    "Harç eline çok yapışıyorsa galeta suyu tam emmemiştir; kabı 5 dakika dolapta tut, toparlanır.",
+    "Saklama: Köfteyi ve sebzeyi ayrı kaplarda dolaba koy, 3 gün içinde ye. 180 derecede 4–5 dakika ısıt; domatesi en sona bırak, uzun ısıtılınca sulanır."
   ]
 }

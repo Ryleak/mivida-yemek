@@ -1,9 +1,10 @@
 {
   "ad": "Tavuklu papara",
   "ozet": "Yoğurtlu, doyurucu.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -22,6 +23,10 @@
       "miktar": 3
     },
     {
+      "urun": "domates-salcasi",
+      "miktar": 10
+    },
+    {
       "urun": "tereyagi",
       "miktar": 10
     },
@@ -31,11 +36,18 @@
     }
   ],
   "adimlar": [
-    "Ekmeği 2 cm'lik küpler doğra, kuru tavada orta ateşte 5 dakika çevirerek çıtırlat, tabağa al.",
-    "Tavuğu 1,5 cm'lik küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Aynı tavada birkaç damla yağla tavuğu 10 dakika, içi tamamen pişene kadar çevir, tuzla. Bir parçayı kes, kontrol et.",
-    "Yoğurdu ezilmiş sarımsak ve tuzla çırp; oda sıcaklığında olsun.",
-    "Ekmeği tabağa yay, üstüne yoğurdu, sonra tavuğu koy.",
-    "Tereyağını küçük tavada erit, pul biberi ekle, köpürünce hemen gezdir."
+    "Yoğurdu çırp: {yogurt} yoğurdu işe başlarken dolaptan çıkar. Bir kâsede ezdiğin {sarimsak} sarımsak ve {tuz:1} tuzla pürüzsüz olana kadar çırp, tezgâhta bırak. Buz gibi yoğurt sıcak ekmeği ve tavuğu tabakta hemen soğutur.",
+    "Ekmeği kızart: {ekmek} ekmeği 2 cm'lik küpler doğra; bayat ekmek daha iyidir, dağılmaz. 28 cm'lik yapışmaz tavaya yağsız, tek sıra yay. Orta ateşte 5–6 dakika, dakikada bir karıştırarak kızart; kenarları altın rengi ve sert olmalı. İki tabağa paylaştır.",
+    "Tavuğu kes: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 1,5 cm'lik küçük küpler doğra ki ekmekle birlikte kaşığa gelsin. Tahtayı, bıçağı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Tavuğu pişir: Boş tavayı orta ateşte 1 dakika ısıt, {tereyagi:4} tereyağını erit. Köpürünce tavuğu tek sıra yay, 2 dakika oynatma, sonra 4–5 dakika çevirerek pişir. En iri küpü böl; içi bembeyaz, suyu berrak olmalı (74 °C). Tavuğu temiz bir tabağa al.",
+    "Salçalı suyu yap: Aynı tavaya {domates-salcasi} domates salçasını koy, orta ateşte 1 dakika ez, kokusu çıksın. {su:120} sıcak suyu, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle, dipteki tortuyu kazı. 1 dakika kaynat. Papara bu suyla papara olur; ekmek tadını buradan alır.",
+    "Ekmeği ıslat: Salçalı suyu ekmeklerin üstüne kaşık kaşık gezdir, 1 dakika bekle. Küplerin içi yumuşamalı, kenarı hâlâ diri kalmalı. Üstüne yoğurdu yay, tavuğu yoğurdun üstüne dağıt.",
+    "Tereyağını gezdir: Tavayı kâğıt havluyla sil, orta ateşte {tereyagi:6} tereyağını erit. Köpürünce {pul-biber} pul biberi at, 10 saniye çevir, ocaktan al. Kırmızı yağı hemen tabakların üstüne gezdir ve bekletmeden ye."
+  ],
+  "puf": [
+    "Ekmek ıslanınca dağılıyorsa az kızarmıştır ya da suyu bir kerede dökmüşsündür. Suyu kaşıkla, her yere eşit ver.",
+    "Tereyağı 1 dakikada kahverengiye, sonra siyaha döner. Yandıysa kurtarmaya çalışma, dök ve yenisini erit; acısı bütün tabağa geçer.",
+    "Kaynar suyu yoğurdun üstüne dökme, kesilir. Sıra hep ekmek, su, yoğurt, tavuk, yağ.",
+    "Saklama: Kurulmuş tabak saklanmaz, ekmek hamurlaşır. Tavuğu kapaklı kapta dolapta 3 gün tut, dumanı tütene kadar ısıtıp taze kızarttığın ekmekle kur."
   ]
 }

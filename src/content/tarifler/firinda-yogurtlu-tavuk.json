@@ -1,9 +1,10 @@
 {
   "ad": "Fırında yoğurtlu tavuk",
   "ozet": "Yumuşacık kalan.",
-  "sure": 40,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-gogsu",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Tavuğu 4 cm'lik parçalar doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Yoğurt, ezilmiş sarımsak, toz biber, yağın yarısı ve tuzu karıştır, tavuğu buna bula.",
-    "Kabın üstünü kapat, dolapta 1 saat beklet; yoğurt eti yumuşatır.",
-    "Fırını 200 dereceye ısıt. Tavuğu pişirme kâğıdı serili tepsiye aralıklı diz, kalan yağı gezdir.",
-    "25 dakika pişir, yarısında çevir.",
-    "En kalın parçayı kes: içi bembeyaz olmalı. Bulgur ya da salatayla ye."
+    "Fırını ısıt: Rafı ortanın bir üstüne tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakikada ısınır; sosu ve eti bu arada hazırlarsın. Tepsiye pişirme kâğıdı ser.",
+    "Yoğurdu çeşnile: {sarimsak} sarımsağı soy, ez. Geniş bir kapta {yogurt} yoğurdu, sarımsağı, {kirmizi-toz-biber} kırmızı toz biberi, {zeytinyagi:5} zeytinyağını, {tuz:4.5} tuzu ve {karabiber:1} karabiberi pürüzsüz olana kadar karıştır. Yoğurdun üstünde su varsa karıştırmadan önce dök, kaplama akmasın.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Kâğıt havluyla kurula; yoğurt ıslak etten kayar. Liflerine dik yönde 3 cm'lik eş küpler doğra. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Yoğurda bula: Tavuğu yoğurda at, her parçanın çevresi kaplanana kadar elinle çevir. Vaktin varsa kabın üstünü kapat, dolapta 1 saat beklet; yoğurdun ekşisi eti yumuşatır, tuz içine işler. Vaktin yoksa fırın ısınana kadar dolapta durması yeter.",
+    "Tepsiye diz: Parçaları tek tek al, fazla yoğurdu kabın kenarında sıyır, kâğıda 2 cm arayla koy. Kaplama ince olmalı; kalın yoğurt sulanır, et onun içinde haşlanır. {zeytinyagi:5} zeytinyağını üstlerine damlat. Elini sıcak, köpüklü suyla yıka.",
+    "Pişir: Üst-orta rafta 9 dakika pişir. Tepsiyi çıkar, parçaları ince spatulayla altından kaldırıp çevir, 7 dakika daha pişir. Yoğurt kurumuş, kenarları yer yer koyu kahverengi olmalı. Çevrede beyaz pıhtılar görebilirsin; yoğurdun suyudur, zararı yoktur.",
+    "Kontrol et, dinlendir: En iri parçayı ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tepside 2 dakika beklet, suyu etin içinde kalır. Tavuğu tabağa al, kâğıtta kalan kırmızı yağı kaşıkla üstüne gezdir."
+  ],
+  "puf": [
+    "Tavuğu yoğurtta 8 saatten uzun bekletme. Ekşilik eti fazla yumuşatır, pişince unumsu dağılır.",
+    "Kaplama soluk kaldıysa tepsiyi son 2 dakikada üst rafa al, başından ayrılma; toz biber bir anda kararır. Izgarayı açma, pişirme kâğıdı altında tutuşabilir.",
+    "Tepsi su içinde kaldıysa parçalar sıkışık dizilmiştir. Suyu kaşıkla al, tavukları aralayıp 2–3 dakika daha pişir.",
+    "Saklama: Soğuyunca, en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Kısık ateşte kapalı tavada, dumanı tütene kadar ısıt."
   ]
 }

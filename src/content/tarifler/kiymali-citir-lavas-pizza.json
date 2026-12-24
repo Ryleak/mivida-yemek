@@ -1,7 +1,7 @@
 {
   "ad": "Kıymalı çıtır lavaş pizza",
   "ozet": "Tavada çıtırlaşan ince lavaş üstünde kıyma, mozzarella ve roka.",
-  "sure": 25,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Domatesi rendeleyip suyunu süz, kekikle karıştır. Mozzarellayı ince dilimle, rokayı yıkayıp kurut.",
-    "Kıymayı dolaptan pişireceğin an çıkar. Kimyon ve karabiberi üstüne serp, yoğurmadan karıştır.",
-    "Tavayı yüksek ateşte ısıtıp kıymayı ince yay. 2 dakika dokunma, altı kızarınca kaşığın ucuyla ufalayıp 6-7 dakika kavur. Pembe yer kalmamalı, bıraktığı su tamamen çekilmeli; köftede ortası 71 °C olmalı.",
-    "Lavaşı kuru tavada kısık ateşte bir yüzü sertleşene kadar 2 dakika ısıtıp çevir. Domatesi ince sür, mozzarellayı dağıt, kapağı kapatıp 2-3 dakika erit.",
-    "Kıymayı lavaşın üstüne yay, rokayı en son koy. Dörde kesip lavaş yumuşamadan ye."
+    "Domatesi rendele: {domates} domatesi ortadan ikiye kes, kesik yüzünü rendenin iri gözüne sürt, kabuğu at. Bu tarifte suyunu süzme; kıymanın içinde kaynayıp koyulaşacak ve kıymayı bir arada tutacak.",
+    "Rokayı ve peyniri hazırla: {roka} rokayı bol suda yıka, kalın sapları kopar, kâğıt havluyla kurula. {mozzarella} mozzarellayı yarım santimlik dilimlere ayır; ıslaksa havluyla bastır. İkisi de elinin altında dursun.",
+    "Tavayı ısıt: 28 cm'lik kapaklı tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanınca {zeytinyagi} zeytinyağını koy, tabana yay. Yağsız kıyma kendi yağını salmaz, bu ince kat yapışmasını önler.",
+    "Kıymayı kızart: {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, ateşi orta-yükseğe al, kıymayı tavaya ince bir kat yay. 2 dakika dokunma; altı kahverengi olsun. Sonra tahta kaşığın ucuyla küçük taneler hâlinde ufala, 4–5 dakika çevirerek kavur. Saldığı su bitmeli, cızırtı yeniden başlamalı, pembe tane kalmamalı (71 °C).",
+    "Harcı bağla: Ateşi ortaya indir. {kimyon} kimyonu, {karabiber} karabiberi, {kekik} kekiği ve {tuz:1.5} tuzu serp, 30 saniye karıştır. Domatesi suyuyla dök, 2 dakika pişir. Harç kaşıkta top gibi durmalı, tavanın dibinde sıvı görünmemeli. Tabağa al, tavayı kâğıt havluyla sil.",
+    "Lavaşı çıtırlat: {tam-bugday-lavas} tam buğday lavaşını kuru tavaya ser, kısık-orta ateşte 2 dakika tut. Kenarı taşıyorsa içe kıvır. Altı kızarıp bükülmez olunca çevir.",
+    "Kur ve erit: Kıymalı harcı lavaşın çıtır yüzüne kenarlara doğru, tek kat ince yay; ortaya yığarsan orası yumuşar. Mozzarellayı dağıt, kapağı kapat, kısık ateşte 3–4 dakika, peynir eriyene kadar pişir. Kapağı açıp 1 dakika daha tut, lavaşın altını spatulayla kaldırıp bak; kahverengi ve sert olmalı.",
+    "Kes ve ye: Pizzayı tahtaya kaydır, 1 dakika bekle. Rokayı üstüne yay, büyük bıçakla bastırıp dörde kes. Rokayı ocaktayken koyma, saniyeler içinde solar."
+  ],
+  "puf": [
+    "Kıyma su saldıysa tava soğuktur ya da küçüktür. Ateşi yükselt, kapağı açık tut, su uçana kadar karıştırma; sonra kızarmaya başlar.",
+    "Kimyon baştan girerse 7 dakikada yanıp acılaşır. Sonda 30 saniye, kokusunun açılmasına yeter.",
+    "Harç suluyken lavaşa sürülürse taban hamurlaşır. Kaşığı yana eğdiğinde sıvı akıyorsa 1 dakika daha pişir.",
+    "Harcı iki katı yap, kapaklı kapta dolapta 3 gün durur. Tavada dumanı tütene kadar ısıtıp yeni lavaşa sürersen 10 dakikada pizza olur."
   ]
 }

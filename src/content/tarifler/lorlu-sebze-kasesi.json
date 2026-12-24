@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,9 +45,16 @@
     }
   ],
   "adimlar": [
-    "Sebzeleri yıkayıp iyice kurut, ıslak marul sosu tutmaz.",
-    "Domatesi, salatalığı ve biberi iri küp doğra, marulu elinle kopar.",
-    "Yağ, limon suyu ve naneyi kavanozda çalkala. Sebzeleri bununla karıştır.",
-    "Loru iri ufalayıp zeytinle birlikte üstüne koy. Loru en son eklersen salata bulanmaz; zeytin tuzlu, ayrıca tuz atmadan tadına bak."
+    "Marulu yıka: {marul} marulun yapraklarını ayır, bol soğuk suda çalkala, elinle sudan çıkar; toprağı kabın dibinde kalır. Temiz bir bezin arasında suyu kalmayana kadar kurula. Islak yaprak sosu tutmaz, lor da üstünde bulamaca döner.",
+    "Sosu çalkala: Küçük, kapaklı bir kavanoza {zeytinyagi} zeytinyağını, {limon-suyu} limon suyunu, {kuru-nane} kuru naneyi, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi koy. Kapağı kapat, 15 saniye kuvvetlice çalkala. Nane sen sebzeyi doğrarken limonda yumuşar, kokusu açılır.",
+    "Sebzeyi doğra: {domates} domatesi, {salatalik} salatalığı ve {biber} yeşil biberi yıka, kurula. Biberin sapını ve çekirdeğini çıkar. Domatesi ve salatalığı 2 cm'lik küp, biberi yarım santimlik halka doğra. İri parça suyunu geç bırakır.",
+    "Salatayı sosla: Marulu elinle iki lokmalık parçalara kopar, geniş bir kaba al. Doğranmış sebzeyi ekle, kavanozu bir kez daha çalkalayıp üstüne dök. Alttan üste 4–5 kez çevir, yapraklar parlasın.",
+    "Loru ve zeytini koy: Salatayı iki kâseye paylaştır. {lor} loru dolaptan şimdi çıkar, parmaklarınla 1–2 cm'lik parçalara ufalayıp üstüne bırak. {zeytin} zeytini aralarına serp; çekirdekliyse yiyene haber ver.",
+    "Tadına bak: Bir çatalda lor, zeytin ve sebzeyi birlikte al, tuzunu öyle ölç. Zeytin tuzludur, tek başına domatese bakıp tuz ekleme. Karıştırmadan, bekletmeden ye; lor sosa bulanırsa salata beyaz ve sulu görünür."
+  ],
+  "puf": [
+    "Lor çok sulu geldiyse süzgeçte 5 dakika beklet, üstüne hafifçe bastır. Kuru lor hem iri kalır hem kâsenin dibini sulandırmaz.",
+    "Lorun tadı yavandır, lezzeti sostan alır. Yavan geldiyse kâsenin dibinde kalan sosu kaşıkla lorun üstüne gezdir.",
+    "Saklama: Sossuz doğranmış sebze, lor ve sos ayrı kaplarda dolapta 1 gün durur. Soslanınca aynı öğünde bitir."
   ]
 }

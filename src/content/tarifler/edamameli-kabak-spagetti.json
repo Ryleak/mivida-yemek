@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli kabak spagetti",
   "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve edamame.",
-  "sure": 24,
+  "sure": 20,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Zeytinyağı ve pul biberla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Edamameyi üstüne koyup bekletmeden ye."
+    "Çekirdeği kavur: Isıtıcıda su kaynat. 28 cm'lik kapaklı, yapışmaz tavayı orta ateşe koy, {kabak-cekirdegi} kabak çekirdeğini yağsız at. 2 dakika sallayarak kavur; çekirdekler kabarıp çıtırdayınca hemen bir kâseye dök, tavada kalırsa yanar. Kavrulmuş aldıysan bu işi atla, tavayı yalnız 1 dakika ısıt.",
+    "Edamameyi pişir: {edamame} edamameyi çözdürmeden sıcak tavaya koy, {su:100} kaynar suyu ekle, kapağı kapat. Orta ateşte 5 dakika pişir. Bir taneyi ısır; yumuşak ama diri olmalı. Kabuklu aldıysan taneleri çıkar, kabuğu yenmez.",
+    "Kabağı şerit yap: Edamame pişerken {kabak} kabağı yıka, iki ucunu kes, kabuğunu soyma. Soyacağı boydan boya çekerek uzun, ince şeritler çıkar; çekirdekli göbeğe gelince kabağı çevir. Göbeği ince dilimle, şeritlerle birlikte kâğıt havluya yay. Nemi alınan kabak tavada daha az su bırakır.",
+    "Yeşil sosu döv: {feslegen} fesleğen yaprağını, {sarimsak} sarımsağı ve kabak çekirdeğini havanda iri bir ezme olana kadar döv; havanın yoksa hepsini tahtada incecik kıy. {yogurt} yoğurt, {limon-suyu:5} limon suyu ve {tuz:1} tuzla karıştır. Sos kaşıktan ağır ağır akmalı.",
+    "Edamameyi kızart: Kapağı aç, suyun kalanını uçur. {zeytinyagi} zeytinyağını ekle, orta-yüksek ateşte 2 dakika çevir; tanelerde kahverengi benekler çıksın. {pul-biber} pul biberi at, 30 saniye karıştır, {limon-suyu:5} limon suyunu gezdir ve tabağa al.",
+    "Kabağı çevir: Tavayı yüksek ateşte yarım dakika ısıt, kabağı tuzsuz koy. Maşayla 2 dakika, durmadan çevir. Şeritler bükülecek kadar yumuşamalı ama ısırınca diri kalmalı. Kapağı kapatma; buhar kaçmazsa kabak suyunun içinde haşlanır.",
+    "Sosla karıştır, tabağa al: Tavayı ocaktan al, dipte su varsa dök, 1 dakika bekle. Sosu ekleyip şeritleri maşayla sar. Ateş üstünde karıştırırsan yoğurt kesilir. Tadına bak, tabağa çatalla döndürerek al, edamameyi üstüne dök ve bekletmeden ye."
+  ],
+  "puf": [
+    "Kabağı önceden tuzlama. Tuz suyunu çeker, tabağın dibi göl olur; tuzu sos taşısın.",
+    "Sos sulanırsa yoğurt suluydu ya da kabak fazla pişti. Şeritleri maşayla tabağa kaldır, sıvıyı tavada bırak.",
+    "Fesleğeni en son yıka ve hemen kurula. Islak ezilen yaprak kararır, sos yeşil yerine boz olur.",
+    "Saklama: Kabak bekleyince sulanır, taze ye. Edamame 3 gün, sos 1 gün dolapta kapaklı kapta durur."
   ]
 }

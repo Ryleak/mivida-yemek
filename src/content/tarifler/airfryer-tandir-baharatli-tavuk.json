@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer yoğurtlu baharatlı but",
   "ozet": "Kenarları yanık, içi yumuşak.",
-  "sure": 22,
+  "sure": 24,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz butu iri parçala, kurula. Yoğurt, baharatlar, limon suyu, ezilmiş sarımsak ve tuzla karıştır.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Etin fazla sosunu silkele, tek sıra diz.",
-    "8 dakika pişir, çevir, 7 dakika daha pişir. Uçları hafif kararsın.",
-    "Bir parçayı böl, içi beyaz olmalı."
+    "Yoğurtlu sosu yap: {sarimsak} sarımsağı soy, ez ya da ince rendele. Geniş bir kapta {yogurt} yoğurdu, {garam-masala} garam masalayı, {kirmizi-toz-biber} kırmızı toz biberi, {zerdecal} zerdeçalı, {limon-suyu} limon suyunu, {tuz:4} tuzu ve sarımsağı turuncu, pürüzsüz bir sos olana kadar karıştır.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede çalıştır; sen budu parçalayıp bulayana kadar, 3–4 dakikada ısınır. Yer yer kararan kenarlar yüksek ısıdan gelir, bu adımı atlama.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula; ıslak ete yoğurt tutunmaz. Sarkan yağları kes. Her budu 5–6 cm'lik iri parçalara böl; iri parça kenarı kararırken içini sulu tutar. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosla bula: Eti sosa at, kıvrımlarının içine girene kadar elinle ov. Hemen pişirebilirsin. Vaktin varsa airfryer'ı açmadan önce bula, üstünü kapatıp dolapta 1–8 saat tut; yoğurt eti yumuşatır, baharat içine işler. Tezgâhta bekletme.",
+    "Tek sıra diz: Her parçayı kabın kenarına sürerek fazla sosunu sıyır; ince bir kat kalsın. Kalın yoğurt kurumaz, eti buğular. Parçaları açarak, birbirine değmeden sepete diz. Sığmıyorsa iki seferde pişir.",
+    "Pişir, çevir: 200 derecede 8 dakika pişir. Üstü kuruyup rengi koyulunca maşayla çevir, 7 dakika daha pişir. Uçlar yer yer kararmalı, ortadaki kaplama kuru ve mat olmalı.",
+    "Kontrol et, dinlendir: Baharat eti sarıya boyadığı için dışına değil içine bak. En kalın parçayı kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Değilse 2–3 dakika daha tut. Tabağa al, 2 dakika dinlendir; suyu geri çekilir. Parmak kalınlığında dilimle, tabakta biriken suyu üstüne gezdir."
+  ],
+  "puf": [
+    "Kenarların hafif yanması bu yemeğin tadıdır ama kömür gibi siyahsa sos kalın kalmıştır. O ucu kes, bir sonrakinde sosu daha çok sıyır.",
+    "Tarifte yağ yok; budun ve yoğurdun yağı yeter. Yağsız yoğurt kullanırsan et sepete yapışabilir, çevirmeden önce maşayla altını gevşet.",
+    "Çiğ ete değen sosu ayırıp yemeğin üstüne koyma, çiğ tavuk suyu taşır. Kapta kalanı at.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğukken dilimlenir; airfryer'da 180 derecede 4 dakikada ısınır."
   ]
 }

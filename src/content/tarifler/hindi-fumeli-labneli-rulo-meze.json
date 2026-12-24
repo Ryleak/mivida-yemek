@@ -1,9 +1,10 @@
 {
   "ad": "Labneli hindi rulo meze",
   "ozet": "Kapya ve cevizli, tek lokmalık.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "hindi-fume",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Cevizi bıçakla ince kıy. Labneyi ceviz ve karabiberle karıştır. Hindi füme tuzludur, tuz ekleme.",
-    "Kapya biberi ve salatalığı parmak uzunluğunda ince çubuklar halinde kes. Salatalığın sulu çekirdeğini ayır, çubukları kurula.",
-    "Hindi füme dilimlerini tahtaya ser, her birine labneli karışımdan ince bir kat sür.",
-    "Kısa kenara biber ve salatalık çubukları koy, sıkıca rulo yap.",
-    "Birleşme yeri altta kalacak biçimde tabağa diz, ikiye kesip ye. Bekleyecekse dolapta tut, aynı gün bitir."
+    "Sebzeleri kurula: {kapya-biber} kapya biberi ve {salatalik} salatalığı yıka, kâğıt havluyla kurula. Biberi boyuna ikiye böl; sapını, çekirdeklerini ve içindeki beyaz damarları çıkar. Islak sebze labneyi sulandırır, rulo da kayar.",
+    "Çubuk kes: Salatalığı boyuna dörde böl, ortasındaki sulu çekirdekli şeridi bıçakla sıyır. Biberi ve salatalığı yarım santim kalınlığında, füme diliminin eni kadar uzun çubuklara kes. Boyları eş olursa rulonun ucundan taşmaz, düzgün kesilir.",
+    "Labneli harcı karıştır: {ceviz} cevizi tahtada bıçakla 3–4 milimetrelik kırıntı olana kadar kıy. Küçük bir kapta {labne} labne ve {karabiber} karabiberle karıştır. Tuz atma, hindi füme zaten tuzludur. Harç koyu kalmalı, kaşığı ters çevirince düşmemeli.",
+    "Dilimleri ser: {hindi-fume} hindi fümeyi dolaptan şimdi çıkar. Pişmiş üründür, ısıtman gerekmez. Dilimleri kısa kenarı sana bakacak biçimde tahtaya yan yana ser, üstleri nemliyse kâğıt havluyla bastırıp al. Yırtık dilimi atma; iki yırtığı yarı yarıya üst üste koy, tek dilim say.",
+    "Harcı sür: Harcı dilimlere eşit paylaştır; her birine bir iki tatlı kaşığı düşer. Kaşığın tersiyle ince yay, senden uzak uçta 1 cm boşluk bırak. Sararken harç oraya doğru itilir, boşluk olmazsa kenardan taşar.",
+    "Sar: Çubukları dilimlere paylaştır ve sana yakın uca yan yana koy. Fümenin ucunu çubukların üstüne katla, sonra hafif sıkıştırarak ileri yuvarla. Çok bastırma, labne iki yandan çıkar.",
+    "Kes ve diz: Ruloları birleşme yeri alta gelecek biçimde 1 dakika beklet; labne ucu yapıştırır. Keskin bıçakla ortadan ikiye kes, her kesimden sonra bıçağı sil. Kesik yüzleri yukarı bakacak biçimde tabağa diz ve hemen ye; biber en çok şimdi çıtırdır."
+  ],
+  "puf": [
+    "Rulo açılıyorsa dilim ıslaktır ya da harç uca kadar sürülmüştür. Ucu kâğıt havluyla kurula, birleşme yerini alta çevir; yine açılırsa kürdanla tuttur.",
+    "Daha düzgün kesmek istersen ruloları bütün hâlde, üstü kapalı olarak dolapta 15 dakika beklet. Vaktin yoksa atla, tadı değişmez.",
+    "Saklama: Kapaklı kapta dolaba koy, aynı gün bitir. Salatalık su saldıkça rulo yumuşar. Sofrada 2 saatten uzun bırakma."
   ]
 }

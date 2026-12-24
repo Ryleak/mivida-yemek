@@ -1,9 +1,10 @@
 {
   "ad": "Kuru meyveli granola",
   "ozet": "Kavanozluk.",
-  "sure": 30,
+  "sure": 40,
   "porsiyon": 8,
   "ogun": "atistirmalik",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "yulaf",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 160 dereceye ısıt. Tepsiye pişirme kâğıdı ser.",
-    "Bademi ve fındığı iri doğra.",
-    "Hindistan cevizi yağını ve balı küçük tencerede 1 dakika ılıt, akışkan olsun.",
-    "Yulaf, kuruyemiş ve bir tutam tuzu karıştır, yağlı balı dök, her tane parlayana kadar karıştır.",
-    "Tepsiye ince yay, 22 dakika pişir; 8 dakikada bir karıştır, kenarlar çabuk yanar.",
-    "Fırından çıkınca dokunma; soğudukça çıtırlaşır. Doğranmış kayısıyı ekle. Kavanozda 2 hafta durur."
+    "Fırını ısıt: Fırını alt-üst ayarda 160 dereceye getir (fanlıda 140), rafı ortaya koy. En büyük fırın tepsine pişirme kâğıdı ser. Isı düşük kalmalı; bal ve kuruyemiş 180 derecede içi kurumadan yanar.",
+    "Kuruyemişi doğra: {badem} bademi ve {findik} fındığı bıçakla ikiye üçe böl. Toz olmasın, ince kırıntı ötekilerden önce kararır. Doğrarken kaçmasınlar diye bıçağın ucunu tahtada sabit tut, sapını indirip kaldır.",
+    "Bal ve yağı ılıt: {hindistan-cevizi-yagi} hindistan cevizi yağını ve {bal} balı küçük bir tencereye koy. Kısık ateşte 1–2 dakika, yağ eriyip bal akışkan olana kadar karıştır. Kaynatma. Soğuk bal yulafın üstünde topak kalır, ılık bal her tanesine ince yayılır.",
+    "Karıştır: Geniş bir kapta {yulaf} yulafı, kuruyemişi ve {tuz:1} tuzu karıştır. Ballı yağı üstüne gezdir. Tahta kaşıkla dipten alarak 1 dakika çevir; kuru, beyaz yulaf kalmamalı, hepsi hafif parlamalı.",
+    "Tepsiye yay: Karışımı tepsiye 1 cm'den ince olacak biçimde yay, kaşığın sırtıyla bastır. Bastırılan yerler pişince küme küme kalır. Ortası kalın olursa kenar yanarken orası çiğ kalır.",
+    "Karıştırarak pişir: Orta rafta 160 derecede 20–22 dakika pişir. 8. ve 15. dakikada tepsiyi çıkar, kenardakileri ortaya, ortadakileri kenara al, yeniden bastır. Yulaf açık altın rengi olmalı, badem kokusu gelmeli. Sıcakken yumuşaktır; sertleşsin diye fırında tutma, yanar.",
+    "Dokunmadan soğut: Tepsiyi tel ızgaranın üstüne koy, 12 dakika hiç karıştırma. Bal soğudukça katılaşır, granola bu sırada çıtırlaşır. {kuru-kayisi} kuru kayısıyı bu arada 1 cm'lik küp doğra; bıçak yapışırsa ucunu sıcak suya batır.",
+    "Kayısıyı kat, kavanozla: Granolayı elinle istediğin irilikte kır, kayısıyı ekle, karıştır. Elini altına değdir; ılıklık kalmadıysa kuru bir kavanoza doldur. Ilık koyarsan kapakta buğu birikir ve yumuşar. Bir kişilik ölçü, su bardağının üçte ikisi kadardır."
+  ],
+  "puf": [
+    "Kayısı fırına girmez. Kuru meyve o ısıda kalan suyunu da verir, dişe takılacak kadar sertleşir.",
+    "Bir köşe karardıysa o kısmı hemen ayır. Yanık kokusu bütün kavanoza geçer. Bir yaşından küçük çocuğa bal, küçük çocuğa iri kuruyemiş verilmez.",
+    "Soğuduğu hâlde yumuşaksa kayısısını ayıkla, tepsiyle 150 derece fırında 5 dakika daha tut, yine dokunmadan soğut.",
+    "Saklama: Sıkı kapaklı kavanozda, serin ve kuru dolapta 2 hafta çıtır kalır. Kavanoza ıslak kaşık sokma."
   ]
 }

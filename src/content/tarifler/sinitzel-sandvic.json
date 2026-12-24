@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 200 derecede 2 dakika ısıt. Donuk şinitzeli çözdürmeden koy.",
-    "10-12 dakika pişir, yarısında çevir. Ortasını kes: içi beyaz ve buharı tüten sıcaklıkta olmalı.",
-    "Son 1 dakikada üstüne cheddarı koy, ekmeği de yanında ısıt.",
-    "Yoğurdu hardalla karıştırıp ekmeğe sür. Marul, şinitzel, domates ve turşuyla kapat."
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Şinitzeli bu sürede dondurucuda bırak; buzdolabında ya da tezgâhta çözülürse kaplaması ıslanıp etten ayrılır.",
+    "Şinitzeli pişir: {tavuk-sinitzel} tavuk şinitzeli donuk hâliyle, düz biçimde sepete koy. Kaplamasında yağ olduğu için ayrıca sürme. 200 derecede 5 dakika pişir. Paketin üstünde airfryer için başka derece yazıyorsa ona uy.",
+    "Sebzeyi hazırla: {marul} marulu yıka, kâğıt havluyla iyice kurula; ıslak marul ekmeği ıslatır. {domates} domatesi yarım santim kalınlığında dilimle, üstüne {tuz:0.5} tuz serp. {tursu} turşuyu ince dilimle, kâğıt havluya bastırıp suyunu al.",
+    "Sosu karıştır: {yogurt} yoğurdu {hardal} hardalla küçük bir kapta tek renk olana kadar çırp. Ayrıca tuz koyma; hardal, turşu ve peynir tuzludur.",
+    "Çevir, kızart: 5. dakikada şinitzeli maşayla çevir, 5–6 dakika daha pişir. İki yüzü de koyu altın rengi olmalı, maşayla vurunca kabuk tıkırdamalı.",
+    "İçine bak: En kalın yerini bıçakla arala. Et beyaz olmalı, ortasından buhar tütmeli (74 °C). Pembe ya da ılıksa 2 dakika daha pişir; peyniri ancak et pişince koy.",
+    "Peyniri ve ekmeği ısıt: {cheddar} cheddarı şinitzelin üstüne koy, köşelerini kenardan aşağı bastır ki fan uçurmasın. {hamburger-ekmegi} hamburger ekmeğini ikiye ayır, kesik yüzü üste gelecek biçimde yanına koy. 1 dakika tut; peynir yumuşasın, ekmeğin yüzü ılık ve kuru olsun.",
+    "Sandviçi kur: Sosu ekmeğin iki kesik yüzüne sür. Alt ekmeğe sırayla marul, peynirli şinitzel, domates ve turşu koy. Marul altta durursa etin buharını tutar, ekmek ıslanmaz. Kapat, avucunla hafifçe bastır, ortadan kesip hemen ye."
+  ],
+  "puf": [
+    "Şinitzel sepete kıvrılarak sığıyorsa ikiye kes. Üst üste binen yerin kaplaması beyaz ve hamur kalır.",
+    "Ekmeği baştan sepete koyma, 1 dakika yeter. Fazlası kurutur, ısırınca dağılır.",
+    "Cheddar pişerken sepete akarsa bekle, soğuyunca kendiliğinden kalkar. Sıcakken kazırsan sepetin kaplaması çizilir.",
+    "Yanına götüreceksen sosu ve domatesi ayrı kapta taşı; kurulmuş sandviç yarım saatte yumuşar."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Tavada domatesli hindi, pırasa",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 26,
+  "sure": 27,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Pırasayı halka doğra, aralarındaki toprağı bol suda yıka. Havucu ince dilimle.",
-    "Domates salçası, yağ, kekik, karabiber, tuz ve bir kaşık suyu ez. Hindiyi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Pırasayı ve havucu ekle, kapağı kapat, kısık ateşte 10 dakika yumuşat.",
-    "Hindiyi geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Pırasayı ve havucu doğra: {pirasa} pırasanın kökünü ve sertleşmiş koyu yeşil ucunu kes. Boyuna ortadan yar, akan suyun altında yaprak aralarını açarak yıka; kum oraya saklanır. 1 cm genişliğinde doğra. {havuc} havucu soy, yarım santimden ince halka kes. Havuç pırasadan geç piştiği için ince olmalı.",
+    "Sebzeyi yumuşat: 28 cm'lik kapaklı tavayı orta ateşte 2 dakika ısıt, {zeytinyagi:4} zeytinyağını koy. Pırasayı, havucu ve {tuz:1} tuzu ekle, 3 dakika çevir. {su:45} suyu dök, kapağı kapat, kısık-orta ateşte 7 dakika pişir, bir kez karıştır. Pırasa saydamlaşmalı, havuca çatal kolay girmeli.",
+    "Hindiyi şerit kes: Sebze pişerken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 1,5 cm kalınlığında şeritler kes, {tuz:1.5} tuz ve {karabiber} karabiberle bula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sosu aç: Küçük bir kapta {domates-salcasi} domates salçasını, {kekik} kekiği ve {su:75} sıcak suyu topak kalmayana kadar ez. Salça ete çiğ sürülmez; kızgın tavada yanar.",
+    "Hindiyi kızart: Sebzeyi tabağa al, tavayı kâğıt havluyla sil. Orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi:4} zeytinyağını koy. Hindiyi tek sıra yay, 3 dakika dokunma. Altı altın rengi olunca çevir, 2 dakika daha pişir.",
+    "Sosla birleştir: Ateşi ortaya indir, salçalı suyu hindinin üstüne dök, dipteki tortuyu kazı. 1 dakika kaynasın, salçanın çiğ kokusu gitsin. Pırasayı ve havucu geri koy, 2 dakika karıştırarak pişir; sos sebzeyi ince bir kat gibi sarmalı.",
+    "Kontrol et, tabağa al: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 1 dakika daha tut. Sos koyulaşıp dibe yapışıyorsa 2 kaşık sıcak su kat. Ocaktan al, 2 dakika beklet, pırasayı alta, hindiyi üste koyup sosunu gezdir."
+  ],
+  "puf": [
+    "Pırasa yüksek ateşte yanar, içi sert kalır. Tatlanması için kapak altında kendi buharıyla yumuşaması gerekir.",
+    "Pırasanın kumu halka doğradıktan sonra zor çıkar. Önce boyuna yar, yıka, sonra doğra.",
+    "7 dakika sonunda havuç hâlâ sertse 2 kaşık su ekle, kapağı kapat, 2 dakika daha ver. Hindi sebzeyi beklemez, önce sebzenin pişmesi gerekir.",
+    "Saklama: 2 saat geçmeden kapaklı kapta dolaba koy, 3 gün içinde ye. Isıtırken 2 kaşık su ekle, dumanı tütene kadar karıştır."
   ]
 }

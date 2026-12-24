@@ -25,11 +25,17 @@
     }
   ],
   "adimlar": [
-    "Tavuk göğsünü streç arasına koy, tava diplerinin altıyla 1,5 cm kalınlığa kadar döv; eşit kalınlık eşit pişer.",
-    "Tuz ve karabiberle ov. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Hazneye pişirme kâğıdı ser, tavuğu yerleştir, 190 derecede 12 dakika pişir.",
-    "Domates sosunu sür, mozzarellayı ve kekiği üstüne koy.",
-    "4 dakika daha pişir; peynir eriyip kızarsın.",
-    "En kalın yerini kes: içi bembeyaz, akan su berrak olmalı."
+    "Tavuğu aç: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Parçayı iki kat pişirme kâğıdının arasına koy, kalın yerinden başlayarak tavanın tabanıyla vur; her yeri 1,5 cm olsun. Bir parça 3 cm'den kalınsa önce yandan kesip kitap gibi aç.",
+    "Tuzla ve kurula: Etleri kâğıt havluyla kurula. İki yüzüne {tuz:3} tuz ve {karabiber:1} karabiber serp; sos ve peynir de tuzludur. Bekletmen gerekmez. Tahtayı, tavanın tabanını ve elini sıcak, köpüklü suyla yıka.",
+    "Tavuğu pişir: Etleri delikli pişirme kâğıdının üstünde, yan yana sepete koy; tarifte yağ yok, kâğıt yapışmayı önler. Kâğıdı boş sepete önceden serme, fan savurur. Parçalar üst üste biniyorsa iki seferde pişir. 190 derecede 5 dakika pişir, maşayla çevir, 4 dakika daha pişir. Dışı tümüyle beyazlaşmalı, kenarı renk almaya başlamalı.",
+    "Üst malzemeyi hazırla: Tavuk pişerken {mozzarella} mozzarellayı rendele ya da yarım santimlik dilimle. Suda satılan taze mozzarellaysa süz, dilimleri kâğıt havluya bastır; suyu tavuğun üstünü göle çevirir. {domates-sosu} domates sosunu {kekik} kekikle karıştır, tezgâhta dursun; dolaptan çıkmış soğuk sos eti soğutur.",
+    "Sosu ve peyniri koy: Sepeti çek. Domates sosunu kaşığın tersiyle yay, kenarda 1 cm boşluk bırak ki akmasın. Mozzarellayı üstüne dağıt ve hafifçe bastır; bastırılmayan rende uçar. 4–5 dakika daha pişir, peynir eriyip yer yer kahverengi benek olsun.",
+    "Kontrol et, dinlendir: En kalın yeri yandan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Kâğıdıyla birlikte temiz tahtaya çek, 2 dakika dinlendir; peynir toparlanır, keserken kaymaz. Üçgen dilimlere kes, tabağa öyle al."
+  ],
+  "puf": [
+    "Sosu baştan sürersen altındaki et buğulanır, peynir de tavuk pişmeden yanar. Bu yüzden son 5 dakikaya kalır.",
+    "Peynir kaydıysa sos çok sudur. Domates sosunu küçük tencerede orta ateşte 3–4 dakika kaynatıp koyulaştır, ılıtıp sür.",
+    "Bir parça ötekinden inceyse onu 2 dakika önce al. Göğüs eti 74 dereceyi geçtikçe hızla kurur.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Airfryer'da 170 derecede 5 dakikada, peyniri yeniden yumuşayana kadar ısıt."
   ]
 }

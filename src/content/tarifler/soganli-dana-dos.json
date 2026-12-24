@@ -4,6 +4,7 @@
   "sure": 210,
   "porsiyon": 6,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "dana-gogus",
@@ -35,10 +36,20 @@
     }
   ],
   "adimlar": [
-    "Eti kurula, her yüzünü tuzla. Tencerede yağla her yüzünü 4 dakika koyu kahverengi olana kadar kızart, kenara al.",
-    "Soğanı yarım ay doğra, aynı tencerede 10 dakika yumuşat. Sarımsağı ve salçayı 1 dakika çevir.",
-    "Eti geri koy, 2 su bardağı sıcak su, kekik ve defneyi ekle. Kapağı kapat.",
-    "En kısık ateşte ya da 150 derece fırında 3 saat pişir. İki çatalla kolayca ayrılmıyorsa 20 dakika daha tut.",
-    "Eti didikle, soğanlı suyuna karıştır. Ertesi gün lavaşta ya da pilavda da yenir."
+    "Eti hazırla: {dana-gogus} dana döşü dolaptan çıkar, kâğıt havluyla kurula. Üstündeki yağ yarım santimden kalınsa incelt, tamamını alma; uzun pişerken eti yağlar. Lif yönüne dik 3 büyük parçaya böl, her yanına {tuz:12} tuz serp. Tek parça bırakırsan yarım saat daha ister.",
+    "Soğanı doğra: {sogan} soğanı soy, yarım santim kalınlığında yarım ay doğra. Çok görünür ama pişince üçte birine iner ve sosu koyulaştırır. {sarimsak} sarımsağı soy, ez.",
+    "Eti kızart: Geniş, kalın tabanlı, kapaklı tencereyi orta-yüksek ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca eti diz. Geniş yüzlerini 4'er dakika, yanlarını 2'şer dakika oynatmadan kızart; koyu kahverengi olmalı. Parçalar sıkışıyorsa iki seferde yap. Tabağa al.",
+    "Soğanı yumuşat: Ateşi ortaya indir, soğanı aynı tencereye koy. 10 dakika, iki dakikada bir karıştırarak pişir. Önce suyunu salar, bu su dipteki tortuyu çözer; tahta kaşıkla kazı. Soğan solup uçları altın rengine dönünce olmuştur.",
+    "Salçayı kavur: Sarımsağı ve {domates-salcasi} domates salçasını ekle, 1 dakika karıştır. Salçanın rengi koyulaşıp kokusu değişmeli. Dibi tutmaya başlarsa hemen suya geç.",
+    "Suyunu koy: {su:400} sıcak su, {kekik} kekik, {defne} defne ve {karabiber:2} karabiberi ekle. Eti biriken suyuyla geri koy. Su etin yarısına gelsin, tamamını örtmesin; döş kendi suyunu da salacak. Kaynamasını bekle.",
+    "En kısıkta pişir: Ateşi en kısığa al, kapağı kapat, 165 dakika pişir. Yüzeyde arada bir kabarcık çıkmalı, fokurdamamalı. 45 dakikada bir eti çevir, dibini kontrol et. Su dörtte bire indiyse {su:100} sıcak su ekle.",
+    "Yumuşaklığı dene: İki çatalı ete batırıp ters yöne çek; lifler zorlamadan ayrılmalı. Ayrılmıyorsa kapağı kapat, 20 dakika daha tut, yeniden dene. Döş önce sertleşir, sonra çözülür; sert olması bozulduğunu değil, erken baktığını gösterir.",
+    "Didikle, sosla: Eti tabağa al, 5 dakika beklet, iki çatalla lif lif ayır. Bu sırada sosu kapaksız, orta ateşte 5 dakika kaynat, yüzeydeki yağı kaşıkla al, defneyi çıkar. Eti sosa geri koy, 1 dakika karıştır. Tadına bak, tuzunu tamamla, soğanlı suyuyla tabağa al."
+  ],
+  "puf": [
+    "Ateş yüksek kalırsa su hızla biter, et dıştan dağılıp içten kuru kalır. Ocağın en küçük gözünü kullan; o da çoksa tencereyi yarım kaydır.",
+    "Fırında yapmak istersen fırına giren kapaklı tencerede, alt-üst 150 derecede, alt rafta aynı süre pişir. Dibi tutma derdi kalmaz.",
+    "Sos cıvıksa eti ayırıp kaynatmayı uzat. Fazla koyuysa yarım çay bardağı sıcak su yeter.",
+    "Saklama: Suyuyla birlikte kapaklı kapta dolapta 3 gün, dondurucuda 3 ay durur. Kısık ateşte, kapağı kapalı, ortası dumanı tütene kadar ısıt."
   ]
 }

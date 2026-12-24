@@ -1,9 +1,10 @@
 {
   "ad": "Stroganof usulü makarna",
   "ozet": "Etli, mantarlı, kremalı.",
-  "sure": 25,
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "biftek",
@@ -35,11 +36,18 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla, süz.",
-    "Eti liflerine dik ince şeritler kes, kurula. Soğanı ince doğra, mantarı dilimle.",
-    "Tavayı en yüksek ateşte ısıt, tereyağının yarısını koy. Eti tek sıra yay, 4 dakika mühürle, tuzla, tabağa al.",
-    "Aynı tavada kalan yağla soğanı 3 dakika çevir. Mantarı ekle, suyunu salıp çekene kadar 5 dakika kavur.",
-    "Krema ve hardalı ekle, 2 dakika hafif kaynat.",
-    "Eti ve suyunu geri koy, 2 dakika ısıt. Makarnayla karıştır, karabiberle ye."
+    "Suyu kaynat: Büyük tencereye {su:1600} su koy, kapağını kapatıp yüksek ateşte kaynamaya bırak; ısıtıcıda kaynatırsan 5 dakika kazanırsın. Bu sırada doğrama işlerini bitir, çünkü tavadaki bölüm hızlı ilerler.",
+    "Sebzeyi doğra: {sogan} soğanı soyup yarım santimden küçük küp doğra. {mantar} mantarı yıkama, nemli bezle sil; su çeken mantar kızarmaz. Yarım santim kalınlığında dilimle. {krema} kremayı dolaptan çıkar, sosa buz gibi girmesin.",
+    "Eti şerit kes: {biftek} bifteği dolaptan şimdi çıkar, kâğıt havluyla kurula. Şerit kesileceği için önceden bekletmek gerekmez, soğuk et daha düzgün kesilir. Etin çizgilerine dik yönde yarım santim kalınlığında, 5 cm boyunda şeritler yap. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Makarnayı haşla: Kaynayan suya {tuz:16} tuzu ve {makarna} makarnayı at, ilk dakika karıştır. Paketteki süreden 1 dakika erken al. Süzmeden önce yarım su bardağı haşlama suyunu ayır. Makarna haşlanırken tavaya geç.",
+    "Eti kızart: 28 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt, {tereyagi:5} tereyağını koy. Köpüğü sönünce etin yarısını tek sıra yay; 1 dakika bekle, çevir, 30–45 saniye daha tut, tabağa al. Kalan eti de öyle kızart. {tuz:2} tuz serp. Ortası hafif pembe olabilir, sosta tamamlanacak.",
+    "Mantarı kavur: Ateşi ortaya indir, {tereyagi:5} tereyağını ve soğanı koy, 2 dakika çevir. Mantarı ekle, ateşi orta-yüksek yap. 5–6 dakika karıştır; önce su salar, su uçunca küçülüp kenarları kahverengi olur. O ana kadar kremayı koyma.",
+    "Sosu bağla: Ateşi kısığa al. Kremayı, {hardal} hardalı ve {karabiber:1} karabiberi ekle, dibini kazıyarak 1–2 dakika karıştır. Kenarlarında küçük kabarcıklar çıksın, fokurdamasın; sert kaynayan krema yağını ayırır.",
+    "Birleştir: Eti tabakta biriken suyuyla sosa kat, 1 dakika ısıt; ette kırmızılık kalmasın. Süzülen makarnayı ekle, 1 dakika çevir. Ayırdığın sudan 2–3 kaşık ekleyerek sosu aç; her makarna ince bir kremayla kaplanınca dur. Ocağı kapatıp hemen tabağa al, bekledikçe koyulaşır."
+  ],
+  "puf": [
+    "Eti sosta uzun tutma. İnce şerit 3 dakikadan sonra sertleşir, onu geri yumuşatmak saat ister.",
+    "Sos kesilip yağlı göründüyse tavayı ateşten al, 2 kaşık makarna suyunu ekleyip hızla çırp; çoğunlukla toparlar.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Tavada birkaç kaşık suyla, kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

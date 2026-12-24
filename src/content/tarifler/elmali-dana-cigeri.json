@@ -1,7 +1,7 @@
 {
   "ad": "Elmalı soğanlı dana ciğeri",
   "ozet": "Ekşi elma ciğerin ağır tadını keser.",
-  "sure": 22,
+  "sure": 24,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ve elmayı yarım santim kalınlığında dilimle. Ciğeri zarından ayır, 1 santimlik dilimlere kes, kurula.",
-    "Tavada tereyağıyla soğanı orta ateşte 6 dakika yumuşat. Elmayı ve kekiği ekle, 3 dakika çevir, hepsini tabağa al.",
-    "Ciğeri una bula, fazlasını silkele. Aynı tavada zeytinyağını ısıt, ciğeri tek sıra koy, her yüzünü 2 dakika kızart.",
-    "Birini kes: içi pembe kalmasın, gerekirse 1 dakika uzat. Tuzu şimdi at, önce atılırsa ciğer sertleşir.",
-    "Elmayı, soğanı ve sirkeyi tavaya döndür, 1 dakika karıştır, sıcak ye. Ciğerin değdiği tahtayı sıcak köpüklü suyla yıka."
+    "Elmayı ve soğanı dilimle: {sogan} soğanı yarım santim kalınlığında yarım ay kes. {yesil-elma} yeşil elmayı yıka, soyma; kabuğu dilimi dağılmaktan korur. Çekirdek yatağını çıkar, yarım santim kalınlığında dilimle. Elma kararırsa sorun değil, tavada rengi zaten koyulaşır.",
+    "Soğanı ve elmayı pişir: Elmayı dilimlerken 28 cm'lik geniş tavayı orta ateşte 1 dakika ısıt, {tereyagi} tereyağını erit. Soğanı koy, 6 dakika arada bir karıştır; yumuşayıp kenarı sararsın. Elmayı ve {kekik} kekiği ekle, 3–4 dakika çevir. Elma kenarından yumuşasın ama dilim bütün kalsın. Hepsini tabağa al.",
+    "Ciğeri dilimle: Soğan pişerken {dana-cigeri} dana ciğerini dolaptan şimdi çıkar, yıkama. İnce saydam zarını bıçak ucuyla kaldırıp elinle çek, kalın damarları ayır. 1 cm kalınlığında, yarım avuç büyüklüğünde dilimler kes. Kâğıt havluyla iki yüzünü kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ciğeri unla: {un} unu bir tabağa yay, dilimlerin iki yüzünü batır, her birini silkele. İnce tabaka kabuk olur, kalını hamurlaşır. Bunu tavayı ısıtırken yap; unlu ciğer beklerse ıslanır. Tuz henüz girmesin.",
+    "Ciğeri kızart: Tavayı kâğıt havluyla sil, orta-yüksek ateşte 1–2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca dilimleri tek sıra yatır, 2 dakika oynatma. Altı kahverengi olunca çevir, 2 dakika daha pişir. Sığmazsa yağı bölüp iki seferde yap.",
+    "Kontrol et, tuzla: En kalın dilimi ortadan kes. İçi açık kahverengi ve nemli olmalı, kanlı su akmamalı (71 °C). Kırmızı yer varsa 1 dakika daha tut. {tuz:4} tuzu ve {karabiber:1} karabiberi şimdi serp; erken girerse ciğer suyunu bırakıp sertleşir.",
+    "Sirkeyle birleştir: Ateşi ortaya indir. {sirke} sirkeyi ve {su:30} sıcak suyu tavanın kenarından dök, dibi kazı; undan hafif bir sos olur. Elmayı ve soğanı geri koy, 1 dakika yavaşça çevir. Ocağı kapat, 1 dakika beklet. Önce elmalı soğanı, üstüne ciğeri tabağa al."
+  ],
+  "puf": [
+    "Ekşi, sert yeşil elma seç. Yumuşak ve tatlı elma dört dakikada püreye döner, ciğerin ağır tadını da kesmez.",
+    "Sos fazla koyulaştıysa 1–2 kaşık sıcak su kat. Sulu kaldıysa ciğeri kenara alıp yarım dakika kaynat.",
+    "Ciğer kenarları yukarı kıvrılıyorsa zarı kalmıştır. O kenara bıçakla küçük bir kesik at, düzleşir.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün ye. Orta ateşte 1 kaşık suyla, dumanı tütene kadar ısıt; daha uzun pişirme sertleştirir."
   ]
 }

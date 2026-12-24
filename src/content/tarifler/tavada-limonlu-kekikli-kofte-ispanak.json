@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Köfteleri bu karışıma bula.",
-    "Geniş, yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. Köfteleri diz, 4 dakika dokunma, çevir. İki yüzü kızarınca ateşi kıs, 10 dakikaya tamamla. Bir köfteyi ortadan kes: içinde pembelik kalmamalı. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Köfteleri geri koy, birlikte 1 dakika ısıt.",
-    "Tabağa al, sıcak ye."
+    "Ispanağı yıka: {ispanak} ıspanağı geniş bir kapta bol soğuk suya bas, elinle çalkala, ıspanağı kaldırıp suyu dök. Dipte kum kalmayana kadar 2–3 kez yinele. Köklerini kes, yaprakları 3–4 parmak eninde doğra. Süzgeçte bırak, kalan suyunu elinle sıkarak akıt; ıslak ıspanak tavada çorba olur.",
+    "Harcı yoğur: {yagsiz-kiyma} kıymayı dolaptan çıkar. {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:1.5} tuz, {karabiber:0.5} karabiber ve {su:15} soğuk suyla 2 dakika yoğur. Limon suyunu harca katma; asit çiğ kıymayı ufalar, köfte dağılır.",
+    "Köfteleri yap: Islak elle 5 parça ayır, yuvarla, 1,5 cm kalınlığında yassılt. Ortalarına parmağınla bastır; pişerken kubbe gibi kabarmasınlar. Elini ve kâseyi sıcak, köpüklü suyla yıka.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:4} zeytinyağını koy; yağ incelip dalgalanınca köfteye geç.",
+    "Köfteleri kızart: Köfteleri aralıklı diz, orta ateşte 4–5 dakika oynatma. Altı kızarınca çevir, 4–5 dakika daha pişir. Birini ortadan kes: pembelik kalmamalı, suyu berrak olmalı (71 °C). Tabağa al.",
+    "Ispanağı soldur: Tavada kalan yağa {zeytinyagi:4} zeytinyağını ekle, ateşi orta-yükseğe al. Ispanağın yarısını koy, yarım dakikada sönünce kalanını ekle. {tuz:0.5} tuz at, 1–2 dakika maşayla çevir. Yapraklar koyu yeşil ve parlak olunca dur, sapları hafif diri kalsın.",
+    "Limonla bitir: Ocağı kapat. {limon-suyu} limon suyunu tavanın ortasına dök, dipteki kahverengi tortuyu maşadaki ıspanakla sıyır. Köfteleri biriken suyuyla geri koy, limonlu suda bir kez çevir. Ispanağı tabağa yay, köfteleri üstüne koy, tavada kalan suyu gezdir."
+  ],
+  "puf": [
+    "Limonu ocak kapanınca koy. Kaynayan limon suyu hem acılaşır hem ıspanağın rengini haki yapar.",
+    "Ispanak su saldıysa kenara çek, tavayı eğip suyu yarım dakika kaynat; yaprakları pişirmeye devam etme.",
+    "Kekiği avcunda ovarak at. Ezilen yaprak kokusunu bırakır, bütün kalanı ot gibi durur.",
+    "Saklama: Köfte kapaklı kapta dolapta 3 gün durur, ıspanağı ertesi güne kadar ye. Kapaklı tavada 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

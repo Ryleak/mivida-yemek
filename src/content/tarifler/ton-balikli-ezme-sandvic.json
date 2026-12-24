@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı ezme sandviç",
   "ozet": "Pişirmeden, avokadolu dolgun sandviç.",
-  "sure": 7,
+  "sure": 8,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "ocaksiz",
@@ -29,10 +29,17 @@
     }
   ],
   "adimlar": [
-    "Kutunun süzme ağırlığını kontrol et. Tonu temiz süzgeçte süz.",
-    "Salatalığı küçük doğra. Sulu çekirdekleri ayrı tüketebilirsin.",
-    "Avokadoyu çatalla ez. Tonu ekle, iri parçalar kalacak kadar karıştır.",
-    "Ekmeği marulla kapla. Ezme ve salatalığı dağıt. İkinci dilimle kapat.",
-    "Ofise götüreceksen harcı soğuk aküyle taşı ve ekmeğe öğün anında koy."
+    "Balığı süz: Konserve ton balığını süzgece dök ve çatalla iyi bastır. Süzülmüş {ton-baligi} ton balığı gerekiyor; kutunun üstünde süzme ağırlığı ayrıca yazar, ona bak. Kuru balık avokadoyu çeker ve ezme bir arada durur.",
+    "Marulu kurula: {marul} marulu yaprak yaprak yıka, kâğıt havluyla iki yüzünü de kurula. Kalın damarını avucunla bastırıp kır ki yaprak düz yatsın.",
+    "Salatalığı dilimle: {salatalik} salatalığı yıka, kurula, 3 mm kalınlığında halkalar kes. Kâğıt havluya tek kat yay, üstüne de havlu bastır. Küp doğranan salatalık sandviçin kenarından düşer, halkalar yerinde kalır.",
+    "Ezmeyi yap: {avokado} avokadoyu ikiye ayır, çekirdeğini çıkar, etini kaşıkla kaba al. {tuz:0.3} tuz ve {karabiber:0.3} karabiberle çatalla pürüzsüz ez. Ton balığını ekle, yalnız 5–6 kez çevir; balığın iri parçaları görünsün.",
+    "Sandviçi kur: {tam-bugday-ekmegi} tam buğday ekmeğinin dilimlerini tezgâha koy. Yarısına marulu ser, üstüne ezmeyi 2 cm kalınlığında, kenarda 1 cm boşluk bırakarak yay. Salatalık halkalarını ezmenin üstüne, birbirine binecek biçimde diz.",
+    "Kapat, kes: Kalan dilimleri kapat, avucunla 5 saniye bastır; ezme salatalığı tutar. Tırtıklı bıçakla, ağırlık vermeden ortadan kes. Avokado havayla karardığı için bekletme, hemen ye."
+  ],
+  "puf": [
+    "Ezme kuru kaldıysa avokado sert ya da küçüktür. Salatalığın iki halkasını rendeleyip kat, suyu ezmeyi yumuşatır.",
+    "Marul ekmekle ezmenin arasında perde görevi görür. Yaprağı üste koyarsan alttaki dilim çabuk ıslanır.",
+    "İşe götüreceksen ezmeyi kapaklı kapta, soğuk çantada taşı. Ekmeği ve sebzeyi ayrı götür, sandviçi yiyeceğin zaman kur.",
+    "Ekmeği hafif kızartırsan daha sağlam durur. Kızarmış dilimi 1 dakika soğut, sıcak ekmek avokadoyu ılıtıp yağlandırır."
   ]
 }

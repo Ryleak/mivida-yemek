@@ -4,6 +4,7 @@
   "sure": 40,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yesil-mercimek",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Yeşil mercimeği yıka, bol suda 15 dakika yarı yumuşayana kadar haşla, süz.",
-    "Soğanı ince doğra. Tencerede yağda orta ateşte 4 dakika çevir. Salçayı ekle, 1 dakika karıştır.",
-    "Mercimeği ve 1,2 litre sıcak suyu ekle. Kaynayınca kısık ateşte 10 dakika pişir.",
-    "Erişteyi ve tuzu ekle, 8-10 dakika, erişte yumuşayana kadar pişir.",
-    "Kuru naneyi avucunda ovarak ekle, ocağı kapat. Limonla ye."
+    "Mercimeği ayıkla ve yıka: Su ısıtıcıyı doldurup çalıştır. {yesil-mercimek} yeşil mercimeği tabağa yay, taş ve buruşuk taneleri ayır. Süzgeçte soğuk suyla, akan su duru olana kadar yıka. Önceden ıslatman gerekmez.",
+    "İlk suyunda haşla: Mercimeği orta boy bir tencereye koy, {su:1000} kaynar su dök. Orta ateşte, kapağı aralık 15 dakika kaynat. Tane yarı yumuşak olmalı: dişle bölünür ama ortası sert kalır. Süzgece dök, bu koyu suyu at; çorbanın rengi açılır, acımsı tadı gider.",
+    "Soğanı kavur: Mercimek kaynarken {sogan} soğanı yarım santimden küçük doğra. 3 litrelik kalın tabanlı ikinci tencerede {zeytinyagi} zeytinyağını orta ateşte 1 dakika ısıt. Soğanı ekle, arada karıştırarak 5 dakika, kenarları saydamlaşıp uçları sararana kadar çevir.",
+    "Salçayı aç: {domates-salcasi} domates salçasını soğanın yanına koy, kaşığın sırtıyla ezerek 1 dakika kavur. Yağ kırmızıya dönmeli, çiğ salça kokusu gitmeli. Su ısıtıcıyı ikinci kez kaynat.",
+    "Çorbayı kur: Süzülen mercimeği salçalı soğana kat, bir kez çevir. {su:1200} kaynar suyu dök, dibini kaşıkla kazı. Kaynayınca ateşi kıs, kapağı aralık bırak, 8 dakika pişir. Mercimek yumuşamaya başlar, su hafifçe bulanır.",
+    "Erişteyi at: {eriste} erişteyi ve {tuz:7} tuzu ekleyip hemen karıştır. Orta-kısık ateşte, kapak açık 8–9 dakika pişir, iki kez dipten karıştır. Bir erişte ve birkaç mercimek tat; ikisi de yumuşaksa olmuştur, mercimek diriyse 5 dakika daha kaynat.",
+    "Naneyle bitir: {kuru-nane} kuru naneyi avucunda ovarak çorbaya serp; ovulunca kokusu çıkar. Karıştır, ocağı kapat, kapağı ört ve 2 dakika beklet. Kaşıktan akan bir kıvamda olmalı; koyuysa {su:100} kaynar suyla aç. Dört kâseye, erişteyi dipten alarak paylaştır."
+  ],
+  "puf": [
+    "Tuz erişteyle birlikte girer. İlk suya konan tuz hem kabuğu sertleştirir hem de süzerken boşa gider.",
+    "Erişteyi erken atarsan mercimek yumuşayana kadar dağılır. Çorbayı akşama hazırlıyorsan eriştesiz bırak, ısıtırken ekleyip pişir.",
+    "Salçayı suya karıştırarak koyma. Yağda kavrulmayan salça çorbaya ekşi ve çiğ bir tat verir.",
+    "Kapaklı kapta dolapta 3 gün durur, erişte şiştikçe koyulaşır. Sıcak suyla açıp karıştırarak kaynama noktasına getir."
   ]
 }

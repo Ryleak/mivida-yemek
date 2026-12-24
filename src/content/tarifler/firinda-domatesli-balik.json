@@ -29,11 +29,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt.",
-    "Mezgit donmuşsa dolapta çözdür, kâğıt havluyla iki yüzüne bastırarak kurula.",
-    "Soğanı ince halka, domatesi yarım ay doğra. Fırın kabına soğanı yay, balığı üstüne koy, tuz ve karabiber serp.",
-    "Domatesi ve zeytini balığın üstüne diz, yağı gezdir.",
-    "22 dakika pişir.",
-    "Çatalı batır: eti yaprak yaprak ayrılıyor ve mat beyazsa hazır."
+    "Balığı önceden çözdür: {mezgit} mezgit filetosu donmuşsa bir gece önceden, bir tabağın içinde dolaba al. Tezgâhta çözdürme, dışı ılınırken içi buz kalır. Çözülen balık pişeceği ana kadar dolapta dursun. Unuttuysan ağzı kapalı poşetle soğuk suya koy, 30–40 dakikada çözülür.",
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Balıkların yan yana sığacağı, aşağı yukarı 25x30 cm'lik bir fırın kabı çıkar.",
+    "Soğanı önden pişir: {sogan} soğanı soy, 2 milimlik, neredeyse saydam halkalar kes. Fırın kabında {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştırıp tabana yay. Fırın daha ısınırken orta rafa koy, 8 dakika tut. Halkalar yumuşamaya başlasın yeter; soğan balıktan geç pişer, önden girmezse çiğ kalır.",
+    "Domatesi ve zeytini hazırla: Soğan pişerken {domates} domatesi yarım santim kalınlığında yarım ay dilimle. {zeytin} zeytinin çekirdeğini bıçağın yanıyla bastırarak çıkar, tanelerini ikiye böl. Çekirdekli bırakırsan sofrada herkesi uyar.",
+    "Balığı kurula: Filetoları dolaptan çıkar, yıkama. Kâğıt havluyla iki yüzüne bastır; mezgit çok su tutar, kurulanmazsa kabın dibi suyla dolar. {tuz:3} tuzu ve {karabiber:1} karabiberi iki yüzüne serp. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Kabı diz: Fırın kabını dikkatle çıkar, filetoları soğanın üstüne yan yana yatır. İnce kuyruk uçlarını altına kıvır, yoksa kurur. Domatesi üstüne hafifçe bindirerek diz, zeytini aralara dağıt, {zeytinyagi:5} zeytinyağını en üste gezdir.",
+    "Fırınla: Kabı orta rafa geri koy, üstü açık 15–17 dakika pişir. Domateslerin kenarı büzülür, kabın dibinde ince bir sos toplanır. Balığı çevirme ve karıştırma.",
+    "Kontrol et, tabağa al: Domatesi kenara itip en kalın filetoya çatal batır. Eti mat beyazsa ve yaprak yaprak ayrılıyorsa hazırdır (63 °C); ortası camsı duruyorsa 3 dakika daha pişir. Geniş spatulayla soğanıyla birlikte kaldır, dipteki sosu üstüne dök."
+  ],
+  "puf": [
+    "Domates balığın üstünde örtü gibi durur, yağsız mezgit bu sayede kurumaz. Balığı domatessiz açıkta bırakma.",
+    "Dipte çok su biriktiyse balığı tabağa al, suyu küçük bir tavada 2 dakika kaynatıp koyult. Suyun nedeni çoğu zaman tam çözülmemiş balıktır.",
+    "Zeytin tuzludur, balık piştikten sonra tadına bakmadan tuz ekleme.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Üstünü kapatıp 160 derecelik fırında, dumanı tütene kadar ısıt."
   ]
 }

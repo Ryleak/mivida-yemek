@@ -1,7 +1,7 @@
 {
   "ad": "Tavada nar ekşili biftek, ıspanak, yeşillik",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 16,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,12 +45,18 @@
     }
   ],
   "adimlar": [
-    "Eti pişirmeden 20 dakika önce dolaptan çıkar, kurula, liflerine dik yönde ince şeritler kes. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Ispanağı bol suda iki kez yıka, süz, iri doğra.",
-    "Nar ekşisi, pul biber, sarımsak tozu ve tuzu karıştır. Bu sos en son girecek; erken girerse yanar.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt, yağı gezdir; tava kızmazsa et suyunu bırakır. Eti tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 5 dakikaya tamamla. Şeritlerin dışı kahverengi, içi pişmiş olunca hemen al; beklerse sertleşir. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Ispanağı ekle, 3 dakikada sönünce kapat; fazla durursa sulanır.",
-    "Eti geri koy, sosu dök, 1-2 dakika, sos parlayıp koyulaşana kadar ısıt.",
-    "Yeşilliği ve salatalığı doğra, limonu sık. Sıcak yemeği yeşilliğin üstüne koy; suyu sosu olur."
+    "Eti şeritle: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar, yıkama. Liflerine dik yönde yarım santim kalınlığında şeritler kes, kâğıt havluyla kurula, üstü kapalı bir tabakta beklet. Vaktin yoksa sebze hazır olunca hemen pişir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ispanağı yıka: {ispanak} ıspanağın köklerini kes. Geniş bir kap soğuk suya bastır, elinle çalkala, yaprakları sudan kaldırarak al; toprak dipte kalır. Suyu değiştirip bir kez daha yıka. Süz, temiz bir bezle kurula, dört parmak eninde doğra. Islak ıspanak tavada kavrulmaz, suda haşlanır.",
+    "Yeşilliği hazırla: {yesillik} yeşilliği yıka, kurula, lokmalık kopar. {salatalik} salatalığı 3 milimlik yuvarlaklar kes. İkisini geniş bir tabağa yay, {limon} limon dilimini üstüne sık, {tuz:0.5} tuz serp.",
+    "Sosu karıştır: Bir kâsede {nar-eksisi} nar ekşisini, {pul-biber} pul biberi, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {su:15} suyu karıştır. Nar ekşisi şekerlidir, uzun ısınırsa yanıp acılaşır; son dakikada girecek.",
+    "Eti mühürle: Sosu karıştırırken 28 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. {zeytinyagi:5} zeytinyağını koy, dalgalanınca şeritleri tek sıra yay. 2 dakika oynatma, çevir, 1 dakika daha pişirip tabağa al.",
+    "Ispanağı söndür: Aynı tavaya {zeytinyagi:3} zeytinyağını koy, ıspanağı iki avuçta ekle; ilki sönünce ikincisi sığar. Orta-yüksek ateşte 2 dakika çevir. Yapraklar yumuşayıp koyu yeşil olunca ve tavada su kalmayınca tamamdır; su varsa 1 dakika daha uçur.",
+    "Eti sosla bitir: Eti suyuyla geri koy, sosu dök, 1 dakika çevir. Sos parlayıp ete yapışınca ocağı kapat. En kalın şeridi kes; içinde çiğ kırmızılık kalmasın (63 °C). Yeşilliğin üstüne al, bekletmeden ye. Etin sosu yaprakların sosu olur."
+  ],
+  "puf": [
+    "Ispanak tuzu görünce suyunu bırakır. Tuzu sosta tutmanın nedeni budur, tavadaki ıspanağa ayrıca serpme.",
+    "Sos fazla koyulaşıp şerbet gibi yapıştıysa ocaktan al, 1 kaşık sıcak su katıp çevir.",
+    "Nar ekşisi ile nar ekşili sos aynı şey değildir. Sos olanı şekerlidir; elindeki oysa yarısını koy, tadına bak, kalanını sonra ekle.",
+    "Saklama: Etli ıspanağı yeşillikten ayrı, kapaklı kapta dolaba koy, 1–2 gün içinde ye ve bir kez ısıt. Salatayı yiyeceğin zaman hazırla."
   ]
 }

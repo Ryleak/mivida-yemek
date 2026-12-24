@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "karisik-sebze",
@@ -23,10 +24,18 @@
     }
   ],
   "adimlar": [
-    "Geniş tavada yağı yüksek ateşte ısıt.",
-    "Donuk sebzeyi çözdürmeden ekle, sürekli çevirerek 8 dakika, suyu çekilip kenarları kızarana kadar kavur.",
-    "Sebzeyi tavanın bir yanına çek.",
-    "Boş yere yumurtaları kır, hafif tuzla, 2 dakika karıştırarak tamamen pişir.",
-    "Soya sosunu ekle, her şeyi birleştir, 30 saniye çevir. Pilav ya da bulgurla ye."
+    "Hazırlığı bitir: {yumurta} yumurtayı bir kâseye kır, {karabiber:0.5} karabiberle, sarısı beyazına karışana kadar çatalla çırp. {soya-sosu} soya sosunu bir fincana koy. {karisik-sebze} karışık sebze dondurucuda kalsın; çözülürse suyunu tavaya salar ve hamurlaşır.",
+    "Tavayı kızdır: 30 cm'lik yapışmaz tavayı boşken orta-yüksek ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa {zeytinyagi:6} zeytinyağını koy, tavayı eğerek yay.",
+    "Sebzeyi yay: Donuk sebzeyi tavaya elinle dağıtarak tek kat koy, kapağı kapatma. İlk 2 dakika karıştırma; tavanın ısısı yeniden yükselsin. Buzu çözülürken bol buhar çıkması olağandır.",
+    "Suyunu uçur: 6–7 dakika daha, yarım dakikada bir çevirerek kavur. Buhar azalır, fokurtu yerini kuru bir cızırtıya bırakır, kenarlar yer yer kızarır. En iri parçayı ısır; ortası sıcak ve yumuşak değilse 1–2 dakika daha sürdür.",
+    "Yumurtayı pişir: Ateşi ortaya indir, sebzeyi tavanın bir yarısına çek. Boş yarıya {zeytinyagi:4} zeytinyağını, sonra yumurtayı dök. 20 saniye bekle, altı tutunca spatulayla kenardan ortaya iri iri topla. 1,5–2 dakikada akışkan yer kalmamalı (71 °C).",
+    "Soyayla birleştir: Soya sosunu sebzenin üstüne gezdir, 15 saniye çevir. Yumurtayı sebzeye kat, iri parçaları ezmeden iki üç kez alttan üste çevir. Ocağı kapat. Tadına bak; soya tuzludur, tuzu ancak eksik bulursan ekle.",
+    "Tabakla: Kavurmayı iki tabağa böl, dipte kalan soyalı suyu üstüne sıyır. Yumurta sıcak tavada kurumayı sürdürür, bu yüzden tavada bekletme, hemen ye."
+  ],
+  "puf": [
+    "Sebze sulu kaldıysa yumurtayı koyma. Yumurta suyu emer, gri ve sünger gibi olur; önce ateşi yükseltip suyu bitir.",
+    "Tava 30 cm'den küçükse sebzeyi iki seferde kavur. Üst üste yığılan donuk sebze kızarmaz, kendi suyunda haşlanır.",
+    "Yumurtanın iri kalmasını istiyorsan sürekli karıştırma. Topla, beş saniye bekle, yine topla.",
+    "Saklama: Kapaklı kapta dolaba koy, ertesi gün bitir. Tavada kısık ateşte, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Bolonez makarna",
   "ozet": "Kısık ateşte koyulaşan kıymalı sos.",
-  "sure": 35,
+  "sure": 50,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "yagsiz-kiyma",
@@ -47,10 +48,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı, havucu ve kereviz sapını çok ince kıy. Domatesi rendele, sarımsağı ez.",
-    "Tencerede yağı ısıt, kıymayı yüksek ateşte 6 dakika, dibi tutacak kadar kızart. Doğranmış sebzeyi ekle, 5 dakika çevir.",
-    "Salçayı ve sarımsağı 1 dakika kavur. Domatesi, yarım su bardağı suyu ve tuzu koy, kısık ateşte 18 dakika pişir.",
-    "O sırada makarnayı bol tuzlu suda paketinde yazandan 1 dakika az haşla. Yarım bardak suyunu ayır.",
-    "Makarnayı sosa kat, ayırdığın suyla 1 dakika çevir. Parmesanı rendeleyip ye."
+    "Sebzeyi kıy: {sogan} soğanı, {havuc} havucu ve {kereviz-sapi} kereviz sapını yarım santimden küçük küp doğra. İri kalırsa sosta erimez, ağza parça gelir. {sarimsak} sarımsağı ez, ayrı tut. {domates} domatesi ikiye kesip rendele; kabuğu elinde kalır, onu at.",
+    "Kıymayı kızart: Geniş, kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan o anda çıkar, tencerenin dibine yay ve 3 dakika dokunma. Altı kahverengi olunca kaşıkla ufala, 5 dakika daha çevir. Önce su salar; suyu uçup cızırdamaya başlayınca kızarıyor demektir.",
+    "Sebzeyi yumuşat: Ateşi ortaya indir. Soğanı, havucu ve kerevizi ekle, 7–8 dakika karıştır. Soğan şeffaflaşmalı, havuç kaşıkla bastırınca ezilmeye başlamalı. Dibe yapışan kahverengi tortuyu sebzenin suyuyla kazı.",
+    "Salçayı kavur: Kıymayı kenara it, ortaya {domates-salcasi} domates salçasını ve sarımsağı koy. 1–2 dakika ez; salçanın çiğ kokusu gidip rengi koyulaşınca hepsini karıştır.",
+    "Sosu kısık ateşte pişir: Rendelenmiş domatesi, {su:100} sıcak suyu, {tuz:5} tuzu ve {karabiber:1} karabiberi ekle. Kaynayınca ateşi kısığa al, kapağı aralık bırak. 20 dakika pişir, 5 dakikada bir dibinden karıştır. Kaşığı dipte gezdirince açılan yol hemen kapanmıyorsa sos koyulmuştur; kurursa birkaç kaşık sıcak su kat.",
+    "Makarnayı haşla: Sosu kısığa alır almaz büyük tencerede {su:3000} suyu kapağı kapalı, yüksek ateşte ısıt; 10 dakika kadar sürer. Fokurdayınca {tuz:30} tuzu at, {makarna} makarnayı koy, ilk dakika karıştır ki yapışmasın. Paketteki süreden 1 dakika erken al; sosta tamamlanacak. Süzmeden önce yarım su bardağı haşlama suyunu ayır.",
+    "Sosla buluştur: Sostaki kıymada pembelik kalmadığından emin ol (71 °C), tuzuna bak. Süzülen makarnayı sosa kat, orta ateşte 1–2 dakika karıştır. Haşlama suyunu kaşık kaşık ekle; sos makarnayı parlak biçimde sarınca dur.",
+    "Tabağa al: Ocağı kapat, 1 dakika beklet. {parmesan} parmesanı ince rendele. Makarnayı tabaklara böl, dipte kalan sosu üstüne koy, peyniri sıcakken serp ki erisin."
+  ],
+  "puf": [
+    "Sosa derinliği veren kıymanın kızarmasıdır. Tencere dar ise et suyunda haşlanır, gri kalır; o zaman iki seferde kızart.",
+    "Pişme uzadıkça tat oturur. Vaktin varsa en kısık ateşte 1 saate kadar uzat, azaldıkça sıcak su ekle.",
+    "Haşlama suyunun nişastası sosu makarnaya yapıştırır. Makarnayı süzünce durulama, bu nişasta gider.",
+    "Saklama: Sosu makarnadan ayrı sakla. Kapaklı kapta dolapta 3 gün, buzlukta 2 ay dayanır; dumanı tütene kadar ısıt."
   ]
 }

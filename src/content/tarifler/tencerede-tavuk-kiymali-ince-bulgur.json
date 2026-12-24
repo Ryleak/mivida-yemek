@@ -4,6 +4,7 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "tavuk-kiyma",
@@ -35,10 +36,18 @@
     }
   ],
   "adimlar": [
-    "Isıtıcıda su kaynat. Taze soğanı ve maydanozu ince kıy.",
-    "Tencerede yağı kızdır. Tavuk kıymasını koy, kaşıkla ezerek 6 dakika, suyu uçup pembeliği kalmayana kadar kavur.",
-    "Biber salçasını ve tuzu ekle, 1 dakika çevir. İnce bulguru kat, salçaya bulansın.",
-    "160 ml kaynar su dök, karıştır. Ocağı kapat, kapağı ört, bulgur suyunu çekene kadar 6 dakika beklet.",
-    "Taze soğan, maydanoz ve nar ekşisini karıştır. Çiğ kıymanın değdiği yeri sıcak köpüklü suyla yıka."
+    "Yeşilliği kıy: Isıtıcıda su kaynat. O sırada {taze-sogan} taze soğanı ve {maydanoz} maydanozu yıka, kurula, ince kıy, kenara al. Çiğ kıymaya dokunmadan önce bitsin; bunlar yemeğe pişmeden girecek.",
+    "Bulguru demle: {ince-bulgur} ince bulguru yıkamadan, ısıya dayanıklı bir kâseye koy, {tuz:1} tuz at. {su:180} kaynar suyu dök, bir kez karıştır, üstünü tabakla kapat. Tezgâhta 10 dakika, kıyma pişene kadar beklesin. Yıkarsan su ölçüsü şaşar, bulgur hamurlaşır.",
+    "Tencereyi ısıt: 24 cm'lik kalın tabanlı tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Damlattığın su cızırdıyorsa tencere hazırdır.",
+    "Kıymayı kavur: {tavuk-kiyma} tavuk kıymayı dolaptan o anda çıkar, tencereye yay, 2 dakika dokunma. Altı tutunca kaşığın sırtıyla ez, 4 dakika daha kavur. Önce su salar; suyu uçup cızırdamaya başlayınca, içinde pembe yer kalmayınca tamamdır (74 °C). Bu arada kıymanın değdiği kabı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Salçayı aç: Ateşi ortaya indir. {biber-salcasi} biber salçasını, {tuz:2} tuzu ve {karabiber:0.5} karabiberi ekle, 1 dakika ez. Salça yağa rengini verince çiğ tadı gider.",
+    "Bulguru kat: Demlenen bulgurdan bir kaşık tat; yumuşak olmalı, sertse 2 kaşık kaynar su serpip 3 dakika daha kapat. Çatalla kabartıp tencereye dök, kısık ateşte 1–2 dakika alttan üste karıştır. Her tane salçaya bulansın, dumanı tütsün.",
+    "Yeşillikle bitir: Ocağı kapat. {nar-eksisi} nar ekşisini gezdir, taze soğanı ve maydanozu kat, çatalla hafifçe kabart. Geniş tabağa yayıp sıcakken ye."
+  ],
+  "puf": [
+    "İnce bulgur kaynatılmaz, sıcak buharla yumuşar. Pilavlık iri bulgur kullanırsan bu su ve süre yetmez.",
+    "Bulgur sulu kaldıysa tencerede, kısık ateşte ve kapaksız 1–2 dakika daha çevir, fazlası uçar.",
+    "Yeşilliği ocak kapandıktan sonra kat. Sıcakta kalan maydanoz kararır, taze soğan sulanır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Soğuk değil, dumanı tütene kadar ısıtıp ye; içinde tavuk kıyması var."
   ]
 }

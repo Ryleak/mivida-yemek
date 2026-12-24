@@ -33,10 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını en yüksek ayarda 5 dakika ısıt. Domatesleri enine ikiye böl, içini kaşıkla oy; suyunu at, etli kısmını kıy.",
-    "Domates yarımlarını kesik yüzü üstte tepsiye diz, orta rafta 3 dakika pişir.",
-    "Ton balığını süz. Kıyılmış domates, dereotu, galeta ununun yarısı ve yağın yarısıyla karıştır. Balık tuzluysa tuz koyma.",
-    "Harcı domateslere doldur. Üstüne mozzarella parçalarını, kalan galeta ununu ve yağı paylaştır.",
-    "Orta rafta 5 dakika, peynir kabarıp üstü hafif kızarana kadar pişir."
+    "Izgarayı yak: Fırının üst ızgarasını en yüksek ayarda, yaklaşık 250 derecede yak; 5 dakikada kızar. Rafı ortaya tak. Izgaran yoksa alt-üst ayarda 220 dereceye 10 dakika önceden getir; yemek o zaman 25 dakikayı bulur. Tepsiye kâğıt serme, ızgaranın altında tutuşabilir.",
+    "Domatesi oy: {domates} domatesi sert ve eş boyda seç, yıka. Enine ikiye böl. Tatlı kaşığıyla içini çıkar, kenarda yarım santim et kalsın; dibi delinirse harcın suyu akar. Sallanan yarımın altından incecik bir dilim kes, düz otursun.",
+    "Çanakları önden pişir: Yarımların içine {tuz:1} tuz serp, kesik yüzleri üstte tepsiye diz. Orta rafta 3–4 dakika pişir; harcı bu sırada yapacaksın. Domates ısınıp hafif yumuşar; bu, üstü kızarırken içinin soğuk kalmasını önler.",
+    "Domatesin içini ayır: Çıkan parçayı süzgeçte bastır, suyunu ve çekirdeğini at. Kalan etli kısmı yarım santimlik küpler hâlinde kıy. Suyunu bırakırsan harç cıvıklaşır ve çanak yumuşar.",
+    "Harcı karıştır: Çanaklar hâlâ fırındayken {ton-baligi} ton balığını süzgeçte kaşıkla bastırarak süz, kâsede çatalla ufala. {dereotu} dereotunu ince kıy. Kıyılmış domatesi, dereotunu, {galeta-unu:15} galeta ununu, {zeytinyagi:5} zeytinyağını ve {karabiber:0.5} karabiberi kat. Konserve balık tuzludur, tuz atmadan tat.",
+    "Doldur, peyniri koy: Tepsiyi çıkar. Dipte biriken suyu kâğıt havluyla al. Harcı çanaklara kaşıkla paylaştır, bastırmadan tepeleme doldur. {mozzarella} mozzarellayı kurulayıp küçük parçalara ayır, üstlerine dağıt. {galeta-unu:15} galeta ununu serp, {zeytinyagi:5} zeytinyağını damlat.",
+    "Üstünü kızart: Orta rafta 4–5 dakika pişir; 220 derecelik alt-üst fırında 8–9 dakika sürer. Peynir eriyip kabarır, galeta unu altın rengi olur. Izgara altında başından ayrılma, son 1 dakikada kararabilir.",
+    "Dinlendir, tabağa al: Tepside 1 dakika beklet; içi çok sıcaktır, harç da biraz toplanır. Çanağın kenarı yumuşamış ama ayakta duruyor olmalı. Spatulayla alttan kaldır, kişi başına dört yarım koy, tepsideki suyu tabağa dökme."
+  ],
+  "puf": [
+    "Yumuşak, fazla olgun domates seçme. Oyulurken yırtılır, fırında çöker. Yırtılan çanağı yanındaki çanağa yasla, harç onu tutar.",
+    "Harç sulu göründüyse 5 dakika beklet, galeta unu suyu çeker. Fazladan tuz ekleme; tuz domatesin suyunu çıkarır.",
+    "Üstü kızardı ama içi ılıksa ızgarayı kapat, tepsiyi kapalı sıcak fırında 3 dakika daha tut.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. 180 derecelik fırında dumanı tütene kadar ısıt; mikrodalgada domates dağılır."
   ]
 }

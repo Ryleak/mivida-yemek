@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Mozzarellayı ve domatesi yarım santim dilimle.",
-    "İki tavuk göğsünün 2 santimi geçen yerini bıçakla incelt. Üstlerine 1,5 santim arayla, alta kadar inmeyen kesikler at.",
-    "Yağı, fesleğeni, sarımsak tozunu ve tuzu kesiklerin içine de sür. Her kesiğe bir parça peynir ve domates sıkıştır. Bıçağı, tahtayı ve elini sıcak köpüklü suyla yıka.",
-    "Kağıt serili tepside 17-19 dakika pişir. En kalın yerinde pembelik kalmamalı, suyu berrak akmalı; değilse 3 dakika daha ver.",
-    "2 dakika dinlendir. Rokayı yanına koy, balzamik gezdir."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 220 dereceye getir (fanlıda 200). 12 dakika kadar sürer. Tepsiye pişirme kâğıdı ser; eriyen peynir kâğıtta kalır, tepsiye yapışmaz.",
+    "Dolguyu dilimle: {mozzarella} mozzarellayı suyundan çıkar, yarım santim kalınlığında dilimle, kâğıt havluya yatırıp üstünden bastır; sulu peynir kesikten akar. {domates} domatesi aynı kalınlıkta dilimle, her dilimi ikiye böl, çekirdekli suyunu silkele.",
+    "Göğsü düzle: {tavuk-gogsu} tavuk göğsünü, yani iki parçayı, dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 2 cm'den kalın yeri varsa avucunun içiyle bastırıp eşitle. İncecik uç kısmını altına kıvır, yoksa orası kurur.",
+    "Yelpaze gibi kes: Göğsün iki yanına birer tahta kaşık sapı koy; bıçak sapa değince durur, eti boydan boya ayırmaz. 1,5 cm arayla, kalınlığın üçte ikisine inen 5–6 kesik at. Bir kesik dibe indiyse sorun değil, o iki parçayı tepside yan yana sıkıştır.",
+    "Baharatla ve doldur: {zeytinyagi} zeytinyağını, {kuru-feslegen} kuru fesleğeni, {sarimsak-tozu} sarımsak tozunu, {tuz:3} tuzu ve {karabiber:1} karabiberi karıştır; etin üstüne ve kesiklerin içine sür. Her kesiğe bir parça mozzarella, bir parça domates sok, artan domatesi yanına koy. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Pişir: Tepsiyi orta rafa sür, 16–18 dakika pişir. Peynir erimiş, uçları benek benek kızarmış, etin kenarı altın rengi olmalı. Kesikler ısıyı içeri aldığı için bütün göğüsten çabuk pişer; süreyi uzatmadan önce kontrol et.",
+    "Kontrol et, dinlendir: Kesiklerin altındaki en kalın yere bıçak sok; et bembeyaz, suyu berrak olmalı. Termometreyi peynire değil ete batır (74 °C). Pembeyse 3 dakika daha pişir. Tepside 2 dakika beklet.",
+    "Rokayla sun: {roka} rokayı yıka, kurula, tabaklara yay. Göğüsleri geniş spatulayla üstüne al. {balzamik} balzamik sirkeyi en son gezdir; önceden dökersen roka söner."
+  ],
+  "puf": [
+    "Peynir kesiğin dışına taşmasın, uçları etle aynı hizada kalsın. Taşan parça eriyip kâğıda akar, içeride peynir kalmaz.",
+    "Üstü kızardı ama eti pembe kaldıysa folyoyu gevşekçe ört, 3–4 dakika daha pişir.",
+    "Göğüsler iriyse (tanesi 2,5 cm'den kalın) süreye 4–5 dakika ekle; saate değil etin rengine bak.",
+    "Saklama: Rokasız, kapaklı kapta dolapta 3 gün durur. 170 derece fırında folyo altında 10 dakikada, dumanı tütene kadar ısıt."
   ]
 }

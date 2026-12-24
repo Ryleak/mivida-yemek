@@ -33,9 +33,18 @@
     }
   ],
   "adimlar": [
-    "Fırının ızgarasını en yüksek ayarda ısıt. Soğanı rendele, suyunu sık.",
-    "Kıyma, soğan, galeta unu, köfte baharatı ve tuzu 3 dakika yoğur. Islak elle 1 santim kalınlıkta 10 yassı köfte yap.",
-    "Köfteleri, biberleri ve ikiye kesilmiş domatesleri tel ızgaraya diz, altına tepsi koy; yağ oraya damlar.",
-    "Üstten ikinci rafta 6 dakika pişir, çevir, 5 dakika daha tut. Ortası pembe kalmasın."
+    "Izgarayı ısıt: Fırını yalnız üstten ısıtan ızgara ayarına al, en yüksek dereceye (240–250) getir, kapağı kapalı 10 dakika ısınsın. Izgara ayarı yoksa alt-üst 240 derece kullan ve her yüzü 2 dakika uzun pişir. Rafı üstten ikinci sıraya tak. Tepsiye {su:150} su koy, tel ızgarayı üstüne oturt; damlayan yağ suya düşer, yanıp duman çıkarmaz.",
+    "Soğanın suyunu sık: {sogan} soğanı ince rendele, avucunda ya da süzgeçte bastırarak suyunu akıt. Yalnız posasını kullan; su kalırsa köfte telde dağılır, kızaracağına haşlanır.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar. Soğanı, {galeta-unu} galeta ununu, {kofte-baharati} köfte baharatını ve {tuz:4} tuzu ekle; baharatın içinde tuz varsa tuzu yarıya indir. 3 dakika, harç pürüzsüz ve yapışkan olana kadar yoğur. Dinlendirmen gerekmez; vaktin varsa üstü kapalı olarak dolapta 30 dakika tut, daha kolay biçim alır.",
+    "Köfteleri yap: Elini ıslat, 10 eşit parça kopar. Her birini 1 cm kalınlığında, 6–7 cm eninde yassılt. Kalın bırakma; üstten gelen ateş dışını yakarken içi çiğ kalır. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Sebzeyi hazırla: {biber} yeşil biberi yıka, kurula, bütün bırak; çatalla iki yerinden del, yoksa patlar. {domates} domatesi ortadan ikiye böl, kesik yüzüne {tuz:0.5} tuz serp.",
+    "Telde pişir: Köfteleri telin ortasına, biberleri ve kesik yüzü üste gelen domatesleri kenarlara diz. 6 dakika pişir; köftenin üstü kızarır, yağı tepsiye damlar. Köfteleri ve biberleri maşayla çevir, 5 dakika daha pişir. Izgara çabuk yakar, son 2 dakika başından ayrılma.",
+    "Kontrol et, dinlendir: Bir köfteyi ortadan kes; içi pembe olmamalı, suyu berrak akmalı (71 °C). Pembeyse 2 dakika daha tut. Biberin kabuğu benek benek kararmış, domatesin kenarı büzülmüş olmalı. Köfteyi tabakta 2 dakika dinlendir, domatesi çatalla ezip yanına koy; suyu köftenin sosu olur."
+  ],
+  "puf": [
+    "Köfte çevirirken tele yapışıyorsa daha hazır değildir. 1 dakika bekle; altı kızarınca kendiliğinden bırakır.",
+    "Tepsideki su biterse damlayan yağ yanar, duman çıkar. Kızgın yağa su dökme, sıçrar; tepsiyi dışarı al, 2 dakika bekle, suyu sonra ekle.",
+    "Domates köfteden geç yumuşar. Köfteler olunca domatesi ızgarada 2 dakika daha bırakabilirsin.",
+    "Çiğ köfteler aralarına pişirme kâğıdı konup buzlukta 2 ay durur. Bir gece dolapta çöz, sonra aynı sürede pişir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Yulaflı tavuk çorbası",
   "ozet": "Un yerine yulafla koyulan doyurucu çorba.",
-  "sure": 35,
+  "sure": 40,
   "porsiyon": 4,
   "ogun": "corba",
+  "sekil": "tencere",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı, havucu ve kerevizi küçük doğra. Yağda orta ateşte 4 dakika çevir.",
-    "Tavuğu bütün olarak koy, 1,2 litre sıcak su ekle. Kaynayınca ateşi kıs, 15-18 dakika pişir. Üstte biriken köpüğü al.",
-    "Tavuk 74 °C olunca çıkar, iki çatalla tiftikle.",
-    "Yulafı tencereye serp, 6-7 dakika karıştırarak pişir; çorba kendiliğinden koyulur.",
-    "Tavuğu geri koy, kekik ve karabiberi ekle. Ocağı kapatıp limon suyunu kat."
+    "Sebzeyi doğra: {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {havuc} havucu soy, 1 cm'den küçük küp yap. {kereviz} kerevizin kalın kabuğunu bıçakla al, aynı boyda doğra; en sona bırak, havada kararır. Isıtıcıda su kaynat.",
+    "Sebzeyi çevir: 4 litrelik kalın tabanlı tencereyi orta ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Soğanı, havucu ve kerevizi ekle. 5 dakika, ara ara karıştırarak çevir. Soğanın kenarı şeffaflaşsın, kızarmasın; kızaran soğan çorbanın açık rengini bozar.",
+    "Tavuğu ekle: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama. Bütün olarak sebzenin üstüne koy, {su:1200} sıcak suyu dök, {tuz:7} tuzu at. Su tavuğu örtmeli. Kaynayınca çıkan köpüğü kaşıkla al. Elini sıcak, köpüklü suyla yıka.",
+    "Kısık ateşte pişir: Ateşi kıs, kapağı aralık bırak, 15–17 dakika pişir. Göğsün kalınlığı 3 cm'i geçiyorsa 20 dakikayı bulur. Su yalnız kıpırdasın. 10. dakikada tavuğu maşayla bir kez çevir.",
+    "Tavuğu kontrol et: Göğsü çıkar, en kalın yerinden kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Havuç da çatalla kolay delinmeli. Tavuğu tabakta 3 dakika beklet, sonra iki çatalla ince liflere ayır.",
+    "Yulafla koyulaştır: Tavuk dinlenirken {yulaf} yulafı tencereye bir elinle serp, öteki elinle karıştır; bir yere dökersen topaklanır. Orta-kısık ateşte 6–7 dakika, dibini sıyırarak pişir. Taneler şişip neredeyse görünmez olur, çorba kaşıktan ağır akar.",
+    "Baharatla bitir: Tavuğu geri koy, {kekik} kekiği avucunda ovarak at, {karabiber} karabiberi ekle. 2 dakika ısıt, ocağı kapat. {limon-suyu} limon suyunu kat, karıştır ve tadına bak. Çok koyuysa yarım su bardağı sıcak su ekle. Dört kâseye paylaştır, sebzeyi dipten al."
+  ],
+  "puf": [
+    "Yulaf ocak kapandıktan sonra da su çeker. Tencerede istediğinden biraz akışkan bırak.",
+    "İri taneli yulaf 10 dakika ister ve dişe gelir. İnce ezme hem çabuk pişer hem çorbayı daha pürüzsüz yapar.",
+    "Kerevizin tadını fazla bulursan küpleri daha küçük kes ve 2 dakika uzun çevir; keskinliği yumuşar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur ve lapa gibi koyulaşır. Sıcak su ekleyip karıştırarak kaynama noktasına kadar ısıt."
   ]
 }

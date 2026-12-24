@@ -1,9 +1,10 @@
 {
   "ad": "Hindi but, kök sebze",
   "ozet": "Az ilgi ister, uzun pişer.",
-  "sure": 110,
+  "sure": 140,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "hindi-but",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt. Butu kurula, hardal, biberiye, yağın yarısı ve tuzla ov.",
-    "Derin tepside 2 çay bardağı suyla, folyo kapalı 60 dakika pişir.",
-    "İri doğranmış sebzeleri kalan yağ ve tuzla karıştırıp etin çevresine koy. Folyosuz 40 dakika daha pişir.",
-    "Kemiğe yakın yer 74 derece olmalı ya da bıçakta su berrak akmalı. 10 dakika dinlendir, dilimle."
+    "Fırını ısıt: Rafı alttan ikinci sıraya koy; but büyük, üstü ızgaraya yakın kalırsa yanar. Fırını alt-üst ayarda 180 dereceye aç (fanlıda 160). 10–12 dakikada ısınır, sen bu arada eti hazırlarsın.",
+    "Budu ov: {hindi-but} kemikli hindi budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla derisini ve altını kurula. En kalın yerine 2 cm derinliğinde 4–5 çizik at. {hardal} hardalı, {biberiye} ufalanmış biberiyeyi, {zeytinyagi:7} zeytinyağını, {tuz:12} tuzu ve {karabiber:2} karabiberi karıştır. Budun her yanına, çiziklerin içine de sür. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Üstü kapalı pişir: Budu derili yanı üste gelecek biçimde derin fırın tepsisine koy. Tepsinin kenarından, etin üstüne değdirmeden {su:200} sıcak su dök. Folyoyla kenarlarını sıkıştırarak ört. 75 dakika pişir. İçeride kalan buhar hindi budunun sert liflerini yumuşatır; folyoyu açıp bakma.",
+    "Kök sebzeleri doğra: Son 15 dakikada {havuc} havucu, {kereviz} kerevizi ve {patates} patatesi soy, 3 cm'lik parçalar kes. Kerevizi en son soy, kesilince kararır. {sogan} soğanı kök ucunu bırakarak altı dilime böl. Hepsini {zeytinyagi:8} zeytinyağı ve {tuz:6} tuzla karıştır.",
+    "Sebzeyi ekle: Tepsiyi çıkar, folyoyu senden uzağa doğru aç; altından çok sıcak buhar çıkar. Sebzeyi etin çevresine, tepsinin suyuna yay. Dipte su kalmadıysa {su:100} sıcak su ekle. Isıyı 200 dereceye çıkar (fanlıda 180).",
+    "Üstü açık kızart: Tepsiyi folyosuz ver, 40 dakika pişir. 20. dakikada sebzeyi karıştır, tepsinin suyundan budun üstüne kaşıkla gezdir. Deri koyu altın rengi ve gergin, sebzenin uçları kahverengi olmalı. Deri erken kararırsa yalnız etin üstüne folyo koy.",
+    "Kontrol et: Bıçağı kemiğe yakın en kalın yere batır; çıkan su berrak olmalı, et kemikten ayrılmaya başlamalı. Termometre en az 74 °C göstermeli, 80–85 °C'de but daha yumuşak olur. Pembe su gelirse 15 dakika daha pişir. Patatese çatal direnmeden girmeli.",
+    "Dinlendir, dilimle: Budu tahtaya al, üstüne folyoyu gevşek ört, 10 dakika beklet; hemen kesersen suyu tahtaya akar. Sebze sönmüş fırında sıcak kalsın. Eti kemiğin iki yanından ayır, liflerine dik yönde 1 cm kalınlığında dilimle. Sebzeyle beş tabağa böl, tepsinin suyunu üstüne gezdir."
+  ],
+  "puf": [
+    "Hindi budu tavuk budu değildir; 74 derecede güvenlidir ama hâlâ serttir. Zamanın varsa kapalı pişirmeyi 15–20 dakika uzat, kurumaz.",
+    "Folyo ete yapışırsa deriyi söker. Araya pişirme kâğıdı koy ya da folyoyu tepsiye çadır gibi ger.",
+    "But 1 kilodan küçükse kapalı süreyi 55 dakikaya indir. İki parça hâlinde aldıysan yan yana, aralıklı koy.",
+    "Saklama: Eti kemiğinden ayırıp tepsinin suyuyla kapaklı kaba koy, dolapta 3 gün durur. Üstü örtülü, 170 derece fırında 15–20 dakika, dumanı tütene kadar ısıt."
   ]
 }

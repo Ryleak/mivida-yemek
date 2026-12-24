@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu pancar ve roka kâsesi",
   "ozet": "Çiğ pancar, ekşi elma ve cevizle tavuk.",
-  "sure": 22,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "salata",
   "alet": "tava",
@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Pancarı soyup rendenin ince tarafıyla rendele; eldiven tak, eli boyar. Elmayı kibrit çöpü gibi kes, rokayı yıkayıp kurut.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Pancarı nar ekşisiyle karıştırıp 5 dakika beklet, çiğ tadı yumuşar. Cevizi elinle iri kır.",
-    "Kâsenin yarısına roka, yarısına pancar koy; tavuğu ortaya al. Elma ve cevizi serp, yerken karıştır."
+    "Tavuğu yassılt: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Kalın yerini bıçağı yatay tutup kitap gibi aç, her yeri 1,5–2 cm kalınlıkta olsun. Kalınlık eşit olmazsa ince uç kururken kalın yer çiğ kalır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla ov: {zeytinyagi:2} zeytinyağını, {kirmizi-toz-biber} kırmızı toz biberi, {kekik} kekiği ve {tuz:1.5} tuzu bir tabakta karıştır, tavuğun iki yüzüne sür, elini sabunla yıka. Bekletmen gerekmez. Vaktin varsa üstünü örtüp dolapta 30 dakika tut, tuz içine işler.",
+    "Tavayı kızdır: 24 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi:3} zeytinyağını koy, yağ dalgalanınca tavuğu yatır. Ateşi ortada tut; daha yükseğinde toz biber yanar, etin ortası çiğ kalır.",
+    "İlk yüzü pişir, pancarı ov: Tavuğu 5–6 dakika oynatmadan pişir. Bu sırada eldiven tak, {pancar} pancarı soyup rendenin ince tarafıyla rendele. {nar-eksisi} nar ekşisi ve {tuz:0.5} tuzla ov, kâsede beklet; tavuk pişip dinlenene kadar geçen 10 dakikada yumuşar.",
+    "Çevir, yeşilliği hazırla: Kenardaki beyazlık içeri ilerleyip altı kızıl kahverengi olunca tavuğu çevir, 5–6 dakika daha pişir. O pişerken {roka} rokayı yıkayıp kâğıt havluda kurut, {elma} elmayı kabuğuyla kibrit çöpü gibi kes, {ceviz} cevizi iri kır. Çiğ tavuğun değdiği tahtayı yıkamadan kullanma.",
+    "Piştiğini kontrol et: En kalın yerini bıçakla arala. İçi bembeyaz, akan suyu berrak olmalı; termometre 74 °C göstermeli. Pembelik varsa kapağı kapat, orta ateşte 2 dakika daha pişir ve yeniden bak.",
+    "Dinlendir ve dilimle: Tavuğu temiz tahtaya al, 3 dakika beklet; hemen kesersen suyu akar, et kurur. Etin çizgilerine dik yönde 1 cm kalınlığında dilimle.",
+    "Kâseyi kur: Rokayı ve pancarı kâsenin iki yarısına koy, dilimleri ortaya yelpaze gibi diz. Tahtada biriken baharatlı suyu rokaya gezdir. Elmayı ve cevizi serp, tavuk ılıkken karıştırıp ye."
+  ],
+  "puf": [
+    "Tavuğu bütün pişirmenin nedeni sulu kalmasıdır. Küp kesersen her yanından su kaybeder, soğuk salatanın içinde daha da kuru gelir.",
+    "Baharat kararmaya başladıysa ateşi kıs, tavaya bir kaşık su at ve kapağı kapat. Buhar ortasını pişirir, dışı daha fazla yanmaz.",
+    "Tavuğu spatulayla bastırma. Çıkan cızırtı kızarma değil, etin dışarı akan suyudur.",
+    "Saklama: Pişmiş göğsü dilimlemeden, kapaklı kapta dolapta 3 gün tut. Soğuk yiyeceksen incecik dilimle, sertliği hissedilmez."
   ]
 }

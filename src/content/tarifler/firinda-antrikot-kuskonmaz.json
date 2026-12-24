@@ -1,7 +1,7 @@
 {
   "ad": "Fırın ızgarasında antrikot ve kuşkonmaz",
   "ozet": "Tek tepsi, üstten ateş.",
-  "sure": 22,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırının ızgarasını tepsiyle birlikte en yüksek ayarda 10 dakika ısıt. Eti kurula, tuz, karabiber ve sarımsak tozuyla ov.",
-    "Kuşkonmazın odunsu ucunu kır, domateslerle birlikte yağ ve tuzla karıştır.",
-    "2 santimlik antrikotu kızgın tepsiye koy, sebzeyi yanına yay. Üst rafta 4 dakika pişir.",
-    "Eti çevir, orta pişmiş için 3-4, iyi pişmiş için 6 dakika daha tut. 3 dakika dinlendir, limon suyuyla ye."
+    "Eti çıkar: {dana-antrikot} antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta beklet; buz gibi etin dışı yanarken içi çiğ kalır. Dilimler 2 cm kalınlığında olsun. Kâğıt havluyla iki yüzünü bastırarak kurula.",
+    "Tepsiyi kızdır: Kenarlı metal tepsiyi üstten ikinci rafa koy; etle üst ısıtıcı arasında 10–12 cm kalsın. Fırının ızgara ayarını (yalnız üst ısıtıcı) en yükseğe aç, 10 dakika ısıt. Izgara ayarı yoksa alt-üst 250 derecede 15 dakika ısıt. Kızgın tepsi etin altını da kızartır.",
+    "Sebzeyi hazırla: {kuskonmaz} kuşkonmazı yıka, kurula. Her dalı alt ucundan bük; kendiliğinden kırıldığı yerin altı odunsudur, at. {cherry-domates} çeri domatesleri yıka, kurula, bütün bırak. İkisini {zeytinyagi:5} zeytinyağı ve {tuz:2} tuz ile karıştır.",
+    "Eti baharatla: Tepsi ısınınca etin iki yüzüne {zeytinyagi:3} zeytinyağını sür. {tuz:4} tuz, {karabiber:1} karabiber ve {sarimsak-tozu} sarımsak tozunu serpip elinle bastır. Tuzu şimdi atmanın nedeni şu: erken atılan tuz etin yüzünü ıslatır, et kızarmaz.",
+    "İlk yüzü pişir: Tepsiyi fırın eldiveniyle çıkar, eti ortasına koy; cızırdamalı. Kuşkonmazı ve domatesi çevresine tek kat yay. Aynı rafa sür, fırının kapağını kapat, 4 dakika pişir. Etin üstü kahverengileşmeye başlar.",
+    "Çevir, tamamla: Eti maşayla çevir, sebzeyi karıştır. Ortası pembe olsun dersen 3–4 dakika, iyi pişmiş için 5–6 dakika daha tut. En kalın yeri 63 °C olmalı; termometren yoksa parmağınla bastır, et yaylanarak geri geliyorsa pembe pişmiştir, sertse iyi pişmiştir.",
+    "Dinlendir: Eti tahtaya al, 4 dakika beklet; hemen kesersen suyu tahtaya akar. Sebze bu sırada kapalı ama sönmüş fırında, tepside sıcak kalsın. Kuşkonmaz çatala batmalı ama eğilip sarkmamalı.",
+    "Dilimle, limonla: Eti lif yönüne dik, 1 cm kalınlığında dilimle. Sebzeyi tabağa al, {limon-suyu} limon suyunu gezdir. Eti yanına koy, tahtada biriken suyu üstüne dök."
+  ],
+  "puf": [
+    "Antrikotun yağı kızgın tepside duman çıkarabilir. Havalandırmayı baştan aç, kenardaki kalın yağ şeridini 1 santime kadar incelt.",
+    "Et 3 cm kalınsa her yüze 2 dakika ekle; 1,5 cm ise her yüzde 1 dakika eksilt. Süreyi ağırlık değil kalınlık belirler.",
+    "Kuşkonmaz kalem kadar inceyse tepsiye eti çevirdikten sonra koy, yoksa uçları kararır.",
+    "Saklama: Artan eti dilimlemeden kapaklı kapta dolapta 3 gün tut. İnce dilimleyip tavada dumanı tütene kadar ısıt."
   ]
 }

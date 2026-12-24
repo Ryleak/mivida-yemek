@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer tavuk köftesi",
   "ozet": "Kabaklı, sulu kalır.",
-  "sure": 18,
+  "sure": 22,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -33,9 +33,17 @@
     }
   ],
   "adimlar": [
-    "Kabağı rendele, tuzla, 2 dakika bekletip suyunu sık. Kıyma, galeta unu, kıyılmış dereotu ve sarımsak tozuyla karıştır.",
-    "Islak elle 10 yassı köfte yap, üstlerine yağ sür. Kabı köpüklü sıcak suyla yıka.",
-    "Airfryer'ı 190 derecede 3 dakika ısıt, köfteleri tek sıra diz.",
-    "6 dakika pişir, çevir, 5 dakika daha pişir. Ortası tam beyaz olmalı."
+    "Kabağın suyunu al: {kabak} kabağı yıka, soyma, rendenin iri yüzünde rendele. {tuz:1} tuzla karıştır, 2 dakika beklet; bu sırada {dereotu} dereotunu yıka, kurula, ince kıy. Kabağı avucuna al, su damlamayana kadar sık. Suyu kalan kabak köfteyi gevşetir, sepette dağılır.",
+    "Harcı karıştır: {tavuk-kiyma} tavuk kıymayı dolaptan şimdi çıkar; ısınan kıyma ele yapışır ve çabuk bozulur. Geniş kapta kıymayı, kabağı, dereotunu, {galeta-unu} galeta ununu, {sarimsak-tozu} sarımsak tozunu, {tuz:3} tuzu ve {karabiber:1} karabiberi 1 dakika yoğur. Birbirini tutunca dur; uzun yoğurulan tavuk lastik gibi olur. Bekletmen gerekmez.",
+    "Köfteleri yap: Airfryer'ı boş olarak 190 derecede çalıştırmaya başla, 3–4 dakikada ısınır. Elini soğuk suyla ıslat, harcı 8 eşit parçaya böl. Her birini yuvarla, 2 cm kalınlığında yassılaştır, ortasına parmağınla hafif bir çukur bas; pişerken ortası kabarmaz. Üstlerine ve altlarına {zeytinyagi} zeytinyağını sür. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Tek sıra diz: Köfteleri sıcak sepete, aralarında yarım santim boşlukla diz. Sığmayanları ikinci partiye kadar dolapta tut; üst üste gelen köfte yapışır, dağılır.",
+    "Pişir: 190 derecede 6 dakika pişir; üstü matlaşıp sertleşir. Altına ince bir spatula sokup nazikçe çevir, 5–6 dakika daha pişir. İki yüzü altın rengi, kenarı sert olmalı.",
+    "Kontrol et, beklet: Bir köfteyi ortadan böl; içi tümüyle beyaz olmalı, pembelik ya da jöle gibi parlak yer kalmamalı (74 °C). Yeşil noktalar kabak ve dereotudur. Çiğse 2 dakika daha tut. Tabakta 2 dakika dinlendir; suyu içinde kalır, bölünce akmaz."
+  ],
+  "puf": [
+    "Tavuk kıymanın yağı düşüktür, bu yüzden kolay kurur. Kabak içini nemli tutar; 12 dakikayı geçirme.",
+    "Harç elinde şekil almıyorsa kabak az sıkılmıştır. Kabı 10 dakika daha dolapta tut, elini sık sık ıslat.",
+    "Çevirirken yapışıyorsa altı daha kızarmamıştır. Zorlama, 1 dakika daha pişir, kendiliğinden bırakır.",
+    "Saklama: Pişen köfte kapaklı kapta dolapta 3 gün durur. Çiğ harcı bekletme, aynı gün pişir. Airfryer'da 170 derecede 4 dakikada ısınır."
   ]
 }

@@ -2,7 +2,9 @@
 import { UYGULAMA } from '../../lib/kimlik';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Taban from '../../layouts/Taban.astro';
+import { adimYaz, basligiAyir, evdenKullanilan } from '../../lib/adim';
 import { urunler } from '../../lib/katalog';
+import { evOlcusu } from '../../lib/olcu';
 import { miktarYaz } from '../../lib/tarif';
 import { yol } from '../../lib/yol';
 
@@ -14,6 +16,9 @@ interface Props {
   tarif: CollectionEntry<'tarifler'>;
 }
 const { data, id } = Astro.props.tarif;
+const yaz = (metin: string) =>
+  adimYaz(metin, { tarif: data.malzemeler, ekran: data.malzemeler, kat: 1 });
+const evden = evdenKullanilan(data);
 ---
 
 <Taban baslik={`${data.ad} | ${UYGULAMA.ad}`} aciklama={data.ozet}>
@@ -35,19 +40,38 @@ const { data, id } = Astro.props.tarif;
           {data.malzemeler.map((m) => (
             <li>
               <span>{urunler[m.urun]?.ad}</span>
-              <b>{miktarYaz(m.urun, m.miktar)}</b>
+              <span class="miktar">
+                <b>{miktarYaz(m.urun, m.miktar)}</b>
+                {evOlcusu(m.urun, m.miktar) && (
+                  <small class="soluk">{evOlcusu(m.urun, m.miktar)}</small>
+                )}
+              </span>
             </li>
           ))}
         </ul>
+        {evden.length > 0 && <p class="soluk">Ayrıca evden: {evden.join(', ')}.</p>}
       </section>
       <section class="kutu">
         <h2>Yapılış</h2>
-        <ol class="adimlar">
-          {data.adimlar.map((a) => (
-            <li>{a}</li>
+        <ol class="adimlar yapilis">
+          {data.adimlar.map(basligiAyir).map(({ baslik, metin }) => (
+            <li>
+              {baslik && <h3>{baslik}</h3>}
+              <p>{yaz(metin).map((p) => (typeof p === 'string' ? p : <b>{p.olcu}</b>))}</p>
+            </li>
           ))}
         </ol>
       </section>
+      {data.puf && (
+        <section class="kutu">
+          <h2>Püf noktaları</h2>
+          <ul class="adimlar">
+            {data.puf.map((a) => (
+              <li>{yaz(a).map((p) => (typeof p === 'string' ? p : <b>{p.olcu}</b>))}</li>
+            ))}
+          </ul>
+        </section>
+      )}
     </main>
   </div>
 </Taban>

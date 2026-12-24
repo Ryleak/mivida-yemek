@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Kuzuyu 2 santim küp kes, kurula. Kekik, yağ ve limon suyuyla karıştır, sebzeyi doğrarken beklet.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Eti ve soğanı tek sıra yay, 5 dakika pişir.",
-    "Biber ve domatesi ekle, salla, 6 dakika daha pişir.",
-    "Şimdi tuzla, 3 dakika dinlendir. Et yumuşak, kenarı kızarmış olmalı."
+    "Eti kurula: {kuzu-kusbasi} kuzu kuşbaşını dolaptan çıkar, yıkama. Parçalar 2,5 cm'lik küp olsun; irileri böl, sert beyaz zarları kes. Kâğıt havluyla her yanını kurula. Küçük küp çabuk ısındığı için tezgâhta bekletmen gerekmez.",
+    "Kekikle yağla: Bir kapta {zeytinyagi:4} zeytinyağını, {kekik} kekiği ve {karabiber:0.5} karabiberi karıştır, eti at, her yanı kaplanana kadar çevir. Tuzu şimdi atma; sebzeyi doğrarken et suyunu bırakır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi doğra: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {kirmizi-sogan} kırmızı soğanı soy, sekize böl, katlarını ayır. {biber} yeşil biberi ve {cherry-domates} cherry domatesi yıka, kurula. Biberi çekirdeğinden ayırıp 3 cm'lik parçalara böl, domatesi bütün bırak. Hepsini {zeytinyagi:2} zeytinyağıyla karıştır.",
+    "Eti ve soğanı başlat: Eti {tuz:3} tuzla karıştırıp hemen sepete tek kat yay, soğanı aralarına koy. 200 derecede 5 dakika pişir. Etin üstü grileşip köşeleri kızarmaya başlamalı.",
+    "Sebzeyi ekle: Biberi ve domatesi ekle, sepeti iki üç kez salla ki etin öteki yüzü üste gelsin. 5–6 dakika daha pişir. Domateslerin kabuğu çatlamalı, etin kenarı kahverengi olmalı.",
+    "Kontrol et: En iri et parçasını kes; ortası hafif pembe, suyu açık pembe olabilir (63 °C). İyi pişmiş seviyorsan 2 dakika daha tut, daha fazlası kuzuyu lastik gibi yapar.",
+    "Dinlendir, limonla: Hepsini tabağa al, sebzelere {tuz:1} tuz ve hepsinin üstüne {limon-suyu} limon suyu gezdir. 3 dakika beklet; et suyunu toplar, çatlayan domatesin suyu da limonla karışıp sos olur."
+  ],
+  "puf": [
+    "Kasaptan but ya da sırt tarafından kuşbaşı iste. Kol ve gerdan 11 dakikada yumuşamaz, uzun pişmek ister.",
+    "Et sepete tek kat sığmıyorsa iki seferde pişir, süreye 10 dakika ekle. Üst üste gelen et kızarmaz, kendi suyunda haşlanır ve sertleşir.",
+    "Limonu pişirmeden önce ete dökme. Asit etin yüzünü ıslatır, kızarmayı geciktirir; sonda sıkınca kuzunun yağını da hafifletir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada bir kaşık suyla 3 dakika ısıt; airfryer ikinci kez kurutur."
   ]
 }

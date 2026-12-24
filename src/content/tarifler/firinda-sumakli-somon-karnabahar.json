@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Somonu kurula, parmağını gezdirip kalan kılçıkları cımbızla çek.",
-    "Karnabaharı lokma büyüklüğünde çiçeklere ayır, yıka ve iyice kurula.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Somonu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Karnabaharı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 11 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Somonu ekle, üst üste gelmesin. 14 dakika daha pişir. Balığı çevirme, dağılır.",
-    "Çatalla bastırınca yaprak yaprak ayrılmalı. Fazla tutma, kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını yak: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Somon dolapta kalsın, karnabahar ondan 12 dakika önce girecek.",
+    "Karnabaharı ayır: {karnabahar} karnabaharı 3 cm'lik çiçeklere böl. İri çiçekleri ortadan ikiye kes; düz kesik yüz kâğıda oturur ve oradan kızarır. Yıka, süzgeçte silkele, kâğıt havluyla çiçeklerin arasını da kurula.",
+    "Karnabaharı önden pişir: Çiçekleri tepside {zeytinyagi:6} zeytinyağı ve {tuz:1.5} tuzla elinle ovarak karıştır. Kesik yüzleri altta, aralıklı diz. Isınmış fırının orta rafında 12 dakika pişir. Altları sararmaya başlar, sapları daha serttir.",
+    "Sumaklı karışımı yap: Bir kâsede {sumak:1} sumağı, {kuru-nane} kuru naneyi, {zeytinyagi:5} zeytinyağını, {limon-suyu} limon suyunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi karıştır. Naneyi avcunda ovarak at. Sumak ekşidir, bir kısmı sona kalsın.",
+    "Somonu hazırla: {somon} somonu karnabaharın bitmesine 3 dakika kala dolaptan çıkar. Yıkama, kâğıt havluyla kurula, batan kılçığı cımbızla çek. Karışımı üstüne ve yanlarına sür. Limonlu olduğu için bekletme, hemen fırına ver. Tabağı sıcak, köpüklü suyla yıka.",
+    "Balığı ekle: Tepsiyi çıkar, karnabaharı spatulayla çevirip kenarlara it. Somonu ortaya, derisi altta koy. Orta rafta 12–14 dakika daha pişir, balığı çevirme. Karnabaharın uçları kahverengi, balığın üstü mat ve bordo benekli olur.",
+    "Kontrol et, tabağa al: Somonun ortasını çatalla arala; yaprak yaprak ayrılıyor, içi mat pembeyse hazırdır (63 °C). Koyu ve parlaksa 2 dakika daha tut. Karnabaharın sapına bıçak ucu kolay girmeli. Balığı 2 dakika dinlendir, tabağa al, {sumak:1} sumağı en son balığın ve karnabaharın üstüne serp."
+  ],
+  "puf": [
+    "Sumağın hepsini fırına sokma. Uzun ısıda rengi koyulaşır, ekşiliği azalır; sona kalan yarısı tadı canlandırır.",
+    "Karnabahar pişmeden kararıyorsa çiçekler küçük kesilmiştir. Üstüne folyo ört, içeride kalan buhar sapları yumuşatsın.",
+    "Sumağın bazısı tuzludur. Parmağının ucuyla tat, tuzluysa karışımdaki tuzu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. 180 derecelik fırında ya da kapaklı tavada, dumanı tütene kadar ısıt."
   ]
 }

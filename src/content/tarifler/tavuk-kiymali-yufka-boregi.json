@@ -1,7 +1,7 @@
 {
   "ad": "Tavuk kıymalı yufka böreği",
   "ozet": "Tavada, dört porsiyon.",
-  "sure": 30,
+  "sure": 42,
   "porsiyon": 4,
   "ogun": "ana",
   "alet": "tava",
@@ -45,9 +45,20 @@
     }
   ],
   "adimlar": [
-    "Tavada yağın üçte biriyle soğanı 3 dakika çevir, tavuk kıymayı ekle, 6 dakika ezerek pişir; pembe kalmasın. Maydanoz, karabiber ve tuz kat.",
-    "Süt, yumurta ve kalan yağı çırp. Yufkaları tava boyunda parçala.",
-    "Yapışmaz tavaya yufkanın yarısını kat kat, araya sütlü karışımı sürerek ser. Harcı ve kaşarı yay, kalanla kapat.",
-    "Kısık ateşte kapağı kapalı 8 dakika pişir, tabakla çevir, 7 dakika daha pişir. İki yüzü de altın rengi olmalı."
+    "Malzemeyi doğra: {sogan} soğanı soy, yarım santimden küçük küpler doğra. {maydanoz} maydanozu yıka, kurula, kalın saplarını atıp ince kıy. {kasar} kaşar peynirini rendele. Yufkayı paketinden çıkarma; açıkta 5 dakikada kurur ve kırılır.",
+    "Harcı kavur: 28 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. {zeytinyagi:5} zeytinyağında soğanı 3 dakika çevir. {tavuk-kiyma} tavuk kıymayı dolaptan çıkarıp ekle, orta-yüksek ateşte 7 dakika ezerek pişir. Pembe yer kalmamalı (74 °C), dipteki su bitmeli; sulu harç yufkayı hamurlaştırır. Elini sıcak, köpüklü suyla yıka.",
+    "Tatlandır, ılıt: Ocağı kapat. {karabiber} karabiberi, {tuz:4} tuzu ve maydanozu karıştır. Harcı geniş bir tabağa yay, buharı çıksın. Tavayı kâğıt havluyla sil ve ocaktan al; yufka ılık tavaya serilecek.",
+    "Sosu çırp: Kıyma pişerken bir kasede {sut} sütü, {yumurta} yumurtayı ve {zeytinyagi:12} zeytinyağını çatalla 1 dakika çırp. Yumurtanın beyazı iplik iplik kalmasın. Bu sos yufkanın içini yumuşatır, katları birbirine tutturur.",
+    "Alt katları ser: Tavaya {zeytinyagi:4} zeytinyağını sür. {yufka} yufkayı paketinden çıkar, yaklaşık iki yaprak gelir. Birini, kenarları tavadan sarkacak biçimde ser. Ötekini elinle ikiye yırt; yarısını tabana buruşturarak yay. Sosun üçte birini kaşıkla her yerine gezdir.",
+    "Doldur ve kapat: Harcı kenardan 1 cm içeride eşit yay, kaşarı üstüne serp. Yufkanın kalan yarısını buruşturup ört, artan sosun yarısını dök. Sarkan kenarları içe katla, son kalan sosu üstüne ve kenarlara sür. Kuru yer kalmasın, sossuz yufka sert olur.",
+    "İlk yüzü pişir: Tavayı en küçük gözde kısık ateşe koy, kapağı kapat, 10–12 dakika pişir. Spatulayla kenarını kaldırıp altına bak; her yanı altın rengi olmalı. 6. dakikada kararıyorsa ateş yüksektir, kıs ve tavayı çevirerek oynat.",
+    "Çevir ve bitir: Tavanın üstüne ondan geniş, düz bir tabak kapat. Fırın eldiveniyle ikisini birlikte tut, tek harekette ters çevir. Tavaya {zeytinyagi:4} zeytinyağını sür, böreği kaydırarak geri koy. Kapağı açık, kısık ateşte 8–9 dakika pişir; açık kapak yüzünü çıtır tutar.",
+    "Dinlendir, dilimle: Ortasına bıçak batır; ıslak, akışkan sos çıkmamalı. Çıkıyorsa kapağı kapatıp 3 dakika daha tut. Böreği tahtaya kaydır, 3 dakika beklet ki kaşar toparlansın ve harç dağılmasın. Dörde böl, çıtır yüzü üstte kalacak biçimde tabağa al."
+  ],
+  "puf": [
+    "Ateşi yükseltip süreyi kısaltma. Dışı 5 dakikada kızarır ama ortadaki sütlü yufka ve yumurta çiğ kalır.",
+    "Çevirirken yırtıldıysa parçayı yerine bastır; yumurtalı sos ikinci yüz pişerken yeniden yapıştırır.",
+    "Tavan 28 cm'den darsa börek kalınlaşır. İlk yüze 4–5 dakika ekle, ateşi yükseltme.",
+    "Saklama: 2 saat içinde dolaba koy, 2 gün içinde ye. Yağsız tavada, kısık ateşte, kapağı kapalı, ortası da dumanı tütene kadar ısıt."
   ]
 }

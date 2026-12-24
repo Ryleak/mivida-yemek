@@ -25,11 +25,17 @@
     }
   ],
   "adimlar": [
-    "Fırını 180 dereceye ısıt, küçük fırın kabını yağla.",
-    "Ispanağı çözdür, avucunla suyunu iyice sık; su kalırsa omlet sulanır.",
-    "Yumurtaları tuz ve karabiberle çırp.",
-    "Loru, ıspanağı ve rendelenmiş kaşarın yarısını ekle, çatalla karıştır.",
-    "Kaba dök, kalan kaşarı serp.",
-    "24 dakika pişir. Ortası sallanmıyor, bıçak temiz çıkıyorsa hazır. 5 dakika dinlendir, dilimle."
+    "Fırını ve kabı hazırla: Fırını alt-üst ayarda 190 dereceye ısıt (fanlıda 170), teli orta rafa tak. 24 cm'lik fırın kabının içine pişirme kâğıdı ser, kâğıt kenarlardan 3 cm yukarı çıksın. Tarifte yağ yok; kâğıtsız kapta yumurta dibe yapışır. Kâğıdı ıslatıp sıkarsan kabın şeklini kolay alır.",
+    "Ispanağın suyunu çıkar: {donuk-ispanak} donuk ıspanağı süzgece koy, üstüne kaynar su dök; 2 dakikada çözülür. Eline alacak kadar soğuyunca avuç avuç sık, damla gelmeyene kadar sürdür. İçinde su kalırsa omletin altı ıslak kalır. Sıktığın topu bıçakla birkaç kez kıy.",
+    "Yumurtayı çırp: {yumurta} yumurtayı derin bir kâseye kır. {tuz:3} tuz ve {karabiber:1} karabiber at. Çatalla yarım dakika, sarısı ile beyazı tek renk olana kadar çırp. Köpürtme; içine giren hava omleti fırında şişirir, çıkınca çökertir.",
+    "Harcı karıştır: {lor} loru yumurtanın içine ufala. Ispanağı parmaklarınla tel tel ayırarak ekle, yoksa bir yerde topak kalır. {kasar:15} kaşarı rendeleyip kat, çatalla 8–10 kez çevir. Lor 1 cm'lik parçalar hâlinde kalabilir.",
+    "Fırına ver: Karışımı kaba dök, üstünü kaşıkla düzelt; kalınlığı 1,5 cm kadar olur. {kasar:15} kaşarı üstüne rendele. Orta rafta 17–19 dakika pişir. Kabın daha küçükse karışım kalın durur, 5–6 dakika fazla ister.",
+    "Piştiğine bak: Kabı hafifçe salla. Kenarı kabarmış ve sararmış olmalı, ortası dalgalanmamalı. Tam ortaya bıçak batır; üstünde akışkan yumurta yoksa içi pişmiştir (71 °C). Lorun nemi bıçağı ıslatabilir, o sorun değil. Yumurta akıyorsa 3 dakika daha tut.",
+    "Dinlendir, dilimle: Kabı ocağın üstüne al, 3 dakika beklet; hemen kesersen lor dağılır. Kâğıdın kenarlarından tutup omleti tahtaya geçir, dörde böl, kişi başı iki dilim koy."
+  ],
+  "puf": [
+    "En sık hata ıspanağı az sıkmaktır. Kestiğinde altında su görürsen kabı alt rafa indir, 4–5 dakika daha tut; su uçar.",
+    "Yumurta fazla pişince sertleşir ve kendi suyunu bırakır. Ortası hafif titriyor ama akmıyorsa çıkar; dinlenirken toparlanır.",
+    "Soğuk da yenir. En geç 2 saat içinde kapaklı kapta dolaba koy, 2 gün içinde bitir. Isıtırken ortasının da dumanı tütsün."
   ]
 }

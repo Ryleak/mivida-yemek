@@ -1,9 +1,10 @@
 {
   "ad": "Kaşarlı tost",
   "ozet": "Çıtır ve sade.",
-  "sure": 8,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "tam-bugday-ekmegi",
@@ -19,9 +20,18 @@
     }
   ],
   "adimlar": [
-    "Kaşarı ince dilimle ya da rendele, domatesi ince dilimle, kâğıt havluyla suyunu al; ıslak domates ekmeği yumuşatır.",
-    "Bir ekmeğe kaşarın yarısı, domates ve kalan kaşarı diz; peynir iki yandan ekmeğe yapışır, tost dağılmaz.",
-    "Öbür ekmeği kapat.",
-    "Tost makinesini ısıt, 3-4 dakika, dışı kızarıp peynir eriyene kadar pişir. Tavada yapıyorsan üstüne ağır bir tencere koy, her yüzü 2-3 dakika."
+    "Domatesi kurut: {domates} domatesi yıka, 3 mm kalınlığında yuvarlak dilimle. Dilimleri iki kat kâğıt havlunun arasına yatır, üstten avucunla hafifçe bastır, tost kurulana kadar orada bırak. Domatesin suyu içeride kalırsa ekmeğin ortası hamurlaşır.",
+    "Tavayı ısıt: 24 cm'lik kapaklı yapışmaz tavayı boşken orta-kısık ateşte 2 dakika ısıt. Yağ koyma; kaşar eriyince kendi yağını verir. Bir damla su yavaşça cızırdıyorsa hazırdır. Tost makinen varsa tavanın yerine onu orta ısıda çalıştır, hazır ışığını bekle.",
+    "Kaşarı kes: Tava ısınırken {kasar} kaşarı 2 mm'lik dilimlere kes ya da rendenin iri yüzünden geçir, ikiye ayır. Kalın dilim ekmek kızarana kadar erimez. Tuz koyma, kaşarın tuzu yeter.",
+    "Tostu kur: {tam-bugday-ekmegi} tam buğday ekmeğinin bir dilimine kaşarın yarısını yay, kenardan yarım santim boş bırak; eriyen peynir oraya yayılır. Domatesleri üst üste bindirmeden diz. Kalan kaşarı domatesin üstüne koy, öteki dilimi kapat. Domates iki kat peynirin arasında kalınca suyu ekmeğe geçmez.",
+    "İlk yüzü kızart: Tostu tavaya koy, spatulayla 5 saniye bastır, kapağı kapat. Orta-kısık ateşte 3 dakika tut; kapağın altında toplanan sıcaklık kaşarı eritir. Bir köşesini kaldırıp bak: altı altın kahverengi olmalı. Soluksa 1 dakika daha bekle.",
+    "Öteki yüzü kızart: Spatulayı tostun altına sok, üstünü parmağınla tut, tek harekette çevir. Kapağı açık bırak, 2–3 dakika kızart; buhar uçar, kabuk çıtır kalır. Kaşar kenardan sızıp uzuyorsa içi de tamamdır. Tost makinesinde çevirmek gerekmez, kapağı kapalı toplam 4–5 dakika yeter.",
+    "Beklet ve kes: Tostu tahtaya al, 1 dakika beklet. Hemen kesersen akışkan kaşar domatesi de alıp dışarı kayar; beklerken tutunur. Tırtıklı bıçakla, bastırmadan testere gibi çekerek çapraz ikiye böl. Tabağa kesik yüzleri yukarı bakacak biçimde koy, sıcakken ye."
+  ],
+  "puf": [
+    "Ekmek kızardı ama kaşar erimediyse ateşi yükseltme. Ocağı kapat, tavanın kapağını ört, tostu 1–2 dakika daha içeride tut; kalan sıcaklık peyniri eritir.",
+    "Kenardan tavaya akan kaşarı hemen kazıma. 1 dakika bekle, altı kızarıp gevrekleşir ve spatulayla tek parça kalkar.",
+    "Kaşarı dolaptan çıkar çıkmaz kes. Ilıyan kaşar bıçağa yapışır, dilimler kalın ve eğri olur.",
+    "Tostu akşamdan kurup bekletme, domates ekmeği ıslatır. Pişmiş tost yumuşadıysa kuru tavada, orta-kısık ateşte her yüzünü 1 dakika tut."
   ]
 }

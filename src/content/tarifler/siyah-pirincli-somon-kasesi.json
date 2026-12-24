@@ -1,9 +1,10 @@
 {
   "ad": "Siyah pirinçli somon kâsesi",
-  "ozet": "Pirinci önceden haşla, gerisi on dakika.",
-  "sure": 40,
+  "ozet": "Siyah pirinç haşlanırken somon tavada pişer.",
+  "sure": 45,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tencere",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -32,11 +33,18 @@
     }
   ],
   "adimlar": [
-    "Siyah pirinci yıka; vaktin varsa 2 saat suda beklet, süresi kısalır.",
-    "Üç katı suyla 30-35 dakika, yumuşayana kadar haşla, süz.",
-    "Son 10 dakikada somonu kurula, soya sosunun yarısıyla ov.",
-    "Yapışmaz tavada derili yüzünden başlayıp 5 dakika, çevirip 3 dakika pişir; çatalla ayrılmalı.",
-    "Salatalığı ve avokadoyu dilimle.",
-    "Kâseye diz, kalan soyayı gezdir, susam serp."
+    "Pirinci yıka: {siyah-pirinc} siyah pirinci süzgeçte soğuk suda yıka. Su mor akar ve bir türlü berraklaşmaz, bu onun kendi rengidir; iki kez çalkalamak yeter. Önceden ıslatmak şart değil. Vaktin varsa 2 saat suda beklet, pişmesi 10 dakika kısalır.",
+    "Pirinci haşla: {su:600} suyu ısıtıcıda kaynatıp küçük tencereye al, {tuz:2} tuz ve pirinci ekle. Kaynayınca kapağı 1 cm aralık bırak, kısık-orta ateşte 33–35 dakika pişir. Bol suda piştiği için dibi tutmaz. Su pirincin üstünden eksilirse yarım çay bardağı sıcak su kat.",
+    "Süz ve demle: Bir taneyi ısır; kabuğu hafif diri, ortası yumuşak olmalı. Sert çekirdek varsa 5 dakika daha tut. Süz, boş tencereye geri koy, kapağını kapat, ateşsiz 5 dakika beklet. Fazla nem uçar, taneler ayrılır.",
+    "Susamı kavur: Pirincin bitmesine 10 dakika kala 24 cm'lik yapışmaz tavayı orta ateşte ısıt. {susam} susamı kuru tavaya koy, 1–2 dakika sallayarak, saman rengi alana kadar çevir ve hemen kâseye boşalt; tavada kalırsa yanar.",
+    "Somonu derisinden pişir: {somon} somonu dolaptan şimdi çıkar, yıkama, kâğıt havluyla iki yüzünü kurula. Aynı tavaya derisi altta koy, yağ gerekmez; somon kendi yağını bırakır. İlk 30 saniye spatulayla hafif bastır ki deri kıvrılmasın. Orta ateşte 5 dakika oynatma; rengi alttan yukarı doğru açılır.",
+    "Çevir ve sosla: Somonu çevir, 2 dakika pişir. {soya-sosu:6} soya sosunu tavaya dök, 30 saniyede koyulaşır; kaşıkla balığın üstüne gezdir. Çatalla bastır, yaprak yaprak ayrılıp ortası mat olmalı (63 °C). Ortası hâlâ koyu ve saydamsa 1 dakika daha tut. Tabağa al, 2 dakika dinlendir.",
+    "Sebzeyi dilimle: Balık pişerken {salatalik} salatalığı yıkayıp 3 milim kalınlığında yuvarlak kes. {avokado} avokadoyu en sona bırak, kesilince kararır; yarım santim kalınlığında dilimle.",
+    "Kâseyi kur: Derin kâsenin dibine sıcak pirinci yay. Somonu derisinden kaldırıp iri parçalara böl, üstüne koy. Salatalığı ve avokadoyu yanlarına diz. {soya-sosu:6} soya sosunu pirincin ve sebzenin üstüne gezdir, susamı serp. Soya tuzludur, ayrıca tuz atma."
+  ],
+  "puf": [
+    "Pirinci üç dört kişilik haşla, tabağa yayıp çabuk soğut, 1 saat içinde kapaklı kapta dolaba koy; 2 gün durur. O gün kâse 15 dakikada kurulur; pirinci bir kaşık suyla dumanı tütene kadar ısıt.",
+    "Soyayı baştan sürme. Beş dakika tavada kalan soya sosu yanar, acı bir kabuk bırakır.",
+    "Mor su tezgâhı ve bezi boyar. Pirinci lavabonun içinde süz, sıçrayanı hemen sil."
   ]
 }

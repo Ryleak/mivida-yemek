@@ -19,6 +19,15 @@ export const ALETLER = {
 export type Alet = keyof typeof ALETLER;
 export const aletSemasi = z.enum(Object.keys(ALETLER) as [Alet, ...Alet[]]);
 
+export const SEKILLER = {
+  airfryer: ALETLER.airfryer,
+  firin: ALETLER.firin,
+  tava: 'Tava',
+  tencere: 'Tencere',
+  ocaksiz: ALETLER.ocaksiz,
+} as const;
+export type Sekil = keyof typeof SEKILLER;
+
 export const tarifSemasi = z.strictObject({
   ad: z.string().min(1),
   ozet: z.string().min(1),
@@ -38,7 +47,12 @@ export const tarifSemasi = z.strictObject({
       }),
     )
     .min(1),
+  /** Birden çok kapla pişenin asıl piştiği yer; süzgeçte buna bakılır. */
+  sekil: z.enum(Object.keys(SEKILLER) as [Sekil, ...Sekil[]]).optional(),
+  /** "Başlık: anlatım". Miktar `{urun:gram}` ile yazılır → docs/tarif-yazimi.md */
   adimlar: z.array(z.string().min(1)).min(1),
+  /** Sık yapılan hata, nedeni, saklama. */
+  puf: z.array(z.string().min(1)).optional(),
 });
 
 export type Tarif = z.infer<typeof tarifSemasi>;

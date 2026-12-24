@@ -53,7 +53,8 @@ describe('yemediklerim', () => {
     ];
     const kacak = site.flatMap((t) =>
       kelimeler.flatMap(([metin, urun]) =>
-        metin.test(t.adimlar.join(' ')) && !t.malzemeler.some((m) => m.urun && urun.test(m.urun))
+        metin.test([...t.adimlar, ...(t.puf ?? [])].join(' ')) &&
+        !t.malzemeler.some((m) => m.urun && urun.test(m.urun))
           ? [`${t.id}: ${metin.source}`]
           : [],
       ),

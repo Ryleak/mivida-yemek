@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,9 +25,17 @@
     }
   ],
   "adimlar": [
-    "Yoğurdu ve loru blenderda bir dakika çek. Lor taneleri tamamen kaybolmalı.",
-    "Naneyi ekle, birkaç saniye daha karıştır. Soğuk içmek istersen iki buz at.",
-    "Bardağa dök, soğuk maden suyunu yavaşça ekle. Blenderda ekleme, gazı kaçar ve taşar.",
-    "Kaşıkla bir kez çevirip hemen iç. Lor ve maden suyu tuzludur, ayrıca tuz atmadan tadına bak."
+    "Malzemeyi soğuk tut: {maden-suyu} maden suyunu en az 2 saat önce dolaba koymuş ol. Ilık maden suyu açılınca taşar, gazını da çabuk bırakır. Yoğurdu ve loru kullanacağın an dolaptan çıkar.",
+    "Yoğurtla loru çek: {yogurt} yoğurdu blendera, {lor} loru üstüne koy. Kapağı kapat, yüksek devirde 1 dakika çalıştır. Durdur, kenara sıçrayan taneleri kaşıkla sıyır, 20–30 saniye daha çek. Lor tanesi kalmamalı, karışım koyu ve parlak akmalı.",
+    "Naneyi kat: {kuru-nane} kuru naneyi parmaklarının arasında ovarak ekle. Lorun tuzsuzsa {tuz:0.5} tuzu da at, tuzluysa atma. Yalnız 5 saniye çalıştır; uzun çekilen nane toz olur, ayranı acılaştırır.",
+    "Bardağa al: Karışımı en az iki su bardağı alan uzun bir bardağa dök. Bardağın üstte üçte biri boş kalmalı, köpük o boşluğa yükselecek.",
+    "Maden suyunu ekle: Bardağı hafif yana eğ, maden suyunu kenarından yavaşça ve iki seferde dök. İlkinden sonra 10 saniye bekle, köpük insin. Blenderda ekleme; gazı kaçar, kapağı açınca da taşar.",
+    "Bir kez çevir, iç: Uzun saplı kaşığı dibe indir, alttan yukarı bir iki kez çevir. Üstte bir parmak köpük durmalı. Tadına bak ve hemen iç; 5 dakika sonra gazı söner, düz ayrana döner."
+  ],
+  "puf": [
+    "Maden sularının tuzu birbirinden çok farklıdır. Etiketinde sodyumu yüksek yazan bir markayla yapıyorsan tuzu hiç koyma, içerken ayarla.",
+    "Lor pütürlü kaldıysa önce loru yoğurdun yarısıyla koyu bir macun yap, sonra kalanını ekle. Koyu karışımda bıçak taneleri daha iyi yakalar.",
+    "Blenderın yoksa loru tel süzgeçten kaşıkla bastırarak geçir, yoğurtla 2 dakika çırp. Azıcık pütürü kalır ama rahat içilir.",
+    "Saklama: Yoğurtlu lorlu karışım kapaklı kapta dolapta 1 gün durur. Maden suyunu içeceğin an kat."
   ]
 }

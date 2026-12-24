@@ -4,6 +4,7 @@
   "sure": 8,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "yumurta",
@@ -15,10 +16,17 @@
     }
   ],
   "adimlar": [
-    "Yumurtaları bir tutam tuzla çatalla 30 saniye, köpürene kadar çırp.",
-    "Tavada tereyağını kısık ateşte erit; köpürünce ve kararmadan karışımı dök.",
-    "Kenarları katılaştıkça spatulayla ortaya çek, akan kısmı boşluğa yay.",
-    "Kapağı kapat, 2-3 dakika, üstü tamamen katılaşana kadar tut.",
-    "İkiye katla, tabağa kaydır."
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kâseye kır, kabuk düştüyse büyük bir kabuk parçasıyla al. {tuz:1} tuz ve {karabiber:0.5} karabiber ekle. Çatalla 30 saniye, kâsenin dibine değerek çırp; kaldırınca çataldan beyaz iplik sarkmasın. Sonra elini sabunla yıka.",
+    "Tavayı ısıt: 22–24 cm'lik yapışmaz tavayı boşken orta-kısık ateşte 1 dakika ısıt. Küçük tava omleti kalın ve yumuşak tutar; 28 cm'lik tavada incelir, kurur. Kapağını ve servis tabağını şimdi yanına al, iş hızlı ilerler.",
+    "Tereyağını erit: {tereyagi} tereyağını koy, tavayı eğerek tabana ve kenara yay. Önce köpürür; köpük sönmeye başladığı an yumurtanın sırasıdır. Rengi kahverengiye döndüyse tava çok sıcaktır; yağı sil, tavayı 1 dakika soğutup yeniden başla.",
+    "Yumurtayı dök: Yumurtayı ortaya dök, 15 saniye dokunma. Kenarı beyazlaşınca spatulayla kenardan ortaya çek, tavayı o yana eğ; akışkan yumurta açılan boşluğa dolsun. Tavanın çevresini böyle dolaş, 1 dakika sürer. Ortada yumuşak kıvrımlar birikecek.",
+    "Kapakla pişir: Üstte akacak kadar yumurta kalmayınca kıvrımları düzle, ateşi kısığa indir, kapağı kapat. 2 dakika tut. Üst yüz parlaklığını yitirip mat görünmeli; tavayı sallayınca omlet tek parça kaymalı. Islak yer varsa yarım dakika daha kapalı kalsın.",
+    "Katla, tabağa kaydır: Spatulayı bir yanın altına sok, omleti ikiye katla. Tavayı tabağa dayayıp eğ, omlet kendiliğinden kayar. Tavada bırakma; sıcak tava ocak kapalıyken de pişirmeyi sürdürür. Hemen ye, bekleyen omlet sertleşir."
+  ],
+  "puf": [
+    "Omletin altı kahverengi olmamalı, açık sarı kalmalı. Kahverengi oluyorsa bir dahaki sefere ateşi bir kademe kıs; kuru ve kokulu omletin nedeni hep yüksek ateştir.",
+    "Yumurtayı çırpıp bekletme, tuz onu sulandırır. Tava ısınırken çırpman yeter.",
+    "Katlarken yırtıldıysa üzerinde durma. Yırtığı alta getirecek biçimde tabağa çevir, görünmez.",
+    "Omlet yapıştıysa ocağı kapat, kapağı kapalı 1 dakika beklet. Buhar altını gevşetir, spatula zorlamadan girer."
   ]
 }

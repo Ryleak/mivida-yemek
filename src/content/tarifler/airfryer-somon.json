@@ -4,6 +4,8 @@
   "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
+  "alet": "airfryer",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "somon",
@@ -23,12 +25,18 @@
     }
   ],
   "adimlar": [
-    "Soya sosu ve balı bir kasede karıştır.",
-    "Somonu kâğıt havluyla kurula, sosun yarısını sür, 10 dakika beklet.",
-    "Airfryer'ı 190 derecede ısıt. Hazneye pişirme kâğıdı ser, somonu derisi altta koy; bal yapışır.",
-    "9-11 dakika pişir; 5. dakikada kalan sosu sür.",
-    "Çatalla kolayca ayrılıyorsa hazır. Susam serp, pilav ya da salatayla ye."
+    "Sosu karıştır: Airfryer'ı boş olarak 190 derecede 4 dakika çalıştır. Bu sırada {soya-sosu} soya sosunu ve {bal} balı küçük bir kâsede, bal dipte kalmayana kadar karıştır. Sosun yarısını başka bir kâseye ayır; o yarı çiğ balığa değmeyecek, sona kalacak.",
+    "Somonu hazırla: {somon} somonu dolaptan pişireceğin an çıkar, yıkama. İki eş parça değilse böl. Kâğıt havluyla her yanını kurula; ıslak balıkta sos akıp gider. Parmağını kalın yerinde gezdir, kılçık varsa cımbızla çek. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İlk katı sür: Sosun birinci yarısını somonun üstüne ve yanlarına kaşıkla sür. Tuz ekleme, soya sosu yetecek kadar tuzludur. Bekletme gerekmez; vaktin varsa üstü kapalı olarak dolapta 15 dakika tut, tadı biraz daha içine işler.",
+    "Sepete koy: Isınan sepete somondan biraz geniş bir parça pişirme kâğıdı ser, parçaları üstüne derisi altta, aralarında iki parmak boşlukla koy. Bal akıp yanınca sepetten zor çıkar, kâğıt bunu önler. 190 derecede 6 dakika pişir.",
+    "İkinci katı sür: Sepeti çek, ayırdığın temiz sosu somonların üstüne yay. 4–5 dakika daha pişir. Üstü parlak, kenarları koyu kahverengi olmalı. Kararmaya başladıysa ısıyı 175 dereceye indir.",
+    "Kontrol et: En kalın yere çatal batırıp hafifçe çevir; yaprak yaprak ayrılmalı, ortası mat pembe olmalı (63 °C). Cam gibi parlak kaldıysa 1–2 dakika daha pişir. 3 santimden kalın parçada bu ek süreye baştan hazır ol.",
+    "Susamla bitir: Somonu geniş spatulayla tabağa al, üstü yapışkanken {susam} susamı serp. 2 dakika beklet; suyu etin içinde kalır, sos üstünde koyulaşır. Kâğıtta biriken koyu sosu yanmadıysa üstüne gezdir."
   ],
-  "alet": "airfryer",
-  "bulasik": 1
+  "puf": [
+    "Bal 190 derecede hızlı kararır. Sosu iki kata bölmek hem yanmayı önler hem üstte parlak bir kat bırakır. Bir yaşından küçük bebeğe ballı yemek verilmez.",
+    "Kâğıdı somonla birlikte koy, cihaz ısınırken değil. Boş kâğıt fanla havalanıp ısıtıcıya yapışır.",
+    "Beyaz pıhtılar çıktıysa somon fazla hızlı ısınmıştır. Yenir; bir dahaki sefere 180 derecede 2 dakika uzun pişir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Soğuk da güzeldir; ısıtacaksan 160 derecede 5 dakika, dumanı tütene kadar tut."
+  ]
 }

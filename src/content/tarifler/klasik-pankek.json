@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "un",
@@ -27,10 +28,18 @@
     }
   ],
   "adimlar": [
-    "Un, kabartma tozu, şeker ve bir tutam tuzu bir kapta karıştır.",
-    "Başka kapta süt ve yumurtayı çırp, una ekle. Topaklar kalsa da fazla karıştırma; pankek sertleşir.",
-    "10 dakika dinlendir; hamur kabarcıklanır.",
-    "Yapışmaz tavayı orta-kısık ateşte ısıt. Kepçeyle küçük daireler dök.",
-    "Üstü kabarcıklanıp kenarları matlaşınca, 2 dakika, çevir; öbür yüzünü 1 dakika pişir."
+    "Kuruları karıştır: {un} unu geniş bir kâseye ele ya da topaklarını çatalla ez. {kabartma-tozu} kabartma tozunu, {seker} şekeri ve {tuz:1} tuz ekle, çırpma teliyle 20 saniye karıştır. Kabartma tozu bir yerde toplanırsa pankek orada acı olur, başka yerde kabarmaz.",
+    "Islakları çırp: Başka bir kapta {yumurta} yumurtayı çatalla çırp, akı ve sarısı ayrı görünmesin. {sut} sütü ekle, 15 saniye daha çırp. Süt dolaptan yeni çıktıysa sorun değil, hamur beklerken ılınır.",
+    "Hamuru birleştir: Sütlü karışımı unun ortasına bir seferde dök. Spatulayla dipten yukarı 10–15 kez karıştır ve kuru un görünmeyince dur. Küçük topaklar kalacak, onlar pişerken kaybolur. Pürüzsüz olana kadar çırparsan hamur uzar, pankek lastik gibi olur.",
+    "Dinlendir: Hamuru tezgâhta, üstü açık 5 dakika beklet; un sütü çeker, yüzeyde küçük kabarcıklar belirir. Kaşıktan kalın bir şerit hâlinde akmalı. Su gibi akıyorsa 3 dakika daha beklet, kaşıkta takılıp kalıyorsa {su:15} su ekleyip iki kez çevir.",
+    "Tavayı ısıt: Hamur dinlenirken 28 cm'lik yapışmaz tavayı boşken orta-kısık ateşte 2 dakika ısıt. Yağ koyma; yağsız yapışmaz tavada yüzey lekesiz ve düz kızarır. Bir damla su yavaşça cızırdayıp kayıyorsa hazırdır. Su anında patlıyorsa tava fazla sıcaktır, ateşten çekip yarım dakika bekle.",
+    "İlk yüzü pişir: Küçük bir kepçeyle hamurdan al, 10 cm çapında üç yuvarlak dök, aralarında 2 cm bırak. Hamuru yayma, kendi yayılır. 2 dakika dokunma. Üstünde çıkan kabarcıklar patlayıp deliği açık kalıyor ve kenarı matlaşıyorsa çevirme vaktidir.",
+    "Çevir ve bitir: Spatulayı tamamen altına sok, tek hareketle çevir. Üstüne bastırma, havası kaçar. 1–1,5 dakika daha pişir; ortasına dokununca geri yaylanmalı. Tabağa al, üstünü temiz bezle ört. Kalan hamurla ikinci partiyi yap; tava ısındığı için ateşi bir kademe kıs. Pankekleri iki tabağa üçer tane, üst üste koy."
+  ],
+  "puf": [
+    "İlk pankek deneme sayılır. Altı 1 dakikada kahverengi olduysa ateş yüksek, 3 dakikada hâlâ soluksa düşüktür; ayarını buna göre değiştir.",
+    "Kabarcık çıkmadan çevirme. Ortası akışkan kalan pankek çevrilince yanlara dağılır ve içi hamur kokar.",
+    "Hamuru yarım saatten uzun bekletme. Kabartma tozunun gücü tükenir, pankek yassı ve sıkı olur.",
+    "Artanı soğuyunca kapaklı kapta dolaba koy, 2 gün içinde ye. Yağsız tavada kısık ateşte her yüzünü 1 dakika ısıt."
   ]
 }

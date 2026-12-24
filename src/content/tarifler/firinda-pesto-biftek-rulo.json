@@ -1,7 +1,7 @@
 {
   "ad": "Peynirli biftek rulo",
   "ozet": "İnce biftek, içinden peynir akar.",
-  "sure": 28,
+  "sure": 35,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "firin",
@@ -33,9 +33,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Biftekleri streç altında yarım santimden ince döv.",
-    "Yıkanıp kurulanmış ıspanağı, pestoyu ve dil peynirini etlerin üstüne yay. Pesto tuzludur, tuzu az at.",
-    "Sıkıca sar, açık ucu alta gelsin ya da kürdanla tuttur. Üstüne yağ sür, domateslerle tepsiye diz.",
-    "15-17 dakika pişir. Et boz renge dönsün, ortası çiğ kalmasın. Kürdanları çıkar, 3 dakika bekletip dilimle."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya koy. 10–12 dakikada ısınır; ruloları bu sürede sararsın.",
+    "Ispanağı yıka, kurula: {ispanak} ıspanağın sapını kes, yaprakları bol suya batırıp çıkar; su temiz kalana kadar 2–3 kez yinele. Kâğıt havlu arasında bastırarak kurula. Islak yaprak rulonun içinde buhar yapar, peyniri dışarı iter.",
+    "Eti incelt: {biftek} bifteği dolaptan şimdi çıkar; ince döveceğin için önceden bekletmene gerek yok. Kurula, 4 dilime ayır. Her dilimi iki pişirme kâğıdı arasına koy, merdane ya da küçük bir tencerenin dibiyle ortadan kenara doğru vur. Yarım santimden ince olsun ama delinmesin.",
+    "İçini doldur: {dil-peyniri} dil peynirini parmak uzunluğunda 4 çubuk yap. Etleri aç, üstüne {tuz:2} tuz ve {karabiber:1} karabiber serp. {pesto} pestoyu paylaştırıp sür, çevrede 1 cm boş bırak. Ispanağı yay, peyniri kısa kenarın yanına koy. Pesto ve peynir tuzludur, tuzu artırma.",
+    "Sıkıca sar: Uzun kenarları 1 cm içe katla; peynir yandan akamaz. Peynirli uçtan başlayıp sıkıca yuvarla, açık ucu kürdanla tuttur. Tahtayı, merdaneyi ve elini sıcak, köpüklü suyla yıka.",
+    "Tepsiye diz: Kenarlı tepsiye pişirme kâğıdı ser. Ruloları kürdanlı ucu alta gelecek biçimde aralıklı koy, üstlerine {zeytinyagi:3} zeytinyağını sür. {cherry-domates} çeri domatesleri yıka, kurula, {zeytinyagi:3} zeytinyağı ile karıştırıp çevrelerine tek kat yay.",
+    "Pişir: Orta rafta 15–17 dakika pişir, çevirmen gerekmez. Etin üstü kahverengileşir, domatesler çatlar, uçlardan bir iki damla peynir sızar. Çok sızıyorsa pişmesi bitmek üzeredir, hemen kontrol et.",
+    "Kontrol et, dilimle: Bir ruloyu ortadan kes; et boz, peynir erimiş olmalı. Et dövülüp sarıldığı için ortası 71 °C'yi bulsun, kırmızı yer kaldıysa 3 dakika daha tut. Tahtada 3 dakika beklet, kürdanları say ve çıkar. Eğik ikiye kes, domatesi ve suyunu üstüne koy."
+  ],
+  "puf": [
+    "Kesmeden önceki 3 dakikayı atlama. Peynir biraz koyulaşır; hemen kesersen hepsi tahtaya akar.",
+    "Et döverken yırtıldıysa yırtığın üstüne küçük bir et parçasını bindirip birlikte sar, piştikçe yapışır.",
+    "Ruloları sarıp üstü kapalı kapta dolapta 1 gün bekletebilirsin. Soğuktan çıkan rulo 3–4 dakika fazla ister.",
+    "Saklama: Pişen rulo kapaklı kapta dolapta 3 gün durur. 180 derece fırında 8–10 dakika, ortası da dumanı tütene kadar ısıt."
   ]
 }

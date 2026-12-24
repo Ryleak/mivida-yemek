@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer soyalı ballı hindi, taze fasulye",
   "ozet": "Sepete at, gerisi kendi pişsin.",
-  "sure": 30,
+  "sure": 26,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -37,13 +37,19 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Fasulyenin uçlarını kes, kılçığını çek, 4 cm boyunda böl. Tuzlu kaynar suda 8 dakika haşla, süz; fasulye çiğ yenmez.",
-    "Soya sosu, bal ve rendelenmiş zencefili karıştır; soya tuzlu olduğu için ayrıca tuz koyma. Yağı da kat. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Hindiyi sepete tek sıra yay, 4 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Fasulyeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 8 dakika daha pişir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye. Susamı üstüne serp."
+    "Fasulyeyi ayıkla: Orta boy tencerede {su:1000} suyu {tuz:8} tuzla yüksek ateşe koy, kapağını kapat. O kaynarken {taze-fasulye} taze fasulyeyi yıka, iki ucunu kes, yanındaki kılçığı çekip al, 4 cm boyunda böl.",
+    "Fasulyeyi haşla: Su fokurdayınca fasulyeyi at, kapağı açık, orta-yüksek ateşte 6 dakika haşla. Rengi parlak yeşile döner, ısırınca hafif diri gelir. Bunu atlama; çiğ fasulye mideyi bozar, sepette de yumuşamadan kurur.",
+    "Hindiyi kes: Fasulye haşlanırken {hindi-gogsu} hindi göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde 2 cm kalınlığında şeritler kes. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Soyalı sosu kur: {zencefil} zencefili kaşık kenarıyla kazıyıp soy, ince rendele. {soya-sosu} soya sosu, {bal} bal ve {zeytinyagi:4} zeytinyağıyla bal eriyene kadar çırp. Tuz koyma, soya zaten tuzludur. Yarısını temiz bir kaba ayır, kalanına hindiyi bula. Bekletme gerekmez.",
+    "Süz, ısıt: Fasulyeyi süz, temiz beze yayıp kurula; ıslak girerse kızarmaz. {zeytinyagi:5} zeytinyağıyla karıştır. Bu arada airfryer'ı boş olarak 190 derecede 3 dakika çalıştır.",
+    "Önce hindi: Şeritleri sostan süzerek al, sepete aralıklı diz, 190 derecede 4 dakika pişir. Kapta kalan çiğ etli sosu dök, sepete boşaltma; bal dipte yanar, duman yapar.",
+    "Fasulye ve susam: Hindiyi çevir, yapışkan yüzüne {susam} susamı serp. Fasulyeyi boş yerlere yay. 7 dakika pişir, yarısında yalnız fasulyeyi karıştır. Susam altın rengi, fasulyenin yüzü yer yer buruşuk ve benekli olmalı.",
+    "Kontrol et, sosla: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Soya eti kahverengi gösterir, pişti sanma, mutlaka kes. Pembeyse 2 dakika daha tut. Fasulyeyi ayırdığın temiz sosla karıştırıp tabağa yay, hindiyi üstüne koy, 2 dakika beklet."
+  ],
+  "puf": [
+    "Hindi pişmeden kararıyorsa bal yanıyordur. Isıyı 175 dereceye indir, 2 dakika fazla pişir.",
+    "Fasulye hâlâ sert geldiyse yaşlı ya da kalındır. Tabağa almadan sepette üstüne bir kaşık su serp, 3 dakika daha tut.",
+    "Haşlanan fasulyeyi hemen kullanmayacaksan soğuk sudan geçir; yoksa kendi sıcağıyla pişmeyi sürdürür, rengi solar.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Tavada iki kaşık suyla, dumanı tütene kadar ısıt; sos yeniden parlar."
   ]
 }

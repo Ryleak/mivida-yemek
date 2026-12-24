@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Bifteği pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve dilimlenmiş bifteği ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Bifteği ılıt: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkarıp üstü kapalı bir tabakta tezgâhta tut. Bu bekleme süreye girmez. Buz gibi et tavayı soğutur, kızarmak yerine suyunu salar. Vaktin yoksa hemen başla, biber közlenirken ılınır.",
+    "Kapyayı tavada közle: {kapya-biber} kapya biberi yıkayıp kurula, boydan ikiye ayır, sapını ve çekirdeğini at. 26–28 cm'lik kalın tabanlı tavayı orta-yüksek ateşte 2 dakika ısıt. Yarımları kabuk yüzü altta, yağsız koy, üstüne küçük bir tencere oturt ki düz dursun. 7–8 dakikada kabuk siyah kabarcıklar yapar.",
+    "Sosu ve marulu hazırla: Biber közlenirken {tahin} tahini, {limon-suyu} limon suyunu, ezdiğin {sarimsak} sarımsağı ve {tuz:0.5} tuzu karıştır. {su:15} suyu kaşık kaşık ekleyip kaşıktan ağır ağır akan, pürüzsüz bir sos olana kadar çırp. {marul} marulu yıka, kurula, ince şerit kes.",
+    "Biberi buğula: Biberi derin bir kaba al, üstünü tabakla kapat, en az 5 dakika bırak. Kabuk ile etin arasına buhar girer, soyması kolaylaşır. Bu sırada eti pişireceksin.",
+    "Bifteği pişir: Eti kâğıt havluyla bastırarak kurula, {tuz:1.5} tuz serp, elini sabunla yıka. Tavayı silip yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy; hafif dalgalanınca bifteği yatır. 2 cm kalınlıkta yüz başına 3 dakika, 1 cm'lik ince biftekte 1,5 dakika tut. Bir kez çevir, üstüne bastırma; suyu akar.",
+    "Dinlendir: Kalın yerine bastır; yumuşak ama geri yaylanıyorsa olmuştur, termometre 63 °C gösterir. Tahtaya al, {karabiber} karabiberi serp ve 3 dakika dokunma. Biberi soyup şerit kesmek için tam bu ara uygundur.",
+    "Lavaşı yumuşat: Ocağı kapat. {tam-bugday-lavas} lavaşı tavanın kalan ısısında iki yüzünden 15'er saniye geçir. Et suyunu ve yağı da biraz çeker, kıvrılırken çatlamaz.",
+    "Kes ve dürüm yap: Bifteği liflerine dik, bıçağı hafif yatırarak, 3–4 milimetrelik ince dilimler kes; yağsız et ancak ince kesilince yumuşak gelir. Sosu lavaşa yay, marul, biber ve eti ortaya uzunlamasına diz. Alt ucunu kapat, sıkarak sar, çapraz ikiye böl."
+  ],
+  "puf": [
+    "Biftek sert çıktıysa çoğunlukla fazla pişmiştir ya da lif yönünde kesilmiştir. Daha ince dilimle ve sosun bir kısmıyla karıştırıp sar; dürümde fark azalır.",
+    "Döveceksen ocaktan önce yap: iki yağlı kâğıt arasında tavanın tabanıyla birkaç kez vur, eşit kalınlık eşit pişme demektir.",
+    "Tahin sosu taş gibi kesildiyse su azdır, bozulmamıştır. Birer tatlı kaşığı soğuk suyla çırpmayı sürdür, birden açılır.",
+    "Yanında götüreceksen eti 10 dakika soğut, sosu ete değil lavaşa sür, sıkı sar. Dolapta tut, aynı gün ye."
   ]
 }

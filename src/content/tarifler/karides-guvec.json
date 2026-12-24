@@ -1,9 +1,10 @@
 {
   "ad": "Karides güveç",
   "ozet": "Kaşarlı.",
-  "sure": 25,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "karides",
@@ -35,11 +36,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Karidesi çözdür, kâğıt havluyla kurula.",
-    "Mantarı dilimle, biberi küçük doğra, domatesi rendele, sarımsağı ince kıy.",
-    "Tavada yağı yüksek ateşte ısıt, mantarı ekle, suyunu salıp çekene kadar 5 dakika kavur. Biberi ekle, 2 dakika çevir.",
-    "Sarımsağı ekle, 30 saniye çevir. Domatesi ve tuzu ekle, 4 dakika koyulaşana kadar pişir.",
-    "Karidesi ekle, 2 dakika çevir; pembeleşmeye başlasın. Sosu iki güveç kabına paylaştır.",
-    "Rendelenmiş kaşarı serp, 8 dakika, peynir kızarıp karidesler tamamen pembe ve opak olana kadar pişir."
+    "Karidesi çözdür: {karides} karides ayıklanmış ve damarı alınmış olsun. Donmuşsa bir gece önceden dolaba, süzgeçle bir kâsenin üstüne koy; acil durumda kapalı poşetle soğuk suda 20 dakikada çözülür. Tavaya gireceği ana kadar dolapta tut.",
+    "Fırını ve güveçleri ısıt: İki küçük güveç kabını fırın soğukken orta rafa koy. Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 12 dakikada ısınır. Toprak kap fırınla birlikte yavaş ısınmalı; soğuk kabı kızgın fırına koyarsan çatlar. Güvecin yoksa 20 cm'lik cam ya da seramik kap olur.",
+    "Mantarı kavur: {mantar} mantarı nemli kâğıt havluyla sil, yarım santim dilimle. 28 cm'lik geniş tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Yağ dalgalanınca mantarı ekle, 5–6 dakika arada karıştır. Önce suyunu salar; su çekilip kenarları kızarınca tamamdır.",
+    "Öbür sebzeleri hazırla: Mantar kavrulurken {biber} yeşil biberin çekirdeğini al, 1 cm'lik kareler doğra. {domates} domatesi ikiye bölüp kabuğu elinde kalacak biçimde rendele. {sarimsak} sarımsağı ince kıy, {kasar} kaşarı rendele.",
+    "Sosu pişir: Ateşi ortaya indir. Biberi mantara ekle, 2 dakika çevir. Sarımsağı at, 30 saniye, kokusu çıkana kadar karıştır. Domatesi, {tuz:3} tuzu ve {karabiber:1} karabiberi ekle, kapaksız 4–5 dakika kaynat. Kaşığı tavanın dibinde gezdirince iz bir an açık kalıyorsa sos hazırdır.",
+    "Karidesi kat: Karidesi dolaptan çıkar, yıkama, kâğıt havluyla bastırarak kurula. Ocağı kapat, karidesi sıcak sosa at, her yanı sosa bulanana kadar karıştır. Tavada pişirme; asıl pişmesi fırında olacak, iki kez pişerse lastikleşir. Tahtayı ve ellerini sıcak, köpüklü suyla yıka.",
+    "Güvece paylaştır: Sıcak güveçleri kalın eldivenle çıkar, tahta altlığa koy; ıslak tezgâha değerse çatlar. Karidesli sosu eşit paylaştır, karidesler sosun içinde kalsın. Kaşarı üstüne yay.",
+    "Fırınla, dinlendir: Orta rafta 7–8 dakika pişir. Sos kenardan fokurdar, kaşar eriyip altın lekeler tutar. Bir karidesi çıkarıp kes; pembe, mat ve C harfi gibi kıvrıksa hazırdır, ortası saydamsa 2 dakika daha ver. 2 dakika beklet, kap çok sıcaktır; tabağın üstünde, kaşıkla ye."
+  ],
+  "puf": [
+    "Sos sulu kaldıysa karides girmeden 2 dakika daha kaynat. Karides fırında da su bırakır, baştan sulu sos iyice açılır.",
+    "Kaşar kızarmadıysa pişirmeyi uzatma. Son 1 dakika üst ızgarayı aç, başından ayrılma; karides beklerken sertleşmesin.",
+    "Mantarı tuzsuz kavur. Tuz baştan girerse mantar suyunu bırakır, kızarmaz ve sos sulanır.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Toprak kabı dolaptan sıcak fırına koyma; yemeği tavaya alıp kısık ateşte dumanı tütene kadar ısıt."
   ]
 }

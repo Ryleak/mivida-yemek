@@ -4,6 +4,7 @@
   "sure": 5,
   "porsiyon": 1,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "muz",
@@ -23,9 +24,16 @@
     }
   ],
   "adimlar": [
-    "Muzu soy, parçala. Donuk muz kullanırsan daha kremamsı ve soğuk olur.",
-    "Blendere önce sütü, sonra yulafı, muzu ve protein tozunu koy.",
-    "30-40 saniye, pürüzsüz olana kadar çek.",
-    "Bekletmeden iç; yulaf beklerse koyulaşır."
+    "Muzu hazırla: {muz} muzu soy, elinle dört beş parçaya böl. Benekli muz hem daha tatlıdır hem kolay ezilir. Önceki geceden dilimleyip dondurduysan çözdürme, o hâlde koy; içecek daha soğuk ve koyu olur.",
+    "Yulafı sütle çek: {sut} soğuk sütü blendera dök, {yulaf} yulafı ekle, kapağı kapat ve 30 saniye çalıştır. Yulaf muzdan önce girer; koyu karışımda tam çekilmez, dilde kum gibi kalır. Süt hafif koyulaşmalı, iri pul görünmemeli.",
+    "Muzu ekle: Muzu at, yüksek devirde 30 saniye daha çek. Ses düzgünleşip yüzeyde küçük bir girdap açılınca parça kalmamıştır. Girdap yoksa durdur, kenarı sıyır, 10 saniye daha çalıştır.",
+    "Protein tozunu en son kat: {whey} protein tozunu sıvının ortasına serp, haznenin kenarına değdirme, yapışır. Kapağı kapatıp yalnız 10 saniye, düşük devirde çalıştır. Uzun çekilen toz bardağın yarısını köpükle doldurur.",
+    "Bardağa dök, iç: Büyük bir bardağa boşalt; haznede kalanı da kaşıkla sıyır, protein dipte kalır. İlk 10 dakikada iç. Yulaf sütü çekmeyi sürdürür, beklerse kaşıkla yenecek kadar koyulaşır."
+  ],
+  "puf": [
+    "Topak kaldıysa toz ıslak kenara yapışmıştır. Kaşıkla sıvıya indir, 5 saniye daha çek.",
+    "Köpük çoksa bardağı 2 dakika beklet, yarısı söner. Kalanını kaşıkla içine yedir.",
+    "Blenderı bekletmeden suyla doldurup 10 saniye çalıştır, dök. Kuruyan protein ve yulaf cama yapışır, sonra ovman gerekir.",
+    "Saklama: Antrenmana götüreceksen kapaklı şişede soğuk tut, 2–3 saat içinde iç. Koyulaşırsa 2 yemek kaşığı soğuk suyla çalkala."
   ]
 }

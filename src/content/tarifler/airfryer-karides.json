@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer sarımsaklı karides",
-  "ozet": "On dakika.",
-  "sure": 10,
+  "ozet": "15 dakikada biter, bulaşığı az.",
+  "sure": 15,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Karidesi dolapta çözdür ya da kapalı poşette soğuk suda 10 dakika beklet. Kâğıt havluyla iyice kurula.",
-    "Sarımsak tozu, pul biber ve bir tutam tuzla harmanla.",
-    "Hazneye pişirme kâğıdı ser, karidesi tek sıra yay, tereyağını küçük parçalar halinde üstüne dağıt.",
-    "200 derecede 7 dakika pişir, yarısında karıştır.",
-    "Hepsi pembe ve opak, C harfi gibi kıvrılmışsa hazır; daha uzun tutma, lastikleşir. Limonu sık, sıcak ye."
+    "Karidesi hazırla: {karides} ayıklanmış karidesi donuksa bir gece önceden dolapta çözdür. Unuttuysan kapalı poşette, soğuk suda 20 dakika tut. Süz, sırtında siyah damar kaldıysa bıçak ucuyla çek. Kâğıt havluya yay, üstüne de havlu bastır; ıslak karides kızarmaz, kendi suyunda haşlanır.",
+    "Cihazı ısıt, yağı erit: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Bu sırada {tereyagi:6} tereyağını cezvede kısık ateşte erit, köpürünce ocaktan al. Çok kızdırma, sarımsak tozu içinde yanar.",
+    "Baharatla kapla: Erimiş tereyağına {sarimsak-tozu} sarımsak tozunu, {pul-biber} pul biberi ve {tuz:3} tuzu karıştır. Karidesin üstüne dök, her tanesi parlayana kadar elinle çevir. Beklemesi gerekmez; tuzda bekleyen karides su salar.",
+    "Tek sıra yay: Karidesleri sıcak sepete, birbirine değse de üst üste binmeyecek biçimde yay. Sepetin 25 cm'den küçükse iki seferde pişir; ikinci parti cihaz sıcak olduğu için 5 dakikada biter.",
+    "Pişir ve çevir: 200 derecede 3 dakika pişir. Sepeti çek, karidesleri maşayla karıştır, altta kalanları üste al. 3 dakika daha pişir. İri karideste 1 dakika ekle.",
+    "Piştiğini anla: Gri yer kalmamalı; dışı pembe, içi mat beyaz olmalı, tanesi C harfi gibi kıvrılmalı. O harfi gibi büzüldüyse fazla kalmıştır. En irisini ortadan kesip bak, içi camsıysa hepsini 1 dakika daha tut.",
+    "Tereyağı ve limonla bitir: Karidesi hemen geniş bir tabağa al, {tereyagi:4} tereyağını üstünde gezdirip erit. {limon} limonu sık, bir kez karıştır ve bekletmeden ye; soğudukça tereyağı donar."
+  ],
+  "puf": [
+    "Karides sepette değil tabakta da pişmeyi sürdürür. Tam olduğu an çıkar; sıcak sepette 2 dakika unutulan karides lastikleşir.",
+    "Pul biber 200 derecede çabuk kararır. Tereyağına karışınca yağla kaplanır, yanmadan rengini verir.",
+    "Karides kokusunda amonyak varsa bozulmuştur, pişirme. Taze karides hafif deniz kokar.",
+    "Saklama: Artanı kapaklı kapta dolaba koy, ertesi gün soğuk ye. Yeniden ısıtınca sertleşir."
   ]
 }

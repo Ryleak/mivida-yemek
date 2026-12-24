@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -23,10 +24,19 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra.",
-    "Tavada kıymayı ufalayarak orta-yüksek ateşte 5-6 dakika, suyunu çekip pembelik kalmayana kadar kavur.",
-    "Soğanı ekle, 3 dakika çevir. Salçayı ekle, 1 dakika karıştır, tuzla.",
-    "Kaşıkla üç çukur aç, yumurtaları kır.",
-    "Ateşi kıs, kapağı kapat, 5-6 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+    "Soğanı doğra: {sogan} soğanı soy, yarım santimden küçük küpler hâlinde doğra. İri kalan soğan kıymanın içinde diri kalır. {kiyma} kıymayı tavaya koyacağın ana kadar dolapta tut, tezgâhta bekletme.",
+    "Tavayı ısıt, kıymayı koy: 26 cm'lik kapaklı, yapışmaz tavayı orta ateşte 2 dakika ısıt. Kıymayı yağsız koy, spatulayla bastırıp tabana yay. 1 dakika dokunma, altı kahverengi olsun. Kıymanın kendi yağı yeter.",
+    "Kıymayı kavur: Ateşi orta-yükseğe al, 5 dakika boyunca spatulanın kenarıyla ufalayıp çevir. Önce suyunu salar, sonra su çekilip cızırtı başlar. Hiç pembe yer kalmayınca, taneler ayrı ayrı durunca hazırdır (71 °C).",
+    "Soğanı ekle: Ateşi ortaya indir, soğanı kıymaya kat. 3–4 dakika, soğan şeffaflaşana kadar çevir. Tavada 1 yemek kaşığından çok yağ biriktiyse fazlasını kaşıkla al.",
+    "Salçayı kavur, sulandır: {domates-salcasi} domates salçasını, {tuz:2} tuzu ve {karabiber:1} karabiberi ekle, 1 dakika karıştır. {su:60} sıcak suyu dök, dipteki tortuyu kazı. Harç nemli olsun ama su yüzmesin; kuru harçta yumurtanın altı yanar.",
+    "Yumurtaları kır: Kaşığın sırtıyla üç çukur aç, tava tabanı görünsün. {yumurta} yumurtayı çukurlara birer birer kır. Kabuk düşerse kabuğun büyük parçasıyla al, parmakla kovalama.",
+    "Kapakta pişir: Ateşi kısığa al, kapağı kapat, 5–6 dakika pişir. Akı mat beyaz, sarısı kaşığın ucuyla bastırınca sert olmalı. Hâlâ sallanıyorsa 1 dakika daha tut. Harcı ara sıra kokla; yanık kokusu gelirse kenardan 1 kaşık su ver.",
+    "Sun: Ocağı kapat, kapağı açıp 1 dakika beklet. Tavayı ortadan ikiye böl, herkese bir buçuk yumurta ve altındaki kıymadan düşsün. Geniş spatulayla dipten alıp tabağa koy, kıymayla yumurtayı aynı lokmada ye."
+  ],
+  "puf": [
+    "Kıyma tavaya soğukken ve hepsi birden girince su salabilir. Su varken soğanı ekleme; önce çekilsin, yoksa ikisi birlikte haşlanır.",
+    "Yumurtanın altı sertleşip üstü çiğ kalıyorsa ateş yüksektir ya da kapak buharı kaçırıyordur. Ateşi kıs, kenardan 1 yemek kaşığı su verip kapağı sıkıca ört.",
+    "Yumurtayı önce küçük bir kâseye kırarsan bozuğunu yemeğe karıştırmadan anlarsın.",
+    "Kıymalı harcı yumurtasız olarak dolapta 3 gün tutabilirsin. Isıtıp yumurtayı o gün kır; pişmiş yumurtalı hâli 1 gün durur."
   ]
 }

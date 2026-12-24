@@ -1,7 +1,7 @@
 {
   "ad": "Bonfile ve havuç şeritleri",
   "ozet": "Susamlı sebze şeritleriyle yumuşak et.",
-  "sure": 22,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -29,10 +29,18 @@
     }
   ],
   "adimlar": [
-    "Havuç ve kabağı soyacakla uzun şeritlere ayır. Susamı kuru tavada hafif kokusu çıkınca al.",
-    "Bütün bonfileyi kurula ve yağın yarısını sür. Orta yüksek ateşte iki yüzünü pişir, merkezini ölç.",
-    "63 °C’ye ulaşınca temiz tahtaya al. En az 3 dakika dinlendir.",
-    "Ayrı temiz tavada kalan yağla önce havucu, iki dakika sonra kabağı hızlı çevir.",
-    "Bonfileyi ince dilimle, şeritlerle karıştır. Susamı en son serp."
+    "Eti dolaptan çıkar: {bonfile} bonfileyi pişirmeden 30 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta beklet. Bonfile kalın bir parçadır, soğuk girerse ortası çiğ kalır. Vaktin yoksa hemen pişir, her yüzüne 1 dakika ekle. 2,5–3 cm kalınlığında tek parça olsun, yıkama.",
+    "Susamı kavur: 26–28 cm'lik kalın tabanlı tavayı orta ateşe koy. {susam} susamı kuru tavada 2–3 dakika karıştır; rengi samana dönüp çıtırdamaya başlayınca kâseye al. Bu sürede tava da ısınmış olur.",
+    "Bonfileyi kızart: Eti kâğıt havluyla kurula, {zeytinyagi:2} zeytinyağını her yanına sür, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Elini sıcak, köpüklü suyla yıka. Ateşi orta-yükseğe al, eti koy, 4 dakika oynatma. Kabuk tutunca çevir, 4 dakika daha pişir. Yan yüzlerini maşayla tutup yarım dakika tavada gezdir.",
+    "Şeritleri aç: Et kızarırken {havuc} havucu soy, soyacağı bastırarak boydan boya çek, uzun ince şeritler al. {kabak} kabağı yıka, soyma, aynı biçimde şerit yap; ortadaki sulu çekirdeğe gelince dur, o kısım tavada ezilir. Kalan göbekleri ince dilimleyip şeritlere kat. İkisini ayrı tut.",
+    "Ölç, dinlendir: En kalın yerine termometre batır, 63 °C görünce temiz tahtaya al. Termometren yoksa parmağınla bastır; yumuşak ama yaylanan etin ortası pembedir, parmak izi kalıyorsa 1–2 dakika daha tut. Üstüne folyoyu gevşekçe ört, 5 dakika beklet.",
+    "Şeritleri çevir: Et dinlenirken aynı tavaya {zeytinyagi:3} zeytinyağını ve havucu koy, orta-yüksek ateşte 2 dakika maşayla çevir. Kabağı ekle, 1,5 dakika daha döndür, {tuz:0.5} tuz at. Şeritler bükülsün ama ısırınca diri kalsın. Dipteki tortu sebzeye yapışıp tat verir.",
+    "Dilimle, birleştir: Eti liflerine dik yönde 1 cm kalınlığında dilimle. Tahtada biriken suyu şeritlerin üstüne dök, bir kez karıştır. Şeritleri tabağa yuva gibi topla, et dilimlerini üstüne yasla, susamı en son serp ki çıtır kalsın."
+  ],
+  "puf": [
+    "Havuç kabaktan önce girer, çünkü iki kat geç yumuşar. Birlikte koyarsan kabak dağılırken havuç çiğ kalır.",
+    "Kabak sulandıysa ateş düşüktür ya da çok beklemiştir. Ateşi yükselt, şeritleri kaldırıp suyu uçur.",
+    "Bonfile yağsız ettir, çok pişerse kurur. Fazla pişmesini seviyorsan parçayı enine ikiye bölüp ince pişir.",
+    "Saklama: Et kapaklı kapta dolapta 3 gün, şeritler 1 gün durur. Eti dilimleyip kısık ateşte 1 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

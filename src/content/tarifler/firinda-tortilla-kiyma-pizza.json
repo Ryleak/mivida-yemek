@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 220 dereceye ısıt. Mantarı ince, biberi halka dilimle.",
-    "Kıymayı ve mantarı kızgın tavada yağsız 6 dakika, su kalmayana kadar kavur, tuzla.",
-    "Tortillayı tepside boş olarak 2 dakika ısıt; altı yumuşamaz. Domates sosunu ince sür.",
-    "Kıymayı, biberi, mozzarellayı ve kekiği yay. 7-8 dakika, peynir kabarıp kenar kızarana kadar pişir."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortaya tak. Sen üstünü hazırlarken 10 dakikada ısınır.",
+    "Malzemeyi doğra: {mantar} mantarı yıkama, nemli kâğıt havluyla sil, 3 milimetre kalınlığında dilimle. {biber} yeşil biberi yıka, çekirdeğini al, ince halka kes. {mozzarella} mozzarellayı rendele; suda duran cinstense dilimleyip kâğıt havluyla bastırarak kurula.",
+    "Kıymayı kavur: 24 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, mantarla birlikte kuru tavaya yay; yağ gerekmez, ikisi de kendi suyunu salar. Kaşıkla ufalayarak 6 dakika, pembelik kalmayıp (71 °C) tavada hiç su görünmeyene kadar çevir. {tuz:1} tuz ve {karabiber:0.5} karabiber at.",
+    "Tortillayı kurut: Kıymanın son dakikalarında {tortilla} tortillayı boş tepsiye koy, fırında 2 dakika tut. Yüzeyi kurur, sosu emip hamurlaşmaz. Kabarırsa çatalla bastır. Kızarmasını bekleme, daha 7 dakika fırında kalacak.",
+    "Üstünü diz: Tepsiyi çıkar. {domates-sosu} domates sosunu kaşığın tersiyle, kenarda 1 cm boşluk bırakıp ince yay. Mozzarellanın yarısını serp, kıymayı ve mantarı üstüne dağıt, biberi diz, kalan mozzarellayı ve {kekik} kekiği serp. Alttaki peynir kıymayı tortillaya yapıştırır.",
+    "Pişir: Orta rafta 7–8 dakika pişir. Peynir eriyip kabarcıklanmalı, tortillanın kenarı altın rengi ve sert olmalı. Tortilla incedir, 6. dakikadan sonra gözünü ayırma.",
+    "Altına bak, kes: Spatulayla kenarını kaldır; altı kuru ve benekli olmalı. Yumuşaksa tepsiyi en alt rafta 1–2 dakika daha tut. Tahtaya kaydır, 1 dakika beklet ki peynir tutunsun, sonra 4 dilime kes. Beklerse yumuşar, hemen ye."
+  ],
+  "puf": [
+    "Kıymayı çiğ koyma. Tortilla 8 dakikada kızarır, çiğ kıyma o sürede suyunu bırakıp altını lapa yapar.",
+    "Sosu çok sürmek en sık yapılan hatadır. Tortillanın rengi sosun altından yer yer görünmeli.",
+    "Kenarı karardı ama peynir erimediyse kenarları folyo şeridiyle kapat, 2 dakika daha tut.",
+    "Kavrulmuş kıymalı mantar kapaklı kapta dolapta 3 gün durur. Hazırsa geriye yalnız fırını ısıtmak ve 8 dakika pişirmek kalır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 30,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "patates",
@@ -27,11 +28,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi kabuğuyla soğuk suda kaynat, kısık ateşte 20 dakika, bıçak kolayca girene kadar haşla.",
-    "Yumurtaları kaynayan suya koy, 10 dakika haşla, soğuk suya al; sarısı tam katı olur.",
-    "Patatesi sıcakken soy, küp doğra, soğumaya bırak. Yumurtaları soy, doğra.",
-    "Yoğurt, hardal, kıyılmış dereotu ve tuzu çırp.",
-    "Patates ve yumurtayı sosla nazikçe karıştır.",
-    "Dolapta 15 dakika serinlet. 2 gün durur."
+    "Suyu ocağa koy: {su:1500} suyu 22–24 cm'lik tencereye doldur, kapağını kapat, yüksek ateşte kaynamaya bırak. 8 dakika kadar sürer; patatesi bu arada hazırlayacaksın. Patates ve yumurta aynı suda pişecek.",
+    "Patatesi doğra: {patates} patatesi soy, yıka, 2 cm'lik küpler doğra. Eş boy kes; küçük küp dağılırken iri olanın içi sert kalır. Küpleri süzgeçte soğuk sudan bir kez geçir. Yüzeydeki nişasta gider, haşlanınca birbirine yapışmazlar.",
+    "Birlikte haşla: Su kaynayınca {tuz:8} tuzu at, patatesi ekle. {yumurta} yumurtayı dolaptan çıkarıp kaşıkla tek tek, yavaşça suya indir. Su yeniden kaynayınca ateşi ortaya al, kapağı aralık bırak, 10 dakika tut. Yumurtanın sarısı bu sürede tam katılaşır.",
+    "Patatesi yokla: 8. dakikada bir küpü çıkar, bıçağın ucunu batır. Bıçak direnmeden girmeli ama küp kendiliğinden dağılmamalı. Olduysa patatesi delikli kepçeyle süzgece al, yumurtayı 10 dakikaya tamamla.",
+    "Buharını uçur: Süzülen patatesi geniş bir tabağa tek kat yay, 7–8 dakika beklet. Yüzeyi mat ve kuru görünmeli, elinle tuttuğunda ılık olmalı. Kaynar patates yoğurdu keser, ıslak patates sosu sulandırır.",
+    "Yumurtayı soy: Yumurtaları soğuk su dolu kâseye al, 3 dakika beklet; hem soğur hem sarının çevresi yeşile dönmez. Kabuğu çatlat, küt ucundan başlayıp suyun altında soy. Kurula, her birini sekiz parçaya böl.",
+    "Sosu çırp: {dereotu} dereotunu yıka, kurula, kalın saplarını at, ince kıy. Büyük bir kâsede {yogurt} yoğurdu, {hardal} hardalı, {tuz:1} tuzu ve {karabiber:0.5} karabiberi pürüzsüz olana kadar çırp, dereotunu kat. Tadı şimdi keskin gelir, patates onu yumuşatır.",
+    "Karıştır ve paylaştır: Ilık patatesi sosa koy, geniş kaşıkla alttan üste 5–6 kez çevir. Yumurtayı en son ekle, 2 kez daha çevir; sarısı dağılırsa sos bulanır. Tuzuna bak, üç tabağa paylaştır. Ilık yenir; soğuk istersen üstü kapalı olarak dolapta 30 dakika beklet."
+  ],
+  "puf": [
+    "Haşlamalık diye satılan, sıkı etli patatesi seç; küpleri biçimini korur. Kızartmalık patates çabuk dağılır, onunla yaparsan 6. dakikada yoklamaya başla.",
+    "Patates fazla pişip dağıldıysa atma. Çatalla kabaca ez, sosla karıştır; aynı salatanın ezme hâli olur.",
+    "Beklerken patates sosu çeker ve salata kurur. Yemeden önce bir yemek kaşığı soğuk su ekleyip bir kez çevir, yeniden parlar.",
+    "Saklama: Kapaklı kapta dolapta en çok 2 gün durur. Yoğurtlu ve yumurtalı olduğu için sofrada 2 saatten uzun bırakma."
   ]
 }

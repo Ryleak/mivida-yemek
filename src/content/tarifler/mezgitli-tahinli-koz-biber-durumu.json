@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Mezgit filetosunda parmağını gezdirip kalan kılçıkları çek. Kurula; zeytinyağı, limon suyu ve karabiberle ov.",
-    "Yapışmaz tavayı orta ateşte ısıt. Balığı 3 dakika oynatmadan pişir, geniş spatulayla bir kez çevirip 2-3 dakika daha tut. Çatalla bastırınca pul pul ayrılıyorsa pişmiştir; en kalın yeri 63 °C olmalı.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve mezgidi ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Mezgidi çözdür: {mezgit} mezgit filetosunu bir gece önceden dondurucudan alıp dolaba, derin bir tabağa koy. Vaktin yoksa ağzı kapalı poşette soğuk suda 30 dakikada çözülür; bu bekleme süreye dahil değildir. Donukken tavaya giren mezgit su bırakır ve dağılır.",
+    "Biberi közle: {kapya-biber} kapya biberi yıkayıp kurula. Gazlı ocakta orta-yüksek alevin üstünde, maşayla çevire çevire 8 dakika tut; kabuğu bütünüyle siyahlaşmalı. Kâseye koy, tabakla kapat, 5 dakika dursun. Elektrikli ocakta boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Sosu çırp: Bu sırada {sarimsak} sarımsağı ezip {tahin} tahin, {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla karıştır. Karışım koyulaşınca {su:10} ılık suyu azar azar kat ve kaşıktan şerit gibi akana kadar çırp. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Mezgidi kurula: Çözülen filetoyu dolaptan çıkar, yıkama. İki yüzüne kâğıt havlu bastır, havlu ıslanırsa değiştir ve bir kez daha bastır; mezgit çok su tutar, kurulamazsan kızarmaz. Parmağınla kılçık ara, bulduğunu çek. {tuz:1.5} tuzu ve {karabiber} karabiberi iki yüzüne tam pişireceğin an serp.",
+    "Mezgidi pişir: 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {zeytinyagi} zeytinyağını koy, dalgalanınca filetoları aralıklı yerleştir. 3 dakika hiç oynatma; kenarı beyazlaşır, altı açık altın rengi olur. Geniş spatulayı bütün boyunca altına sokup bir kez çevir, 2 dakika daha pişir. En kalın yeri mat beyaz olmalı, çatalla yaprak yaprak ayrılmalı (63 °C).",
+    "Limonla, dinlendir: Ocağı kapat, {limon-suyu:10} limon suyunu balığın üstüne gezdir. Tabağa al ve biberi soyarken 2 dakika beklet; tabakta biriken suyu dök, yoksa lavaşı ıslatır.",
+    "Biberi soy, sar: Biberin kabuğunu sıyır, sapını ve çekirdeğini at, 1 cm'lik şeritler kes ve kurula. Tavayı sil, {tam-bugday-lavas} lavaşı her yüzü 20 saniye ısıt. Önce marulu koy, sosun yarısını üstüne gezdir, biberi ve iri parçalara ayırdığın mezgidi diz, kalan sosu dök. Alt kenarı katlayıp yandan yuvarla. İkiye böl, bekletmeden ye."
+  ],
+  "puf": [
+    "Mezgit yumuşak etlidir, çevirirken kırılabilir. Önemli değil; dürüme zaten parçalanıp giriyor. Yeter ki ikinci kez çevirme.",
+    "Tavada su birikirse balık iyi kurulanmamıştır. Suyu kâğıt havluyla al, ateşi bir kademe aç ve 1 dakika daha tut.",
+    "Tahin kavanozunun dibi koyu, üstü yağlı olur. Ölçmeden önce kaşıkla dibe kadar karıştır, yoksa sos acı ve katı çıkar.",
+    "Saklama: Pişmiş mezgit kapaklı kapta dolapta 1 gün durur. Çözülmüş çiğ mezgidi yeniden dondurma, aynı gün pişir."
   ]
 }

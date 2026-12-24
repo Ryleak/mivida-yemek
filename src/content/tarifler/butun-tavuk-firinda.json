@@ -1,9 +1,10 @@
 {
   "ad": "Fırında limonlu bütün tavuk",
   "ozet": "Bir pişir, iki gün ye.",
-  "sure": 100,
+  "sure": 110,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "butun-tavuk",
@@ -35,10 +36,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Tavuğu yıkama, kâğıt havluyla içini dışını kurula. Yıkamak mikrobu lavaboya sıçratır.",
-    "Tereyağını kekik, ezilmiş sarımsak ve tuzla ez, deri altına ve üstüne sür. İçine yarım limon koy.",
-    "İri doğranmış patates ve soğanı tepsiye yay, tavuğu göğsü üstte koy.",
-    "80 dakika pişir, iki kez suyunu üstüne gezdir. But ile gövde arası 74 derece olmalı ya da bıçakta su berrak akmalı.",
-    "15 dakika dinlendir, sonra parçala. Kalanı 2 saat içinde dolaba koy."
+    "Fırını ve yağı hazırla: Rafı ortanın bir altına tak, fırını alt-üst ayarda 200 dereceye getir (fanlıda 180); 12–15 dakikada ısınır. {tereyagi} tereyağını küçük parçalara kesip bir kâseye koy, ılık mutfakta yumuşasın. {sarimsak} sarımsağı soyup ez.",
+    "Sebzeyi tepsiye yay: {patates} patatesi yıka, soy, 4 cm'lik iri parçalara böl. {sogan} soğanı soyup altıya böl. Derin fırın tepsisine koy, {tuz:4} tuzla karıştır, ortası biraz boş kalacak biçimde yay. {su:100} suyu tepsinin dibine dök; damlayan yağ ilk yarım saatte yanmaz.",
+    "Tavuğu kurula: {butun-tavuk} bütün tavuğu dolaptan şimdi çıkar. Yıkama; su, mikrobu lavaboya ve tezgâha sıçratır. Karnının içinde sakatat torbası varsa çıkar. İçini ve dışını, kanat ve but aralarını kâğıt havluyla kurula; derisi ne kadar kuruysa o kadar kızarır.",
+    "Tereyağını sür: Yumuşayan tereyağını sarımsak, {kekik} kekik, {tuz:12} tuz ve {karabiber:2} karabiberle çatalla ez. Göğüs derisini boyun tarafından parmaklarınla yavaşça kaldır, yırtma. Yağın yarısını derinin altına, etin üstüne yay; kalanını dışına, butlarına sür.",
+    "Limonu yerleştir: {limon} limonu ikiye böl. Bir yarısını tavuğun karnına koy, öteki yarısını sona ayır. Kanat uçlarını sırtının altına kıvır, yanmasınlar. Tavuğu göğsü üste gelecek biçimde sebzelerin ortasına oturt. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Fırında kızart: Tepsiyi fırına ver, 40 dakika kapağı açmadan pişir. Sonra tepsiyi çıkar, fırının kapağını kapat; dibindeki suyu kaşıkla tavuğun üstüne gezdir, patatesleri çevir. 20 dakika sonra bir daha gezdir. Toplam 80 dakika pişecek. Göğsü erken koyulaşırsa üstüne gevşekçe alüminyum folyo ört.",
+    "Piştiğini anla: Bıçağı but ile gövdenin birleştiği en kalın yere sok; akan su berrak olmalı. Termometreyi aynı yere, kemiğe değdirmeden batır: 74 °C göstermeli. But eklemi elinle oynatınca gevşek olmalı. Su pembeyse 10 dakika daha pişirip yeniden bak.",
+    "Dinlendir ve parçala: Tavuğu tahtaya al, üstünü örtmeden 15 dakika beklet; hemen kesersen suyu tahtaya akar. Bu sürede patatesleri kapattığın fırında sıcak tut. Önce butları eklemden ayır, sonra göğsü kemiğin iki yanından boydan boya kes. Ayırdığın yarım limonu sık, tepsinin suyunu gezdir."
+  ],
+  "puf": [
+    "Donmuş tavuk dolapta, altında tabakla 24 saatte çözülür. İçi buzluyken fırına girerse dışı yanar, kemiğin dibi çiğ kalır.",
+    "Tavuk daha ağır ya da hafifse süreyi değiştir: her yarım kilo için yaklaşık 20 dakika ekle ya da çıkar, kararı but eklemindeki suya bakarak ver.",
+    "Patates tavuktan önce kızarmadıysa tavuk dinlenirken tepsiyi üst rafta 10 dakika daha tut; tepside kalan yağ onu kızartır.",
+    "Saklama: Kalan eti kemiğinden ayır, 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Tepsinin suyundan bir kaşık ekleyip dumanı tütene kadar ısıtırsan kurumaz."
   ]
 }

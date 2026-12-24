@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "avokado",
@@ -27,10 +28,17 @@
     }
   ],
   "adimlar": [
-    "Avokadoyu ikiye böl, çekirdeğini çıkar. Kabuğunda kareler çiz, kaşıkla kaseye boşalt.",
-    "Hemen limonun yarısını sık; kararmasını önler.",
-    "Domatesi küp, kırmızı soğanı çok ince doğra.",
-    "Hepsini yağ, kalan limon ve tuzla nazikçe karıştır; avokado ezilmesin.",
-    "Hemen ye; beklerse suyunu salar."
+    "Soğanı doğra: {kirmizi-sogan} kırmızı soğanı soy, yarım santimden küçük küp doğra. {limon} limonu bir fincana sık, çekirdeğini al. Soğanı bir kâsede limon suyunun yarısı ve {tuz:0.5} tuzla karıştırıp kenara koy. Limon soğanın keskinliğini alır, rengini de parlak pembe yapar.",
+    "Domatesi doğra: {domates} domatesi yıka, dörde böl. Çekirdekli sulu kısmını kaşıkla al, etini 1 cm'lik küp doğra. Avokado yumuşaktır; domatesin suyu da kalırsa salata bulamaca döner.",
+    "Avokadoyu aç: {avokado} avokadoyu yıka, uzunlamasına çekirdeğe değene kadar kes, bıçağı çepeçevre döndür. İki yarıyı ters yöne çevirip ayır. Çekirdeği kaşıkla altından kaldırıp çıkar; elinde tutarken bıçağın ucunu çekirdeğe saplama, kayar.",
+    "Küp yap: Avokadonun etini kabuğunu delmeden 1,5 cm arayla enine ve boyuna çiz. Kaşığı kabukla etin arasından geçirip küpleri geniş bir kâseye boşalt. Kararan ya da ipliksi yer varsa kes at.",
+    "Limonla: Kalan limon suyunu hemen avokadonun üstüne gezdir, kâseyi hafifçe sallayarak her yüzüne değdir. Avokado açıkta 10 dakikada kararmaya başlar, limon bunu geciktirir.",
+    "Karıştır ve ye: Domatesi, soğanı limonuyla birlikte, {zeytinyagi} zeytinyağını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi ekle. Geniş kaşıkla alttan üste 3–4 kez çevir; küplerin köşesi hafif yumuşasın ama dağılmasın. İki tabağa al, hemen ye."
+  ],
+  "puf": [
+    "Avokadoyu avucunda hafifçe sık: esniyorsa hazırdır, taş gibiyse 2–3 gün tezgâhta beklet, parmağın gömülüyorsa geçmiştir.",
+    "Ham avokado limonla düzelmez, tadı ot gibi kalır. Kestiysen yarıları birleştirip streçle sar, dolapta bir gün daha beklet.",
+    "Avokado fazla yumuşak çıktıysa küp yapmaya uğraşma, çatalla ez. Aynı malzemeyle sürülebilen bir ezme olur.",
+    "Saklama: Bekleyince kararır ve sulanır. Artanı küçük kaba bastır, streçi yüzeyine değdirerek ört, dolapta en çok 1 gün tut."
   ]
 }

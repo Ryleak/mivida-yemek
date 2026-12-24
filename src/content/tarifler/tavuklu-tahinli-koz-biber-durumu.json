@@ -1,7 +1,7 @@
 {
   "ad": "Tavuklu tahinli köz biber dürümü",
   "ozet": "Tahin soslu, köz kapyalı dürüm; içinde tavuk.",
-  "sure": 23,
+  "sure": 25,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -49,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Tavuk göğsünü yıkamadan kuşbaşı doğra, kâğıt havluyla kurula. Zeytinyağı, kırmızı toz biber ve kekikle ovup sebzeleri hazırlarken beklet.",
-    "Tavayı orta-yüksek ateşte iyice ısıt. Etleri aralıklı diz, 3 dakika hiç oynatma. Çevirip 5-6 dakika daha pişir. En kalın parça kesildiğinde içi bembeyaz, suyu berrak olmalı; termometrede 74 °C.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve tavuğu ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula ve gazlı ocağın orta-yüksek alevine doğrudan koy. Maşayla çevirerek 8 dakika tut; dört yanı da kararmalı, kabuğu çatırdayarak kabarmalı. Kâseye al, üstünü tabakla kapat, 5 dakika terlet. Gazlı ocağın yoksa boyuna ikiye böl, derisi altta olarak kuru tavada, orta-yüksek ateşte, bastırarak 8–10 dakika karart.",
+    "Tavuğu doğra, bula: Biber közlenirken {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde, dürüme sığacak 2–2,5 cm'lik küpler doğra. {zeytinyagi:2} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik ve {tuz:1.5} tuzla ov. Hemen pişirebilirsin; bekletmek tadı pek değiştirmez. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu kızart: 26 cm'lik tavayı boşken orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını koy. Yağ dalgalanınca küpleri tek sıra diz, 3 dakika dokunma. Altı kızarınca çevir, ateşi ortaya indir ve ara ara döndürerek 4–6 dakika daha pişir.",
+    "Sosu çırp: Tavuk ilk yüzünü kızartırken {sarimsak} sarımsağı ez, {tahin} tahin, {limon-suyu} limon suyu ve {tuz:0.5} tuzla karıştır. Karışım önce taş gibi olur; {su:10} ılık suyu kaşık kaşık ekledikçe açılır. Kaşıktan kesilmeden akınca dur. {marul} marulu yıka, kurula, ince şerit doğra.",
+    "Tavuğu kontrol et: En iri küpü ortadan kes; içi bembeyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha çevir. Tabağa al ve biberi soyarken 2 dakika dinlendir; suyu lavaşa değil etin içine dağılsın.",
+    "Biberi soy: Kabuğu parmağınla sıyır, sapını çekip çekirdekleriyle birlikte at. Elin kararırsa kâğıt havluya sil, biberi suya tutma. 1 cm'lik şeritler kes.",
+    "Lavaşı ısıt, sar: Tavanın tortusunu kâğıt havluyla al, {tam-bugday-lavas} lavaşı orta ateşte her yüzü 20 saniye ısıt. Sosu ortasına sür, kenarda üç parmak boşluk bırak. Marulu, biberi ve tavuğu diz, alt kenarı katlayıp yandan sıkıca sar. İstersen katlı yeri altta olarak tavada 1 dakika tut; dikiş kapanır, dışı çıtır olur. İkiye böl, sıcakken ye."
+  ],
+  "puf": [
+    "Tavuk su salıp solgun kaldıysa tava ya soğuktur ya doludur. Suyunu dök, ateşi aç, küpleri aralayıp 1–2 dakika daha kızart.",
+    "Toz biber yağa bulanınca kokusunu verir ama çabuk yanar. İlk yüz kızardıktan sonra ateşi indirmenin nedeni budur.",
+    "Göğüs yerine kemiksiz but kullanırsan pişirmeyi 4 dakika uzat; but daha geç pişer, daha sulu kalır.",
+    "Saklama: Tavuğu ve köz biberi ayrı kaplarda dolapta 3 gün tut. Sosu da ayrı sakla, koyulaşırsa bir çay kaşığı suyla aç."
   ]
 }

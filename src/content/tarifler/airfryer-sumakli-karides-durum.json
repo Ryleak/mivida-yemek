@@ -41,12 +41,18 @@
     }
   ],
   "adimlar": [
-    "Ayıklanmış karidesi çözdür, süz ve iyice kurula; suyu kalırsa kızarmaz.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Sumak, kuru nane, yağ, limon suyu ve tuzu karıştır. Karidesi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 200 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Karidesi ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 9 dakika pişir. Yarısında sepeti bir kez salla.",
-    "Pembe ve mat olup C biçimi alınca hazırdır; halka gibi büzüştüyse fazla pişmiştir.",
-    "Lavaşı 20 saniye ısıt ki kırılmasın. Ortasına diz, altını içe katla, sıkıca sar."
+    "Sebzeyi hazırla: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. {domates} domatesi yıka, 2 cm kalınlığında yuvarlak dilimle. {biber} yeşil biberin sapını kes, boyuna ikiye böl, çekirdeğini çıkar; dürümün içinde uzun parça daha kolay sarılır.",
+    "Sebzeyi önce pişir: Domatesi ve biberi {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştır, sepete tek sıra diz. 200 derecede 4 dakika pişir. Biberin kabuğu kabarmaya, domates suyunu salmaya başlar.",
+    "Karidesi kurula: {karides} ayıklanmış karidesi donuksa bir gece önceden dolapta çözdür ya da kapalı poşette soğuk suda 20 dakika tut. Süz, kâğıt havluyla bastırarak kurula. Kuyruk kabuğu kaldıysa çek, dürümde ağza gelir.",
+    "Karidesi baharatla: Karidesi {zeytinyagi:6} zeytinyağı, {kuru-nane} kuru nane, {sumak:1} sumak, {tuz:1.5} tuz ve {karabiber:0.5} karabiberle karıştır. Limon suyunu şimdi koyma; çiğ karidesi sertleştirir ve sepette buhar çıkarır.",
+    "Birlikte pişir: Sebzeyi bir yana topla, karidesi boş yere tek kat yay. 200 derecede 3 dakika pişir, karidesleri maşayla çevir, 2–3 dakika daha pişir. Karides pembe ve mat olmalı, C harfi gibi kıvrılmalı. En irisini kes; içi camsıysa 1 dakika daha tut.",
+    "Limonla, lavaşı ısıt: Karidesi ve sebzeyi maşayla tabağa al, sulu kısmı sepette kalsın. Üstüne {limon-suyu} limon suyunu ve {sumak:1} sumağı ver. Cihazı kapat, {lavas} lavaşı dörde katlayıp sıcak sepete koy, kapağı kapat ve 1 dakika bekle; yumuşar, sararken kırılmaz.",
+    "Sar: Lavaşı aç. Biberi ve domatesi orta çizgiye, karidesi üstüne diz; altta ve yanlarda dört parmak boşluk bırak. Alt kenarı içe katla, yanından sıkıca sar. Ek yeri alta gelecek biçimde 1 dakika beklet ki açılmasın, sonra ikiye kes."
+  ],
+  "puf": [
+    "Lavaşı cihaz çalışırken koyma. Fan onu ısıtıcıya kaldırır, hem yanar hem kurur; kapalı cihazın kendi sıcağı yeter.",
+    "Dürüm sulanıyorsa domatesten gelir. Pişen dilimleri lavaşa koymadan önce tabağın kenarında 1 dakika süz.",
+    "Sumağın yarısını sona ayır. Pişen sumak rengini verir ama ekşisi azalır, sonda konan ekşiyi geri getirir.",
+    "Lavaş soğuyunca sertleşir, sarılı dürüm saklanmaz. Artan karidesi kapaklı kapta dolapta 1 gün tut, soğuk olarak yeni lavaşa sar."
   ]
 }

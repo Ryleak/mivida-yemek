@@ -1,9 +1,10 @@
 {
   "ad": "Barbunya pilaki",
-  "ozet": "Soğuk da yenir.",
-  "sure": 60,
+  "ozet": "Geceden 8 saat ıslanır; ılık ya da soğuk yenir.",
+  "sure": 90,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "barbunya",
@@ -22,16 +23,28 @@
       "miktar": 200
     },
     {
+      "urun": "sarimsak",
+      "miktar": 10
+    },
+    {
       "urun": "zeytinyagi",
       "miktar": 30
     }
   ],
   "adimlar": [
-    "Barbunyayı akşamdan bol suda ıslat. Sabah suyunu dök, yıka.",
-    "Bol taze suda kaynat, köpüğünü al, kısık ateşte yumuşayana kadar 30-40 dakika pişir; tuzu sonra at, yoksa kabuk sertleşir. Süz.",
-    "Soğanı ince, havucu küçük küp doğra. Tencerede yağda orta ateşte 5 dakika çevir.",
-    "Rendelenmiş domatesi ekle, 3 dakika pişir.",
-    "Barbunyayı, 1 su bardağı sıcak suyu ve tuzu ekle, kapağı aralık 20 dakika kısık ateşte pişir.",
-    "Ilıyınca ye; ertesi gün daha lezzetli olur. Limon ve maydanozla iyi gider."
+    "Geceden ıslat: {barbunya} kuru barbunyayı tepsiye yay, taşını ve buruşuk tanesini ayır. Derin bir kaba koy, {su:1500} soğuk suyu ekle, 8–12 saat beklet. Hava sıcaksa kabı dolaba koy, tezgâhta ekşir. Bu bekleme süreye dahil değildir. Taneler iki katına çıkar.",
+    "Haşlamaya başla: Islatma suyunu dök, barbunyayı durula. Geniş tencereye {su:1500} taze suyla koy, yüksek ateşte kaynat, köpüğünü kaşıkla al. 10 dakika fokur fokur kaynat. Az pişen barbunya mideyi bozar; bunu yapan madde ancak kuvvetli kaynamada yok olur.",
+    "Yumuşayana kadar pişir: Ateşi kısığa al, kapağı aralık bırak, 35–45 dakika pişir. Su tanelerin altına inerse kaynar su ekle. Tuz ve domates koyma; domatesin ekşisi kabuğu sertleştirir. Bir taneyi dilinle damağına bastır, unlu biçimde ezilmeli. Ezilmiyorsa 10 dakika daha pişir; sonradan domatesin içinde yumuşamaz.",
+    "Sebzeyi doğra: Barbunya pişerken {sogan} soğanı yemeklik doğra, yani yarım santimden küçük küp kes. {havuc} havucu soy, yarım santimlik küp yap. {sarimsak} sarımsağı ince dilimle. {domates} domatesi rendele, kabuğunu at.",
+    "Sosu kur: Haşlamanın bitmesine 10 dakika kala 24 cm'lik ikinci tencereyi orta ateşte 1 dakika ısıt. {zeytinyagi} zeytinyağını, soğanı ve havucu koy, 5 dakika, soğan şeffaflaşana kadar çevir. Sarımsağı ekle, 30 saniye sonra domatesi dök, 3–4 dakika koyulaştır.",
+    "Barbunyayı ekle: Barbunyayı süz; koyu haşlama suyu yemeği karartır, dök. Barbunyayı sosa al, {su:300} sıcak suyu, {tuz:7} tuzu ve {karabiber:1} karabiberi ekle. Kaşığı dipten geçirerek bir kez karıştır, taneleri ezme.",
+    "Kısık ateşte bitir: Kaynayınca kapağı aralık bırak, kısık ateşte 18–20 dakika pişir. Ara sıra tencereyi salla. Havuç çatalla kolay delinmeli, su koyulaşıp barbunyanın yarısına inmeli. Kurursa yarım çay bardağı sıcak su kat.",
+    "Tencerede ılıt: Ocağı kapat, kapağı kapalı 10 dakika beklet. Barbunya tuzu ve yağı bu sürede içine çeker, suyu kıvam alır. Tuzuna bak, geniş tabağa suyuyla yay, ılık ye. Soğuk yiyeceksen soğuyunca dolaba koy."
+  ],
+  "puf": [
+    "Düdüklüde haşlama 15–20 dakikaya iner; buharını kendiliğinden bırak, hızlı açarsan kabuklar patlar. Yavaş pişirici ise barbunyaya uygun değildir, içindeki su fokurdayacak kadar ısınmaz.",
+    "Kabukları soyulup dağılıyorsa ateş yüksektir. İlk 10 dakikadan sonra su yalnız kıpırdasın.",
+    "Bir yıldan eski barbunya saatlerce pişse de sert kalır. Paketin tarihine bak, eskiyse yeni al.",
+    "Saklama: Dolapta kapaklı kapta 3 gün durur, ertesi gün tadı oturur. Haşlanmış sade barbunyayı buzlukta 2 ay tutabilirsin."
   ]
 }

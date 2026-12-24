@@ -1,7 +1,7 @@
 {
   "ad": "Tavuk şiş ve kabak lokmaları",
   "ozet": "Airfryer'da şiş, yanında yumuşak kabak.",
-  "sure": 23,
+  "sure": 21,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "airfryer",
@@ -25,10 +25,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı kalın yarım ay kes. Tavuğu ayrı tahtada 2 cm boyunda küple. İki ayrı kaba koy.",
-    "Yağı ve kekiği iki kaba paylaştır. Cihaza uygun kısa metal şiş yoksa tavukları doğrudan tek sıra diz.",
-    "190 °C’de önce tavuğu 5 dakika pişir. Çiğ ete temas etmiş kapları kaldır.",
-    "Kabağı yanına ekle, tavukları çevir. 5–8 dakika daha pişir. Gerekirse kabakları ayrı partiye al.",
-    "Tavukların en kalınında 74 °C ölç. Sebzeyi kendi temiz maşasıyla tabağa al. Şiş varsa sıcak metalden koruyarak çıkar."
+    "Kabağı kes: {kabak} kabağı yıka, uçlarını al, kabuğunu soyma; kabuk lokmayı bir arada tutar. Boyuna ikiye böl, 2 cm kalınlığında yarım aylar kes. Kâğıt havluyla kesik yüzlerini kurula ve bir kaba koy.",
+    "Tavuğu doğra: {tavuk-gogsu} tavuk göğsünü dolaptan şimdi çıkar, yıkama, kurula. Liflerine dik yönde 2,5 cm'lik küpler kes, ayrı bir kaba al. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İki kabı da tatlandır: Tavuğa {zeytinyagi:3} zeytinyağı, {kekik:0.5} kekik, {tuz:1.5} tuz ve {karabiber:0.5} karabiber koyup karıştır. Kabağa {zeytinyagi:3} zeytinyağı ve {kekik:0.5} kekik koy, tuz atma; tuzlanan kabak suyunu sepete bırakır, tavuk kızaracağına haşlanır.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 3 dakika çalıştır. Beklerken sepete sığan kısa metal şişin varsa tavukları diz, küplerin arasında parmak ucu kadar boşluk bırak. Şiş yoksa küpleri tek tek dizeceksin; pişme süresi aynıdır.",
+    "Yan yana pişir: Tavuğu sepetin bir yarısına, kabağı öbür yarısına tek sıra koy. 200 derecede 6 dakika pişir. Tavuğun dışı beyazlaşır, kabağın kenarı sararmaya başlar.",
+    "Çevir, bitir: Tavuğu maşayla çevir, kabakları ters yüz et. 5–6 dakika daha pişir. Tavuğun köşeleri altın rengi olmalı; kabağa çatal batırınca ortası direnmeden geçmeli, kabuğu ise hâlâ tutmalı.",
+    "Kontrol et, tuzla: En iri tavuğu ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Tavuk hazır, kabak diriyse tavuğu tabağa al, kabağı 2–3 dakika daha tut. Kabağa {tuz:0.5} tuz serp. Tavuğu tabakta 2 dakika beklet, akan suyunu kabağın üstüne gezdir."
+  ],
+  "puf": [
+    "Kabağı 2 cm'den ince kesme. İncesi tavuk pişene kadar büzülür, yumuşak lokma yerine kuru cips olur.",
+    "Metal şiş sepetten kızgın çıkar. Eti çatalla iterek tabağa sıyır, şişe çıplak elle dokunma.",
+    "Tahta şiş kullanacaksan önce 20 dakika suda beklet, uçlarını sepete sığacak boyda kes; kuru tahta kararır.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kabak sulanır; ısıtırken airfryer'da 180 derecede 4 dakika tut."
   ]
 }

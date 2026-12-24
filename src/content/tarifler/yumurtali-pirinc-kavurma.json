@@ -1,9 +1,10 @@
 {
   "ad": "Yumurtalı pirinç kavurma",
-  "ozet": "Dolaptaki pilavla.",
-  "sure": 20,
+  "ozet": "Taze pilavla ya da dünden kalanla.",
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "pirinc",
@@ -27,11 +28,18 @@
     }
   ],
   "adimlar": [
-    "Pirinci yıka, 1,5 katı tuzlu suyla 12 dakika pişir. Tepsiye yayıp tamamen soğut; sıcak pirinç lapa olur. Dünden kalan pilav en iyisi.",
-    "Yumurtaları çırp. Geniş tavada yağın yarısını yüksek ateşte ısıt, yumurtayı dök, 1-2 dakika karıştırarak tamamen pişir, kenara al.",
-    "Kalan yağla donuk sebzeyi yüksek ateşte 4 dakika çevir.",
-    "Pirinci ekle, kaşıkla topakları ez, 3 dakika sürekli çevir.",
-    "Soya sosunu ve yumurtayı ekle, 1 dakika çevir.",
-    "Tadına bak, gerekirse soya ekle. Sıcak ye."
+    "Pirinci pişir: {pirinc} pirinci süzgeçte, akan su berraklaşana kadar 1 dakika yıka. Küçük, kapaklı tencerede {su:250} kaynar suya at, tuz koyma. Yeniden fokurdayınca kapağı kapat, en kısık ateşte 12 dakika pişir. Su her zamankinden azdır, çünkü kavrulacak tane diri kalmalı. Dolapta dünden kalan pilavın varsa bu adımı ve sonrakini atla.",
+    "Pirinci soğut: Pişen pirinci geniş bir tepsiye ya da büyük tabağa ince bir kat hâlinde yay, çatalla havalandır. Açık pencere önünde 6–7 dakika dursun; buharı uçunca taneler kurur. Sıcak ve nemli pirinç tavada ezilip lapa olur.",
+    "Yumurtayı pişir: Pirinç soğurken {yumurta} yumurtayı çatalla çırp. 28 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt, {zeytinyagi:3} zeytinyağını ve yumurtayı koy. 1–2 dakika spatulayla iri iri toplayarak pişir. Akışkan yer kalmayınca (71 °C) tabağa al, 2 cm'lik parçalara ayır.",
+    "Sebzeyi kavur: Ateşi orta-yükseğe çıkar, {zeytinyagi:4} zeytinyağını koy. {karisik-sebze} karışık sebzeyi dondurucudan çıkarıp çözdürmeden tek kat yay. 5–6 dakika çevirerek kavur; önce su salar, sonra su uçar ve kenarlar kızarır. En iri parça ısırınca yumuşak olmalı.",
+    "Pirinci ekle: Sebzeyi kenara it, boşalan yere {zeytinyagi:3} zeytinyağını ve pirinci koy. Topakları kaşığın sırtıyla bastırarak ayır. 1 dakika dokunmadan bırak, altı hafif kızarsın, sonra sebzeyle karıştırıp 2–3 dakika sürekli çevir. Taneler tavada zıplar gibi ayrı durunca hazırdır.",
+    "Soyayla tatlandır: {soya-sosu} soya sosunu pirincin üstüne değil, tavanın kızgın kenarına gezdir; hemen fokurdayıp kokusu açılır. {karabiber:0.5} karabiberi at, 30 saniye hızlıca çevir. Bütün taneler açık kahverengi olsun.",
+    "Yumurtayla birleştir: Yumurtayı tavaya döndür, 30 saniye çevirip ısıt. Pirincin ortası dumanı tütecek kadar sıcak olmalı. Tadına bak; soya tuzlu olduğu için ayrıca tuz çoğu zaman gerekmez. İki kâseye böl, sıcak ye."
+  ],
+  "puf": [
+    "Dünden kalan pilavla yemek 15 dakikada biter. Dolaptan çıkınca topaktır, tavaya koymadan önce ıslak elle ufala.",
+    "Pilavı geceye tezgâhta bırakma. Pişince 2 saat içinde kapaklı kapta dolaba koy, ertesi gün kavur; oda sıcaklığında duran pilav mide bozar.",
+    "Pirinç yapışıp topaklanıyorsa karıştırmayı bırak, ateşi yükselt ve 1 dakika bekle. Nemi uçunca kendiliğinden ayrılır.",
+    "Saklama: Dünkü pilavla yaptıysan artanı saklama, o gün bitir. Taze pilavla yaptıysan dolapta 1 gün durur; dumanı tütene kadar ısıt."
   ]
 }

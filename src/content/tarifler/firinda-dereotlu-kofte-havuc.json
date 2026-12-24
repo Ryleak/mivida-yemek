@@ -33,13 +33,19 @@
     }
   ],
   "adimlar": [
-    "Kıymayı bir tutam tuz ve karabiberle 2 dakika yoğur. Elini ıslatıp 5 yassı köfte yap, ortalarına parmağınla hafifçe bastır; pişerken şişmez.",
-    "Havucu soy, yarım parmak kalınlığında çubuklar kes; ince çubuk çabuk pişer.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Köfteleri bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Havucu kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, tepsiye tek sıra yay, 8 dakika pişir. Daha geç yumuşadığı için önce girer.",
-    "Köfteleri ekle, üst üste gelmesin. 20 dakika daha pişir. Yarısında parçaları bir kez çevir.",
-    "Bir köfteyi ortadan kes: içinde pembelik kalmamalı.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), 10 dakika ısınsın. Rafı ortaya tak, tepsiye pişirme kâğıdı ser.",
+    "Havucu çubuk kes: {havuc} havucu yıka, soy, iki ucunu at. 6 cm'lik parçalara böl, her parçayı 1 cm kalınlığında çubuk yap. Çubuklar eş kalınlıkta olsun; ince olan yanarken kalını sert kalır. Kâğıt havluyla kurula, {zeytinyagi:7} zeytinyağı ve {tuz:1} tuzla harmanla.",
+    "Önce havucu pişir: Havucu tepsiye tek sıra yay, 12 dakika pişir. Havuç sert bir sebzedir, köfteyle birlikte girerse çiğ kalır. Bu 12 dakikada köfteyi hazırlayacaksın.",
+    "Harcı yoğur: {dereotu:4} dereotunu yıka, kurula, kalın saplarını atıp ince kıy. {sarimsak} sarımsağı ez. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar; dereotunu, sarımsağı, {tuz:1.5} tuzu, {karabiber:0.5} karabiberi ve {su:15} soğuk suyu ekle. Harç toparlanıp eline yapışana kadar 2–3 dakika yoğur.",
+    "Köfteleri yap: Elini ıslat, harçtan 5 eşit köfte yap; 1,5 cm kalınlıkta, avuç içinden küçük olsunlar. Ortalarına parmağınla hafif çukur bas ki kabarmasınlar. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Birlikte pişir: Tepsiyi çıkar, havucu çevirip bir yana topla, köfteleri boş yere birbirine değmeden diz. 8 dakika pişir, köfteleri çevir, 7 dakika daha pişir. Köftelerin üstü kahverengi, havucun uçları kızarık olmalı.",
+    "Limonlu sosu karıştır: Son dakikalarda {limon-suyu} limon suyunu, {zeytinyagi:4} zeytinyağını ve ince kıyılmış {dereotu:2} dereotunu küçük bir kapta çatalla çırp. Limon fırına girmez; çiğ kalınca kokusu canlı olur.",
+    "Kontrol et, sosla: Bir köfteyi ortadan kes; içi pembe olmamalı (71 °C). Havuca çatal batır, hafif bir dirençle girmeli. Olmadıysa 3 dakika daha tut. Köfteyi 2 dakika dinlendir, havucun yanına al, sosu ikisinin de üstüne gezdir."
+  ],
+  "puf": [
+    "Dereotunu kurulamadan kıyma; ıslak dereotu bıçağın altında ezilir, suyu da harcı gevşetir.",
+    "Limon suyunu çiğ harca koyma. Asit etin dışını erken sertleştirir, köfte pişerken çatlar.",
+    "Kalın havuçların ortası sert kalıyorsa havucu en başta 4–5 dakika daha uzun pişir; köftenin süresini uzatırsan köfte kurur.",
+    "Saklama: Köfte ve havuç kapaklı kapta dolapta 3 gün durur. Isıttıktan sonra sosla; sos için ayrı bir kap kullan."
   ]
 }

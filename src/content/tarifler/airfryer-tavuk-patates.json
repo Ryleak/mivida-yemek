@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer tavuk ve patates",
   "ozet": "Yanı da içinde.",
-  "sure": 30,
+  "sure": 33,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -29,10 +29,19 @@
     }
   ],
   "adimlar": [
-    "Patatesi 2 cm'lik küpler doğra, yağın yarısı ve tuzla harmanla.",
-    "Airfryer'ı 190 derecede ısıt, patatesi koy, 10 dakika pişir; daha geç piştiği için önce girer.",
-    "Bu arada tavuğu 3 cm'lik küpler doğra, kalan yağ, toz biber, kekik ve tuzla karıştır. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
-    "Tavuğu patatesin üstüne ekle, karıştır, 16 dakika daha pişir; yarısında salla.",
-    "En kalın tavuk parçasını kes: içi beyaz, akan su berrak olmalı."
+    "Patatesi doğra: {patates} patatesi soy, 2 cm'lik küpler doğra. Airfryer'ı boş olarak 200 derecede çalıştırmaya başla, 3–4 dakikada ısınır. Süzgeçte soğuk suyun altında 30 saniye çalkala; nişastası akar, küpler sepette birbirine yapışmaz. Temiz bir beze sarıp dokununca kuru gelene kadar bastır.",
+    "Patatesi yağla: Patatesi geniş bir kapta {zeytinyagi:6} zeytinyağı ve {tuz:2} tuzla, her küp parlayana kadar karıştır. Yağ değmeyen yüz kızarmaz, kurur.",
+    "Önce patates: Patatesi sepete yay, 200 derecede 10 dakika pişir; 5. dakikada bir kez salla. Patates tavuktan yaklaşık 10 dakika geç pişer, birlikte girerlerse içi çiğ kalır.",
+    "Tavuğu hazırla: Patates pişerken {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan çıkar, yıkama, kâğıt havluyla kurula. Yağ topaklarını kes, 3–4 cm'lik parçalara böl. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Tavuğu baharatla: Tavuğu boşalan kapta {zeytinyagi:4} zeytinyağı, {kirmizi-toz-biber} kırmızı toz biber, {kekik} kekik, {tuz:4} tuz ve {karabiber:1} karabiberle, kuru baharat görünmeyene kadar karıştır. Bekletmen gerekmez, patatesin 10 dakikası dolunca sepete girecek.",
+    "Birleştir: Sepeti çek, patatesi salla ve düzle. Tavuk parçalarını üstüne tek sıra, aralıklı diz; altına akan suyu patatese tat verir. 7 dakika pişir.",
+    "Karıştır, bitir: Tavuğu maşayla çevir, alttaki patatesi kaşıkla yukarı al. 7–8 dakika daha pişir. Tavuk koyu kızarmış, patatesin köşeleri altın rengi olmalı.",
+    "Kontrol et, beklet: En kalın tavuk parçasını kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Patatesin en irisine bıçak batır, direnmeden girmeli. Tavuk hazır, patates diriyse tavuğu tabağa al, patatesi 3 dakika daha pişir. Tabakta 2 dakika beklet, sepetin altındaki et suyunu patatesin üstüne gezdir."
+  ],
+  "puf": [
+    "İki porsiyon, küçük sepeti ağzına kadar doldurur. O zaman patatesi 15 dakikada tek başına bitir, tabağa al, tavuğu 14 dakika pişir, son 2 dakikada patatesi geri koy.",
+    "Toz biberi patatese koyma. 25 dakika sıcakta kalınca yanar ve acılaşır; tavuğun üstünde yalnız 15 dakika kalır.",
+    "Göğüs kullanırsan parçaları 3 cm doğra, patatesi 14 dakika önden pişir, tavuğa 10 dakika yeter.",
+    "Saklama: Soğuyunca en geç 2 saat içinde kapaklı kapta dolaba koy, 3 gün içinde ye. Airfryer'da 180 derecede 6 dakikada ısınır."
   ]
 }

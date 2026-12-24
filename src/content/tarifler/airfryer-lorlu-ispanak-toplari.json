@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer lorlu ıspanak topları",
   "ozet": "Etsiz akşam yemeği, bol protein.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Airfryer'ı 190 derecede 3 dakika ısıt. Ispanağı yıka, kurula, çok ince kıy; az tuzla ov, suyunu sık.",
-    "Suyu süzülmüş loru ıspanak, rendelenmiş kaşar, yulaf unu, yumurta ve sarımsak tozuyla yoğur. Harç ele yapışırsa 2 dakika beklet.",
-    "Islak elle 3 santimlik 12 top yap. Sepete pişirme kağıdı ser, topları aralıklı diz, üstlerine yağ sür.",
-    "11 dakika pişir. Dışı kızarmış, içi toparlanmış olmalı; ıslaksa 2 dakika daha tut.",
-    "Domates sosunu küçük bir kapta son 3 dakika sepetin kenarında ısıt, topları batırarak ye."
+    "Ispanağı hazırla: {ispanak} ıspanağın kalın saplarını kopar, yapraklarını bol suda iki kez yıka; dipte kum kalmasın. Süz, temiz bezle kurula, çok ince kıy. {tuz:1} tuzla 1 dakika ov, avucunda sıkıp yeşil suyunu at. Hacmi üçte bire iner.",
+    "Harcı yoğur: {lor} loru süzgeçte kaşıkla bastırarak süz. Geniş kapta ıspanak, {kasar} rendelenmiş kaşar, {yulaf-unu} yulaf unu, {yumurta} yumurta, {sarimsak-tozu} sarımsak tozu, {tuz:1} tuz ve {karabiber:0.5} karabiberle elinle 1 dakika yoğur. Kaşar tuzludur, tuzu artırma.",
+    "Dinlendir, cihazı ısıt: Harcı 3 dakika bırak; yulaf unu suyu çeker, harç ele daha az yapışır. Bu sırada airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. Kâğıdı şimdi koyma, boş sepette uçar.",
+    "Topları yuvarla: Elini ıslat, harçtan dolu bir yemek kaşığı al, avuçlarının arasında 4 cm'lik top yap. İki kişilik ölçüden 15 kadar top çıkar. Dağılıyorsa avucunda bir kez sıkıp sonra yuvarla; elin yapıştıkça yeniden ıslat.",
+    "Diz ve yağla: Sıcak sepete pişirme kâğıdı koy, topları aralarında bir parmak boşlukla diz. {zeytinyagi} zeytinyağını fırçayla her birinin üstüne ve yanlarına sür. Yağ değmeyen yer beyaz ve kuru kalır.",
+    "Pişir: 190 derecede 12–13 dakika pişir. 8. dakikada topları maşayla hafifçe yuvarla, altları da kızarsın; daha erken dokunursan kabuk tutmadan ezilir. Üstleri altın rengi, yer yer kahverengi olmalı.",
+    "Sosu ısıt, tabağa al: Son 3 dakikada {domates-sosu} domates sosunu küçük tencerede kısık ateşte, kenarı fokurdayana kadar ısıt. Bir topu ikiye böl; içi nemli ama akışkan olmamalı (71 °C), ıslaksa 2 dakika daha tut. Topları 2 dakika beklet, sosu yanına kâsede koy."
+  ],
+  "puf": [
+    "Harç hâlâ çorba gibiyse ıspanak ya da lor iyi süzülmemiştir. Bir kaşık daha yulaf unu kat, 3 dakika bekle.",
+    "Topları sosun içinde bekletme, kabukları 2 dakikada yumuşar. Yerken batır.",
+    "Büyük top yapma. 5 santimi geçince dışı kahverengiye döner, ortadaki yumurta çiğ kalır.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. 180 derecede 4 dakikada ısınır. Çiğ topları da 1 gün önceden yuvarlayıp dolapta tutabilirsin."
   ]
 }

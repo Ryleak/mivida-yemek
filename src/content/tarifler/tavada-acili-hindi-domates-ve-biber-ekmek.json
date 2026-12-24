@@ -1,7 +1,7 @@
 {
   "ad": "Tavada acılı hindi, domates ve biber, ekmek",
   "ozet": "Tek tavada, kısa sürede.",
-  "sure": 22,
+  "sure": 23,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,12 +41,17 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Domatesi iri dilimle, biberi boyuna ikiye böl.",
-    "Yağ, biber salçası, pul biber, kimyon ve bir kaşık suyu ez. Hindiyi bu karışıma bula.",
-    "Geniş tavayı yüksek ateşte 2 dakika ısıt; kızmazsa et suyunu bırakır. Hindiyi tek sıra yay, 2 dakika dokunma. Sonra karıştırarak 8 dakikaya tamamla. En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur. Tabağa al.",
-    "Aynı tavayı yıkamadan kullan, dibindeki tat sebzeye geçsin. Biberi ekle 2 dakika çevir, sonra domatesi koy; toplam 6 dakikada suyunu salıp koyulaşsın.",
-    "Hindiyi geri koy, birlikte 1 dakika ısıt.",
-    "Ekmeği ısıt, yemeğin suyuna banarak ye."
+    "Sebzeyi doğra: {domates} domatesi 2 cm'lik küp doğra, tahtada kalan suyunu da kaba sıyır; sosun suyu odur. {biber} yeşil biberin sapını ve çekirdeğini ayır, 2 cm'lik parçalara kes. Sebze önce doğranır ki tahta çiğ ete değmeden işi bitsin.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde parmak kalınlığında (1,5 cm) şeritler kes. {kimyon} kimyonu ve {tuz:1.5} tuzu serpip bula; bekletmeden pişebilir. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Ekmeği tavada kızart: 28 cm'lik tavayı orta ateşe koy, {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya yatır. Tava ısınırken ekmek de her yüzünden 1–2 dakikada kızarır. Kenara al.",
+    "Hindiyi kızart: Ateşi orta-yükseğe çıkar, {zeytinyagi:5} zeytinyağını koy. Yağ dalgalanınca hindiyi tek sıra yay, 3 dakika hiç oynatma; altı kızarınca kendiliğinden kalkar. Çevir, 2 dakika daha pişir, tabağa al. Ortası hâlâ hafif pembe olabilir, sosta tamamlanacak.",
+    "Biberi ve salçayı kavur: Ateşi ortaya indir. Aynı tavaya {zeytinyagi:3} zeytinyağını ve yeşil biberi koy, 2 dakika çevir. {biber-salcasi} biber salçasını ve {pul-biber} pul biberi ekle, 1 dakika ez. Rengi koyulaşıp kokusu çıkınca dur, daha uzun kalırsa acılaşır.",
+    "Domatesi ekle: Domatesi suyuyla, {su:30} suyu ve {tuz:1} tuzu kat. Dipteki kahverengi tortuyu kaşıkla kazı, hindinin tadı oradadır. 4 dakika açıkta pişir; domatesin köşeleri ezilmeli, sos kaşıkta tutunmalı.",
+    "Hindiyi sosta tamamla: Hindiyi tabakta biriken suyuyla geri koy, 2 dakika karıştırarak pişir. En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Sos koyuysa 1 kaşık su kat, suluysa 1 dakika daha kaynat. Derin tabağa al, kızarmış ekmeği suyuna banarak ye."
+  ],
+  "puf": [
+    "Salçayı çiğ ete bulama. Salça şekerlidir; hindi kızarana kadar tavada yanar, et de altından kızaramaz.",
+    "Hindi tavada su salıp haşlanıyorsa tava yeterli ısınmamıştır. Ateşi yükselt, suyu uçana kadar karıştırmadan bekle.",
+    "Saklama: Hindiyi sosuyla kapaklı kapta, 2 saat geçmeden dolaba koy, 3 gün içinde ye. Ekmeği ayrı tut; ısıtırken 1–2 kaşık su ekle, dumanı tütsün."
   ]
 }

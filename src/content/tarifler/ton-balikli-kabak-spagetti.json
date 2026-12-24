@@ -1,7 +1,7 @@
 {
   "ad": "Ton balıklı kabak spagetti",
   "ozet": "Makarna yerine kabak şeritleri, yeşil çekirdek sosu ve ton balığı.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -45,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Ton balığını süzgeçte kaşıkla bastırıp suyunu akıt.",
-    "İri parçalar kalacak biçimde çatalla ayır. Limon suyu, zeytinyağı ve karabiberle karıştır; ayrıca pişirmen gerekmez.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Ton balığını üstüne koyup bekletmeden ye."
+    "Kabağı şerit yap: {kabak} kabağı yıka, iki ucunu kes, soyma. Soyacakla boydan boya uzun şeritler çıkar, her üç dört çekişte kabağı çevir. Kalan çekirdekli göbeği ince dilimle. Hepsini kâğıt havluya yayıp üstünden bastır; nem burada kalırsa sosu sulandırmaz.",
+    "Çekirdeği kavur: 28 cm'lik yapışmaz tavada {kabak-cekirdegi} kabak çekirdeğini yağsız, orta ateşte 2 dakika sallayarak kavur. Kabarıp çıtırdayınca tahtaya dök. Tavayı ocaktan al, birazdan kabak için kullanacaksın.",
+    "Ton balığını hazırla: {ton-baligi} ton balığını süzgece al, kaşığın tersiyle bastırıp sıvısını akıt. Çatalla iri parçalara ayır, {limon-suyu:5} limon suyu ve {karabiber} karabiberle harmanla. Konserve balık pişmiştir, tavaya girmesi gerekmez; kabak pişene kadar tezgâhta beklesin.",
+    "Yeşil sosu karıştır: Çekirdeği {feslegen} fesleğen yaprağı ve {sarimsak} sarımsakla havanda döv ya da tahtada incecik kıy. {yogurt} yoğurt, {zeytinyagi} zeytinyağı, {limon-suyu:5} limon suyu ve {tuz:0.5} tuzla karıştır. Tuzu az tut, balık zaten tuzludur.",
+    "Tavayı kızdır: Tavayı orta ateşte 1 dakika ısıt, sonra ateşi yükselt. Bir damla su değdiği anda cızırdamalı. Tava soğukken giren kabak suyunu yavaş yavaş salar ve haşlanır.",
+    "Kabağı çevir: Şeritleri yağsız ve tuzsuz koy, maşayla 2 dakika durmadan çevir. Rengi parlayıp bükülmeye başlayınca, daha diriyken ocaktan al. Dipte su varsa tavayı eğip dök, 1 dakika bekle.",
+    "Sosla karıştır, tabağa al: Sosu ocak kapalıyken kabağa ekle, şeritlere sar. Tabağa çatalla döndürerek al, ton balığını limonlu suyuyla üstüne koy. Balığı tavaya atma; pişmiş balık ikinci kez ısınınca kurur ve lif lif dağılır. Hemen ye."
+  ],
+  "puf": [
+    "Yağda konserve ton aldıysan daha sıkı bastırıp süz, yoksa sos ağırlaşır. Suda konserve olanda sosun yağı yeter.",
+    "Sos kabağa tutunmuyorsa kabak ıslaktır. Şeritleri maşayla süzgece al, silkele, sonra sosu ekle.",
+    "Kabak şeritlerini sabahtan hazırlayabilirsin. Kâğıt havlu serili kapaklı kapta dolapta bekler, akşama iş 10 dakikaya iner.",
+    "Saklama: Karıştırılmış tabak beklemez. Artan ton balığını kapaklı kapta dolaba koy, ertesi gün soğuk ye."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 22,
   "porsiyon": 1,
   "ogun": "ana",
+  "sekil": "tava",
   "bulasik": 2,
   "malzemeler": [
     {
@@ -40,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Kabağı soyacakla uzun şeritler halinde soy, çekirdekli göbeği bırak. Fesleğen, kabak çekirdeği ve sarımsağı döv ya da rondodan geçir; yoğurtla karıştır.",
-    "Ayıklanmış karidesin sırtındaki siyah damarı çek, durulayıp iyice kurula. Ezilmiş sarımsak, pul biber ve zeytinyağıyla harmanla.",
-    "Tek kat dizip 190 °C’de 5-6 dakika pişir, yarısında salla. Pembeleşip C şeklinde kıvrılınca hemen al; halka gibi kapandıysa fazla pişmiştir.",
-    "Kabağı geniş, sıcak tavada kapaksız 2 dakika çevir. Fazlası sulandırır.",
-    "Tavayı ocaktan al, sosu karıştır. Karidesleri üstüne koyup bekletmeden ye."
+    "Karidesi ayıkla: Donuk karidesi geceden dolapta çözdür; unuttuysan ağzı kapalı poşetle 20 dakika soğuk suda tut. {karides} ayıklanmış karidesin sırtını bıçak ucuyla çiz, siyah damarı çekip kâğıt havluyla sil. Yıkama. İki kat havlu arasında kurula, üstü kapalı dolapta beklet. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Kabağı şerit yap: {kabak} kabağı yıka, uçlarını kes. Soyacağı boydan boya çekerek geniş, ince şeritler çıkar; çekirdekli göbeğe gelince dur, göbeği ince dilimle. Hepsini kâğıt havluya yayıp hafifçe bastır.",
+    "Çekirdeği kavur: 28 cm'lik yapışmaz tavayı orta ateşe koy, {kabak-cekirdegi} kabak çekirdeğini yağsız at. 2 dakika sallayarak, kabarıp çıtırdayana kadar kavur. Hemen havana ya da tahtaya dök.",
+    "Yeşil sosu döv: Çekirdeği {feslegen} fesleğen yaprağı ve {sarimsak:2} sarımsakla iri bir ezme olana kadar döv; havanın yoksa bıçakla incecik kıy. {yogurt} yoğurt ve {tuz:1} tuzla karıştır. Sos çok koyuysa 1 tatlı kaşığı soğuk su kat.",
+    "Karidesi pişir: Kalan {sarimsak:3} sarımsağı ince kıy. Tavayı orta-yüksek ateşte 1 dakika ısıt, {zeytinyagi} zeytinyağını koy. Karidesleri {tuz:1} tuzla karıştırıp tek sıra diz, 2 dakika oynatma. Çevir, sarımsağı ve {pul-biber} pul biberi at, 1–1,5 dakika daha pişir. Pembe, mat ve C harfi gibi kıvrıksa tabağa al.",
+    "Kabağı aynı tavada çevir: Tavayı silme, dibindeki sarımsaklı yağ kabağa tat verir. Ateşi yükselt, şeritleri tuzsuz koy ve maşayla 2 dakika durmadan çevir. Bükülecek kadar yumuşayınca dur. Kapak kapatma; su içeride kalırsa kabak haşlanır.",
+    "Sosla karıştır, tabağa al: Tavayı ocaktan al, biriken su varsa dök, 1 dakika bekle. Sosu ekleyip şeritlere sar; ocak kapalı olsun ki yoğurt kesilmesin. Tabağa çatalla döndürerek al, karidesleri üstüne diz. Bekletme, hem karides sertleşir hem kabak sulanır."
+  ],
+  "puf": [
+    "Karidesi kabakla birlikte tavada tutma. Kabak pişene kadar karides halka gibi kapanır ve lastikleşir.",
+    "Sarımsağı karidesi çevirdikten sonra at. Baştan girerse 3 dakikada kararır, bütün yağı acılaştırır.",
+    "Karides seçerken iriye bak; küçük karideste her yüze 1 dakika yeter, uzun tutarsan kurur.",
+    "Saklama: Bu yemek beklemez, soslu kabak sulanır. Artan karidesi kapaklı kapta dolaba koy, ertesi gün soğuk ye."
   ]
 }

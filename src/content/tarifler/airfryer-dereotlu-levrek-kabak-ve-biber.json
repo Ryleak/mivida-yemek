@@ -37,12 +37,18 @@
     }
   ],
   "adimlar": [
-    "Levrek filetoyu kurula, derisine keskin bıçakla iki çizik at; pişerken kıvrılmaz.",
-    "Kabağı parmak kalınlığında yarım ay, biberi iri kare doğra.",
-    "İnce kıyılmış dereotu, ezilmiş sarımsak, yağ, limon suyu ve tuzu karıştır. Levreği bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Airfryer'ı 190 derecede 3 dakika boş çalıştırıp ısıt. Sepete delikli pişirme kâğıdı serersen yıkaması kolay olur.",
-    "Sebzeyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Levreği ve sebzeyi sepete tek sıra yay; üst üste gelirse kızarmaz. 10 dakika pişir. Balığı çevirme, dağılır.",
-    "Çatalla ayrılıyor ve eti mat beyazsa hazırdır.",
-    "Tabağa al, sıcak ye."
+    "Levreği hazırla: {levrek} levrek filetoyu dolaptan çıkar, yıkama, kâğıt havluyla iki yüzünü kurula; en çok derinin kuruluğu önemlidir. Orta hattında kılçık kaldıysa cımbızla çek. Deriye keskin bıçakla, ete inmeden iki üç sığ çizik at; pişerken deri büzülüp filetoyu kıvırmaz.",
+    "Sebzeyi doğra: Airfryer'ı boş olarak 190 derecede 3 dakika çalıştır. {kabak} kabağı yıka, uçlarını kes, boyuna ikiye böl, 1 cm kalınlığında yarım ay doğra. {kapya-biber} kapya biberi çekirdeğinden ayırıp 3 cm'lik kare kes. Kurula, {zeytinyagi:4} zeytinyağı ve {tuz:0.5} tuzla karıştır.",
+    "Sebzeyi başlat: Sebzeyi sepete tek kat yay, 190 derecede 4 dakika pişir. Levrek ince olduğu için 7–8 dakikada pişer; birlikte girerlerse kabak diri kalır.",
+    "Dereotlu ezmeyi yap: {dereotu} dereotunun kalın saplarını at, kalanını yıkayıp kurula, ince kıy. {sarimsak} sarımsağı ez. İkisini {zeytinyagi:6} zeytinyağı, {limon-suyu:4} limon suyu ve {tuz:1.5} tuzla karıştır. Filetonun etli yüzüne sür, deriye sürme. Elini sıcak, köpüklü suyla yıka.",
+    "Balığı koy: Sepeti salla, ortada yer aç. Filetoyu etli yüzü altta, derisi üstte olacak biçimde yatır. Böylece dereotu ve sarımsak fanın altında yanmaz, deri de çıtırlaşır. Deriye {zeytinyagi:1} zeytinyağını sür. Balığı çabuk koy ki sepet soğumasın.",
+    "Pişir: 190 derecede 7–8 dakika pişir, balığı çevirme. Deri kuru ve kenarları altın rengi, kabağın uçları kahverengi olmalı. Balık pişti ama deri yumuşak kaldıysa 200 derecede 1 dakika daha tut.",
+    "Kontrol et, limonla: Filetonun kalın ucuna çatal batır; et mat beyaz ve yaprak yaprak ayrılıyor olmalı (63 °C). Camsıysa 1–2 dakika daha pişir. Geniş spatulayla altından girip derisi üstte tabağa al, sebzeyi yanına koy. {limon-suyu:6} limon suyunu yalnız sebzeye ve tabağın dibine gezdir; deriye dökersen yumuşar."
+  ],
+  "puf": [
+    "Filetonun altı sepete yapışırsa zorlama, 1 dakika bekle, sonra spatulayı yavaşça altına sok. Balığın altına, onun boyunda delikli pişirme kâğıdı koyarsan hiç yapışmaz.",
+    "Limonun hepsini baştan sürme. Asit ince filetoyu pişmeden beyazlatır, eti sıkılaşıp kurur.",
+    "Kabak sulu kaldıysa sepet kalabalıktır. Balığı tabağa al, sebzeyi 200 derecede 2 dakika daha tut.",
+    "Pişmiş levrek dolapta 1 gün durur. Isıtınca balık kokusu artar; soğuk hâlini zeytinyağıyla ye."
   ]
 }

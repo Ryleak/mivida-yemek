@@ -1,7 +1,7 @@
 {
   "ad": "Ispanaklı peynirli tavuk sarma",
   "ozet": "İçi yeşil, dilimleyince güzel duran tavuk.",
-  "sure": 40,
+  "sure": 45,
   "porsiyon": 4,
   "ogun": "ana",
   "alet": "firin",
@@ -41,10 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 °C’ye ısıt. Ispanağı kuru tavada bir dakika söndür, suyunu iyice sık. Biberi ince şerit kes.",
-    "Tavuğu yandan kitap gibi aç. Üstüne pişirme kâğıdı koyup tava tabanıyla eşit incelikte döv.",
-    "İçine ıspanak, kaşar ve biberi koy; kenarda boşluk bırakıp sıkıca sar, kürdanla tuttur.",
-    "Yoğurt, yağ, paprika ve kekiği karıştırıp üstüne sür. Birleşme yeri altta kalacak biçimde tepsiye diz.",
-    "25 dakika pişir. Ölçümü iç harçtan değil etten yap, 74 °C olmalı. 5 dakika dinlendir, kürdanları çıkarıp dilimle."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 200 dereceye getir (fanlıda 180); 10–12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Ruloları tutturmak için 8–10 kürdan ayır, say; sonunda hepsini çıkardığını bilmelisin.",
+    "İç harcı hazırla: {ispanak} ıspanağı bol suda iki kez yıka, süz. Geniş tavaya ıslak hâliyle koy, orta-yüksek ateşte 1–2 dakika, sönene kadar çevir. Süzgece al, kaşıkla bastır, sonra avucunla suyunu sık. {kapya-biber} kapya biberi yarım santimlik şeritlere kes, {kasar} kaşarı rendele.",
+    "Tavuğu kitap gibi aç: {tavuk-gogsu} tavuk göğsünü (3–4 parça) dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Avucunu üstüne bastır, bıçağı yandan yatay sok, karşı kenara 1 cm kala dur ve aç. Üstüne pişirme kâğıdı ört, tava tabanıyla 1 cm'den ince, her yeri eşit olana kadar döv.",
+    "Doldur ve sar: Etin iç yüzüne {tuz:2} tuz ve {karabiber:1} karabiber serp. Ispanağı, kaşarı ve biberi paylaştır; dört kenarda 2 cm boş bırak. Kısa kenardan başlayıp sıkıca yuvarla, birleşme yerini kürdanlarla dikiş gibi tuttur. Elini, tahtayı, bıçağı ve tavanın altını sıcak, köpüklü suyla yıka.",
+    "Yoğurt sosunu sür: {yogurt} yoğurdu, {zeytinyagi} zeytinyağını, {tatli-paprika} tatlı paprikayı, {kekik} kekiği ve {tuz:3} tuzu karıştır. Ruloları birleşme yeri alta gelecek biçimde, 3 cm arayla tepsiye diz. Sosu üstlerine ve yanlarına sür; et kurumaz, kırmızı bir kabuk tutar. Bekletmeden fırına ver.",
+    "Pişir: Orta rafta 25 dakika pişir. Üstü koyu turuncu, kenarları kahverengi olmalı; uçlardan 1–2 damla peynir sızması normaldir. 20. dakikada üstü kararmaya başladıysa folyoyu gevşekçe ört.",
+    "Ortasından kontrol et: En kalın rulonun tam ortasına termometre batır; et de içi de 74 °C olmalı. Termometren yoksa ortadan kes: et bembeyaz, suyu berrak, içi dumanı tütecek kadar sıcak olmalı. Değilse 5 dakika daha pişir.",
+    "Dinlendir, dilimle: Tepside 5 dakika beklet. Hemen kesersen peynir akar, dilim dağılır. Kürdanları sayarak çıkar. Keskin bıçakla 2 cm kalınlığında dilimle, kesik yüzü yukarıda tabağa diz, kâğıttaki suyu gezdir."
+  ],
+  "puf": [
+    "Ispanağın suyunu sıkmak en önemli iştir. Sulu kalırsa rulo tepside haşlanır, dilimlenince içi dağılır.",
+    "Et döverken yırtıldıysa kopan parçayı yırtığın üstüne koy, bindir, sar. Kürdan tutar, pişince belli olmaz.",
+    "Çok doldurma. Kapanmayan rulodan kaşarın hepsi akar; artan ıspanağı ve biberi ruloların arasına koyup pişir.",
+    "Saklama: Dilimlemeden, kapaklı kapta dolapta 3 gün durur. Dilimle, 170 derece fırında folyo altında 10–12 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 10,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "sosis",
@@ -19,9 +20,18 @@
     }
   ],
   "adimlar": [
-    "Sosisi halka doğra.",
-    "Tavada tereyağını orta ateşte erit, sosisi 4 dakika, kenarları kızarana kadar çevir.",
-    "Yumurtaları sosislerin arasına kır, hafif tuzla.",
-    "Ateşi kıs, kapağı kapat, 4-5 dakika pişir. Akı ve sarısı tamamen katılaşmalı."
+    "Sosisi dilimle: {sosis} sosisi dolaptan çıkar. Parlak, ele gelen zar plastikse boydan çizip soy, o yenmez; doğal zar kalabilir. 1 cm kalınlığında yuvarlak dilimle. İnce kesersen kurur, bütün bırakırsan ortası soğuk kalır.",
+    "Tavayı ısıt: 26–28 cm'lik kapaklı tavayı boşken orta ateşte 1,5 dakika ısıt. {tereyagi} tereyağını koy, eriyip köpürünce tabana yay. Tereyağı az görünür; sosis kendi yağını da bırakacak.",
+    "Sosisi kızart: Dilimleri kesik yüzü alta gelecek biçimde tek sıra diz. Orta ateşte 2 dakika oynatma, altında kahverengi bir halka oluşsun. Çevir, öteki yüzü de 1,5–2 dakika kızart. Ortası dumanı tütecek kadar ısınmalı; bir dilimi bölüp bak.",
+    "Yumurtaları kır: Sosis kızarırken {yumurta} yumurtayı tek tek küçük kâselere kır. Ateşi kısığa indir, 20 saniye bekle; kızgın yağa düşen beyaz kabarıp lastikleşir. Dilimleri kenara it, dört boşluk aç ve yumurtaları oraya bırak.",
+    "Tuzunu ayarla: Yalnız yumurtaların üstüne {tuz:0.5} tuz ve {karabiber:0.5} karabiber serp. Sosis tuzludur, onun üstüne tuz atma. Kalın kalan beyazı çatalın ucuyla sosislerin arasına doğru yay; sarıya değme.",
+    "Kapakla pişir: Kapağı kapat, kısık ateşte 4–5 dakika tut. Beyazda saydam yer kalmasın, sarının üstü matlaşsın. Dört yumurta tavayı soğutur; 5. dakikada ortadaki hâlâ akışkansa 1 dakika daha kapalı beklet.",
+    "Tabağa böl: Ocağı kapat, kapağı aç. Spatulayı sosisle yumurtanın altına birlikte sok, iki tabağa ikişer yumurta düşecek biçimde böl. Tavada kalan yağı bir kaşıkla sosislerin üstüne gezdir, sıcakken ye."
+  ],
+  "puf": [
+    "Sosisi yumurtadan önce kızartmak şarttır. Yumurtayla aynı anda girerse kızarmadan haşlanır, tadı düz kalır.",
+    "Kızarırken dilimler kubbe gibi kabarıyorsa zarı çekiyordur; kenarına küçük bir çizik at, düzelir.",
+    "Yumurtanın altı yanıyor, üstü pişmiyorsa ateş yüksektir. Ateşi kıs, tavaya bir kaşık su damlat ve kapağı kapat; buhar üstünü tamamlar.",
+    "Açılan sosis paketini kapaklı kapta dolaba koy, 2–3 gün içinde bitir. Pişmiş yumurtayı saklama, yeniden ısınınca sertleşir."
   ]
 }

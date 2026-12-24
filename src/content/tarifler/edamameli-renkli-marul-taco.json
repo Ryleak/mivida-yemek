@@ -1,9 +1,10 @@
 {
   "ad": "Edamameli renkli marul taco",
   "ozet": "Ekmek yerine marul yaprağı: avokadolu, mor lahanalı edamame.",
-  "sure": 23,
+  "sure": 18,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -44,10 +45,18 @@
     }
   ],
   "adimlar": [
-    "Marulun sağlam iç yapraklarını bütün ayır, yıkayıp kurut. Lahanayı incecik kıyıp limon suyunun yarısıyla ov, mısırı süz.",
-    "Dondurulmuş iç edamameyi kaynar suda 4 dakika haşla, süzüp soğuk sudan geçir. Haşlanmış aldıysan doğrudan kullan.",
-    "Zeytinyağı ve pul biberla karıştırıp ısıya dayanıklı sığ kaba yay. 180 °C’de 8 dakika tut, yarısında karıştır.",
-    "Avokadoyu yoğurt ve kalan limon suyuyla ezip sos yap.",
-    "Yapraklara önce sosu, sonra lahanayı ve mısırı paylaştır; edamameyi en üste koy. Elinle katlayıp ye."
+    "Lahanayı ov: {kirmizi-lahana} kırmızı lahanayı sert kökünden ayır, bıçakla 2 milimetrelik ince teller hâlinde kıy. {limon-suyu:8} limon suyu ve {tuz:0.5} tuzla bir kâsede 1 dakika, avucunda sıkarak ov. Rengi parlak pembeye döner, sertliği kırılır. Yemek bitene kadar tezgâhta beklesin.",
+    "Edamameyi buharda pişir: 24 cm'lik kapaklı yapışmaz tavaya {edamame} iç edamameyi dondurucudan çıktığı gibi koy, {su:100} su ekle. Kapağı kapat, orta-yüksek ateşe al, kaynadıktan sonra 5 dakika pişir. Bir tane alıp ısır; içi sıcak ve yumuşak olmalı. Sertse {su:30} su ekleyip 2 dakika daha tut.",
+    "Marulu hazırla: Edamame pişerken {marul} maruldan avuç içi büyüklüğünde, kâse gibi kıvrık 4–5 yaprak ayır. Soğuk suda yıka, kâğıt havluyla iki yüzünü de kurula. Islak yaprakta sos kayar, taco elinde açılır.",
+    "Sosu ez: {avokado} avokadoyu kaşıkla kabuğundan çıkar, çatalla pürüzü kalmayana kadar ez. {yogurt} yoğurdu, {limon-suyu:10} limon suyunu ve {tuz:0.5} tuzu ekleyip çırp. Kaşıktan ağır akan bir sos olmalı. {misir-konserve} konserve mısırı süzgeçte durulayıp süz.",
+    "Edamameyi kızart: Tavanın kapağını aç, ateşi orta-yüksekte tut, kalan su 1–2 dakikada uçsun. Taban kuruduktan sonra yarım dakika daha bekle ki tava yeniden ısınsın. {zeytinyagi} zeytinyağını gezdir, edamameyi tek sıra yay. 3–4 dakika, dakikada bir sallayarak pişir; yüzlerinde kahverengi benekler çıksın.",
+    "Pul biberi ekle: Ocağı kapat. {pul-biber} pul biberi ve {tuz:1} tuzu at, tavanın sıcağında 20 saniye çevir. Pul biber ateş açıkken girerse yanar ve genzi yakar. Edamameyi 1 dakika soğut, kaynar taneler marulu söndürür.",
+    "Tacoları doldur: Yaprakları tabağa çukur yüzü üstte olacak biçimde diz. Her birinin tabanına bir kaşık sos sür, üstüne suyunu sıktığın lahanayı ve mısırı paylaştır, en üste edamameyi koy. Sos altta kalınca taneler ona yapışır, dökülmez. Kenarlarından katlayıp elinle ye."
+  ],
+  "puf": [
+    "Kabuklu değil, iç edamame kullan. Yalnız kabuklusu varsa önce kaynar suda 5 dakika haşla, tanelerini sıkıp çıkar, sonra tavada kızart.",
+    "Tavada su kalmışken yağ koyarsan sıçrar ve taneler kızarmaz. Cızırtı sesinin değişmesini bekle; su sesi tok, yağ sesi incedir.",
+    "Yaprak yırtılırsa iki yaprağı üst üste koy. Dıştaki geniş yapraklar yumuşaktır, asıl taşıyan göbeğe yakın olanlardır.",
+    "Saklama: Kızarmış edamame kapaklı kapta dolapta 2 gün durur. Avokado sosunun yüzüne streç film değdirip aynı gün bitir, hava alınca kararır."
   ]
 }

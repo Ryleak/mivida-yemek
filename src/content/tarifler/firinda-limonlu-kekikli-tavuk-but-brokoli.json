@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Kemiksiz, derisiz tavuk budunu kurula, 4 cm'lik parçalara böl. But, göğüs gibi kurumaz; birkaç dakika fazla kalsa da sulu olur. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Tavuğu bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Tavuğu tepsiye tek sıra yay, 13 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Brokoliyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 15 dakika daha pişir.",
-    "En kalın parçayı kes: pembelik kalmamalı, suyu berrak akmalı. Termometren varsa 74 derece.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Orta rafı ayarla, fırını alt-üst ayarda 200 dereceye getir; fanlıda 180 derece. 10–12 dakika sürer. Tepsiye pişirme kâğıdı ser.",
+    "Brokoliyi ayır: {brokoli} brokoliyi yıka, 4 cm'lik çiçeklere böl. Sapın sert kabuğunu bıçakla soy, içini yarım santim kalınlığında dilimle; tatlı ve gevrektir, atma. Çiçekler su tutar, sap yukarıda silkele, sonra kâğıt havluyla kurula. {zeytinyagi:5} zeytinyağı ve {tuz:1} tuzla karıştırıp kenara koy.",
+    "Budu parçala: {tavuk-but} kemiksiz, derisiz tavuk budunu dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. 4 cm'lik parçalara kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Limonlu sosa bula: Bir kapta {zeytinyagi:6} zeytinyağı, {limon-suyu:5} limon suyu, {kekik} kekik, {sarimsak-tozu} sarımsak tozu, {tuz:2} tuz ve {karabiber:0.5} karabiberi çırp. Eti at, 30 saniye çevir. Bekletmen gerekmez; bekleteceksen dolapta, üstü kapalı, en çok 1 saat.",
+    "Önce eti pişir: Parçaları tepsinin ortasına aralıklı diz, ısınan fırında 12 dakika pişir. Brokoli bu kadar uzun kalırsa çiçekleri yanıp acılaşır, o yüzden bekliyor.",
+    "Brokoliyi ekle: Tepsiyi çıkar, etleri çevir. Brokoliyi çevresine tek sıra yay. 13–14 dakika daha pişir, yarısında brokoliyi bir kez karıştır. Çiçeklerin ucu kahverengi ve çıtır, sapı parlak yeşil ve diri olmalı; etin kenarı altın rengi olmalı.",
+    "Kontrol et, limonla: En kalın eti kes; pembelik kalmamalı, suyu berrak akmalı (74 °C). Pembeyse brokoliyi tabağa al, eti 3 dakika daha tut. 2 dakika beklet. {limon-suyu:5} limon suyunu et ve brokolinin üstüne gezdir, tepsideki kekikli yağla birlikte tabağa al."
+  ],
+  "puf": [
+    "Limonun yarısını sona bırakmanın nedeni var: fırında kokusu uçar, geriye ekşisi kalır. Sonradan konan canlı durur.",
+    "Brokoli solgun ve yumuşaksa ıslak girmiştir. Son 3 dakikada tepsiyi üst rafa al, uçları kızarır.",
+    "Sarımsak tozu yağsız kalınca yanar. Sosta topak kalmadığına bak, kuru tozu tepsinin üstüne serpme.",
+    "Saklama: Dolapta kapalı kapta 3 gün durur. Brokoli yumuşar ama tadı bozulmaz; tavada kapağı açık, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Antrikot ve mantarlı sıcak salata",
   "ozet": "Ilık mantar üstünde ince dilim et.",
-  "sure": 25,
+  "sure": 16,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -22,13 +22,26 @@
     {
       "urun": "zeytinyagi",
       "miktar": 3
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 8
     }
   ],
   "adimlar": [
-    "Rokayı yıkayıp iyice kurut. Mantarları kalın dilimle. Eti ayrı tahtada kurula.",
-    "Mantarları tavada suyunu çekene kadar sotele ve temiz tabağa al.",
-    "2 cm bütün antrikota yağı sür. Tavada her yüzüne 2–3 dakika verip içini ölç. Merkez 63 °C olana kadar sürdür.",
-    "Temiz tabakta en az üç dakika beklet. Bu sırada mantarları hafif ısıt.",
-    "Eti liflere dik ince kes. Rokayı altta bırak, ılık mantarı ve dilimleri üstüne koy."
+    "Eti dolaptan çıkar: {dana-antrikot} dana antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar, üstü kapalı olarak tezgâhta tut. Buz gibi et tavada dışı yanarken içi soğuk kalır. Vaktin yoksa hemen pişir, her yüzüne yarım dakika ekle. Et 2 cm kalınlığında olsun, yıkama.",
+    "Tavayı kızdır: 24–26 cm'lik kalın tabanlı tavayı boşken orta-yüksek ateşte 2 dakika ısıt; bir damla su cızırdayıp yuvarlansın. Bu sırada eti kâğıt havluyla kurula. {zeytinyagi} zeytinyağını etin iki yüzüne sür, {tuz:1.5} tuz ve {karabiber:0.5} karabiber serp. Elini sıcak, köpüklü suyla yıka.",
+    "Antrikotu kızart: Ateşi yükselt, eti tavaya koy ve 3 dakika oynatma. Koyu kahverengi kabuk tutunca çevir, 3–4 dakika daha pişir. Yağlı kenarını maşayla dik tutup yarım dakika tavaya bastır, erisin. En kalın yeri 63 °C olunca al; termometren yoksa parmağınla bastır, yumuşak ama yaylanıyorsa ortası pembe pişmiştir.",
+    "Rokayı kurut: Et kızarırken {roka} rokayı bol suda yıka, kalın saplarını ayır. Süz, temiz bir beze sarıp hafifçe bastırarak kurula; ıslak roka sıcak etin altında ezilir. Tabağa yay, tabağı ocaktan uzak tut.",
+    "Mantarı dilimle: Etin öteki yüzü pişerken {mantar} mantarı nemli kâğıt havluyla sil, sapının kuru ucunu kes. Yarım santim kalınlığında dilimle. Yıkarsan su çeker ve kızarmaz.",
+    "Eti dinlendir: Eti temiz bir tahtaya al, üstüne gevşekçe folyo ört, mantar pişene kadar 5 dakika beklet. Suyu içine dağılır, dilimleyince akıp gitmez.",
+    "Mantarı etin yağında kızart: Tavayı yıkama, ateşi orta-yüksekte tut. Mantarı yay, 2 dakika dokunma, sonra 3–4 dakika çevir. Önce suyunu salar; su bitip kenarları kızarınca {tuz:0.5} tuz at. Ocağı kapat, {limon-suyu} limon suyunu dök, dipteki tortuyu kazı. Salatanın sosu budur.",
+    "Salatayı kur: Eti liflerine dik yönde yarım santim kalınlığında dilimle. Tahtada biriken suyu mantara karıştır. Mantar bu arada ılınır; sosuyla rokanın üstüne dök, et dilimlerini diz. Roka sönmeden, et ılıkken ye."
+  ],
+  "puf": [
+    "Lifin yönü etin yüzündeki çizgilerden görülür. Bıçağı çizgilere dik tut; çizgi boyunca kesersen çiğnemesi zor, ipliksi dilimler çıkar.",
+    "Mantara tuzu kızardıktan sonra at. Baştan tuzlanırsa suyunu birden bırakır, haşlanır.",
+    "Tavada yanık siyah parça varsa mantardan önce kâğıt havluyla al. Kahverengi tortu lezzettir, siyahı acıdır.",
+    "Saklama: Artan et dolapta kapaklı kapta 3 gün durur. Dilimleyip soğuk ye ya da tavada kısa süre, dumanı tütene kadar ısıt; sosu dökülmüş roka saklanmaz."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Sucuklu kaşarlı tost",
   "ozet": "Bildiğimiz tost, sucuğu önden pişmiş.",
-  "sure": 8,
+  "sure": 10,
   "porsiyon": 1,
   "ogun": "kahvalti",
   "alet": "tava",
@@ -25,9 +25,17 @@
     }
   ],
   "adimlar": [
-    "Sucuğu ince dilimle, yağsız tavada her yüzünü 1 dakika kızart. Kâğıt havluya al, yağını bırak.",
-    "Kaşarı dilimle, domatesi ince kesip suyunu süz.",
-    "Ekmeğin arasına kaşarın yarısını, sucuğu, domatesi, kalan kaşarı koy. Peynir iki yanda olunca tost dağılmaz.",
-    "Aynı tavada üstüne ağırlık koyarak her yüzünü 2 dakika, ekmek kızarıp peynir eriyene kadar tut."
+    "Malzemeyi dilimle: {sucuk} sucuğun zarını soy, 3 milimetre kalınlığında halka kes; kalın sucuk tostun arasında lastik gibi kalır. {kasar} kaşarı 3 milimetre kalınlığında dilimle. {domates} domatesi yıka, yarım santim kalınlığında halka kes ve kâğıt havlunun üstüne yay. Suyu kâğıda geçsin, tost ıslanmasın.",
+    "Sucuğu kızart: Sucuk dilimlerini 24–28 cm'lik yapışmaz tavaya soğukken, yağsız diz. Orta ateşi aç. 2 dakikada yağını bırakıp cızırdar; çevir, öteki yüzünü 1 dakika kızart. Kenarları kıvrılıp koyulaşınca kâğıt havluya al. Ateşi orta-kısığa indir.",
+    "Tavayı sil: Tavadaki yağı katlanmış kâğıt havluyla maşa kullanarak sil, dipte yalnız parlak bir iz kalsın. Bu iz tostu kızartmaya yeter, ayrıca yağ sürmene gerek yok. Göllenen yağ içine işler ve tostu ağırlaştırır.",
+    "Tostu kur: {tam-bugday-ekmegi} tam buğday ekmeğini aç. Alt dilime kaşarın yarısını, üstüne sucuğu ve domatesi diz, en üste kalan kaşarı koyup kapat. Peynir iki yanda olunca eriyip dilimleri yapıştırır, tost kesilirken dağılmaz. Kaşarı kenardan 1 cm içeride tut, taşarsa tavada yanar.",
+    "Bir yüzü kızart: Tostu ılık tavaya koy. Üstüne küçük, ağır bir tencere ya da altı temiz bir tava bastır. Orta-kısık ateşte 2–3 dakika tut. Kenarından kaldırıp bak; altı koyu altın rengiyse ve çizik atınca kıtır ses geliyorsa çevir.",
+    "Öteki yüzü kızart: Tostu spatulayla çevir, ağırlığı yeniden koy, 2 dakika daha tut. Kaşar kenardan yumuşak görünmeli. Dışı kızardı ama peynir hâlâ sertse ateşi kısığa al, kapağını örtüp 1 dakika bekle.",
+    "Kes: Tostu tahtaya al, 1 dakika beklet; erimiş kaşar toparlanır, ilk ısırıkta akmaz ve ağzını yakmaz. Tırtıklı bıçakla çaprazdan ikiye kes, kesik yüzleri yukarı bakacak biçimde tabağa koy. Sucuk ve kaşar tuzludur, tuz serpme."
+  ],
+  "puf": [
+    "Ateşi yükseltme. En sık yapılan hata budur: dış yüz 1 dakikada kararır, içerideki kaşar soğuk kalır.",
+    "Kaşarı dolaptan en başta çıkar. Buz gibi peynir geç erir, sen onu beklerken dış yüz yanar.",
+    "Tost makinen varsa sucuğu yine önce tavada kızart. Çiğ sucuk makinede yağını tostun içine bırakır."
   ]
 }

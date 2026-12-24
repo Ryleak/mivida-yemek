@@ -1,9 +1,10 @@
 {
   "ad": "Etli lahana sarması",
   "ozet": "Kışlık, tok tutar.",
-  "sure": 80,
+  "sure": 110,
   "porsiyon": 5,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -39,10 +40,20 @@
     }
   ],
   "adimlar": [
-    "Lahananın göbeğini oy, bütün halde kaynar suda 8 dakika haşla. Yapraklarını ayır, kalın damarlarını kes.",
-    "Kıyma, yıkanmış pirinç, rendelenmiş soğan, salçanın yarısı, pul biber ve tuzu karıştır.",
-    "Yaprağa parmak kalınlığında iç koy, sar. Tencereye sıkışık diz, araya sarımsak dişlerini koy.",
-    "Kalan salçayı 2,5 su bardağı sıcak suyla aç, dök. Üstüne tabak kapat, kısık ateşte 50 dakika pişir.",
-    "Bir sarmayı kes: pirinç ve lahana yumuşak, kıyma pembesiz olmalı. Tereyağını kızdırıp gezdir."
+    "Pirinci ıslat: {pirinc} pirinci su berraklaşana kadar yıka, üstünü geçecek ılık suda beklet. Sen lahanayla uğraşırken 20 dakika dursun, sonra süz. Büyük ve derin bir tencerede {su:3000} suyu {tuz:15} tuzla kaynatmaya başla; yarısını ısıtıcıda kaynatırsan bekleme kısalır. Su ısınırken {sogan} soğanı rendele, suyunu dökme.",
+    "Lahanayı haşla: {lahana} lahananın sert göbeğini bıçakla koni biçiminde oy. Lahanayı bütün olarak kaynar suya indir, orta-yüksek ateşte 8–10 dakika haşla. 3. dakikadan sonra gevşeyen dış yaprakları maşayla birer birer al. Yaprak bükülünce kırılmıyorsa hazırdır; fazla kalırsa sararken yırtılır.",
+    "Yaprakları kes: Yaprakları süzgeçte elin yanmayacak kadar soğut. Sırtındaki kalın damarı bıçakla yatay tutarak incelt. Büyük yaprakları ortadan ikiye böl, avuç içi kadar parçalar olsun. Kestiğin damarları ve küçük iç yaprakları atma, tencerenin dibine serilecek.",
+    "Harcı yoğur: {kiyma} kıymayı dolaptan şimdi çıkar; rendelenmiş soğan, süzülen pirinç, {domates-salcasi:12} domates salçası, {pul-biber} pul biber, {tuz:6} tuz ve {karabiber:1} karabiberle 2 dakika yoğur. Harcın dinlenmesi gerekmez, hemen sarabilirsin.",
+    "Sar: Yaprağı içi yukarı gelecek biçimde ser. Alt kenarına parmak kalınlığında, kenarlara 1 cm kalacak uzunlukta harç koy. İki yanı içeri katla, sıkmadan yuvarla; pirinç şişecek yer ister. 30 kadar sarma çıkar. Elini, tahtayı ve kabı sıcak, köpüklü suyla yıka.",
+    "Tencereye diz: Geniş tencerenin dibine ayırdığın yaprakları ser; sarmalar yanmaz. Sarmaları birleşme yeri altta kalacak biçimde yan yana, sıkışık diz. {sarimsak} sarımsağı soy, dişleri aralara yerleştir. {su:500} sıcak suda {domates-salcasi:13} domates salçasını ve {tuz:2} tuzu ezip kenardan dök; su üst sıranın hemen altında kalsın.",
+    "Kısık ateşte pişir: Üstüne ters bir tabak kapat, sarmalar kaynarken açılmaz. Orta ateşte kaynat, kapağı kapat, kısık ateşte 45–50 dakika pişir. 30. dakikada suya bak; dibinde iki parmaktan az kaldıysa yarım su bardağı sıcak su ekle.",
+    "Kontrol et, dinlendir: Üst sıradan bir sarmayı kes. Lahana çatalla kolay bölünmeli, pirinç yumuşamış, kıyma pembesiz olmalı (71 °C). Sertse 10 dakika daha pişir. Ocağı kapat, kapağı kapalı 10 dakika beklet; sıcakken alınan sarma dağılır.",
+    "Tereyağını gezdir: {tereyagi} tereyağını küçük tavada orta ateşte 1–2 dakika erit, köpüğü altın rengine dönünce ocaktan al. Sarmaları tabağa diz, tencerenin suyundan 2–3 kaşık koy, tereyağını en son dök."
+  ],
+  "puf": [
+    "Lahana seçerken yassı, hafif ve yaprakları gevşek olanı al. Sıkı ve ağır lahananın yaprakları ayrılırken yırtılır.",
+    "Yırtılan yaprağı atma; küçük bir parçayı yamayıp üst üste sar, pişince yapışır.",
+    "Yüksek ateşte sarmalar birbirine çarpıp açılır, dibi de tutar. Kaynadıktan sonra ateş hep kısık kalmalı.",
+    "Saklama: Suyuyla kapaklı kapta dolapta 3 gün durur, ertesi gün tadı daha oturmuştur. Kısık ateşte birkaç kaşık suyla, ortası dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Mantarlı nohutlu ıspanak",
   "ozet": "Etsiz ama doyurur.",
-  "sure": 20,
+  "sure": 25,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -31,10 +32,17 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Soğanı ince doğra, mantarı dilimle, ıspanağı yıkayıp iri doğra.",
-    "Tencerede yağı ısıt, soğanı ve mantarı orta-yüksek ateşte 5 dakika, mantar suyunu çekene kadar kavur.",
-    "Salçayı ekle, 1 dakika karıştır. Nohudu ekle, 3 dakika çevir.",
-    "Ispanağı ekle; çok gelir ama 2 dakikada söner.",
-    "Yarım su bardağı sıcak su ve tuzu ekle, kapağı kapalı 4 dakika pişir."
+    "Soğanı ve mantarı doğra: {sogan} soğanı soyup yarım santimden küçük küp doğra. {mantar} mantarı suya sokma, nemli bezle sil; su emen mantar kavrulmaz, haşlanır. Sap ucundaki kuru yeri kes, yarım santim kalınlığında dilimle.",
+    "Mantarı kavur: 26 cm'lik geniş tencereyi orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Soğanı ve mantarı yay, 7–8 dakika arada karıştırarak pişir. Önce dibi suyla dolar; su uçup ses cızırtıya dönünce ve mantarın kenarı kahverengi olunca hazırdır.",
+    "Ispanağı yıka: Mantar kavrulurken {ispanak} ıspanağın köklerini kes. Geniş kapta bol suya daldır, elinle çalkala, suyu dökmeden yaprakları kaldırıp al; kum dipte kalır. Suyu değiştirip bir kez daha yıka. Süz, 5 cm'lik parçalara doğra. {haslanmis-nohut} haşlanmış nohudu süz, durula, yine süz.",
+    "Salçayı ve nohudu ekle: Ateşi ortaya indir. {domates-salcasi} domates salçasını koy, 1 dakika ez; rengi koyulaşsın. Nohudu ekle, 3 dakika çevir. Taneler salçayla kaplanıp ısınır, dışı hafif kurur; böylece yemekte ezilmeden kalır.",
+    "Ispanağı söndür: Ispanağı iki üç seferde ekle. Tencereye sığmayacak gibi görünür; her avuç 30–40 saniyede söner, sonra ötekini koy. Alttan üste çevir ki dipteki nohut yanmasın.",
+    "Kısa pişir: {su:80} sıcak su, {tuz:3} tuz ve {karabiber:1} karabiber ekle. Kapağı kapat, orta-kısık ateşte 3–4 dakika pişir. Ispanak yumuşamalı ama rengi koyu yeşil kalmalı; uzun pişerse kararır ve sulanır.",
+    "Suyunu ayarla, sun: Dipte iki üç kaşıktan çok su varsa kapağı açıp 1–2 dakika kaynat. Tadına bak, konserve nohut tuzlu olabilir, tuzu buna göre tamamla. Ocağı kapat, 2 dakika beklet, tabağa nohudu ve mantarı üstte kalacak biçimde al."
+  ],
+  "puf": [
+    "Mantar kavrulurken tuz atma, kapağı da kapatma. İkisi de mantarı kendi suyunda haşlar, kızarmasını geciktirir.",
+    "Ispanağın yaprağında kum kalırsa dişinde hissedersin, yemekten geri alınmaz. İkinci suyun dibinde hâlâ kum görüyorsan üçüncü kez yıka.",
+    "Saklama: Soğuyunca kapaklı kapta hemen dolaba koy, 2 gün içinde ye. Ispanağı bir kez ısıt; yiyeceğin kadarını ayırıp dumanı tütene kadar kızdır."
   ]
 }

@@ -4,6 +4,7 @@
   "sure": 18,
   "porsiyon": 1,
   "ogun": "salata",
+  "sekil": "tava",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -48,10 +49,18 @@
     }
   ],
   "adimlar": [
-    "İnce bulgurun üstünü bir parmak geçecek kadar kaynar su dök, kapağını kapatıp 10 dakika beklet. Havucu rendele, salatalığı minik küp doğra, maydanozu kıy.",
-    "Haşlanmış nohudu süz, soğuk suyla durula ve kurumaya bırak. Üçte birini çatalla ezersen kalan taneler tabakta dağılmaz.",
-    "Geniş tavada zeytinyağıyla orta ateşte 4-5 dakika çevir. Kabukları hafif kızarınca kimyonu ekle, 30 saniye daha karıştır.",
-    "Salçayı bir kaşık sıcak suyla aç, nar ekşisiyle birlikte bulgura yedir. Bulgur ılıyınca sebzeleri ekle.",
-    "Kısırı tabağa yay, nohudu üstüne koy. Artanı kapalı kapta buzdolabına kaldır, ertesi gün soğuk ye."
+    "Salçayı kavur: Su kaynat. 28 cm'lik yapışmaz tavayı orta ateşte 1–2 dakika ısıt, {zeytinyagi:2} zeytinyağını ve {domates-salcasi} domates salçasını koy. 1 dakika kaşıkla ezerek çevir; rengi koyulaşır, çiğ kokusu gider. Kısıra asıl tadını bu kavurma verir.",
+    "Bulguru ıslat: {ince-bulgur} ince bulguru yıkamadan kâseye koy. Tavaya {su:60} kaynar suyu ve {tuz:1} tuzu dök, bir kez çevirip bulgurun üstüne boşalt. Tavada kalan salçayı {su:15} suyla çalkalayıp onu da ekle. Karıştır, tabakla kapat, 10–12 dakika beklet. Tavayı kâğıt havluyla sil.",
+    "Nohudu kurula: {haslanmis-nohut} haşlanmış nohudu süzgeçte köpüğü bitene kadar soğuk suyla durula. Kâğıt havluya yay, ikinci havluyla üstünden yuvarlayarak kurula. Islak nohut yağı sıçratır ve kızarmaz. Soyulan kabukları ayır, tavada ilk onlar yanar.",
+    "Nohudu kızart: Tavayı orta ateşte 1 dakika yeniden ısıt, {zeytinyagi:3} zeytinyağını koy. Nohudu tek sıra yay, 5–6 dakika, dakikada bir tavayı sallayarak kızart. Altın rengi olup hafifçe çatlamalı, tavada tıkırdamalı. {kimyon} kimyonu serp, 30 saniye çevirip ocağı kapat.",
+    "Sebzeleri doğra: Nohut kızarırken {havuc} havucu soyup ince rendele. {salatalik} salatalığı yarım santimlik küp doğra. {maydanoz} maydanozu yıka, kurula, kalın saplarını atıp ince kıy.",
+    "Kısırı karıştır: Bulguru çatalla kabart. Sıcakken {limon-suyu} limon suyunu, {nar-eksisi} nar ekşisini ve havucu ekle, 1 dakika karıştır. Kâseye dokununca ılıksa salatalık ve maydanozu kat. Taneler sertse bir kaşık sıcak suyla 3 dakika daha kapalı tut.",
+    "Tabağa kur: Tadına bak; konserve nohut tuzluysa ek tuz gerekmez. Nohudun yarısını kısıra karıştır, yarısını üstüne serp. Üstteki nohut çıtırken ye, bekleyince bulgurun nemiyle yumuşar."
+  ],
+  "puf": [
+    "Nohut kızarmıyorsa tava kalabalıktır ya da nohut ıslaktır. Yağ ekleme; ateşi biraz yükselt, 2 dakika sallamadan bekle.",
+    "Kimyonu en sona bırak. 5 dakika tavada kalırsa kararır, acılığı kısıra geçer.",
+    "Kısır az suyla yapılır. Bulgur kuru görünüyor diye baştan su eklersen lapa olur; önce süreyi doldur, sonra tat.",
+    "Saklama: Kısır kapaklı kapta dolapta 2 gün, nohut ayrı kapta 3 gün durur. Nohudu yerken kuru tavada 2 dakika çevir, yeniden çıtırlaşır."
   ]
 }

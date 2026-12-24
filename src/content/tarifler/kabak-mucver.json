@@ -1,9 +1,10 @@
 {
   "ad": "Kabak mücver",
-  "ozet": "Fırında ya da tavada.",
+  "ozet": "Suyu sıkılmış kabakla, tavada ince yağla.",
   "sure": 30,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "kabak",
@@ -31,10 +32,19 @@
     }
   ],
   "adimlar": [
-    "Kabağı rendele, tuz serp, 10 dakika beklet. Avucunla ya da bezle suyunu iyice sık; mücverin dağılmasının sebebi budur.",
-    "Dereotunu ince kıy, peyniri ufala.",
-    "Kabak, yumurta, un, peynir ve dereotunu karıştır. Kaşıktan yavaş akan kıvamda olmalı; çok suluysa 1 kaşık un ekle.",
-    "Geniş tavada yağı orta ateşte ısıt. Kaşıkla harcı tavaya koy, avuç içi büyüklüğünde yay.",
-    "Her yüzünü 3-4 dakika, altın rengi olana kadar pişir. Ateş yüksek olursa dışı yanar, içi çiğ kalır. Kâğıt havluya al."
+    "Kabağı rendele, tuzla: {kabak} kabağı yıka, iki ucunu kes, soyma; kabuk harcı tutar. Rendenin iri gözüyle rendele, geniş bir süzgece al. {tuz:3} tuzu serp, elinle karıştır ve kâsenin üstünde 8 dakika beklet. Tuz kabağın suyunu dışarı çeker, çoğu da o suyla akıp gider.",
+    "Öbür malzemeyi hazırla: Kabak beklerken {dereotu} dereotunun kalın saplarını at, yapraklarını ince kıy. {beyaz-peynir} beyaz peyniri çatalla yarım santimlik kırıntılara ez; püre yapma. {yumurta} yumurtayı büyük bir kâsede sarısı beyazına karışana kadar çırp.",
+    "Suyunu sık: Kabağı avuç avuç al, iki elinle damla gelmeyene kadar sık. Temiz bir beze sarıp burarsan daha çok su çıkar. Mücverin tavada dağılmasının asıl nedeni bu sudur, acele etme. Sıkılan kabak yarıya yakın küçülür.",
+    "Harcı kur: Kabağı, peyniri, dereotunu ve {karabiber:0.5} karabiberi yumurtaya kat, karıştır. {un} unu serp, beyazlık kalmayana kadar on on beş tur çevir, fazlasını yapma. Harç kaşıktan ağır ağır düşmeli. Bekledikçe sulanır, bu yüzden hemen pişir.",
+    "Tavayı kızdır: Unu karıştırmaya başlarken 28 cm'lik yapışmaz tavayı boş olarak orta ateşe koy, 2 dakika ısıt. {zeytinyagi:8} zeytinyağını koy, eğerek bütün tabana yay. Tavaya bir damla harç düşür; hemen cızırdarsa hazırdır, ses çıkmazsa yarım dakika daha bekle.",
+    "İlk partiyi pişir: Her mücver için iki dolu yemek kaşığı harcı aralıklı koy, kaşığın sırtıyla 7–8 cm genişlikte, 1 cm kalınlıkta yay. Tavaya 5–6 tane sığar, harç iki partide biter. 3–4 dakika dokunma; kenarı katılaşıp altı koyu altın rengi olunca ince spatulayla çevir, 3 dakika daha pişir.",
+    "Kalanını pişir: Mücverleri kâğıt havlu serili tabağa al. Tavaya {zeytinyagi:7} zeytinyağını koy, yarım dakika ısıt, kalan harcı bir kez karıştırıp aynı biçimde pişir. Yağ dumanlanırsa ateşi biraz kıs.",
+    "Piştiğini anla, tabakla: Bir mücveri ortadan böl. İçinde akan yumurta ya da ıslak un olmamalı, kabak yumuşak olmalı (71 °C). Ortası ıslaksa kısık ateşte, kapağı kapalı her yüzünü 1 dakika daha tut. Üst üste yığmadan tabağa diz; sıcak da ılık da yenir."
+  ],
+  "puf": [
+    "Harç kâsede sulandıysa dibindeki suyu dök, un ekleme. Fazla un mücveri lastik gibi yapar.",
+    "Ateş yüksek olursa dışı iki dakikada kararır, içi çiğ kalır. Orta ateşten çıkma; altı erken renklenirse kıs.",
+    "Çevirirken dağılıyorsa altı henüz tutmamıştır. Spatulayla kenarlarını toparla, bir dakika daha bekle.",
+    "Saklama: Soğuyunca kapaklı kapta dolaba koy, 1–2 gün içinde ye. Yağsız tavada orta ateşte, her yüzünü ortası dumanı tütene kadar ısıt; çıtırlığı geri gelir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Çikolatalı çilek",
   "ozet": "İki malzeme.",
-  "sure": 20,
+  "sure": 30,
   "porsiyon": 3,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "cilek",
@@ -15,10 +16,18 @@
     }
   ],
   "adimlar": [
-    "Çilekleri yıka, yeşil sapını bırak, kâğıt havluyla iyice kurula; ıslak çileğe çikolata tutmaz.",
-    "Çikolatayı parçala, ısıya dayanıklı kaseye koy.",
-    "Kaseyi hafif kaynayan su dolu tencerenin üstüne koy; kase suya değmesin. Karıştırarak erit.",
-    "Tepsiye pişirme kâğıdı ser. Çilekleri sapından tutup çikolataya yarısına kadar batır, kâğıda diz.",
-    "Dolapta 15 dakika, çikolata sertleşene kadar beklet. Aynı gün ye."
+    "Çileği yıka, kurula: {cilek} çileği sapı üstündeyken soğuk suda çabucak yıka; sapsız çilek su çeker. Tek tek kâğıt havluyla kurula, sonra temiz bir kâğıda diz ve kalan işler bitene kadar açıkta beklet. Yüzeyde nem kalırsa çikolata tutmaz, kayar.",
+    "Tepsiyi hazırla: Buzdolabına sığacak bir tepsiye ya da geniş tabağa pişirme kâğıdı ser. Dolapta düz bir yer aç. Çikolata eriyince bekletemezsin, yeri şimdiden hazır olsun.",
+    "Çikolatayı erit: Küçük tencerede iki parmak suyu kaynat, ateşi kısığa al. {bitter-cikolata} bitter çikolatayı 1 cm'lik parçalara kır, ısıya dayanıklı kuru bir kâseye koy. Kâseyi tencerenin ağzına oturt; dibi suya değerse çikolata yanıp topaklanır. 3–4 dakika, kaşıkla yavaşça karıştır.",
+    "Ocaktan erken al: Çikolatanın dörtte üçü eriyince kâseyi bezle tutup tezgâha al. Kâsenin altını kurula, içine su damlamasın. 1 dakika karıştır, kalan parçalar da erisin. Çikolata parlak olmalı ve kaşıktan kesilmeden akmalı.",
+    "Çilekleri batır: Çileği sapından tut, kâseyi hafifçe eğ ve çileği üçte ikisine kadar çevirerek batır. Kaldır, 3–4 saniye süzdür, ucunu kâsenin kenarına sıyır. Kâğıda yan yatır, çilekler birbirine değmesin. Yaklaşık 25 çilek için 5–6 dakika yeter.",
+    "Soğut: Tepsiyi üstü açık olarak buzdolabına koy, 12–15 dakika tut. Kaplama matlaşıp dokununca iz kalmıyorsa hazırdır. Dondurucuya koyma; çilek buzlanır, çözülünce sulanır.",
+    "Kâğıttan ayır ve sun: Çileği sapından tutup kâğıdı alttan soyarak kaldır, zorlayıp çekersen kaplama kâğıtta kalır. Tabağa tek sıra diz. Dolaptan çıkınca 5 dakika içinde ye; ılıyan çikolata terler ve ele bulaşır."
+  ],
+  "puf": [
+    "Çikolata kâsede koyulaştıysa yeniden sıcak tencerenin üstüne 30 saniye oturt. Açmak için su ekleme, taş gibi olur.",
+    "Yumuşamış, suyu akan çileği batırma. Suyu kaplamanın altında birikir ve kabuk ayrılır; o çilekleri olduğu gibi ye.",
+    "Kâsenin dibinde kalan çikolatayı kaşıkla kâğıda ince yay, soğuyunca kırıp ye.",
+    "Aynı gün ye. Bir geceden sonra çilek su salar, kaplama yumuşar; en çok 1 gün, dolapta tek sıra durur."
   ]
 }

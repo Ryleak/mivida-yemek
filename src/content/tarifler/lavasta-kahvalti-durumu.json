@@ -1,9 +1,10 @@
 {
   "ad": "Lavaşta kahvaltı dürümü",
   "ozet": "Yolda yenir.",
-  "sure": 12,
+  "sure": 13,
   "porsiyon": 1,
   "ogun": "kahvalti",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "lavas",
@@ -24,14 +25,26 @@
     {
       "urun": "biber",
       "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 3
     }
   ],
   "adimlar": [
-    "Biberi küçük, domatesi ince doğra, peyniri ufala.",
-    "Tavada birkaç damla yağla biberi 2 dakika çevir.",
-    "Yumurtaları çırpıp dök, karıştırarak 2-3 dakika tamamen pişir. Kenara al.",
-    "Lavaşın ortasına yumurta, peynir ve domatesi şerit halinde koy.",
-    "Altını katla, sıkıca sar.",
-    "Kuru tavada ek yeri altta, her yüzünü 1 dakika kızart; dürüm kapanır, peynir yumuşar."
+    "Malzemeyi doğra: {biber} yeşil biberin çekirdeğini çıkar, yarım santimlik parçalara kes. {domates} domatesi ikiye böl, sulu çekirdekli kısmını kaşıkla al, etini 1 cm eninde şeritler yap ve kâğıt havluya koy. {beyaz-peynir} beyaz peyniri çatalla ufala.",
+    "Yumurtayı çırp: {yumurta} yumurtayı bir kaba kır, {tuz:0.5} tuz ve {karabiber:0.5} karabiber ekle, çatalla 20 saniye çırp. Peynir tuzlu olduğu için bu kadar tuz yeter.",
+    "Biberi yumuşat: 26–28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını yay. Biberi ekle, 2 dakika çevir. Kenarı yumuşayıp kokusu çıksın. Çiğ kalan biber dürümü ısırırken bütün hâlde dışarı çekilir.",
+    "Yumurtayı pişir: Ateşi kısık-ortaya indir, yumurtayı biberin üstüne dök. 15 saniye bekle, sonra spatulayla dipten kazıyarak 2 dakika karıştır. İri ve nemli parçalar oluşsun, akışkan yer kalmasın. Bir tabağa al, tavayı kâğıt havluyla sil.",
+    "Lavaşı yumuşat: {lavas} lavaşı boş tavaya ser, yüzünü 10 saniye tut, çevir, 10 saniye daha ısıt. Soğuk lavaş katlanınca çatlar, ılığı bükülür. Kıtırlaşmasına izin verme, hemen tezgâha al.",
+    "Doldur, sar: Yumurtayı lavaşın sana yakın yarısına, 5 cm eninde bir şerit hâlinde koy. Üstüne peyniri ve domatesi diz, yanlardan 4 cm boş bırak. İki yanı içeri katla, yakın kenarı harcın üstüne kapat, parmaklarınla geri çekip sıkıştırarak yuvarla.",
+    "Dürümü kapat: Tavayı orta ateşte yeniden ısıt, dürümü birleşme yeri alta gelecek biçimde koy. 1 dakika oynatma; lavaş kendine yapışır, bir daha açılmaz. Çevir, öteki yüzü de 1 dakika kızart, altın benekler çıksın.",
+    "Kes ya da paketle: Tahtaya al, 1 dakika beklet, peynir ve yumurta toparlansın. Hemen yiyeceksen ortadan eğik kes. Yola çıkacaksan kesmeden yağlı kâğıda sar, alt ucunu bur; 2 saat içinde ye."
+  ],
+  "puf": [
+    "Domatesin suyunu ayırmazsan dürümün altı yarım saatte ıslanır ve delinir. Yolda yenecekse bu adım en önemlisidir.",
+    "Yumurtayı kupkuru olana kadar karıştırma. Dürümün içinde ve tavada biraz daha ısınır, kurusu lokmada dağılır.",
+    "Lavaşın küçük ya da yırtıksa harcın üçte birini ayır, yanında ye. Tıka basa dolan dürüm tavada açılır.",
+    "Sıcak dürümü kapalı plastik kaba koyma, buharı lavaşı ıslatır. Kâğıda sar; 2 saatten uzun bekleyecekse soğutup dolaba koy, tavada dumanı tütene kadar ısıt."
   ]
 }

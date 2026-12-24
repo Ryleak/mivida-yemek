@@ -37,10 +37,19 @@
     }
   ],
   "adimlar": [
-    "Fırının üst ızgarasını tepsi içindeyken en yüksek ayarda 5 dakika ısıt. Konserve fasulyeyi süz, durula. Domatesleri ikiye böl, sarımsağı ez.",
-    "Fasulye, domates, sarımsak ve yağın yarısını karıştır. Bifteği kurula; 1 santimden kalın olmasın. Kalan yağ ve ufalanmış biberiyeyle ov.",
-    "Fasulyeyi kızgın tepsiye yay, üst rafta 3 dakika pişir. Kenarlara it, eti ortaya koy.",
-    "Eti 3 dakika pişir, çevir, 2 dakika daha tut. İyi pişmiş seversen eti 1 dakika fazla tut.",
-    "Eti tuzla, 1 dakika dinlendir. Fasulyeye limon suyunu sık, tepsinin suyuyla karıştırıp etin yanına koy."
+    "Eti çıkar: {biftek} bifteği pişirmeden 20 dakika önce dolaptan çıkar. Bu tarif 1 cm'lik ince dilim içindir; kalınsa kâğıt arasında döverek incelt. İki yüzünü kâğıt havluyla kurula, ızgara altında buharlaşacak su kalmasın.",
+    "Izgarayı aç: Rafı üstten ikinci sıraya tak, etle ısıtıcı arasında yaklaşık 10 cm kalsın. Fırının ızgara ayarını (yalnız üst ısıtıcı) en yükseğe aç; sen fasulyeyi hazırlarken 5 dakikada kızarır. Izgara ayarın yoksa alt-üst 250 derece kullan, fırını 15 dakika önceden aç, her yüze 1 dakika ekle; yemek o zaman 25 dakikayı bulur.",
+    "Fasulyeyi karıştır: Izgara ısınırken {fasulye-konserve} konserve fasulyeyi süzgece dök, soğuk suyla köpüğü gidene kadar durula, suyunu silkele. {cherry-domates} çeri domatesleri yıka, ikiye böl. {sarimsak} sarımsağı ez. Hepsini kenarlı metal tepside {zeytinyagi:7} zeytinyağı ve {tuz:1} tuz ile karıştır, tek kat yay; konserve zaten tuzludur.",
+    "Fasulyeyi önden ısıt: Tepsiyi ızgaranın altına sür, 4 dakika tut; domatesin kenarı buruşur, fasulyelerin bazısı çatlar. Et bundan çabuk piştiği için sonra girer.",
+    "Eti ov: Fasulye ısınırken {biberiye} biberiyeyi parmaklarının arasında ufala. {zeytinyagi:7} zeytinyağı ve {karabiber:1} karabiberle karıştırıp etin iki yüzüne sür. Tuzu şimdi atma, ince et suyunu bırakır.",
+    "Eti pişir: Tepsiyi eldivenle çıkar, fasulyeyi kenarlara it, etleri ortaya tek kat koy. 3 dakika pişir; üstü grileşip kenarları kahverengileşir. Çevir, 2 dakika daha tut. İyi pişmiş istersen 1 dakika ekle. Izgara altında yanma çabuk olur, fırının başından ayrılma.",
+    "Kontrol et, tuzla: Dilimi en kalın yerinden kes; ortası hafif pembe ya da boz olmalı (63 °C), mor kalmamalı. Eti tabağa al, {tuz:3} tuz serp, 1–2 dakika beklet; salacağı su fasulyeye lezzet verecek.",
+    "Fasulyeyi bağla: {limon-suyu} limon suyunu tepsideki fasulyeye gezdir, etin suyunu da dök. Dipteki kahverengi izleri kaşıkla kazıyarak karıştır, bir iki fasulyeyi ezersen su koyulaşır. Tabağa al, eti üstüne koy."
+  ],
+  "puf": [
+    "Et 1,5 cm'den kalınsa ızgara altında üstü yanar, içi çiğ kalır. O zaman tepsiyi bir raf aşağı al, her yüze 1–2 dakika ekle.",
+    "Fasulye kuruyup patlıyorsa eti koyarken üstüne 2 kaşık sıcak su serp.",
+    "Eti ve konserveyi önceden kurulayıp süzmek bu yemeği 15 dakikada tutar. Fırını açmadan önce malzemeyi tezgâha diz.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Eti ince şerit kesip fasulyeyle birlikte tavada, dumanı tütene kadar ısıt."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Mozzarellalı domates",
-  "ozet": "Üç malzeme.",
-  "sure": 5,
+  "ozet": "Dilim domates, mozzarella, roka.",
+  "sure": 8,
   "porsiyon": 2,
   "ogun": "salata",
+  "sekil": "ocaksiz",
   "malzemeler": [
     {
       "urun": "domates",
@@ -23,9 +24,17 @@
     }
   ],
   "adimlar": [
-    "Domatesi ve mozzarellayı 1 cm kalınlığında dilimle.",
-    "Tabağa domates ve peyniri sırayla, birbirinin üstüne hafif binecek şekilde diz.",
-    "Tuz ve karabiber serp.",
-    "Rokayı ortaya koy, yağı gezdir. İstersen birkaç damla nar ekşisi ya da balzamik ekle."
+    "Peyniri süz: {mozzarella} mozzarellayı dolaptan ilk iş olarak çıkar, suyunu dök. Topu kâğıt havluya sar, sen öbür işleri yaparken öyle dursun. Üstündeki su kalırsa tabakta beyaz bir göl olur, yağı da iter.",
+    "Rokayı yıka: {roka} rokayı soğuk suda çalkala, elinle sudan çıkar, kalın saplarını kopar. Kâğıt havlunun arasında hafifçe bastırarak kurula. İnce yaprak kolay ezilir, ovma.",
+    "Domatesi dilimle: {domates} domatesi yıka, kurula, sapının dibindeki sert kısmı çıkar. Tırtıklı bıçakla 1 cm kalınlığında yuvarlak dilimler kes. Düz ve kör bıçak kabuğu ezer, suyunu akıtır.",
+    "Domatesi tuzla: Dilimleri tahtada yan yana yay, {tuz:1.5} tuzun hepsini domatese serp, 2 dakika beklet. Tuz domatesin tadını açar. Peyniri ayrıca tuzlama, domatesten geçen yeter.",
+    "Peyniri dilimle: Mozzarellayı kâğıttan çıkar, 1 cm kalınlığında kes. Yumuşaktır; bıçağı bastırmadan, ileri geri çekerek dilimle. Dağılan parçaları atma, araya koyarsın.",
+    "Diz ve yağla: Geniş bir tabağa bir domates, bir peynir dilimi olacak şekilde diz; her dilim öncekinin üçte birine binsin. Rokayı ortaya yığ. {zeytinyagi} zeytinyağını üstüne ince ince gezdir, {karabiber:0.5} karabiber çek ve hemen ye."
+  ],
+  "puf": [
+    "Bu tabağın tadı domatese bağlıdır. Kırmızı, ağır ve kokan domates al; dolapta değil tezgâhta sakla, soğuk domatesin kokusu kaybolur.",
+    "Tuzu yağdan önce at. Önce yağ girerse tuz yüzeyde kayar, domatese işlemez.",
+    "Mozzarella çok soğuksa lastik gibi gelir. Kâğıtta sarılı dursun diye ilk çıkarmanın bir nedeni de budur; 5 dakikada yumuşar.",
+    "Saklama: Dizilmiş tabak beklemez, 15 dakikada sulanır. Artan peyniri kapalı kapta dolaba koy, ertesi gün bitir."
   ]
 }

@@ -4,6 +4,8 @@
   "sure": 8,
   "porsiyon": 1,
   "ogun": "ana",
+  "alet": "ocaksiz",
+  "bulasik": 1,
   "malzemeler": [
     {
       "urun": "ton-baligi",
@@ -35,12 +37,17 @@
     }
   ],
   "adimlar": [
-    "Nohudu süz, yıka. Ton balığını süz.",
-    "Domatesi ve salatalığı küçük küp doğra.",
-    "Kırmızı soğanı ince doğra, tuzla ovup 1 dakika beklet, sık; acısı gider.",
-    "Hepsini kaseye al, limon, yağ, tuz ve karabiberle karıştır.",
-    "Ton balığını iri parçalar halinde en üste koy."
+    "Soğanın acısını al: {kirmizi-sogan} kırmızı soğanı soy, 2 mm inceliğinde yarım ay kes. {tuz:1} tuzu serp, parmaklarınla 30 saniye ov, tezgâhta 2 dakika beklet. Soğan yumuşar ve keskin suyunu bırakır.",
+    "Nohudu ve balığı süz: {haslanmis-nohut} haşlanmış nohudu süzgeçte, köpüğü bitene kadar soğuk suyla durula ve silkele. Konserve ton balığını ayrı süzgece dök; süzülmüş {ton-baligi} ton balığı olsun. Balığı suyla yıkama, tadı gider.",
+    "Sebzeyi doğra: {domates} domatesi ve {salatalik} salatalığı yıka, kurula, nohuttan biraz iri, 1 cm'lik küp doğra. Domatesin suyunu da tahtadan al, bu kâsede sosa karışacak.",
+    "Sosu kâsede kur: Soğanı avucunda sık, suyunu dök. Yemek yiyeceğin kâsede {limon-suyu} limon suyunu, {zeytinyagi} zeytinyağını ve {karabiber:0.3} karabiberi çatalla 15 saniye çırp, soğanı içine at.",
+    "Nohudu sosla: Nohudu, domatesi ve salatalığı sosun üstüne koy, kaşığı dipten geçirerek karıştır. Bir dakika dursun; nohut kendi başına yavandır, limonu bu sırada çeker. Tadına bak, soğanda kalan tuz çoğu zaman yeter.",
+    "Balığı üste koy: Ton balığını çatalla iri yapraklara ayır, karıştırmadan üstüne diz. Böylece balık dağılmaz, nohut da ona bulanıp grileşmez. Soğuk ye, her kaşıkta dipteki sosu da al."
   ],
-  "alet": "ocaksiz",
-  "bulasik": 1
+  "puf": [
+    "Nohudun kabuğu sert geliyorsa duruladıktan sonra iki avucunun arasında hafifçe ov. Ayrılan kabuklar suyun üstüne çıkar, onları at.",
+    "Kâse tuzlu olduysa soğan az sıkılmıştır. Domatesin tahtada kalan suyunu kat ve karıştır; bir dahaki sefere soğanı ovduktan sonra sudan geçirip sık.",
+    "Balıksız hâli dolapta, kapaklı kapta 1 gün durur ve tadı oturur. Balığı yiyeceğin zaman koy.",
+    "Kutudan artan nohudu kendi suyuyla değil, durulayıp kapaklı kapta dolaba kaldır, 3 gün içinde kullan."
+  ]
 }

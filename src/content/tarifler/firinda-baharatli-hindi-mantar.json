@@ -33,12 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Mantarı nemli bezle sil, yıkama; suyu emer. Dörde böl.",
-    "Kırmızı toz biber, sarımsak tozu, kimyon, yağ ve tuzu karıştır. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Mantarı kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla. Hindiyi ve mantarı tepsiye tek sıra yay; üst üste gelirse kızarmaz. 20 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye aç (fanlıda 200), rafı ortaya al. Isınması 12–15 dakika sürer. Tek kişilik olsa da geniş tepsi kullan ve pişirme kâğıdı ser; mantar yer bulamazsa kendi suyunda haşlanır.",
+    "Mantarı sil, böl: {mantar} mantarı nemli kâğıt havluyla tek tek sil, suya sokma. Sapının ucundaki kurumuş yeri kes. Küçükleri ikiye, irileri dörde böl. Bir kapta {zeytinyagi:5} zeytinyağıyla karıştır; tuzu sonra gelecek, şimdi tuzlarsan suyunu salar.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Çizgilerine dik yönde 1,5 cm kalınlığında şeritler kes. Uçtaki ince parçaları ikiye katla ki kalınlarla aynı anda pişsin. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Baharata bula: {kirmizi-toz-biber} kırmızı toz biberi, {sarimsak-tozu} sarımsak tozunu, {kimyon} kimyonu, {tuz:1.5} tuzu ve {zeytinyagi:6} zeytinyağını kapta karıştırıp macun yap. Hindiyi at, elinle ovarak kapla. Bekletmen gerekmez; istersen üstü kapalı olarak dolapta 30 dakika tut.",
+    "Mantarı önden pişir: Mantarı tepsiye kesik yüzü alta gelecek biçimde yay, 6 dakika pişir. Suyunun bir kısmı burada uçar, sonra giren hindi ıslanmaz.",
+    "Hindiyi ekle: Tepsiyi çıkar, mantara {tuz:1} tuz serpip karıştır ve bir yana topla. Hindiyi boş yere aralıklı diz. 7 dakika pişir, şeritleri çevir, 5–6 dakika daha pişir. Baharat koyu kızıl olur, mantar küçülüp kenarından kızarır.",
+    "Kontrol et, tabağa al: En kalın şeridi ortadan kes; içi beyaz, suyu berrak olmalı (74 °C). Pembelik varsa 2 dakika daha tut. 2 dakika beklet, mantarla karıştırıp tabağa al. Tepsinin dibindeki baharatlı yağı dökme, üstüne gezdir."
+  ],
+  "puf": [
+    "Tepside su göllenmişse mantar sıkışık kalmıştır. Hindiyi tabağa al, mantarı 4–5 dakika tek başına tut; su uçar, rengi gelir.",
+    "Toz biber 220 derecede yağsız kalırsa yanar. Kapta kuru baharat bırakma, macun gibi olana kadar yağla karıştır.",
+    "Mantarı doğradıktan sonra bekletme, kesik yüzü kararır. Kararmış mantar yenir, yalnız rengi koyu olur.",
+    "Artanı kapaklı kapta dolapta 3 gün sakla. Kızgın tavada çevirerek, dumanı tütene kadar ısıt; mikrodalgada mantar lastikleşir."
   ]
 }

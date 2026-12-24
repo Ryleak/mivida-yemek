@@ -4,6 +4,7 @@
   "sure": 25,
   "porsiyon": 2,
   "ogun": "kahvalti",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "avokado",
@@ -31,10 +32,18 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Avokadoyu ikiye böl, çekirdeğini çıkar, çukuru genişletmek için ortasından birer kaşık oy.",
-    "Yarımları küçük bir fırın kabına sıkışık yerleştir, devrilmesin. Limon suyunu sür, tuzla.",
-    "Her çukura bir yumurta kır, taşan akı kaba bırak. Cherry domatesleri ikiye bölüp yanlarına koy.",
-    "15-17 dakika, yumurtanın akı tümüyle katılaşana kadar pişir. Son 2 dakikada ekmeği yanında kızart.",
-    "Oyduğun avokadoyu ekmeğe ez, pul biberi yumurtalara serp."
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya koy. Avokado yarımlarının yan yana, sıkışık duracağı küçük bir fırın kabına pişirme kâğıdı ser. Kap büyükse yarımlar devrilir, yumurta dökülür.",
+    "Avokadoyu aç: {avokado} avokadoyu yıka. Bıçağı çekirdeğe değene kadar batırıp çepeçevre kes, iki yarımı ters yönlere çevirerek ayır. Çekirdeği kaşıkla çıkar; bıçak saplama, elin kayar. Çukuru kaşıkla oyarak 5 cm genişliğe getir, çıkan etini bir kâseye koy.",
+    "Dik duracak hâle getir: Yarımların sırtından, kabuğundan ince bir dilim al; kapta sallanmadan otursunlar. İçine kadar kesme, yumurta altından sızar. Yarımları kaba yerleştir. {limon-suyu:3} limon suyunu kesik yüzlere sür, kararmasın. {tuz:0.5} tuzu serp.",
+    "Yumurtayı yerleştir: {yumurta} yumurtanın ilkini küçük bir kâseye kır. Sarısını kaşıkla çukura al, sonra akını sığdığı kadar ekle. İkincisini de böyle yap. Sığmayan akı kabın köşesine dök, orada pişsin. Doğrudan kırarsan önce ak dolar, sarı dışarı kayar.",
+    "Domatesle fırına ver: {cherry-domates} çeri domatesi yıka, ikiye böl, kesik yüzü üstte avokadoların çevresine diz. Kap orta rafta 200 derecede 14–17 dakika pişsin. 14. dakikada bak: ak bembeyaz ve sert olmalı, saydam yer kalmamalı.",
+    "Ekmeği kızart: Son 3 dakikada {tam-bugday-ekmegi} tam buğday ekmeğini kabın yanına, doğrudan tele koy. Kenarları sertleşip rengi koyulaşınca al. Bu sırada ayırdığın avokadoyu {limon-suyu:2} limon suyu ve {tuz:0.5} tuzla çatalla ez.",
+    "Bitir, tabağa al: Akışkan sarı seviyorsan ak katılaşınca çıkar. Çocuk, hamile ya da yaşlı için 2–3 dakika daha tut, sarı da katılaşsın (71 °C). Ezmeyi ekmeğe sür, yarımları domatesle yanına koy. {pul-biber} pul biberi yumurtalara serp, avokadoyu kabuğundan kaşıkla ye."
+  ],
+  "puf": [
+    "Parmağınla bastırınca hafif esneyen avokado seç. Sert olan fırında yumuşamaz, çok yumuşak olan yağlı ve acımsı bir tat alır.",
+    "Yumurtan büyükse akın hepsi sığmaz, bu olağandır. Çukuru genişletmek için kabuğa kadar inme; en az yarım santim et kalsın.",
+    "Ak pişmedi ama sarı katılaşıyorsa kabı folyoyla gevşekçe ört, 2 dakika daha tut. Buhar akın üstünü pişirir.",
+    "Bu yemek saklanmaz; ısınan avokado bekleyince kararır ve acılaşır. Yalnız yiyeceğin kadarını pişir."
   ]
 }

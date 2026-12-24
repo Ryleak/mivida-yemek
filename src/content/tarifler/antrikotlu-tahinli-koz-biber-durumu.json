@@ -45,10 +45,19 @@
     }
   ],
   "adimlar": [
-    "Közlenmiş kapyayı süz, şerit kes. Biber çiğse ocakta ya da fırında kabuğu kararana dek közleyip soy; bu, süreye 15 dakika ekler.",
-    "Antrikotu pişmeden 15 dakika önce dolaptan çıkar, kurula. İki yüzüne zeytinyağı ve karabiber sür.",
-    "Kalın tabanlı tavayı duman çıkmaya yakın ısıt. Eti koy, her yüzünü 3-4 dakika çevirmeden mühürle. Ortası 63 °C olunca al, 3 dakika dinlendir. Liflere dik, ince dilimle; suyu içinde kalır.",
-    "Tahini limon suyu, ezilmiş sarımsak ve bir iki kaşık suyla açık renkli, akıcı bir sos olana kadar çırp.",
-    "Lavaşa sosu sür; marulu, biberi ve dilimlenmiş antrikotu ortaya diz. Alt ucu katlayıp sıkıca sar, ikiye böl."
+    "Eti dolaptan çıkar: {dana-antrikot} antrikotu pişirmeden 20–30 dakika önce dolaptan çıkar, tabakta, üstü örtülü beklet; bu, süreye girmez. Buz gibi et tavayı soğutur, dışı kararırken içi çiğ kalır. Vaktin yoksa hemen başla, biber közlenirken biraz ısınır.",
+    "Biberi közle: {kapya-biber} kapya biberi yıka, kurula, boyuna ikiye böl, çekirdeğini al, avucunla bastırıp düzleştir. 26 cm'lik döküm ya da çelik tavayı orta-yüksek ateşte 2 dakika ısıt. Biberi yağsız tavaya kabuğu alta gelecek biçimde koy, spatulayla ara ara bastırarak 7–8 dakika tut. Kabuk kabarıp kararmalı, eti yumuşamalı.",
+    "Tahin sosunu yap: Biber közlenirken {sarimsak} sarımsağı ez. {tahin} tahin, {limon-suyu} limon suyu ve {tuz:0.5} tuzla karıştır. Tahin önce topaklanıp koyulaşır, korkma. {su:15} soğuk suyu azar azar ekle, çırptıkça açılır ve rengi beyazlaşır. Yoğun ama akan bir sos olmalı.",
+    "Marulu ve eti hazırla: {marul} marulu yıka, çok iyi kurula, parmak kalınlığında şerit doğra. Eti kâğıt havluyla kurula, iki yüzüne {zeytinyagi} zeytinyağını sür, {tuz:1.5} tuz serp, elini sabunla yıka. Közlenen biberi bir kaba al, üstünü tabakla kapat; kendi buharında kabuğu gevşer.",
+    "Antrikotu mühürle: Tavadaki kara kırıntıları maşayla tuttuğun kâğıt havluyla sil. Yüksek ateşte 1 dakika ısıt, eti koy; güçlü bir cızırtı duymalısın. 2 cm kalınlıkta her yüzünü 3 dakika, oynatmadan pişir. Sonra maşayla dik tut, yağlı kenarını 30 saniye tavaya bastır ki yağı erisin.",
+    "Ölç ve dinlendir: En kalın yeri 63 °C olmalı; parmakla bastırınca yaylanır, kesince ortası pembedir. Daha düşükse ateşi ortaya indir, 1 dakika daha tut. Tahtaya al, {karabiber} karabiber serp, 3–4 dakika dinlendir. Hemen kesersen suyu akar, lavaş ıslanır.",
+    "Biberi soy, lavaşı ısıt: Et dinlenirken biberin kabuğunu parmağınla sıyır, etini şerit kes; suyun altına tutma, köz tadı gider. {tam-bugday-lavas} lavaşı ocağı kapattığın sıcak tavada her yüzü 15 saniye ısıt, yumuşasın; kuru lavaş katlarken kırılır.",
+    "Dilimle ve sar: Etin liflerine dik yönde, yarım santim kalınlığında dilimle, kenardaki iri yağı ayır. Lavaşın ortasına, kenarlardan 3 cm boşluk bırakarak sosu sür. Marulu, biberi ve eti diz. Alt ucu içe katla, yandan sıkıca sar. İkiye böl, sıcakken ye."
+  ],
+  "puf": [
+    "Elinde yalnız yapışmaz tava varsa onu yüksek ateşte boş ısıtma. Orta ateşte çalış; biberin kabuğu kararmaz, benek benek olur ve yine soyulur.",
+    "Antrikotun içindeki yağ damarı lezzettir, kenardaki kalın yağ ise dürümde lastik gibi kalır. Pişirirken bırak, dilimlerken ayır.",
+    "Eti lif yönünde kesersen dürümden uzun uzun çekilir. Çizgilerin yönüne bak, bıçağı onlara çapraz tut.",
+    "Sos ve köz biber kapaklı kaplarda dolapta 3 gün durur. Eti fazla yaptıysan soğuk dilimle; yeniden ısınınca sertleşir."
   ]
 }

@@ -1,9 +1,10 @@
 {
   "ad": "Mantar sote",
   "ozet": "Tek tava, biberli.",
-  "sure": 15,
+  "sure": 18,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tava",
   "malzemeler": [
     {
       "urun": "mantar",
@@ -27,9 +28,18 @@
     }
   ],
   "adimlar": [
-    "Mantarı silip dilimle, soğanı yarım ay, biberi şerit doğra, domatesi küp doğra.",
-    "Tavada yağı orta-yüksek ateşte ısıt, soğan ve biberi 3 dakika kavur.",
-    "Ateşi aç, mantarı ekle. Suyunu salıp çekene kadar 5-6 dakika çevir.",
-    "Domatesi, tuz ve karabiberi ekle, 4 dakika pişir."
+    "Mantarı hazırla: {mantar} mantarı nemli kâğıt havluyla tek tek sil, suya sokma. Saplarının kuru ucunu kes. Küçükleri ikiye, irileri dörde böl; iri parça tavada küçülünce de etli kalır. Son mantarlara gelince 30 cm'lik geniş tavayı orta ateşte 2 dakika ısıt.",
+    "Mantarı tavaya ver: {zeytinyagi:10} zeytinyağını koy, tavayı eğerek yay. Mantarı ekle, ateşi yükseğe al ve 2 dakika hiç oynatma. Tava kalabalık görünür ama mantar birkaç dakikada yarıya iner.",
+    "Suyunu çektir: Yüksek ateşte 5–6 dakika, dakikada bir karıştırarak pişir. Tabanda önce gri bir su birikir, sonra çekilir. Cızırtı geri dönüp parçaların köşeleri kahverengi olunca bu iş bitmiştir.",
+    "Sebzeleri doğra: Mantar suyunu çekerken {sogan} soğanı yarım santim kalınlığında yarım ay kes. {kapya-biber} kapya biberin çekirdeğini çıkar, 1 cm eninde şeritler yap. {domates} domatesi 1 cm'lik küp doğra, suyunu da sakla.",
+    "Soğanı ve biberi çevir: Ateşi ortaya indir, mantarı tavanın kenarına çek. Açılan yere {zeytinyagi:5} zeytinyağını, soğanı ve biberi koy. 3–4 dakika, soğanın kenarı şeffaflaşana kadar çevir, sonra mantarla karıştır.",
+    "Domatesle toparla: Domatesi suyuyla, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. Açıkta 3 dakika pişir, tahta kaşıkla dipteki tortuyu kazı. Domates ezilip mantarın üstünü ince bir sos gibi kaplayınca ocağı kapat.",
+    "Dinlendir, sun: Tavada 2 dakika beklet, sos o sırada koyulaşır. Tadına bak, tuzu eksikse ekle. Tabanda su varsa sebzeyi delikli kaşıkla al; sos iyi bağlandıysa tavayı olduğu gibi iki tabağa böl."
+  ],
+  "puf": [
+    "En sık hata mantarı kısık ateşte ve küçük tavada pişirmektir; kendi suyunda haşlanır, lastik gibi olur. Tavan 26 cm ya da daha küçükse mantarı iki seferde kızart.",
+    "Tuz sona kalır, çünkü tuzlanan mantar suyunu bir anda bırakır ve kahverengi kenar tutmaz.",
+    "Mantarı kesip bekletme, yüzü kararır. Kararmışsa bozuk değildir; yapışkan ya da kötü kokuluysa kullanma.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Kapaksız tavada, dumanı tütene kadar ısıt; bıraktığı su o sırada uçar."
   ]
 }

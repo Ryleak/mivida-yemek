@@ -1,7 +1,7 @@
 {
   "ad": "Marul yaprağında kıyma",
   "ozet": "Ekmeksiz, elle yenir.",
-  "sure": 12,
+  "sure": 15,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "tava",
@@ -41,9 +41,18 @@
     }
   ],
   "adimlar": [
-    "Marulun iç yapraklarını ayır, yıka, iyice kurula. Salatalığı ve havucu ince çubuk kes.",
-    "Soya sosu, bal, rendelenmiş zencefil ve limon suyunu karıştır.",
-    "Kıymayı kızgın tavada yağsız 6 dakika, küçük küçük ezerek kızarana kadar kavur. Sosu dök, 1 dakika, parlayana kadar çevir.",
-    "Sıcak kıymayı yapraklara bölüştür, üstüne salatalık ve havuç koy."
+    "Marulu hazırla: Marulun içinden avuç içi büyüklüğünde, çanak gibi duran yaprakları ayır; {marul} marul 5–6 yaprak eder. Soğuk suda tek tek yıka, silkele, kâğıt havluyla iki yüzünü de kurula. Islak yaprak hem elinden kayar hem sosu sulandırır. Tabağa çukur yüzü yukarı bakacak biçimde diz.",
+    "Çubukları kes: {havuc} havucu soy, {salatalik} salatalığı yıka, kabuğu kalsın. İkisini de parmak boyunda, kibrit çöpünün iki katı kalınlığında çubuk kes. Çiğ yenecekler; kalın kalırsa yaprağı yırtar.",
+    "Sosu karıştır: {zencefil} zencefilin kabuğunu kaşığın kenarıyla kazı, ince rendele. Küçük bir kâsede {soya-sosu} soya sosu, {bal} bal ve {limon-suyu} limon suyuyla, bal dibe yapışmayana kadar karıştır. Soya sosu bu kadar ete tuz olarak yeter, ayrıca tuz atma.",
+    "Tavayı ısıt: 24–26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. Bir damla su cızırdayıp yuvarlanıyorsa hazırdır. Yağ koymuyorsun, tava sıcak olmazsa kıyma yapışır ve suyunda haşlanır.",
+    "Kıymayı kızart: {yagsiz-kiyma} kıymayı dolaptan şimdi çıkar, parmak kalınlığında tavaya yay. Ateşi orta-yükseğe al, 2 dakika dokunma. Sonra tahta kaşıkla, parçalar yarım santimi geçmeyecek kadar ezerek 4–5 dakika kavur. Önce grileşip su salar; su uçup taneler yer yer kahverengi olunca pişmiştir. İçinde pembelik kalmamalı (71 °C).",
+    "Sosla parlat: Ateşi ortaya indir, sosu kıymanın üstüne dök. 1 dakika durmadan çevir; sos koyulaşıp kıymaya yapışınca ocağı hemen kapat. Bal bir dakikadan sonra yanıp acılaşır.",
+    "Yaprakları doldur: Kıymayı tavada 2 dakika beklet, çok sıcak kıyma yaprağı haşlayıp söndürür. Her yaprağa 2 kaşık kıyma koy, üstüne havuç ve salatalık çubuklarını diz. Yaprağın iki kenarını yukarı topla, elinle tutup ye. Doldurulan yaprak beş dakikada yumuşar; yedikçe doldur."
+  ],
+  "puf": [
+    "Marulun dış yaprakları geniş ama yırtılır. İçteki küçük yapraklar kalın damarlıdır, kıymayı taşır.",
+    "Kıyma su salıp gri kaldıysa tava soğuktur. Ateşi yükselt, karıştırmayı bırak, su bitene kadar bekle; kızarma ondan sonra başlar.",
+    "Sos fazla koyulaşıp yapıştıysa ocağı kapatıp 1 kaşık sıcak su kat, tavanın dibini kazı.",
+    "Saklama: Yalnız kıymayı sakla; kapaklı kapta dolapta 3 gün durur. Tavada 1 kaşık suyla, dumanı tütene kadar ısıt, yaprağı yerken doldur."
   ]
 }

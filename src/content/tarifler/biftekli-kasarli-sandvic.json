@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Eti kâğıt inceliğinde dilimle; yarım saat dondurucuda beklemişse kolay kesilir. Soğan, biber ve mantarı ince doğra.",
-    "Tavada yağı ısıt, sebzeyi yüksek ateşte 5 dakika kızart, kenara it.",
-    "Eti boş yere yay, tuzla, 1 dakika dokunma, 1 dakika çevir. Sebzeyle karıştır.",
-    "Üstüne kaşarı koy, kapağı kapat, 1 dakika erit. Kızarmış ekmeğe doldur."
+    "Sebzeyi doğra: {mantar} mantarı nemli kâğıt havluyla sil, yarım santim kalınlığında dilimle. {sogan} soğanı yarım santim eninde yarım ay kes. {biber} yeşil biberin çekirdeğini çıkar, ince şerit yap. {kasar} kaşarı ince dilimle ya da rendele; ince peynir et soğumadan erir.",
+    "Ekmeği kızart: Sebzenin yarısı doğranınca kapağı olan 26 cm'lik yapışmaz tavayı boşken orta ateşte 2 dakika ısıt. {tam-bugday-ekmegi} tam buğday ekmeğini kuru tavaya koy, her yüzünü 1 dakika tut. Kabuk bağlayan dilim et suyunu çekse de dağılmaz. Tabağa al.",
+    "Sebzeyi kızart: Ateşi orta-yükseğe al, {zeytinyagi} zeytinyağını koy. Mantarı, soğanı ve biberi yay, 2 dakika dokunma, sonra 3–4 dakika çevir. Mantarın suyu bitmeli, soğanın kenarı kahverengi olmalı. {tuz:0.5} tuz at.",
+    "Eti ince dilimle: Sebze kızarırken {biftek} bifteği dolaptan çıkar, yıkama, kâğıt havluyla kurula. Liflerine dik yönde, bıçağı yatık tutarak 2–3 mm kalınlığında dilimle. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Eti pişir: Sebzeyi tavanın bir yanına topla. Eti boş yere tek sıra yay, {tuz:1} tuz ve {karabiber:0.5} karabiber serp. 1 dakika dokunma, çevir, 1 dakika daha tut. Bu incelikte pembelik kalmaz, renk değişir değişmez pişmiştir (63 °C). Sebzeyle karıştır.",
+    "Kaşarı erit: Ateşi kıs. Karışımı ekmek dilimi büyüklüğünde topla, kaşarı üstüne yay. Kapağı kapat, 1 dakika bekle; peynir kenarlardan akmaya başlayınca ocağı kapat.",
+    "Doldur, kes: Geniş bir spatulayla karışımı peyniriyle birlikte bir dilimin üstüne kaydır. Tavada kalan suyu öbür dilimin iç yüzüne sür, kapat, avcunla hafif bastır. 1 dakika beklet, peynir tutunsun; sonra çapraz ikiye kes ve sıcakken ye."
+  ],
+  "puf": [
+    "Bifteği yarım saat dondurucuda sertleştirirsen kâğıt gibi dilimlenir. Vaktin yoksa dolaptan çıkar çıkmaz kes.",
+    "Eti iki dakikadan çok tutma. İnce dilim hemen kurur, sandviçte lastik gibi çiğnenir.",
+    "Kaşar da tuz getirir. Eti tuzlarken elini hafif tut, eksikse sonunda ekle.",
+    "Saklama: Hazır sandviç beklemez. Artan etli karışım kapaklı kapta dolapta 3 gün durur; tavada dumanı tütene kadar ısıtıp yeni kızarmış dilime koy."
   ]
 }

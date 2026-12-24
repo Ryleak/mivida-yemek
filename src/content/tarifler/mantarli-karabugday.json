@@ -1,9 +1,10 @@
 {
   "ad": "Mantarlı karabuğday",
-  "ozet": "Risotto gibi.",
-  "sure": 25,
+  "ozet": "Tek tencerede, tereyağlı, tane tane.",
+  "sure": 30,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "karabugday",
@@ -23,11 +24,19 @@
     }
   ],
   "adimlar": [
-    "Karabuğdayı yıka, süz. Mantarı dilimle, soğanı ince doğra.",
-    "Tencerede tereyağını erit, soğanı 3 dakika çevir.",
-    "Mantarı ekle, yüksek ateşte suyunu salıp çekene kadar 6 dakika kavur.",
-    "Karabuğdayı ekle, 1 dakika çevir. 350 ml sıcak su ve tuzu ekle.",
-    "Kaynayınca kapağı kapat, en kısık ateşte 15 dakika, suyunu çekene kadar pişir.",
-    "Ocağı kapat, 5 dakika demlendir."
+    "Karabuğdayı yıka: {karabugday} karabuğdayı ince süzgeçte akan soğuk suyla 30 saniye yıka, süzgeci salla, suyu aksın. Islatma; karabuğday kabuğundan çıkıp lapa olur. {sogan} soğanı soy, yarım santimden küçük küp doğra.",
+    "Soğanı yumuşat: 24–26 cm'lik kalın tabanlı tencerede {tereyagi:10} tereyağını orta ateşte erit. Köpürünce soğanı koy, 3 dakika, şeffaflaşana kadar ara sıra karıştır.",
+    "Mantarı dilimle: Soğan pişerken {mantar} mantarı nemli kâğıt havluyla sil. Suya bastırma, sünger gibi su çeker. Sapının kuru ucunu kes, yarım santim kalınlığında dilimle. İnce dilim tencerede kaybolur.",
+    "Mantarı kavur: Ateşi orta-yükseğe al, mantarı ekle, tencerenin dibine yay. Önce su salar, bu beklenen şeydir. 5–6 dakika, arada bir karıştırarak suyu uçana ve kenarı kahverengileşene kadar pişir. Bu sırada ısıtıcıda su kaynat. Tuzu şimdi atma, daha çok su bırakır.",
+    "Karabuğdayı çevir: Süzülmüş karabuğdayı ekle, 1 dakika karıştır. Taneler yağla parlayıp kavruk kokmaya başlar. Yağlanan tane pişerken yapışmaz.",
+    "Suyunu ver: {su:330} kaynar suyu dök, {tuz:3} tuzu ve {karabiber:1} karabiberi ekle. Dipteki kahverengi izi kaşıkla kazı, mantarın asıl tadı oradadır. Bir kez karıştır, hemen fokurdar.",
+    "Kısık ateşte pişir: Kapağı kapat, en kısık ateşte 12 dakika pişir, karıştırma. Süre dolunca su çekilmiş, tane yumuşamış ama biçimini korumuş olmalı. Su duruyorsa kapağı açıp 1–2 dakika tut; tane sertse 2 kaşık sıcak su serp, kapat.",
+    "Demle, tereyağıyla bitir: Ocağı kapat, kapağı açmadan 5 dakika beklet. {tereyagi:5} tereyağını üstüne koy, çatalla kabartarak erit. Tereyağının pişmeyen kısmı yemeğe parlaklık ve koku verir. Tuzuna bak, derin tabağa al."
+  ],
+  "puf": [
+    "Paketinde kavrulmuş yazan koyu renkli karabuğday daha az su ister ve çabuk pişer. Suyu 2 kaşık azalt, 10. dakikada bak.",
+    "Mantar gri kalıp haşlandıysa tencere dar demektir. Ateşi yükselt, suyu tamamen uçana kadar karabuğdayı koyma.",
+    "Lapa olduysa kapağı aç, geniş tabağa yay, 5 dakika beklet; buharı çıkınca taneler toparlanır.",
+    "Saklama: Dolapta kapaklı kapta 2 gün durur. Tavada 2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

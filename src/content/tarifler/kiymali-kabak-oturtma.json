@@ -41,9 +41,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Kabağı 1 santim halka kes, yağın yarısıyla tepside karıştır, 12 dakika önden pişir.",
-    "Tavada kalan yağla kıymayı 5 dakika kızart. Soğanı ve sarımsağı ekle, 4 dakika çevir, salçayı kat.",
-    "Rendelenmiş domatesi ve tuzu ekle, 4 dakika koyulaştır.",
-    "Kıymayı kabakların üstüne yay, yarım çay bardağı sıcak su gezdir. 15 dakika daha pişir, dereotuyla ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), 10–12 dakika ısınsın. Rafı ortaya tak. En geniş kenarlı tepsini hazırla; kabak çok yer kaplar.",
+    "Kabağı dilimle: {kabak} kabağı yıka, soyma, 1 cm kalınlığında halkalar kes. İnce kesersen kıymanın altında püreye döner. Kâğıt havluyla kurula, tepside {zeytinyagi:8} zeytinyağıyla karıştır, olabildiğince tek kat yay. Tuzu şimdi atma, suyunu salar.",
+    "Kabağı önden pişir: Tepsiyi orta rafa ver, 15 dakika pişir. Kenarları büzülür, altları yer yer kızarır. Kızartmadan yapılan oturtmada yağın verdiği rengi bu ön pişirme verir.",
+    "Kıymayı kızart: 28 cm'lik geniş tavayı orta-yüksek ateşte 2 dakika ısıt, {zeytinyagi:7} zeytinyağını koy. {yagsiz-kiyma} yağsız kıymayı dolaptan şimdi çıkar, tavaya yay, 2 dakika dokunma. Sonra ufalayarak 4–5 dakika, pembelik kalmayana kadar çevir. Kıyma su salarsa ateşi yükselt, suyu uçana kadar bekle.",
+    "Harcı tamamla: {sogan} soğanı yemeklik, yani yarım santimden küçük doğra, ekle; orta ateşte 4 dakika, şeffaflaşana kadar çevir. Ezilmiş {sarimsak} sarımsağı ve {domates-salcasi} domates salçasını kat, 1 dakika kavur. {domates} domatesi rendele, {tuz:4} tuz ve {karabiber:1} karabiberle ekle, 4–5 dakika pişir. Harç kaşıktan akmayacak kadar koyu olsun.",
+    "Oturt: Tepsiyi çıkar, kabaklara {tuz:3} tuz serp. Halkaları birbirine yaslayıp boşlukları kapat. Harcı üstüne eşit yay, kenarlardan {su:60} sıcak su gezdir. Kabak da su bırakacağı için fazlası yemeği çorbaya çevirir.",
+    "Birlikte pişir: Fırını 200 dereceye indir, 13–15 dakika pişir. Kenarlardaki sos fokurdamalı, kıymanın üstü hafifçe kurumalı. Kabağa çatal batır; kolayca girmeli ama halka dağılmamalı. Sertse 5 dakika daha tut.",
+    "Dinlendir, sun: Tepside 3–5 dakika beklet; kabaklar suyunu geri çeker, spatulayla bütün alınır. Kıyma tavada pişti, ortasının dumanı tütsün yeter (71 °C). {dereotu} dereotunu yıka, kurula, kıy, tabağa aldıktan sonra serp; fırında kararır."
+  ],
+  "puf": [
+    "Dipte çok su birikirse tepsiyi hafif eğip suyunu tavaya al, 2–3 dakika kaynatıp koyulaştır, yemeğin üstüne geri gezdir.",
+    "Kabaklar tek kata sığmıyorsa iki tepsi kullan. Üst üste binen kabak kızarmaz, haşlanır.",
+    "İri kabağın çekirdekli ortası çok su bırakır; küçük ve sert kabak seç.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada kısık ateşte su eklemeden, dumanı tütene kadar ısıt."
   ]
 }

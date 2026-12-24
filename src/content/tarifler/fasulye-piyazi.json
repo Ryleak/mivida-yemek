@@ -1,9 +1,10 @@
 {
   "ad": "Fasulye piyazı",
-  "ozet": "Haşlanmış fasulyeyle.",
-  "sure": 65,
+  "ozet": "Fasulye geceden ıslanır, sirkeli sosla karışır.",
+  "sure": 75,
   "porsiyon": 3,
   "ogun": "salata",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "kuru-fasulye",
@@ -35,11 +36,20 @@
     }
   ],
   "adimlar": [
-    "Fasulyeyi akşamdan bol suda ıslat. Sabah suyunu dök, bol taze suda kaynat.",
-    "Kısık ateşte yumuşayana kadar en az 45 dakika pişir; tuzu sonradan at. Süz, soğumaya bırak.",
-    "Yumurtaları kaynayan suya koy, 10 dakika haşla, soğuk suya al, soy, dörde böl.",
-    "Soğanı yarım ay doğra, tuzla ovup 2 dakika beklet, sık; acısı gider. Domatesi küp, maydanozu ince doğra.",
-    "Sirke, yağ ve tuzu çırp. Fasulye, soğan, domates ve maydanozu bununla karıştır.",
-    "Yumurtaları üstüne diz. 10 dakika beklerse fasulye sosu çeker."
+    "Fasulyeyi geceden ıslat: {kuru-fasulye} kuru fasulyenin taşını, kırığını ayıkla, yıka. Geniş bir kapta {su:1000} soğuk suya koy, 8–12 saat beklet; taneler iki katına çıkar. Mutfak sıcaksa kabı dolaba koy, tezgâhta kalan su ekşir. Bu bekletme tarifin süresine katılmadı.",
+    "Güçlü kaynat: Islatma suyunu dök, fasulyeyi durula. 3 litrelik kalın tabanlı tencerede {su:1500} suyla yüksek ateşe koy; 7–8 dakikada kaynar. Köpüğü kaşıkla al ve kapağı açık, 10 dakika fokurdat. Çiğ fasulyede mideyi bozan bir madde vardır, onu ancak bu güçlü kaynama yok eder.",
+    "Kısık ateşte yumuşat: Ateşi kısığa al, kapağı aralık bırak, 45 dakika pişir. Su hafifçe kımıldasın; fokurdarsa kabuklar soyulur. Su tanelerin 2 cm üstünde kalmalı, eksilirse sıcak su ekle. Karıştırma, gerekirse tencereyi salla.",
+    "Tuzla ve yokla: Kısık ateşin 35. dakikasında {tuz:5} tuzu at, kalan 10 dakikada tuz tanenin içine geçer. Süre dolunca üç taneyi parmağınla ez: içi pürüzsüz ezilmeli, kabuğu sağlam kalmalı. Ortası kumlu ya da sertse 10 dakika daha pişir, yine dene; eski ürün geç yumuşar.",
+    "Yumurtayı haşla: Fasulyenin son 20 dakikasında küçük bir tencerede {su:600} suyu kaynat. {yumurta} yumurtayı kaşıkla indir, orta ateşte 10 dakika tut. Soğuk suda 2 dakika beklet, soy ve dörde böl.",
+    "Soğanı ov: Fasulye pişerken {sogan} soğanı soy, 2 mm kalınlığında yarım ay dilimle. {tuz:1} tuzla yarım dakika ov, 2 dakika beklet. Soğuk sudan geçir, avucunda sık. Acısı suyla gider, çıtırlığı kalır.",
+    "Domatesi ve maydanozu doğra: {domates} domatesi yıka, 1 cm'lik küpler doğra, süzgeçte beklet; suyu salataya girmesin. {maydanoz} maydanozu yıka, kurula, kalın saplarını at, ince kıy.",
+    "Süz ve ılıt: Fasulyeyi süzgece yavaşça boşalt, geniş bir tabağa yay, 5 dakika beklet. Buharı bitsin ama ılık kalsın. Ilık tane sirkeyi içine çeker; kaynar tane sosu sulandırır, soğuk tane sosu dışında bırakır.",
+    "Sosla ve kur: Büyük bir kâsede {sirke} sirkeyi, {zeytinyagi} zeytinyağını, {tuz:1} tuzu ve {karabiber:0.5} karabiberi çırp. Fasulyeyi ekle, geniş kaşıkla ezmeden çevir. Soğanı, domatesi ve maydanozu kat, 2–3 kez daha çevir. Tuzuna bak, üç tabağa paylaştır, yumurtaları üstüne diz."
+  ],
+  "puf": [
+    "Islatmayı unuttuysan fasulyeyi bol suda 5 dakika kaynat, ocağı kapat, kapağı kapalı 1 saat beklet. Suyunu dök ve ikinci adımdan başla.",
+    "Düdüklüde ıslanmış fasulye, düdük ötmeye başladıktan sonra kısık ateşte 25 dakikada yumuşar. Buharı kendiliğinden insin; hızla boşaltırsan kabuklar patlar.",
+    "Sirkeyi ve domatesi haşlama suyuna koyma. Ekşi suda fasulyenin kabuğu sertleşir, saatlerce pişse yumuşamaz.",
+    "Saklama: Sosla karışmış fasulye kapaklı kapta dolapta 3 gün durur. Domatesi ve yumurtayı yiyeceğin gün ekle, yoksa salata sulanır."
   ]
 }

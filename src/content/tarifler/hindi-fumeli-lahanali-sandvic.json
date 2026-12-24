@@ -37,10 +37,17 @@
     }
   ],
   "adimlar": [
-    "Lahanayı bıçakla çok ince kıy, havucu rendele. Limon suyu ve bir çimdik tuzla 1 dakika ov, 3 dakika beklet.",
-    "Lahananın saldığı suyu sık. Süzme yoğurt ve hardalı ekleyip karıştır.",
-    "Ekmek dilimlerinin yarısına hindi fümeyi kat kat, havalı biçimde koy.",
-    "Üstüne lahana salatasını kalınca yay, öteki dilimleri kapat, elinle hafifçe bastır.",
-    "Çapraz kesip hemen ye. Yanında götüreceksen salatayı ayrı kapta soğuk taşı."
+    "Lahanayı kıy: {lahana} lahananın solmuş dış yaprağını at, kalanını yıka, kurula, sert kökünü çıkar. Yaprakları üst üste bastırıp bıçakla 2–3 mm inceliğinde tel tel kes. Kalın kesilen lahana ekmekten kayar ve zor çiğnenir.",
+    "Havucu rendele: {havuc} havucu soy, rendenin iri yüzünde lahananın üstüne rendele. İnce yüzü kullanma, havuç sulu bir püreye döner.",
+    "Ov, beklet: {limon-suyu} limon suyunu ve {tuz:1} tuzu ekle, avucunla sıka sıka 1 dakika ov. Lahana parlamalı, hacmi azalmalı. Tezgâhta 3 dakika beklet; tuz suyunu dışarı çeker. Bu suyu sandviçte değil burada bırakması gerekir.",
+    "Sosu kat: Lahanayı avuç avuç al, suyunu lavaboya sık, kabı da boşalt. {suzme-yogurt} süzme yoğurdu ve {hardal} hardalı ekleyip karıştır. Her tel ince bir sosla kaplanmalı, kabın dibinde sıvı birikmemeli. Hindi füme de tuzlu, yeniden tuz atma.",
+    "Hindiyi yerleştir: {tam-bugday-ekmegi} tam buğday ekmeğinin dilimlerini tezgâha yay. {hindi-fume} hindi fümeyi dolaptan şimdi çıkar; pişmiş üründür, ısıtmak gerekmez. Dilimleri düz serme, gevşekçe kıvırarak ekmeklerin yarısına kat kat koy. Et altta kalınca sos ekmeği ıslatmaz.",
+    "Kapat, kes: Lahana salatasını hindinin üstüne 2 cm kalınlığında yay, kenarda bir parmak boşluk bırak. Öteki dilimleri kapat, avucunla 5 saniye bastır. Tırtıklı bıçakla, ileri geri çekerek çapraz kes. Lahana kıtırken hemen ye."
+  ],
+  "puf": [
+    "Lahana sıkılmadan soslanırsa 10 dakikada kabın dibi su dolar. Olduysa suyu süz, bir kaşık daha yoğurtla topla.",
+    "Ekmek çok yumuşaksa dilimleri kızartma makinesinde açık renkte kızart, sonra 1 dakika soğut. Sıcak ekmek hindinin yağını eritir, yoğurdu sulandırır.",
+    "Yanında götüreceksen lahana salatasını ayrı kapta, soğuk çantada taşı. Sandviçi yiyeceğin zaman kur.",
+    "Artan salata kapaklı kapta dolapta 2 gün durur. İkinci gün suyunu yeniden süz."
   ]
 }

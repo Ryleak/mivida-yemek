@@ -1,9 +1,10 @@
 {
   "ad": "Fıstık ezmeli muz dondurması",
-  "ozet": "Süt ve şeker olmadan, rondoda.",
-  "sure": 7,
+  "ozet": "Süt ve şeker olmadan, rondoda. Muz 6 saat donar.",
+  "sure": 10,
   "porsiyon": 2,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 1,
   "malzemeler": [
     {
@@ -24,9 +25,17 @@
     }
   ],
   "adimlar": [
-    "Muzları önceki akşam dilimleyip tek kat halinde dondur. Olgun, benekli muz daha tatlı olur.",
-    "Donmuş dilimleri 3 dakika dışarıda beklet, rondo zorlanmasın.",
-    "Rondoda çek. Önce kırıntı olur; durdurup kenarı sıyır, bir iki dakikada kremalaşır.",
-    "Fıstık ezmesini ve kakaoyu ekleyip birkaç kez daha çalıştır. Kırılmış fıstığı serpip hemen ye. Fıstık alerjisinde yapma."
+    "Muzu akşamdan dondur: Kabuğu bol benekli muz seç; başka tatlandırıcı girmiyor, tadı muzun olgunluğundan gelir. {muz} muzu soy, 1,5 cm'lik dilimle, yağlı kâğıt serili tabağa tek sıra, aralıklı diz. Dondurucuda en az 6 saat ya da bir gece tut. Bütün dondurulan muz rondoda parçalanmaz.",
+    "Fıstığı kır: {yer-fistigi} yer fıstığını tahtaya yay, üstüne bıçağın yanını koyup elinle bastır. Her tane üç dört parçaya ayrılsın. Bunu muzu çıkarmadan önce yap, dondurma hazır olunca bekleyemez.",
+    "Muzu dinlendir: Donuk dilimleri rondoya (mutfak robotuna) koy, yapışanları elinle ayır. 3 dakika beklet; kenarları hafif parlasın, ortası sert kalsın. Yiyeceğin kâseleri de bu sırada dondurucuya koy.",
+    "Muzu tek başına çek: 10 kısa basışla başla, sonra 2 dakika çalıştır; her 30 saniyede durdurup kenarları sıyır. Önce kuru kırıntı, sonra iri topak olur. Olmadı sanma, çalıştırmayı sürdür; birden pürüzsüzleşip tek parça döner.",
+    "Fıstık ezmesini kat: {fistik-ezmesi} fıstık ezmesini kaşık kaşık birkaç yere bırak, {kakao} kakaoyu üstüne serp. 20–30 saniye çek, rengi tek ton olunca dur. Baştan koysaydın ezme donuk muzda sertleşip topaklanırdı.",
+    "Hemen ye: Soğuk kâselere paylaştır, kırdığın fıstığı üstüne serp. 5 dakika içinde kenarından erimeye başlar. Kaşıkta top olacak kadar sert istersen kapaklı kapta 1 saat dondur, fıstığı yiyeceğin an serp."
+  ],
+  "puf": [
+    "Kırıntı 3 dakikada toplanmadıysa muz hâlâ çok donuktur. Su ekleme; kapağı kapalı 2 dakika beklet, yeniden çek.",
+    "Fıstık ezmesinin yağı dondurmayı yumuşak tutar. Kavanozu önce dipten karıştır; yalnız üstteki yağı alırsan karışım cıvık olur.",
+    "Fıstık alerjisi olan birine verme. Rondoyu da sonra sıcak, köpüklü suyla yıka.",
+    "Saklama: Dondurucuda 1 hafta durur, taş gibi sertleşir. Yemeden 10–15 dakika önce dolaba al, çatalla karıştır."
   ]
 }

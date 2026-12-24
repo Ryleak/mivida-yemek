@@ -1,9 +1,10 @@
 {
   "ad": "Fırında kalçalı but",
   "ozet": "Pazar yemeği, sebzesi altında.",
-  "sure": 65,
+  "sure": 70,
   "porsiyon": 4,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "tavuk-kalcali-but",
@@ -39,9 +40,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 200 dereceye ısıt. Butları kurula, derisini kaldırıp altına tuz, kekik ve ezilmiş sarımsak sür.",
-    "Patates, havuç ve soğanı iri doğra, yağ ve tuzla derin tepsiye yay. Yarım çay bardağı su koy.",
-    "Butları derisi üstte diz, limonu üstüne sık, kabuğunu tepsiye at.",
-    "50-55 dakika pişir, 30. dakikada çıkan suyu üstüne gezdir. But ile gövde arasına bıçak batır: su berrak akmalı."
+    "Fırını ısıt: Rafı ortaya tak, fırını alt-üst ayarda 200 dereceye getir (fanlıda 180). Isınırken sebzeyi ve butları hazırla, 12–15 dakika sürer.",
+    "Sebzeyi doğra: {patates} patatesi ve {havuc} havucu soy. Patatesi 3–4 cm'lik iri parçalara, havucu 2 cm kalınlığında halkalara böl; havuç daha sert olduğu için küçük kalır. {sogan} soğanı soyup sekize ayır. Derin tepside {zeytinyagi} zeytinyağı ve {tuz:4} tuzla karıştır, dibe yay.",
+    "Suyu ekle: {su:100} sıcak suyu tepsinin kenarından dök, sebzenin üstüne değil. Bu su sebzeyi yumuşatır, sonra uçar ve sebze kızarır. Daha çok koyarsan sebze haşlanır.",
+    "Butları tatlandır: {tavuk-kalcali-but} kalçalı budu dolaptan şimdi çıkar, yıkama, kâğıt havluyla derisini kupkuru yap. {sarimsak} sarımsağı ez; {kekik} kekik, {tuz:8} tuz ve {karabiber:1} karabiberle karıştır. Deriyi kenarından parmağınla kaldır, karışımın çoğunu altına, kalanını dışına sür. Derinin üstünde sarımsak kalırsa yanar.",
+    "Tepsiye oturt: Butları derisi üstte, birbirine değmeden sebzenin üstüne diz. {limon} limonu ortadan kesip suyunu butlara sık, kabuklarını sebzelerin arasına at. Elini, tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Pişir ve sula: 30 dakika pişir. Tepsiyi çıkar, bir köşeye eğip biriken suyu kaşıkla derinin üstüne gezdir, görünen patatesleri çevir. 20–25 dakika daha pişir. Deri koyu altın rengi ve gergin olmalı, but kemiğinin ucundaki et yukarı çekilmeli.",
+    "Eklemden kontrol et: Bıçağı but ile kalçanın birleştiği eklemin yanına, kemiğe kadar batır. Akan su berrak, et pembe olmamalı; kemiğe değmeyen termometre 74 °C göstermeli. Su pembeyse 8–10 dakika daha pişir.",
+    "Dinlendir ve paylaştır: Tepsiyi ocağın üstüne al, 5 dakika beklet; et suyunu geri çeker. Limon kabuklarını at. Her tabağa bir but, yanına sebze koy, tepsinin dibindeki sarımsaklı suyu sebzeye gezdir."
+  ],
+  "puf": [
+    "Deri yumuşak kaldıysa son 3–4 dakika üst ızgarayı aç ve başında bekle; deri bir dakikada kızarmaktan yanmaya geçer.",
+    "But, göğüs gibi kurumaz. 74 dereceden sonra 10 dakika daha kalırsa eti kemikten daha kolay ayrılır.",
+    "Butlar 300 gramdan iriyse iki kemiğin arasındaki kalın yere bir kesik at, ısı içeri girsin; süreye de 5–10 dakika ekle.",
+    "Saklama: Eti ve sebzeyi 2 saat içinde kapaklı kapta dolaba koy, 3 gün durur. 180 derece fırında 15 dakika, ortası dumanı tütene kadar ısıt."
   ]
 }

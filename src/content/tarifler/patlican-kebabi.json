@@ -1,9 +1,10 @@
 {
   "ad": "Fırında patlıcan kebabı",
   "ozet": "Patlıcan ve köfte sırayla dizilir.",
-  "sure": 50,
+  "sure": 55,
   "porsiyon": 3,
   "ogun": "ana",
+  "sekil": "firin",
   "malzemeler": [
     {
       "urun": "kiyma",
@@ -39,10 +40,19 @@
     }
   ],
   "adimlar": [
-    "Fırını 210 dereceye ısıt. Patlıcanı 2 santim halka kes, tuzlu suda 10 dakika beklet, sıkıp kurula, yağla.",
-    "Kıyma, rendelenmiş soğan, galeta unu, tuz ve karabiberi 3 dakika yoğur, patlıcan çapında yassı köfteler yap.",
-    "Tepsiye bir patlıcan, bir köfte dik olarak sıkışık diz. Aralara domates ve biber koy.",
-    "Salçayı 1 su bardağı sıcak suyla aç, dök. Üstünü folyoyla kapat, 20 dakika pişir.",
-    "Folyoyu al, 18 dakika daha pişir. Patlıcan ezilecek kadar yumuşak, köfte pembesiz olmalı."
+    "Patlıcanı fırına ver: {patlican} patlıcanı yıka, sapını kes, soymadan 2 cm kalınlığında halkalar kes. Kabuk halkayı dik tutar. İki yüzüne {zeytinyagi:10} zeytinyağını sür, {tuz:1.5} tuz serp, geniş tepsiye tek kat diz. Fırını alt-üst ayarda 210 dereceye aç (fanlıda 190), ısınmasını beklemeden orta rafa sür. 18 dakika kalsın. Suda bekletmen gerekmez; fırın acısını da suyunu da alır.",
+    "Harcı yoğur: Patlıcan fırındayken {sogan} soğanı ince rendele, suyunu avucunda sık. {kiyma} kıymayı dolaptan çıkar; soğanı, {galeta-unu} galeta ununu, {tuz:4} tuzu ve {karabiber:1} karabiberi ekle. 3 dakika, harç yapışkan olup kaptan tek parça ayrılana kadar yoğur.",
+    "Köfteleri yap: Elini ıslat, harcı patlıcan halkası sayısı kadar parçaya böl; 12 kadar çıkar. Her birini patlıcanın eninde, 1,5 cm'yi geçmeyen yassı köfte yap. Aynı ende olurlarsa dizince eşit pişerler. Kabı ve elini sıcak, köpüklü suyla yıka.",
+    "Sebzeyi ve sosu hazırla: {biber} yeşil biberi yıka, çekirdeklerini al, 3 cm'lik parçalar kes. {domates} domatesi dörde ya da altıya böl. {domates-salcasi} domates salçasını, {zeytinyagi:5} zeytinyağını, {tuz:1} tuzu ve {su:200} sıcak suyu salça eriyene kadar karıştır.",
+    "Kebabı diz: Patlıcanlar esneyip hafif renk alınca tepsiyi çıkar, 2 dakika soğusun. 25 cm'lik kenarlı bir kaba bir patlıcan, bir köfte sırasıyla, dik ve birbirine yaslanmış olarak diz. Aralarına domates ve biber sıkıştır. Sıkı dizilirse devrilmez, köftenin suyu patlıcana geçer.",
+    "Kapalı pişir: Salçalı suyu kabın kenarından dök. Üstünü folyoyla sıkıca kapat, 210 derecede orta rafta 15 dakika pişir. Buhar patlıcanın ortasını yumuşatır, köfteyi kurutmaz.",
+    "Üstünü kızart: Folyoyu önce senden uzak kenarından kaldır; çıkan buhar elini ve yüzünü yakmaz. Üstü açık 13–15 dakika daha pişir. Köftelerin ve domateslerin ucu kızarmalı, sos yarıya inip koyulaşmalı.",
+    "Kontrol et, dinlendir: Ortadaki bir köfteyi böl; içi pembe olmamalı (71 °C). Patlıcan çatalın altında ezilmeli. Biri olmadıysa folyoyu ört, 5 dakika daha tut. Kabı 5 dakika dinlendir. Bir patlıcan bir köfte sırasını bozmadan tabağa al, dipteki sosu üstüne gezdir."
+  ],
+  "puf": [
+    "Patlıcanı çiğ dizersen köfte olduğunda ortası hâlâ süngerimsi kalır. Önden pişirme bunu önler, kızartma yağından da kurtarır.",
+    "Köftenin eni patlıcandan küçük olursa pişince daha da büzülür, aralar açılır ve dizi yıkılır.",
+    "Sos fazla azaldıysa kenardan 4–5 kaşık sıcak su ekle; soğuk su kabı çatlatabilir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Üstü folyoyla kapalı, 180 derecede 15 dakika, ortasının dumanı tütene kadar ısıt."
   ]
 }

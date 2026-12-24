@@ -1,7 +1,7 @@
 {
   "ad": "Fırında limonlu kekikli hindi, brokoli",
   "ozet": "Tek tepsi, başında durmadan.",
-  "sure": 32,
+  "sure": 30,
   "porsiyon": 1,
   "ogun": "ana",
   "alet": "firin",
@@ -33,13 +33,18 @@
     }
   ],
   "adimlar": [
-    "Hindi göğsünü kurula, liflerine dik yönde parmak kalınlığında şeritler kes; böyle kesince yumuşak kalır. Çiğ etin değdiği tahta ile bıçağı sıcak, köpüklü suyla yıka; sebzeyi aynı tahtada doğrama.",
-    "Brokoliyi küçük çiçeklere ayır, sapını soyup ince dilimle; sapı da yenir.",
-    "Yağ, limon suyu, kekik, sarımsak tozu, tuz ve karabiberi çırp. Hindiyi bu karışıma bula. Vaktin varsa 15 dakika beklet, yoksa hemen pişir.",
-    "Fırını 200 derece, alt üst ayarda ısıt. Tepsiye pişirme kâğıdı ser; tepsi kirlenmez.",
-    "Hindiyi tepsiye tek sıra yay, 5 dakika pişir. Yarısında parçaları bir kez çevir.",
-    "Brokoliyi kalan bir çay kaşığı yağ ve bir tutam tuzla harmanla, yanına ekle, 15 dakika daha pişir.",
-    "En kalın şeridi kes: içi beyaz olmalı, pembelik kalmamalı. Daha uzun tutma, hindi çabuk kurur.",
-    "Tabağa al, sıcak ye."
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye aç (fanlıda 190), rafı ortaya al. 12 dakikada ısınır. Tepsiye pişirme kâğıdı ser. Bu yemekte hindi ve brokoli aynı sürede pişer, tepsiye birlikte girerler.",
+    "Brokoliyi hazırla: {brokoli} brokoliyi yıka, 3–4 cm'lik çiçeklere ayır. Sapın dış kabuğunu bıçakla soy, içini yarım santim dilimle; en tatlı yeri orasıdır. Kâğıt havluyla çiçeklerin arasına bastırarak kurula. {zeytinyagi:5} zeytinyağı ve {tuz:1.5} tuzla, uçları parlayana kadar karıştır.",
+    "Hindiyi şerit kes: {hindi-gogsu} hindi göğsünü dolaptan şimdi çıkar, yıkama, kâğıt havluyla kurula. Çizgilerine dik yönde 1,5 cm kalınlığında, 5–6 cm boyunda şeritler kes. Tahtayı, bıçağı ve elini sıcak, köpüklü suyla yıka.",
+    "Limonlu karışıma bula: Bir kapta {zeytinyagi:6} zeytinyağını, {limon-suyu:5} limon suyunu, {kekik} kekiği, {sarimsak-tozu} sarımsak tozunu, {tuz:1.5} tuzu ve {karabiber:0.5} karabiberi çırp. Hindiyi at, 1 dakika elinle çevir. Bekletmen gerekmez; istersen üstü kapalı olarak dolapta en çok 30 dakika tut.",
+    "Tepsiye diz: Hindiyi tepsinin ortasına, brokoliyi çevresine yay. Kenar daha sıcaktır, brokolinin uçları orada kızarır; ortadaki hindi nemli kalır. Hiçbir parça ötekine binmesin.",
+    "Pişir: Isınan fırında 7 dakika pişir. Tepsiyi çek, hindiyi maşayla çevir, brokoliyi karıştır. 6 dakika daha pişir. Hindinin kenarı açık altın rengi, brokolinin uçları koyu ve çıtır, sapı canlı yeşil olmalı.",
+    "Kontrol et, limonla bitir: En kalın şeridi kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 2 dakika daha tut. Tepside 2 dakika beklet, üstüne {limon-suyu:5} limon suyunu gezdirip karıştır. Tepside kalan kekikli suyla birlikte tabağa al."
+  ],
+  "puf": [
+    "Limonun yarısı sona kalır, çünkü fırında kokusu uçar. Sıcak yemeğe dökülen limon hem taze kokar hem brokoliyi canlandırır.",
+    "Limon asidi yeşil rengi soldurur; bu yüzden brokoliye fırından önce limon değdirme.",
+    "Brokolinin sapı sert kaldıysa çiçekler iri kesilmiştir. Hindiyi tabağa al, tepsiye bir kaşık su serpip 3 dakika daha tut.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Soğuk da yenir; ısıtacaksan tavada kapağı kapalı, dumanı tütene kadar tut."
   ]
 }

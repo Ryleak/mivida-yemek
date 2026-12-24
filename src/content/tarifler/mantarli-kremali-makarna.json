@@ -4,6 +4,7 @@
   "sure": 20,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "tencere",
   "malzemeler": [
     {
       "urun": "makarna",
@@ -31,11 +32,19 @@
     }
   ],
   "adimlar": [
-    "Bol tuzlu suda makarnayı paketteki süreye göre haşla; bir kepçe suyunu ayır, süz.",
-    "Bu arada mantarı dilimle, sarımsağı ince doğra.",
-    "Tavada yağı yüksek ateşte ısıt, mantarı ekle, suyunu salıp çekene kadar 6 dakika kavur.",
-    "Sarımsağı ekle, 30 saniye çevir. Kremayı ve yarım kepçe haşlama suyunu ekle, 2 dakika hafif kaynat.",
-    "Makarnayı ekle, rendelenmiş parmesanın yarısını kat, 1 dakika karıştır. Çok koyuysa kalan suyu ekle.",
-    "Kalan parmesan ve karabiberle ye."
+    "Suyu kaynat: {su:1800} suyu ısıtıcıda kaynat, sığmayanı tencerede başlat. Büyük tencerede birleştir, yüksek ateşte fokurdarken {tuz:16} tuzu at. Sosa parmesan gireceği için suyun tuzu biraz azdır.",
+    "Mantarı dilimle: Su kaynarken {mantar} mantarı nemli kâğıt havluyla sil, suya sokma. Sapının kuru ucunu kes, yarım santim kalınlığında dilimle. {sarimsak} sarımsağı ince kıy. {parmesan} parmesanı rendenin ince yüzünde rendele. {krema} kremayı dolaptan çıkar.",
+    "Makarnayı haşla: {makarna} makarnayı kaynayan suya at, ilk dakika karıştır. Kapaksız pişir, paketteki süreden 1 dakika erkene saat kur; çoğu makarnada 8–10 dakika eder. Hemen mantara geç, sos bu arada hazır olacak.",
+    "Mantarı kavur: 28 cm'lik geniş tavayı orta ateşte 2 dakika ısıt, {zeytinyagi} zeytinyağını koy. Ateşi orta-yükseğe al, mantarı tek kata yakın yay. İlk 2 dakika dokunma, sonra 4–5 dakika çevir. Suyunu salar, su uçar, kenarları kahverengileşir. Su varken krema koyarsan sos gri ve tatsız olur.",
+    "Kremayı ekle: Ateşi ortaya indir, sarımsağı koy, 30 saniye karıştır. Kremayı dök, makarna tenceresinden 4 yemek kaşığı haşlama suyu kat. 2 dakika, kenarından küçük kabarcıklar çıkacak kadar hafif kaynat. Kaşığın sırtını kaplayınca hazırdır; fokurdatma, krema ayrışır.",
+    "Makarnayı süz: Saat çalınca bir tane ısır; ortası hafif diri kalmalı. Yarım su bardağı haşlama suyunu ayır, süz, durulama. Süzgeçte bekletmeden tavaya al.",
+    "Sosla birleştir: Tavanın altını kıs. Parmesanın yarısını ve {karabiber:1} karabiberi serp, 1 dakika alttan üste çevir. Peynir eriyip sosu makarnaya yapıştırır. Koyuysa haşlama suyunu birer kaşık ekle, suluysa yarım dakika daha tut.",
+    "Tabağa al: Ocağı kapat, tuzunu tat; parmesan tuzlu olduğu için çoğu zaman eklemek gerekmez. Derin tabaklara böl, mantarı üste çıkar, kalan parmesanı serp. Kremalı sos soğuyunca katılaşır, hemen ye."
+  ],
+  "puf": [
+    "Mantar tavaya sığmıyorsa iki seferde kavur. Üst üste kalan mantar kendi suyunda haşlanır, kahverengileşmez.",
+    "Sos ayrışıp yağı üste çıktıysa ocaktan al, 2 kaşık sıcak haşlama suyuyla hızlıca karıştır; nişasta onu yeniden toplar.",
+    "Tuzu mantara baştan atma. Tuz suyunu bir anda çıkarır, kavurma süresi uzar.",
+    "Saklama: Dolapta kapaklı kapta 1–2 gün durur. Kısık ateşte 3–4 kaşık suyla, karıştırarak dumanı tütene kadar ısıt."
   ]
 }

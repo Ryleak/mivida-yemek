@@ -4,6 +4,7 @@
   "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
+  "sekil": "airfryer",
   "malzemeler": [
     {
       "urun": "haslanmis-nohut",
@@ -39,10 +40,18 @@
     }
   ],
   "adimlar": [
-    "Patlıcanı 2 santimlik küp doğra. Nohudu süz, durula, kurula.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Patlıcanı yağın üçte ikisi ve tuzla karıştır, sepete yay, 10 dakika pişir, bir kez salla.",
-    "Nohudu kalan yağ ve isotla karıştır, patlıcanın yanına ekle, 9 dakika daha pişir. Patlıcanın içi yumuşacık olmalı.",
-    "O sırada yoğurdu tahin, ezilmiş sarımsak ve bir tutam tuzla çırp, tabağa yay.",
-    "Nohutlu patlıcanı üstüne koy, kıyılmış maydanozu serp."
+    "Patlıcanı doğra: {patlican} patlıcanı yıka, kurula, sapını kes. Kabuğunu alacalı soy: bir şerit soy, bir şerit bırak; kabuk küpü bir arada tutar. 2 cm'lik küp doğra. Tuzlayıp bekletmene gerek yok, bu ısıda acısı kalmaz.",
+    "Airfryer'ı ısıt: 200 dereceye ayarla, boş olarak 3 dakika çalıştır. {haslanmis-nohut} haşlanmış nohudu bu arada süz, durula, kâğıt havluda yuvarlayarak kurula. Kuru nohut renk alır, ıslak nohut yalnız ısınır.",
+    "Patlıcanı yağla: Küpleri geniş kâseye al. {zeytinyagi:10} zeytinyağını üstlerine azar azar gezdirirken öbür elinle karıştır; bir yere dökersen o küpler hepsini emer. {tuz:3} tuzu en son at, bir kez daha karıştır.",
+    "Patlıcanı pişir: Küpleri sıcak sepete yay. 200 derecede 10 dakika pişir, 5. dakikada sepeti salla. Kenarları kahverengileşmeye başlar, içi daha tam yumuşamamıştır.",
+    "Nohudu ekle: Nohudu aynı kâsede {zeytinyagi:5} zeytinyağı ve {isot} isotla karıştır, patlıcanın üstüne dağıt. 9 dakika daha pişir, ortasında bir kez salla. Bir küpü çatalla ez: hiç direnmeden dağılmalı. Direniyorsa 3 dakika daha tut; yarı çiğ patlıcan süngerimsi olur.",
+    "Tahinli yoğurdu çırp: Son pişirme sürerken {sarimsak} sarımsağı ez. {yogurt} yoğurdu, {tahin} tahini, sarımsağı ve {tuz:1} tuzu kâsede pürüzsüz olana kadar çırp. Kaşıktan ağır ağır akmalı; çok koyuysa bir kaşık su ekle. İki tabağa yay, dolaba koyma; ılık yemek altında soğuk kalmasın.",
+    "Üstüne koy: Patlıcanı ve nohudu 1 dakika sepette dinlendir, sonra yoğurdun ortasına yığ. {maydanoz} maydanozu ince kıyıp serp. Bekletmeden ver; durdukça yoğurt sulanır."
+  ],
+  "puf": [
+    "Sepet iki kattan çok dolarsa patlıcan buharda pişer ve kızarmaz. Küçük sepette patlıcanla nohudu ayrı ayrı pişir.",
+    "İsotu baştan patlıcana katma. 19 dakika boyunca kavrulan isot kararır, tadı acılaşır; nohutla girince kokusu kalır.",
+    "Yoğurt dolaptan yeni çıktıysa ilk iş kâseye alıp tezgâhta tut. Oda sıcaklığında tahinle topaksız birleşir.",
+    "Saklama: Patlıcanla nohudu yoğurttan ayrı, dolapta 3 gün tut. Airfryer'da 180 derecede 4 dakika ısıt, yoğurdu soğuk çırpıp altına yay."
   ]
 }

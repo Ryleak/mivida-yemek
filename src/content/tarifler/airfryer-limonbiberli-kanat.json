@@ -1,7 +1,7 @@
 {
   "ad": "Airfryer limon biberli kanat",
   "ozet": "Sossuz, çıtır.",
-  "sure": 28,
+  "sure": 32,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "airfryer",
@@ -29,9 +29,18 @@
     }
   ],
   "adimlar": [
-    "Kanatları çok iyi kurula, kabartma tozu ve tuzla ov.",
-    "Airfryer'ı 200 derecede 3 dakika ısıt. Tek sıra diz, 11 dakika pişir, çevir, 11 dakika daha pişir.",
-    "Limonun kabuğunu rendele, karabiberi iri kır, eritilmiş tereyağıyla karıştır.",
-    "Kemiğe yakın yer beyazsa kanatları bu karışımla çevir, limonun suyunu sık."
+    "Kanatları ayır ve kurula: {tavuk-kanat} tavuk kanadını dolaptan şimdi çıkar, yıkama. Eklem yerinden ikiye ayır, etsiz uçlarını kes. Parçaları kâğıt havluya ser, bastırarak her yanını kurula; havlu ıslanınca değiştir. Bu tarifte sos yok, çıtırlık kuru deriden gelir.",
+    "Airfryer'ı ısıt: Airfryer'ı boş olarak 200 derecede 4 dakika çalıştır. Kanatları bu sırada kabartma tozuyla ovacaksın; sıcak sepete değen deri yapışmaz.",
+    "Kabartma tozuyla ov: {kabartma-tozu} kabartma tozunu ve {tuz:4} tuzu küçük bir kapta karıştır. Kanatları geniş bir kaba al, karışımı eleyerek ya da parmak ucuyla serp, 1 dakika ov. İnce ve düzgün bir tabaka kalsın, beyaz topak görürsen dağıt; topak acı tat bırakır. Yağ sürme; derinin kendi yağı erir ve yeter. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "İlk yüzü pişir: Kanatları sepete tek sıra, aralıklı diz. Sığmıyorsa iki seferde pişir. 200 derecede 11 dakika pişir; üstleri solgun altın rengi olur, altta yağ birikir.",
+    "Çevir, bitir: Kanatları maşayla tek tek çevir, 11–12 dakika daha pişir. Deri kabarcıklı, koyu altın rengi ve kuru görünmeli.",
+    "Limonlu tereyağı yap: Son 5 dakikada {limon} limonu yıka, kurula. Kabuğunun yalnız sarı kısmını ince rendele, sonra ortadan kesip suyunu bir kaba sık, çekirdeğini ayır. {tane-karabiber} tane karabiberi havanda ya da tavanın tabanıyla iri kır. {tereyagi} tereyağını büyükçe bir kapta mikrodalgada 20 saniye ya da küçük tavada kısık ateşte 1 dakika erit; karabiberi ve limon kabuğunu karıştır.",
+    "Kontrol et, harmanla: En kalın kanadı kemiğe kadar kes; kemiğin dibindeki et beyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Kanatları tereyağlı kaba al, 20 saniye çevir. Limon suyunu tam yemeden önce gezdir, tek sıra tabağa al ve bekletmeden ye; limon suyu bekleyince deriyi yumuşatır."
+  ],
+  "puf": [
+    "Kabartma tozu derinin yüzünü kurutur ve kabartır. Karbonatla karıştırma; karbonat daha güçlüdür, aynı ölçüde sabunumsu tat verir.",
+    "Limon kabuğunu ve karabiberi baştan koyma. 200 derecede ikisi de yanar, geriye yalnız acılık kalır.",
+    "Kabuğun beyaz kısmı acıdır; rendeyi aynı yere bir kez sür, limonu çevirerek ilerle.",
+    "Artan kanadı en geç 2 saat içinde dolaba koy, 3 gün içinde ye. Airfryer'da 180 derecede 5–6 dakikada derisi yeniden toparlanır."
   ]
 }

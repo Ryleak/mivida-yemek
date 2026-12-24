@@ -41,10 +41,18 @@
     }
   ],
   "adimlar": [
-    "Soğanı ince doğra, lahanayı incecik kıy, turşuyu dilimle.",
-    "Tavayı orta ateşte ısıt, hamburger ekmeklerinin kesik yüzünü 1 dakika kızart, tabağa al.",
-    "Yağı koy, ateşi yükselt. Tavuk kıymayı ve soğanı ezerek 7 dakika kavur. Hiç pembe parça kalmasın, çıkan su uçsun.",
-    "Salçayı ekle, yarım dakika çevir. Barbekü sosu ve 50 ml suyu kat, 2 dakika, sos kıymaya yapışana kadar pişir.",
-    "Tadına bak, tuzu ona göre at. Kıymayı ekmeğe doldur, üstüne lahana ve turşu koy."
+    "Soğanı doğra, tavayı ısıt: {sogan} soğanı soy, yarım santimden küçük küpler hâlinde doğra; iri kalırsa ekmekten dökülür. 28 cm'lik tavayı boşken orta ateşte 2 dakika ısıt.",
+    "Ekmeği kızart: {hamburger-ekmegi} hamburger ekmeğini yatay aç, kesik yüzlerini kuru tavaya bastır. 1 dakika, kenarları altın rengi olana kadar tut, tabaklara al. Kızaran yüz sosu geç çeker, sandviç elinde dağılmaz.",
+    "Kıymayı tavaya koy: Tavaya {zeytinyagi} zeytinyağını koy, ateşi orta-yükseğe çıkar. {tavuk-kiyma} tavuk kıymasını dolaptan o anda çıkar, paketinden doğrudan tavaya al ve kaşıkla yassılt. 3 dakika dokunma; altı kızarsın, ete tat gelsin. Kıymaya değen elini ve kaşığı sıcak, köpüklü suyla yıka.",
+    "Sebzeyi hazırla: Bu 3 dakikada {kirmizi-lahana} kırmızı lahanayı 2 milimlik ince şeritler kes. {tursu} turşuyu süz, ince dilimle. İkisi de çiğ yenecek, etin değmediği temiz bir tahta kullan.",
+    "Soğanla kavur: Kıymayı tahta kaşıkla küçük parçalara böl, soğanı ekle. 4–5 dakika, ara vermeden ezerek kavur. Önce su salar; su uçup cızırtı başlayana, soğan şeffaflaşana ve kıymada hiç pembelik kalmayana kadar sürdür (74 °C).",
+    "Sosla pişir: Ateşi ortaya indir, {domates-salcasi} domates salçasını ekle, 1 dakika ez. {barbeku-sos} barbekü sosunu ve {su:50} sıcak suyu kat, 2 dakika kaynat. Kaşığı çekince sos geri akmıyor, kıymaya tutunuyorsa hazırdır. Tadına bak; sos ve turşu tuzludur, eksik kalırsa {tuz:1} tuz yeter.",
+    "Sandviçi doldur: Kıymayı alt ekmeklere kaşıkla yığ, üstüne lahanayı ve turşuyu koy. Üst ekmeği kapat, avucunla hafifçe bastır, 1 dakika beklet ki sos ekmeğe otursun. İki elle tut, altına tabak koy; dökülen kıyma çatalla yenir."
+  ],
+  "puf": [
+    "Tavuk kıyması kendi hâline bırakılırsa tek parça, lastik gibi pişer. Kavururken kaşığın ucuyla sürekli bölmek bu yüzden gerekli.",
+    "Barbekü sosu şekerlidir. Baştan koyarsan kıyma pişmeden dibi yanar; sosu hep en sonda ekle.",
+    "Harç suluysa ekmek hamurlaşır. Doldurmadan önce tavayı eğ, bir yanda su birikiyorsa 1 dakika daha kaynat.",
+    "Saklama: Yalnız soslu kıyma saklanır; kapaklı kapta dolapta 3 gün durur. Isıtırken 2 kaşık su kat, dumanı tütsün. Ekmeği yerken kızart."
   ]
 }

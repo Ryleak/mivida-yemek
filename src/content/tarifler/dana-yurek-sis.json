@@ -1,7 +1,7 @@
 {
   "ad": "Dana yürek şiş",
   "ozet": "Yağsız, bol proteinli.",
-  "sure": 18,
+  "sure": 28,
   "porsiyon": 2,
   "ogun": "ana",
   "alet": "tava",
@@ -37,9 +37,18 @@
     }
   ],
   "adimlar": [
-    "Yüreğin damarlarını ve beyaz zarını kes, 2 santim küp doğra, yıkayıp kurula.",
-    "Yağ, kimyon, toz biber ve sirkeyle karıştır, sen biberi ve soğanı doğrarken beklesin. Şişlere sırayla diz.",
-    "Kalın tavayı yüksek ateşte 3 dakika ısıt. Şişleri çevirerek 7-8 dakika kızart.",
-    "Tuzla, 2 dakika dinlendir. Bir parçayı kes, ortası çiğ kalmasın."
+    "Yüreği temizle: {yurek-dana} dana yüreğini dolaptan çıkar, yıkama; içinde kan pıhtısı varsa kâğıt havluyla al. Dıştaki sert yağ tabakasını, içteki beyaz ipliksi damarları ve parlak zarı bıçakla sıyır; bunlar pişse de yumuşamaz. 2 cm'lik eş küpler doğra, kurula. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Baharatla: Bir kâsede {zeytinyagi:6} zeytinyağını, {sirke} sirkeyi, {kimyon} kimyonu ve {kirmizi-toz-biber} kırmızı toz biberi karıştır. Yüreği koy, her küp kaplanana kadar çevir. Üstünü kapat, sebzeyi hazırlarken dolapta beklesin. Bu kadarı yeter; vaktin varsa 2 saate kadar bekletebilirsin.",
+    "Sebzeyi ve şişleri hazırla: {biber} yeşil biberin çekirdeğini çıkar, 2 cm'lik kareler kes. {kirmizi-sogan} kırmızı soğanı dörde böl, katlarını ayır. Tavaya yatacak boyda, 20 cm'lik dört şiş al. Tahta şişi bu sırada suda beklet ki ucu yanmasın.",
+    "Şişlere diz: Bir küp yürek, bir biber, bir kat soğan sırasıyla diz. Parçaları sıkıştırma, aralarında kibrit çöpü kalınlığında boşluk kalsın; sıkışan yerler buğulanır, kızarmaz. Şişin iki ucunda tutacak kadar yer bırak.",
+    "Tavayı kızdır: 28–30 cm'lik kalın tabanlı tavayı ya da ızgara tavayı boşken orta-yüksek ateşte 3 dakika ısıt; bir damla su boncuk gibi yuvarlansın. Yapışmaz tavayı orta ateşte en çok 2 dakika ısıt. {zeytinyagi:4} zeytinyağını koy, tabana yay.",
+    "Şişleri pişir: Şişleri aralıklı yatır, 2 dakika dokunma. Sonra dört yüzü de tavaya gelecek biçimde her 2 dakikada bir çevir, toplam 8–10 dakika pişir. Yüzü koyu kahverengi olmalı; baharat kararıyorsa ateşi ortaya indir. Yüreğin yağı yoktur, uzun kalırsa kurur.",
+    "Kontrol et, dinlendir: En iri küpü ortadan kes; içi kahverengi olmalı, kırmızı su akmamalı (71 °C). Akıyorsa 1–2 dakika daha çevir. Şişleri tabağa al, {tuz:4} tuzu iki yanına serp, 3 dakika dinlendir. Şişten çatalla çekip sebzesiyle ye."
+  ],
+  "puf": [
+    "Yüreğin dokusu bifteğe benzer ama çok yağsızdır. Küpleri küçültme; 1 cm'lik küp kabuk tutana kadar içi kurur.",
+    "Tuzu baharata katma. Bekleyen yürek tuzla suyunu bırakır, tavada kızarmaz.",
+    "Kasaptan zarı ve damarı alınmış yürek istersen hazırlık yarıya iner. Rengi koyu kırmızı, yüzeyi nemli ama yapışkan olmayan parçayı seç.",
+    "Saklama: Şişten çıkarıp kapaklı kapta dolaba koy, 3 gün içinde ye. Tavada 1–2 kaşık suyla, dumanı tütene kadar ısıt."
   ]
 }

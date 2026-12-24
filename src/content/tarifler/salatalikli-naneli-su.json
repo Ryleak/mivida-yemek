@@ -1,9 +1,10 @@
 {
   "ad": "Salatalıklı naneli su",
   "ozet": "Şekersiz, serin içecek.",
-  "sure": 5,
+  "sure": 15,
   "porsiyon": 4,
   "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
   "bulasik": 0,
   "malzemeler": [
     {
@@ -24,9 +25,16 @@
     }
   ],
   "adimlar": [
-    "Salatalığı ve limonu kabuğuyla kullanacağın için fırçalayarak yıka, ince dilimle.",
-    "Naneyi avucunda hafifçe ez, kokusu çıkar.",
-    "Hepsini sürahiye koy, soğuk suyu ekle. Buzdolabında en az bir saat beklet; bu bekleme süreye dahil değil.",
-    "Limon kabuğu uzun kalırsa acılaşır, 4 saat sonra dilimleri çıkar. Aynı gün iç."
+    "Kabuğu temizle: {limon} limonu ve {salatalik} salatalığı akan ılık suyun altında sebze fırçasıyla 20–30 saniye ov. İkisi de kabuğuyla suda kalacak; üstündeki mum ve kir temizlenmezse suya geçer.",
+    "İnce dilimle: Salatalığın iki ucunu kes at, ucundan bir parça tat; acıysa kabuğunu soy. Salatalığı ve limonu 3 milimetre kalınlığında halkalara kes. Limonun çekirdeklerini bıçağın ucuyla çıkar, suda bekleyen çekirdek acılık verir.",
+    "Naneyi ez: {nane} taze naneyi yıka, silkele. Yapraklı dalları avucuna al, öteki elinle üç dört kez vur ya da hafifçe sık; kokusu hemen gelir. Parçalama, yırtılan yaprak kararır ve sürahide yüzer.",
+    "Salatalığı bastır: Salatalık dilimlerinin yarısını ve naneyi büyük bir sürahinin dibine koy, {su:200} soğuk suyu ekle. Tahta kaşıkla 1 dakika bastır; dilimler kırılsın, su açık yeşile dönsün. Limonu bu sırada katma, ezilen kabuk suyu acılaştırır.",
+    "Suyu tamamla: Limon halkalarını ve kalan salatalığı koy, {su:800} dolaptan çıkmış soğuk suyu dök, uzun kaşıkla çevir. Üstünü kapat, dolapta 10 dakika beklet. Bu sürede salatalık ve nane kokusu suya geçer.",
+    "Süzerek doldur: Sürahiyi bir kez karıştır. Bardaklara dökerken kaşıkla yaprakları ve dilimleri tut. Her bardağa bir halka limon, iki halka salatalık koy. Daha belirgin tat istersen dolapta 1 saate kadar beklet, 10 dakikalık hâli hafiftir."
+  ],
+  "puf": [
+    "Su acılaştıysa limonun beyaz kısmı uzun beklemiştir. Dilimleri çıkar, sürahiye bir bardak soğuk su ekle.",
+    "4 saatten uzun duracaksa limonu, salatalığı ve naneyi süz. Su o ana kadar tadını almıştır, dilimler artık yalnız bulanıklık verir.",
+    "Oda sıcaklığında bırakma; içinde kesilmiş sebze ve meyve var. Dolapta tut, aynı gün bitir. Dilimlerin üstüne ertesi gün yeniden su doldurma."
   ]
 }
