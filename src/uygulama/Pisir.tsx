@@ -15,31 +15,33 @@ import { planDetayi } from '../lib/gecmisGun';
 import { haftaninGunu } from '../lib/program';
 import type { Protein } from '../lib/protein';
 import type { UygulamaTarifi } from '../lib/oneri';
-import { ALETLER, SEKILLER } from '../lib/tarif';
+import { ALETLER } from '../lib/tarif';
+import type { SuzgecAnahtari, TarifSuzgeci } from '../lib/tarifSuz';
 import AletSimge from './AletSimge';
+import AraSuz from './AraSuz';
 import { tarifBilgisi } from './BunuYap';
 import Kart from './Kart';
 import { MakroSatiri, tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
-import ProteinSec from './ProteinSec';
-import SureSec from './SureSec';
 import Tabak from './Tabak';
 import { don } from './useAdres';
 import Yapilis, { Malzemeler } from './Yapilis';
 
 const KAYDIRMA = 60;
 const SAYFA = 10;
-const SUZGEC: [Suzgec | null, string][] = [
-  [null, 'Hepsi'],
-  ...(Object.entries(SEKILLER) as [Suzgec, string][]),
+/** Plana uyan yemek bundan azsa liste plan dışından tamamlanır. */
+const AZ = 8;
+const HIZLI: [SuzgecAnahtari, string][] = [
+  ['sekil', 'airfryer'],
+  ['sekil', 'firin'],
+  ['sure', '15'],
 ];
+const GRUPLAR: SuzgecAnahtari[] = ['sekil', 'kaynak', 'sure'];
 
 /** Yemek sayfasından dönünce kalınan yer. */
 const BASTAN = {
   arama: '',
-  suzgec: null as Suzgec | null,
-  sure: null as number | null,
-  kaynak: null as Protein | null,
+  suz: {} as TarifSuzgeci,
   id: null as string | null,
 };
 let kalinan = { ogun: '', ...BASTAN };
@@ -71,6 +73,8 @@ export default function Pisir(p: Ozellik) {
   const bas = useRef<number | null>(null);
   const ust = useRef<HTMLElement>(null);
 
+  const suzuldu = Object.keys(k.suz).length > 0;
+  const kaynak = (k.suz.kaynak ?? null) as Protein | null;
   const o = ogunBul(p);
   const { liste, disi } = useMemo(() => {
     if (!o || !site) return { liste: [], disi: false };
@@ -81,13 +85,17 @@ export default function Pisir(p: Ozellik) {
         durum.stok ?? [],
         bugun,
         k.arama,
-        k.suzgec || k.sure || k.kaynak ? undefined : secili,
-        k.suzgec,
-        { kaynak: k.kaynak, sure: k.sure, serbest },
+        suzuldu ? undefined : secili,
+        (k.suz.sekil ?? null) as Suzgec | null,
+        { kaynak, sure: k.suz.sure ? Number(k.suz.sure) : null, serbest },
       );
     const uyan = bul(false);
-    return uyan.length > 0 ? { liste: uyan, disi: false } : { liste: bul(true), disi: true };
-  }, [durum, site, bugun, k.arama, k.suzgec, k.sure, k.kaynak, p.ad]);
+    if (uyan.length >= AZ) return { liste: uyan, disi: false };
+    // Plandaki malzemeyle az yemek çıkıyorsa öğüne yakışan başkaları arkasına eklenir.
+    const var_ = new Set(uyan.map((x) => x.tarif.id));
+    const baska = bul(true).filter((x) => !var_.has(x.tarif.id));
+    return { liste: [...uyan, ...baska], disi: baska.length > 0 };
+  }, [durum, site, bugun, k.arama, k.suz, p.ad]);
   if (!o) return <Kart href="#bugun" ad="Bu öğün programda yok" ozet="Bugüne dön" />;
   if (site === null) return <p class="soluk">Tarifler yükleniyor…</p>;
 
@@ -107,62 +115,30 @@ export default function Pisir(p: Ozellik) {
 
   return (
     <>
-      <label class="alan">
-        Yemek ya da malzeme ara
-        <input
-          type="search"
-          value={k.arama}
-          placeholder="tavuk, omlet, makarna"
-          onInput={(e) => {
-            setKac(SAYFA);
-            yaz({ arama: e.currentTarget.value, id: null });
-          }}
-        />
-      </label>
-      <div class="suzgec" role="group" aria-label="Nasıl pişsin?">
-        {SUZGEC.map(([s, ad]) => (
-          <button
-            key={ad}
-            type="button"
-            aria-pressed={k.suzgec === s}
-            onClick={() => {
-              setKac(SAYFA);
-              yaz({ suzgec: s, id: null });
-            }}
-          >
-            <AletSimge ad={s ?? 'hepsi'} />
-            {ad}
-          </button>
-        ))}
-      </div>
-      <div class="ikili">
-        <ProteinSec
-          deger={k.kaynak}
-          sec={(kaynak) => {
-            setKac(SAYFA);
-            yaz({ kaynak, id: null });
-          }}
-        />
-        <SureSec
-          deger={k.sure}
-          sec={(sure) => {
-            setKac(SAYFA);
-            yaz({ sure, id: null });
-          }}
-        />
-      </div>
-      {(k.kaynak || disi) && liste.length > 0 && !araniyor && (
-        <p class="soluk">
-          {disi && 'Plandaki malzemelerle böyle bir yemek yok; bunlar öğüne yakışanlar. '}
-          Planda olmayan bir yemek seçersen o öğünün yerine geçer.
-        </p>
+      <AraSuz
+        arama={k.arama}
+        ara={(arama) => {
+          setKac(SAYFA);
+          yaz({ arama, id: null });
+        }}
+        suzgec={k.suz}
+        suz={(suz) => {
+          setKac(SAYFA);
+          yaz({ suz, id: null });
+        }}
+        hizli={HIZLI}
+        gruplar={GRUPLAR}
+        sayi={liste.length}
+      />
+      {(kaynak || disi) && liste.length > 0 && !araniyor && (
+        <p class="soluk">Planda olmayan bir yemek seçersen o öğünün yerine geçer.</p>
       )}
       {liste.length === 0 && (
         <section class="kutu">
           <h2>Uyan yemek yok</h2>
           <p class="soluk">
-            {k.suzgec || k.sure || k.kaynak
-              ? 'Seçtiklerine uyan tarif yok. Süzgeçlerden birini kaldır.'
+            {suzuldu
+              ? 'Seçtiklerine uyan tarif yok. Yukarıdakilerden birine dokunup kaldır.'
               : 'Öğündeki malzemelerden yapılan tarif yok. Programın dışında bir şey istersen yukarıdan ara.'}
           </p>
         </section>

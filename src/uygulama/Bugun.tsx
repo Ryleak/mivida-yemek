@@ -306,6 +306,7 @@ export default function Bugun({
         </div>
       )}
       <nav class="grup" aria-label="Diğer">
+        <Kart href="#oneri" ad="Ne yesem?" ozet="Evdekilere göre tek yemek önerir" />
         <Kart href="#gelisim" ad="Haftam" ozet="Yenen öğün, su ve kilon" />
         <Kart href="#diyet" ad="Diyet ve hedef" ozet="Kalori hedefin ve tabak önerileri" />
         <Kart href="#bilgi" ad="Beslenme rehberi" ozet="Besinler, kalori ve ne zaman yenir" />

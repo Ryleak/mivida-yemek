@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { duzle, urunler } from './katalog';
+import { urunler } from './katalog';
 import { ogunOku } from './program';
 import { kalanGun, stoktanDus, type Ihtiyac, type Parti } from './stok';
 import { OGUN_TURLERI, type Alet, type OgunTuru, type Sekil, type Tarif } from './tarif';
@@ -100,13 +100,6 @@ export function oneriler(
       (a, b) => yuk(a) - yuk(b) || b.acil.length - a.acil.length || a.tarif.sure - b.tarif.sure,
     );
 }
-
-export const tarifAra = (t: UygulamaTarifi, arama: string): boolean => {
-  const metin = duzle([t.ad, ...t.malzemeler.map((m) => m.ad)].join(' '));
-  return duzle(arama)
-    .split(' ')
-    .every((k) => metin.includes(k));
-};
 
 /** Yedi akşam: önce eldekiler, aynı ana malzeme en çok iki kez. `kaydir` yeni öneri verir. */
 export function haftalikMenu(l: Oneri[], kaydir = 0): UygulamaTarifi[] {

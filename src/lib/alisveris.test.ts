@@ -8,7 +8,7 @@ import {
 } from './alisveris';
 import { ayristir } from './ayristir';
 import { bosDurum, type Durum } from './depo';
-import { haftalikMenu, kendiTarifi, oneriler, siteTarifi, tarifAra } from './oneri';
+import { haftalikMenu, kendiTarifi, oneriler, siteTarifi } from './oneri';
 import { stogaEkle } from './stok';
 
 const BUGUN = '2026-12-10'; // perşembe
@@ -109,11 +109,6 @@ describe('öneri', () => {
       BUGUN,
     );
     expect(l.map((o) => o.tarif.id)).toEqual(['hizli', 'uzun']);
-  });
-
-  it('malzemeyle arar', () => {
-    expect(tarifAra(t('Pilav', 'pirinc'), 'PİRİNÇ')).toBe(true);
-    expect(tarifAra(t('Pilav', 'pirinc'), 'somon')).toBe(false);
   });
 
   it('menüde aynı ana malzeme en çok iki kez', () => {

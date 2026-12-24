@@ -2,7 +2,8 @@ import { serp, TEMEL } from './bunuYap';
 import type { Durum } from './depo';
 import { listeDisi, makroHesapla, tarifMakro, type OzelBesin } from './diyet';
 import { eksikler, gunKaydi, gunYaz, secimAnahtari, seciliKalemler } from './gunluk';
-import { tarifAra, type UygulamaTarifi } from './oneri';
+import type { UygulamaTarifi } from './oneri';
+import { tarifAra } from './tarifBul';
 import type { Kalem, Makro, Ogun } from './program';
 import { stokFarki, stoktanDus, type Ihtiyac, type Parti } from './stok';
 import type { Alet, OgunTuru, Sekil } from './tarif';
@@ -224,9 +225,11 @@ export function pisirilecekler(
   const araniyor = arama.trim() !== '';
   const turler = ogunTurleri(o);
   const programli = o.satirlar.some((s) => s.some((k) => k.urun !== null));
-  const l = tarifler
-    .filter((t) => t.id === secili || (sekleUyar(t, suzgec) && secenegeUyar(t, secenek)))
-    .filter((t) => tarifAra(t, arama))
+  const uyan = tarifler.filter(
+    (t) => t.id === secili || (sekleUyar(t, suzgec) && secenegeUyar(t, secenek)),
+  );
+  const bulunan = tarifAra(uyan, arama);
+  const l = [...bulunan.keys()]
     .map((t) => yemekHazirla(o, t))
     .filter(
       ({ tarif: t, eslesti, yok }) =>
@@ -240,6 +243,8 @@ export function pisirilecekler(
       const t = x.tarif;
       const sekil = pisirmeSekli(t);
       const puan =
+        // Aramada adı tutan yemek önce gelir.
+        (bulunan.get(t) ?? 0) * -10 +
         (x.uyuyor ? -3 : x.yok.length > 0 ? -1.5 : 0) +
         eksikler(stok, x.malzemeler, bugun).reduce(
           (n, k) => n + (k.urun && TEMEL.has(k.urun) ? 0.1 : 1.2),

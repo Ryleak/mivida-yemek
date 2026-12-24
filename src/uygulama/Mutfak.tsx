@@ -1,7 +1,7 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { adresYap } from '../lib/adres';
 import { enAzOzeti } from '../lib/ayarOzeti';
-import { urunler, YERLER, type Yer } from '../lib/katalog';
+import { duzle, urunler, YERLER, type Yer } from '../lib/katalog';
 import { grupla, kalanGun, partiMiktari, type Grup } from '../lib/stok';
 import Cizim from './Cizim';
 import Kart from './Kart';
@@ -38,8 +38,13 @@ const yaklasanlar = ({ durum, bugun }: EkranOzellik) =>
     .sort((a, b) => a.n - b.n)
     .map(({ x }) => x);
 
-export default function Mutfak(p: EkranOzellik & { ekle: () => void }) {
+export default function Mutfak(
+  p: EkranOzellik & { ekle: () => void; sec: (idler: string[]) => void },
+) {
+  const [arama, setArama] = useState('');
   const gruplar = grupla(p.durum.stok ?? []);
+  const aranan = duzle(arama);
+  const bulunan = gruplar.filter((g) => duzle(g.ad).includes(aranan));
   const sayi = (k: string) =>
     k === 'yaklasan'
       ? yaklasanlar(p).length
@@ -50,6 +55,46 @@ export default function Mutfak(p: EkranOzellik & { ekle: () => void }) {
       <button type="button" class="dugme" onClick={p.ekle}>
         Ürün ekle
       </button>
+      {gruplar.length > 0 && (
+        <label class="alan mutfak-ara">
+          <span class="gizli">Mutfağında ara</span>
+          <input
+            type="search"
+            value={arama}
+            placeholder="Mutfağında ara: evde var mı?"
+            autocomplete="off"
+            onInput={(e) => setArama(e.currentTarget.value)}
+          />
+        </label>
+      )}
+      {aranan !== '' && (
+        <section class="kutu" aria-label="Bulunan ürünler">
+          {bulunan.length === 0 ? (
+            <p class="soluk">Mutfağında yok.</p>
+          ) : (
+            <ul class="liste">
+              {bulunan.map((g) => (
+                <li key={g.anahtar}>
+                  <button
+                    type="button"
+                    class="satir"
+                    onClick={() => p.sec(g.partiler.map((x) => x.id))}
+                  >
+                    <Cizim urun={g.enYakin.urun} oran={g.miktar / g.ilk} />
+                    <span>
+                      <b>{g.ad}</b>
+                      <small>
+                        {partiMiktari(g.enYakin, g.miktar)}, {YERLER[g.yer]}
+                      </small>
+                    </span>
+                    <SktEtiket parti={g.enYakin} bugun={p.bugun} />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
       <Kart
         href="#oneri"
         ikon={<Tabak urunler={['tavuk-gogsu', 'domates', 'pirinc']} />}

@@ -7,6 +7,7 @@ import {
   sepetMetni,
   VARSAYILAN_GUN,
   type Sepet,
+  type SepetSatiri,
 } from '../lib/alisveris';
 import { bilinenTutar, harcamaYaz, tutar, tlYaz } from '../lib/fiyat';
 import { miktarYaz } from '../lib/katalog';
@@ -21,6 +22,31 @@ import { tarifListesi } from './Ogunler';
 import type { EkranOzellik } from './ortak';
 import PisirdimPencere from './PisirdimPencere';
 
+const alinanlar = (l: SepetSatiri[], durum: EkranOzellik['durum']) => {
+  const alinan = new Set(durum.sepet?.alinan ?? []);
+  return l.filter((s) => alinan.has(s.anahtar));
+};
+
+/** İşaretlenen ürün varken alt çubukta durur; uzun listenin sonuna inmek gerekmez. */
+export function AlisverisCubugu({ durum, bugun, degistir }: EkranOzellik) {
+  const secili = alinanlar(alisverisListesi(durum, bugun), durum);
+  if (secili.length === 0) return null;
+  return (
+    <button
+      type="button"
+      class="dugme"
+      onClick={() =>
+        degistir(
+          alinaniYerlestir(harcamaYaz(durum, secili, bugun), secili, bugun),
+          `${secili.length} ürün yerine kondu. Tarihlerini paketten kontrol et.`,
+        )
+      }
+    >
+      Aldığım {secili.length} ürünü mutfağa koy
+    </button>
+  );
+}
+
 export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | null }) {
   const { durum, bugun, degistir } = p;
   const [kopya, setKopya] = useState(false);
@@ -28,15 +54,10 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
   const sepet = durum.sepet ?? {};
   const liste = alisverisListesi(durum, bugun);
   const alinan = new Set(sepet.alinan ?? []);
-  const secili = liste.filter((s) => alinan.has(s.anahtar));
+  const secili = alinanlar(liste, durum);
   const yaz = (yeni: Partial<Sepet>, metin?: string) =>
     degistir({ ...durum, sepet: { ...sepet, ...yeni } }, metin);
 
-  const mutfagaKoy = () =>
-    degistir(
-      alinaniYerlestir(harcamaYaz(durum, secili, bugun), secili, bugun),
-      `${secili.length} ürün yerine kondu. Tarihlerini paketten kontrol et.`,
-    );
   const paylas = async () => {
     const text = sepetMetni(liste);
     try {
@@ -234,11 +255,6 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
             ))}
           </details>
         </section>
-      )}
-      {secili.length > 0 && (
-        <button type="button" class="dugme" onClick={mutfagaKoy}>
-          Aldığım {secili.length} ürünü yerine koy
-        </button>
       )}
       {pisenTarif && pisenSepet && (
         <PisirdimPencere

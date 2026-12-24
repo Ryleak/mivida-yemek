@@ -17,12 +17,13 @@ import type { Parti } from '../lib/stok';
 import { sktTakvimi } from '../lib/takvim';
 import type { Tarif } from '../lib/tarif';
 import { UYGULAMA } from '../lib/kimlik';
+import { etiketler, suzgecCoz } from '../lib/tarifSuz';
 import { yol } from '../lib/yol';
 import '../stil/mutfak.css';
 import '../stil/program.css';
 import '../stil/modul.css';
 import '../stil/bilgi.css';
-import Alisveris from './Alisveris';
+import Alisveris, { AlisverisCubugu } from './Alisveris';
 import Ayarlar, { YedekAyari } from './Ayarlar';
 import { AyarGrubu, AyarSatiri } from './AyarListe';
 import Besinler, { BesinSayfasi } from './Besinler';
@@ -167,6 +168,9 @@ export default function Uygulama() {
   const takvim = sktTakvimi(stok, bugun);
 
   const bilgi: { ad: string; ust?: Ekran } = EKRANLAR[ekran];
+  // Tarif penceresi başka ekranın üstünde açıldıysa oradaki detay süzgeç değildir.
+  const suz = ekran === 'tarifler' && adres.ekran === 'tarifler' ? detay : '';
+  const suzulen = etiketler(suzgecCoz(suz));
   const [tur = '', ...kalan] = detay.split('/');
   const is = isCoz(detay, bugun);
   const secim = planCoz(ekran === 'yemek' ? kalan.join('/') : detay, bugun);
@@ -206,7 +210,9 @@ export default function Uygulama() {
                 ? AYARLAR[detay]
                 : ekran === 'bugun'
                   ? gunBasligi(tarih, bugun)
-                  : '') || bilgi.ad;
+                  : suzulen.length === 1
+                    ? suzulen[0]?.ad
+                    : '') || bilgi.ad;
   const geri =
     ekran === 'ogun'
       ? adresYap('ogunler', tarih)
@@ -218,7 +224,9 @@ export default function Uygulama() {
             : adresYap('ogun', `${tarih}/${detayAdi}`)
           : ekran === 'yemek'
             ? adresYap('pisir', kalan.join('/'))
-            : bilgi.ust && `#${bilgi.ust}`;
+            : suzulen.length > 0
+              ? '#tarifler'
+              : bilgi.ust && `#${bilgi.ust}`;
   const sekme =
     ekran === 'bilgi-konu' || ekran === 'besinler' || ekran === 'besin' || ekran === 'ayar'
       ? 'bugun'
@@ -236,6 +244,7 @@ export default function Uygulama() {
         geri={geri}
         bildirim={bildirim}
         geriAl={degistir}
+        cubukUstu={ekran === 'alisveris' && <AlisverisCubugu {...ortak} />}
         takvimAc={ekran === 'bugun' || ekran === 'ogunler' ? () => setTakvimAcik(true) : undefined}
       >
         {ekran === 'bugun' && (
@@ -265,12 +274,12 @@ export default function Uygulama() {
         {ekran === 'yemek' && (
           <Yemek {...ortak} bugun={tarih} simdi={bugun} site={oneri} id={tur} ad={detayAdi} />
         )}
-        {ekran === 'mutfak' && <Mutfak {...ortak} ekle={() => setEkleAcik(true)} />}
+        {ekran === 'mutfak' && <Mutfak {...ortak} sec={setSecili} ekle={() => setEkleAcik(true)} />}
         {ekran === 'yer' && (
           <MutfakYeri {...ortak} yer={detay} sec={setSecili} ekle={() => setEkleAcik(true)} />
         )}
         {ekran === 'oneri' && <BunuYap {...ortak} site={oneri} hepsi={site} />}
-        {ekran === 'tarifler' && <Tarifler {...ortak} site={oneri} acik={tarif} />}
+        {ekran === 'tarifler' && <Tarifler {...ortak} site={oneri} acik={tarif} suz={suz} />}
         {ekran === 'tabak' && <TabakKur {...ortak} />}
         {ekran === 'alisveris' && <Alisveris {...ortak} site={site} />}
         {ekran === 'diyet' && <Diyet {...ortak} site={oneri} />}

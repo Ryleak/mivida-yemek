@@ -760,28 +760,75 @@ details a {
 .sonuc p {
   margin: 0;
 }
-.suzgec {
+/* Arama ve "Süz" yan yana; süzgeçlerin kendisi penceredir. */
+.ara-suz {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 8px;
 }
-.suzgec button {
-  min-height: 56px;
-  padding: 4px;
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 2px;
-  border-radius: 16px;
+.ara-suz .alan,
+.mutfak-ara {
+  position: relative;
+}
+.ara-suz .alan input,
+.mutfak-ara input {
+  margin: 0;
+  border-radius: 999px;
+}
+.suz-dugme {
+  min-height: 48px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
   background: var(--yuz);
-  border: 1.5px solid var(--cizgi);
-  font-size: var(--y-s);
+  border: 1px solid var(--cizgi);
   font-weight: 600;
 }
-.suzgec [aria-pressed='true'] {
+.suz-dugme svg,
+.cip .carpi {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.suz-dugme b {
+  min-width: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
   background: var(--ana);
-  border-color: var(--ana);
   color: var(--ana-ust);
+  font-size: var(--y-s);
+  line-height: 22px;
+}
+.suz-grup {
+  display: grid;
+  gap: 8px;
+}
+.cip .alet-simge {
+  width: 20px;
+  height: 20px;
+}
+/* Tarifler'in girişi: on iki çeşit ilk ekrana sığar. */
+.cesitler a {
+  min-height: 84px;
+  padding: 8px 4px;
+}
+.cesitler svg {
+  width: 36px;
+  height: 42px;
+  margin-bottom: 0;
+}
+button.kart {
+  width: 100%;
+  text-align: left;
+}
+button.kart:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 .secki .gelen {
   display: grid;

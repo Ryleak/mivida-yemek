@@ -43,4 +43,6 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Hep evde olsun: en az miktarın altına düşen listeye girer
 - [x] Dün ve sık yenen ekleri tek dokunuşla yazma
 - [x] Market fiyatı: yaklaşık liste tutarı, haftalık harcama, porsiyon maliyeti
+- [x] Kolay bulma: Tarifler resimli çeşitlerle açılır, süzgeçler tek “Süz” penceresinde, geri hareketi süzgeçten girişe döner; arama yazım hatasını anlar
+- [x] Tariften “Öğüne koy”; Yemek seç’te plana uyan azsa başka yemekler de gelir; Mutfak’ta arama; alışverişte “mutfağa koy” hep görünür
 - [ ] Telefonda deneme ve onay

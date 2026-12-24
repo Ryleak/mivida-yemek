@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useMemo, useState } from 'preact/hooks';
 import { tarifMakro } from '../lib/diyet';
 import { eksikler } from '../lib/gunluk';
 import { miktarYaz } from '../lib/katalog';
@@ -7,88 +7,106 @@ import {
   katla,
   kendiTarifi,
   oneriler,
-  tarifAra,
   type KendiTarif,
   type Oneri,
   type UygulamaTarifi,
 } from '../lib/oneri';
-import { sekleUyar, type Suzgec as Pisirme } from '../lib/ogunYemek';
-import { ET_CINSLERI, etCinsi, proteinKaynagi, type Protein } from '../lib/protein';
 import { porsiyonTutari, tlYaz } from '../lib/fiyat';
 import { favoriTabaklar, tabakCoz } from '../lib/tabak';
 import { OGUN_TURLERI, type OgunTuru } from '../lib/tarif';
-import { turdeMi, YEMEK_TURLERI, type YemekTuru } from '../lib/yemekTuru';
+import { tarifAra } from '../lib/tarifBul';
+import {
+  CESITLER,
+  suzgecAdresi,
+  suzgecCoz,
+  tarifleriSuz,
+  type SuzgecAnahtari,
+  type TarifSuzgeci,
+} from '../lib/tarifSuz';
+import AraSuz from './AraSuz';
+import { tarifBilgisi } from './BunuYap';
+import Cizim from './Cizim';
+import Kart from './Kart';
+import { MakroSatiri, tarifListesi } from './Ogunler';
+import OguneKoy from './OguneKoy';
 import type { EkranOzellik } from './ortak';
 import Pencere from './Pencere';
 import PisirdimPencere from './PisirdimPencere';
-import ProteinSec from './ProteinSec';
-import SekilSec from './SekilSec';
-import SureSec from './SureSec';
 import Tabak from './Tabak';
-import { geriDon } from './useAdres';
+import { geriDon, yerineGec } from './useAdres';
 import Yapilis, { Malzemeler } from './Yapilis';
 
-const SUZGECLER = {
-  evde: 'Evde var',
-  az: '1-2 eksik',
-  favori: 'Favoriler',
-};
-type Suzgec = keyof typeof SUZGECLER | 'hepsi';
 const SAYFA = 20;
+/** Girişte "evdekilerle" bölümünde görünen yemek. */
+const GIRIS = 4;
+const HIZLI: [SuzgecAnahtari, string][] = [
+  ['dolap', 'evde'],
+  ['sure', '15'],
+  ['favori', 'evet'],
+];
+const GRUPLAR: SuzgecAnahtari[] = ['tur', 'kaynak', 'cins', 'sekil', 'sure', 'dolap', 'sira'];
+
+/** Başka ekrana gidip dönünce arama ve gösterilen sayı yerinde kalsın. */
+let kalinan = { suz: '', arama: '', kac: SAYFA };
 
 export default function Tarifler(
   p: EkranOzellik & {
     site: UygulamaTarifi[] | null;
     acik: string | null;
+    /** Adresteki süzgeç; boşsa giriş görünür. */
+    suz: string;
   },
 ) {
   const { durum, bugun, degistir, site, acik } = p;
-  const [suzgec, setSuzgec] = useState<Suzgec>('hepsi');
-  const [sure, setSure] = useState<number | null>(null);
-  const [sekil, setSekil] = useState<Pisirme | null>(null);
-  const [cins, setCins] = useState<string | null>(null);
-  const [kaynak, setKaynak] = useState<Protein | null>(null);
-  const [tur, setTur] = useState<YemekTuru | null>(null);
-  const [arama, setArama] = useState('');
-  const [kac, setKac] = useState(SAYFA);
+  if (kalinan.suz !== p.suz) kalinan = { ...kalinan, suz: p.suz, kac: SAYFA };
+  const [, ciz] = useState(kalinan);
+  const { arama, kac } = kalinan;
+  const yaz = (yeni: Partial<typeof kalinan>) => {
+    kalinan = { ...kalinan, ...yeni };
+    ciz(kalinan);
+  };
   const [menu, setMenu] = useState<number | null>(null);
   const [yeni, setYeni] = useState(false);
 
-  const planVar = Object.values(durum.program?.ogun ?? {}).some((x) => x.trim() !== '');
-
-  const acikTabak = acik === null ? null : tabakCoz(acik);
-  const hepsi = [
-    ...(durum.tarifler ?? []).map(kendiTarifi),
-    ...favoriTabaklar(durum.favoriler?.filter((id) => id !== acikTabak?.id)),
-    ...(acikTabak ? [acikTabak] : []),
-    ...(site ?? []),
-  ];
-  const favori = new Set(durum.favoriler ?? []);
-  const sirali = oneriler(hepsi, durum.stok ?? [], bugun);
-  const cinsler = kaynak && ET_CINSLERI[kaynak];
-  const gecer = ({ tarif: t, eksik }: Oneri) =>
-    (suzgec === 'hepsi' ||
-      (suzgec === 'evde' && eksik.length === 0) ||
-      (suzgec === 'az' && eksik.length <= 2) ||
-      (suzgec === 'favori' && favori.has(t.id))) &&
-    (kaynak === null || proteinKaynagi(t) === kaynak) &&
-    (tur === null || turdeMi(t, tur)) &&
-    (cins === null || etCinsi(t) === cins) &&
-    sekleUyar(t, sekil) &&
-    tarifAra(t, arama);
-  const uyan = sirali.filter(gecer);
-  const liste = sure === null ? uyan : uyan.filter((o) => o.tarif.sure <= sure);
-  const uzun = uyan.length - liste.length;
-  const suzuldu = suzgec !== 'hepsi' || kaynak || tur || sekil || sure;
-  const temizle = () => {
-    setSuzgec('hepsi');
-    setKaynak(null);
-    setCins(null);
-    setTur(null);
-    setSekil(null);
-    setSure(null);
-    setKac(SAYFA);
+  const s = suzgecCoz(p.suz);
+  const suzuldu = Object.keys(s).length > 0;
+  const giris = !suzuldu && arama.trim() === '';
+  // İlk seçim yeni sayfadır, geri hareketi girişe döner; sonrakiler aynı sayfada kalır.
+  const suz = (l: TarifSuzgeci) => {
+    if (suzuldu) yerineGec(suzgecAdresi(l));
+    else location.hash = suzgecAdresi(l);
   };
+  const temizle = () => {
+    yaz({ arama: '', kac: SAYFA });
+    if (suzuldu) yerineGec('#tarifler');
+  };
+
+  const planVar = Object.values(durum.program?.ogun ?? {}).some((x) => x.trim() !== '');
+  const favori = new Set(durum.favoriler ?? []);
+  const sirali = useMemo(() => {
+    const acikTabak = acik === null ? null : tabakCoz(acik);
+    return oneriler(
+      [
+        ...(durum.tarifler ?? []).map(kendiTarifi),
+        ...favoriTabaklar(durum.favoriler?.filter((id) => id !== acikTabak?.id)),
+        ...(acikTabak ? [acikTabak] : []),
+        ...(site ?? []),
+      ],
+      durum.stok ?? [],
+      bugun,
+    );
+  }, [durum, site, bugun, acik]);
+  const liste = useMemo(() => {
+    const uyan = tarifleriSuz(sirali, s, favori);
+    if (arama.trim() === '') return uyan;
+    const puan = tarifAra(
+      uyan.map((o) => o.tarif),
+      arama,
+    );
+    const l = uyan.filter((o) => puan.has(o.tarif));
+    return s.sira ? l : l.sort((a, b) => (puan.get(b.tarif) ?? 0) - (puan.get(a.tarif) ?? 0));
+  }, [sirali, p.suz, arama]);
+  const evde = sirali.filter((o) => o.eksik.length === 0);
   const secili = sirali.find((o) => o.tarif.id === acik);
 
   const sepeteKoy = (l: { t: UygulamaTarifi; kat: number }[], metin: string) =>
@@ -110,151 +128,104 @@ export default function Tarifler(
 
   return (
     <>
-      <div class="ikili">
-        <a class="dugme ikincil" href="#oneri">
-          Yemek öner
-        </a>
-        <a class="dugme ikincil" href="#tabak">
-          Tabak kur
-        </a>
-      </div>
-      <label class="alan">
-        Yemek ya da malzeme ara
-        <input
-          type="search"
-          value={arama}
-          placeholder="tavuk, mercimek, omlet"
-          onInput={(e) => setArama(e.currentTarget.value)}
-        />
-      </label>
-      <div class="ikili">
-        <ProteinSec
-          deger={kaynak}
-          sec={(k) => {
-            setKaynak(k);
-            setCins(null);
-            setKac(SAYFA);
-          }}
-        />
-        <label class="alan">
-          Yemek türü
-          <select
-            value={tur ?? ''}
-            onChange={(e) => {
-              setTur((e.currentTarget.value || null) as YemekTuru | null);
-              setKac(SAYFA);
-            }}
-          >
-            <option value="">Hepsi</option>
-            {Object.entries(YEMEK_TURLERI).map(([k, ad]) => (
-              <option key={k} value={k}>
-                {ad}
-              </option>
+      <AraSuz
+        arama={arama}
+        ara={(x) => yaz({ arama: x, kac: SAYFA })}
+        suzgec={s}
+        suz={suz}
+        hizli={HIZLI}
+        gruplar={GRUPLAR}
+        sayi={liste.length}
+      />
+      {giris ? (
+        <>
+          <nav class="kartlar cesitler" aria-label="Yemek çeşitleri">
+            {CESITLER.map((c) => (
+              <a key={c.ad} href={suzgecAdresi(c.suzgec)}>
+                <Cizim urun={c.urun} />
+                <b>{c.ad}</b>
+              </a>
             ))}
-          </select>
-        </label>
-      </div>
-      <div class="ikili">
-        <SekilSec
-          deger={sekil}
-          sec={(x) => {
-            setSekil(x);
-            setKac(SAYFA);
-          }}
-        />
-        <SureSec
-          deger={sure}
-          sec={(dk) => {
-            setSure(dk);
-            setKac(SAYFA);
-          }}
-        />
-      </div>
-      {cinsler && (
-        <label class="alan">
-          Etin cinsi
-          <select
-            value={cins ?? ''}
-            onChange={(e) => {
-              setCins(e.currentTarget.value || null);
-              setKac(SAYFA);
-            }}
-          >
-            <option value="">Hepsi</option>
-            {Object.entries(cinsler).map(([k, [ad]]) => (
-              <option key={k} value={k}>
-                {ad}
-              </option>
+          </nav>
+          {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
+          {sirali.length > 0 && (
+            <>
+              <div class="sonuc">
+                <h2>{evde.length > 0 ? 'Evdekilerle yapılır' : 'Kolay ve hızlı'}</h2>
+                <a
+                  class="cip"
+                  href={suzgecAdresi(evde.length > 0 ? { dolap: 'evde' } : { sure: '15' })}
+                >
+                  Hepsini gör
+                </a>
+              </div>
+              <ul class="liste izgara">
+                {(evde.length > 0 ? evde : sirali).slice(0, GIRIS).map((o) => (
+                  <TarifKarti key={o.tarif.id} o={o} besin={durum.besin} />
+                ))}
+              </ul>
+            </>
+          )}
+          <nav class="grup" aria-label="Karar veremediysen">
+            <Kart href="#oneri" ad="Ne yesem?" ozet="Karar veremediysen sana tek yemek önerir" />
+            <Kart href="#tabak" ad="Tabak kur" ozet="Etini, yanını ve sosunu sen seç" />
+            {planVar && (
+              <Kart
+                href="#ogunler/menu"
+                ad="Haftanın yemekleri"
+                ozet="Yedi günün yemeğini bir kerede seç"
+              />
+            )}
+          </nav>
+          <div class={planVar ? '' : 'ikili'}>
+            {!planVar && (
+              <button type="button" class="dugme ikincil" onClick={() => setMenu(0)}>
+                Haftalık menü öner
+              </button>
+            )}
+            <button type="button" class="dugme ikincil" onClick={() => setYeni(true)}>
+              Kendi tarifini ekle
+            </button>
+          </div>
+        </>
+      ) : (
+        <>
+          {site === null ? (
+            <p class="soluk">Tarifler yükleniyor…</p>
+          ) : (
+            <div class="sonuc">
+              <p class="soluk" role="status">
+                {liste.length} tarif
+              </p>
+              <button type="button" class="cip" onClick={temizle}>
+                Temizle
+              </button>
+            </div>
+          )}
+          {site !== null && liste.length === 0 && (
+            <section class="kutu">
+              <h2>Uyan tarif yok</h2>
+              <p class="soluk">
+                {s.favori
+                  ? 'Beğendiğin tarifi açıp favorilere ekle; burada toplanır.'
+                  : suzuldu
+                    ? 'Yukarıdaki seçimlerden birine dokunup kaldır.'
+                    : 'Daha kısa yaz ya da bir malzeme adı dene: tavuk, mercimek, yumurta.'}
+              </p>
+            </section>
+          )}
+          <ul class="liste izgara">
+            {liste.slice(0, kac).map((o) => (
+              <TarifKarti key={o.tarif.id} o={o} besin={durum.besin} />
             ))}
-          </select>
-        </label>
-      )}
-      <div class="cipler">
-        {(Object.keys(SUZGECLER) as (keyof typeof SUZGECLER)[]).map((k) => (
-          <button
-            key={k}
-            type="button"
-            class="cip"
-            aria-pressed={k === suzgec}
-            onClick={() => {
-              setSuzgec(k === suzgec ? 'hepsi' : k);
-              setKac(SAYFA);
-            }}
-          >
-            {SUZGECLER[k]}
-          </button>
-        ))}
-      </div>
-      {site !== null && (
-        <div class="sonuc">
-          <p class="soluk">{liste.length} tarif</p>
-          {suzuldu && (
-            <button type="button" class="cip" onClick={temizle}>
-              Süzgeçleri temizle
+          </ul>
+          {liste.length > kac && (
+            <button type="button" class="dugme ikincil" onClick={() => yaz({ kac: kac + SAYFA })}>
+              Daha çok göster ({liste.length - kac})
             </button>
           )}
-        </div>
+        </>
       )}
-      {site === null && <p class="soluk">Tarifler yükleniyor…</p>}
-      {site !== null && liste.length === 0 && (
-        <section class="kutu">
-          <h2>Uyan tarif yok</h2>
-          <p class="soluk">
-            {suzgec === 'favori'
-              ? 'Beğendiğin tarifi açıp favorilere ekle.'
-              : 'Süzgeçlerden birini kaldır ya da mutfağına ürün ekle.'}
-          </p>
-        </section>
-      )}
-      <ul class="liste izgara">
-        {liste.slice(0, kac).map((o) => (
-          <TarifKarti key={o.tarif.id} o={o} besin={durum.besin} />
-        ))}
-      </ul>
-      {liste.length > kac && (
-        <button type="button" class="dugme ikincil" onClick={() => setKac(kac + SAYFA)}>
-          Daha çok göster ({liste.length - kac})
-        </button>
-      )}
-      {uzun > 0 && liste.length <= kac && (
-        <button type="button" class="dugme ikincil" onClick={() => setSure(null)}>
-          Daha uzun süren {uzun} tarifi göster
-        </button>
-      )}
-      <div class="ikili">
-        {planVar ? (
-          <a class="dugme ikincil" href="#ogunler/menu">
-            Haftanın yemekleri
-          </a>
-        ) : (
-          <button type="button" class="dugme ikincil" onClick={() => setMenu(0)}>
-            Haftalık menü öner
-          </button>
-        )}
-        <button type="button" class="dugme ikincil" onClick={() => setYeni(true)}>
-          Kendi tarifini ekle
-        </button>
-      </div>
       {menu !== null && (
         <Pencere baslik="Haftalık menü" kapat={() => setMenu(null)}>
           <ul class="onizle">
@@ -326,12 +297,9 @@ export function TarifKarti({
           </small>
           {eksik.length > 0 ? (
             <small class="uyari">
-              Eksik:{' '}
-              {eksik
-                .slice(0, 4)
-                .map((k) => k.ad)
-                .join(', ')}
-              {eksik.length > 4 && ` ve ${eksik.length - 4} ürün`}
+              {eksik.length > 2
+                ? `${eksik.length} malzeme eksik`
+                : `Eksik: ${eksik.map((k) => k.ad).join(', ')}`}
             </small>
           ) : (
             <small class="iyi">Hepsi mutfakta var</small>
@@ -350,7 +318,7 @@ function TarifPenceresi({
   sepeteKoy,
 }: {
   t: UygulamaTarifi;
-  p: EkranOzellik;
+  p: EkranOzellik & { site: UygulamaTarifi[] | null };
   favori: boolean;
   sepeteKoy: (l: { t: UygulamaTarifi; kat: number }[], metin: string) => boolean;
 }) {
@@ -358,6 +326,10 @@ function TarifPenceresi({
   const [kisi, setKisi] = useState(t.porsiyon);
   const [pisti, setPisti] = useState(false);
   const [duzenle, setDuzenle] = useState(false);
+  const [ogune, setOgune] = useState(false);
+  const planVar = Object.values(durum.program?.ogun ?? {}).some((x) => x.trim() !== '');
+  // Favori olmayan tabak listelerde yoktur; öğünde adı bulunamaz.
+  const konur = planVar && (favori || tabakCoz(t.id) === null);
   const kendi = durum.tarifler?.find((x) => x.id === t.id);
   const kat = kisi / t.porsiyon;
   const malzemeler = katla(t.malzemeler, kat);
@@ -377,9 +349,34 @@ function TarifPenceresi({
         <Tabak urunler={t.malzemeler.map((m) => m.urun)} />
       </div>
       <p class="soluk">
-        {t.sure} dk. {t.ozet}
-        {lira !== null && ` Porsiyonu yaklaşık ${tlYaz(lira)}.`}
+        {t.ozet} {tarifBilgisi(t)}.{lira !== null && ` Porsiyonu yaklaşık ${tlYaz(lira)}.`}
       </p>
+      <MakroSatiri makro={tarifMakro(t, durum.besin)} />
+      <div class="ikili">
+        {konur && (
+          <button type="button" class="dugme ikincil" onClick={() => setOgune(true)}>
+            Öğüne koy
+          </button>
+        )}
+        <button
+          type="button"
+          class="dugme ikincil"
+          aria-pressed={favori}
+          onClick={() =>
+            degistir({
+              ...durum,
+              favoriler: favori ? favoriler.filter((x) => x !== t.id) : [...favoriler, t.id],
+            })
+          }
+        >
+          {favori ? 'Favoriden çıkar' : 'Favoriye ekle'}
+        </button>
+        {!konur && (
+          <button type="button" class="dugme ikincil" onClick={() => setPisti(true)}>
+            Pişirdim
+          </button>
+        )}
+      </div>
       <div class="adim">
         <button type="button" aria-label="Azalt" onClick={() => setKisi(Math.max(1, kisi - 1))}>
           −
@@ -396,24 +393,11 @@ function TarifPenceresi({
         durumu={(m) => yok.some((y) => y.ad === m.ad) && <small class="kotu"> eksik</small>}
       />
       <Yapilis t={t} ekran={malzemeler} kat={kat} />
-      <div class="ikili">
-        <button
-          type="button"
-          class="dugme ikincil"
-          aria-pressed={favori}
-          onClick={() =>
-            degistir({
-              ...durum,
-              favoriler: favori ? favoriler.filter((x) => x !== t.id) : [...favoriler, t.id],
-            })
-          }
-        >
-          {favori ? 'Favoriden çıkar' : 'Favorilere ekle'}
-        </button>
+      {konur && (
         <button type="button" class="dugme ikincil" onClick={() => setPisti(true)}>
           Pişirdim
         </button>
-      </div>
+      )}
       {kendi && (
         <div class="ikili">
           <button type="button" class="dugme ikincil" onClick={() => setDuzenle(true)}>
@@ -441,6 +425,17 @@ function TarifPenceresi({
           malzemeler={malzemeler}
           kapat={(kaydedildi) => {
             setPisti(false);
+            if (kaydedildi) kapat();
+          }}
+        />
+      )}
+      {ogune && (
+        <OguneKoy
+          p={p}
+          t={t}
+          tarifler={tarifListesi(durum, p.site)}
+          kapat={(kaydedildi) => {
+            setOgune(false);
             if (kaydedildi) kapat();
           }}
         />

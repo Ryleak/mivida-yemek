@@ -236,19 +236,20 @@ export function OgunIcerik({
         </>
       )}
       {!gecmis && !yendi && (
-        <Kart
-          href={
-            yemek
-              ? adresYap('yemek', `${yemek.id}/${planDetayi(bugun, o.ad, simdi)}`)
-              : adresYap('pisir', planDetayi(bugun, o.ad, simdi))
-          }
-          ad={yemek ? yemek.ad : 'Yemek seç'}
-          ozet={
-            yemek
-              ? 'Seçtiğin yemek: yapılışına bak ya da değiştir'
-              : 'Airfryer, fırın, pratik: yüzlerce yemek'
-          }
-        />
+        <nav class="grup" aria-label="Yemek">
+          {yemek && (
+            <Kart
+              href={adresYap('yemek', `${yemek.id}/${planDetayi(bugun, o.ad, simdi)}`)}
+              ad={yemek.ad}
+              ozet="Nasıl yapılır?"
+            />
+          )}
+          <Kart
+            href={adresYap('pisir', planDetayi(bugun, o.ad, simdi))}
+            ad={yemek ? 'Başka yemek seç' : 'Yemek seç'}
+            ozet={yemek ? undefined : 'Sana uygun olanlar önce gelir'}
+          />
+        </nav>
       )}
       {dolapta.length > 0 && (
         <div class="kalem">
