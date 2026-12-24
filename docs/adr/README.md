@@ -12,5 +12,6 @@
 | [0010](0010-uce-ayrildi.md) | Mivida üçe ayrıldı: Spor, Yemek, Rutin |
 | [0011](0011-yemege-ozgu-gorunum.md) | Yemek’e özgü ikon, renk ve başlık yazısı (palet maddesi 0012 ile değişti) |
 | [0012](0012-patlican-palet-ve-takvim.md) | Patlıcan palet ve halkalı takvim |
+| [0013](0013-oteki-cihaz.md) | Öteki cihazın kaydı sormadan alınır |
 
 Yeni ADR: yığın, veri yeri ya da CLAUDE.md §3 maddelerinden biri değişeceğinde.

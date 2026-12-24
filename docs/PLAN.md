@@ -43,4 +43,5 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Hep evde olsun: en az miktarın altına düşen listeye girer
 - [x] Dün ve sık yenen ekleri tek dokunuşla yazma
 - [x] Market fiyatı: yaklaşık liste tutarı, haftalık harcama, porsiyon maliyeti
+- [x] Bekleyen değişiklik yoksa öteki cihazın kaydı sormadan alınır (ADR-0013)
 - [ ] Telefonda deneme ve onay
