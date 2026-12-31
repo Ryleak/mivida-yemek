@@ -3,6 +3,9 @@ import { useState } from 'preact/hooks';
 import {
   alinaniYerlestir,
   alisverisListesi,
+  NEREDEN_BOYU,
+  neredenYaz,
+  satirAltYazisi,
   sepetAnahtari,
   sepetMetni,
   VARSAYILAN_GUN,
@@ -59,7 +62,7 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
     degistir({ ...durum, sepet: { ...sepet, ...yeni } }, metin);
 
   const paylas = async () => {
-    const text = sepetMetni(liste);
+    const text = sepetMetni(liste, durum.nereden);
     try {
       if ('share' in navigator) await navigator.share({ title: 'Alışveriş listesi', text });
       else {
@@ -108,18 +111,29 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
             key={n}
             type="button"
             class="cip"
-            aria-pressed={gun === n}
-            onClick={() => yaz({ gun: n })}
+            aria-pressed={!sepet.ay && gun === n}
+            onClick={() => yaz({ gun: n, ay: false })}
           >
             {n} günlük
           </button>
         ))}
+        <button
+          type="button"
+          class="cip"
+          aria-pressed={sepet.ay === true}
+          onClick={() => yaz({ ay: true })}
+        >
+          1 aylık
+        </button>
         {liste.length > 0 && (
           <button type="button" class="cip" onClick={() => void paylas()}>
             {kopya ? 'Kopyalandı' : 'Listeyi paylaş'}
           </button>
         )}
       </div>
+      {sepet.ay && (
+        <p class="soluk">Bozulmayanlar 1 aylık, tazeler 7 günlük. Tazeleri her hafta yeniden al.</p>
+      )}
       {tarifler.length > 0 && (
         <section class="kutu">
           <h2>Pişireceklerin</h2>
@@ -177,7 +191,7 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
                         <Cizim urun={s.urun} />
                         <span>
                           <b>{s.ad}</b>
-                          <small>{s.neden.join(', ')}</small>
+                          <small>{satirAltYazisi(durum, s)}</small>
                         </span>
                         <span class="al">
                           <b>{miktarYaz(s.al, s.birim)}</b>
@@ -238,7 +252,7 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
           </div>
           {/* Satırın içinde açılsaydı liste her işarette kayar, sıradakine yanlış dokunulurdu. */}
           <details>
-            <summary>Fiyatları tek tek yaz</summary>
+            <summary>Fiyat, market ve markayı yaz</summary>
             {secili.map((s) => (
               <div key={s.anahtar} class="fis-tutar">
                 <span>
@@ -250,6 +264,20 @@ export default function Alisveris(p: EkranOzellik & { site: UygulamaTarifi[] | n
                   deger={sepet.fiyat?.[s.anahtar]}
                   tahmin={bilinenTutar(durum, s)}
                   yap={(tl) => fiyatYaz(s.anahtar, tl)}
+                />
+                <input
+                  type="text"
+                  class="nereden"
+                  autocomplete="off"
+                  enterkeyhint="done"
+                  maxLength={NEREDEN_BOYU}
+                  aria-label={`${s.ad}, market ve marka`}
+                  placeholder="Market ve marka"
+                  value={durum.nereden?.[s.anahtar] ?? ''}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') e.currentTarget.blur();
+                  }}
+                  onChange={(e) => degistir(neredenYaz(durum, s.anahtar, e.currentTarget.value))}
                 />
               </div>
             ))}

@@ -23,6 +23,8 @@ export const sepetSemasi = z.looseObject({
   /** Markette sepete konanlar. */
   alinan: z.array(z.string()).optional(),
   gun: z.number().int().min(1).max(14).optional(),
+  /** Dayanıklı ürünler bir aylık alınır. `gun` büyütülmez: eski sürüm 14'ten çoğunu okuyamaz. */
+  ay: z.boolean().optional(),
   /** Alınan satır → ödenen tutar; ürünler mutfağa girince kaydedilir. */
   fiyat: z.record(z.string(), z.number().positive()).optional(),
   /** Fişin toplamı; yazılırsa tek tek tutarların yerine geçer. */
@@ -31,6 +33,9 @@ export const sepetSemasi = z.looseObject({
 export type Sepet = z.infer<typeof sepetSemasi>;
 
 export const VARSAYILAN_GUN = 7;
+/** Dört hafta: haftanın her günü eşit sayıda gelir. */
+export const AY_GUNU = 28;
+const PLANINDAN = 'Planından';
 
 export interface SepetSatiri extends Ihtiyac {
   anahtar: string;
@@ -43,6 +48,26 @@ export interface SepetSatiri extends Ihtiyac {
 
 export const sepetAnahtari = (k: Pick<Ihtiyac, 'urun' | 'ad' | 'birim'>) =>
   k.urun ?? `${duzle(k.ad)}:${k.birim}`;
+
+/** Ürün → alındığı market ve marka: "BİM · Dardanel somon 400 g". */
+export const neredenSemasi = z.record(z.string(), z.string());
+export const NEREDEN_BOYU = 80;
+
+/** Ürünün market ve markasını yazar; boş yazı siler. */
+export function neredenYaz(d: Durum, anahtar: string, yazi: string): Durum {
+  const kalan = Object.entries(d.nereden ?? {}).filter(([k]) => k !== anahtar);
+  const temiz = yazi.trim().slice(0, NEREDEN_BOYU);
+  return { ...d, nereden: Object.fromEntries(temiz ? [...kalan, [anahtar, temiz]] : kalan) };
+}
+
+/** Satırın altında yazanlar; market biliniyorsa "Planından" yazmaya gerek kalmaz. */
+export function satirAltYazisi(d: Durum, s: SepetSatiri): string {
+  const nereden = d.nereden?.[s.anahtar];
+  return [
+    ...(nereden ? [nereden] : []),
+    ...s.neden.filter((n) => !nereden || n !== PLANINDAN),
+  ].join(', ');
+}
 
 /** Miktarı yazılmamış malzeme alışverişe çıkarılamaz. */
 export const ihtiyacYap = (l: Kalem[]): Ihtiyac[] =>
@@ -64,6 +89,12 @@ const REYONLAR = [
   'Araç gereç',
   'Diğer',
 ];
+
+/** Bir ay bozulmadan duran ürün; taze olan ve tanınmayan değil. */
+const ayDayanir = ({ urun }: Ihtiyac): boolean => {
+  const u = urun === null ? undefined : urunler[urun];
+  return u !== undefined && (u.rafOmru === null || u.rafOmru >= AY_GUNU);
+};
 
 export function alisverisListesi(durum: Durum, bugun: string): SepetSatiri[] {
   const sepet = durum.sepet ?? {};
@@ -92,13 +123,16 @@ export function alisverisListesi(durum: Durum, bugun: string): SepetSatiri[] {
     s.eksik.forEach((k) => ekle(k, neden));
   };
   for (const [, t] of Object.entries(sepet.tarifler ?? {})) dus(t.malzemeler, bugun, t.ad);
-  for (let i = 0; i < (sepet.gun ?? VARSAYILAN_GUN); i++) {
+  const tazeGun = sepet.ay ? VARSAYILAN_GUN : (sepet.gun ?? VARSAYILAN_GUN);
+  for (let i = 0; i < (sepet.ay ? AY_GUNU : tazeGun); i++) {
     const gun = gunEkle(bugun, i);
     const kayit = gunKaydi(durum, gun);
     for (const o of gununOgunleri(durum, haftaninGunu(gun)))
       // Artan yemek dolaptadır, marketten alınmaz.
-      if (!kayit.yenen?.includes(o.ad))
-        dus(ihtiyacYap(seciliKalemler(o, kayit).filter((k) => !k.makro)), gun, 'Planından');
+      if (!kayit.yenen?.includes(o.ad)) {
+        const l = ihtiyacYap(seciliKalemler(o, kayit).filter((k) => !k.makro));
+        dus(i < tazeGun ? l : l.filter(ayDayanir), gun, PLANINDAN);
+      }
   }
   // Planın ihtiyacı ayrıldıktan sonra kalan, evde hep olması istenenden azsa aradaki fark alınır.
   for (const [urun, miktar] of Object.entries(durum.enAz ?? {})) {
@@ -164,13 +198,18 @@ export function elleEkle(durum: Durum, satirlar: Satir[]): Durum {
   return { ...durum, sepet: { ...durum.sepet, elle } };
 }
 
-export function sepetMetni(l: SepetSatiri[]): string {
+export function sepetMetni(l: SepetSatiri[], nereden: Durum['nereden'] = {}): string {
   const reyonlar = [...new Set(l.map((s) => s.reyon))];
   return reyonlar
     .map((r) =>
       [
         r,
-        ...l.filter((s) => s.reyon === r).map((s) => `- ${s.ad} ${miktarYaz(s.al, s.birim)}`),
+        ...l
+          .filter((s) => s.reyon === r)
+          .map((s) => {
+            const yer = nereden[s.anahtar];
+            return `- ${s.ad} ${miktarYaz(s.al, s.birim)}${yer ? ` (${yer})` : ''}`;
+          }),
       ].join('\n'),
     )
     .join('\n\n');

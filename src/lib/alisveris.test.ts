@@ -4,6 +4,8 @@ import {
   alisverisListesi,
   elleEkle,
   mutfagaHazirla,
+  neredenYaz,
+  satirAltYazisi,
   sepetMetni,
 } from './alisveris';
 import { ayristir } from './ayristir';
@@ -67,6 +69,32 @@ describe('alışveriş listesi', () => {
       sepet: { ...d.sepet, elle: [] },
     };
     expect(alisverisListesi(sonra, BUGUN)).toEqual([]);
+  });
+
+  it('bir aylık listede dayanıklılar 28, tazeler 7 günlüktür', () => {
+    const bulgurlu = Object.fromEntries(
+      [0, 1, 2, 3, 4, 5, 6].map((g) => [g, 'Öğle: 100 g tavuk, 50 g bulgur']),
+    );
+    const program = { ogun: bulgurlu };
+    expect(al({ program })).toEqual({ 'tavuk-gogsu': [700, 700], bulgur: [350, 1000] });
+    expect(al({ program, sepet: { gun: 3, ay: true } })).toEqual({
+      'tavuk-gogsu': [700, 700],
+      bulgur: [1400, 2000],
+    });
+  });
+
+  it('market ve markayı satırda ve paylaşılan listede yazar, boş yazı siler', () => {
+    const d = neredenYaz(
+      { ...bosDurum(), program: { ogun } },
+      'tavuk-gogsu',
+      '  Migros · Banvit 1 kg ',
+    );
+    const l = alisverisListesi(d, BUGUN);
+    const [tavuk, yumurta] = [l[0], l[1]];
+    expect(tavuk && satirAltYazisi(d, tavuk)).toBe('Migros · Banvit 1 kg');
+    expect(yumurta && satirAltYazisi(d, yumurta)).toBe('Planından');
+    expect(sepetMetni(l, d.nereden)).toContain('- Tavuk göğsü 700 g (Migros · Banvit 1 kg)');
+    expect(neredenYaz(d, 'tavuk-gogsu', ' ').nereden).toEqual({});
   });
 
   it('alınanı mutfağa koyar, elle eklenen listeden çıkar', () => {

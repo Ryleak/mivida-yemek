@@ -571,8 +571,19 @@ details a {
 }
 .fis-tutar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 8px 12px;
+}
+.fis-tutar .nereden {
+  flex: 1 0 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--cizgi);
+  border-radius: 12px;
+  background: var(--yuz2);
+  font-size: var(--y-govde);
 }
 .fis-tutar > span,
 .fis-toplam span {

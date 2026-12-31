@@ -8,6 +8,7 @@ const KAYITLAR: Record<string, unknown> = {
   program: { ogun: { 1: 'Kahvaltı: 2 yumurta' } },
   gunluk: { '2026-12-15': { su: 250 } },
   sepet: { alinan: ['yumurta'] },
+  nereden: { yumurta: 'Migros' },
   favoriler: ['menemen'],
   diyet: { yalniz: ['yumurta'] },
   besin: { yumurta: { kcal: 150 } },

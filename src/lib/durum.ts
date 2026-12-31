@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { sepetSemasi } from './alisveris';
+import { neredenSemasi, sepetSemasi } from './alisveris';
 import { yemekSemasi } from './bunuYap';
 import { diyetSemasi, ozelBesinSemasi } from './diyet';
 import { fiyatSemasi, harcamaSemasi } from './fiyat';
@@ -46,6 +46,7 @@ export const durumSemasi = z.looseObject({
   enAz: z.record(z.string(), z.number().positive()).optional(),
   fiyat: fiyatSemasi.optional(),
   harcama: harcamaSemasi.optional(),
+  nereden: neredenSemasi.optional(),
 });
 export type Durum = z.infer<typeof durumSemasi>;
 
@@ -78,6 +79,7 @@ export const bosMu = (d: Durum): boolean =>
     d.enAz,
     d.fiyat,
     d.harcama,
+    d.nereden,
   ].some(doluMu);
 
 /** Eski ortak Mivida kaydında olup öteki uygulamalara kalan alanlar. */
