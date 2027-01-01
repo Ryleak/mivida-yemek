@@ -30,6 +30,7 @@
 .gunler button[aria-pressed='true'],
 .pencere .gunler button[aria-pressed='true'],
 .sayfa-ici .gunler button[aria-pressed='true'],
+.pencere .cip[aria-pressed='true'],
 .icerik .cip[aria-pressed='true'] {
   background: var(--ana);
   color: var(--ana-ust);

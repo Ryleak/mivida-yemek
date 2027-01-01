@@ -13,3 +13,9 @@ it.each(Object.entries(dosyalar))('%s yazı boyunu yalnız ölçekten alır', (_
   const izinli = /^var\(--y-(xs|s|m|govde|l|xl|xxl)\)$/;
   expect(boylar.filter((b) => !izinli.test(b))).toEqual([]);
 });
+
+it('seçili çip hem sayfada hem pencerede renk değiştirir', () => {
+  const css = dosyalar['./program.css'] ?? '';
+  for (const yer of ['.icerik', '.pencere'])
+    expect(css).toContain(`${yer} .cip[aria-pressed='true']`);
+});
