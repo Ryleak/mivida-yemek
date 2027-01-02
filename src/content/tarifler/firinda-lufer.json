@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında lüfer",
+  "ozet": "Bütün balık, yalnız tuz ve yağla.",
+  "sure": 36,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "lufer",
+      "miktar": 700
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 8
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: {lufer} lüferi iki balık olarak al, içini ve solungacını aldır. Pişireceğin ana kadar dolapta tut. Lüferin eti yumuşaktır, beklerse dağılır; aynı gün pişir.",
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Kurula: Yıkama. Karın boşluğunu ve derisini kâğıt havluyla bastırarak kurula. Ovma, ince derisi yırtılır. Karnında kan kaldıysa önce nemli kâğıt havluyla sil.",
+    "Yağla, tuzla: {zeytinyagi} zeytinyağını avucunda yay, balıklara ince bir katman sür. {tuz:5} tuzu ve {karabiber:0.5} karabiberi içine ve dışına serp. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Balıkları aralıklı koy, orta rafta 18–21 dakika pişir. Çevirme, eti kırılır. Derisi altın rengi alır, kuyruk ucu kurur, gözü bembeyaz olur. Bu süre 350 gramlık balık içindir; tek ve büyük balıkta 28 dakika tut.",
+    "Piştiğini anla: Başın arkasındaki en kalın yeri çatalla arala. Et gri değil beyaz olmalı, yaprak yaprak ayrılmalı (63 °C). Yapışıksa 3 dakika daha pişir.",
+    "Tabağa al: 3 dakika beklet, sonra iki geniş spatulayla kaldır. Sırt boyunca çatalla bir çizgi çek, üst filetoyu kaşıkla al. Kılçığı kuyruktan tutup başa doğru çek; alttaki fileto tek parça kalır."
+  ],
+  "puf": [
+    "Çinekop lüferin küçüğüdür, aynı yolla 12–14 dakikada pişer. Avlanma boyunun altındaki balığı alma.",
+    "Kokusu keskinse taze değildir. Taze lüferin eti bastırınca geri gelir.",
+    "Saklama: Eti kılçıktan ayır, kapaklı kapta dolapta 1–2 gün tut."
+  ]
+}

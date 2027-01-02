@@ -51,6 +51,8 @@ describe('protein kaynağı', () => {
     ['tavada-kuzu-pirzola', 'et', 'kuzu'],
     ['airfryer-tavuk-pirzola', 'tavuk', 'but'],
     ['hindi-burger', 'tavuk', 'kiyma'],
+    ['firinda-levrek', 'balik', 'levrek'],
+    ['firinda-zeytinli-dil-baligi', 'balik', 'yassi'],
   ])('%s: %s, %s', (id, kaynak, cins) => {
     expect(proteinKaynagi(bul(id))).toBe(kaynak);
     expect(etCinsi(bul(id))).toBe(cins);

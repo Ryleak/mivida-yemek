@@ -1,0 +1,38 @@
+{
+  "ad": "Fırında sardalya",
+  "ozet": "Yaz balığı; yağsız tepside pişer.",
+  "sure": 27,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "sardalya",
+      "miktar": 500
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: {sardalya} sardalyanın içini ve başını balıkçıya aldır. Çok çabuk bozulur; eve soğuk taşı, dolaba koy ve aynı gün pişir.",
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortanın bir üstüne tak. Tepsiye pişirme kâğıdı ser.",
+    "Kurula: Evde temizlediysen soğuk suda bir kez durula. Balıkları kâğıt havlunun üstüne yay, başka bir havluyla üstten bastır. Derisi incedir, ovarsan soyulur. Islak kalan balık kızarmaz, kâğıda yapışır.",
+    "Yağla, tuzla: Balıkları geniş bir kâseye al. {zeytinyagi} zeytinyağı, {tuz:4} tuz ve {karabiber:0.5} karabiberle elinle iki kez çevir. Ellerini köpüklü suyla yıka.",
+    "Fırınla: Tepsiye tek sıra, baş ve kuyruk ters gelecek biçimde diz. Aralarında bir parmak boşluk kalsın. Orta boy balık 10–12 dakikada pişer, çevirme; çevirirken dağılır. Derisi gümüşten altına döner, yağı cızırdar.",
+    "Piştiğini anla: Birini sırtından aç; kılçık tek parça kalkmalı, et mat ve yaprak yaprak olmalı (63 °C). Pembelik varsa 2 dakika daha tut.",
+    "Ekşit, ye: {limon-suyu} limon suyunu sıcakken gezdir. Balığı sırtından iki yana aç, orta kılçığı kuyruktan tutup başa doğru çek. Kalan ince kılçıklar yumuşaktır, etle birlikte yenir."
+  ],
+  "puf": [
+    "Mevsimi temmuzdan ekime kadardır; bu aylarda yağlı ve lezzetlidir. Başka ayda balıkçıya bir sor.",
+    "Kokusu evde kalmasın diye tepsi kâğıdını yemekten hemen sonra poşetleyip at.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur, soğuk da yenir."
+  ]
+}

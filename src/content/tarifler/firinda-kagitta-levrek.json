@@ -1,0 +1,49 @@
+{
+  "ad": "Kâğıtta domatesli levrek",
+  "ozet": "Kendi buharında pişer, kurumaz.",
+  "sure": 40,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "levrek",
+      "miktar": 600
+    },
+    {
+      "urun": "domates",
+      "miktar": 200
+    },
+    {
+      "urun": "biber",
+      "miktar": 60
+    },
+    {
+      "urun": "limon",
+      "miktar": 50
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Balığı hazırla: {levrek} levreği balıkçıda iki küçük balık olarak temizlet, başını da kestir. Dolaptan pişireceğin zaman çıkar. Yıkama; içini ve dışını kâğıt havluyla kurula.",
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Sebzeleri doğrarken ısınır.",
+    "Sebzeleri doğra: {domates} domatesi yıka, yarım santimlik yuvarlak dilimle. {biber} yeşil biberin çekirdeğini çıkar, yarım santimlik halka doğra. {limon} limonu ince dilimle, çekirdeklerini ayıkla.",
+    "Kâğıda yerleştir: 40 cm uzunluğunda iki pişirme kâğıdı kes. Her birinin ortasına domatesin yarısını yay, balığı üstüne yatır. {tuz:4} tuzu, {karabiber:0.5} karabiberi ve {kekik} kekiği balıkların içine ve dışına dağıt. Biberi ve limonu üstüne diz, {zeytinyagi} zeytinyağını gezdir.",
+    "Paketi kapat: Kâğıdın uzun kenarlarını balığın üstünde birleştir, iki kez katla. Uçlarını şeker kâğıdı gibi bük, altına kıvır. İçinde biraz hava kalsın; balığı pişiren o buhardır. Açık yer kalırsa suyu tepside yanar.",
+    "Fırınla: Paketleri tepsiye koy, orta rafta 22–25 dakika pişir. Kâğıt şişer ve kenarları kahverengileşir.",
+    "Aç ve kontrol et: Paketi yüzünden uzakta aç, buhar yakar. Sırtı çatalla arala; et yaprak yaprak ayrılmalı (63 °C). Camsı yer varsa kâğıdı kapatıp 4 dakika daha pişir. Paketi tabağa koy, suyuyla ye."
+  ],
+  "puf": [
+    "Deri burada çıtır olmaz, sıyırıp bırak. Çıtır deri istersen balığı açıkta pişir.",
+    "Kâğıt yerine folyo kullanırsan limonu balığın içine koy; asit folyoya değmesin.",
+    "Saklama: Suyuyla birlikte kapaklı kapta dolapta 1–2 gün durur."
+  ]
+}

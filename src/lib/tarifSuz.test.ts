@@ -8,6 +8,7 @@ import type { Tarif } from './tarif';
 import {
   CESITLER,
   etiketler,
+  siradakiSoru,
   suzgecAdresi,
   suzgecCoz,
   suzgecDegistir,
@@ -27,6 +28,16 @@ const hepsi = oneriler(
 const suz = (s: TarifSuzgeci, favori: string[] = []) => tarifleriSuz(hepsi, s, new Set(favori));
 
 describe('tarif süzgeci', () => {
+  it('balıkta önce türü, sonra nasıl pişeceği sorulur', () => {
+    expect(siradakiSoru({ kaynak: 'balik' })).toBe('cins');
+    expect(siradakiSoru({ kaynak: 'balik', cins: 'levrek' })).toBe('sekil');
+    expect(siradakiSoru({ kaynak: 'balik', cins: 'levrek', sekil: 'firin' })).toBeNull();
+    expect(siradakiSoru({ kaynak: 'yumurta' })).toBeNull();
+    const l = suz({ kaynak: 'balik', cins: 'levrek', sekil: 'firin' });
+    expect(l.length).toBeGreaterThanOrEqual(7);
+    expect(l.every((o) => o.tarif.malzemeler.some((m) => m.urun === 'levrek'))).toBe(true);
+  });
+
   it('adrese yazılıp geri okunur', () => {
     const s = { kaynak: 'tavuk', cins: 'but', sekil: 'airfryer', sure: '30', sira: 'protein' };
     expect(suzgecCoz(adresCoz(suzgecAdresi(s)).detay)).toEqual(s);

@@ -54,7 +54,7 @@ export function proteinKaynagi(t: UygulamaTarifi): Protein | null {
   return sonuc;
 }
 
-/** Etin cinsi; Tarifler'de kırmızı et ya da tavuk seçilince çıkar. İlk uyan alınır. */
+/** Etin cinsi, balığın türü; Tarifler'de et, tavuk ya da balık seçilince çıkar. İlk uyan alınır. */
 export const ET_CINSLERI: Partial<Record<Protein, Record<string, [string, RegExp]>>> = {
   et: {
     sakatat: [
@@ -76,6 +76,24 @@ export const ET_CINSLERI: Partial<Record<Protein, Record<string, [string, RegExp
     butun: ['Bütün tavuk', /butun-tavuk/],
     hazir: ['Nugget ve şinitzel', /nugget|sinitzel/],
     gogus: ['Göğüs', /gogsu|kusbasi|tavuk-sis/],
+  },
+  balik: {
+    levrek: ['Levrek', /levrek/],
+    cipura: ['Çipura', /cipura/],
+    somon: ['Somon', /somon/],
+    mezgit: ['Mezgit', /mezgit/],
+    hamsi: ['Hamsi', /hamsi/],
+    palamut: ['Palamut', /palamut/],
+    lufer: ['Lüfer', /lufer/],
+    istavrit: ['İstavrit', /istavrit/],
+    sardalya: ['Sardalya', /sardalya/],
+    uskumru: ['Uskumru', /uskumru/],
+    alabalik: ['Alabalık', /alabalik/],
+    barbun: ['Barbun', /^barbun$/],
+    yassi: ['Dil balığı ve kalkan', /dil-baligi|kalkan/],
+    donuk: ['Donuk fileto', /donuk-balik/],
+    ton: ['Ton balığı', /ton-baligi/],
+    kabuklu: ['Karides ve kalamar', /karides|kalamar|midye|ahtapot/],
   },
 };
 

@@ -3,6 +3,7 @@ import type { Suzgec } from '../lib/ogunYemek';
 import {
   etiketler,
   secenekler,
+  siradakiSoru,
   suzgecDegistir,
   type SuzgecAnahtari,
   type TarifSuzgeci,
@@ -21,6 +22,9 @@ const BASLIK: Record<SuzgecAnahtari, string> = {
   sure: 'En çok süre',
   sira: 'Önce hangisi gelsin?',
 };
+
+const baslik = (k: SuzgecAnahtari, s: TarifSuzgeci) =>
+  k === 'cins' && s.kaynak === 'balik' ? 'Hangi balık?' : BASLIK[k];
 
 /**
  * Arama kutusu, tek dokunuşluk seçimler ve gerisini açan "Süz" düğmesi. Süzgeçler ekrana
@@ -48,6 +52,7 @@ export default function AraSuz({
 }) {
   const [acik, setAcik] = useState(false);
   const secili = etiketler(suzgec);
+  const soru = siradakiSoru(suzgec);
   const oburleri = secili.filter((e) => !hizli.some(([k, d]) => k === e.k && d === e.deger));
   const cip = (k: SuzgecAnahtari, deger: string, ad: string) => (
     <button
@@ -114,6 +119,14 @@ export default function AraSuz({
           ))}
         </div>
       )}
+      {soru && gruplar.includes(soru) && (
+        <div class="suz-grup" role="group" aria-label={baslik(soru, suzgec)}>
+          <h3>{baslik(soru, suzgec)}</h3>
+          <div class="cipler">
+            {Object.entries(secenekler(soru, suzgec)).map(([deger, ad]) => cip(soru, deger, ad))}
+          </div>
+        </div>
+      )}
       {acik && (
         <Pencere
           baslik="Yemekleri süz"
@@ -139,8 +152,8 @@ export default function AraSuz({
             const l = Object.entries(secenekler(k, suzgec));
             return (
               l.length > 0 && (
-                <div key={k} class="suz-grup" role="group" aria-label={BASLIK[k]}>
-                  <h3>{BASLIK[k]}</h3>
+                <div key={k} class="suz-grup" role="group" aria-label={baslik(k, suzgec)}>
+                  <h3>{baslik(k, suzgec)}</h3>
                   <div class="cipler">{l.map(([deger, ad]) => cip(k, deger, ad))}</div>
                 </div>
               )

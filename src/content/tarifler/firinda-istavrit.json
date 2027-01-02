@@ -1,0 +1,38 @@
+{
+  "ad": "Fırında istavrit",
+  "ozet": "Kızartma tadında, tava kokusu yok.",
+  "sure": 30,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "istavrit",
+      "miktar": 500
+    },
+    {
+      "urun": "misir-unu",
+      "miktar": 30
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: {istavrit} istavridi balıkçıda temizlet, başını kestir. İçi evde temizlendiyse soğuk suda bir kez durula. Pişireceğin ana kadar dolapta tut.",
+    "Fırını ısıt: Fırını alt-üst ayarda 220 dereceye getir (fanlıda 200), rafı ortanın bir üstüne tak. Boş tepsiyi de içine koy; sıcak tepsi alt yüzü çıtır yapar.",
+    "Kurula, tuzla: Balıkları kâğıt havluya yay, üstünü de kurula. Islak balıkta un hamur olur. {tuz:4} tuzu her yanına serp.",
+    "Unla: {misir-unu} mısır ununu geniş bir tabağa yay. Balıkları iki yüzünü bastırarak bula, kuyruğundan tutup silkele. Fazla un tepside yanar. Unlanan balığı bekletmeden tepsiye geçir, beklerse un nemlenip dökülür.",
+    "Sıcak tepsiye diz: Tepsiyi bezle çıkar, pişirme kâğıdı ser. {zeytinyagi} zeytinyağının yarısını kâğıda sür. Balıkları tek sıra diz, kalan yağı üstlerine damlat.",
+    "Fırınla: 8 dakika pişir, spatulayla çevir, 5–6 dakika daha tut. Un altın rengi almalı, kuyruklar çıtırdamalı. Ellerini ve tabağı köpüklü suyla yıka.",
+    "Kontrol et, ye: En irisini ortadan aç; et mat beyaz olmalı, kılçıktan yaprak yaprak ayrılmalı (63 °C). Camsı yer varsa 2 dakika daha tut. Üst üste yığmadan tabağa al. Yerken sırttan açıp kılçığı kuyruktan çek."
+  ],
+  "puf": [
+    "Un tutmuyorsa balık fazla kuru demektir. Elini suya batırıp balığa bir kez dokun, yeniden bula.",
+    "Üst üste konan balık 2 dakikada yumuşar. Tel ızgaraya alırsan çıtır kalır.",
+    "Saklama: Dolapta 1 gün durur. Fırında 200 derecede 5 dakika ısıt, mikrodalgada yumuşar."
+  ]
+}

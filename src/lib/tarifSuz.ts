@@ -22,7 +22,7 @@ export type SuzgecAnahtari = keyof typeof SABIT | 'cins';
 /** Tarif süzgeci; olmayan anahtar "hepsi" demektir. Adrese yazılır, geri hareketi çalışır. */
 export type TarifSuzgeci = Partial<Record<SuzgecAnahtari, string>>;
 
-/** Seçilebilecekler: kod → görünen ad. Etin cinsi seçilen proteine bağlıdır. */
+/** Seçilebilecekler: kod → görünen ad. Etin cinsi ve balığın türü seçilen proteine bağlıdır. */
 export function secenekler(k: SuzgecAnahtari, s: TarifSuzgeci): Record<string, string> {
   if (k !== 'cins') return SABIT[k];
   return Object.fromEntries(
@@ -36,6 +36,13 @@ export function suzgecDegistir(s: TarifSuzgeci, k: SuzgecAnahtari, deger: string
     Object.entries(s).filter(([x]) => x !== k && !(k === 'kaynak' && x === 'cins')),
   );
   return s[k] === deger ? kalan : { ...kalan, [k]: deger };
+}
+
+/** Et, tavuk ya da balık seçilince sıradaki soru: önce hangisi, sonra nasıl pişsin. */
+export function siradakiSoru(s: TarifSuzgeci): 'cins' | 'sekil' | null {
+  if (Object.keys(secenekler('cins', s)).length === 0) return null;
+  if (s.cins === undefined) return 'cins';
+  return s.sekil === undefined ? 'sekil' : null;
 }
 
 const SIRA: SuzgecAnahtari[] = [

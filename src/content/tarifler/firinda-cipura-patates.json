@@ -1,0 +1,45 @@
+{
+  "ad": "Fırında patatesli çipura",
+  "ozet": "Balık ve patates tek tepside.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "cipura",
+      "miktar": 700
+    },
+    {
+      "urun": "patates",
+      "miktar": 350
+    },
+    {
+      "urun": "domates",
+      "miktar": 120
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 20
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. Tepsiye pişirme kâğıdı ser. {cipura} çipura temizlenmiş iki balık olsun, şimdilik dolapta beklesin.",
+    "Patatesi doğra: {patates} patatesi soy, 3 milimlik yuvarlak dilimle. Kalın dilim balıkla aynı anda pişmez. Kâğıt havluyla kurula. {zeytinyagi:12} zeytinyağı, {tuz:2} tuz ve {kekik} kekikle harmanla.",
+    "Patatesi önden pişir: Dilimleri tepsiye hafifçe üst üste bindirip yay. 15 dakika tek başına pişir; kenarları kıvrılıp sararmaya başlar.",
+    "Balığı hazırla: Bu sırada balığı dolaptan çıkar. Yıkama, içini ve dışını kâğıt havluyla kurula. Her yanına 2 eğik çizik at. {tuz:4} tuzu, {karabiber:0.5} karabiberi ve {zeytinyagi:8} zeytinyağını içine ve dışına sür. {domates} domatesi yarım santimlik dilimle.",
+    "Birleştir: Tepsiyi çıkar, domatesi patatesin üstüne diz, balıkları en üste yatır. Balığın suyu patatese iner. Tahtayı ve bıçağı sıcak, köpüklü suyla yıka.",
+    "Birlikte fırınla: 20–22 dakika daha pişir, çevirme. Deri gerilip kabarır, patatesin açıkta kalan kenarı kızarır.",
+    "Kontrol et, ye: Balığın sırtını arala; et yaprak yaprak ayrılmalı (63 °C). Patatese çatal direnmeden girmeli. Balık önce pişerse onu tabağa al, patatesi 5 dakika daha tut."
+  ],
+  "puf": [
+    "En sık hata patatesle balığı aynı anda koymaktır; balık kurur, patates çiğ kalır.",
+    "Aynı tepsi levrekle de olur, süre değişmez.",
+    "Saklama: Balığı ve patatesi ayrı kaplarda dolapta 1–2 gün tut."
+  ]
+}

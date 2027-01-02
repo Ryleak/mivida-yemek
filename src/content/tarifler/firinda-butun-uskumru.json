@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında uskumru",
+  "ozet": "Omega-3’ü bol, iki malzemeli.",
+  "sure": 33,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "uskumru",
+      "miktar": 600
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: {uskumru} uskumruyu iki balık olarak al, içini ve solungacını aldır. Dolapta tut, aynı gün pişir. Donuksa bir gece önceden dolapta, tabak içinde çözdür.",
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortaya tak. Tepsiye pişirme kâğıdı ser; balık çok yağ bırakır, tepsi temiz kalır.",
+    "Kurula: Karnındaki koyu kanı nemli kâğıt havluyla sil. Sonra içini dışını kuru havluyla kurula. Kan kalırsa tadı acılaşır, ıslak deri de kızarmaz.",
+    "Tuzla: {tuz:5} tuzu ve {karabiber:1} karabiberi içine ve dışına ovarak yedir. Yağ sürme, derisinin altındaki yağ yeter. Ellerini köpüklü suyla yıka.",
+    "Fırınla: Balıkları aralıklı koy, orta rafta 18–20 dakika pişir, çevirme. Bu süre 300 gramlık balık içindir, 400 gramlıkta 23 dakika tut. Derisi kabarır, yer yer kahverengi olur, tepside yağ birikir.",
+    "Piştiğini anla: Sırtı çatalla arala. Et pembe değil, krem rengi olmalı ve yaprak yaprak ayrılmalı (63 °C). Yapışık yer varsa 3 dakika daha tut.",
+    "Ekşit, ye: Balığı tepsideki yağdan spatulayla kaldır, tabağa al. {limon-suyu} limon suyunu gezdir, 2 dakika bekle. Üst filetoyu kaşıkla al, kılçığı kuyruktan çek."
+  ],
+  "puf": [
+    "Kalorisi levreğin iki katına yakındır, yağı faydalı yağdır. Yanındaki öğünü ona göre kur.",
+    "Tütsülenmiş uskumru bu tarif için değildir, o zaten pişmiştir.",
+    "Saklama: Eti kılçıktan ayır, kapaklı kapta dolapta 1–2 gün tut. Soğuk yemek için de uygundur."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında barbun",
+  "ozet": "Küçük balık, kısa süre.",
+  "sure": 27,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "barbun",
+      "miktar": 500
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: {barbun} barbunun pulunu ve içini balıkçıya aldır, başı kalsın. Eve gelince dolaba koy, aynı gün pişir.",
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortanın bir üstüne tak. Tepsiye pişirme kâğıdı ser.",
+    "Kurula: Evde temizlediysen soğuk suda bir kez durula. Kâğıt havluya yan yana diz, üstünü havluyla bastır. Derisi incedir, sürtme. Karın boşluğuna havlunun ucunu sokup oradaki suyu da al; kalan su balığı haşlar.",
+    "Yağla, tuzla: {zeytinyagi} zeytinyağını avucuna al, balıklara tek tek sür. {tuz:4} tuzu iki yüzüne serp. Yağsız yer kâğıda yapışır ve kırmızı derisi orada kalır. Ellerini köpüklü suyla yıka.",
+    "Fırınla: Tek sıra, aralıklı diz. 80–100 gramlık balık 11–13 dakikada pişer, çevirme. Derinin rengi koyulaşır, kuyruk çıtır olur, gözü beyazlar. Büyük ve küçük balık karışıksa küçükleri tepsinin önüne diz, 3 dakika erken al.",
+    "Piştiğini anla: En irisinin sırtını çatalla arala. Et bembeyaz, sulu ve yaprak yaprak olmalı (63 °C). Camsıysa 2 dakika daha tut. Küçük balık çabuk kurur, başından ayrılma.",
+    "Ye: Balıkları spatulayla kaldır, tabağa yan yana koy. Sırttan başlayıp eti iki yana aç, kılçığı baştan tutup çıkar."
+  ],
+  "puf": [
+    "Tekir barbunun küçüğüne benzer, kılçığı çoktur. Onu 8–9 dakika pişir.",
+    "Barbunun tadı incedir; ağır baharat onu bastırır, bu yüzden listede yok.",
+    "Saklama: Dolapta 1 gün durur ama kurur, pişirdiğin kadarını ye."
+  ]
+}

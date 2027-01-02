@@ -1,0 +1,38 @@
+{
+  "ad": "Fırında palamut",
+  "ozet": "Yağlı balık; kendi yağıyla kızarır.",
+  "sure": 32,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "palamut",
+      "miktar": 600
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 5
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı kestir: Balıkçıdan {palamut} palamudu temizletip 2–3 cm kalınlığında, kemikli halkalar hâlinde al. Eve gelince dolaba koy. Palamut çabuk bozulur, aldığın gün pişir.",
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortanın bir üstüne tak. Tepsiye pişirme kâğıdı ser. Yaklaşık 12 dakika sürer.",
+    "Kanını al: Halkaların ortasında, kılçığın dibinde koyu kan varsa nemli kâğıt havluyla sil. Kan kalırsa tadı ağırlaşır. Sonra her yanını kuru havluyla kurula; ıslak parça kızarmaz, kendi suyunda haşlanır.",
+    "Yağla, tuzla: {zeytinyagi} zeytinyağını parçaların iki yüzüne sür. Az yağ yeter, balık kendi yağını bırakır. {tuz:5} tuzu ve {karabiber:1} karabiberi serp. Ellerini köpüklü suyla yıka.",
+    "Fırınla: Parçaları aralarında iki parmak boşlukla diz; bitişik durursa bıraktıkları su buharlaşamaz. 15–18 dakika pişir, çevirme. Kenarları kahverengi olur, üstünde küçük yağ kabarcıkları görünür.",
+    "Piştiğini anla: Orta kılçığı çatalla oynat; etten ayrılıyorsa hazırdır. Et mor değil, açık kahverengi olmalı, yaprak yaprak ayrılmalı (63 °C). Mor yer varsa 3 dakika daha tut.",
+    "Ekşit, ye: 2 dakika beklet. {limon-suyu} limon suyunu sıcak balığa gezdir; yağlı tadı keser. Ortadaki yuvarlak kılçığı çatalla kaldır, çevresindeki eti dört parçaya ayır. Kenardaki ince kılçıkları yerken ayıkla."
+  ],
+  "puf": [
+    "Palamudun mevsimi sonbahardır. Kışın büyüyeni torik olur, eti daha kurudur; süreyi 2 dakika kısalt.",
+    "Açıkta, sıcakta bekleyen palamut alerjiye benzer kızarıklık yapabilir, pişirmek bunu gidermez. Buz üstünde duranı al, eve soğuk taşı.",
+    "Saklama: Kapaklı kapta dolapta 1–2 gün durur. Soğuğu, kılçığı ayrılınca salataya yakışır."
+  ]
+}

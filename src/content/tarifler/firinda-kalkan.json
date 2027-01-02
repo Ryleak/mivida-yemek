@@ -1,0 +1,38 @@
+{
+  "ad": "Fırında kalkan",
+  "ozet": "Kalın ve kılçığı az parçalar.",
+  "sure": 34,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "kalkan",
+      "miktar": 700
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı parçalat: {kalkan} kalkanı balıkçıda temizlet, derisindeki düğmeleri kazıt, 4 parçaya böldür. Eve gelince dolaba koy, pişireceğin an çıkar.",
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Düğmeleri yokla: Parmağını deride gezdir; sert, taş gibi düğme kaldıysa kaşığın ucuyla kaldır. Dişe zarar verir. Parçaları kâğıt havluyla her yanından kurula; su kalırsa tereyağı üstünde tutunmaz, akar.",
+    "Tuzla, yağla: {tuz:5} tuzu ve {karabiber:0.5} karabiberi iki yüzüne serp. Parçaları koyu derisi alta gelecek biçimde diz. {tereyagi} tereyağını parçaların üstüne paylaştır. Ellerini köpüklü suyla yıka.",
+    "Fırınla: 3 cm kalınlığındaki parça 16–19 dakikada pişer. 10. dakikada tepside eriyen tereyağını kaşıkla balığın üstüne gezdir; üstü kurumaz.",
+    "Piştiğini anla: Kılçığın yanını çatalla arala. Et bembeyaz ve mat olmalı, yaprak yaprak ayrılmalı (63 °C). Kılçığa yapışıksa 3 dakika daha tut.",
+    "Ekşit, ye: 3 dakika beklet. {limon-suyu} limon suyunu tepsideki tereyağıyla karıştır, balığın üstüne dök. Deriyi çatalla sıyırıp bırak. Eti orta kılçığın iki yanından kaşıkla kaldır; iri parçalar hâlinde gelir."
+  ],
+  "puf": [
+    "Kalkanın kemiği ağırdır; alınan kilonun yarısına yakını yenir. Kişi başı 350 gram bu yüzden.",
+    "Av yasağı ilkbahardadır. En iyi zamanı kış sonudur, balıkçıdan taze olanı sor.",
+    "Saklama: Eti kılçıktan ayır, kapaklı kapta dolapta 1–2 gün tut."
+  ]
+}

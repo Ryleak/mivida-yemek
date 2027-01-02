@@ -40,7 +40,8 @@ const tarifler = import.meta.glob<Tarif>('../content/tarifler/*.json', {
 const YASAK = /güzelce|göz kararı|gerektiği kadar|yeterince|afiyet olsun|biraz yağ|—/i;
 const KUMES = /^(tavuk-(?!baharati|bulyon)|hindi-(gogsu|but|kiyma)|butun-tavuk|donuk-tavuk)/;
 const KIYMA = /^(kiyma|yagsiz-kiyma|kuzu-kiyma|kofte-hazir|donuk-kofte)$/;
-const BALIK = /^(mezgit|somon|levrek|cipura|hamsi|hamsi-fileto|uskumru|alabalik|dil-baligi)$/;
+const BALIK =
+  /^(mezgit|somon|levrek|cipura|hamsi|hamsi-fileto|uskumru|alabalik|dil-baligi|palamut|lufer|istavrit|sardalya|barbun|kalkan)$/;
 
 function eksikleri(t: Tarif): string[] {
   const { adimlar, puf = [], malzemeler } = t;

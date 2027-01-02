@@ -1,0 +1,34 @@
+{
+  "ad": "Fırında sade levrek",
+  "ozet": "Yalnız balık, yağ ve tuz; bıçak istemez.",
+  "sure": 36,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "levrek",
+      "miktar": 700
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Balığı temizlet: Balıkçıdan {levrek} levreği iki balık olarak al; pulunu, içini ve solungacını aldır. Eve gelince dolaba koy, fırın ısınana kadar orada dursun. Tuzlayıp bekletmek gerekmez.",
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakika sürer. Tepsiye pişirme kâğıdı ser.",
+    "Kurula: Balığı yıkama. Karnında kan kaldıysa nemli kâğıt havluyla sil. Sonra dışını ve karın boşluğunu kuru havluyla kurula; ıslak deri kızarmaz, kâğıda yapışır.",
+    "Yağla, tuzla: {zeytinyagi} zeytinyağını iki balığın derisine elinle sür. {tuz:5} tuzu ve {karabiber:0.5} karabiberi içine ve dışına paylaştır. Ellerini sıcak, köpüklü suyla yıka.",
+    "Fırınla: Balıkları kâğıda aralıklı yatır. 350 gramlık balık orta rafta 20–22 dakikada pişer, çevirme. Derisi gerilir, gözü bembeyaz olur.",
+    "Piştiğini anla: Sırt yüzgecini çek; direnmeden çıkıyorsa hazırdır. Sırtın kalın yerini çatalla arala, et mat beyaz olmalı ve yaprak yaprak ayrılmalı (63 °C). Kılçık dibi camsıysa 3 dakika daha tut.",
+    "Aç, ye: 3 dakika beklet. Deriyi çatalla sıyır, üst filetoyu kaşıkla kaldır. Kılçığı kuyruktan tutup başa doğru çek, alttaki fileto tek parça kalır."
+  ],
+  "puf": [
+    "Levreğin eti yağsızdır, geç çıkarırsan kurur. 18. dakikada bir kez bak.",
+    "Tek ve büyük balık aldıysan 600 gram için 28, 800 gram için 33 dakika hesapla.",
+    "Saklama: Artan eti kılçıktan ayır, kapaklı kapta dolapta 1–2 gün tut."
+  ]
+}
