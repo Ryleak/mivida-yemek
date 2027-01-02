@@ -1,0 +1,48 @@
+{
+  "ad": "Muzlu fıstık ezmeli yulaf tostu",
+  "ozet": "Tatlı tost; antrenmandan önce iyi gider.",
+  "sure": 14,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "muz",
+      "miktar": 80
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 16
+    }
+  ],
+  "adimlar": [
+    "Harcı karıştır: Bir kâsede {yumurta} yumurtayı ve {yogurt} yoğurdu çatalla çırp. {yulaf} yulafı ve {tarcin} tarçını ekle, 1 dakika karıştır. 3 dakika beklet; yulaf ıslanınca harç toparlanır. Elini sabunla yıka.",
+    "Makineyi ısıt: Tost makinesini orta ısıda, kapağı kapalı çalıştır. Tarçın yüksek ısıda yanar ve acılaşır. Tost makinen yoksa 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "Kâğıtta aç: Pişirme kâğıdını ortadan katla, harcı arasına koy. Elinle bastırarak 15 x 22 cm'lik, 3–4 milim kalınlığında dikdörtgen yap. Köşeleri de doldur; incelen köşe önce yanar.",
+    "Pişir: Kâğıdı açmadan makineye koy, kapağı bastır, 5 dakika pişir. Tavada yüzü 3 dakika tut, üstüne ağır bir kapak koy. Mis gibi tarçın kokar, yüzü kızarır; ortasında akan yumurta kalmamalı (71 °C).",
+    "Sür: Kâğıdı aç. {fistik-ezmesi} fıstık ezmesini sıcak tabanın tamamına yay. Sıcaklık ezmeyi yumuşatır, kaşıkla kolayca sürülür. Kenarda 1 cm boş bırak, katlayınca taşar.",
+    "Muzu koy: {muz} muzu soy, elinle koparıp tabanın bir yarısına diz. Çatalla hafifçe bastır, yuvarlanmasın. Kâğıttan tutup öteki yarıyı üstüne kapat.",
+    "Kes ve ye: Elinle 10 saniye bastır, ortadan kes. Sıcakken ye; muz ılınır, fıstık ezmesi akar."
+  ],
+  "puf": [
+    "Kabuğu benekli muz şeker ihtiyacını karşılar, ayrıca bal gerekmez.",
+    "Daha çok protein istersen yanına bir kâse yoğurt al. Harca protein tozu katma, taban kuruyup kırılır.",
+    "Saklama: Taban dolapta 2 gün durur. Muzu yerken koy, bekleyince kararır ve sulanır."
+  ]
+}

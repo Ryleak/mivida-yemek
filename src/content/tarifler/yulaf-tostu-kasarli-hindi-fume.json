@@ -1,0 +1,44 @@
+{
+  "ad": "Kaşarlı hindi fümeli yulaf tostu",
+  "ozet": "Kaşar erir, tostu kendi yapıştırır.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    },
+    {
+      "urun": "hindi-fume",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Harcı çırp: {yumurta} yumurtayı bir kâseye kır, {yogurt} yoğurtla 20 saniye çırp. {yulaf} yulafı ve {karabiber:0.5} karabiberi ekle. Kaşıktan düşmeyen, yapışkan bir harç olur. Tuz gerekmez, kaşar ve füme yeter. 3 dakika bekletip elini yıka.",
+    "Makineyi ısıt: Tost makinesini orta-yüksek ısıda, kapağı kapalı ısıt; ışığı sönünce hazırdır. Tost makinen yoksa 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "Yay: Harcı katlanmış pişirme kâğıdının arasına koy. Üstünden bir bardağı yuvarlayarak 3–4 milim kalınlığında, 15 x 22 cm'lik dikdörtgen yap. Kenarlarını kâğıdın üstünden parmağınla düzelt.",
+    "Tabanı pişir: Kâğıtla birlikte makineye koy, kapağı bastır, 4 dakika pişir. Tavada yüzü 3 dakika tut, üstüne ağır bir kapak koy. Yüzü altın rengi, ortası bastırınca sert olmalı; akan yumurta kalmamalı (71 °C).",
+    "Doldur: Kâğıdı aç. {kasar} kaşarın yarısını elinle koparıp tabanın bir yarısına yay. {hindi-fume} hindi fümeyi dolaptan çıkar, üstüne kat kat koy. Kalan kaşarı en üste ekle; iki yandan eriyen kaşar tostu tutar.",
+    "Katla, erit: Boş yarıyı üstüne kapat. Makineye geri koy, kapağı hafifçe indir, 2 dakika daha tut. Kaşar kenardan sızmaya başlayınca, füme de dumanı tütecek kadar ısınınca (74 °C) al.",
+    "Dinlendir, ye: Tahtada 1 dakika beklet, kaşar tutunsun. Ortadan kes. Hemen kesersen içi yandan akar."
+  ],
+  "puf": [
+    "Katlarken taban çatladıysa üzülme; kaşar eriyince iki parçayı yapıştırır.",
+    "Kapağı ikinci seferde sert bastırma, kaşar plakaya akar ve yanar.",
+    "Saklama: Dolapta 1 gün durur. Makinede 3 dakikada yeniden çıtırlaşır, mikrodalgada yumuşar."
+  ]
+}

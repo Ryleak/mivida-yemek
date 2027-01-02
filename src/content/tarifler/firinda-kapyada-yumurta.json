@@ -1,0 +1,36 @@
+{
+  "ad": "Fırında kapya içinde yumurta",
+  "ozet": "Biber kayık olur, içinde yumurta pişer.",
+  "sure": 30,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "kapya-biber",
+      "miktar": 180
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "kasar",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Biberi aç: {kapya-biber} kapya biberi yıka, kurula. İki iri biber demektir. Her birinin üst yüzünü boydan boya kesip kapak gibi çıkar, çekirdeğini kaşıkla al. Uçlarını kesme; kayık su tutmalı, yumurta akmasın. Kesilen kapakları da tepsiye koy.",
+    "Önden pişir: Biberleri açık yüzü üstte tepsiye diz. Devrilen olursa altına buruşturulmuş kâğıt koy. 8 dakika tek başına pişir; biber yumurtadan geç yumuşar, önden girmezse diri kalır.",
+    "Yumurtayı kır: Tepsiyi çıkar. Biberin içinde biriken suyu kâğıt havluyla al. {yumurta} yumurtayı önce bir fincana, oradan birer birer biberlere boşalt. {tuz:1} tuz ve {karabiber:0.5} karabiber serp. Elini sabunla yıka.",
+    "Yumurtayı pişir: Orta rafta 9–10 dakika tut. Beyazı tamamen matlaşsın, sarısı sallayınca az titresin. Sarısını da katı seviyorsan 3 dakika daha bekle.",
+    "Kaşarı erit: {kasar} kaşarı elinle koparıp üstlerine dağıt. 3–4 dakika daha fırınla, kaşar eriyip kabarsın. Yumurta fırından çıkınca da pişmeyi sürdürür, sarısı akışkan kalsın istersen hemen al.",
+    "Dinlendir, ye: 2 dakika beklet, biberin içi çok sıcaktır. Geniş spatulayla tabağa al, kızaran kapaklarıyla birlikte ye."
+  ],
+  "puf": [
+    "Kısa ve geniş kapya seç. İnce uzun biberde yumurta kenardan taşar.",
+    "Yumurtanın hepsi sığmazsa beyazının birazını fincanda bırak; zorlarsan tepsiye akar.",
+    "Saklama: Dolapta 1 gün durur. Isıtınca yumurtanın sarısı katılaşır, tadı bozulmaz."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "ad": "Brokoli gnocchi",
+  "ozet": "Hamuru brokoliden; tavada tereyağıyla kızarır.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tencere",
+  "malzemeler": [
+    {
+      "urun": "brokoli",
+      "miktar": 300
+    },
+    {
+      "urun": "un",
+      "miktar": 110
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "parmesan",
+      "miktar": 30
+    },
+    {
+      "urun": "tereyagi",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Brokoliyi haşla: {brokoli} brokoliyi yıka, küçük çiçeklere ayır, sapını soyup 1 cm'lik küp doğra. Geniş tencerede {su:2000} suyu {tuz:12} tuzla kaynat, brokoliyi 8 dakika haşla. Çatalla ezilecek kadar yumuşamalı. Suyu dökme, gnocchi de orada pişecek.",
+    "Suyunu al: Brokoliyi kevgirle çıkar, süzgeçte 5 dakika buharını atsın. Sonra temiz bir beze sarıp iyice sık. En önemli iş budur; ıslak brokoli daha çok un ister, gnocchi sertleşir.",
+    "Ez: Brokoliyi çatalla ya da robotta 15 saniyede püre yap. {parmesan:15} parmesanı, {yumurta} yumurtayı ve {karabiber:0.5} karabiberi ekleyip karıştır. Elini sabunla yıka.",
+    "Hamuru topla: {un:90} unu iki seferde kat, elinle yalnız toparlanana kadar yoğur. Hamur yumuşak ve hafif yapışkan kalmalı. Uzun yoğurursan lastik gibi olur.",
+    "Şekil ver: Tezgâha {un:20} unu serp. Hamuru dörde böl, parmak kalınlığında çubuk yap, 2 cm'lik parçalara kes. Parçalar birbirine değmesin, yapışır.",
+    "Haşla: Aynı suyu hafif kaynamaya getir. Gnocchiyi iki seferde at, dibe yapışmasın diye bir kez karıştır. Su yüzüne çıkınca 1 dakika daha bekle, kevgirle al. Birini kes; ortasında çiğ un görünmemeli (71 °C).",
+    "Kızart: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt, {tereyagi} tereyağını koy. Köpürünce gnocchiyi tek sıra yay, 2–3 dakika oynatma, çevirip 1 dakika daha tut. {parmesan:15} parmesanı serp, hemen ye."
+  ],
+  "puf": [
+    "İlk parçayı tek başına haşlayıp dene. Dağılıyorsa hamura bir kaşık un daha kat.",
+    "Donuk brokoli de olur ama daha çok su bırakır; iki kez sık.",
+    "Saklama: Haşlanmamış gnocchiyi unlu tepside dondur, poşetle, 1 ay tut. Çözdürmeden kaynar suya at."
+  ]
+}

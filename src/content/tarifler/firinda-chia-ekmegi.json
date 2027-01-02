@@ -1,0 +1,33 @@
+{
+  "ad": "İki malzemeli chia ekmeği",
+  "ozet": "Yumurta beyazı ve chia; un yok.",
+  "sure": 50,
+  "porsiyon": 4,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yumurta-beyazi",
+      "miktar": 264
+    },
+    {
+      "urun": "chia",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Karıştır: Geniş bir kâseye {yumurta-beyazi} yumurta beyazını koy. {chia} chiayı serpe serpe ekle, {tuz:3} tuzu at, çatalla 1 dakika karıştır. Chiayı birden dökersen dibe çöker ve topaklanır. Çırpıp köpürtme, kabarcık yerleri delik kalır.",
+    "Beklet: 10 dakika tezgâhta dursun, 5. dakikada bir kez daha karıştır. Chia suyu çekip jel yapar. Harç kaşıktan ağır ağır düşmeli; su gibi akıyorsa 5 dakika daha bekle. Elini sabunla yıka.",
+    "Fırını ısıt: Bu sırada fırını alt-üst ayarda 165 dereceye getir (fanlıda 150), rafı ortaya tak. Yüksek ısı yumurta beyazını lastik gibi yapar, dereceyi artırma.",
+    "Yay: Tepsiye pişirme kâğıdı ser. Harcı ortasına dök, kaşığın sırtıyla 20 x 25 cm'lik, 1 cm kalınlığında dikdörtgen yap. Kalınlığı eşit olsun; ince kenar kurur, kalın orta ıslak kalır.",
+    "Pişir: Orta rafta 28–30 dakika pişir. Kenarı kâğıttan ayrılır, yüzü matlaşır. Çok kızarmaz, rengi açık kalır; renge bakıp uzatma.",
+    "Piştiğini anla: Ortasına parmağınla bastır, geri yaylanmalı. Kürdan batır, kuru çıkmalı; ıslak harç bulaşıyorsa 4 dakika daha tut (71 °C).",
+    "Soğut, böl: Kâğıdıyla tel ızgaraya al, 5 dakika soğut. Sıcakken bölersen yapışır. Kâğıdı soy, dört eşit parçaya ayır. Tost makinesinde 2 dakika kızarırsa kabuğu çıtır olur."
+  ],
+  "puf": [
+    "Chianın lifi çoktur. Alışık değilsen ilk gün bir parçayla başla ve yanında bol su iç.",
+    "Kutu yumurta beyazı da olur, ölçüsü aynıdır. Tadı sadedir; tuzu eksiltme.",
+    "Saklama: Aralarına kâğıt koyup dolapta 2 gün, dondurucuda 1 ay tut. Donuğu doğrudan tost makinesine koy."
+  ]
+}

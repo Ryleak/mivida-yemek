@@ -1,0 +1,48 @@
+{
+  "ad": "Cevizli karnabahar pilavı",
+  "ozet": "Pirinç yerine karnabahar; 15 dakikada.",
+  "sure": 18,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "karnabahar",
+      "miktar": 400
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 20
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 10
+    },
+    {
+      "urun": "maydanoz",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Karnabaharı ufala: {karnabahar} karnabaharı yıka, kâğıt havluyla iyice kurula; ıslak karnabahar lapa olur. Çiçeklere ayır, rendenin iri yüzünde ya da robotta 5–6 kısa basışla bulgur iriliğine getir. Fazla çekersen püreye döner.",
+    "Soğanı ve cevizi hazırla: {sogan} soğanı yarım santimden küçük küpler doğra. {ceviz} cevizi elinle iri kır. {maydanoz} maydanozu yıka, kurula, ince kıy.",
+    "Cevizi kavur: 28 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt. Cevizi yağsız koy, 2 dakika sallayarak kokusu çıkana kadar kavur. Tabağa al; tavada kalırsa yanar ve acılaşır.",
+    "Soğanı çevir: Aynı tavaya {zeytinyagi} zeytinyağını ve soğanı koy. 4 dakika, kenarları şeffaflaşana kadar karıştır. Kızarmasın, karnabaharın rengi açık kalsın.",
+    "Karnabaharı pişir: Ateşi orta-yükseğe aç, karnabaharı ekle, tavaya ince yay. Kapağı kapatma, 5–6 dakika, dakikada bir karıştırarak çevir. Taneler yumuşamalı ama dişe gelmeli; buhar azalınca olmuştur.",
+    "Tatlandır: Ocağı kapat. {limon-suyu} limon suyunu, {tuz:3} tuzu ve {karabiber:0.5} karabiberi ekleyip karıştır. Tuzu baştan koyarsan karnabahar suyunu salar.",
+    "Tabağa al: Cevizi ve maydanozu kat, bir kez çevir. Hemen ye. Suluysa kapağı açık tavada 1 dakika daha yüksek ateşte tut."
+  ],
+  "puf": [
+    "En sık hata kapağı kapatmaktır. Buhar içeride kalır, pilav püreye döner.",
+    "Karnabaharın kalın sapını da rendele; tadı aynıdır, atma.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Tavada kapağı açık ısıt."
+  ]
+}

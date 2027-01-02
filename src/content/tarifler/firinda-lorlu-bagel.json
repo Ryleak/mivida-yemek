@@ -1,0 +1,48 @@
+{
+  "ad": "Lorlu bagel",
+  "ozet": "Mayasız; hamuru lor ve süzme yoğurttan.",
+  "sure": 50,
+  "porsiyon": 4,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "un",
+      "miktar": 150
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 8
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "susam",
+      "miktar": 9
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya tak. 10 dakikaya yakın sürer, hamur bu arada hazırlanır. Tepsiye pişirme kâğıdı ser.",
+    "Loru ez: {lor} lorun suyunu süzgeçte bastırıp akıt. Geniş bir kâsede {suzme-yogurt} süzme yoğurtla çatalla 1 dakika ez. Ne kadar pürüzsüz olursa içi o kadar yumuşak çıkar.",
+    "Hamuru topla: {un} unu, {kabartma-tozu} kabartma tozunu ve {tuz:3} tuzu ekle. Önce çatalla, sonra elinle 1–2 dakika yoğur. Hamur kâseden ayrılsın, ele hafif yapışsın. Uzun yoğurma; mayasız hamur sertleşir.",
+    "Şekil ver: Hamuru dörde böl, hafif ıslak elinle yuvarla. Parmağınla ortasını del, deliği 3 cm olana kadar çevirerek aç. Pişerken kabarıp daralır, küçük delik kapanır.",
+    "Sür: {yumurta} yumurtayı bir fincanda çırp, hepsini bagellerin üstüne ve yanına iki kat sür. {susam} susamı serp. Elini ve tezgâhı sabunlu suyla yıka.",
+    "Pişir: Orta rafta 24–27 dakika pişir. Üstü koyu altın rengi olmalı, altına vurunca tok değil boş ses gelmeli. Solgunsa 3 dakika daha tut.",
+    "Soğut, aç: Tel ızgarada 10 dakika soğut. Sıcakken kesersen içi hamur gibi kalır. Tırtıklı bıçakla enine ikiye aç, içine ne istersen koy."
+  ],
+  "puf": [
+    "Hamur çok yapışıyorsa lorun suyu kalmıştır. Un eklemek yerine elini ıslat ya da 5 dakika beklet.",
+    "Kahvaltılık yapacaksan iki katını pişir, birazını dondur.",
+    "Saklama: Poşette dolapta 2 gün, dondurucuda 1 ay durur. Tost makinesinde 2–3 dakika ısıt."
+  ]
+}

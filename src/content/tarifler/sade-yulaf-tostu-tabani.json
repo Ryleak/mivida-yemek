@@ -1,0 +1,36 @@
+{
+  "ad": "Sade yulaf tostu ekmeği",
+  "ozet": "Üç malzeme; içine ne istersen onu koy.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Harcı karıştır: Bir kâseye {yulaf} yulafı koy. {yogurt} yoğurdu, {yumurta} yumurtayı ve {tuz:1} tuzu ekle, çatalla 1 dakika karıştır. Kuru yulaf görünmemeli, harç kaşığa yapışmalı. Yumurtaya değen elini sabunla yıka.",
+    "Beklet ve makineyi ısıt: Harç 3 dakika tezgâhta dursun; yulaf suyu çeker, daha kolay yayılır. Bu sırada tost makinesini orta-yüksek ısıda, kapağı kapalı ısıt. Tost makinen yoksa 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "Kâğıtta aç: 50 cm uzunluğunda pişirme kâğıdını ortadan katla, harcı arasına koy. Üstünden elinle bastırarak ortadan kenara doğru it. 15 x 22 cm'lik, 3–4 milim kalınlığında bir dikdörtgen olsun. Kenarı kâğıdın üstünden parmağınla düzelt.",
+    "Bastırarak pişir: Kâğıtla birlikte makineye koy, kapağı bastır, 4–5 dakika pişir. İlk 3 dakika açma, ikiye ayrılır. Yandan çıkan buhar azalınca bak. Tavada pişiriyorsan üstüne ağır bir kapak koy, yüzü 3 dakika tut.",
+    "Piştiğini anla: İki yüzü altın kahverengi, üstünde koyu çizgiler olmalı. Ortasına bastır; yumuşak ve ıslaksa 1 dakika daha pişir. İçinde akışkan yumurta kalmamalı (71 °C). Kâğıt kendiliğinden ayrılıyorsa hazırdır.",
+    "Katla: Kâğıdı aç, tabanı sıcakken ortadan katla. Soğuyunca sertleşir ve katlarken kırılır. Doldurmayacaksan düz bırak, tel ızgarada 2 dakika tut; altı terlemez, çıtır kalır."
+  ],
+  "puf": [
+    "Elinle yayılmıyorsa harç kurudur. Bir kaşık su ekle, 2 dakika daha beklet.",
+    "Kâğıt şart; harç doğrudan plakaya sürülürse dişlerin arasına yapışır ve çıkmaz.",
+    "Saklama: Soğuyunca aralarına kâğıt koyup dolapta 2 gün, dondurucuda 1 ay tut. Makinede 1–2 dakika ısıt."
+  ]
+}

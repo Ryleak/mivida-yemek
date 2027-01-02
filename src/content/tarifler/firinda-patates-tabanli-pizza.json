@@ -1,0 +1,48 @@
+{
+  "ad": "Patates tabanlı pizza",
+  "ozet": "Hamur yerine patates; üstünde sucuk ve kaşar.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "patates",
+      "miktar": 400
+    },
+    {
+      "urun": "zeytinyagi",
+      "miktar": 10
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 60
+    },
+    {
+      "urun": "sucuk",
+      "miktar": 50
+    },
+    {
+      "urun": "kasar",
+      "miktar": 80
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 210 dereceye getir (fanlıda 190), rafı ortanın bir altına tak; taban alttan kızarsın. Tepsiye pişirme kâğıdı ser.",
+    "Patatesi dilimle: {patates} patatesi soy, 2–3 milimlik yuvarlak dilimle. Rendenin dilim yüzü işini kolaylaştırır. Kâğıt havluya yayıp iki yüzünü kurula; ıslak dilim birbirine tutunmaz, haşlanır.",
+    "Tabanı diz: Bir kâsede patatesi {zeytinyagi} zeytinyağı, {tuz:2} tuz ve {karabiber:0.5} karabiberle harmanla. Tepside 26 cm'lik yuvarlak olacak biçimde, her dilim öncekinin yarısını örtsün diye diz. Boşluk kalmasın.",
+    "Önden pişir: 22–25 dakika tek başına pişir. Kenarlar kahverengileşip kıvrılmalı, ortasına çatal direnmeden girmeli. Çiğ patatesin üstüne sos koyarsan bir daha kızarmaz.",
+    "Üstünü hazırla: Bu sırada {sucuk} sucuğun zarını soy, 2 milimlik dilimle. {kasar} kaşarı iri rendele.",
+    "Kur: Tepsiyi çıkar. {domates-sosu} domates sosunu ince yay, kaşarı dağıt; kaşar eriyince dilimleri birbirine yapıştırır. Sucuğu en üste diz, {kekik} kekiği serp.",
+    "Erit ve ye: 8–10 dakika daha pişir. Kaşar kabarıp yer yer kızarmalı, sucuğun kenarı kıvrılıp yağını bırakmalı (71 °C). 3 dakika beklet, taban tutunsun. Makasla dörde böl, spatulayla kaldır."
+  ],
+  "puf": [
+    "Kalın dilim çiğ kalır, çok ince olan yanar. 2–3 milim en doğrusu.",
+    "Sucuk tuzludur, patatese fazla tuz atma.",
+    "Saklama: Dolapta 1 gün durur. Tavada kapağı kapalı ısıt; mikrodalgada tabanı yumuşar."
+  ]
+}

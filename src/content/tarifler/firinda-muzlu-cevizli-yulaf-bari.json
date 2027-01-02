@@ -1,0 +1,48 @@
+{
+  "ad": "Muzlu cevizli yulaf barı",
+  "ozet": "Tadı muzdan ve az baldan; çantada taşınır.",
+  "sure": 50,
+  "porsiyon": 6,
+  "ogun": "atistirmalik",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 120
+    },
+    {
+      "urun": "muz",
+      "miktar": 240
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 40
+    },
+    {
+      "urun": "yer-fistigi",
+      "miktar": 40
+    },
+    {
+      "urun": "bal",
+      "miktar": 20
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 175 dereceye getir (fanlıda 155), rafı ortaya tak. 20 x 20 cm'lik kalıba pişirme kâğıdını kenarlarından taşacak biçimde ser; barı sonra kâğıttan tutup çıkaracaksın.",
+    "Muzu ez: {muz} muzu soy, geniş bir kâsede çatalla püre yap. Kabuğu iyice beneklenmiş muz kullan; barı hem tatlandırır hem tutar. {bal} balı ve {tarcin} tarçını kat.",
+    "Kuru yemişi kır: {ceviz} cevizi ve {yer-fistigi} yer fıstığını poşete koy, bardağın dibiyle bastırıp iri kır. Yer fıstığı tuzluysa kâğıt havluyla sil.",
+    "Karıştır: {yulaf} yulafı ve kuru yemişi püreye ekle, kaşıkla 1 dakika çevir. Kuru yulaf kalmamalı. 5 dakika beklet; yulaf muzun suyunu çeker, bar dağılmaz.",
+    "Bastır: Karışımı kalıba dök, ıslak kaşığın sırtıyla sıkıca bastır. 1,5 cm kalınlığında, her yeri eşit olsun. Gevşek kalan yer kesilirken ufalanır. Kaşık yapışıyorsa yeniden ıslat.",
+    "Pişir: Orta rafta 22–25 dakika pişir. Üstü mat, kenarları altın rengi olmalı. Ortası parmağına yapışıyorsa 3 dakika daha tut.",
+    "Soğut, kes: Kalıpta 10 dakika, kâğıdından tutup çıkarınca ızgarada 5 dakika beklet. Sıcakken yumuşaktır, soğuyunca toparlanır. Keskin bıçakla altıya böl."
+  ],
+  "puf": [
+    "Bar dağılıyorsa ya muz azdır ya da iyi bastırılmamıştır. Dolapta 1 saat bekletince daha sıkı olur.",
+    "Muzun ölçüsünü artırma; fazla muz barın içini ıslak bırakır.",
+    "Saklama: Kapaklı kapta dolapta 5 gün, tek tek sarılı dondurucuda 1 ay durur."
+  ]
+}

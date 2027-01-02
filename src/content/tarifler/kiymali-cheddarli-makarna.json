@@ -1,0 +1,48 @@
+{
+  "ad": "Kıymalı cheddarlı makarna",
+  "ozet": "Krema yok; sosu süt ve cheddar.",
+  "sure": 28,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "makarna",
+      "miktar": 160
+    },
+    {
+      "urun": "yagsiz-kiyma",
+      "miktar": 250
+    },
+    {
+      "urun": "sogan",
+      "miktar": 60
+    },
+    {
+      "urun": "sut",
+      "miktar": 200
+    },
+    {
+      "urun": "un",
+      "miktar": 9
+    },
+    {
+      "urun": "cheddar",
+      "miktar": 60
+    }
+  ],
+  "adimlar": [
+    "Suyu koy: Geniş tencerede {su:1600} suyu kaynat, {tuz:12} tuzu at. Su kaynarken sosa başla. {sogan} soğanı yarım santimden küçük küpler doğra.",
+    "Kıymayı kavur: 28 cm'lik yapışmaz tavayı orta-yüksek ateşte 2 dakika ısıt. {yagsiz-kiyma} kıymayı dolaptan çıkarıp yağsız koy. 2 dakika oynatma, sonra ufalayarak 4–5 dakika kavur. Suyunu çekmeli, pembe yer kalmamalı (71 °C).",
+    "Soğanı kat: Ateşi ortaya indir, soğanı ve {karabiber:1} karabiberi ekle. 4 dakika, soğan şeffaflaşana kadar karıştır. Dipteki kahverengi tortuyu kazı, sosa rengini o verir.",
+    "Makarnayı haşla: {makarna} makarnayı kaynayan suya at, ilk dakikada iki kez karıştır. Paketteki süreden 1 dakika erken al. Süzmeden önce yarım su bardağı suyunu ayır.",
+    "Sosu yap: {un} unu kıymanın üstüne serp, 1 dakika çevir; çiğ kokusu gider. {sut} sütü üç seferde dök, her seferinde karıştır. 2–3 dakikada koyulaşır, kaşığın arkasını kaplar.",
+    "Peyniri erit: Ateşi kıs. {cheddar} cheddarı elinle koparıp at, 1 dakika karıştır. Sos kaynamasın; kaynayan sosta cheddar topaklanıp yağını bırakır.",
+    "Birleştir: Makarnayı sosa ekle, 1 dakika çevir. Koyuysa ayırdığın sudan 2–3 kaşık kat. Tadına bak, tuzu cheddardan ve makarna suyundan gelir. Hemen ye; bekledikçe sıkılaşır."
+  ],
+  "puf": [
+    "Dilim cheddar yerine kalıp al. Dilimlerde su ve kıvam verici çoktur, sos sakız gibi olur.",
+    "Sos topaklandıysa ateşten al, 2 kaşık sıcak makarna suyuyla hızla çırp.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. Bir kaşık sütle kısık ateşte ısıt."
+  ]
+}

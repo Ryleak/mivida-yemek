@@ -1,0 +1,47 @@
+{
+  "ad": "Mangolu yoğurtlu parfe",
+  "ozet": "Kat kat: çıtır bisküvi, mangolu krema, meyve sosu.",
+  "sure": 20,
+  "porsiyon": 2,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "biskuvi",
+      "miktar": 40
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 300
+    },
+    {
+      "urun": "labne",
+      "miktar": 60
+    },
+    {
+      "urun": "mango",
+      "miktar": 0.5
+    },
+    {
+      "urun": "chia",
+      "miktar": 10
+    },
+    {
+      "urun": "donuk-orman-meyvesi",
+      "miktar": 100
+    }
+  ],
+  "adimlar": [
+    "Sosu yap: {donuk-orman-meyvesi} donuk orman meyvesini küçük bir kâsede, mikrodalgada yüksek ayarda 2 dakika, fokurdayana kadar ısıt. Çatalla ez, dolaba koy. Mikrodalgan yoksa küçük tencerede orta ateşte 4 dakika kaynat.",
+    "Mangoyu püre yap: {mango} mangoyu çekirdeğinin yanından kes, etini kaşıkla çıkar. Çatalla ez ya da blenderda 15 saniye çek. Sert mango ezilmez; bastırınca yumuşak olanı seç.",
+    "Kremayı çırp: {labne} labneyi geniş bir kâsede çatalla aç. {suzme-yogurt} süzme yoğurdu dolaptan çıkar, ekle, 1 dakika çırp. Mango püresini ve {chia} chiayı kat, rengi eşit olana kadar karıştır.",
+    "Beklet: Kremayı dolapta 10 dakika tut. Chia suyu çeker, krema koyulaşır ve katlar birbirine karışmaz. 5. dakikada bir kez çevir, chia dipte toplanmasın.",
+    "Bisküviyi kavur: {biskuvi} bisküviyi poşette bardağın dibiyle iri kum gibi ez. Küçük tavada kısık ateşte 2 dakika sallayarak kavur, kokusu çıksın. Rengi dönmeden al, 2 dakika soğut; sıcak bisküvi kremayı eritir.",
+    "Kat kat kur: İki bardağın dibine bisküvinin yarısını bölüştür. Üstüne kremanın yarısını koy, sonra kalan bisküviyi ve kremayı sırala. En üste soğuyan meyve sosunu dök, hemen ye."
+  ],
+  "puf": [
+    "Bisküvi bekledikçe yumuşar. Misafire hazırlıyorsan onu son anda koy.",
+    "Mango lifliyse püreyi süzgeçten geçir, yoksa kremada iplik gibi kalır.",
+    "Saklama: Krema ve sos ayrı kaplarda dolapta 1 gün durur."
+  ]
+}

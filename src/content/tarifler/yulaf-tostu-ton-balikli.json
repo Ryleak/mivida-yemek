@@ -1,0 +1,48 @@
+{
+  "ad": "Ton balıklı yulaf tostu",
+  "ozet": "Protein deposu; ekmeksiz ton balıklı tost.",
+  "sure": 16,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "ton-baligi",
+      "miktar": 80
+    },
+    {
+      "urun": "lor",
+      "miktar": 40
+    },
+    {
+      "urun": "domates",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Tonu süz: {ton-baligi} ton balığını süzgece al, kaşıkla bastırıp suyunu çıkar. Kâğıt havluya boşalt, bir kez daha bastır. Islak ton tostun içinde su bırakır ve taban dağılır.",
+    "Harcı karıştır: Bir kâsede {yulaf} yulafı, {yogurt} yoğurdu ve {yumurta} yumurtayı 1 dakika karıştır. Kuru yulaf kalmasın. {tuz:0.5} tuz yeter; ton zaten tuzludur. 3 dakika beklet, elini sabunla yıka.",
+    "Makineyi ısıt: Harç beklerken tost makinesini orta-yüksek ısıda çalıştır. Tost makinen yoksa 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "İncelt ve pişir: Harcı katlanmış pişirme kâğıdının arasında 3–4 milim kalınlığında, 15 x 22 cm'lik dikdörtgen yap. Kâğıtla makineye koy, kapağı bastırıp 4–5 dakika pişir. Tavada yüzü 3 dakika tut. Altın rengi olmalı, akışkan yumurta kalmamalı (71 °C).",
+    "İçini hazırla: {lor} loru ton balığıyla ve {karabiber:0.5} karabiberle çatalda ez; lor, kuru tonu bağlar. {domates} domatesi yarım santimlik dilimle, kâğıt havluyla kurula.",
+    "Doldur, katla: Karışımı sıcak tabanın bir yarısına kenardan 1 cm içeride kalacak biçimde yay. Domatesi üstüne diz. Kâğıdı kaldırarak boş yarıyı kapat.",
+    "Isıt ve ye: Makineye 1–2 dakika daha koy, içi ılınsın. Ortadan kes, sıcakken ye. Domates çok sıcak kalır, ilk lokmada dikkat et."
+  ],
+  "puf": [
+    "Suda ton daha az kalorilidir. Yağlı ton aldıysan yağını iyi süz, tuzunu da tat.",
+    "Aynı iç, taban yerine domates çanağında da olur; yulafı yemediğin gün öyle yap.",
+    "Saklama: Ton balıklı iç kapaklı kapta dolapta 1 gün durur. Tostu yiyeceğin zaman kur."
+  ]
+}

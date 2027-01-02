@@ -1,0 +1,49 @@
+{
+  "ad": "Lor tabanlı pizza",
+  "ozet": "Hamur yok; tabanı lor ve yumurta.",
+  "sure": 42,
+  "porsiyon": 1,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "irmik",
+      "miktar": 12
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 45
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 50
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. 10–12 dakika sürer. Tepsiye pişirme kâğıdı ser; lor kâğıtsız tepsiye yapışır.",
+    "Loru süz: {lor} loru dolaptan çıkar, süzgeçte kaşıkla bastırıp suyunu akıt. Islak lor tabanı gevşetir. Bir kâsede çatalla 30 saniye ez, iri topak kalmasın.",
+    "Hamuru kur: {yumurta} yumurtayı, {irmik} irmiği ve {tuz:0.5} tuzu ekle, 1 dakika karıştır. 5 dakika beklet; irmik suyu çeker ve hamur yayılacak koyuluğa gelir. Yumurtaya değen elini sabunla yıka.",
+    "Yay: Hamuru kâğıda koy, ıslak kaşığın sırtıyla 20 cm'lik, yarım santim kalınlığında yuvarlak yap. Kenarı ortadan ince olmasın, önce orası yanar.",
+    "Tabanı pişir: Orta rafta 15 dakika pişir, üstü matlaşıp kenarı sararsın. Tepsiyi çıkar, ikinci bir kâğıdı üstüne koyup tabanı ters çevir, eski kâğıdı yavaşça soy. 5 dakika daha pişir; alt yüz de kurusun.",
+    "Üstünü koy: {domates-sosu} domates sosunu kenardan 1 cm içeride kalacak biçimde ince yay. {mozzarella} mozzarellayı elinle koparıp dağıt, {kekik} kekiği serp. Sosu çok koyma, taban ıslanır.",
+    "Erit ve ye: 5–6 dakika daha fırınla. Mozzarella eriyip yer yer kızarmalı, tabanın ortası bastırınca sert olmalı; akışkan yumurta kalmamalı (71 °C). 2 dakika beklet, taban tutunsun. Dörde böl, elinle ye."
+  ],
+  "puf": [
+    "Taban çevirirken kırılıyorsa erken çevirmişsindir. 3 dakika daha pişir, sonra dene.",
+    "Lor tuzluysa hamura tuz koyma; mozzarella ve sos da tuz getirir.",
+    "Saklama: Üstü konmamış taban dolapta 2 gün durur. Sosunu koyup 7 dakikada pizzaya çevirirsin."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "ad": "Avokadolu peynirli yulaf tostu",
+  "ozet": "Ekmeksiz tost; dışı yulaf, içi avokado ve peynir.",
+  "sure": 17,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 40
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 20
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "avokado",
+      "miktar": 60
+    },
+    {
+      "urun": "beyaz-peynir",
+      "miktar": 50
+    },
+    {
+      "urun": "domates",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 16
+    },
+    {
+      "urun": "roka",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Harcı karıştır: Bir kâseye {yulaf} yulafı, {yogurt} yoğurdu ve {yumurta} yumurtayı koy. {karabiber:0.5} karabiber ekle, çatalla 1 dakika karıştır. Tuz koyma; zeytin ve peynir tuzludur. 3 dakika beklet, yulaf ıslanıp yapışkan olsun. Elini sabunla yıka.",
+    "Makineyi ısıt: Tost makinesini orta-yüksek ısıda, kapağı kapalı çalıştır. Tost makinen yoksa 26 cm'lik yapışmaz tavayı orta ateşte 2 dakika ısıt.",
+    "Kâğıtta incelt: 50 cm uzunluğunda pişirme kâğıdı kes, ortadan katla. Harcı arasına koy, kâğıdın üstünden elinle bastırarak 15 x 22 cm'lik, 3–4 milim kalınlığında dikdörtgen yap. Delik kalırsa kenardan harç it. Kalın yer çiğ kalır, ince yer kırılır.",
+    "Bastırarak pişir: Kâğıdı açmadan makineye koy, kapağı bastır, 4–5 dakika pişir. Tavada kâğıtla birlikte yüzü 3 dakika pişir, üstüne ağır bir kapak koy. İki yüzü de altın kahverengi olmalı, içinde akışkan yumurta kalmamalı (71 °C).",
+    "İçini hazırla: Bu sırada {avokado} avokadoyu çatalla ez. {zeytin} zeytinin çekirdeğini çıkar, çatalla bastırıp parçala. {domates} domatesi yarım santimlik dilimle, kâğıt havluya yatır; suyu tostu yumuşatır. {roka} rokayı yıka, kurula.",
+    "Doldur: Kâğıdı aç. Tabanın bir yarısına avokadoyu, öteki yarısına zeytini sür. Avokadonun üstüne domatesi, {beyaz-peynir} beyaz peyniri ve rokayı diz.",
+    "Katla ve ye: Kâğıttan destek alarak zeytinli yarıyı üstüne kapat. Taban sıcakken esner, soğuyunca kırılır; bu yüzden bekletme. Elinle 10 saniye bastır, tabağa al, ortadan kesip ye."
+  ],
+  "puf": [
+    "Harç kâğıda yapışıyorsa daha pişmemiştir. 1 dakika daha tut, kendiliğinden ayrılır.",
+    "Kalın yulaf dağılır. İnce yulaf ezmesi kullan ya da yulafı mutfak robotunda 5 saniye çek.",
+    "Tabanı önceden yapabilirsin; dolapta 2 gün durur. Katlamadan önce makinede 1 dakika ısıt ki yumuşasın."
+  ]
+}
