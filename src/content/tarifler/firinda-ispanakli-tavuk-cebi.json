@@ -1,0 +1,37 @@
+{
+  "ad": "Ispanaklı kaşarlı tavuk cebi",
+  "ozet": "Üç malzeme, bıçak yok.",
+  "sure": 48,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 500
+    },
+    {
+      "urun": "donuk-ispanak",
+      "miktar": 150
+    },
+    {
+      "urun": "kasar",
+      "miktar": 70
+    }
+  ],
+  "adimlar": [
+    "Ispanağı çöz: {donuk-ispanak} donuk ıspanağı bir kâseye koy, mikrodalgada yüksek ayarda 3 dakika ısıt. Mikrodalgan yoksa küçük tencerede orta ateşte 5 dakika tut. 5 dakika soğusun.",
+    "Fırını ısıt: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya tak. Tavuk kıyması bu arada dolapta beklesin.",
+    "Suyunu sık: Ispanağı avucuna al, suyu kesilene kadar sık. En önemli iş budur; ıslak ıspanak cebin altını ıslatır ve et kızarmaz. {tuz:1} tuz serp, çatalla aç.",
+    "Kıymayı aç: {tavuk-kiyma} tavuk kıymasını {tuz:4} tuz ve {karabiber:1} karabiberle 1 dakika yoğur. Pişirme kâğıdında ıslak kaşıkla 25 x 30 cm'lik, 1 cm kalınlığında dikdörtgen yap.",
+    "Doldur, katla: Ispanağı bir yarıya yay, kenardan 2 cm boş bırak. {kasar} kaşarı elinle koparıp üstüne dağıt. Kâğıttan tutarak öteki yarıyı kapat, kâğıdı soy, kenarları ıslak parmakla bastır. Ellerini köpüklü suyla yıka.",
+    "Pişir: Kâğıdıyla tepsiye kaydır, orta rafta 28–32 dakika pişir. Üstü yer yer kızarmalı, kenardan çıkan su berrak olmalı. Etin en kalın yeri 74 °C olmalı, kesince pembe yer görünmemeli. Pembeyse 5 dakika daha tut.",
+    "Dinlendir, ye: 5 dakika beklet, kaşar toparlansın. Spatulanın kenarıyla ikiye böl, tabağa al. Tepside biriken suyu üstüne gezdir; et sulu kalır."
+  ],
+  "puf": [
+    "Kıyma eline yapışıyorsa elini soğuk suyla ıslat, yeter.",
+    "Cep kenardan açıldıysa dert etme; akan kaşar tepside çıtır olur, kazıyıp ye.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada, ortasının dumanı tütene kadar ısıt."
+  ]
+}

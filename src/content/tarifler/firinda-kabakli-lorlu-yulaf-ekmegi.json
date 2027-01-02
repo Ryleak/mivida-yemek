@@ -1,0 +1,56 @@
+{
+  "ad": "Kabaklı lorlu yulaf ekmeği",
+  "ozet": "Unsuz; zeytinli, tuzlu, dilimlenir.",
+  "sure": 75,
+  "porsiyon": 6,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 220
+    },
+    {
+      "urun": "kabak",
+      "miktar": 200
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "lor",
+      "miktar": 60
+    },
+    {
+      "urun": "zeytin",
+      "miktar": 32
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 8
+    },
+    {
+      "urun": "kekik",
+      "miktar": 1
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 180 dereceye getir (fanlıda 160), rafı ortaya tak. 24 cm'lik uzun kek kalıbına pişirme kâğıdını kenarından taşacak biçimde ser.",
+    "Kabağı rendele: {kabak} kabağı yıka, kabuğuyla iri rendele. {tuz:3} tuzla karıştır, 10 dakika beklet. Sonra avucunda suyu kesilene kadar sık. Suyu kalan kabak ortasını hamur bırakır.",
+    "Yulafı hazırla: {yulaf} yulafı robotta 15 saniye çek, kaba kırıntı gibi olsun. {kabartma-tozu} kabartma tozunu ve {kekik} kekiği ekleyip karıştır.",
+    "Harcı kur: Geniş bir kâsede {yumurta} yumurtayı, {yogurt} yoğurdu ve {lor} loru çatalla 1 dakika çırp. {zeytin} zeytinin çekirdeğini çıkar, ikiye böl, harca kat. Kabağı ve yulafı ekle, kuru yer kalmayana kadar karıştır. Elini sabunla yıka.",
+    "Kalıba koy: Harcı kalıba al, ıslak kaşıkla bastırarak düzle; hava boşluğu kalmasın. 5 dakika beklet, yulaf suyu çeksin. Harç kaşıktan akmamalı, koyu durmalı.",
+    "Pişir: Orta rafta 40–45 dakika pişir. Üstü koyu altın rengi ve çatlak olmalı. Ortasına batırdığın kürdan kuru çıkmalı (71 °C); ıslaksa 6 dakika daha tut.",
+    "Soğut, dilimle: Kâğıdından tutup ızgaraya al, 10 dakika soğut. Sıcakken kesersen ufalanır. Tırtıklı bıçakla altı dilime böl. Tost makinesinde 2 dakika kızarınca kenarı çıtır olur."
+  ],
+  "puf": [
+    "Zeytin ve lor tuzludur. Loru önce tat; çok tuzluysa kabağın tuzunu iyi sıkıp akıt.",
+    "Üstü erken kararırsa son 15 dakika üstüne pişirme kâğıdı ört.",
+    "Saklama: Dilimleri kâğıda sarıp dolapta 3 gün, dondurucuda 1 ay tut. Donuğu doğrudan tost makinesine koy."
+  ]
+}

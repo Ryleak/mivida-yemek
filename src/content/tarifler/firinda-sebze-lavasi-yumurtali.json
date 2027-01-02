@@ -1,0 +1,48 @@
+{
+  "ad": "Sebzeden dürüm, içinde yumurta",
+  "ozet": "Lavaş yerine rendelenmiş sebze ve kaşar.",
+  "sure": 45,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "havuc",
+      "miktar": 80
+    },
+    {
+      "urun": "patates",
+      "miktar": 100
+    },
+    {
+      "urun": "kabak",
+      "miktar": 150
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 3
+    },
+    {
+      "urun": "lor",
+      "miktar": 50
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 200 dereceye getir (fanlıda 180), rafı ortaya tak. Tepsiye pişirme kâğıdı ser.",
+    "Sebzeyi rendele: {kabak} kabağı ve {havuc} havucu yıka, {patates} patatesi soy. Üçünü de rendenin iri yüzünde rendele. {tuz:2} tuzla karıştır, 5 dakika beklet.",
+    "Suyunu sık: Sebzeyi temiz bir beze koy, burarak suyunu çıkar. Yarım su bardağına yakın su gelir. Bu iş atlanırsa taban dürülmez, kopar.",
+    "Harcı yay: {kasar} kaşarı rendele, {yumurta:1} yumurtayı kır, sebzeyle ve {karabiber:0.5} karabiberle karıştır. Kâğıtta 24 x 30 cm'lik, yarım santim kalınlığında dikdörtgen yap. Delikleri kapat, kenarı ince bırakma. Elini sabunla yıka.",
+    "Tabanı pişir: Orta rafta 20–22 dakika pişir. Kenarlar koyu altın, ortası kuru olmalı. Islak görünüyorsa 3 dakika daha tut.",
+    "Yumurtayı çırp: Taban pişerken 24 cm'lik yapışmaz tavayı orta-kısık ateşte 2 dakika ısıt. {yumurta:2} yumurtayı ve {lor} loru çatalla çırp, tavaya dök, 2–3 dakika ağır ağır karıştır. Akışkan yer kalmayınca al (71 °C).",
+    "Dür, ye: Tabanı çıkar, 2 dakika beklet; buharı çıksın ama sıcak kalsın. Yumurtayı kısa kenara yay, kâğıttan destek alarak sıkıca dür. Ortadan kes, hemen ye."
+  ],
+  "puf": [
+    "Taban soğuyunca sertleşir ve dürerken çatlar. Çatladıysa fırında 1 dakika ısıt.",
+    "Kenar ortadan önce yanıyorsa taban eşit yayılmamıştır; kenarı biraz kalın bırak.",
+    "Saklama: Taban dolapta 1 gün durur. Yumurtayı yiyeceğin zaman pişir."
+  ]
+}

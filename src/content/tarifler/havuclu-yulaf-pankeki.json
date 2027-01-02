@@ -1,0 +1,60 @@
+{
+  "ad": "Havuçlu yulaf pankeki",
+  "ozet": "Havuçlu kek tadında; üstü labneli.",
+  "sure": 25,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "tava",
+  "malzemeler": [
+    {
+      "urun": "yulaf-unu",
+      "miktar": 90
+    },
+    {
+      "urun": "havuc",
+      "miktar": 70
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 2
+    },
+    {
+      "urun": "yogurt",
+      "miktar": 60
+    },
+    {
+      "urun": "kabartma-tozu",
+      "miktar": 4
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "labne",
+      "miktar": 40
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    },
+    {
+      "urun": "aycicek-yagi",
+      "miktar": 4
+    }
+  ],
+  "adimlar": [
+    "Havucu rendele: {havuc} havucu yıka, soy, rendenin ince yüzünde rendele. Avucunda hafifçe sık. İri rende 3 dakikada yumuşamaz, ağza diri gelir.",
+    "Hamuru karıştır: Bir kâsede {yumurta} yumurtayı ve {yogurt} yoğurdu 30 saniye çırp. {yulaf-unu} yulaf ununu, {kabartma-tozu} kabartma tozunu ve {tarcin} tarçını ekle, kuru yer kalmayınca dur. Havucu kat. Elini sabunla yıka.",
+    "Beklet: Hamur tezgâhta 5 dakika dursun, yulaf unu suyu çeksin. Kaşıktan ağır ağır düşmeli. Çok koyuysa {su:15} su ekle; suluysa 3 dakika daha beklet.",
+    "Tavayı ısıt: 28 cm'lik yapışmaz tavayı orta-kısık ateşte 2 dakika ısıt. {aycicek-yagi} ayçiçek yağını koy, kâğıt havluyla her yanına yay. Ateşi açma; havuç ve yulaf çabuk yanar.",
+    "Pişir: Hamuru 8 cm'lik dört küme hâlinde dök, kaşığın sırtıyla hafifçe yay. 3 dakika pişir, üstünde küçük delikler açılıp kenarı matlaşınca çevir. 2–3 dakika daha tut.",
+    "Kontrol et: Birinin ortasına bastır, yaylanmalı. İçinde akışkan hamur kalmamalı (71 °C). Islaksa ateşi kısıp kapağı kapat, 1 dakika daha pişir.",
+    "Üstünü yap, ye: {labne} labneyi ve {bal} balı küçük bir kapta karıştır. Pankekleri üst üste koy, 1 dakika bekle; sıcakta labne akar. Labneyi üstüne sür, hemen ye."
+  ],
+  "puf": [
+    "Rengi dışarıda koyu, içi çiğse ateş yüksektir. Kısık ateşte sabırla pişir.",
+    "Yulaf unun yoksa aynı miktar yulaf ezmesini robotta 40 saniye çek.",
+    "Saklama: Labnesiz hâli dolapta 2 gün durur. Tost makinesinde ya da tavada 1–2 dakika ısıt."
+  ]
+}

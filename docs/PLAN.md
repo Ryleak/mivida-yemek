@@ -51,5 +51,6 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] 11 yeni proteinli kâse ve krema (yoğurt, skyr, labne, lor, protein puding, yulaf); ocaksız, en çok 20 dakika, 3’ü “Doğramadan”
 - [x] Balık türü seçimi: Balık → levrek, palamut, lüfer… → fırın, airfryer, tava; et ve tavukta da aynı sıra. 10 yeni fırın balığı
 - [x] 15 yeni tarif: ekmeksiz yulaf tostları, lor ve patates tabanlı pizza, lorlu bagel, chia ekmeği, karnabahar pilavı, brokoli gnocchi, yulaf barı
+- [x] 7 yeni tarif: üç tavuk cebi, acılı tavuklu nohut salatası, kabaklı yulaf ekmeği, sebzeden dürüm, havuçlu yulaf pankeki
 - [x] Tarif ekranı son düzeltme: hızlı seçimler tek satır, dar telefonda ikişerli; bölüm ve adım başlıkları sıralı boyda, adımlar ferah; “Göster” pencereyi geldiği yere indirir; “kontrastı artır” ayarına uyar
 - [ ] Telefonda deneme ve onay

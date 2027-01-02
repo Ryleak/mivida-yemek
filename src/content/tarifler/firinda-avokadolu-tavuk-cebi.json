@@ -1,0 +1,62 @@
+{
+  "ad": "Avokadolu mısırlı tavuk cebi",
+  "ozet": "Hamuru tavuk kıyması; içi peynirli, dışı çıtır.",
+  "sure": 50,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "sekil": "firin",
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 500
+    },
+    {
+      "urun": "labne",
+      "miktar": 60
+    },
+    {
+      "urun": "kasar",
+      "miktar": 50
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 60
+    },
+    {
+      "urun": "avokado",
+      "miktar": 100
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 40
+    },
+    {
+      "urun": "sriracha",
+      "miktar": 16
+    },
+    {
+      "urun": "yumurta",
+      "miktar": 1
+    },
+    {
+      "urun": "galeta-unu",
+      "miktar": 24
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya tak. Tavuk kıymasını bu sırada dolapta tut; soğuk kıyma daha kolay açılır.",
+    "İçini hazırla: {misir-konserve} mısırı süz, durula, kâğıt havluyla kurula. {kirmizi-sogan} kırmızı soğanı ince halka doğra. {avokado} avokadoyu yarım santimlik dilimle. {kasar} kaşarı 1 cm'lik küp doğra; rendelenmiş kaşar erken erir ve akar.",
+    "Kıymayı aç: {tavuk-kiyma} tavuk kıymasını {tuz:5} tuz ve {karabiber:1} karabiberle 1 dakika yoğur. Pişirme kâğıdının ortasına koy, ıslak kaşığın sırtıyla 25 x 30 cm'lik, 1 cm kalınlığında dikdörtgen yap. İnce yer kalırsa katlarken yırtılır.",
+    "Doldur: {labne} labneyi kıymanın bir yarısına sür, kenardan 2 cm boş bırak. Kaşarı, mısırı, soğanı ve avokadoyu üstüne diz. {sriracha} srirachayı ince ince gezdir.",
+    "Katla: Kâğıdın boş yanını kaldırıp kıymayı içinin üstüne kapat, kâğıdı soy. Kenarları ıslak parmakla bastırarak kapat; açık yer kalırsa peynir tepsiye akar. Ellerini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Kapla: {yumurta} yumurtayı çırp, cebin üstüne ve yanına fırçayla sür. {galeta-unu} galeta ununu serp, avucunla hafifçe bastır ki tutunsun. Kâğıdıyla tepsiye kaydır.",
+    "Pişir: Orta rafta 30–35 dakika pişir. Üstü altın rengi olmalı, kenardan berrak su çıkmalı. Etin en kalın yeri 74 °C olmalı; termometren yoksa ortadan kes, pembe yer kalmamalı. Pembeyse 5 dakika daha tut.",
+    "Dinlendir, kes: 5 dakika beklet, içindeki peynir toparlansın. Hemen kesersen hepsi akar. Keskin bıçakla ikiye böl, geniş spatulayla tabağa al."
+  ],
+  "puf": [
+    "Avokado pişince hafif acılaşabilir. Sevmezsen avokadoyu içine koyma, kestikten sonra yanına diz.",
+    "Kıymayı göğüsten çektirirsen daha az yağlı, daha proteinli olur.",
+    "Üstü solgun kaldıysa son 2 dakika üst ızgarayı aç, başından ayrılma.",
+    "Saklama: Avokadosuz hâli kapaklı kapta dolapta 2 gün durur. Fırında 180 derecede 10 dakika ısıt."
+  ]
+}

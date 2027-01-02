@@ -1,0 +1,52 @@
+{
+  "ad": "Acılı tavuklu nohut salatası",
+  "ozet": "Bir kere yap, iki gün taşı; protein deposu.",
+  "sure": 35,
+  "porsiyon": 2,
+  "ogun": "salata",
+  "sekil": "tencere",
+  "malzemeler": [
+    {
+      "urun": "tavuk-gogsu",
+      "miktar": 400
+    },
+    {
+      "urun": "haslanmis-nohut",
+      "miktar": 200
+    },
+    {
+      "urun": "misir-konserve",
+      "miktar": 80
+    },
+    {
+      "urun": "kirmizi-sogan",
+      "miktar": 50
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 100
+    },
+    {
+      "urun": "sriracha",
+      "miktar": 24
+    },
+    {
+      "urun": "soya-sosu",
+      "miktar": 10
+    }
+  ],
+  "adimlar": [
+    "Tavuğu haşla: {tavuk-gogsu} tavuk göğsünü dolaptan çıkar, yıkama. Orta boy tencereye tek sıra koy, üstüne {su:1000} soğuk su ve {tuz:5} tuz ekle. Orta ateşte kaynat, sonra kısığa indir, kapağı aralık 12–15 dakika pişir.",
+    "Piştiğini anla: En kalın yerinden kes; içi beyaz, suyu berrak olmalı (74 °C). Pembeyse 3 dakika daha tut. Ocağı kapat, suyunun içinde 5 dakika beklet; böyle kurumaz.",
+    "Bakliyatı hazırla: {haslanmis-nohut} nohudu ve {misir-konserve} mısırı aynı süzgeçte soğuk suyla durula, 5 dakika süz. Kâğıt havluyla kurula; kalan su sosu inceltir.",
+    "Soğanı yumuşat: {kirmizi-sogan} kırmızı soğanı yarım santimden küçük küpler doğra. Soğuk suda 5 dakika beklet, süz, kurula. Acılığı gider, ertesi gün kokmaz.",
+    "Sosu çırp: Büyük bir kâsede {suzme-yogurt} süzme yoğurdu, {sriracha} srirachayı ve {soya-sosu} soya sosunu 30 saniye çırp. Tuz koyma, soya sosu yeter. Acıyı az seviyorsan srirachanın yarısıyla başla.",
+    "Tavuğu didikle: Tavuğu tahtaya al, iki çatalla lifleri boyunca ayır. 5 dakika soğusun; sıcak tavuk yoğurdu keser ve sulandırır.",
+    "Birleştir: Tavuğu, nohudu, mısırı ve soğanı sosa kat, altını üstüne getirerek 1 dakika karıştır. Her parça sosa bulanmalı. Hemen ye ya da dolapta 30 dakika beklet; tadı oturur."
+  ],
+  "puf": [
+    "Tavuğu kaynar suda fokurdatma, lifleri sertleşir. Su yalnız hafif hafif oynamalı.",
+    "Haşlama suyunu dökme; dolapta 2 gün durur, çorbaya girer.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur. İşe götürürken soğuk tut."
+  ]
+}

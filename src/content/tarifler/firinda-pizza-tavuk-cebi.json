@@ -1,0 +1,42 @@
+{
+  "ad": "Pizza tadında tavuk cebi",
+  "ozet": "İçinde domates sosu ve mozzarella; doğramadan.",
+  "sure": 45,
+  "porsiyon": 2,
+  "ogun": "ana",
+  "alet": "firin",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "tavuk-kiyma",
+      "miktar": 500
+    },
+    {
+      "urun": "domates-sosu",
+      "miktar": 80
+    },
+    {
+      "urun": "mozzarella",
+      "miktar": 90
+    },
+    {
+      "urun": "kekik",
+      "miktar": 2
+    }
+  ],
+  "adimlar": [
+    "Fırını ısıt: Fırını alt-üst ayarda 190 dereceye getir (fanlıda 170), rafı ortaya tak. Kıymayı fırın ısınana kadar dolaptan çıkarma.",
+    "Mozzarellayı kurula: {mozzarella} mozzarellayı suyundan çıkar, kâğıt havluya sar, 5 dakika beklet. Islak mozzarella içeride su bırakır. Sonra elinle lokmalık parçalara kopar.",
+    "Kıymayı aç: {tavuk-kiyma} tavuk kıymasını {tuz:4} tuz, {karabiber:1} karabiber ve {kekik:1} kekikle 1 dakika yoğur. Pişirme kâğıdının üstünde, ıslak kaşıkla 25 x 30 cm'lik, 1 cm kalınlığında dikdörtgen yap.",
+    "Doldur: {domates-sosu:50} domates sosunu bir yarıya ince sür, kenardan 2 cm boş bırak. Mozzarellanın üçte ikisini üstüne dağıt. Sosu artırma; fazlası kenardan akar ve cep açılır.",
+    "Katla: Kâğıttan tutup boş yarıyı üstüne kapat, kâğıdı yavaşça soy. Kenarları ıslak parmakla bastır, çatalın ucuyla üstünden geç. Ellerini ve tezgâhı sıcak, köpüklü suyla yıka.",
+    "Pişir: Kâğıdıyla tepsiye kaydır, orta rafta 25 dakika pişir. Tepsiyi çıkar, {domates-sosu:30} domates sosunu ve kalan mozzarellayı üstüne koy, {kekik:1} kekiği serp. 7–8 dakika daha pişir.",
+    "Kontrol et, ye: Üstteki mozzarella eriyip yer yer kızarmalı. Etin en kalın yeri 74 °C olmalı, kesince pembe kalmamalı; pembeyse 5 dakika daha tut. 5 dakika beklet, spatulayla ikiye böl."
+  ],
+  "puf": [
+    "Sosu baştan üste koyma, 30 dakikada yanar. Son dakikalarda koymanın nedeni budur.",
+    "Hazır sosun tuzuna bak. Tuzluysa kıymanın tuzunu yarıya indir.",
+    "Saklama: Kapaklı kapta dolapta 3 gün durur. Kapaklı tavada, ortasının dumanı tütene kadar ısıt."
+  ]
+}
