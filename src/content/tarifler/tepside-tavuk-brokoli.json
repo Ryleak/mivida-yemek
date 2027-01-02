@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-but",
-      "miktar": 500
+      "miktar": 500,
+      "butun": true
     },
     {
       "urun": "brokoli",

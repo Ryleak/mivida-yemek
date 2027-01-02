@@ -151,7 +151,10 @@ export function sikAlinanlar(sayac: Record<string, number>, kac = 10): string[] 
   return [...new Set([...sirali, ...TEMEL])].slice(0, kac);
 }
 
-export type Ihtiyac = Pick<Parti, 'urun' | 'ad' | 'birim' | 'miktar'>;
+export type Ihtiyac = Pick<Parti, 'urun' | 'ad' | 'birim' | 'miktar'> & {
+  /** Kılçıklı ya da kemikli tartının yenen payı (0-1); besin buna göre, stok tam tartıya göre hesaplanır. */
+  yenen?: number | undefined;
+};
 
 /** Tarihi geçmemiş partiler, tarihi en yakın olan önce. */
 const kullanilabilir = (stok: Parti[], k: Pick<Parti, 'urun' | 'ad' | 'birim'>, bugun: string) =>

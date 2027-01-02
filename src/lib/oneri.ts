@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { urunler } from './katalog';
 import { ogunOku } from './program';
 import { kalanGun, stoktanDus, type Ihtiyac, type Parti } from './stok';
-import { OGUN_TURLERI, type Alet, type OgunTuru, type Sekil, type Tarif } from './tarif';
+import { OGUN_TURLERI, YENEN_PAY, type Alet, type OgunTuru, type Sekil, type Tarif } from './tarif';
 
 /** Uygulamada gösterilen tarif: sitedeki ya da kullanıcının kendi tarifi. */
 export interface UygulamaTarifi {
@@ -26,9 +26,10 @@ export const siteTarifi = (id: string, t: Tarif): UygulamaTarifi => ({
   ...t,
   id,
   kendi: false,
-  malzemeler: t.malzemeler.map(({ urun, miktar }) => ({
+  malzemeler: t.malzemeler.map(({ urun, miktar, butun }) => ({
     urun,
     miktar,
+    ...(butun && { yenen: YENEN_PAY[urun] }),
     ad: urunler[urun]?.ad ?? urun,
     birim: urunler[urun]?.birim ?? 'g',
   })),

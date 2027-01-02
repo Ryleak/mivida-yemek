@@ -52,5 +52,7 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Balık türü seçimi: Balık → levrek, palamut, lüfer… → fırın, airfryer, tava; et ve tavukta da aynı sıra. 10 yeni fırın balığı
 - [x] 15 yeni tarif: ekmeksiz yulaf tostları, lor ve patates tabanlı pizza, lorlu bagel, chia ekmeği, karnabahar pilavı, brokoli gnocchi, yulaf barı
 - [x] 7 yeni tarif: üç tavuk cebi, acılı tavuklu nohut salatası, kabaklı yulaf ekmeği, sebzeden dürüm, havuçlu yulaf pankeki
+- [x] Bütün balıkta protein ve kalori yalnız yenen etten: 15 tarifte kılçık, baş ve iç düşüldü; stok ve alışveriş tam tartıda
+- [x] Kemikli ette de aynısı: kanat, but, baget, bütün tavuk, pirzola, incik, kol, gerdan, kaburga (39 tarif)
 - [x] Tarif ekranı son düzeltme: hızlı seçimler tek satır, dar telefonda ikişerli; bölüm ve adım başlıkları sıralı boyda, adımlar ferah; “Göster” pencereyi geldiği yere indirir; “kontrastı artır” ayarına uyar
 - [ ] Telefonda deneme ve onay

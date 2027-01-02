@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "pirzola",
-      "miktar": 400
+      "miktar": 400,
+      "butun": true
     },
     {
       "urun": "nar-eksisi",

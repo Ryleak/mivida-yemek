@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-kanat",
-      "miktar": 650
+      "miktar": 650,
+      "butun": true
     },
     {
       "urun": "soya-sosu",

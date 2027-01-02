@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "kuzu-incik",
-      "miktar": 900
+      "miktar": 900,
+      "butun": true
     }
   ],
   "adimlar": [

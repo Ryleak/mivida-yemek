@@ -8,7 +8,8 @@
   "malzemeler": [
     {
       "urun": "dana-incik",
-      "miktar": 900
+      "miktar": 900,
+      "butun": true
     },
     {
       "urun": "patates",

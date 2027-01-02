@@ -8,7 +8,8 @@
   "malzemeler": [
     {
       "urun": "dana-kaburga",
-      "miktar": 1500
+      "miktar": 1500,
+      "butun": true
     },
     {
       "urun": "barbeku-sos",

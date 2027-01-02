@@ -10,7 +10,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-baget",
-      "miktar": 700
+      "miktar": 700,
+      "butun": true
     },
     {
       "urun": "barbeku-sos",

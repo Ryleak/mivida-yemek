@@ -8,7 +8,8 @@
   "malzemeler": [
     {
       "urun": "kuzu-but",
-      "miktar": 2000
+      "miktar": 2000,
+      "butun": true
     },
     {
       "urun": "sarimsak",

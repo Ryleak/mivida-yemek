@@ -8,7 +8,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-but",
-      "miktar": 800
+      "miktar": 800,
+      "butun": true
     },
     {
       "urun": "patates",

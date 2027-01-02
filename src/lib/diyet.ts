@@ -170,9 +170,13 @@ export function urunBesini(id: string, ozel: OzelBesin = {}) {
 }
 
 /** Çiğ ve kuru tartıya göre değer; enerji AB etiket kuralıyla (lif 2 kcal) bulunur. */
-export function makroHesapla(l: Pick<Ihtiyac, 'urun' | 'miktar'>[], ozel: OzelBesin = {}): Makro {
+export function makroHesapla(
+  l: Pick<Ihtiyac, 'urun' | 'miktar' | 'yenen'>[],
+  ozel: OzelBesin = {},
+): Makro {
   let [protein, karb, yag, lif] = [0, 0, 0, 0];
-  for (const { urun, miktar } of l) {
+  for (const { urun, miktar: tarti, yenen = 1 } of l) {
+    const miktar = tarti * yenen;
     const b = urun ? deger(urun, ozel) : undefined;
     if (!urun || !b) continue;
     const kat = urunler[urun]?.birim === 'adet' ? miktar : miktar / 100;

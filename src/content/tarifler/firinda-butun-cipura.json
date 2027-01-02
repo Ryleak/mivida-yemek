@@ -10,7 +10,8 @@
   "malzemeler": [
     {
       "urun": "cipura",
-      "miktar": 700
+      "miktar": 700,
+      "butun": true
     },
     {
       "urun": "zeytinyagi",

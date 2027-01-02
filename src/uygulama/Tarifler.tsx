@@ -362,6 +362,9 @@ function TarifPenceresi({
         {t.ozet} {tarifBilgisi(t)}.{lira !== null && ` Porsiyonu yaklaşık ${tlYaz(lira)}.`}
       </p>
       <MakroSatiri makro={tarifMakro(t, durum.besin)} />
+      {t.malzemeler.some((m) => m.yenen !== undefined) && (
+        <p class="soluk">Kemik ve kılçık düşüldü; yalnız yenen et sayıldı, değer yaklaşıktır.</p>
+      )}
       <div class="ikili">
         {konur && (
           <button type="button" class="dugme ikincil" onClick={() => setOgune(true)}>

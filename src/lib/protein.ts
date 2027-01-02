@@ -40,12 +40,12 @@ export function proteinKaynagi(t: UygulamaTarifi): Protein | null {
   const eski = bulunan.get(t);
   if (eski !== undefined) return eski;
   const toplam = new Map<Protein, number>();
-  for (const { urun, miktar } of t.malzemeler) {
+  for (const { urun, miktar, yenen } of t.malzemeler) {
     const g = urun ? grubu(urun) : undefined;
     if (g)
       toplam.set(
         g,
-        (toplam.get(g) ?? 0) + makroHesapla([{ urun, miktar: miktar / t.porsiyon }]).protein,
+        (toplam.get(g) ?? 0) + makroHesapla([{ urun, miktar: miktar / t.porsiyon, yenen }]).protein,
       );
   }
   const [ilk] = [...toplam].sort((a, b) => b[1] - a[1]);

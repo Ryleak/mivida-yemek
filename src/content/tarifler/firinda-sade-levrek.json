@@ -10,7 +10,8 @@
   "malzemeler": [
     {
       "urun": "levrek",
-      "miktar": 700
+      "miktar": 700,
+      "butun": true
     },
     {
       "urun": "zeytinyagi",

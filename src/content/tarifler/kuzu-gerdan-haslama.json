@@ -8,7 +8,8 @@
   "malzemeler": [
     {
       "urun": "kuzu-gerdan",
-      "miktar": 1200
+      "miktar": 1200,
+      "butun": true
     },
     {
       "urun": "patates",

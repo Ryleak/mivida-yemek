@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-kalcali-but",
-      "miktar": 700
+      "miktar": 700,
+      "butun": true
     },
     {
       "urun": "sarimsak",

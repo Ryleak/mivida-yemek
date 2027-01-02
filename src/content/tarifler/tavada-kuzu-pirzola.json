@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "pirzola",
-      "miktar": 260
+      "miktar": 260,
+      "butun": true
     },
     {
       "urun": "sarimsak",

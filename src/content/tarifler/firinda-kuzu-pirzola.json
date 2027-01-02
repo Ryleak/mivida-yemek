@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "pirzola",
-      "miktar": 450
+      "miktar": 450,
+      "butun": true
     },
     {
       "urun": "patates",

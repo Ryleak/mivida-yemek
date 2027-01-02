@@ -22,6 +22,8 @@ export interface Kalem {
   birim: Birim;
   /** Yazılmamışsa null; stoktan düşülmez. */
   miktar: number | null;
+  /** Kılçıklı ya da kemikli tartının yenen payı. */
+  yenen?: number | undefined;
   adaylar: string[];
   /** Artan yemekse bir porsiyonunun besini. */
   makro?: Makro | undefined;

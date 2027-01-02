@@ -10,7 +10,8 @@
   "malzemeler": [
     {
       "urun": "uskumru",
-      "miktar": 600
+      "miktar": 600,
+      "butun": true
     },
     {
       "urun": "limon-suyu",

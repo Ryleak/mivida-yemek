@@ -27,6 +27,7 @@ Miktar elle yazılmaz, işaretle yazılır. Uygulama kaşık karşılığını v
 
 - `{urun}` listedekinin tamamıdır. İkiye bölünen malzeme her yerde `{urun:gram}` ile yazılır ve toplamı listedekine eşittir.
 - İşaretten sonra boşluk ve ürünün adı gelir. İşarete ek yapıştırılmaz.
+- Kılçığıyla tartılan balığa ve kemiğiyle tartılan ete listede `"butun": true` yazılır; protein ve kalori yenen payından (`YENEN_PAY`) hesaplanır. Filetoya ve kemiksiz ete yazılmaz.
 - Listedeki her malzeme bir kez ve tam miktarıyla geçer. Sonraki adımda yalnız adı yazılır: "tavuğu tavaya al".
 - `tuz`, `karabiber` ve `su` listede olmasa da kullanılır; miktarı hep yazılır: `{su:200} sıcak su`. Tuz ölçüsü: 500 g et için 5 g, 100 g sebze için 0,5–1 g, 1 litre makarna suyu için 10 g. Peynir, zeytin, turşu, soya sosu, sucuk, pastırma, bulyon ve konserve varsa azalt.
 - Listede olmayan başka yiyecek yazılmaz, "istersen" diye bile. Yanında ne yeneceği de listeye bağlıdır.

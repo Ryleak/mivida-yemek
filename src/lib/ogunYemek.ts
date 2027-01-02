@@ -81,7 +81,9 @@ const birKisilik = (t: UygulamaTarifi): Kalem[] =>
   }));
 const makroTopla = (l: Kalem[], ozel?: OzelBesin) =>
   makroHesapla(
-    l.flatMap((k) => (k.miktar === null ? [] : [{ urun: k.urun, miktar: k.miktar }])),
+    l.flatMap((k) =>
+      k.miktar === null ? [] : [{ urun: k.urun, miktar: k.miktar, yenen: k.yenen }],
+    ),
     ozel,
   );
 
@@ -281,11 +283,12 @@ export function yemegiSec(d: Durum, tarih: string, o: Ogun, p: Pisirilecek): Dur
     ...(!p.uyuyor && {
       yerine: {
         ...k.yerine,
-        [o.ad]: p.malzemeler.map(({ urun, ad, birim, miktar }) => ({
+        [o.ad]: p.malzemeler.map(({ urun, ad, birim, miktar, yenen }) => ({
           urun,
           ad,
           birim,
           miktar: miktar ?? 0,
+          ...(yenen !== undefined && { yenen }),
         })),
       },
     }),

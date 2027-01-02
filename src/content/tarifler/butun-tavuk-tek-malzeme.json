@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "butun-tavuk",
-      "miktar": 1600
+      "miktar": 1600,
+      "butun": true
     }
   ],
   "adimlar": [

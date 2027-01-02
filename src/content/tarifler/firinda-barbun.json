@@ -4,13 +4,13 @@
   "sure": 27,
   "porsiyon": 2,
   "ogun": "ana",
-  "alet": "firin",
-  "bulasik": 1,
+  "sekil": "firin",
   "kolay": true,
   "malzemeler": [
     {
       "urun": "barbun",
-      "miktar": 500
+      "miktar": 500,
+      "butun": true
     },
     {
       "urun": "zeytinyagi",

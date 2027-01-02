@@ -9,7 +9,8 @@
   "malzemeler": [
     {
       "urun": "tavuk-kalcali-but",
-      "miktar": 800
+      "miktar": 800,
+      "butun": true
     },
     {
       "urun": "kirmizi-toz-biber",

@@ -10,7 +10,8 @@
   "malzemeler": [
     {
       "urun": "sardalya",
-      "miktar": 500
+      "miktar": 500,
+      "butun": true
     },
     {
       "urun": "zeytinyagi",
