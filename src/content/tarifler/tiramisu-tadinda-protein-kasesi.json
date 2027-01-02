@@ -1,0 +1,44 @@
+{
+  "ad": "Tiramisu tadında protein kâsesi",
+  "ozet": "Kahveye batan bisküvi, üstünde proteinli krema.",
+  "sure": 15,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 180
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    },
+    {
+      "urun": "biskuvi",
+      "miktar": 25
+    },
+    {
+      "urun": "hazir-kahve",
+      "miktar": 2
+    },
+    {
+      "urun": "kakao",
+      "miktar": 3
+    }
+  ],
+  "adimlar": [
+    "Kahveyi yap: Küçük bir kâsede {hazir-kahve} hazır kahveyi {su:40} sıcak suyla erit. 3 dakika beklet, ılınsın. Kaynar kahve bisküviyi anında çözer.",
+    "Bisküviyi kır: {biskuvi} bisküviyi elinle iri parçalara ayır, yiyeceğin derin kâsenin dibine yay. Parçalar tırnak büyüklüğünde olsun; toz gibi ufalanan taban çamurlaşır.",
+    "Kahveyi dök: Ilık kahveyi kaşıkla bisküvilerin üstünde gezdir. Hepsi kararmalı ama kâsenin dibinde göl kalmamalı. Artan kahve varsa dökme, sonraki adımda kremaya kat.",
+    "Kremayı hazırla: Başka bir kâsede {whey} protein tozunu {su:30} soğuk suyla pürüzsüz olana kadar ez. {suzme-yogurt} süzme yoğurdu ekle, 1 dakika çırp. Kaşıkta durmalı, akıyorsa fazla su almıştır.",
+    "Katla ve dinlendir: Kremayı bisküvinin üstüne kaşıkla bırak, yüzünü düzle. Dolapta 8 dakika beklet; bisküvi kahveyi çeker ve kek gibi olur.",
+    "Kakaoyu ele: {kakao} kakaoyu küçük bir süzgeçten geçirerek üstüne yağdır. Süzgecin yoksa kaşığı parmağınla tıklatarak serp. Kaşığı dibe kadar daldırıp ye."
+  ],
+  "puf": [
+    "Vanilyalı ya da bisküvili protein tozu bu tada en yakın olanıdır. Aromasız tozla krema şekersiz ve ekşi kalır.",
+    "Akşam yiyeceksen kafeinsiz hazır kahve kullan; tadı değişmez.",
+    "Kakaoyu yemeden hemen önce serp. Dolapta bekleyen kakao nem çeker, leke leke olur.",
+    "Saklama: Kakaosuz hâli kapaklı kapta dolapta 1 gün durur. Ertesi gün taban daha yumuşaktır."
+  ]
+}

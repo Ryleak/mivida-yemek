@@ -1,0 +1,47 @@
+{
+  "ad": "Kakaolu proteinli yulaf",
+  "ozet": "Geceden bekletme yok; 15 dakikada puding gibi.",
+  "sure": 20,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "yulaf",
+      "miktar": 45
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "kakao",
+      "miktar": 5
+    },
+    {
+      "urun": "sut",
+      "miktar": 110
+    },
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "bitter-cikolata",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Yulafı incelt: {yulaf} yulafı blenderda 10 saniye çek, ince kırıntı gibi olsun. İnce yulaf sütü dakikalar içinde çeker; iri yulaf bir gece ister. Blender yoksa ince yulaf ezmesini olduğu gibi kullan, bekletmeyi 10 dakika uzat.",
+    "Kuruları karıştır: Yulafı kâseye al. {whey} protein tozunu ve {kakao} kakaoyu ekle, kaşıkla 15 saniye çevir. Renk eşit olunca topak riski de azalır.",
+    "Sütü azar azar ver: {sut:80} sütü dolaptan çıkar, dök, 30 saniye karıştır. Karışım önce çok koyu görünür. Kaşık dönmüyorsa {sut:30} sütü de ekle; kek hamurundan biraz akıcı olmalı.",
+    "Muzu kat: {muz} muzu soy, yarısını çatalla ezip karışıma kat. Kalan yarıyı elinle koparıp üstüne diz. Ezilen muz yulafı tatlandırır.",
+    "Çikolatayı kır: {bitter-cikolata} bitter çikolatayı elinle küçük küçük kır, üstüne serp. Soğuyunca çıtır kalır, yumuşak yulafın içinde dişe gelir.",
+    "Dolapta beklet: Üstünü kapat, 15 dakika dolapta tut. Yulaf şişer, karışım puding gibi toparlanır. Kaşığı daldırınca iz kalıyorsa hazırdır, soğuk ye."
+  ],
+  "puf": [
+    "Sütü bir kerede dökmek en sık hatadır. Protein tozunun çektiği su markaya göre değişir; kıvamı gözünle gör, sonra ekle.",
+    "Fazla sulu olduysa bekletmeyi uzat. Yulaf 30 dakika sonra bile su çekmeyi sürdürür.",
+    "Saklama: Muzsuz hâli kapaklı kapta dolapta 2 gün durur. Muzu yerken ekle."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "ad": "Protein pudingli muz kâsesi",
+  "ozet": "Hazır pudingle üç dakikada tatlı.",
+  "sure": 3,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "protein-puding",
+      "miktar": 200
+    },
+    {
+      "urun": "muz",
+      "miktar": 100
+    },
+    {
+      "urun": "findik",
+      "miktar": 12
+    }
+  ],
+  "adimlar": [
+    "Pudingi çırp: {protein-puding} protein pudingi dolaptan çıkar, bir kâseye boşalt. Kaşıkla 15 saniye çırp. Kutuda katı duran puding açılır, kaşıktan ağır ağır akar hâle gelir.",
+    "Muzun yarısını ez: {muz} muzu soy. Yarısını pudingin içine koparıp çatalın sırtıyla ez, karıştır. Ezilen muz pudingi tatlandırır, ayrıca şeker gerekmez. Küçük muz parçaları kalması sorun değil.",
+    "Kalanını koy: Muzun öteki yarısını elinle lokmalık kopar, üstüne yerleştir. Muz havada birkaç dakikada kararır, o yüzden en son açılır.",
+    "Fındığı kır: {findik} fındığı temiz bir poşete koy, ağzını kapat. Bardağın dibiyle 4–5 kez bastır. Her fındık iki üç parçaya ayrılsın, toz olmasın.",
+    "Serp ve ye: Fındığı muzun üstüne dök, hemen ye. Soğuk puding, yumuşak muz ve çıtır fındık aynı kaşığa gelsin."
+  ],
+  "puf": [
+    "Kavrulmuş fındık al; çiğ fındığın kokusu pudingin yanında kaybolur.",
+    "Kabuğu benekli, yumuşak muz kolay ezilir. Yeşilimsi muz ezilmez, ağızda buruk tat bırakır.",
+    "Pudinglerin protein miktarı markadan markaya değişir. Kutudaki 100 gram değerine bak; 9 gramın altındaysa sıradan pudinge yakındır."
+  ]
+}

@@ -48,5 +48,6 @@ Mivida'nın önceki fazları eski `life-app` reposundadır.
 - [x] Alışverişte ürünün marketi ve markası; “1 aylık” liste: bozulmayanlar 4 haftalık, tazeler 7 günlük
 - [x] Bekleyen değişiklik yoksa öteki cihazın kaydı sormadan alınır (ADR-0013)
 - [x] 90 yeni “Doğramadan” tarifi: her protein kaynağından bir, iki, en çok üç malzemeyle, soğansız ve bıçaksız; Tarifler’de tek dokunuşluk “Doğramadan” seçimi, kataloğa köz patlıcan
+- [x] 11 yeni proteinli kâse ve krema (yoğurt, skyr, labne, lor, protein puding, yulaf); ocaksız, en çok 20 dakika, 3’ü “Doğramadan”
 - [x] Tarif ekranı son düzeltme: hızlı seçimler tek satır, dar telefonda ikişerli; bölüm ve adım başlıkları sıralı boyda, adımlar ferah; “Göster” pencereyi geldiği yere indirir; “kontrastı artır” ayarına uyar
 - [ ] Telefonda deneme ve onay

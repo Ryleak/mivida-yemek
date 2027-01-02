@@ -1,0 +1,36 @@
+{
+  "ad": "Lorlu muzlu fıstık kreması",
+  "ozet": "Lor, muz ve fıstık ezmesi; protein tozu yok.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "lor",
+      "miktar": 150
+    },
+    {
+      "urun": "muz",
+      "miktar": 120
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 16
+    }
+  ],
+  "adimlar": [
+    "Loru tat: {lor} loru dolaptan çıkar, kabında biriken suyu süz. Ucundan tat; tuzluysa süzgeçte soğuk suyun altından geçir, 3 dakika süzülsün. Tatlıda tuz hemen belli olur.",
+    "Kaba sırala: {muz} muzu soy, elinle dörde koparıp blenderın dibine koy. Üstüne loru, en üste {fistik-ezmesi} fıstık ezmesini ekle. Yumuşak muz altta olursa bıçak kolay döner.",
+    "Çek: {su:30} soğuk suyu dök, 30 saniye çalıştır. Durdur, kenarları kaşıkla sıyır, 30 saniye daha çek. Parmak ucunda pütür kalmamalı.",
+    "Kıvamını ayarla: Krema kaşıkta durmalı. Blender dönmüyorsa {su:15} su daha ekle. Suyu baştan çok koyma; krema içeceğe döner ve geri dönüşü yoktur.",
+    "Kâseye al, ye: Kâseye boşaltıp hemen ye. Daha soğuk ve koyu istersen 15 dakika dolapta beklet. Blenderın kabını beklemeden sıcak suyla çalkala; kuruyan lor zor çıkar."
+  ],
+  "puf": [
+    "Blender yoksa muzu ve ezmeyi çatalla ez, loru ince süzgeçten kaşıkla bastırarak geçir ve karıştır. Biraz pütürlü ama aynı tattadır.",
+    "Tuzsuz, taze lor seç. Bekleyen lor ekşir ve tatlıya yakışmaz.",
+    "Saklama: Muz karardığı için krema dolapta en çok 1 gün durur. Rengi koyulaşır, tadı bozulmaz."
+  ]
+}

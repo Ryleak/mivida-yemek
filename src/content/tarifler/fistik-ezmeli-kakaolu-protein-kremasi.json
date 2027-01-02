@@ -1,0 +1,38 @@
+{
+  "ad": "Fıstık ezmeli kakaolu protein kreması",
+  "ozet": "Kavanozdan çikolata yemek gibi, ama proteinli.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 16
+    },
+    {
+      "urun": "kakao",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Ezmeyi yumuşat: {fistik-ezmesi} fıstık ezmesini kâseye koy, {su:30} sıcak suyu ekle. Çatalla 30 saniye karıştır. Önce kesilmiş gibi durur, sonra açılıp akıcı bir sos olur.",
+    "Kakaoyu erit: {kakao} kakaoyu sosa serp, kuru yer kalmayana kadar 20 saniye ez. Sıcak su kakaonun kokusunu açar, çiğ tadını alır.",
+    "Tozu yedir: {whey} protein tozunu ve {su:20} soğuk suyu ekle, 30 saniye çevir. Sos ılık olmalı; dumanı tüten sıvıda protein pıhtılaşır, pütür pütür olur.",
+    "Yoğurtla çırp: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, iki seferde kat. Her seferinde yarım dakika hızlı çırp. Renk eşit, yüzey parlak olmalı.",
+    "Kıvamına bak ve ye: Kaşığı ters çevir; krema birkaç saniye tutunuyorsa hazırdır. Çok koyuysa {su:10} suyla aç, akıyorsa 10 dakika dolapta beklet. Aynı kâseden, soğuk ye."
+  ],
+  "puf": [
+    "İçindekiler bölümünde yalnız yer fıstığı yazan ezmeyi seç. Şekerli ve palm yağlı olan hem tadı hem kaloriyi bozar.",
+    "Ezmenin yağı kavanozda üste çıkar. Almadan önce dibinden karıştır, yoksa kâseye yalnız yağ gelir.",
+    "Saklama: Kapaklı kapta dolapta 2 gün durur, bekledikçe puding gibi sertleşir."
+  ]
+}

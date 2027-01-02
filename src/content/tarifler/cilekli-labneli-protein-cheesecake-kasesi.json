@@ -1,0 +1,47 @@
+{
+  "ad": "Çilekli labneli protein cheesecake",
+  "ozet": "Bisküvi tabanlı, fırınsız, kaşıkla yenir.",
+  "sure": 12,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "labne",
+      "miktar": 60
+    },
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 120
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    },
+    {
+      "urun": "biskuvi",
+      "miktar": 20
+    },
+    {
+      "urun": "donuk-cilek",
+      "miktar": 100
+    },
+    {
+      "urun": "limon-suyu",
+      "miktar": 5
+    }
+  ],
+  "adimlar": [
+    "Çileği sosa çevir: {donuk-cilek} donuk çileği çözdürmeden küçük bir kâseye koy. Mikrodalgada yüksek ayarda 2 dakika, suyu fokurdayana kadar ısıt. Çatalla ez, birkaç iri parça kalsın. Mikrodalgan yoksa küçük tencerede orta ateşte 4–5 dakika kaynat.",
+    "Sosu soğut: Kâseyi dolaba koy, 7–8 dakika dursun. Sıcak sos labneyi eritir, krema akar. Kalan işler bu sürede biter.",
+    "Tabanı hazırla: {biskuvi} bisküviyi temiz bir poşette bardağın dibiyle ez. İri kum gibi olsun. Yiyeceğin kâsenin dibine yay; bastırma, yoksa kaşık girmez.",
+    "Tozu aç: Başka bir kâsede {whey} protein tozunu {su:25} soğuk su ve {limon-suyu} limon suyuyla ez. Limon, peynirli tatlının ekşiliğini verir. Bulamaç koyu kalmalı, çünkü krema dik durmalı.",
+    "Kremayı çırp: {labne} labneyi bulamaca ekle, 30 saniye çırp. Sonra {suzme-yogurt} süzme yoğurdu kat, 30 saniye daha çevir. Labne önce girer, çünkü topağı daha zor açılır.",
+    "Kur ve ye: Kremayı bisküvinin üstüne bırak, kaşığın sırtıyla düzle. Soğuyan çilek sosunu dök. Hemen yersen taban çıtırdır; 30 dakika dolapta beklersen dilimlenen tatlıya benzer."
+  ],
+  "puf": [
+    "Daha hafif istersen labneyi yarıya indir, farkını süzme yoğurtla tamamla.",
+    "Krema aktıysa suyu fazla kaçmıştır. 20 dakika dolapta beklet; protein tozu suyu çeker ve toparlanır.",
+    "Saklama: Krema ve sos ayrı kaplarda dolapta 1 gün durur. Bisküviyi yerken koy."
+  ]
+}

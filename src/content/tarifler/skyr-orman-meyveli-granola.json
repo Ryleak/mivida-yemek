@@ -1,0 +1,36 @@
+{
+  "ad": "Orman meyveli skyr kâsesi",
+  "ozet": "Protein tozu istemez; skyr zaten proteinlidir.",
+  "sure": 5,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "alet": "ocaksiz",
+  "bulasik": 1,
+  "kolay": true,
+  "malzemeler": [
+    {
+      "urun": "skyr",
+      "miktar": 250
+    },
+    {
+      "urun": "donuk-orman-meyvesi",
+      "miktar": 80
+    },
+    {
+      "urun": "granola",
+      "miktar": 30
+    }
+  ],
+  "adimlar": [
+    "Meyveyi ısıt: {donuk-orman-meyvesi} donuk orman meyvesini küçük bir kâseye koy, çözdürme. Mikrodalgada yüksek ayarda 1,5 dakika ısıt; kenarı fokurdamalı. Mikrodalgan yoksa küçük tencerede orta ateşte 3–4 dakika kaynat.",
+    "Sosu ez: Meyvenin yarısını çatalla bastırıp ez, kalanı bütün kalsın. 2 dakika tezgâhta bekle. Ilınırken koyulaşır, skyri de sulandırmaz.",
+    "Skyri çırp: {skyr} skyri dolaptan çıkar, derin bir kâseye al. Üstünde biriken su proteinlidir, dökme. Kaşıkla 20 saniye çırp; donuk ve sert yüzeyi parlak, yumuşak olur.",
+    "Sosu gezdir: Ilık meyveyi skyrin üstüne dök, kaşığın ucuyla iki kez çevir. Mor damarlar kalsın; tamamen karışırsa tadı tekdüze olur.",
+    "Granolayı serp: {granola} granolayı en son, bir kenara yığarak koy. Hemen ye; beklerse meyvenin suyunu çekip yumuşar."
+  ],
+  "puf": [
+    "Skyrin yağı azdır, tadı hafif ekşidir. Sade olanını al; meyveli kutularda şeker vardır.",
+    "Ekşi geldiyse şeker yerine meyveyi artır. Isınan meyvenin tadı daha tatlı gelir.",
+    "Meyve sosunu birkaç günlük yapabilirsin; kapaklı kapta dolapta 3 gün durur."
+  ]
+}

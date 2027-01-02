@@ -1,0 +1,51 @@
+{
+  "ad": "Muzlu granolalı protein kâsesi",
+  "ozet": "Spor sonrası tatlı yerine; orman meyveli, fıstık ezmeli.",
+  "sure": 7,
+  "porsiyon": 1,
+  "ogun": "kahvalti",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 180
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "muz",
+      "miktar": 60
+    },
+    {
+      "urun": "donuk-orman-meyvesi",
+      "miktar": 60
+    },
+    {
+      "urun": "granola",
+      "miktar": 40
+    },
+    {
+      "urun": "fistik-ezmesi",
+      "miktar": 8
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    }
+  ],
+  "adimlar": [
+    "Meyveyi ısıt: {donuk-orman-meyvesi} donuk orman meyvesini çözdürmeden küçük bir kâseye koy. Mikrodalgada yüksek ayarda 1–1,5 dakika, suyu fokurdayana kadar ısıt. Mikrodalgan yoksa küçük tencerede orta ateşte 3 dakika kaynat. Kenara al; sen yoğurdu hazırlarken ılınır.",
+    "Tozu aç: Geniş bir kâseye {whey} protein tozunu koy. {su:45} soğuk suyu azar azar dökerek çatalla 30 saniye karıştır. Parlak, akıcı bir bulamaç olmalı. Kuru tozu doğrudan koyu yoğurda atarsan topaklanır.",
+    "Yoğurdu kat: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, 2 kaşığını bulamaca yedir. Pürüzsüz olunca kalanını ekle, 1 dakika hızlı çırp. Kabarık durmalı, kaşığın izi yüzeyde kalmalı.",
+    "Muzu böl: {muz} muzu soy, kâsenin bir yanına elinle lokmalık parçalar hâlinde kopar. Bıçak gerekmez. Kabuğu benekli muz daha tatlıdır.",
+    "Üstünü kur: Ilınan meyveyi suyuyla muzun yanına koy. {granola} granolayı boş kalan yana yığ; meyvenin suyuna değmesin, yumuşar.",
+    "Gezdir ve ye: {fistik-ezmesi} fıstık ezmesini ve {bal} balı kaşığın ucundan ince ince akıt. Hemen ye; her kaşıkta alttan yoğurt, üstten granola al."
+  ],
+  "puf": [
+    "Fıstık ezmesi akmıyorsa kavanozdan aldığın kaşığı 10 saniye sıcak suyun üstünde tut; ısınınca kendiliğinden süzülür.",
+    "Kalorinin üçte birine yakını granoladan gelir. Kilo veriyorsan önce onu yarıya indir, yoğurda dokunma.",
+    "Yanında götüreceksen yoğurdu ve meyveyi kapaklı kapta, granolayı ayrı taşı. Yoğurt karışımı dolapta 1 gün durur."
+  ]
+}

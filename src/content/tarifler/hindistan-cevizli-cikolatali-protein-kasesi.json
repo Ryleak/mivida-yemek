@@ -1,0 +1,39 @@
+{
+  "ad": "Hindistan cevizli çikolatalı yoğurt",
+  "ozet": "Hindistan cevizli çikolata barı tadında.",
+  "sure": 8,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    },
+    {
+      "urun": "hindistan-cevizi-rende",
+      "miktar": 10
+    },
+    {
+      "urun": "bitter-cikolata",
+      "miktar": 15
+    }
+  ],
+  "adimlar": [
+    "Hindistan cevizini ıslat: {hindistan-cevizi-rende} hindistan cevizi rendesini kâseye koy, {su:45} ılık suyu dök. 3 dakika beklet. Kuru rende ağızda talaş gibi kalır; su çekince yumuşar ve kokusu açılır.",
+    "Tozu ekle: {whey} protein tozunu aynı kâseye serp, suyunu dökmeden 30 saniye çatalla karıştır. Koyu, beyaz bir bulamaç olur. Kuru toz kaldıysa {su:10} su daha kat.",
+    "Yoğurdu çevir: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, iki seferde kat. 1 dakika çırp. Hindistan cevizi her yere eşit dağılmalı, yüzeyde kaşık izi kalmalı.",
+    "Çikolatayı erit: {bitter-cikolata} bitter çikolatayı elinle kırıp küçük, kuru bir kaba koy. Mikrodalgada orta ayarda 30 saniye ısıt, karıştır, 15 saniye daha tut. Parçalar biçimini korusa da karıştırınca akar. Mikrodalgan yoksa kabı sıcak su dolu bir kâsenin içine oturt, 3–4 dakika karıştır.",
+    "Kapla: Erimiş çikolatayı yoğurdun üstüne ince ince akıt, kâseyi sallayarak yay. Soğuk yoğurda değince 1–2 dakikada donar.",
+    "Kır ve ye: Kaşığın sırtıyla üstüne vur, kabuk çıtırdayarak kırılır. Kabuk yumuşaksa kâseyi 3 dakika dolaba koy."
+  ],
+  "puf": [
+    "Çikolatanın kabına su damlarsa çikolata kesilir, topak olur. Kap ve kaşık kupkuru olmalı.",
+    "Mikrodalgada yüksek ayar çikolatayı yakar. Kokusu yanık gelirse kurtulmaz, yenisini erit.",
+    "Saklama: Kapaklı kapta dolapta 1 gün durur. Kabuk sert kalır, önce kaşıkla kır."
+  ]
+}

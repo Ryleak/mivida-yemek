@@ -1,0 +1,38 @@
+{
+  "ad": "Kakaolu orman meyveli protein kâsesi",
+  "ozet": "Koyu kakaolu krema, üstünde sıcak meyve sosu.",
+  "sure": 7,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 30
+    },
+    {
+      "urun": "kakao",
+      "miktar": 6
+    },
+    {
+      "urun": "donuk-orman-meyvesi",
+      "miktar": 80
+    }
+  ],
+  "adimlar": [
+    "Kuruları karıştır: Bir kâseye {whey} protein tozunu ve {kakao} kakaoyu koy, çatalla 10 saniye karıştır. Kakao suyu sevmez; toza karışmadan ıslanırsa üstte yüzer.",
+    "Bulamaç yap: {su:60} soğuk suyu üç seferde dök, her seferinde ez. 1 dakikada parlak, koyu bir çikolata sosu gibi olur. Kenarda kuru kakao kalmasın.",
+    "Yoğurdu çevir: {suzme-yogurt} süzme yoğurdu dolaptan çıkar, bulamaca iki seferde kat. 1 dakika çırp; beyaz çizgi kalmamalı, rengi her yerde aynı olmalı.",
+    "Meyveyi kaynat: {donuk-orman-meyvesi} donuk orman meyvesini küçük bir kâsede, mikrodalgada yüksek ayarda 1,5 dakika ısıt. Kenarı köpürmeli. Çatalla yarısını ez, suyu koyulaşıp sosa döner. Mikrodalgan yoksa küçük tencerede orta ateşte 3–4 dakika kaynat.",
+    "Birleştir: Sosu 1 dakika beklet, sonra kremanın ortasına dök. Karıştırmadan ye; soğuk kremayla sıcak sos ayrı ayrı gelsin."
+  ],
+  "puf": [
+    "Tadı acı geldiyse kakaoyu suçla, tozu artırma. Çikolatalı protein tozu kullanırsan kakaoyu yarıya indir.",
+    "Meyve sosu ekşi olur; bu kâseye tadını veren de odur. Ekşi sevmiyorsan sosu tamamen ezip kremaya karıştır.",
+    "Saklama: Krema kapaklı kapta dolapta 1 gün durur ve koyulaşır. Bir kaşık suyla açıp yeniden çırp."
+  ]
+}

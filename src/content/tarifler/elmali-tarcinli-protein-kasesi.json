@@ -1,0 +1,46 @@
+{
+  "ad": "Elmalı tarçınlı protein kâsesi",
+  "ozet": "Elmalı turta tadında: sıcak elma, soğuk krema.",
+  "sure": 10,
+  "porsiyon": 1,
+  "ogun": "atistirmalik",
+  "sekil": "ocaksiz",
+  "malzemeler": [
+    {
+      "urun": "suzme-yogurt",
+      "miktar": 200
+    },
+    {
+      "urun": "whey",
+      "miktar": 25
+    },
+    {
+      "urun": "elma",
+      "miktar": 150
+    },
+    {
+      "urun": "tarcin",
+      "miktar": 1
+    },
+    {
+      "urun": "ceviz",
+      "miktar": 12
+    },
+    {
+      "urun": "bal",
+      "miktar": 7
+    }
+  ],
+  "adimlar": [
+    "Elmayı doğra: {elma} elmayı yıka, kurula. Kabuğunu soyma; pişince rengi ve dokusu kalır. Dörde böl, çekirdek yatağını çıkar, 1 cm'lik küp doğra. Parçalar eş boyda olursa aynı anda yumuşar.",
+    "Mikrodalgada pişir: Elmayı derin, mikrodalgaya uygun bir kâseye koy. {tarcin} tarçını ve {su:15} suyu ekle, karıştır. Üstünü bir tabakla, kenarı aralık kalacak biçimde ört. Yüksek ayarda 2 dakika pişir, karıştır, 1 dakika daha tut. Çatal kolayca girmeli ama elma dağılmamalı.",
+    "Elmayı ılıt: Kâseyi bezle tutup çıkar, kenarı çok sıcaktır. {bal} balı ekleyip çevir. Kapağı açık 3 dakika beklet; suyu koyulaşıp elmaya yapışır.",
+    "Kremayı yap: Bu sırada başka bir kâsede {whey} protein tozunu {su:40} soğuk suyla pürüzsüz olana kadar ez. {suzme-yogurt} süzme yoğurdu dolaptan çıkar, ekle, 1 dakika çırp. Topak görürsen kenara bastırıp ez.",
+    "Birleştir ve ye: Elmayı suyuyla kremanın bir yanına koy. {ceviz} cevizi elinle kırıp üstüne serp. Elma sıcak, krema soğukken ye."
+  ],
+  "puf": [
+    "Mikrodalga yoksa elmayı küçük tencerede, aynı suyla, kapağı kapalı ve kısık ateşte 6–7 dakika pişir.",
+    "Ekşi, sert elma şeklini korur. Yumuşak, kumlu elma püreye döner; o zaman kremaya karıştırıp öyle ye.",
+    "Pişmiş elma kapaklı kapta dolapta 3 gün durur. Bir kerede üç porsiyon yapmak işi üç dakikaya indirir."
+  ]
+}
